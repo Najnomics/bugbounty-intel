@@ -409,6 +409,20 @@ Source: `hackerone/reports/2020/1021885.md` (https://hackerone.com/reports/10218
     </div></body></html>
 ```
 
+## #126109 CSV Injection in business.uber.com — uber — $1,000 — Information Disclosure
+Source: `hackerone/reports/2016/126109.md` (https://hackerone.com/reports/126109)
+
+```
+1. It allows for data exfiltration through HYPERLINKs
+2. It allows for code execution on the user's machine provided that they trust Uber
+
+1 can be done by setting one's username to something of the form:  
+```
+
+```
+2 can be done by setting one's username to something of the form: 
+```
+
 ## #917875 STAFF "No-Permissions" on the Store can retrieve the details Order via exchangeReceiptSend — shopify — $1,000 — Information Disclosure
 Source: `hackerone/reports/2020/917875.md` (https://hackerone.com/reports/917875)
 
@@ -455,20 +469,6 @@ Accept-Encoding: gzip
 
 ```
 pVCSdKiitos, ett teit vaihdoit ostoksen kaupasta langduvnsec!  Alkuperinen tilaus:  langduvnsec.myshopify.com/26192052246/orders/8356d9c67229a59ae4634b94d514d548/authenticate?key=bbf35fac2c88bc3bd6b53cc14e2110f3 Uusi tilaus:  langduvnsec.myshopify.com/26192052246/orders/02418bf7e3604d4c5a09aba909193dc8/authenticate?key=38a448bc14b62c4cff031eb97e6ac186asfo
-```
-
-## #126109 CSV Injection in business.uber.com — uber — $1,000 — Information Disclosure
-Source: `hackerone/reports/2016/126109.md` (https://hackerone.com/reports/126109)
-
-```
-1. It allows for data exfiltration through HYPERLINKs
-2. It allows for code execution on the user's machine provided that they trust Uber
-
-1 can be done by setting one's username to something of the form:  
-```
-
-```
-2 can be done by setting one's username to something of the form: 
 ```
 
 ## #419883 H1514 [beerify.shopifycloud.com] GraphQL discloses internal beer consumption — shopify — $802.20 — Information Disclosure

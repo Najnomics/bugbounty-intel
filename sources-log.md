@@ -589,3 +589,14 @@ session-feed: apex-hunter/thegraph 2026-11-16 — 3 technique rows appended
 - HackerOne: GraphQL disclosed_at:[2026-11-24 TO 2026-11-26] → +11 (inventory 12,794).
 - CVE/advisory: cvelistV5 delta zips cve_2026-11-25_0500Z → cve_2026-11-26_0500Z (+608/594); CISA KEV 2026.11.25; github/advisory-database pull (fb93ce73); repo advisories via REST for zcash/ethereum/solana repos (+2 lightwalletd). NVD, OSV, ZDI, kernel CNA, Exploit-DB not refreshed this run.
 - mdpsec.com checked (591/150/267/6 platforms, unchanged).
+
+## 2026-12-10 (Africa/Lagos) — Morning bug bounty intel
+
+- X daily capture since 2026-11-27T05:00Z: 551 post ids hydrated → 405 roots written under `posts/` (mdp_sec 185, lonelysloth 59, immunefi 55, zksecurity 23, saxenism 21, irsdl 16, …). Key threads: NemesIIS, Nginx exact-location bypass, mdp_sec auth-bypass/SQLi/OAuth/CSRF/builder-RCE stories, BN254 warning, sBOLD leftover-approval, Plether time-limit, AI crypto evals, timer-UAF Android LPE, CF WAF CJK bypass, HTTPS-First race, GH Actions TOCTOU, prompt-injecting bounty target.
+- X backfill: `mdpb` (`from:mdp_sec -is:retweet`) DONE → oldest 2026-06-02; `saxk` keyword-filtered saxenism DONE → oldest 2020-05-28 (819 posts). +449 backfill root files written.
+- Telegram: defendor_eng +51 msgs (2393–2443); dailybountywriteup +43 msgs (15001–15043). Writeups: defendor +5 new_msg; dailybounty +115 new_msg +38 retry +153 medium-RSS; wayback backlog batch in progress.
+- Linked writeups fetched this run (non-TG): NemesIIS writeup+advisory, iis2bleed, machine-keys, YSoNet, iis-shortname-scanner, timer-uaf-android-lpe, rafaxlabs HTTP parsers, Ethiack LISTSERV + harness, Kudelski sandboxing, PortSwigger hypertext-mischief / racing-past-https-first / bounty-site-that-tried-to-hack-me, gVisor escape, depi Codex backdoor, zkSecurity blogs + zkao evals, EF BN254, ToB lattice/patching/LiteLLM/tribune, NIST/Anthropic statements, Immunefi roundtable + Zama/Intmax/Polyester, mdpsec prompts+huntmail, coldclone, DREAMS pdf, Wormhole bounty, etc.
+- HackerOne: +35 disclosed (12795→12830); last_disclosed_at 2026-12-09T15:42:20Z.
+- CVE: cvelistV5 +11,191 new / +7,821 updated (max_dateUpdated 2026-12-10T04:57:45Z, records 444,251); NVD 444,252; KEV 2026.12.09 / 1,821; GHSA 38,511; OSV non-GHSA 24,268; kernel CNA 21,385; Exploit-DB unchanged 47,182 (upstream history rewrite, 0 new ids by CSV compare); ZDI 17,447 unchanged; P0 blog_posts 259.
+- Projects: EF BN254 security warning saved under `projects/ethereum/advisories/`.
+- New researchers added: @hash_kitten (Searchlight/Assetnote, NemesIIS, WP2Shell), @lj1nu (Immunefi $69k / 90-day leaderboard).

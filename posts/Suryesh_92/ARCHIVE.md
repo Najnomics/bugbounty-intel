@@ -1,11 +1,36 @@
 # @Suryesh_92 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 110
-- Conversations/threads: 91
+- Posts in this file: 111
+- Conversations/threads: 92
 - Oldest post captured: 2024-05-10
-- Newest post captured: 2026-11-04
+- Newest post captured: 2026-12-01
+
+
+---
+
+## 2026-12-01 · Post · Some heated arguments &amp; heated technical discussions turned into CHF 1500 Bounty,
+
+
+### Post — @Suryesh_92 — 2026-12-01 17:07 UTC (2026-12-01 18:07 WAT)
+
+- URL: https://x.com/Suryesh_92/status/2127811905842741641
+- Metrics (at fetch): bookmark 10, impression 2472, like 47, quote 0, reply 7, repost 0
+
+> Some heated arguments &amp; heated technical discussions turned into CHF 1500 Bounty,
+>
+> All findings accepted on a Thick Client Application.
+>
+> #BugBounty #CyberSecurity #BugBounty #CyberSecurity #ThickClientSecurity #PenetrationTesting #ResponsibleDisclosure [pic.x.com/0OeLfJfV4R]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYeBZsHaMAAlcHN.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYeBZsBa8AA1uRw.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYeBZsFbEAAozXy.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYeBgTGaMAA4MCA.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYeBkP-bQAAqpou.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYeBlzmawAAfaZP.png — no alt text provided by author
 
 
 ---

@@ -1,11 +1,255 @@
 # @ma1fan — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 167
-- Conversations/threads: 153
+- Posts in this file: 175
+- Conversations/threads: 161
 - Oldest post captured: 2018-07-19
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Today is my last day at Cloudflare. 
+
+
+### Post — @ma1fan — 2026-12-09 04:03 UTC (2026-12-09 05:03 WAT)
+
+- URL: https://x.com/ma1fan/status/2130513527219912967
+- Metrics (at fetch): bookmark 2, impression 2643, like 50, quote 1, reply 2, repost 2
+
+> Today is my last day at Cloudflare. 
+>
+> I was responsible of security disclosures for our platform. 
+>
+>  I can’t disclose much because of some clauses in my contract, so I won’t comment on how  serious are the rumors about the critical vulnerabilities affecting all our systems.
+
+
+---
+
+## 2026-12-06 · Post · .@AnthropicAI  has leveraged AI models built upon decades of human cryptographic research to identif
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @ma1fan — 2026-12-06 04:00 UTC (2026-12-06 05:00 WAT)
+
+- URL: https://x.com/ma1fan/status/2129425751313367086
+- Metrics (at fetch): bookmark 3, impression 887, like 13, quote 0, reply 0, repost 0
+
+> .@AnthropicAI  has leveraged AI models built upon decades of human cryptographic research to identify potential weaknesses in existing cryptographic systems. This undoubtedly has scientific value. However, identifying theoretical weaknesses and demonstrating practical, real-world cryptographic breaks are two fundamentally different things.
+>
+> What concerns me is not AI's ability to discover these weaknesses, but how Anthropic chooses to exercise the power and influence that come with this capability.
+>
+> Through coordinated public statements, ambiguous risk descriptions, and selective disclosure, Anthropic is effectively hanging a Sword of Damocles over an entire industry, creating fear that the public cannot independently assess or verify.
+>
+> It is difficult to believe that a company of this caliber is unaware of the potential consequences of such messaging.
+>
+> When fear can be converted into public attention, commercial advantage, industry influence, and regulatory power, we must be wary of an emerging form of technological authoritarianism.
+>
+> The irony is that Anthropic constantly promotes "AI Safety." Yet genuine AI safety should encompass not only the behavior of AI models, but also the consequences of AI companies' actions on society.
+>
+> AI should help humanity build a safer, more productive, and more open world—not manufacture uncertainty and make society increasingly dependent on a handful of corporations controlling advanced models.
+>
+> I am not against AI disrupting the existing order. Technological progress inevitably reshapes established systems. But disruption should be accompanied by reconstruction, and discovering problems should be accompanied by meaningful efforts to solve them.
+>
+> When a company repeatedly positions itself as the messenger of impending catastrophe while presenting its own models and products as the solution, we should question that narrative.
+>
+> Manufacturing fear, monopolizing authority, exploiting information asymmetry, and cultivating dependency through uncertainty bear an uncomfortable resemblance to the tactics employed by cults.
+>
+> Trust in technology must never become faith in a corporation.
+>
+> I sincerely hope open-source AI models will eventually surpass Anthropic—not because I oppose AI progress, but because humanity's technological future should not be monopolized by a handful of closed-source corporations.
+>
+> AI should be a tool for human empowerment, not an instrument of technological dictatorship.
+>
+> Perhaps the greatest danger is not merely AI escaping human control, but those who seek to use AI to acquire power beyond public accountability.
+>
+> https://www.anthropic.com/news/joint-statement-cryptography
+
+**Links in post:** https://www.anthropic.com/news/joint-statement-cryptography
+
+
+---
+
+## 2026-12-05 · Post · You should go to jail. https://twitter.com/eastdakota/status/2128969997620072883
+
+
+### Post — @ma1fan — 2026-12-05 13:10 UTC (2026-12-05 14:10 WAT)
+
+- URL: https://x.com/ma1fan/status/2129201864860409939
+- Metrics (at fetch): bookmark 4, impression 9077, like 350, quote 0, reply 4, repost 9
+
+> You should go to jail. https://twitter.com/eastdakota/status/2128969997620072883
+
+**Links in post:** https://twitter.com/eastdakota/status/2128969997620072883
+
+**Quoted post (full text):**
+
+    #### Quoted post — @23275456 — 2026-12-04 21:49 UTC (2026-12-04 22:49 WAT)
+    
+    - URL: https://x.com/23275456/status/2128969997620072883
+    - Metrics (at fetch): bookmark 67, impression 477101, like 699, quote 101, reply 219, repost 34
+    
+    > @basche42 I slept fine last night. 🤷🏻‍♂️
+    
+
+
+---
+
+## 2026-12-04 · Post · FUCK @CLOUDFLARE https://twitter.com/uwu_underground/status/2128504402759831957
+
+
+### Post — @ma1fan — 2026-12-04 11:07 UTC (2026-12-04 12:07 WAT)
+
+- URL: https://x.com/ma1fan/status/2128808379640643863
+- Metrics (at fetch): bookmark 0, impression 851, like 7, quote 0, reply 0, repost 0
+
+> FUCK @CLOUDFLARE https://twitter.com/uwu_underground/status/2128504402759831957
+
+**Links in post:** https://twitter.com/uwu_underground/status/2128504402759831957
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1605271788925001728 — 2026-12-03 14:59 UTC (2026-12-03 15:59 WAT)
+    
+    - URL: https://x.com/1605271788925001728/status/2128504402759831957
+    - Metrics (at fetch): bookmark 15, impression 9560, like 410, quote 1, reply 8, repost 37
+    
+    > FUCK @CLOUDFLARE https://twitter.com/Cloudflare/status/2128465067951665343
+    
+    **Links in post:** https://twitter.com/Cloudflare/status/2128465067951665343
+    
+    **Quoted post** 2128465067951665343: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-04 · Post · good！stay way cloudflare now. https://twitter.com/cameron/status/2128694638877741058
+
+
+### Post — @ma1fan — 2026-12-04 08:25 UTC (2026-12-04 09:25 WAT)
+
+- URL: https://x.com/ma1fan/status/2128767620715520490
+- Metrics (at fetch): bookmark 0, impression 953, like 7, quote 0, reply 1, repost 0
+
+> good！stay way cloudflare now. https://twitter.com/cameron/status/2128694638877741058
+
+**Links in post:** https://twitter.com/cameron/status/2128694638877741058
+
+**Quoted post (full text):**
+
+    #### Quoted post — @250980843 — 2026-12-04 03:35 UTC (2026-12-04 04:35 WAT)
+    
+    - URL: https://x.com/250980843/status/2128694638877741058
+    - Metrics (at fetch): bookmark 749, impression 977088, like 9509, quote 123, reply 419, repost 792
+    
+    > Amazon CloudFront. The @Gemini team started looking into the lift and shift away from Cloudflare this morning. It's not a trivial amount of engineering work, but IMO well worth it. When a vendor CEO crashes out like this and demonstrates such poor judgement, we really have no choice. Plus, we already do a lot with AWS as it is so this will help simplify things.
+    
+    **Links in post:** https://twitter.com/zkDragon/status/2128670025716547963
+    
+    **Quoted post** 2128670025716547963: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-03 · Post · 中国有句古话叫做,厚颜无耻,对你来说很合适！ https://twitter.com/eastdakota/status/2128489246545867062
+
+
+### Post — @ma1fan — 2026-12-03 14:28 UTC (2026-12-03 15:28 WAT)
+
+- URL: https://x.com/ma1fan/status/2128496633436659961
+- Metrics (at fetch): bookmark 0, impression 1048, like 8, quote 0, reply 1, repost 0
+
+> 中国有句古话叫做,厚颜无耻,对你来说很合适！ https://twitter.com/eastdakota/status/2128489246545867062
+
+**Links in post:** https://twitter.com/eastdakota/status/2128489246545867062
+
+**Quoted post (full text):**
+
+    #### Quoted post — @23275456 — 2026-12-03 13:59 UTC (2026-12-03 14:59 WAT)
+    
+    - URL: https://x.com/23275456/status/2128489246545867062
+    - Metrics (at fetch): bookmark 591, impression 758714, like 3205, quote 271, reply 1627, repost 370
+    
+    > Cloudflare invested early to move to post quantum encryption, but we still have work to do. Our previous deadline for getting it done was 2029. Based on new information, we’re moving that up to 2027 with the goal of most critical systems by the end of Q1. https://blog.cloudflare.com/project-quantum-leap/
+    
+    **Links in post:** https://blog.cloudflare.com/project-quantum-leap/
+    
+
+
+---
+
+## 2026-12-03 · Post · Short $NET ! https://twitter.com/mriemer/status/2128435764002210226
+
+
+### Post — @ma1fan — 2026-12-03 12:26 UTC (2026-12-03 13:26 WAT)
+
+- URL: https://x.com/ma1fan/status/2128465843386556477
+- Metrics (at fetch): bookmark 0, impression 510, like 5, quote 0, reply 0, repost 0
+
+> Short $NET ! https://twitter.com/mriemer/status/2128435764002210226
+
+**Links in post:** https://twitter.com/mriemer/status/2128435764002210226
+
+**Quoted post (full text):**
+
+    #### Quoted post — @328391694 — 2026-12-03 10:26 UTC (2026-12-03 11:26 WAT)
+    
+    - URL: https://x.com/328391694/status/2128435764002210226
+    - Metrics (at fetch): bookmark 1, impression 3861, like 107, quote 2, reply 3, repost 7
+    
+    > I'm so tired of CEOs making vague, unsubstantiated statements just to prop up their stock prices. With such a significant portion of the U.S. stock market dependent on tech companies whose valuations are increasingly driven by this kind of BS rather than fundamentals, what could possibly go wrong? $NET
+    
+    **Links in post:** https://twitter.com/augeeidos/status/2128420809912049960
+    
+    **Quoted post** 2128420809912049960: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-03 · Post · Seeing a flood of cryptography FUD every day makes me feel awful. What has AI actually brought us? h
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @ma1fan — 2026-12-03 06:32 UTC (2026-12-03 07:32 WAT)
+
+- URL: https://x.com/ma1fan/status/2128376794340598193
+- Metrics (at fetch): bookmark 0, impression 747, like 7, quote 0, reply 2, repost 0
+
+> Seeing a flood of cryptography FUD every day makes me feel awful. What has AI actually brought us? https://twitter.com/kaepora/status/2128257041261043889
+
+**Links in post:** https://twitter.com/kaepora/status/2128257041261043889
+
+**Quoted post (full text):**
+
+    #### Quoted post — @11728992 — 2026-12-02 22:36 UTC (2026-12-02 23:36 WAT)
+    
+    - URL: https://x.com/11728992/status/2128257041261043889
+    - Metrics (at fetch): bookmark 203, impression 192383, like 853, quote 40, reply 48, repost 119
+    
+    > There's a breathless, self-admittedly hastily written blog post making the rounds about today's NSA advisory, peddling some remarkably ill-supported conclusions.
+    >
+    > Chief among them is that 256-bit elliptic curves are likely broken or significantly weaker than previously believed.
+    >
+    > Meanwhile, the NSA and its government partners explicitly state that recent advances do not present an "immediate and widespread threat" to deployed cryptography. The NSA speaks of adversaries collecting encrypted information to decrypt "once the capabilities become available." Its technical advisory continues to recommend P-384 and RSA as acceptable interim measures.
+    >
+    > As for the supposedly revealing exclusion of P-256 from the NSA's approved algorithms: the NSA dropped P-256 from its national security algorithm suite about ten years ago. Rediscovering a decade-old cryptographic policy is not quite the same thing as discovering a cryptanalytic breakthrough.
+    >
+    > None of this precludes the possibility of an undisclosed advance against 256-bit curves. But nothing published today substantiates that conclusion.
+    >
+    > Accelerating post-quantum migration is sensible. Manufacturing cryptographic FUD to justify an already sensible recommendation is decidedly less so.
+    >
+    > If you're going to read between the lines of an NSA advisory, it might help to have read the lines from ten years ago first.
+    >
+    > It's hard for me to understand why anyone's first instinct upon seeing an NSA advisory would be to rush to just get some misleading, breathless draft out with misleading, haphazard conclusions. Is it just to be first? I don't get it.
+    
 
 
 ---

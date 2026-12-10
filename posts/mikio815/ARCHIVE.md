@@ -1,11 +1,24 @@
 # @mikio815 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 4
-- Conversations/threads: 4
+- Posts in this file: 5
+- Conversations/threads: 5
 - Oldest post captured: 2026-11-21
-- Newest post captured: 2026-11-27
+- Newest post captured: 2026-12-01
+
+
+---
+
+## 2026-12-01 · Post · メールの使い回ししてるせいで本文と何も関係なくDaybreakのアクセス無くなりましたよっていうtitle入ったままになってるのこわすぎ！
+
+
+### Post — @mikio815 — 2026-12-01 03:30 UTC (2026-12-01 04:30 WAT)
+
+- URL: https://x.com/mikio815/status/2127606140548829248
+- Metrics (at fetch): bookmark 0, impression 216, like 2, quote 0, reply 0, repost 0
+
+> メールの使い回ししてるせいで本文と何も関係なくDaybreakのアクセス無くなりましたよっていうtitle入ったままになってるのこわすぎ！
 
 
 ---

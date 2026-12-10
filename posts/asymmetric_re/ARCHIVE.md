@@ -1,11 +1,157 @@
 # @asymmetric_re — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 141
-- Conversations/threads: 69
+- Posts in this file: 145
+- Conversations/threads: 73
 - Oldest post captured: 2024-01-29
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Happy to be among the first members of this effort. Lots of conversations so far about how to tackle
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @asymmetric_re — 2026-12-09 15:42 UTC (2026-12-09 16:42 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2130689602981892406
+- Metrics (at fetch): bookmark 4, impression 582, like 22, quote 0, reply 0, repost 2
+
+> Happy to be among the first members of this effort. Lots of conversations so far about how to tackle the actual migration work, so we’re looking forward to it. https://twitter.com/solana/status/2130665286491672655
+
+**Links in post:** https://twitter.com/solana/status/2130665286491672655
+
+**Quoted post (full text):**
+
+    #### Quoted post — @solana — 2026-12-09 14:06 UTC (2026-12-09 15:06 WAT)
+    
+    - URL: https://x.com/solana/status/2130665286491672655
+    - Metrics (at fetch): bookmark 170, impression 299798, like 2758, quote 235, reply 381, repost 552
+    
+    > Announcing Solana’s Post-Quantum Working Group.
+    >
+    > Bringing developers, cryptographers, wallets, and institutions together to prepare Solana for a post-quantum future.
+    >
+    > The initial members of the Post-Quantum Working Group:
+    >
+    > Alchemy, Anchorage Digital, Anza, Arcium, Asymmetric Research, Backpack, Bastion, Binance, BitGo, Blockdaemon, Blueshift, Brale, Bridge, Bullish, BVNK, Certora, Chainlink, Circle, Coinbase, Crossmint, DFNS, Figment, Fireblocks, Firedancer, Formation (Orca), Forward Industries, Google Cloud, Helius, Jito, Jupiter, Kamino, Kraken (Payward), Ledger, Mastercard, Meteora, OKX, OtterSec, Paxos, Phantom, Privy, Project Eleven, Pyth, Qedit, Quicknode, Raydium, Safeheron, Sanctum, Silence Laboratories, Solana Company, Solana Mobile, Solflare, Sombra, Squads, Stripe, Temporal, Tether, Trezor, Triton One, Turnkey, Unruggable, Utila, Zakura.
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130664305334890496/img/oOxWKaQoTft6R3G7.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-08 · Post · Our team is trusted with sensitive information about some of the world's most consequential systems,
+
+
+### Post — @asymmetric_re — 2026-12-08 18:59 UTC (2026-12-08 19:59 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2130376712106168631
+- Metrics (at fetch): bookmark 4, impression 593, like 13, quote 0, reply 0, repost 0
+
+> Our team is trusted with sensitive information about some of the world's most consequential systems, so we want to hold ourselves to the standard we expect from others. 
+>
+> Our CEO @claudijd on why we decided to go through this process. https://twitter.com/claudijd/status/2130372838892720418
+
+**Links in post:** https://twitter.com/claudijd/status/2130372838892720418
+
+**Quoted post (full text):**
+
+    #### Quoted post — @claudijd — 2026-12-08 18:43 UTC (2026-12-08 19:43 WAT)
+    
+    - URL: https://x.com/claudijd/status/2130372838892720418
+    - Metrics (at fetch): bookmark 7, impression 1764, like 26, quote 2, reply 1, repost 3
+    
+    > https://x.com/i/article/2130362538302853120
+    >
+    > [X Article — Boring, on purpose. Here's why we did SOC 2 and ISO 27001. — full text follows]
+    >
+    > Compliance certifications often get a groan in security circles, mainly from people who actually know what they're doing, and I get it. Having spent 20 years in this industry, I've seen my share of "security theater." Companies that hang a SOC 2 report on their wall, but meanwhile they're running a complete mess underneath it. We're not into performative certifications or paperwork, so I wanted to share why AR decided to go ahead and get our SOC 2 and ISO 27001.
+    > We hold our clients to high standards, so we think we should be held to them too. Our work at AR involves protecting some of the world's most consequential systems and taking an embedded, layered approach to every engagement. Our scopes are open-ended: we're in strategy sessions with our clients, and trusted with sensitive code, architecture, and vulnerabilities before they get patched. In my view, if you're sitting that close to a client's most critical systems, it would be pretty hypocritical not to hold ourselves to the same high bar.
+    > SOC 2 and ISO 27001 aren't self-reported; they're an independent third party verifying that what we claim is actually happening. Our SOC 2 Type II came back with no findings. ISO 27001: no nonconformities. SOC 2 took over a year of effort and involved almost our entire team. ISO 27001 came faster because the controls were already in place, but it adds an accountability layer that keeps us reviewing them.
+    > Everything that keeps a project out of trouble is boring. Policy. Requiring 2FA on GitHub. Ensuring 2 people merge the repo. Shipping hardware keys to your developers before you hire them. Policy might seem unimportant when you're trying to move fast, but it can be one of the most expensive things to miss.
+    > Often, incidents are actually coming from right now, it's developers downloading a bad package or opening a recruiting PDF that promised them 10x their salary, and their laptop becomes the way in. A compromised CI or unit test causes multiple devs to be impacted at once. These aren't particularly novel methods, and a lot of them are preventable by implementing controls we've understood for 20 years. SOC 2 and ISO 27001 are an external way of validating that we're actually doing the unglamorous work.
+    > During my time at Mozilla, I got to see April King build the Mozilla Observatory, a tool that measured whether websites were actually adopting standards like CSP and HSTS. I was skeptical. Coming from a pentest background, a scoring tool felt pretty shallow next to real adversarial work. What I underrated is that finding problems and getting them fixed at scale are very different things. When developers could see their grade and compare themselves to peers, they made progress quickly. The standards didn't change, but visibility. And when you give people a scoreboard, they often rise to the occasion.
+    > That's why we built Solana STRIDE and support SEAL's certification work. Standards and visibility give teams direction and help their customers ask better questions. SOC 2 and ISO 27001 are us applying the same thinking to ourselves.
+    > We work with teams responsible for the world's most consequential systems, and SOC 2 and ISO 27001 are the boring, load-bearing part of that effort. It's not glamorous, but neither is trust. If you're considering SOC 2 or ISO 27001 and deciding whether it's worth the effort, my DMs are open.
+    >
+    > Documentation available at asymmetric.com/certifications.
+    >
+    > [Links in article: asymmetric.com/certifications, http://asymmetric.com/certifications]
+    
+    **Links in post:** https://x.com/i/article/2130362538302853120
+    
+
+
+---
+
+## 2026-12-08 · Post · Glad to be working with @tempo and such a strong group of ecosystem partners on post-quantum readine
+
+
+### Post — @asymmetric_re — 2026-12-08 01:15 UTC (2026-12-08 02:15 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2130109086570324061
+- Metrics (at fetch): bookmark 2, impression 1486, like 29, quote 0, reply 0, repost 3
+
+> Glad to be working with @tempo and such a strong group of ecosystem partners on post-quantum readiness. https://twitter.com/tempo/status/2130102462300459192
+
+**Links in post:** https://twitter.com/tempo/status/2130102462300459192
+
+**Quoted post (full text):**
+
+    #### Quoted post — @5814 — 2026-12-08 00:49 UTC (2026-12-08 01:49 WAT)
+    
+    - URL: https://x.com/5814/status/2130102462300459192
+    - Metrics (at fetch): bookmark 43, impression 64747, like 339, quote 52, reply 52, repost 64
+    
+    > We're excited to announce the Post-Quantum Readiness Group alongside founding partners.
+    >
+    > Stablecoin payments rely on many pieces of infrastructure on top of the chain. Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027. [pic.x.com/3ZHQcgsUAo]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HY-k5sIa8AAtqVZ.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-01 · Post · Glad to support Wormhole’s new self-hosted bug bounty. It’s great to see more programs giving resear
+
+
+### Post — @asymmetric_re — 2026-12-01 17:52 UTC (2026-12-01 18:52 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2127823084925391068
+- Metrics (at fetch): bookmark 12, impression 4492, like 60, quote 0, reply 1, repost 2
+
+> Glad to support Wormhole’s new self-hosted bug bounty. It’s great to see more programs giving researchers a direct line to the team. https://twitter.com/wormhole/status/2127786244554068240
+
+**Links in post:** https://twitter.com/wormhole/status/2127786244554068240
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1417845872436547587 — 2026-12-01 15:25 UTC (2026-12-01 16:25 WAT)
+    
+    - URL: https://x.com/1417845872436547587/status/2127786244554068240
+    - Metrics (at fetch): bookmark 372, impression 64230, like 447, quote 16, reply 39, repost 35
+    
+    > 1/ The Wormhole Bug Bounty is now live on our own platform.
+    >
+    > Every report goes straight to the engineers who build and fix Wormhole. No middleman.
+    >
+    > Submit: https://bounty.wormhole.com
+    >
+    > More Details: https://wormhole.com/blog/introducing-the-wormhole-bug-bounty-program
+    >
+    > Terms: https://bounty.wormhole.com/terms.html
+    
+    **Links in post:** https://bounty.wormhole.com, https://wormhole.com/blog/introducing-the-wormhole-bug-bounty-program, https://bounty.wormhole.com/terms.html
+    
 
 
 ---

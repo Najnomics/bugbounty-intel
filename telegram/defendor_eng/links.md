@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **518**
+Total distinct URLs: **523**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -524,3 +524,8 @@ Total distinct URLs: **518**
 | [2380](https://t.me/defendor_eng/2380) | 2026-11-23 20:27:51 | 💀 Rekt: Lighter's $10.39M Loss Traced to Reused Signing Value | https://rekt.news/lighter-rekt |
 | [2382](https://t.me/defendor_eng/2382) | 2026-11-24 11:58:09 | 🧰 How to Audit an AI-Assisted Codebase | https://blog.mysticmediasoft.com/how-to-audit-and-improve-an-ai-generated-codebase |
 | [2391](https://t.me/defendor_eng/2391) | 2026-11-26 17:33:47 | 🚨 Three Cross-Chain Hacks in Two Days: Chainflip, Cyber and Fusionist | https://changenow.io/blog/cross-chain-crypto-hacks |
+| [2397](https://t.me/defendor_eng/2397) | 2026-11-28 08:47:43 | 🔬 Certora: How a Leftover Approval Cost sBOLD $3.4M | https://www.certora.com/blog/provable-sbold-exploit-leftover-approval-attack |
+| [2398](https://t.me/defendor_eng/2398) | 2026-11-28 13:57:30 | 💀 Rekt: K3 Capital's sBOLD Vault Drained in Under Eight Minutes | https://rekt.news/k3-capital-rekt |
+| [2403](https://t.me/defendor_eng/2403) | 2026-11-29 20:35:20 | 🔍 After Xinbi: $19.5M Flows Into New Telegram Laundering Markets | https://blockaid.io/blog/after-xinbi-195m-flowed-into-telegram-laundering-markets-and-how-blockaids-risk-exposure-catches-sanctions-evasion-in-real-time |
+| [2427](https://t.me/defendor_eng/2427) | 2026-12-05 20:23:59 | 💀 Rekt: How Chainflip's 100-of-150 Key Was Beaten | https://rekt.news/chainflip-rekt |
+| [2442](https://t.me/defendor_eng/2442) | 2026-12-09 17:37:03 | 🔍 MSTFinance Analysis: $1.37M Pulled From MST/USDT Pool | https://www.certik.com/blog/mobius-mst-incident-analysis |

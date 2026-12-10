@@ -1,11 +1,161 @@
 # @trailofbits — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1467
-- Conversations/threads: 1395
+- Posts in this file: 1474
+- Conversations/threads: 1402
 - Oldest post captured: 2012-02-13
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · binaryninja-finder lets any Python script import Binary Ninja's API without a path setup. In v0.3.0,
+
+
+### Post — @trailofbits — 2026-12-09 12:06 UTC (2026-12-09 13:06 WAT)
+
+- URL: https://x.com/trailofbits/status/2130635150492897642
+- Metrics (at fetch): bookmark 10, impression 1795, like 22, quote 0, reply 2, repost 3
+
+> binaryninja-finder lets any Python script import Binary Ninja's API without a path setup. In v0.3.0, we added Windows per-user installs and Python 3.15 support.
+>
+> uv add binaryninja-finder
+> https://github.com/trailofbits/binaryninja-finder
+
+**Links in post:** https://github.com/trailofbits/binaryninja-finder
+
+
+---
+
+## 2026-12-08 · Post · A patching playbook for taking a bug from report to merged fix, built from 500+ Patch the Planet fix
+
+
+### Post — @trailofbits — 2026-12-08 12:15 UTC (2026-12-08 13:15 WAT)
+
+- URL: https://x.com/trailofbits/status/2130275035818422647
+- Metrics (at fetch): bookmark 105, impression 22439, like 96, quote 3, reply 9, repost 20
+
+> A patching playbook for taking a bug from report to merged fix, built from 500+ Patch the Planet fixes.
+>
+> Get Daybreak access from @OpenAI, install our skills, and point Codex at a bug report.
+> https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
+
+**Links in post:** https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
+
+
+---
+
+## 2026-12-04 · Post · Our take on the NSA's PQC warning, and why Anthropic's lattice results don't break post-quantum stan
+
+
+### Post — @trailofbits — 2026-12-04 13:01 UTC (2026-12-04 14:01 WAT)
+
+- URL: https://x.com/trailofbits/status/2128837189995737581
+- Metrics (at fetch): bookmark 30, impression 5203, like 84, quote 2, reply 2, repost 12
+
+> Our take on the NSA's PQC warning, and why Anthropic's lattice results don't break post-quantum standards. 
+>
+> Plus wallet signing after Binance, electronic voting cryptography, nine tool updates, and more.
+>
+> November Tribune: https://mailchi.mp/trailofbits/november-2026-tribune
+
+**Links in post:** https://mailchi.mp/trailofbits/november-2026-tribune
+
+
+---
+
+## 2026-12-03 · Post · relevant blog from 2024
+
+
+### Post — @trailofbits — 2026-12-03 21:43 UTC (2026-12-03 22:43 WAT)
+
+- URL: https://x.com/trailofbits/status/2128605997682004292
+- Metrics (at fetch): bookmark 10, impression 3650, like 47, quote 1, reply 0, repost 9
+
+> relevant blog from 2024
+>
+> https://blog.trailofbits.com/2024/07/01/quantum-is-unimportant-to-post-quantum/
+
+**Links in post:** https://blog.trailofbits.com/2024/07/01/quantum-is-unimportant-to-post-quantum/
+
+
+---
+
+## 2026-12-02 · Post · In 2022, two engineers spent four days reviewing SimpleX's core messaging library by hand.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @trailofbits — 2026-12-02 19:21 UTC (2026-12-02 20:21 WAT)
+
+- URL: https://x.com/trailofbits/status/2128207831140913331
+- Metrics (at fetch): bookmark 8, impression 4047, like 59, quote 1, reply 6, repost 9
+
+> In 2022, two engineers spent four days reviewing SimpleX's core messaging library by hand.
+>
+> This year, two engineers with AI-assisted analysis covered 16 areas in one week. https://twitter.com/SimpleXChat/status/2125221498063634568
+
+**Links in post:** https://twitter.com/SimpleXChat/status/2125221498063634568
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1311390236522487809 — 2026-11-24 13:34 UTC (2026-11-24 14:34 WAT)
+    
+    - URL: https://x.com/1311390236522487809/status/2125221498063634568
+    - Metrics (at fetch): bookmark 27, impression 570504, like 153, quote 3, reply 7, repost 22
+    
+    > Trail of Bits (@trailofbits) completed the most comprehensive security audit of SimpleX so far, covering 16 areas: from the post-quantum double ratchet to groups, channels, file transfer, push notifications, calls and device storage.👇
+    >
+    > Please upgrade to v7.1.4! [pic.x.com/TUZRjXMosT] https://twitter.com/SimpleXChat/status/2122053385918542099
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HX4KhdkWcAAbZ08.jpg — no alt text provided by author
+    
+    **Links in post:** https://twitter.com/SimpleXChat/status/2122053385918542099
+    
+    **Quoted post** 2122053385918542099: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-01 · Post · Anthropic's quantum lattice attack requires ring degrees much larger than the 256, 512, or 1024 used
+
+
+### Post — @trailofbits — 2026-12-01 20:34 UTC (2026-12-01 21:34 WAT)
+
+- URL: https://x.com/trailofbits/status/2127863889517793577
+- Metrics (at fetch): bookmark 42, impression 11800, like 171, quote 6, reply 10, repost 35
+
+> Anthropic's quantum lattice attack requires ring degrees much larger than the 256, 512, or 1024 used by post-quantum standards like ML-KEM, ML-DSA, and FN-DSA.
+>
+> Nothing deployed today is affected, so we recommend no immediate action for those using them.
+> https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+
+**Links in post:** https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+
+
+---
+
+## 2026-11-27 · Post · If you run @LiteLLM, security fixes from our Patch the Planet work are headed your way.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @trailofbits — 2026-11-27 12:04 UTC (2026-11-27 13:04 WAT)
+
+- URL: https://x.com/trailofbits/status/2126286058610360340
+- Metrics (at fetch): bookmark 17, impression 4189, like 56, quote 2, reply 0, repost 7
+
+> If you run @LiteLLM, security fixes from our Patch the Planet work are headed your way.
+>
+> Move to the LTS line (v1.108.x) to get them without new features.
+> https://docs.litellm.ai/blog/trail-of-bits-patch-the-planet
+
+**Links in post:** https://docs.litellm.ai/blog/trail-of-bits-patch-the-planet
 
 
 ---

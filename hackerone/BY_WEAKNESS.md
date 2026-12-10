@@ -1,7 +1,7 @@
-# HackerOne disclosed reports by weakness (12795 reports)
+# HackerOne disclosed reports by weakness (12830 reports)
 
 
-## Unspecified (1280)
+## Unspecified (1284)
 
 - [1087489](reports/2021/1087489.md) Github access token exposure — shopify — critical — $50,000 — 
 - [1618347](reports/2025/1618347.md) Disclosing  PolicyPageAssetGroup in Private Programs via /graphql `gid://hackerone/PolicyPageAssetGroupsIndex::PolicyPageAssetGroup/{id}` — security — critical — $25,000 — 
@@ -1283,8 +1283,12 @@
 - [4062511](reports/2026/4062511.md) `Vary` cache-key conflation of absent and empty request fields — django — low —  — 
 - [3460138](reports/2026/3460138.md) Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns — wordpress — - —  — 
 - [4227402](reports/2026/4227402.md) Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues) — curl — critical —  — 
+- [4257154](reports/2026/4257154.md) Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3) — curl — low —  — 
+- [4260460](reports/2026/4260460.md) CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting — curl — high —  — 
+- [4089063](reports/2026/4089063.md) Dot-segment request canonicalization crosses cache route identity — django — medium —  — 
+- [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
 
-## Information Disclosure (1196)
+## Information Disclosure (1197)
 
 - [231460](reports/2017/231460.md) Open prod Jenkins instance — snapchat — high — $15,000 — Information Disclosure
 - [911606](reports/2021/911606.md) Leaked JFrog Artifactory  username and password exposed on GitHub - https://snapchat.jfrog.io — snapchat — high — $15,000 — Information Disclosure
@@ -2482,6 +2486,7 @@
 - [4218369](reports/2026/4218369.md) Cross-IP Cookie Disclosure via Empty Custom Host Header Truncation — curl — medium —  — Information Disclosure
 - [4172841](reports/2026/4172841.md) Sensitive Access Tokens Logged in Server Log Files — ibm — high —  — Information Disclosure
 - [4206093](reports/2026/4206093.md) Cross-agency advertiser and website name disclosure in XLS reports — revive_adserver — medium —  — Information Disclosure
+- [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
 
 ## Cross-site Scripting (XSS) - Generic (744)
 
@@ -3230,6 +3235,728 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
+## Improper Access Control - Generic (719)
+
+- [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
+- [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
+- [391217](reports/2018/391217.md) Getting all the CD keys of any game — valve — critical — $20,000 — Improper Access Control - Generic
+- [446585](reports/2019/446585.md) Exfiltrate and mutate repository and project data through injected templated service — gitlab — critical — $11,000 — Improper Access Control - Generic
+- [1901040](reports/2023/1901040.md) Authentication bypass on gist.github.com through SSH Certificates — github — high — $10,000 — Improper Access Control - Generic
+- [2967634](reports/2025/2967634.md) Exposed proxy allows to access internal reddit domains — reddit — high — $7,500 — Improper Access Control - Generic
+- [1098793](reports/2021/1098793.md) Kroki Arbitrary File Read/Write  — gitlab — high — $5,600 — Improper Access Control - Generic
+- [1439026](reports/2022/1439026.md) Discoverability by phone number/email restriction bypass — x — high — $5,040 — Improper Access Control - Generic
+- [1551176](reports/2022/1551176.md) Able to bypass email verification and change email to any other user email  — reddit — high — $5,000 — Improper Access Control - Generic
+- [530441](reports/2021/530441.md) Unauthorized access to █████████.com allows access to Uber Brazil tax documents and system. — uber — low — $4,500 — Improper Access Control - Generic
+- [1714979](reports/2023/1714979.md) DNS rebinding in --inspect (insufficient fix of CVE-2022-32212 affecting macOS devices) — ibb — high — $4,200 — Improper Access Control - Generic
+- [858671](reports/2020/858671.md) Insufficient Type Check on GraphQL leading to Maintainer delete repository — gitlab — high — $4,000 — Improper Access Control - Generic
+- [2078581](reports/2023/2078581.md) CVE-2023-30587 Process-based permissions can be bypassed with the "inspector" module. — ibb — high — $3,495 — Improper Access Control - Generic
+- [819821](reports/2020/819821.md) Initial mirror user can be assigned by other user even if the mirror was removed — gitlab — medium — $3,000 — Improper Access Control - Generic
+- [1417288](reports/2022/1417288.md) Admin panel Exposure without credential at https://plus-website.shopifycloud.com/admin.php — shopify — medium — $2,900 — Improper Access Control - Generic
+- [427502](reports/2018/427502.md) Proper verification is not done before sending invitations to researchers for certain private programs with rules e.g. "Participants must be US-based" — security — medium — $2,500 — Improper Access Control - Generic
+- [311289](reports/2018/311289.md) CI for [example.gov] can be logged in and accessible — gsa_bbp — critical — $2,000 — Improper Access Control - Generic
+- [927567](reports/2020/927567.md) Ability to publish a paid theme without purchasing it. — shopify — low — $2,000 — Improper Access Control - Generic
+- [953083](reports/2020/953083.md) Ability to publish a paid theme without purchasing it. — shopify — low — $2,000 — Improper Access Control - Generic
+- [981472](reports/2020/981472.md) Undocumented `fileCopy` GraphQL API — shopify — medium — $2,000 — Improper Access Control - Generic
+- [1560717](reports/2022/1560717.md) Possible to make restricted files public on Phabricator via Diffusion — phabricator — - — $2,000 — Improper Access Control - Generic
+- [1847140](reports/2023/1847140.md) Argo CD reconciles apps outside configured namespaces when sharding is enabled — ibb — high — $2,000 — Improper Access Control - Generic
+- [2337427](reports/2024/2337427.md) Authentication Bypass with usage of PreSignedURL — owncloud — high — $2,000 — Improper Access Control - Generic
+- [1010835](reports/2020/1010835.md) Low Privileged Staff Member Can Export Billing Charges — shopify — medium — $1,900 — Improper Access Control - Generic
+- [1555502](reports/2022/1555502.md) Collaborators and Staff members without all necessary permissions are able to create, edit and install custom apps — shopify — medium — $1,900 — Improper Access Control - Generic
+- [497047](reports/2019/497047.md) Blocked user Git access through CI/CD token — gitlab — medium — $1,500 — Improper Access Control - Generic
+- [962604](reports/2021/962604.md) Revoked User can still view  the Merge Request  created by him via API — gitlab — medium — $1,500 — Improper Access Control - Generic
+- [1548870](reports/2022/1548870.md) Unauthorized packages modification or secrets exfiltration via GitHub actions — hyperledger — high — $1,500 — Improper Access Control - Generic
+- [3622877](reports/2026/3622877.md) HTTP Request Smuggling via Unsanitized Hop-by-Hop Headers — cloudflare — high — $1,500 — Improper Access Control - Generic
+- [853894](reports/2020/853894.md) Improper Access Control in LINE Timeline API that returns a list of hidden friends — line — medium — $1,346.85 — Improper Access Control - Generic
+- [2434819](reports/2024/2434819.md) Improper handling of wildcards in --allow-fs-read and --allow-fs-write — ibb — medium — $1,290 — Improper Access Control - Generic
+- [2188126](reports/2023/2188126.md) Permissions policies can be bypassed via Module._load and require.extensions (High) (CVE-2023-30587) — ibb — high — $1,165 — Improper Access Control - Generic
+- [489284](reports/2019/489284.md) Access to Employee calendar disclosing internal presentation and meetings — shopify — low — $1,000 — Improper Access Control - Generic
+- [1193321](reports/2021/1193321.md) Scoped apptokens can be changed by that very apptoken — nextcloud — high — $1,000 — Improper Access Control - Generic
+- [1984060](reports/2023/1984060.md) After the upload of an private file, using transformations, the file becomes public without the possibility of changing it. — mozilla — medium — $1,000 — Improper Access Control - Generic
+- [1489077](reports/2022/1489077.md) Bypass of fix #1370749 — shopify — low — $900 — Improper Access Control - Generic
+- [1692788](reports/2023/1692788.md) Attacker is able to query Github repositories of arbitrary Shopify Hydrogen Users  — shopify — low — $900 — Improper Access Control - Generic
+- [535436](reports/2020/535436.md) Lack or Origin check leads to Cross-Site Websocket Hijacking (CSWSH) — superhuman — high — $800 — Improper Access Control - Generic
+- [1392032](reports/2022/1392032.md) Orders full read for a staff with only `Customers` permissions. — shopify — low — $800 — Improper Access Control - Generic
+- [301137](reports/2018/301137.md) GitHub import allows user to create child group under existing namespace — gitlab — high — $750 — Improper Access Control - Generic
+- [590279](reports/2021/590279.md) [CS 1.6] Map cycle abuse allows arbitrary file read/write — valve — medium — $750 — Improper Access Control - Generic
+- [1167853](reports/2021/1167853.md) Trusted servers exchange can be triggered by attacker — nextcloud — medium — $750 — Improper Access Control - Generic
+- [1167916](reports/2021/1167916.md) Default Nextcloud Server and Android Client leak sharee searches to Nextcloud — nextcloud — low — $750 — Improper Access Control - Generic
+- [893922](reports/2021/893922.md) IP-in-IP protocol routes arbitrary traffic by default - CVE-2020-10136 — ibb — medium — $750 — Improper Access Control - Generic
+- [1888915](reports/2023/1888915.md) Reset password link sent over unsecured http protocol — mattermost — high — $750 — Improper Access Control - Generic
+- [2289425](reports/2024/2289425.md) Can reshare read&share only folder with more permissions — nextcloud — high — $750 — Improper Access Control - Generic
+- [1117768](reports/2021/1117768.md) Guest Users can create issues for Sentry errors and track their status — gitlab — low — $610 — Improper Access Control - Generic
+- [1044869](reports/2021/1044869.md) Staff with no permissions could possibly list and accept billing promotions — shopify — low — $600 — Improper Access Control - Generic
+- [574962](reports/2019/574962.md) Verify any unused email address — x — - — $560 — Improper Access Control - Generic
+- [1920908](reports/2025/1920908.md) Access to the business emails of Rockstar Support agents through the support platform — rockstargames — low — $550 — Improper Access Control - Generic
+- [2208647](reports/2023/2208647.md) CVE-2023-42780: Apache Airflow: Improper access control vulnerability in the "List dag warnings" feature — ibb — low — $540 — Improper Access Control - Generic
+- [2340833](reports/2024/2340833.md) Apache Airflow: Bypass permission verification to read code of other dags — ibb — low — $540 — Improper Access Control - Generic
+- [304240](reports/2018/304240.md) Unrestricted access to Eureka server on ██████ — grab — medium — $500 — Improper Access Control - Generic
+- [351519](reports/2018/351519.md) Improper access check by Kit  leads to controlling attributes of store & getting analytics by deleted Store member via dual messenger A/C — shopify — low — $500 — Improper Access Control - Generic
+- [357485](reports/2018/357485.md) Hacktivity of a private program visible to banned user if he gets invited to a program by hackbot — security — low — $500 — Improper Access Control - Generic
+- [354660](reports/2018/354660.md) Suspended users can bypass UGC upload ban — valve — low — $500 — Improper Access Control - Generic
+- [326080](reports/2018/326080.md) Improper Access Control on Onelogin in multi-layered architecture — uber — - — $500 — Improper Access Control - Generic
+- [384719](reports/2018/384719.md) linkinfo - openbasedir bypass on Windows PHP — ibb — medium — $500 — Improper Access Control - Generic
+- [442843](reports/2018/442843.md) Notifications sent due to "Transfer report" functionality may be sent to users who are no longer authorized to see the report — security — low — $500 — Improper Access Control - Generic
+- [417839](reports/2019/417839.md) H1514 Lack of access control on edit packing slip template — shopify — low — $500 — Improper Access Control - Generic
+- [431633](reports/2019/431633.md) Order Creation Webhooks can be edited/deleted by STAFF with `Settings` only permission — shopify — low — $500 — Improper Access Control - Generic
+- [534554](reports/2019/534554.md) Unpublished Product Images can be disclosed — shopify — low — $500 — Improper Access Control - Generic
+- [528940](reports/2019/528940.md) STAFF member with NO Explicit permissions can view `ActivityFeed` via GraphQL — shopify — low — $500 — Improper Access Control - Generic
+- [412490](reports/2019/412490.md) Permissive CORS policy trusting arbitrary extensions origin — superhuman — medium — $500 — Improper Access Control - Generic
+- [809816](reports/2020/809816.md) Organization Takeover — helium — high — $500 — Improper Access Control - Generic
+- [1069487](reports/2021/1069487.md) DNS rebinding in --inspect (insufficient fix of CVE-2018-7160) — nodejs — high — $500 — Improper Access Control - Generic
+- [1179241](reports/2021/1179241.md) Private program disclosure of `██████████` through notifications — security — low — $500 — Improper Access Control - Generic
+- [1167929](reports/2021/1167929.md) File drop public link can also be converted to federated share — nextcloud — low — $500 — Improper Access Control - Generic
+- [988332](reports/2021/988332.md) Webview in LINE client for iOS will render application/octet-stream files as HTML — line — medium — $500 — Improper Access Control - Generic
+- [1234746](reports/2021/1234746.md) Private program disclosure through notifications — security — low — $500 — Improper Access Control - Generic
+- [382678](reports/2021/382678.md) Client IP Spoofing using "X-Forwarded-For: 127.0.0.1" on "studio-app.snapchat.com" exposing bucket details — snapchat — high — $500 — Improper Access Control - Generic
+- [1226891](reports/2021/1226891.md) Domain Takeover of Reddit.ru via DNS Hijacking — reddit — medium — $500 — Improper Access Control - Generic
+- [1337351](reports/2021/1337351.md) BYPASSING COMMENTING ON RESTRICTED  AUDIENCE VIDEOS — tiktok — medium — $500 — Improper Access Control - Generic
+- [1262434](reports/2022/1262434.md) Theme editor `oseid` parameter is leaked to third-party services through the `Referer` header which leads to somekind of storefront password bypass. — shopify — low — $500 — Improper Access Control - Generic
+- [1717626](reports/2022/1717626.md) Sub-Domain Takeover at   http://www.codefi.consensys.net/ — metamask — medium — $500 — Improper Access Control - Generic
+- [1724016](reports/2023/1724016.md) Download permissions can be changed by resharer — nextcloud — medium — $500 — Improper Access Control - Generic
+- [1257767](reports/2023/1257767.md) HTML Injection in the Invoice memos field — stripe — medium — $500 — Improper Access Control - Generic
+- [1356508](reports/2024/1356508.md) Read-only users can restore old versions — nextcloud — medium — $500 — Improper Access Control - Generic
+- [2381253](reports/2024/2381253.md) Ability to identify actual private from sandboxed programs using link hackerone.com/$handle/terms_acceptance_data.csv — security — medium — $500 — Improper Access Control - Generic
+- [2290680](reports/2024/2290680.md) Re-emergence of Security Vulnerability in Nextcloud Version 28 Previously Fixed in 25.0.4 — nextcloud — medium — $500 — Improper Access Control - Generic
+- [2447316](reports/2024/2447316.md) User can copy locked folders and gain access to the contents — nextcloud — medium — $500 — Improper Access Control - Generic
+- [1519099](reports/2022/1519099.md)  Renderers can obtain access to random bluetooth device without permission — ibb — low — $480 — Improper Access Control - Generic
+- [532836](reports/2022/532836.md) [com.exness.android.pa Android] Universal XSS in webview. Lead to steal user cookies — exness — low — $400 — Improper Access Control - Generic
+- [1914115](reports/2023/1914115.md) End-to-end encrypted file-drops can be made inaccessible — nextcloud — high — $400 — Improper Access Control - Generic
+- [1563139](reports/2022/1563139.md) Global default settings page is accessible to non-administrators — phabricator — - — $300 — Improper Access Control - Generic
+- [1584409](reports/2022/1584409.md) Deprecated owners.query API bypasses object view policy — phabricator — - — $300 — Improper Access Control - Generic
+- [998457](reports/2022/998457.md) Authentication token and CSRF token bypass — enjin — high — $300 — Improper Access Control - Generic
+- [2234736](reports/2024/2234736.md) Session Doesn't expire after 2fa and also other session can change passsword  — sidefx — low — $300 — Improper Access Control - Generic
+- [3620539](reports/2026/3620539.md) Public shares remain accessible via alternate endpoints after owner account is disabled — nextcloud — medium — $270 — Improper Access Control - Generic
+- [312647](reports/2018/312647.md) Gaining access to private topics using quoting feature — discourse — high — $256 — Improper Access Control - Generic
+- [304386](reports/2018/304386.md) Unrestricted access to https://██████.█████myteksi.net/ — grab — medium — $250 — Improper Access Control - Generic
+- [394516](reports/2018/394516.md) Stats Token doesn't expire after deactivating account — chaturbate — low — $250 — Improper Access Control - Generic
+- [1189174](reports/2021/1189174.md) End to end encryption folder locking is not properly protected — nextcloud — low — $250 — Improper Access Control - Generic
+- [1164854](reports/2022/1164854.md) Store Admin Page Accessible Without Authentication at http://www.grouplogic.com/ADMIN/store/index.cfm — acronis — medium — $250 — Improper Access Control - Generic
+- [1485500](reports/2023/1485500.md) File Read Vulnerability allows Attackers to Compromise S3 buckets using Prow — kubernetes — medium — $250 — Improper Access Control - Generic
+- [2067572](reports/2023/2067572.md) New AppPassword can be generated without password confirmation — nextcloud — high — $250 — Improper Access Control - Generic
+- [1965156](reports/2023/1965156.md) Text does not respect 'Allow download' permissions — nextcloud — low — $250 — Improper Access Control - Generic
+- [1878255](reports/2024/1878255.md) Nextcloud mail does not respect download permissions in shares — nextcloud — low — $250 — Improper Access Control - Generic
+- [2380133](reports/2026/2380133.md) Can download files on Android app without permission — nextcloud — low — $250 — Improper Access Control - Generic
+- [2012659](reports/2026/2012659.md) Spam & Clearance checks disabled with existing referenced Message-ID — basecamp — low — $250 — Improper Access Control - Generic
+- [673724](reports/2020/673724.md) Circle email-members have still access to a shared folder/file after they are removed from the circle — nextcloud — low — $200 — Improper Access Control - Generic
+- [1071918](reports/2021/1071918.md) Moderator user has access to owner's support portal and tickets — logitech — medium — $200 — Improper Access Control - Generic
+- [1450368](reports/2022/1450368.md) com.nextcloud.client bypass the protection lock in andoid app v 3.18.1 latest version. — nextcloud — low — $200 — Improper Access Control - Generic
+- [1538004](reports/2022/1538004.md) Read-only administrator can change agent update settings — acronis — medium — $200 — Improper Access Control - Generic
+- [3599383](reports/2026/3599383.md) Arbitrary Board Preference Injection via Deck Config API — nextcloud — medium — $200 — Improper Access Control - Generic
+- [998993](reports/2020/998993.md) User Able to Reopen a Ticket by Modify the Request — tiktok — low — $169 — Improper Access Control - Generic
+- [403603](reports/2018/403603.md) Private and group tokens per minute endpoint active for disabled users — chaturbate — low — $150 — Improper Access Control - Generic
+- [1194606](reports/2021/1194606.md) Virtual Data Room / Hide download on collabora is easy to bypass — nextcloud — high — $150 — Improper Access Control - Generic
+- [1578574](reports/2022/1578574.md) unauth mosquitto ( client emails, ips, license keys exposure ) — acronis — medium — $150 — Improper Access Control - Generic
+- [1724021](reports/2023/1724021.md) Secure view trivial to bypass — nextcloud — medium — $150 — Improper Access Control - Generic
+- [3040887](reports/2026/3040887.md) Users can modify tags on files that do not belong to them — nextcloud — medium — $150 — Improper Access Control - Generic
+- [3572848](reports/2026/3572848.md) Group restriction bypass via bearer token in user_oidc (SETTING_RESTRICT_LOGIN_TO_GROUPS not enforced in Backend::getCurrentUserId) — nextcloud — medium — $150 — Improper Access Control - Generic
+- [388515](reports/2018/388515.md) Access control issue -- [Allow file system access not validated when using session auth] — nextcloud — medium — $100 — Improper Access Control - Generic
+- [534541](reports/2019/534541.md) Combination of content provider allows private data disclosure — nextcloud — low — $100 — Improper Access Control - Generic
+- [447494](reports/2020/447494.md) Share recipient can modify a share's expiration date — nextcloud — medium — $100 — Improper Access Control - Generic
+- [819278](reports/2020/819278.md) Open S3 Bucket Accessible by any Aws User — greenhouse — low — $100 — Improper Access Control - Generic
+- [762271](reports/2020/762271.md) Guest users can change the confidentiality attribute on those issues that have been assigned to them — gitlab — low — $100 — Improper Access Control - Generic
+- [770711](reports/2020/770711.md) Forbidden access to https://apps-staging.pingone.com but "/packages.json" visible and full path disclosure — pingidentity — low — $100 — Improper Access Control - Generic
+- [1046697](reports/2021/1046697.md) ████. — omise — medium — $100 — Improper Access Control - Generic
+- [1210424](reports/2022/1210424.md) Federated editing allows iframing possibly malicious remotes — nextcloud — low — $100 — Improper Access Control - Generic
+- [1546726](reports/2022/1546726.md) Anonymous access control - Payments Status — omise — medium — $100 — Improper Access Control - Generic
+- [1615790](reports/2022/1615790.md) Any expired reset password link can still be used to reset the password — acronis — low — $100 — Improper Access Control - Generic
+- [1675014](reports/2022/1675014.md) Profile of disabled user stays accessible — nextcloud — low — $100 — Improper Access Control - Generic
+- [1691195](reports/2023/1691195.md) Missing rate limiting on password reset functionality allows to send lot of emails — nextcloud — low — $100 — Improper Access Control - Generic
+- [2107934](reports/2023/2107934.md) Admins can change authentication details of user configured external storage — nextcloud — low — $100 — Improper Access Control - Generic
+- [2120667](reports/2024/2120667.md)  Bypass password confirmation via Context-dependent access control (CDCA) — nextcloud — medium — $100 — Improper Access Control - Generic
+- [2388183](reports/2026/2388183.md) Easy way to create a new Deck board without permission  — nextcloud — - — $100 — Improper Access Control - Generic
+- [275443](reports/2017/275443.md) Missing robots exclusion header for user uploads — irccloud — low — $50 — Improper Access Control - Generic
+- [997514](reports/2020/997514.md) Bypass "Industry Documents" Validation — tiktok — low — $50 — Improper Access Control - Generic
+- [1963213](reports/2023/1963213.md) Subdomain takeover http://accessday.opn.ooo/ — omise — medium — $50 — Improper Access Control - Generic
+- [222080](reports/2017/222080.md) The email API to reset password is unlimited and can be used as a email bomb — nextcloud — low —  — Improper Access Control - Generic
+- [222660](reports/2017/222660.md) The email API to test email-server settings is unlimited and can be used as a email bomb — nextcloud — medium —  — Improper Access Control - Generic
+- [221948](reports/2017/221948.md) The mailbox verification API interface is unlimited and can be used as a mailbox bomb — phabricator — medium —  — Improper Access Control - Generic
+- [224095](reports/2017/224095.md) password reset email spamming — owncloud — low —  — Improper Access Control - Generic
+- [223434](reports/2017/223434.md) Improper access control when an added email address is deleted from authentication — weblate — high —  — Improper Access Control - Generic
+- [223846](reports/2017/223846.md) Access to completion page without performing any action — weblate — none —  — Improper Access Control - Generic
+- [229690](reports/2017/229690.md) Amazon S3 bucket misconfiguration (share) — eternal — - —  — Improper Access Control - Generic
+- [220445](reports/2017/220445.md) Race condition leads to duplicate payouts — security — low —  — Improper Access Control - Generic
+- [229417](reports/2017/229417.md) Design Flaw in session management of password reset  — weblate — - —  — Improper Access Control - Generic
+- [232994](reports/2017/232994.md) API Does Not Apply Access Controls to Translations — weblate — low —  — Improper Access Control - Generic
+- [227230](reports/2017/227230.md) API Webhooks Fire And Are Unlisted After Permissions Removed — shopify — low —  — Improper Access Control - Generic
+- [247225](reports/2017/247225.md) Session Duplication due to Broken Access Control — wakatime — high —  — Improper Access Control - Generic
+- [246838](reports/2017/246838.md) by pass rate limit exceed  — wakatime — - —  — Improper Access Control - Generic
+- [249337](reports/2017/249337.md) Non-functional 2FA recovery codes — legalrobot — none —  — Improper Access Control - Generic
+- [245340](reports/2017/245340.md) Bypassing Access control, changing owner's name in a private leaderboard — wakatime — medium —  — Improper Access Control - Generic
+- [247158](reports/2017/247158.md) Bypass OTP verification when placing Order — eternal — high —  — Improper Access Control - Generic
+- [260632](reports/2017/260632.md) Improper validation of parameters while creating issues — legalrobot — - —  — Improper Access Control - Generic
+- [258117](reports/2017/258117.md) RCE/LFI on test Jenkins instance due to improper authentication flow — snapchat — medium —  — Improper Access Control - Generic
+- [255651](reports/2017/255651.md) Unauthorized update of merchants' information via /php/merchant_details.php — eternal — high —  — Improper Access Control - Generic
+- [272596](reports/2017/272596.md) No Rate Limit (Leads to huge email flooding/email bombing) — aspen — medium —  — Improper Access Control - Generic
+- [265987](reports/2017/265987.md) Add another email address without verification — weblate — - —  — Improper Access Control - Generic
+- [273805](reports/2017/273805.md) Improper access control lead  To delete anyone comment — paragonie — medium —  — Improper Access Control - Generic
+- [276816](reports/2017/276816.md) No password confirmation on changing primary email address — inflection — none —  — Improper Access Control - Generic
+- [254211](reports/2017/254211.md) [www.zomato.com/dubai/gold] CRITICAL - Allowing arbitrary amount to become a GOLD Member — eternal — medium —  — Improper Access Control - Generic
+- [282176](reports/2017/282176.md) Unauthenticated hidden groups disclosure via Ajax groups search — wordpress — medium —  — Improper Access Control - Generic
+- [264090](reports/2017/264090.md) 2FA bypass - confirmation tokens don't expire — gsa_bbp — medium —  — Improper Access Control - Generic
+- [278151](reports/2017/278151.md) Content Spoofing @ https://irclogs.wordpress.org/ — wordpress — low —  — Improper Access Control - Generic
+- [271407](reports/2017/271407.md) Admin Access to a domain used for development and admin access to internal dashboards on that domain — eternal — - —  — Improper Access Control - Generic
+- [294201](reports/2018/294201.md) subdomain takeover at news-static.semrush.com — semrush — high —  — Improper Access Control - Generic
+- [309714](reports/2018/309714.md) [support.wordcamp.org] - publicly accessible .svn repository — wordpress — none —  — Improper Access Control - Generic
+- [275714](reports/2018/275714.md) Subdomain takeover on developer.openapi.starbucks.com — starbucks — high —  — Improper Access Control - Generic
+- [302997](reports/2018/302997.md) Unix domain socket and a path containing a null character — ruby — - —  — Improper Access Control - Generic
+- [302338](reports/2018/302338.md) The possibility that unintended file operation may be performed because some methods of `Dir` do not check NULL characters. — ruby — - —  — Improper Access Control - Generic
+- [302298](reports/2018/302298.md) Unintentional file creation caused at Tempfile with directory traversal — ruby — - —  — Improper Access Control - Generic
+- [273557](reports/2018/273557.md) ability to install paid themes for free — shopify — medium —  — Improper Access Control - Generic
+- [360825](reports/2018/360825.md) Origin IP found, Cloudflare bypassed — liberapay — medium —  — Improper Access Control - Generic
+- [358339](reports/2018/358339.md) File access control rules not enforced on image files — nextcloud — low —  — Improper Access Control - Generic
+- [368119](reports/2018/368119.md) [engineering.udemy.com] - Subdomain Takeover (ghost.io) — udemy — low —  — Improper Access Control - Generic
+- [380158](reports/2018/380158.md) svcardproxydevus.starbucks.com Subdomain take over — starbucks — high —  — Improper Access Control - Generic
+- [386351](reports/2018/386351.md) Users may still able to view chat room panel of password protected rooms — chaturbate — medium —  — Improper Access Control - Generic
+- [417453](reports/2018/417453.md) Cross-origin resource sharing: arbitrary origin trusted on chatws25.stream.highwebmedia.com — chaturbate — none —  — Improper Access Control - Generic
+- [372452](reports/2018/372452.md) CORS on (ws.infogram.com) — infogram — low —  — Improper Access Control - Generic
+- [221631](reports/2018/221631.md) [ux.shopify.com] Subdomain takeover — shopify — medium —  — Improper Access Control - Generic
+- [416123](reports/2018/416123.md) MemeCTF serial exploitation to local file read to Papertrail access via API-token leakage and more — h1-5411-ctf — high —  — Improper Access Control - Generic
+- [423286](reports/2018/423286.md) Sidekiq web UI (Ruby background processing) accessible unauthenticated via https://gift-test.starbucks.co.jp/sidekiq/busy — starbucks — medium —  — Improper Access Control - Generic
+- [394332](reports/2018/394332.md) [Клевер/Android] Небезопасный BroadcastReceiver позволяет создавать окно диалога в приложении посредством другого неавторизованного приложения — vkcom — low —  — Improper Access Control - Generic
+- [452920](reports/2018/452920.md) Import of repositories from GitHub is tied to username instead of immutable ID — liberapay — low —  — Improper Access Control - Generic
+- [457032](reports/2018/457032.md) Github wikis are editable by anyone  — nextcloud — medium —  — Improper Access Control - Generic
+- [457009](reports/2018/457009.md) Github wiki is editable by anyone — mariadb — medium —  — Improper Access Control - Generic
+- [369581](reports/2018/369581.md) HTTP PUT method enabled — ratelimited — critical —  — Improper Access Control - Generic
+- [460642](reports/2018/460642.md) HTTP PUT method enabled — ratelimited — critical —  — Improper Access Control - Generic
+- [461345](reports/2018/461345.md) Security issue: Github repo's wiki publicly editable — iandunn-projects — none —  — Improper Access Control - Generic
+- [460121](reports/2018/460121.md) Publicly editable GitHub wikis — liberapay — high —  — Improper Access Control - Generic
+- [461429](reports/2018/461429.md) Github repo's wiki publicly editable — paragonie — - —  — Improper Access Control - Generic
+- [345162](reports/2019/345162.md) Local File Download — ratelimited — critical —  — Improper Access Control - Generic
+- [471265](reports/2019/471265.md) unuse domain still in using at wechat by Starbucks East China — starbucks — critical —  — Improper Access Control - Generic
+- [470298](reports/2019/470298.md) [██████] Cross-origin resource sharing misconfiguration (CORS) — deptofdefense — high —  — Improper Access Control - Generic
+- [425314](reports/2019/425314.md) API request signature can be reused with other parameters/data than the original in certain cases — gatecoin — medium —  — Improper Access Control - Generic
+- [473742](reports/2019/473742.md) Bug in GraphQL and API integration leads to limited user address disclosure — starbucks — high —  — Improper Access Control - Generic
+- [490782](reports/2019/490782.md) Mssing Authorization on Private Message replies (BuddyPress) — wordpress — low —  — Improper Access Control - Generic
+- [462442](reports/2019/462442.md) Unauthorized access of Monero wallet by an unprivileged process — monero — high —  — Improper Access Control - Generic
+- [310185](reports/2019/310185.md) Removing a user from a private group doesn't remove him from group's project, if his project's role was changed — gitlab — medium —  — Improper Access Control - Generic
+- [423546](reports/2019/423546.md) H1514 Wholesale customer without checkout permission can complete purchases — shopify — medium —  — Improper Access Control - Generic
+- [439021](reports/2019/439021.md) Web cache deception attack - expose earning state information — semrush — low —  — Improper Access Control - Generic
+- [538651](reports/2019/538651.md) securitytemplate.site domain hijack — ed — medium —  — Improper Access Control - Generic
+- [330135](reports/2019/330135.md) S3 bucket unnecessarily discloses permissions — udemy — none —  — Improper Access Control - Generic
+- [499348](reports/2019/499348.md) Twitter lite(Android): Vulnerable to local file steal, Javascript injection, Open redirect  — x — critical —  — Improper Access Control - Generic
+- [472026](reports/2019/472026.md) The auto login link does not expire on changing email id — chaturbate — low —  — Improper Access Control - Generic
+- [577584](reports/2019/577584.md) ISteamAssets gives partners control over unrelated community market transactions — valve — high —  — Improper Access Control - Generic
+- [545052](reports/2019/545052.md) Github wikis are editable by anyone #Githubwikistakeover — curl — low —  — Improper Access Control - Generic
+- [322985](reports/2019/322985.md) Ability to reset password for account — upserve — critical —  — Improper Access Control - Generic
+- [423496](reports/2019/423496.md) H1514 Bypass Wholesale account signup restrictions — shopify — medium —  — Improper Access Control - Generic
+- [430249](reports/2019/430249.md) CORS Misconfiguration leading to Private Information Disclosure — ui — high —  — Improper Access Control - Generic
+- [491892](reports/2019/491892.md) Broken access control on apps  — rocket_chat — critical —  — Improper Access Control - Generic
+- [452854](reports/2019/452854.md) Expired reshare links allow access to all files in share — nextcloud — critical —  — Improper Access Control - Generic
+- [502593](reports/2019/502593.md) Attacker is able to access commit title and team member comments which are supposed to be private — gitlab — high —  — Improper Access Control - Generic
+- [634679](reports/2019/634679.md) Custom Field Attributes may be created and updated for customers with Custom Field Trial enabled — security — medium —  — Improper Access Control - Generic
+- [452559](reports/2019/452559.md) Possibility to overwrite any file in the vpe.cdn.vimeo.tv leads to the Stored XSS for the all customers on the embed.vhx.tv — vimeo — high —  — Improper Access Control - Generic
+- [629150](reports/2019/629150.md) any staff members have the ability to comment in [discounts] he/she can disable comment section it to other staff even the admin of the store — shopify — low —  — Improper Access Control - Generic
+- [460815](reports/2019/460815.md) Milestones leaked via search API — gitlab — low —  — Improper Access Control - Generic
+- [507172](reports/2019/507172.md) Able to bypass "Device credentials" Lock — nextcloud — low —  — Improper Access Control - Generic
+- [538008](reports/2019/538008.md) Add users to groups who have restricted group invites — wordpress — high —  — Improper Access Control - Generic
+- [522876](reports/2019/522876.md) In Dockerized Environments, Failing to Read config.php Grants Any Anonymous User Full Admin Access — nextcloud — high —  — Improper Access Control - Generic
+- [661977](reports/2019/661977.md) Github wikis are editable by anyone https://github.com/paragonie/password_lock/wiki — paragonie — medium —  — Improper Access Control - Generic
+- [667740](reports/2019/667740.md) Can register any mobile number in MFA without current code. — superhuman — low —  — Improper Access Control - Generic
+- [667739](reports/2019/667739.md) Previously created sessions continue being valid after MFA activation — superhuman — medium —  — Improper Access Control - Generic
+- [673384](reports/2019/673384.md) xmlrpc.php file enabled - data.gov — gsa_bbp — medium —  — Improper Access Control - Generic
+- [474798](reports/2019/474798.md) Subdomain takeover on healthyhackathon.khanacademy.org and hackweek.khanacademy.org — khanacademy — high —  — Improper Access Control - Generic
+- [540711](reports/2019/540711.md) Access Projects And create projects in gitlab pre production server — gitlab — low —  — Improper Access Control - Generic
+- [684099](reports/2019/684099.md) Periscope-all Firebase database takeover — x — critical —  — Improper Access Control - Generic
+- [526570](reports/2019/526570.md) Bypassing push rules via MRs created by Email — gitlab — medium —  — Improper Access Control - Generic
+- [687908](reports/2019/687908.md) Found Origin IP's Lead To Access To [ Grafana Instance , PgHero Instance [ Can SQL Injection ]   — omise — medium —  — Improper Access Control - Generic
+- [674741](reports/2019/674741.md) Examples directory is PUBLIC on https://████████mil, leading to multiple vulns — deptofdefense — critical —  — Improper Access Control - Generic
+- [698708](reports/2019/698708.md) Bypass report #416983 - Removed Staff members who had "Apps" permission can still modify flow app connections — shopify — medium —  — Improper Access Control - Generic
+- [473690](reports/2019/473690.md) доступ к com.vk.usersstore.UsersContentProvider, возможна утечка exchange_token на android < 21 — vkcom — low —  — Improper Access Control - Generic
+- [417360](reports/2019/417360.md) Thailand - a small number of SMB CCTV footage backup servers were accessible without authentication. — starbucks — medium —  — Improper Access Control - Generic
+- [258573](reports/2019/258573.md) Able to view Backend Database dur to improper authentication — deptofdefense — medium —  — Improper Access Control - Generic
+- [614355](reports/2019/614355.md) GraphQL query "namespace" leaks data — gitlab — medium —  — Improper Access Control - Generic
+- [667408](reports/2019/667408.md) Head pipeline leaked to unauthorized users via blocking merge request feature — gitlab — low —  — Improper Access Control - Generic
+- [676976](reports/2019/676976.md) Container scanning and Dependency scanning report leaked to unauthorized users — gitlab — medium —  — Improper Access Control - Generic
+- [708820](reports/2019/708820.md) Group search with Elastic search enable leaks unrelated data — gitlab — high —  — Improper Access Control - Generic
+- [692252](reports/2019/692252.md) Group search leaks private MRs, code, commits — gitlab — high —  — Improper Access Control - Generic
+- [633371](reports/2020/633371.md) Add store to new partner account without confirming email address. — shopify — medium —  — Improper Access Control - Generic
+- [736283](reports/2020/736283.md) open Firebase Database: msdict-dev.firebaseio.com — mobisystems_ltd — medium —  — Improper Access Control - Generic
+- [772778](reports/2020/772778.md) Disclosure of Users Information On Wordpress Api  [https://jitsi.org/] — 8x8-bounty — low —  — Improper Access Control - Generic
+- [761329](reports/2020/761329.md) Update App Store: Django account high jacking vulnerability — nextcloud — medium —  — Improper Access Control - Generic
+- [475114](reports/2020/475114.md) Github repo's wiki publicly editable — nextcloud — - —  — Improper Access Control - Generic
+- [777099](reports/2020/777099.md) [h1-415 2020] I got the flag — h1-ctf — critical —  — Improper Access Control - Generic
+- [781253](reports/2020/781253.md) [h1-415 2020] h1ctf{y3s_1m_c0sm1c_n0w} — h1-ctf — critical —  — Improper Access Control - Generic
+- [781265](reports/2020/781265.md) [h1-415 2020] Spent a week and failed at solving the last step. — h1-ctf — critical —  — Improper Access Control - Generic
+- [739858](reports/2020/739858.md) Able to download any hosted content on AWS S3 bucket(stripo) — stripo — low —  — Improper Access Control - Generic
+- [769058](reports/2020/769058.md) CORS misconfiguration which leads to the disclosure of certain data concerning the user. — semrush — low —  — Improper Access Control - Generic
+- [458696](reports/2020/458696.md) xmlrpc.php is enabled - Nextcloud — nextcloud — medium —  — Improper Access Control - Generic
+- [331302](reports/2020/331302.md) Improper protection of FileContentProvider — nextcloud — low —  — Improper Access Control - Generic
+- [781150](reports/2020/781150.md) HackerOne Pentesters can access any structured scope object through GraphQL node interface — security — high —  — Improper Access Control - Generic
+- [608656](reports/2020/608656.md) Disabled account can still use GraphQL endpoint — security — low —  — Improper Access Control - Generic
+- [314808](reports/2020/314808.md) Full account takeover — reverb — high —  — Improper Access Control - Generic
+- [739321](reports/2020/739321.md) User account compromised authentication bypass via oauth token impersonation — picsart — high —  — Improper Access Control - Generic
+- [781175](reports/2020/781175.md) Unauthenticated users can obtain information about Checklist objects with unclaimed ChecklistCheck objects — security — medium —  — Improper Access Control - Generic
+- [761617](reports/2020/761617.md) Information Disclosure FrontPage Configuration Information /_vti_inf.html in https://www.mtn.co.za/ — mtn_group — medium —  — Improper Access Control - Generic
+- [707748](reports/2020/707748.md) Subdomain takeover on mta1a1.spmail.uber.com — uber — medium —  — Improper Access Control - Generic
+- [788257](reports/2020/788257.md) "Secure View" aka "Hide Download" can be bypassed easily — nextcloud — high —  — Improper Access Control - Generic
+- [642515](reports/2020/642515.md) User can delete data in shared folders he's not autorized to access — nextcloud — medium —  — Improper Access Control - Generic
+- [777942](reports/2020/777942.md) Unrestricted access to any "connected pack" on docs — superhuman — medium —  — Improper Access Control - Generic
+- [764243](reports/2020/764243.md) API - Amazon S3 bucket misconfiguration — bcm — medium —  — Improper Access Control - Generic
+- [818848](reports/2020/818848.md) Read-only team members can read all properties of webhooks — security — low —  — Improper Access Control - Generic
+- [837400](reports/2020/837400.md) IDOR in the https://market.semrush.com/ — semrush — critical —  — Improper Access Control - Generic
+- [845677](reports/2020/845677.md) Sourcemaps and Unminified Source Code Exposed on Pages — imgur — medium —  — Improper Access Control - Generic
+- [683024](reports/2020/683024.md) Unrestricted File Upload — deptofdefense — critical —  — Improper Access Control - Generic
+- [648222](reports/2020/648222.md) [██████████] Unauthorized access to admin panel — deptofdefense — high —  — Improper Access Control - Generic
+- [733017](reports/2020/733017.md) CORS Misconfiguration Leads to Exposing User Data — deptofdefense — high —  — Improper Access Control - Generic
+- [809212](reports/2020/809212.md) No ACL on S3 Bucket in [https://www.██████████/] — deptofdefense — medium —  — Improper Access Control - Generic
+- [870709](reports/2020/870709.md) Unauthorised access to pagespeed global admin at https://webtools.paloalto.com/ — palo_alto_software — - —  — Improper Access Control - Generic
+- [761158](reports/2020/761158.md) SharePoint exposed web services in a  subdomain — mtn_group — medium —  — Improper Access Control - Generic
+- [837256](reports/2020/837256.md) Improper Access Control in Buddypress core allows reply,delete any user's activity — wordpress — medium —  — Improper Access Control - Generic
+- [796379](reports/2020/796379.md) [Critical] Insufficient Access Control On Registration Page of Webapps Website Allows Privilege Escalation to Administrator  — deptofdefense — critical —  — Improper Access Control - Generic
+- [889795](reports/2020/889795.md) Allows any user to share their "Root" level folder by sharing "." — nextcloud — none —  — Improper Access Control - Generic
+- [347296](reports/2020/347296.md) Docker Registry HTTP API v2 exposed in HTTP without authentication leads to docker images dumping and poisoning — semmle — critical —  — Improper Access Control - Generic
+- [418267](reports/2020/418267.md) Bypass Email activation on http://axa.dxi.eu — 8x8-bounty — high —  — Improper Access Control - Generic
+- [273099](reports/2020/273099.md) User with removed manage shops permissions is still able to make changes to a shop  — shopify — medium —  — Improper Access Control - Generic
+- [895798](reports/2020/895798.md) [H1-2006 2020] Bounty Pay CTF challenge — h1-ctf — critical —  — Improper Access Control - Generic
+- [894170](reports/2020/894170.md) [H1-2006 2020] Writeup — h1-ctf — - —  — Improper Access Control - Generic
+- [894174](reports/2020/894174.md) [H1-2006 2020] In-depth resolution of the h1-2006 CTF — h1-ctf — critical —  — Improper Access Control - Generic
+- [868146](reports/2020/868146.md) Unauthorised Account Detail Modification  — khanacademy — high —  — Improper Access Control - Generic
+- [889333](reports/2020/889333.md) [H1-2006 2020]  The Story of Making Bounty Hunters Happy — h1-ctf — - —  — Improper Access Control - Generic
+- [895778](reports/2020/895778.md) [H1-2006] CTF Writeup — h1-ctf — critical —  — Improper Access Control - Generic
+- [895202](reports/2020/895202.md) [H1-2006 2020] Multiple vulnerabilities allow to leak sensitive information  — h1-ctf — - —  — Improper Access Control - Generic
+- [804548](reports/2020/804548.md) [█████████] Administrative access to Oracle WebLogic Server using default credentials — deptofdefense — critical —  — Improper Access Control - Generic
+- [887167](reports/2020/887167.md) multiple email usage -my.stripo.email- — stripo — medium —  — Improper Access Control - Generic
+- [807915](reports/2020/807915.md)  SharePoint Web Services Exposed to Anonymous Access Users — deptofdefense — medium —  — Improper Access Control - Generic
+- [923759](reports/2020/923759.md) Edit Policy restriction does not prevent comments. — phabricator — medium —  — Improper Access Control - Generic
+- [937921](reports/2020/937921.md) app.lemlist.com : Admin Panel Access — lemlist — none —  — Improper Access Control - Generic
+- [915541](reports/2020/915541.md) Cross-Site WebSocket Hijacking Lead to Steal XSRF-TOKEN — stripo — high —  — Improper Access Control - Generic
+- [836081](reports/2020/836081.md) Insufficient access control on all BCRM instances leading to the ability to create admin accounts using the API — line — high —  — Improper Access Control - Generic
+- [885539](reports/2020/885539.md) Private list members disclosure via GraphQL — x — low —  — Improper Access Control - Generic
+- [745495](reports/2020/745495.md) Unauthenticated users can access all food.grammarly.io user's data — superhuman — low —  — Improper Access Control - Generic
+- [953866](reports/2020/953866.md) Unauthorized Access and updation of EMAIL settings of other user  at https://app.dropcontact.io/app/sponsorship/ by changing the " email " parameter. — dropcontact — high —  — Improper Access Control - Generic
+- [898841](reports/2020/898841.md) Password reset link not expired at Stocky App — shopify — - —  — Improper Access Control - Generic
+- [355859](reports/2020/355859.md) CRITICAL-CLICKJACKING at Yelp Reservations Resulting in exposure of victim Private Data (Email info) + Victim Credit Card MissUse.  — yelp — medium —  — Improper Access Control - Generic
+- [955286](reports/2020/955286.md) Graphql: Sorting the reports by jira_status field resulted to different value — security — low —  — Improper Access Control - Generic
+- [954512](reports/2020/954512.md) Cross-origin resource sharing misconfiguration (CORS) — brave — none —  — Improper Access Control - Generic
+- [790786](reports/2020/790786.md) Members from parent group keep their access level on a subgroup transfer and are invisible — gitlab — high —  — Improper Access Control - Generic
+- [972243](reports/2020/972243.md) Add apps to packages 0, 61, 62 with /store/ajaxpackagemerge — valve — high —  — Improper Access Control - Generic
+- [815547](reports/2020/815547.md) Unauthorized updates to extended_info properties in /store/ajaxpackagesave — valve — high —  — Improper Access Control - Generic
+- [874574](reports/2020/874574.md) Partner's non-verified business email change reflected into Shopify Collaborator Request — shopify — - —  — Improper Access Control - Generic
+- [947728](reports/2020/947728.md) staff can able to extend shopify trial period without admin permission — shopify — low —  — Improper Access Control - Generic
+- [860197](reports/2020/860197.md) A staff without export customers permissions can still export customers CSV file — shopify — - —  — Improper Access Control - Generic
+- [827816](reports/2020/827816.md) Missing server side controls when editing the board’s sharing permissions per user — nextcloud — high —  — Improper Access Control - Generic
+- [748375](reports/2020/748375.md) Transferring a public group to a private group doesn't remove code from the Elastichsearch API search result — gitlab — medium —  — Improper Access Control - Generic
+- [710006](reports/2020/710006.md) Elasticsearch leaks data through the notes scope — gitlab — medium —  — Improper Access Control - Generic
+- [455726](reports/2020/455726.md) Thailand - SNMP Publicly Accessible — starbucks — high —  — Improper Access Control - Generic
+- [1004007](reports/2020/1004007.md) ..; bypass leading to  tomcat scripts [Unauthenticated] — informatica — medium —  — Improper Access Control - Generic
+- [1011767](reports/2020/1011767.md) X-Forward-For Header allows to bypass access restrictions — yelp — medium —  — Improper Access Control - Generic
+- [1003455](reports/2020/1003455.md) Access to Unclassified / FOUO Advanced Motion Platform of █████████.mil — deptofdefense — medium —  — Improper Access Control - Generic
+- [999765](reports/2020/999765.md) Ticket Trick at https://account.acronis.com — acronis — high —  — Improper Access Control - Generic
+- [921717](reports/2020/921717.md) Improper access control to messages of Social app — nextcloud — medium —  — Improper Access Control - Generic
+- [920357](reports/2020/920357.md) Captcha checker "pd-captcha_form_SURVEYID" cookie is accepting any value — automattic — medium —  — Improper Access Control - Generic
+- [951230](reports/2020/951230.md) Can buy Atavist Magazine subscription for free — automattic — high —  — Improper Access Control - Generic
+- [915110](reports/2020/915110.md) No Email Checking at Invitation Confirmation Link leads to Account Takeover without User Interaction at CrowdSignal — automattic — critical —  — Improper Access Control - Generic
+- [1025217](reports/2020/1025217.md) Apparent ██████████ website is publicly exposed, suggests default account details on page and has expired SSL/TLS cert — deptofdefense — low —  — Improper Access Control - Generic
+- [1005374](reports/2020/1005374.md) CORS misconfiguration which leads to the disclosure  — deptofdefense — medium —  — Improper Access Control - Generic
+- [998981](reports/2020/998981.md) {███} It is posible download all information and files via S3 Bucket  Misconfiguration — deptofdefense — medium —  — Improper Access Control - Generic
+- [920403](reports/2020/920403.md)  SharePoint Web Services Exposed to Anonymous Access — deptofdefense — medium —  — Improper Access Control - Generic
+- [1027822](reports/2020/1027822.md) Unrestricted File Upload Leads to RCE on mobile.starbucks.com.sg — starbucks — critical —  — Improper Access Control - Generic
+- [1066790](reports/2020/1066790.md) Internal API endpoint is accesible for everyone — who-covid-19-mobile-app — medium —  — Improper Access Control - Generic
+- [837510](reports/2020/837510.md) Create an account on auth-sandbox.elastic.co with email @elastic.co or any other @domain.com — elastic — high —  — Improper Access Control - Generic
+- [1006524](reports/2020/1006524.md) CORS misconfiguration in TikTok ads portal  — tiktok — low —  — Improper Access Control - Generic
+- [1067533](reports/2021/1067533.md) Rate limit function bypass can leads to occur huge critical problem into website.  — trycourier — medium —  — Improper Access Control - Generic
+- [1049375](reports/2021/1049375.md) SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call — rocket_chat — critical —  — Improper Access Control - Generic
+- [1067912](reports/2021/1067912.md) A Visit from The Grinch ~ 'Twas the night before Hackmas... — h1-ctf — critical —  — Improper Access Control - Generic
+- [1069396](reports/2021/1069396.md) Hackyholidays [ h1-ctf] writeup [mission:- stop the grinch ] — h1-ctf — critical —  — Improper Access Control - Generic
+- [747726](reports/2021/747726.md) Bypassing Passcode/Device credentials — nextcloud — - —  — Improper Access Control - Generic
+- [906322](reports/2021/906322.md) Github wikis are editable by anyone https://github.com/nextcloud/bookmarks/wiki — nextcloud — - —  — Improper Access Control - Generic
+- [1051029](reports/2021/1051029.md) Public and secret api key leaked in JavaScript source — top_echelon_software — high —  — Improper Access Control - Generic
+- [1081211](reports/2021/1081211.md) [nextcloud.com] Control character allowed in Submit Question — nextcloud — medium —  — Improper Access Control - Generic
+- [1058015](reports/2021/1058015.md) Full account takeover on https://████████.mil — deptofdefense — critical —  — Improper Access Control - Generic
+- [867052](reports/2021/867052.md) Access Control: Inject tasks into other users decks — nextcloud — medium —  — Improper Access Control - Generic
+- [833735](reports/2021/833735.md) Broken Access Controls — acronis — none —  — Improper Access Control - Generic
+- [695041](reports/2021/695041.md) The authentication code when activating 2FA can be used again to log in — shopify — low —  — Improper Access Control - Generic
+- [1070889](reports/2021/1070889.md) [Bypass #870709] Unauthorised access to pagespeed global admin at https://webtools.paloalto.com/ — palo_alto_software — medium —  — Improper Access Control - Generic
+- [1028392](reports/2021/1028392.md) CVE-2020-6287  https://redapi2.acronis.com — acronis — critical —  — Improper Access Control - Generic
+- [293490](reports/2021/293490.md) [www.zomato.com] Leaking Email Addresses of merchants via reset password feature — eternal — - —  — Improper Access Control - Generic
+- [819911](reports/2021/819911.md) Knowledge Base Articles are Globally Modifiable via ██████ — deptofdefense — medium —  — Improper Access Control - Generic
+- [869450](reports/2021/869450.md) Support incident can be opened for any user via /███████ and PII leak via █████████ field — deptofdefense — high —  — Improper Access Control - Generic
+- [1061591](reports/2021/1061591.md) Acting under any different user via DB-stored credentials — nextcloud — high —  — Improper Access Control - Generic
+- [888261](reports/2021/888261.md) The password of a mail share is not set if the password is given when the share is created (Nextcloud < 18) — nextcloud — low —  — Improper Access Control - Generic
+- [805023](reports/2021/805023.md) Sensitive information of helpdesk is being leaked. — lark_technologies — medium —  — Improper Access Control - Generic
+- [995347](reports/2021/995347.md) param allows  any external resource to be downloadable | https://████████ — deptofdefense — high —  — Improper Access Control - Generic
+- [1121132](reports/2021/1121132.md) Account Confirmation bypass leads to acess some fucntionality  — acronis — medium —  — Improper Access Control - Generic
+- [980876](reports/2021/980876.md) [Fixed] KIS for macOS is vulnerable to AV bypass due to improper client authorization on XPC service — kaspersky — medium —  — Improper Access Control - Generic
+- [1137218](reports/2021/1137218.md) Access control issue on invoice documents downloading feature. — moneybird — low —  — Improper Access Control - Generic
+- [992618](reports/2021/992618.md) Improper Access Control - Generic on https://████ — deptofdefense — high —  — Improper Access Control - Generic
+- [1102780](reports/2021/1102780.md) bypassing dashboard without account + Information disclosure trough websockets  — nextcloud — high —  — Improper Access Control - Generic
+- [1087525](reports/2021/1087525.md) PI leakage By Brute Forcing and Phone number deleting without using password — x — medium —  — Improper Access Control - Generic
+- [1167767](reports/2021/1167767.md) Unexpected federated shares added via public link — nextcloud — medium —  — Improper Access Control - Generic
+- [587733](reports/2021/587733.md) Improper access control in place for "member only" groups via root.YUI_config.flickr.api.site_key — flickr — medium —  — Improper Access Control - Generic
+- [1183296](reports/2021/1183296.md) Subdomain Takeover At the Main Domain Of Your Site  — sifchain — low —  — Improper Access Control - Generic
+- [1175081](reports/2021/1175081.md) Full account takeover of any user through reset password — upchieve — critical —  — Improper Access Control - Generic
+- [1166500](reports/2021/1166500.md) Zero click account Takeover due to Api misconfiguration 🏂🎩 — upchieve — critical —  — Improper Access Control - Generic
+- [1198439](reports/2021/1198439.md) No Valid SPF Records/don't have DMARC record — upchieve — critical —  — Improper Access Control - Generic
+- [1169340](reports/2021/1169340.md) Improper Access Control on Lark Footer Feature — lark_technologies — high —  — Improper Access Control - Generic
+- [1195618](reports/2021/1195618.md) No Rate Limit On Forgot Password Page — kaspersky — low —  — Improper Access Control - Generic
+- [1167958](reports/2021/1167958.md) Nextcloud deck sharee search leaks searches to lookupserver by default — nextcloud — low —  — Improper Access Control - Generic
+- [1167919](reports/2021/1167919.md) Default Nextcloud server config and iOS Nextcloud client leak sharee searches to Nextcloud — nextcloud — low —  — Improper Access Control - Generic
+- [1129996](reports/2021/1129996.md) Create alias does not validate account id — nextcloud — medium —  — Improper Access Control - Generic
+- [1094063](reports/2021/1094063.md) Take over a mail account due missing validation of account id — nextcloud — medium —  — Improper Access Control - Generic
+- [1168528](reports/2021/1168528.md) Improper authorization on `/api/as/v1/credentials/` allows any App Search user to access all API keys and escalate privileges — elastic — high —  — Improper Access Control - Generic
+- [1167453](reports/2021/1167453.md) Add new development stores without permission — shopify — medium —  — Improper Access Control - Generic
+- [1195325](reports/2021/1195325.md) Default Admin Username and Password on █████ Server at █████████mil — deptofdefense — critical —  — Improper Access Control - Generic
+- [1173670](reports/2021/1173670.md) Trusted server shared secret stored unencrypted in the database — nextcloud — low —  — Improper Access Control - Generic
+- [1026146](reports/2021/1026146.md) Unauthorized access to admin panel of the Questionmark Perception system at https://██████████ — deptofdefense — critical —  — Improper Access Control - Generic
+- [1094702](reports/2021/1094702.md) Theft of arbitrary files in LINE Lite client for Android — line — medium —  — Improper Access Control - Generic
+- [1167753](reports/2021/1167753.md) Add new managed stores without permission — shopify — medium —  — Improper Access Control - Generic
+- [1245529](reports/2021/1245529.md) No Rate Limit On Forgot Password Page — acronis — medium —  — Improper Access Control - Generic
+- [1271710](reports/2021/1271710.md) Broken Authentication and Session Management lead to take over account — phabricator — high —  — Improper Access Control - Generic
+- [1210043](reports/2021/1210043.md) Enumerate all the class codes via google dorking  — khanacademy — high —  — Improper Access Control - Generic
+- [313457](reports/2021/313457.md) Publicly accessible Continuous Integration Tool — snapchat — critical —  — Improper Access Control - Generic
+- [1218680](reports/2021/1218680.md) Improper authorization on `/api/as/v1/credentials/` for  Dev Role User with Limited Engine Access — elastic — high —  — Improper Access Control - Generic
+- [1202590](reports/2021/1202590.md) Webauthn tokens are not removed on user deletion — nextcloud — medium —  — Improper Access Control - Generic
+- [1173598](reports/2021/1173598.md) S3 bucket listing/download — deptofdefense — medium —  — Improper Access Control - Generic
+- [824802](reports/2021/824802.md) URN Request bypass ACL Checks — ibb — critical —  — Improper Access Control - Generic
+- [1192460](reports/2021/1192460.md) A deactivated user can access data through GraphQL — gitlab — medium —  — Improper Access Control - Generic
+- [1283871](reports/2021/1283871.md) Bypass of the installation sandbox by injecting keystrokes with TIOCSTI — homebrew — low —  — Improper Access Control - Generic
+- [1312365](reports/2021/1312365.md) Subdomain takeover due to non registered TLD [ ██████████.█████.██████.com ] — affirm — low —  — Improper Access Control - Generic
+- [1095612](reports/2021/1095612.md) Node Validation Admission does not observe all oldObject fields — kubernetes — medium —  — Improper Access Control - Generic
+- [1061664](reports/2021/1061664.md) Access to alerta.khanacademy.org leak sensitive data  — khanacademy — critical —  — Improper Access Control - Generic
+- [1257428](reports/2021/1257428.md) Create free Shopify application credits. — shopify — medium —  — Improper Access Control - Generic
+- [975212](reports/2021/975212.md) Access to microtransaction sales data for lots of apps from 2014 to present at /valvefinance/sanity/ — valve — critical —  — Improper Access Control - Generic
+- [1167029](reports/2021/1167029.md) Broken Authendication And Session Management — reddit — - —  — Improper Access Control - Generic
+- [1276733](reports/2021/1276733.md) S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.amazonaws.com) — reddit — low —  — Improper Access Control - Generic
+- [1248852](reports/2021/1248852.md) Misuse of groups feature allows workspace members to join private channels without being invited — slack — high —  — Improper Access Control - Generic
+- [1298902](reports/2021/1298902.md) Outsider can affect Upvote Percentage of private subreddit post by calling /api/vote API — reddit — low —  — Improper Access Control - Generic
+- [1329792](reports/2021/1329792.md) AWS subdomain takeover of www.███████ — deptofdefense — high —  — Improper Access Control - Generic
+- [1331361](reports/2021/1331361.md) Broken Link Hijacking on kubernetes.io Documentation — kubernetes — low —  — Improper Access Control - Generic
+- [1394910](reports/2021/1394910.md) Unauthenticated Access to Admin Panel Functions at https://██████████/████████ — deptofdefense — critical —  — Improper Access Control - Generic
+- [1397564](reports/2021/1397564.md) Unauthenticated Access to Admin Panel Functions at https://███████/███ — deptofdefense — critical —  — Improper Access Control - Generic
+- [1394982](reports/2021/1394982.md) Unathorised access to admin endpoint on plus-website-staging5.shopifycloud.com — shopify — medium —  — Improper Access Control - Generic
+- [1398617](reports/2021/1398617.md) Broken Github Link Used in deployment docs of "github.com/kubernetes/kompose" — kubernetes — medium —  — Improper Access Control - Generic
+- [1398572](reports/2021/1398572.md) Broken Link Takeover from kubernetes.io docs — kubernetes — low —  — Improper Access Control - Generic
+- [1398706](reports/2021/1398706.md) Google storage bucket takeover which is used to load JS file in dashboard.html in "github.com/kubernetes/release" which can lead to XSS — kubernetes — medium —  — Improper Access Control - Generic
+- [968742](reports/2021/968742.md) Password reset by malicious input on air.line.me — line — - —  — Improper Access Control - Generic
+- [969605](reports/2021/969605.md) Developer uploaded files missing authentication on LINE GAME Developers site(gdc.game.line.me) — line — high —  — Improper Access Control - Generic
+- [1290170](reports/2021/1290170.md) Access to images and videos in drafts on LINE BLOG — line — medium —  — Improper Access Control - Generic
+- [1305432](reports/2021/1305432.md) Bot setting information leakage in OpenChat room — line — low —  — Improper Access Control - Generic
+- [1285226](reports/2022/1285226.md) Improper access control for users with expired password, giving the user full access through API and Git — gitlab — medium —  — Improper Access Control - Generic
+- [1124974](reports/2022/1124974.md) Attacker Can Access to any Ticket Support on https://www.devicelock.com/support/ — acronis — medium —  — Improper Access Control - Generic
+- [1022048](reports/2022/1022048.md) Critically Sensitive Spring Boot Endpoints Exposed — semrush — critical —  — Improper Access Control - Generic
+- [409237](reports/2022/409237.md) Broken Authentication — deptofdefense — high —  — Improper Access Control - Generic
+- [1470076](reports/2022/1470076.md) Normal User is able to EXPORT Feature Usage Statistics — lark_technologies — medium —  — Improper Access Control - Generic
+- [1492447](reports/2022/1492447.md) Public Jenkins instance with /script enabled — ibm — critical —  — Improper Access Control - Generic
+- [1472721](reports/2022/1472721.md) IDOR at https://demo.sftool.gov/TwsHome/ScorecardManage/ via scorecard name — gsa_vdp — high —  — Improper Access Control - Generic
+- [1493007](reports/2022/1493007.md) Broken access control, can lead to legitimate user data loss — deptofdefense — high —  — Improper Access Control - Generic
+- [1455987](reports/2022/1455987.md) Improper Implementation of SDK Allows Universal XSS in Webview Leading to Account Takeover — exness — low —  — Improper Access Control - Generic
+- [1486820](reports/2022/1486820.md) Invitation Email is resent as a Reminder after invalidating pending email invites — mattermost — low —  — Improper Access Control - Generic
+- [1084638](reports/2022/1084638.md) [h1-2102] Improper Access Control at https://shopify.plus/[id]/users/api in operation UpdateOrganizationUserRole — shopify — medium —  — Improper Access Control - Generic
+- [1370749](reports/2022/1370749.md) After changing the storefront password, the preview link is still valid — shopify — low —  — Improper Access Control - Generic
+- [1442118](reports/2022/1442118.md) Container escape on public GitLab CI runners — gitlab — high —  — Improper Access Control - Generic
+- [1525578](reports/2022/1525578.md) Github Account Takeover which is used as gradle vcs in "github.com/palantir/gradle-launch-config-plugin" — palantir_public — low —  — Improper Access Control - Generic
+- [1566462](reports/2022/1566462.md) error parse uri path in curl — curl — high —  — Improper Access Control - Generic
+- [1222873](reports/2022/1222873.md) Sensitive files/ data exists  post deletion of user account — nextcloud — low —  — Improper Access Control - Generic
+- [1494308](reports/2022/1494308.md) Waitlist bypass for accessing SIGN.PLUS Beta — alohi — low —  — Improper Access Control - Generic
+- [1434967](reports/2022/1434967.md) Github Account Takeover from Docs page of `kubernetes-csi.github.io` — kubernetes — low —  — Improper Access Control - Generic
+- [1375393](reports/2022/1375393.md) "External status checks" can be accepted by users below developer access if the user is either author or assignee of the target merge request — gitlab — medium —  — Improper Access Control - Generic
+- [1548067](reports/2022/1548067.md) Unauthorized Access to Internal Server Panel without Authentication — deptofdefense — medium —  — Improper Access Control - Generic
+- [1085042](reports/2022/1085042.md) [h1-2102] Improper Access Control at https://shopify.plus/[id]/users/api in operation UpdateOrganizationUserTfaEnforcement — shopify — medium —  — Improper Access Control - Generic
+- [1439355](reports/2022/1439355.md) Github base action takeover which is used in `github.com/Shopify/unity-buy-sdk` — shopify — low —  — Improper Access Control - Generic
+- [1654145](reports/2022/1654145.md) Open S3 Bucket Accessible by any Aws User — gocd — none —  — Improper Access Control - Generic
+- [1637577](reports/2022/1637577.md) Found Origin IP's lead to access to gitlab — gitlab — medium —  — Improper Access Control - Generic
+- [1567186](reports/2022/1567186.md) One-click account hijack for anyone using Apple sign-in with Reddit, due to response-type switch + leaking href to XSS on www.redditmedia.com — reddit — critical —  — Improper Access Control - Generic
+- [1647287](reports/2022/1647287.md) Disabling context isolation, nodeIntegrationInSubFrames using an unauthorised frame. — ibb — medium —  — Improper Access Control - Generic
+- [1464168](reports/2022/1464168.md) IDOR allowing to read another user's token on the Social Media Ads service — semrush — high —  — Improper Access Control - Generic
+- [1297480](reports/2022/1297480.md) Default Login Credentials on https://broadbandmaps.mtn.com.gh/  — mtn_group — critical —  — Improper Access Control - Generic
+- [1669176](reports/2022/1669176.md) Unauthorized access — gitlab — medium —  — Improper Access Control - Generic
+- [1618021](reports/2022/1618021.md) Enable 2Fa verification without verifying email — cloudflare — medium —  — Improper Access Control - Generic
+- [745171](reports/2022/745171.md) Unprotected ██████ and Test site API Exposes Documents, Credentials, and Emails in ██████████ Proposal System — deptofdefense — high —  — Improper Access Control - Generic
+- [1591412](reports/2022/1591412.md) Unauthenticated IP allowlist bypass when accessing job artifacts through gitlab pages at `{group_id}.gitlab.io` — gitlab — medium —  — Improper Access Control - Generic
+- [1632921](reports/2022/1632921.md) DNS rebinding in --inspect (insufficient fix of CVE-2022-32212 affecting macOS devices) — nodejs — high —  — Improper Access Control - Generic
+- [1521336](reports/2022/1521336.md) Staff can create workflows in Shopify Admin without apps permission — shopify — medium —  — Improper Access Control - Generic
+- [1624374](reports/2022/1624374.md) Broken access discloses users and PII at https://███████ [HtUS] — deptofdefense — high —  — Improper Access Control - Generic
+- [1690548](reports/2022/1690548.md) Authentication bypass leads to Information Disclosure at  U.S Air Force "https://███" — deptofdefense — high —  — Improper Access Control - Generic
+- [804534](reports/2022/804534.md) Access to private file's of helpdesk. — lark_technologies — medium —  — Improper Access Control - Generic
+- [1677541](reports/2022/1677541.md) Fully TaxJar account control and ability to disclose and modify business account settings Due to Broken Access Control in /current_user_data — stripe — medium —  — Improper Access Control - Generic
+- [1533220](reports/2022/1533220.md) Ability to View Non-Permitted Admin Log — lark_technologies — medium —  — Improper Access Control - Generic
+- [1335070](reports/2022/1335070.md) Removed user can still view comments on the file/documents. — lark_technologies — medium —  — Improper Access Control - Generic
+- [1670304](reports/2022/1670304.md) Card requirement bypass for business trial — krisp — low —  — Improper Access Control - Generic
+- [1700896](reports/2022/1700896.md) access nagios dashboard using default credentials in ** omon1.fpki.gov, 3.220.248.203** — gsa_vdp — critical —  — Improper Access Control - Generic
+- [1080700](reports/2022/1080700.md) Viewer is able to leak the previous versions of the file — lark_technologies — medium —  — Improper Access Control - Generic
+- [1074420](reports/2022/1074420.md) IDOR Allows Viewer to Delete Bin's Files — lark_technologies — medium —  — Improper Access Control - Generic
+- [1021460](reports/2022/1021460.md) Privilege Escalation to All-staff group — lark_technologies — medium —  — Improper Access Control - Generic
+- [1025881](reports/2022/1025881.md) Accessing/Editing Folders of Other Users in the Orginisation. — lark_technologies — high —  — Improper Access Control - Generic
+- [1711318](reports/2022/1711318.md) Archived / Deleted / Private Poll Can Be Viewed by Another Users [Crowdsignal WordPress plugins] — automattic — low —  — Improper Access Control - Generic
+- [1762927](reports/2022/1762927.md) api keys leaked — reddit — medium —  — Improper Access Control - Generic
+- [1596663](reports/2022/1596663.md) Admin can create a hidden admin account  which even the owner can not detect and remove and do administrative actions on the application. — reddit — high —  — Improper Access Control - Generic
+- [1767771](reports/2022/1767771.md) Able to take over .zyrosite.com subdomains via `/v3/publish/connect-domain-hostinger` API endpoint — hostinger — low —  — Improper Access Control - Generic
+- [1783001](reports/2022/1783001.md) Ability to change permissions across seller platform — tiktok — medium —  — Improper Access Control - Generic
+- [1653676](reports/2022/1653676.md) [MK8DX] Improper verification of Competition creation allows to create "Official" competitions — nintendo — high —  — Improper Access Control - Generic
+- [1672614](reports/2022/1672614.md) [Broken Access Control ] Unauthorized Linking accounts & Linked Accounts info DIsclosure — stripe — low —  — Improper Access Control - Generic
+- [1679124](reports/2022/1679124.md) Unauthorized Canceling/Unsubscribe TaxJar account & Payment information DIsclosure — stripe — medium —  — Improper Access Control - Generic
+- [1690427](reports/2022/1690427.md) Managing Pages  — github — medium —  — Improper Access Control - Generic
+- [1596459](reports/2022/1596459.md) Talk Android broadcast receiver is not protected by broadcastPermission allowing malicious apps to communicate — nextcloud — low —  — Improper Access Control - Generic
+- [1745766](reports/2022/1745766.md) Disabled download shares still allow download through preview images — nextcloud — low —  — Improper Access Control - Generic
+- [1784645](reports/2023/1784645.md) Passcode bypass on Talk Android app — nextcloud — low —  — Improper Access Control - Generic
+- [958459](reports/2023/958459.md) Cross Origin Resource Sharing Misconfiguration — acronis — medium —  — Improper Access Control - Generic
+- [1732595](reports/2023/1732595.md) Github app Privilege Escalation to Administrator/Owner of the Organization  — github — high —  — Improper Access Control - Generic
+- [1667998](reports/2023/1667998.md) 1 click Account takeover via deeplink in [com.kayak.android] — kayak — critical —  — Improper Access Control - Generic
+- [1711938](reports/2023/1711938.md) Github Apps can use Scoped-User-To-Server Tokens to Obtain Full Access to User's Projects in Project V2 GraphQL api — github — high —  — Improper Access Control - Generic
+- [1609955](reports/2023/1609955.md) Improper Access Control in Ali Express Importer — judgeme — medium —  — Improper Access Control - Generic
+- [1486310](reports/2023/1486310.md) admin.8x8.vc: Member users with no permission can integrate email to connect calendar via GET /meet-external/spot-roomkeeper/v1/calendar/auth/init?.. — 8x8-bounty — high —  — Improper Access Control - Generic
+- [1479894](reports/2023/1479894.md) jaas.8x8.vc: Removed users can still have READ/WRITE access to the workspace via different API endpoints — 8x8-bounty — high —  — Improper Access Control - Generic
+- [1473071](reports/2023/1473071.md) connect.8x8.com: deactivated users remain access to /api/v1/users/UUID/roles — 8x8-bounty — high —  — Improper Access Control - Generic
+- [1474536](reports/2023/1474536.md) connect.8x8.com: admin user can send invites on behalf of another admin user via POST /api/v1/users/<User ID>/invites — 8x8-bounty — high —  — Improper Access Control - Generic
+- [1757663](reports/2023/1757663.md) Low authorization level at server side API operation e2e.updateGroupKey, let an attacker break the E2E architecture. — rocket_chat — high —  — Improper Access Control - Generic
+- [1714767](reports/2023/1714767.md) Upload and delete files in debug page without access control. — deptofdefense — high —  — Improper Access Control - Generic
+- [1704035](reports/2023/1704035.md) AWS Credentials Disclosure at ███  — deptofdefense — medium —  — Improper Access Control - Generic
+- [1771149](reports/2023/1771149.md) CORS Misconfiguration in https://████████/accounts/login/ — deptofdefense — medium —  — Improper Access Control - Generic
+- [1121896](reports/2023/1121896.md) Verifying email bypass — stripe — low —  — Improper Access Control - Generic
+- [1868473](reports/2023/1868473.md) Scope information is leaked when visiting policy scopes tab of any External Program — security — medium —  — Improper Access Control - Generic
+- [1804174](reports/2023/1804174.md) Improper Access Control on Media Wiki allows an attackers to restart installation on DoD asset — deptofdefense — medium —  — Improper Access Control - Generic
+- [1850407](reports/2023/1850407.md) Chat room member disclosure via autocomplete API — nextcloud — medium —  — Improper Access Control - Generic
+- [1806387](reports/2023/1806387.md) Accessing unauthorized administration pages and seeing admin password - speakerkit.state.gov — us-department-of-state — high —  — Improper Access Control - Generic
+- [986679](reports/2023/986679.md) Debugging panel exposure — line — low —  — Improper Access Control - Generic
+- [1847368](reports/2023/1847368.md) Full Passcode bypass on Nextcloud App iOS — nextcloud — low —  — Improper Access Control - Generic
+- [337755](reports/2023/337755.md) Can delete other user's post and company page post — linkedin — - —  — Improper Access Control - Generic
+- [1525309](reports/2023/1525309.md) A malicious actor could rotate tokens of a victim, given that he knows the victim's token ID — cloudflare — high —  — Improper Access Control - Generic
+- [1668258](reports/2023/1668258.md) Reentrancy attack in eth-monero atomic swap — monero — - —  — Improper Access Control - Generic
+- [992280](reports/2023/992280.md) Improper Access Control - Generic — rocket_chat — low —  — Improper Access Control - Generic
+- [1791558](reports/2023/1791558.md) S3 Bucket Takeover : brave-apt — brave — medium —  — Improper Access Control - Generic
+- [1835133](reports/2023/1835133.md) S3 Bucket Takeover  "brave-browser-rpm-staging-release-test" — brave — - —  — Improper Access Control - Generic
+- [1943117](reports/2023/1943117.md) Cache purge requests are not authenticated — fastly-vdp — none —  — Improper Access Control - Generic
+- [1911568](reports/2023/1911568.md) Unauthenticated cache purging — fastly-vdp — none —  — Improper Access Control - Generic
+- [1745755](reports/2023/1745755.md) Hide download previews are accessible without a watermark — nextcloud — low —  — Improper Access Control - Generic
+- [1788222](reports/2023/1788222.md) Document content of files can be obtained through Collabora for files of other users — nextcloud — medium —  — Improper Access Control - Generic
+- [1869184](reports/2023/1869184.md) LDAP anonymous access enabled at certrep.pki.state.gov:389 — us-department-of-state — medium —  — Improper Access Control - Generic
+- [1801527](reports/2023/1801527.md) Delete any LinkedIn comment on learning API of other users — linkedin — medium —  — Improper Access Control - Generic
+- [1937235](reports/2023/1937235.md) LDAP Server NULL Bind Connection Information Disclosure — deptofdefense — high —  — Improper Access Control - Generic
+- [1895976](reports/2023/1895976.md) Users can set up workflows using restricted and invisible system tags — nextcloud — medium —  — Improper Access Control - Generic
+- [1966262](reports/2023/1966262.md) Huge amount of Subdomains Takeovers at Reddit.com — reddit — medium —  — Improper Access Control - Generic
+- [1918362](reports/2023/1918362.md) Any one can view collaborater email address via  path /reports/<id>/participants  — security — low —  — Improper Access Control - Generic
+- [1990338](reports/2023/1990338.md) Leaks of username and password leads to CVE-2018-18862 exploitation — deptofdefense — high —  — Improper Access Control - Generic
+- [1841408](reports/2023/1841408.md) Error in  Booking an appointment reveals the full path of the website — nextcloud — low —  — Improper Access Control - Generic
+- [1959540](reports/2023/1959540.md) ' Full Account Takeover ' at █████ — mars — critical —  — Improper Access Control - Generic
+- [1989884](reports/2023/1989884.md) Docker Registry without authentication leads to docker images download — deptofdefense — medium —  — Improper Access Control - Generic
+- [1960107](reports/2023/1960107.md) Rider can forcefully get passenger's order accepted resulting in multiple impacts including PII reveal  and more mentioned in the report. — indrive — high —  — Improper Access Control - Generic
+- [1959219](reports/2023/1959219.md) Banned user still able to invited to reports as a collabrator and reset the password — security — medium —  — Improper Access Control - Generic
+- [1987011](reports/2023/1987011.md) [Hubs] - Broken access control in placing objects in hubs room — mozilla — medium —  — Improper Access Control - Generic
+- [1966499](reports/2023/1966499.md) fs module's file watching is not restricted by --allow-fs-read — nodejs — medium —  — Improper Access Control - Generic
+- [1966492](reports/2023/1966492.md) fs.openAsBlob() bypasses permission system — nodejs — medium —  — Improper Access Control - Generic
+- [1962701](reports/2023/1962701.md) Process-based permissions can be bypassed with the "inspector" module.   — nodejs — high —  — Improper Access Control - Generic
+- [2088808](reports/2023/2088808.md) Disavowed an email without any authentication — liberapay — medium —  — Improper Access Control - Generic
+- [2047168](reports/2023/2047168.md) Any (non-admin) user from an instance can destroy any (user and/or global) external filesystem — nextcloud — medium —  — Improper Access Control - Generic
+- [1587246](reports/2023/1587246.md) Improper access control on Linkedin Page — linkedin — low —  — Improper Access Control - Generic
+- [2096271](reports/2023/2096271.md) Staff and Triage can modify the initial post of a report, including of already disclosed reports — security — medium —  — Improper Access Control - Generic
+- [2055081](reports/2023/2055081.md) Google dork lead to unsubscribe anyone from all Banfield emails — mars — low —  — Improper Access Control - Generic
+- [2082528](reports/2023/2082528.md) Adobe ColdFusion - Access Control Bypass [CVE-2023-38205] at ██████ — deptofdefense — high —  — Improper Access Control - Generic
+- [1808079](reports/2023/1808079.md) Permissions not respected when copying entire group folders — nextcloud — medium —  — Improper Access Control - Generic
+- [2051224](reports/2023/2051224.md) fs.statfs bypasses Permission Model — nodejs — low —  — Improper Access Control - Generic
+- [1995595](reports/2023/1995595.md) Response Manipulation to enable Account recovery key with out current password — mozilla — - —  — Improper Access Control - Generic
+- [2139190](reports/2023/2139190.md) IDOR: Authorization Bypass in LockReport Mutation for public reports — security — medium —  — Improper Access Control - Generic
+- [1805779](reports/2023/1805779.md) 2FA BYPASS — cloudflare — high —  — Improper Access Control - Generic
+- [2086301](reports/2023/2086301.md) Permanent CASB Integration Takeover due to Improper Access Controls+Confused Deputy Problem — cloudflare — high —  — Improper Access Control - Generic
+- [2120609](reports/2023/2120609.md) Circuit Breaker Authorization Issue — cosmos — medium —  — Improper Access Control - Generic
+- [1832126](reports/2023/1832126.md) Existance of calendars and addressbooks can be checked by unauthenticated users  — nextcloud — low —  — Improper Access Control - Generic
+- [1927360](reports/2023/1927360.md) Previously created sessions continue being valid after 2FA activation — wordpress — low —  — Improper Access Control - Generic
+- [2078707](reports/2023/2078707.md) Exposing Django Debug Panel and Sensitive Infrastructure Information at https://dev.fxprivaterelay.nonprod.cloudops.mozgcp.net — mozilla — low —  — Improper Access Control - Generic
+- [2081744](reports/2023/2081744.md) Deny Admin from Editing LinkedIn Company Page using Gen Form Visibility via POST /voyager/api/voyagerOrganizationDashCompanies/{id} — linkedin — medium —  — Improper Access Control - Generic
+- [2180018](reports/2023/2180018.md) Information Disclosure FrontPage Configuration Information — deptofdefense — medium —  — Improper Access Control - Generic
+- [1948506](reports/2023/1948506.md) Improper Access Control allows OTP bypass — lark_technologies — medium —  — Improper Access Control - Generic
+- [2144868](reports/2023/2144868.md) CVE-2023-40611: Apache Airflow Dag Runs Broken Access Control Vulnerability — ibb — low —  — Improper Access Control - Generic
+- [2190808](reports/2023/2190808.md) User automatically logged in as Sys Admin user on https://███/Administration/Administration.aspx — deptofdefense — critical —  — Improper Access Control - Generic
+- [2212627](reports/2023/2212627.md) Delete external storage of any user — nextcloud — high —  — Improper Access Control - Generic
+- [2203432](reports/2023/2203432.md) Organization members can delete reports in teams they have no access to — security — medium —  — Improper Access Control - Generic
+- [2192984](reports/2023/2192984.md) Unauthenticated Remote Access to Testing Endpoint — ibm — critical —  — Improper Access Control - Generic
+- [2090435](reports/2023/2090435.md) Adobe ColdFusion Access Control Bypass - CVE-2023-38205 — deptofdefense — high —  — Improper Access Control - Generic
+- [2248781](reports/2023/2248781.md) Unauthenticated File Read Adobe ColdFusion — deptofdefense — high —  — Improper Access Control - Generic
+- [2247231](reports/2023/2247231.md) Unauthorized access to Argo dashboard on █████ — deptofdefense — medium —  — Improper Access Control - Generic
+- [2262365](reports/2023/2262365.md) Default Admin Username and Password on ███ — deptofdefense — critical —  — Improper Access Control - Generic
+- [1897443](reports/2024/1897443.md) 1 Click to 'Close Account and Refund' via POSTMESSAGE — tiktok — medium —  — Improper Access Control - Generic
+- [2209433](reports/2024/2209433.md) [PATs] Token with Read-Only permissions on Issues able to modify issue comments using content write permission — github — medium —  — Improper Access Control - Generic
+- [2184950](reports/2024/2184950.md) [PATs] Ability to leak comments from issues without ANY "Issues" repo permissions by utilizing "Pull Request" permissions — github — medium —  — Improper Access Control - Generic
+- [2040756](reports/2024/2040756.md) An attacker can submit a Pentest Opportunity and change the status of the opportunity from submitted to in_review or reviewed — security — medium —  — Improper Access Control - Generic
+- [2197796](reports/2024/2197796.md) GHES Management console EoP (editor to site admin) — github — high —  — Improper Access Control - Generic
+- [1892888](reports/2024/1892888.md) Users can access exams in course without having to subscribe to PREMIUM — linkedin — medium —  — Improper Access Control - Generic
+- [2312029](reports/2024/2312029.md) View Titles of Private Reports with pending email invitation — security — high —  — Improper Access Control - Generic
+- [1084865](reports/2024/1084865.md) [h1-2102] [Oberlo] Least privileged user can cancel account owner's subscription via POST on  /payments/subscribe  — shopify — low —  — Improper Access Control - Generic
+- [1820953](reports/2024/1820953.md) Non-store owners can transfer Shopify-managed domain to another domain provider — shopify — medium —  — Improper Access Control - Generic
+- [2327238](reports/2024/2327238.md) Lack of Tenant Scoping Enables Limited Cross-Tenant Data Querying and Mutation — enjin — critical —  — Improper Access Control - Generic
+- [2184872](reports/2024/2184872.md) Exposed CDN access token allows modification of all newly uploaded Snapmatic photos — rockstargames — medium —  — Improper Access Control - Generic
+- [1933304](reports/2024/1933304.md) IBM Maximo Asset Management could allow a remote attacker to bypass authentication due to improper access controls — ibm — medium —  — Improper Access Control - Generic
+- [2257156](reports/2024/2257156.md) Improper handling of wildcards in --allow-fs-read and --allow-fs-write — nodejs — medium —  — Improper Access Control - Generic
+- [2221547](reports/2024/2221547.md) Multiple Open Redirect on TikTok domains — tiktok — low —  — Improper Access Control - Generic
+- [2247457](reports/2024/2247457.md) Can download files by zipping the folder — nextcloud — medium —  — Improper Access Control - Generic
+- [2299571](reports/2024/2299571.md) Employee-only Area Bypass — linkedin — medium —  — Improper Access Control - Generic
+- [1694304](reports/2024/1694304.md) Able to see Twitter Circle tweets due to improper access control on the "FavoriteTweet" endpoint — x — medium —  — Improper Access Control - Generic
+- [2323303](reports/2024/2323303.md) Program admins could add verified domains to an organization — security — low —  — Improper Access Control - Generic
+- [2383486](reports/2024/2383486.md) Insecure S3 Bucket Exposing Git Directory in Mozilla Foundation Infographics Project — mozilla — low —  — Improper Access Control - Generic
+- [2190827](reports/2024/2190827.md) Bypassing Collaborator Restrictions: Retaining Admin Access Post-Repository Transfer — github — medium —  — Improper Access Control - Generic
+- [2149124](reports/2024/2149124.md) PATCH method manipulation allowing the users to escalate their functionalities and edit (upgrade/downgrade) API Keys settings which is not allowed — frontegg — low —  — Improper Access Control - Generic
+- [1851818](reports/2024/1851818.md) Member role which doesn't have permission to send message can send by executing channel commands — mattermost — medium —  — Improper Access Control - Generic
+- [2140960](reports/2024/2140960.md) Ability to see hidden likes — x — medium —  — Improper Access Control - Generic
+- [2279010](reports/2024/2279010.md) A user with only [MODIFY_SETTINGS] permmision could takeover any user accounts — portswigger — low —  — Improper Access Control - Generic
+- [2490953](reports/2024/2490953.md) Able to Create  Testimonials for myself using Sandbox — security — medium —  — Improper Access Control - Generic
+- [2376929](reports/2024/2376929.md) ID4me feature of OpenID connect app available even when disabled  — nextcloud — medium —  — Improper Access Control - Generic
+- [2530242](reports/2024/2530242.md) [ Spot Check ] Team members can edit a user's write-up — security — low —  — Improper Access Control - Generic
+- [2516250](reports/2024/2516250.md) Access Control Vulnerability Enabling Unauthorized Access to Limited Disclosure Reports — security — high —  — Improper Access Control - Generic
+- [2289333](reports/2024/2289333.md) see card comments after remove shared board — nextcloud — medium —  — Improper Access Control - Generic
+- [2408480](reports/2024/2408480.md) CVE-2021-39226 Discovered on endpoint https://██████/api/snapshots — deptofdefense — high —  — Improper Access Control - Generic
+- [2431495](reports/2024/2431495.md) "package_name" can be set as desired when submitting a Pentest Opportunity form — security — medium —  — Improper Access Control - Generic
+- [2513082](reports/2024/2513082.md) Program Member Could Duplicate Report To A Non Related Program Original Report  — security — high —  — Improper Access Control - Generic
+- [2498255](reports/2024/2498255.md) S3 Bucket Takeover on apptio endpoint — ibm — medium —  — Improper Access Control - Generic
+- [2499178](reports/2024/2499178.md) Subdomain takeover ████████.mil — deptofdefense — critical —  — Improper Access Control - Generic
+- [2286745](reports/2024/2286745.md) Authentication Bypass on TikTok Seller Signup Process Allows Account Creation Without Phone Verification — tiktok — low —  — Improper Access Control - Generic
+- [2092749](reports/2024/2092749.md) Bypass network import restriction via data URL — nodejs — medium —  — Improper Access Control - Generic
+- [2472071](reports/2024/2472071.md) fs.fchown/fchmod bypasses permission model — nodejs — low —  — Improper Access Control - Generic
+- [2543342](reports/2024/2543342.md) Bypassing Two-Factor Authentication via Account Deactivation and Password Reset — security — none —  — Improper Access Control - Generic
+- [2492631](reports/2024/2492631.md) Reset the 2FA of the user which can lead to Account Takeover — security — medium —  — Improper Access Control - Generic
+- [2569993](reports/2024/2569993.md) Reports submitted by a non 2fa setupped user account can be transferred to a 2fa require submission program  — security — low —  — Improper Access Control - Generic
+- [1946298](reports/2024/1946298.md) Missing permission check when removing a photo from an album — nextcloud — low —  — Improper Access Control - Generic
+- [2518407](reports/2024/2518407.md) CVE-2023-26347 in https://████.mil/hax/..CFIDE/adminapi/administrator.cfc?method=getBuildNumber&_cfclient=true — deptofdefense — high —  — Improper Access Control - Generic
+- [2442229](reports/2024/2442229.md) Missing Access Control Allows for User Creation and Privilege Escalation  — deptofdefense — high —  — Improper Access Control - Generic
+- [1991290](reports/2024/1991290.md) Endpoint Redirects to Admin Page and Provides Admin role — deptofdefense — critical —  — Improper Access Control - Generic
+- [1991214](reports/2024/1991214.md) Automatic Admin Access — deptofdefense — critical —  — Improper Access Control - Generic
+- [2469713](reports/2024/2469713.md) View private repository NWO of deploy key via internal LFS API — github — medium —  — Improper Access Control - Generic
+- [1018368](reports/2024/1018368.md) Add any depot to your app and access its contents without decryption key;  via /apps/setcommonredists — valve — high —  — Improper Access Control - Generic
+- [2484635](reports/2024/2484635.md) GitHub Apps can access suspended installations via scoped user-to-server tokens — github — medium —  — Improper Access Control - Generic
+- [2567048](reports/2024/2567048.md) Possible Subdomain Takeover For Inbound Emails — smule — - —  — Improper Access Control - Generic
+- [1060837](reports/2024/1060837.md) Improper ACL in Message Starring — rocket_chat — medium —  — Improper Access Control - Generic
+- [1063164](reports/2024/1063164.md) Unauthenticated clients can modify Livechat Business Hours — rocket_chat — medium —  — Improper Access Control - Generic
+- [501077](reports/2024/501077.md) Online Status of arbitrary users can be changed — rocket_chat — medium —  — Improper Access Control - Generic
+- [501084](reports/2024/501084.md) Upload of Avatars for other Users — rocket_chat — medium —  — Improper Access Control - Generic
+- [501081](reports/2024/501081.md) Guest Privilege Escalation to admin group — rocket_chat — critical —  — Improper Access Control - Generic
+- [2633988](reports/2024/2633988.md) DoD workstation exposed to internet via TinyPilot KVM with no authentication — deptofdefense — critical —  — Improper Access Control - Generic
+- [2425873](reports/2024/2425873.md) [Monero wallet RPC] File precreation to file ownership and credentials leak — monero — - —  — Improper Access Control - Generic
+- [2679108](reports/2024/2679108.md) Bypass comment restriction — security — medium —  — Improper Access Control - Generic
+- [2579939](reports/2024/2579939.md) SAML Signature verification bypass allows logging into any user (with specific conditions) — github — critical —  — Improper Access Control - Generic
+- [2258950](reports/2024/2258950.md) Timeline API returns private post when target of a push notification — automattic — low —  — Improper Access Control - Generic
+- [2585855](reports/2024/2585855.md) Missing Line Terminator on allowedOrigins enables origin spoofing — metamask — high —  — Improper Access Control - Generic
+- [2764952](reports/2024/2764952.md) Unauthenticated phpinfo()files could lead to ability file read at █████████  — mtn_group — medium —  — Improper Access Control - Generic
+- [2805173](reports/2024/2805173.md) A potential risk in the cloudFrontExtensionsConsole which can be used to privilege escalation. — aws_vdp — medium —  — Improper Access Control - Generic
+- [2354888](reports/2024/2354888.md) unsubscribe anyone from all ████████ emails @ █████ — mars — low —  — Improper Access Control - Generic
+- [2623715](reports/2024/2623715.md) Sensitive data exposure: █████████ candidate resumes/CVs available to download with no authentication through BAC/IDOR/Improper Salesforce config — deptofdefense — high —  — Improper Access Control - Generic
+- [2632876](reports/2024/2632876.md) Access to limited confidential information of private program as a Ex-reporter, Report Participant(external user) & Ex-staff member — security — low —  — Improper Access Control - Generic
+- [2633888](reports/2025/2633888.md) OTP code Leaked in API Response  — mtn_group — critical —  — Improper Access Control - Generic
+- [2921905](reports/2025/2921905.md) WAF bypass and java script incomplete handling of Unicode characters might leads to dom-xss — doppler — - —  — Improper Access Control - Generic
+- [2925666](reports/2025/2925666.md) Blind SSRF Vulnerability in Appstore Release Upload Form — nextcloud — low —  — Improper Access Control - Generic
+- [2891449](reports/2025/2891449.md) Object Level access control leads to reading user's full requests, sessions, and error messages — yelp — medium —  — Improper Access Control - Generic
+- [2575105](reports/2025/2575105.md) Worker permission bypass via InternalWorker leak in diagnostics — nodejs — high —  — Improper Access Control - Generic
+- [2396571](reports/2025/2396571.md) Privilege Escalation - A Low Privilege User who does not have access to the user management module can remove the owner of the business account — yelp — low —  — Improper Access Control - Generic
+- [2396549](reports/2025/2396549.md) Privilege Escalation - A Non Owner User Who Does not Have access to the user management can invite other users to the restaurant page — yelp — low —  — Improper Access Control - Generic
+- [2319586](reports/2025/2319586.md) Broken Access Control(Horizontal Privilege Escalation). — mtn_group — medium —  — Improper Access Control - Generic
+- [2342461](reports/2025/2342461.md) Improper Access Controls(Admin Path) — mtn_group — high —  — Improper Access Control - Generic
+- [2682079](reports/2025/2682079.md) Publicly Editable U.S. Air Force Google Spreadsheet Exposing Student Leave Data  — deptofdefense — medium —  — Improper Access Control - Generic
+- [2950536](reports/2025/2950536.md) Applicant security exam Attachments/Documents accessible through an IDOR/BAC on the custom Apex controller on https://█████.mil  — deptofdefense — critical —  — Improper Access Control - Generic
+- [2801787](reports/2025/2801787.md) Admin Dashboard Access Leads to Updating Merchant Info — mtn_group — critical —  — Improper Access Control - Generic
+- [1457471](reports/2025/1457471.md) Limited Privilege User Can Create Unauthorized Referrals on partners.shopify.com — shopify — medium —  — Improper Access Control - Generic
+- [3101858](reports/2025/3101858.md) Unauthorized Table Creation by Member — dust — medium —  — Improper Access Control - Generic
+- [3101986](reports/2025/3101986.md) UI flaw allows unauthorized users to add documents to restricted folders — dust — medium —  — Improper Access Control - Generic
+- [3103755](reports/2025/3103755.md) Privilege Escalation in Edit and Create Secret Endpoints Leads to Unauthorized Secret Modification — dust — high —  — Improper Access Control - Generic
+- [3114132](reports/2025/3114132.md) Broken Access Control Exposes Email Verification Status and Privacy Settings via API Endpoint — wakatime — low —  — Improper Access Control - Generic
+- [3114554](reports/2025/3114554.md) Privilege Persistence via Cloned Agent — dust — medium —  — Improper Access Control - Generic
+- [3097900](reports/2025/3097900.md) `/names.nsf` and all `/names*` files route to public API on rubygems.org — rubygems — none —  — Improper Access Control - Generic
+- [2965723](reports/2025/2965723.md) Ability to access policy and updates for unauthorized program — security — medium —  — Improper Access Control - Generic
+- [3016540](reports/2025/3016540.md) Enable 2FA without verifying the email — xvideos — low —  — Improper Access Control - Generic
+- [2828693](reports/2025/2828693.md) change part of personal information all users — mars — critical —  — Improper Access Control - Generic
+- [2885269](reports/2025/2885269.md) Shopify Partners Invitation Process Allows Privilege Escalation Without Email Verification — shopify — medium —  — Improper Access Control - Generic
+- [2828641](reports/2025/2828641.md) unauthorized access and add user and change personal information all users — mars — critical —  — Improper Access Control - Generic
+- [3119034](reports/2025/3119034.md) Facebook Username Takeover via Broken Link in Footer — omise — low —  — Improper Access Control - Generic
+- [3081691](reports/2025/3081691.md) 1 Click Account Takeover via Auth Token Theft on marketing.hostinger.com — hostinger — high —  — Improper Access Control - Generic
+- [2209750](reports/2025/2209750.md) Exposed trip_no in WebSocket Responses Leading to Excessive information Disclosure — bykea — medium —  — Improper Access Control - Generic
+- [2976481](reports/2025/2976481.md) Unauthorized coins transfer from locking account(s) — cosmos — critical —  — Improper Access Control - Generic
+- [3231321](reports/2025/3231321.md) HTTP Proxy Bypass via `CURLOPT_CUSTOMREQUEST` Verb Tunneling — curl — high —  — Improper Access Control - Generic
+- [1577940](reports/2025/1577940.md) Banned user still has access to their deleted account via HackerOne's API using their API key — security — medium —  — Improper Access Control - Generic
+- [3178999](reports/2025/3178999.md) Account takeover of existing HackerOne accounts through SCIM provisioning — security — high —  — Improper Access Control - Generic
+- [2831902](reports/2025/2831902.md) [CRITICAL] 0-Click Account Takeover via Password Reset [AUTH-3243] /orchestrator/v1/password_reset/start — remitly — critical —  — Improper Access Control - Generic
+- [2855610](reports/2025/2855610.md) Staff with Restricted Permissions Could Access Customer Data After Company Removal — shopify — medium —  — Improper Access Control - Generic
+- [3304704](reports/2025/3304704.md) Invalid — wakatime — low —  — Improper Access Control - Generic
+- [2130385](reports/2025/2130385.md)  Unauthorized Blogs Creation — lichess — low —  — Improper Access Control - Generic
+- [3027461](reports/2025/3027461.md) Bypass of Cloudflare's Cache Keys and WAF via header overflow — cloudflare — high —  — Improper Access Control - Generic
+- [3398283](reports/2025/3398283.md) Authorization bypass allows changing email address of other users — revive_adserver — high —  — Improper Access Control - Generic
+- [3328291](reports/2025/3328291.md) Existence of completed pods allows for bypass of Kubernetes NetworkPolicy — aws_vdp — medium —  — Improper Access Control - Generic
+- [3247499](reports/2025/3247499.md) Deck app allowed user with "Can share" permission to modify permissions of other non-owners — nextcloud — medium —  — Improper Access Control - Generic
+- [3475613](reports/2025/3475613.md) HAProxy Connection Reuse leads to IP Spoofing and mTLS Context Smuggling — curl — high —  — Improper Access Control - Generic
+- [2968391](reports/2026/2968391.md) Air Force candidate PII + recruitment chat logs accessible via BAC/IDOR on █████████ (very large/significant exposure) — deptofdefense — critical —  — Improper Access Control - Generic
+- [2870951](reports/2026/2870951.md) Unauthenticated File Read Adobe ColdFusion — deptofdefense — high —  — Improper Access Control - Generic
+- [2954381](reports/2026/2954381.md) ASBS Analytics Dashboard — deptofdefense — medium —  — Improper Access Control - Generic
+- [3445710](reports/2026/3445710.md) Broken Access Control allows advertiser accounts to delete trackers they do not own — revive_adserver — high —  — Improper Access Control - Generic
+- [3390084](reports/2026/3390084.md) fs.futimes() Bypasses Read-Only Permission Model — nodejs — low —  — Improper Access Control - Generic
+- [3459285](reports/2026/3459285.md) [Critical] Unauthorized Cross-Tenant Data Access in Stripo AI Hub Campaign via Deleted Project. — stripo — critical —  — Improper Access Control - Generic
+- [3235855](reports/2026/3235855.md) Improper Access Control - Access to "Active Hiring" (Premium  feature) filter results  — linkedin — medium —  — Improper Access Control - Generic
+- [3151001](reports/2026/3151001.md) Previous commentor on post can still comment even after comment permission is changed to disabled — linkedin — low —  — Improper Access Control - Generic
+- [3356149](reports/2026/3356149.md) 2FA requirement bypass when inviting team members — omise — medium —  — Improper Access Control - Generic
+- [2339192](reports/2026/2339192.md) Blocking a company page admin prevents him from delete paid media admin or edit his roles — linkedin — medium —  — Improper Access Control - Generic
+- [3370430](reports/2026/3370430.md) Users can change project visibility which requires high subscription by just changing request body — lovable-vdp — medium —  — Improper Access Control - Generic
+- [3378540](reports/2026/3378540.md) Lack of Validation in Reward Redemption Allows Unlimited Burp Suite License Abuse — security — low —  — Improper Access Control - Generic
+- [3522254](reports/2026/3522254.md) PATs without the required scope can leak issues — github — medium —  — Improper Access Control - Generic
+- [3592387](reports/2026/3592387.md) Potential Subdomain Takeover on IBM.com domain. — ibm — high —  — Improper Access Control - Generic
+- [3449392](reports/2026/3449392.md) CVE-2024-36137 Patch Bypass - FileHandle.chmod/chown — nodejs — low —  — Improper Access Control - Generic
+- [3559715](reports/2026/3559715.md) Node.js Permission Model bypass: UDS server bind/listen works without `--allow-net` — nodejs — medium —  — Improper Access Control - Generic
+- [3650443](reports/2026/3650443.md) no_proxy IDN mismatch: Unicode hostnames bypass proxy exclusion list — curl — - —  — Improper Access Control - Generic
+- [3325582](reports/2026/3325582.md) User Can Delete Other Users' Personal Access Tokens at /delete-token/{token_id}/ on Mozilla Pontoon — mozilla — low —  — Improper Access Control - Generic
+- [3543475](reports/2026/3543475.md) Improper Access Control in `fizzy.do` import flow allows cross-tenant ActionText reference resolution and data disclosure — basecamp — low —  — Improper Access Control - Generic
+- [3589551](reports/2026/3589551.md) RBAC bypass on App log endpoints via `permissionRequired` typo — any authenticated user reads admin-only Enterprise App logs — rocket_chat — medium —  — Improper Access Control - Generic
+- [3100570](reports/2026/3100570.md) Bypassing Inbox Privacy Settings and Enabling Spam on Pixiv.net — pixiv — low —  — Improper Access Control - Generic
+- [3521434](reports/2026/3521434.md) View-only guests could see deleted Collectives pages in the trashbin — nextcloud — low —  — Improper Access Control - Generic
+- [3589247](reports/2026/3589247.md) Unauthenticated File Upload to CDN — enjin — medium —  — Improper Access Control - Generic
+- [3678828](reports/2026/3678828.md) Banner status override by advertiser‑level users — revive_adserver — medium —  — Improper Access Control - Generic
+- [3677576](reports/2026/3677576.md) Missing access control when modifying parent entities via XML‑RPC — revive_adserver — medium —  — Improper Access Control - Generic
+- [3650582](reports/2026/3650582.md) Missing access control when linking trackers to campaigns — revive_adserver — medium —  — Improper Access Control - Generic
+- [3650504](reports/2026/3650504.md) Missing access control when linking banners or campaigns to zones  — revive_adserver — medium —  — Improper Access Control - Generic
+- [3483708](reports/2026/3483708.md) Valid share tokens allow to access tempory upload files of share owner — nextcloud — medium —  — Improper Access Control - Generic
+- [3687142](reports/2026/3687142.md) Unauthenticated reading of every file via livechat auth and predicting MongoDB ObjectId() — rocket_chat — critical —  — Improper Access Control - Generic
+- [3692858](reports/2026/3692858.md) Permission Model Bypass via `process.report.writeReport()` Path Misvalidation — nodejs — low —  — Improper Access Control - Generic
+- [3723458](reports/2026/3723458.md) 1-Click Account Takeover via Open Redirect through Regex Bypass in Domain Validation — khanacademy — critical —  — Improper Access Control - Generic
+- [3656716](reports/2026/3656716.md) Embedded-nul hostnames can lead to silent authority rebinding due to c-string truncation in resolver bindings — nodejs — medium —  — Improper Access Control - Generic
+- [3656869](reports/2026/3656869.md) Uppercase sni context matching can lead to mtls authorization bypass due to case-sensitive hostname matching — nodejs — medium —  — Improper Access Control - Generic
+- [3618831](reports/2026/3618831.md) Unix domain socket server bypasses --permission network restrictions (incomplete CVE-2026-21636 fix) — nodejs — low —  — Improper Access Control - Generic
+- [3783738](reports/2026/3783738.md) XML‑RPC login leak exposes valid session ID enabling unauthorized API access — revive_adserver — medium —  — Improper Access Control - Generic
+- [3813932](reports/2026/3813932.md) [Splatoon 3] Kick other players with NplnLogin message — nintendo — medium —  — Improper Access Control - Generic
+- [3764217](reports/2026/3764217.md) Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity — basecamp — medium —  — Improper Access Control - Generic
+- [3738727](reports/2026/3738727.md) Restricted RPC leaks alternative block hashes via /get_alt_blocks_hashes — monero — low —  — Improper Access Control - Generic
+- [3641229](reports/2026/3641229.md) GitHub user to server tokens can create issues in any public repository — github — medium —  — Improper Access Control - Generic
+- [3838601](reports/2026/3838601.md) Permission Model Bypass: `trace_events.createTracing().enable()` Writes Trace Logs Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
+- [3761342](reports/2026/3761342.md) Permission Model: --allow-fs-read/--allow-fs-write radix-tree prefix-boundary over-grant — nodejs — high —  — Improper Access Control - Generic
+- [3638909](reports/2026/3638909.md) GitHub scoped user to server tokens can escape their installation — github — high —  — Improper Access Control - Generic
+- [3815767](reports/2026/3815767.md) Permission Model bypass: process.report writes (and overwrites) files outside --allow-fs-write paths — nodejs — low —  — Improper Access Control - Generic
+- [3687543](reports/2026/3687543.md)  `relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet state via attacker-controlled `pending_tx` — monero — low —  — Improper Access Control - Generic
+- [3930957](reports/2026/3930957.md)  Myndr CORS Misconfiguration — myndr — - —  — Improper Access Control - Generic
+- [3619409](reports/2026/3619409.md) Windows installer grants low-privileged users write access to executable P2Pool directory, enabling local code execution — monero — high —  — Improper Access Control - Generic
+- [3909372](reports/2026/3909372.md) Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint — ibm — - —  — Improper Access Control - Generic
+- [1534465](reports/2026/1534465.md) Ticket Trick Attack allows access to ████████' workspaces — rockstargames — high —  — Improper Access Control - Generic
+- [3876430](reports/2026/3876430.md) MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover — mariadb — high —  — Improper Access Control - Generic
+- [3930102](reports/2026/3930102.md) CORS Misconfiguration / Broken Access Control — myndr — - —  — Improper Access Control - Generic
+- [3533697](reports/2026/3533697.md) Public collectives allow to create pages — nextcloud — low —  — Improper Access Control - Generic
+- [3674940](reports/2026/3674940.md) Critical broken access control: API-only delegated admin can enumerate all Team Folders and grant access to arbitrary groups — nextcloud — medium —  — Improper Access Control - Generic
+- [3506873](reports/2026/3506873.md) Shared smart albums in the Photos app can expose files outside the album owner's configured source folders — nextcloud — medium —  — Improper Access Control - Generic
+- [3770482](reports/2026/3770482.md) files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies the file owner, survives share revocation and account delet — nextcloud — medium —  — Improper Access Control - Generic
+- [3893632](reports/2026/3893632.md) Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations — wordpress — medium —  — Improper Access Control - Generic
+- [3836021](reports/2026/3836021.md) Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write — mariadb — high —  — Improper Access Control - Generic
+- [3908943](reports/2026/3908943.md) DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation — mariadb — high —  — Improper Access Control - Generic
+- [3801107](reports/2026/3801107.md) Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint — wordpress — critical —  — Improper Access Control - Generic
+- [3938927](reports/2026/3938927.md) An organization admin can create an attacker-controlled organization owner via the gem transfer flow  — rubygems — high —  — Improper Access Control - Generic
+- [4035023](reports/2026/4035023.md) Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses — basecamp — high —  — Improper Access Control - Generic
+- [4038342](reports/2026/4038342.md) dns.resolve truncates names containing NUL char — nodejs — high —  — Improper Access Control - Generic
+- [3838675](reports/2026/3838675.md) Permission Model bypass with fs.realpathSync — nodejs — low —  — Improper Access Control - Generic
+- [3996423](reports/2026/3996423.md) Permission Model filesystem over-grant via wildcard radix lookup — nodejs — low —  — Improper Access Control - Generic
+- [3682163](reports/2026/3682163.md) Files Confidential tagging can be bypassed with # in filename  — nextcloud — medium —  — Improper Access Control - Generic
+- [3511955](reports/2026/3511955.md) Unauthorized users can enumerate internal team resources via the Teams API when a team is visible to everyone — nextcloud — medium —  — Improper Access Control - Generic
+- [3642236](reports/2026/3642236.md) Tables application does not respect sharing limitations set by admin — nextcloud — medium —  — Improper Access Control - Generic
+- [3568116](reports/2026/3568116.md) FederationController::remoteWopiToken() returns full Wopi entity without token type validation — nextcloud — low —  — Improper Access Control - Generic
+- [3999856](reports/2026/3999856.md) A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option — basecamp — high —  — Improper Access Control - Generic
+- [3871816](reports/2026/3871816.md) Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordCamp Reports — wordpress — high —  — Improper Access Control - Generic
+- [3941626](reports/2026/3941626.md) Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order — wordpress — high —  — Improper Access Control - Generic
+- [3942522](reports/2026/3942522.md) wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles — wordpress — high —  — Improper Access Control - Generic
+- [4029867](reports/2026/4029867.md) WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses — wordpress — medium —  — Improper Access Control - Generic
+- [4177724](reports/2026/4177724.md) curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt-Svc: clear — curl — high —  — Improper Access Control - Generic
+- [3417759](reports/2026/3417759.md) Broken Access Control on **healthwatch.trellix.com** Leading to Unauthorized Access and Sensitive Data Exposure — trellix — medium —  — Improper Access Control - Generic
+- [4062639](reports/2026/4062639.md) Unauthenticated UCP/MCP catalog access on a password-protected dev store — shopify — none —  — Improper Access Control - Generic
+- [4059370](reports/2026/4059370.md) Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write — rocket_chat — medium —  — Improper Access Control - Generic
+- [4119675](reports/2026/4119675.md) Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add — weblate — medium —  — Improper Access Control - Generic
+- [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
+- [4118627](reports/2026/4118627.md) weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners — weblate — medium —  — Improper Access Control - Generic
+- [4215622](reports/2026/4215622.md) Unauthenticated cross-tracker variable injection can suppress conversions — revive_adserver — medium —  — Improper Access Control - Generic
+- [4211442](reports/2026/4211442.md) Cross-advertiser tracker association exposes tracker metadata — revive_adserver — medium —  — Improper Access Control - Generic
+- [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
+- [4162843](reports/2026/4162843.md) Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"` — weblate — medium —  — Improper Access Control - Generic
+- [4180378](reports/2026/4180378.md) Bulk Entitlement Management Vulnerability — ibm — critical —  — Improper Access Control - Generic
+- [3576972](reports/2026/3576972.md) Theme Access passwords could read staff-member PII through the Admin API — shopify — low —  — Improper Access Control - Generic
+- [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
+- [4084896](reports/2026/4084896.md) user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces — nextcloud — medium —  — Improper Access Control - Generic
+- [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
+
 ## Violation of Secure Design Principles (717)
 
 - [125505](reports/2016/125505.md) Possibility to brute force invite codes in riders.uber.com — uber — - — $5,000 — Violation of Secure Design Principles
@@ -3950,722 +4677,7 @@
 - [3829030](reports/2026/3829030.md) Debug Deep Link Abuse Allows Repeated Forced Logout and Application Disruption — yelp — low —  — Violation of Secure Design Principles
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
 
-## Improper Access Control - Generic (712)
-
-- [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
-- [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
-- [391217](reports/2018/391217.md) Getting all the CD keys of any game — valve — critical — $20,000 — Improper Access Control - Generic
-- [446585](reports/2019/446585.md) Exfiltrate and mutate repository and project data through injected templated service — gitlab — critical — $11,000 — Improper Access Control - Generic
-- [1901040](reports/2023/1901040.md) Authentication bypass on gist.github.com through SSH Certificates — github — high — $10,000 — Improper Access Control - Generic
-- [2967634](reports/2025/2967634.md) Exposed proxy allows to access internal reddit domains — reddit — high — $7,500 — Improper Access Control - Generic
-- [1098793](reports/2021/1098793.md) Kroki Arbitrary File Read/Write  — gitlab — high — $5,600 — Improper Access Control - Generic
-- [1439026](reports/2022/1439026.md) Discoverability by phone number/email restriction bypass — x — high — $5,040 — Improper Access Control - Generic
-- [1551176](reports/2022/1551176.md) Able to bypass email verification and change email to any other user email  — reddit — high — $5,000 — Improper Access Control - Generic
-- [530441](reports/2021/530441.md) Unauthorized access to █████████.com allows access to Uber Brazil tax documents and system. — uber — low — $4,500 — Improper Access Control - Generic
-- [1714979](reports/2023/1714979.md) DNS rebinding in --inspect (insufficient fix of CVE-2022-32212 affecting macOS devices) — ibb — high — $4,200 — Improper Access Control - Generic
-- [858671](reports/2020/858671.md) Insufficient Type Check on GraphQL leading to Maintainer delete repository — gitlab — high — $4,000 — Improper Access Control - Generic
-- [2078581](reports/2023/2078581.md) CVE-2023-30587 Process-based permissions can be bypassed with the "inspector" module. — ibb — high — $3,495 — Improper Access Control - Generic
-- [819821](reports/2020/819821.md) Initial mirror user can be assigned by other user even if the mirror was removed — gitlab — medium — $3,000 — Improper Access Control - Generic
-- [1417288](reports/2022/1417288.md) Admin panel Exposure without credential at https://plus-website.shopifycloud.com/admin.php — shopify — medium — $2,900 — Improper Access Control - Generic
-- [427502](reports/2018/427502.md) Proper verification is not done before sending invitations to researchers for certain private programs with rules e.g. "Participants must be US-based" — security — medium — $2,500 — Improper Access Control - Generic
-- [311289](reports/2018/311289.md) CI for [example.gov] can be logged in and accessible — gsa_bbp — critical — $2,000 — Improper Access Control - Generic
-- [927567](reports/2020/927567.md) Ability to publish a paid theme without purchasing it. — shopify — low — $2,000 — Improper Access Control - Generic
-- [953083](reports/2020/953083.md) Ability to publish a paid theme without purchasing it. — shopify — low — $2,000 — Improper Access Control - Generic
-- [981472](reports/2020/981472.md) Undocumented `fileCopy` GraphQL API — shopify — medium — $2,000 — Improper Access Control - Generic
-- [1560717](reports/2022/1560717.md) Possible to make restricted files public on Phabricator via Diffusion — phabricator — - — $2,000 — Improper Access Control - Generic
-- [1847140](reports/2023/1847140.md) Argo CD reconciles apps outside configured namespaces when sharding is enabled — ibb — high — $2,000 — Improper Access Control - Generic
-- [2337427](reports/2024/2337427.md) Authentication Bypass with usage of PreSignedURL — owncloud — high — $2,000 — Improper Access Control - Generic
-- [1010835](reports/2020/1010835.md) Low Privileged Staff Member Can Export Billing Charges — shopify — medium — $1,900 — Improper Access Control - Generic
-- [1555502](reports/2022/1555502.md) Collaborators and Staff members without all necessary permissions are able to create, edit and install custom apps — shopify — medium — $1,900 — Improper Access Control - Generic
-- [497047](reports/2019/497047.md) Blocked user Git access through CI/CD token — gitlab — medium — $1,500 — Improper Access Control - Generic
-- [962604](reports/2021/962604.md) Revoked User can still view  the Merge Request  created by him via API — gitlab — medium — $1,500 — Improper Access Control - Generic
-- [1548870](reports/2022/1548870.md) Unauthorized packages modification or secrets exfiltration via GitHub actions — hyperledger — high — $1,500 — Improper Access Control - Generic
-- [3622877](reports/2026/3622877.md) HTTP Request Smuggling via Unsanitized Hop-by-Hop Headers — cloudflare — high — $1,500 — Improper Access Control - Generic
-- [853894](reports/2020/853894.md) Improper Access Control in LINE Timeline API that returns a list of hidden friends — line — medium — $1,346.85 — Improper Access Control - Generic
-- [2434819](reports/2024/2434819.md) Improper handling of wildcards in --allow-fs-read and --allow-fs-write — ibb — medium — $1,290 — Improper Access Control - Generic
-- [2188126](reports/2023/2188126.md) Permissions policies can be bypassed via Module._load and require.extensions (High) (CVE-2023-30587) — ibb — high — $1,165 — Improper Access Control - Generic
-- [489284](reports/2019/489284.md) Access to Employee calendar disclosing internal presentation and meetings — shopify — low — $1,000 — Improper Access Control - Generic
-- [1193321](reports/2021/1193321.md) Scoped apptokens can be changed by that very apptoken — nextcloud — high — $1,000 — Improper Access Control - Generic
-- [1984060](reports/2023/1984060.md) After the upload of an private file, using transformations, the file becomes public without the possibility of changing it. — mozilla — medium — $1,000 — Improper Access Control - Generic
-- [1489077](reports/2022/1489077.md) Bypass of fix #1370749 — shopify — low — $900 — Improper Access Control - Generic
-- [1692788](reports/2023/1692788.md) Attacker is able to query Github repositories of arbitrary Shopify Hydrogen Users  — shopify — low — $900 — Improper Access Control - Generic
-- [535436](reports/2020/535436.md) Lack or Origin check leads to Cross-Site Websocket Hijacking (CSWSH) — superhuman — high — $800 — Improper Access Control - Generic
-- [1392032](reports/2022/1392032.md) Orders full read for a staff with only `Customers` permissions. — shopify — low — $800 — Improper Access Control - Generic
-- [301137](reports/2018/301137.md) GitHub import allows user to create child group under existing namespace — gitlab — high — $750 — Improper Access Control - Generic
-- [590279](reports/2021/590279.md) [CS 1.6] Map cycle abuse allows arbitrary file read/write — valve — medium — $750 — Improper Access Control - Generic
-- [1167853](reports/2021/1167853.md) Trusted servers exchange can be triggered by attacker — nextcloud — medium — $750 — Improper Access Control - Generic
-- [1167916](reports/2021/1167916.md) Default Nextcloud Server and Android Client leak sharee searches to Nextcloud — nextcloud — low — $750 — Improper Access Control - Generic
-- [893922](reports/2021/893922.md) IP-in-IP protocol routes arbitrary traffic by default - CVE-2020-10136 — ibb — medium — $750 — Improper Access Control - Generic
-- [1888915](reports/2023/1888915.md) Reset password link sent over unsecured http protocol — mattermost — high — $750 — Improper Access Control - Generic
-- [2289425](reports/2024/2289425.md) Can reshare read&share only folder with more permissions — nextcloud — high — $750 — Improper Access Control - Generic
-- [1117768](reports/2021/1117768.md) Guest Users can create issues for Sentry errors and track their status — gitlab — low — $610 — Improper Access Control - Generic
-- [1044869](reports/2021/1044869.md) Staff with no permissions could possibly list and accept billing promotions — shopify — low — $600 — Improper Access Control - Generic
-- [574962](reports/2019/574962.md) Verify any unused email address — x — - — $560 — Improper Access Control - Generic
-- [1920908](reports/2025/1920908.md) Access to the business emails of Rockstar Support agents through the support platform — rockstargames — low — $550 — Improper Access Control - Generic
-- [2208647](reports/2023/2208647.md) CVE-2023-42780: Apache Airflow: Improper access control vulnerability in the "List dag warnings" feature — ibb — low — $540 — Improper Access Control - Generic
-- [2340833](reports/2024/2340833.md) Apache Airflow: Bypass permission verification to read code of other dags — ibb — low — $540 — Improper Access Control - Generic
-- [304240](reports/2018/304240.md) Unrestricted access to Eureka server on ██████ — grab — medium — $500 — Improper Access Control - Generic
-- [351519](reports/2018/351519.md) Improper access check by Kit  leads to controlling attributes of store & getting analytics by deleted Store member via dual messenger A/C — shopify — low — $500 — Improper Access Control - Generic
-- [357485](reports/2018/357485.md) Hacktivity of a private program visible to banned user if he gets invited to a program by hackbot — security — low — $500 — Improper Access Control - Generic
-- [354660](reports/2018/354660.md) Suspended users can bypass UGC upload ban — valve — low — $500 — Improper Access Control - Generic
-- [326080](reports/2018/326080.md) Improper Access Control on Onelogin in multi-layered architecture — uber — - — $500 — Improper Access Control - Generic
-- [384719](reports/2018/384719.md) linkinfo - openbasedir bypass on Windows PHP — ibb — medium — $500 — Improper Access Control - Generic
-- [442843](reports/2018/442843.md) Notifications sent due to "Transfer report" functionality may be sent to users who are no longer authorized to see the report — security — low — $500 — Improper Access Control - Generic
-- [417839](reports/2019/417839.md) H1514 Lack of access control on edit packing slip template — shopify — low — $500 — Improper Access Control - Generic
-- [431633](reports/2019/431633.md) Order Creation Webhooks can be edited/deleted by STAFF with `Settings` only permission — shopify — low — $500 — Improper Access Control - Generic
-- [534554](reports/2019/534554.md) Unpublished Product Images can be disclosed — shopify — low — $500 — Improper Access Control - Generic
-- [528940](reports/2019/528940.md) STAFF member with NO Explicit permissions can view `ActivityFeed` via GraphQL — shopify — low — $500 — Improper Access Control - Generic
-- [412490](reports/2019/412490.md) Permissive CORS policy trusting arbitrary extensions origin — superhuman — medium — $500 — Improper Access Control - Generic
-- [809816](reports/2020/809816.md) Organization Takeover — helium — high — $500 — Improper Access Control - Generic
-- [1069487](reports/2021/1069487.md) DNS rebinding in --inspect (insufficient fix of CVE-2018-7160) — nodejs — high — $500 — Improper Access Control - Generic
-- [1179241](reports/2021/1179241.md) Private program disclosure of `██████████` through notifications — security — low — $500 — Improper Access Control - Generic
-- [1167929](reports/2021/1167929.md) File drop public link can also be converted to federated share — nextcloud — low — $500 — Improper Access Control - Generic
-- [988332](reports/2021/988332.md) Webview in LINE client for iOS will render application/octet-stream files as HTML — line — medium — $500 — Improper Access Control - Generic
-- [1234746](reports/2021/1234746.md) Private program disclosure through notifications — security — low — $500 — Improper Access Control - Generic
-- [382678](reports/2021/382678.md) Client IP Spoofing using "X-Forwarded-For: 127.0.0.1" on "studio-app.snapchat.com" exposing bucket details — snapchat — high — $500 — Improper Access Control - Generic
-- [1226891](reports/2021/1226891.md) Domain Takeover of Reddit.ru via DNS Hijacking — reddit — medium — $500 — Improper Access Control - Generic
-- [1337351](reports/2021/1337351.md) BYPASSING COMMENTING ON RESTRICTED  AUDIENCE VIDEOS — tiktok — medium — $500 — Improper Access Control - Generic
-- [1262434](reports/2022/1262434.md) Theme editor `oseid` parameter is leaked to third-party services through the `Referer` header which leads to somekind of storefront password bypass. — shopify — low — $500 — Improper Access Control - Generic
-- [1717626](reports/2022/1717626.md) Sub-Domain Takeover at   http://www.codefi.consensys.net/ — metamask — medium — $500 — Improper Access Control - Generic
-- [1724016](reports/2023/1724016.md) Download permissions can be changed by resharer — nextcloud — medium — $500 — Improper Access Control - Generic
-- [1257767](reports/2023/1257767.md) HTML Injection in the Invoice memos field — stripe — medium — $500 — Improper Access Control - Generic
-- [1356508](reports/2024/1356508.md) Read-only users can restore old versions — nextcloud — medium — $500 — Improper Access Control - Generic
-- [2381253](reports/2024/2381253.md) Ability to identify actual private from sandboxed programs using link hackerone.com/$handle/terms_acceptance_data.csv — security — medium — $500 — Improper Access Control - Generic
-- [2290680](reports/2024/2290680.md) Re-emergence of Security Vulnerability in Nextcloud Version 28 Previously Fixed in 25.0.4 — nextcloud — medium — $500 — Improper Access Control - Generic
-- [2447316](reports/2024/2447316.md) User can copy locked folders and gain access to the contents — nextcloud — medium — $500 — Improper Access Control - Generic
-- [1519099](reports/2022/1519099.md)  Renderers can obtain access to random bluetooth device without permission — ibb — low — $480 — Improper Access Control - Generic
-- [532836](reports/2022/532836.md) [com.exness.android.pa Android] Universal XSS in webview. Lead to steal user cookies — exness — low — $400 — Improper Access Control - Generic
-- [1914115](reports/2023/1914115.md) End-to-end encrypted file-drops can be made inaccessible — nextcloud — high — $400 — Improper Access Control - Generic
-- [1563139](reports/2022/1563139.md) Global default settings page is accessible to non-administrators — phabricator — - — $300 — Improper Access Control - Generic
-- [1584409](reports/2022/1584409.md) Deprecated owners.query API bypasses object view policy — phabricator — - — $300 — Improper Access Control - Generic
-- [998457](reports/2022/998457.md) Authentication token and CSRF token bypass — enjin — high — $300 — Improper Access Control - Generic
-- [2234736](reports/2024/2234736.md) Session Doesn't expire after 2fa and also other session can change passsword  — sidefx — low — $300 — Improper Access Control - Generic
-- [3620539](reports/2026/3620539.md) Public shares remain accessible via alternate endpoints after owner account is disabled — nextcloud — medium — $270 — Improper Access Control - Generic
-- [312647](reports/2018/312647.md) Gaining access to private topics using quoting feature — discourse — high — $256 — Improper Access Control - Generic
-- [304386](reports/2018/304386.md) Unrestricted access to https://██████.█████myteksi.net/ — grab — medium — $250 — Improper Access Control - Generic
-- [394516](reports/2018/394516.md) Stats Token doesn't expire after deactivating account — chaturbate — low — $250 — Improper Access Control - Generic
-- [1189174](reports/2021/1189174.md) End to end encryption folder locking is not properly protected — nextcloud — low — $250 — Improper Access Control - Generic
-- [1164854](reports/2022/1164854.md) Store Admin Page Accessible Without Authentication at http://www.grouplogic.com/ADMIN/store/index.cfm — acronis — medium — $250 — Improper Access Control - Generic
-- [1485500](reports/2023/1485500.md) File Read Vulnerability allows Attackers to Compromise S3 buckets using Prow — kubernetes — medium — $250 — Improper Access Control - Generic
-- [2067572](reports/2023/2067572.md) New AppPassword can be generated without password confirmation — nextcloud — high — $250 — Improper Access Control - Generic
-- [1965156](reports/2023/1965156.md) Text does not respect 'Allow download' permissions — nextcloud — low — $250 — Improper Access Control - Generic
-- [1878255](reports/2024/1878255.md) Nextcloud mail does not respect download permissions in shares — nextcloud — low — $250 — Improper Access Control - Generic
-- [2380133](reports/2026/2380133.md) Can download files on Android app without permission — nextcloud — low — $250 — Improper Access Control - Generic
-- [2012659](reports/2026/2012659.md) Spam & Clearance checks disabled with existing referenced Message-ID — basecamp — low — $250 — Improper Access Control - Generic
-- [673724](reports/2020/673724.md) Circle email-members have still access to a shared folder/file after they are removed from the circle — nextcloud — low — $200 — Improper Access Control - Generic
-- [1071918](reports/2021/1071918.md) Moderator user has access to owner's support portal and tickets — logitech — medium — $200 — Improper Access Control - Generic
-- [1450368](reports/2022/1450368.md) com.nextcloud.client bypass the protection lock in andoid app v 3.18.1 latest version. — nextcloud — low — $200 — Improper Access Control - Generic
-- [1538004](reports/2022/1538004.md) Read-only administrator can change agent update settings — acronis — medium — $200 — Improper Access Control - Generic
-- [3599383](reports/2026/3599383.md) Arbitrary Board Preference Injection via Deck Config API — nextcloud — medium — $200 — Improper Access Control - Generic
-- [998993](reports/2020/998993.md) User Able to Reopen a Ticket by Modify the Request — tiktok — low — $169 — Improper Access Control - Generic
-- [403603](reports/2018/403603.md) Private and group tokens per minute endpoint active for disabled users — chaturbate — low — $150 — Improper Access Control - Generic
-- [1194606](reports/2021/1194606.md) Virtual Data Room / Hide download on collabora is easy to bypass — nextcloud — high — $150 — Improper Access Control - Generic
-- [1578574](reports/2022/1578574.md) unauth mosquitto ( client emails, ips, license keys exposure ) — acronis — medium — $150 — Improper Access Control - Generic
-- [1724021](reports/2023/1724021.md) Secure view trivial to bypass — nextcloud — medium — $150 — Improper Access Control - Generic
-- [3040887](reports/2026/3040887.md) Users can modify tags on files that do not belong to them — nextcloud — medium — $150 — Improper Access Control - Generic
-- [3572848](reports/2026/3572848.md) Group restriction bypass via bearer token in user_oidc (SETTING_RESTRICT_LOGIN_TO_GROUPS not enforced in Backend::getCurrentUserId) — nextcloud — medium — $150 — Improper Access Control - Generic
-- [388515](reports/2018/388515.md) Access control issue -- [Allow file system access not validated when using session auth] — nextcloud — medium — $100 — Improper Access Control - Generic
-- [534541](reports/2019/534541.md) Combination of content provider allows private data disclosure — nextcloud — low — $100 — Improper Access Control - Generic
-- [447494](reports/2020/447494.md) Share recipient can modify a share's expiration date — nextcloud — medium — $100 — Improper Access Control - Generic
-- [819278](reports/2020/819278.md) Open S3 Bucket Accessible by any Aws User — greenhouse — low — $100 — Improper Access Control - Generic
-- [762271](reports/2020/762271.md) Guest users can change the confidentiality attribute on those issues that have been assigned to them — gitlab — low — $100 — Improper Access Control - Generic
-- [770711](reports/2020/770711.md) Forbidden access to https://apps-staging.pingone.com but "/packages.json" visible and full path disclosure — pingidentity — low — $100 — Improper Access Control - Generic
-- [1046697](reports/2021/1046697.md) ████. — omise — medium — $100 — Improper Access Control - Generic
-- [1210424](reports/2022/1210424.md) Federated editing allows iframing possibly malicious remotes — nextcloud — low — $100 — Improper Access Control - Generic
-- [1546726](reports/2022/1546726.md) Anonymous access control - Payments Status — omise — medium — $100 — Improper Access Control - Generic
-- [1615790](reports/2022/1615790.md) Any expired reset password link can still be used to reset the password — acronis — low — $100 — Improper Access Control - Generic
-- [1675014](reports/2022/1675014.md) Profile of disabled user stays accessible — nextcloud — low — $100 — Improper Access Control - Generic
-- [1691195](reports/2023/1691195.md) Missing rate limiting on password reset functionality allows to send lot of emails — nextcloud — low — $100 — Improper Access Control - Generic
-- [2107934](reports/2023/2107934.md) Admins can change authentication details of user configured external storage — nextcloud — low — $100 — Improper Access Control - Generic
-- [2120667](reports/2024/2120667.md)  Bypass password confirmation via Context-dependent access control (CDCA) — nextcloud — medium — $100 — Improper Access Control - Generic
-- [2388183](reports/2026/2388183.md) Easy way to create a new Deck board without permission  — nextcloud — - — $100 — Improper Access Control - Generic
-- [275443](reports/2017/275443.md) Missing robots exclusion header for user uploads — irccloud — low — $50 — Improper Access Control - Generic
-- [997514](reports/2020/997514.md) Bypass "Industry Documents" Validation — tiktok — low — $50 — Improper Access Control - Generic
-- [1963213](reports/2023/1963213.md) Subdomain takeover http://accessday.opn.ooo/ — omise — medium — $50 — Improper Access Control - Generic
-- [222080](reports/2017/222080.md) The email API to reset password is unlimited and can be used as a email bomb — nextcloud — low —  — Improper Access Control - Generic
-- [222660](reports/2017/222660.md) The email API to test email-server settings is unlimited and can be used as a email bomb — nextcloud — medium —  — Improper Access Control - Generic
-- [221948](reports/2017/221948.md) The mailbox verification API interface is unlimited and can be used as a mailbox bomb — phabricator — medium —  — Improper Access Control - Generic
-- [224095](reports/2017/224095.md) password reset email spamming — owncloud — low —  — Improper Access Control - Generic
-- [223434](reports/2017/223434.md) Improper access control when an added email address is deleted from authentication — weblate — high —  — Improper Access Control - Generic
-- [223846](reports/2017/223846.md) Access to completion page without performing any action — weblate — none —  — Improper Access Control - Generic
-- [229690](reports/2017/229690.md) Amazon S3 bucket misconfiguration (share) — eternal — - —  — Improper Access Control - Generic
-- [220445](reports/2017/220445.md) Race condition leads to duplicate payouts — security — low —  — Improper Access Control - Generic
-- [229417](reports/2017/229417.md) Design Flaw in session management of password reset  — weblate — - —  — Improper Access Control - Generic
-- [232994](reports/2017/232994.md) API Does Not Apply Access Controls to Translations — weblate — low —  — Improper Access Control - Generic
-- [227230](reports/2017/227230.md) API Webhooks Fire And Are Unlisted After Permissions Removed — shopify — low —  — Improper Access Control - Generic
-- [247225](reports/2017/247225.md) Session Duplication due to Broken Access Control — wakatime — high —  — Improper Access Control - Generic
-- [246838](reports/2017/246838.md) by pass rate limit exceed  — wakatime — - —  — Improper Access Control - Generic
-- [249337](reports/2017/249337.md) Non-functional 2FA recovery codes — legalrobot — none —  — Improper Access Control - Generic
-- [245340](reports/2017/245340.md) Bypassing Access control, changing owner's name in a private leaderboard — wakatime — medium —  — Improper Access Control - Generic
-- [247158](reports/2017/247158.md) Bypass OTP verification when placing Order — eternal — high —  — Improper Access Control - Generic
-- [260632](reports/2017/260632.md) Improper validation of parameters while creating issues — legalrobot — - —  — Improper Access Control - Generic
-- [258117](reports/2017/258117.md) RCE/LFI on test Jenkins instance due to improper authentication flow — snapchat — medium —  — Improper Access Control - Generic
-- [255651](reports/2017/255651.md) Unauthorized update of merchants' information via /php/merchant_details.php — eternal — high —  — Improper Access Control - Generic
-- [272596](reports/2017/272596.md) No Rate Limit (Leads to huge email flooding/email bombing) — aspen — medium —  — Improper Access Control - Generic
-- [265987](reports/2017/265987.md) Add another email address without verification — weblate — - —  — Improper Access Control - Generic
-- [273805](reports/2017/273805.md) Improper access control lead  To delete anyone comment — paragonie — medium —  — Improper Access Control - Generic
-- [276816](reports/2017/276816.md) No password confirmation on changing primary email address — inflection — none —  — Improper Access Control - Generic
-- [254211](reports/2017/254211.md) [www.zomato.com/dubai/gold] CRITICAL - Allowing arbitrary amount to become a GOLD Member — eternal — medium —  — Improper Access Control - Generic
-- [282176](reports/2017/282176.md) Unauthenticated hidden groups disclosure via Ajax groups search — wordpress — medium —  — Improper Access Control - Generic
-- [264090](reports/2017/264090.md) 2FA bypass - confirmation tokens don't expire — gsa_bbp — medium —  — Improper Access Control - Generic
-- [278151](reports/2017/278151.md) Content Spoofing @ https://irclogs.wordpress.org/ — wordpress — low —  — Improper Access Control - Generic
-- [271407](reports/2017/271407.md) Admin Access to a domain used for development and admin access to internal dashboards on that domain — eternal — - —  — Improper Access Control - Generic
-- [294201](reports/2018/294201.md) subdomain takeover at news-static.semrush.com — semrush — high —  — Improper Access Control - Generic
-- [309714](reports/2018/309714.md) [support.wordcamp.org] - publicly accessible .svn repository — wordpress — none —  — Improper Access Control - Generic
-- [275714](reports/2018/275714.md) Subdomain takeover on developer.openapi.starbucks.com — starbucks — high —  — Improper Access Control - Generic
-- [302997](reports/2018/302997.md) Unix domain socket and a path containing a null character — ruby — - —  — Improper Access Control - Generic
-- [302338](reports/2018/302338.md) The possibility that unintended file operation may be performed because some methods of `Dir` do not check NULL characters. — ruby — - —  — Improper Access Control - Generic
-- [302298](reports/2018/302298.md) Unintentional file creation caused at Tempfile with directory traversal — ruby — - —  — Improper Access Control - Generic
-- [273557](reports/2018/273557.md) ability to install paid themes for free — shopify — medium —  — Improper Access Control - Generic
-- [360825](reports/2018/360825.md) Origin IP found, Cloudflare bypassed — liberapay — medium —  — Improper Access Control - Generic
-- [358339](reports/2018/358339.md) File access control rules not enforced on image files — nextcloud — low —  — Improper Access Control - Generic
-- [368119](reports/2018/368119.md) [engineering.udemy.com] - Subdomain Takeover (ghost.io) — udemy — low —  — Improper Access Control - Generic
-- [380158](reports/2018/380158.md) svcardproxydevus.starbucks.com Subdomain take over — starbucks — high —  — Improper Access Control - Generic
-- [386351](reports/2018/386351.md) Users may still able to view chat room panel of password protected rooms — chaturbate — medium —  — Improper Access Control - Generic
-- [417453](reports/2018/417453.md) Cross-origin resource sharing: arbitrary origin trusted on chatws25.stream.highwebmedia.com — chaturbate — none —  — Improper Access Control - Generic
-- [372452](reports/2018/372452.md) CORS on (ws.infogram.com) — infogram — low —  — Improper Access Control - Generic
-- [221631](reports/2018/221631.md) [ux.shopify.com] Subdomain takeover — shopify — medium —  — Improper Access Control - Generic
-- [416123](reports/2018/416123.md) MemeCTF serial exploitation to local file read to Papertrail access via API-token leakage and more — h1-5411-ctf — high —  — Improper Access Control - Generic
-- [423286](reports/2018/423286.md) Sidekiq web UI (Ruby background processing) accessible unauthenticated via https://gift-test.starbucks.co.jp/sidekiq/busy — starbucks — medium —  — Improper Access Control - Generic
-- [394332](reports/2018/394332.md) [Клевер/Android] Небезопасный BroadcastReceiver позволяет создавать окно диалога в приложении посредством другого неавторизованного приложения — vkcom — low —  — Improper Access Control - Generic
-- [452920](reports/2018/452920.md) Import of repositories from GitHub is tied to username instead of immutable ID — liberapay — low —  — Improper Access Control - Generic
-- [457032](reports/2018/457032.md) Github wikis are editable by anyone  — nextcloud — medium —  — Improper Access Control - Generic
-- [457009](reports/2018/457009.md) Github wiki is editable by anyone — mariadb — medium —  — Improper Access Control - Generic
-- [369581](reports/2018/369581.md) HTTP PUT method enabled — ratelimited — critical —  — Improper Access Control - Generic
-- [460642](reports/2018/460642.md) HTTP PUT method enabled — ratelimited — critical —  — Improper Access Control - Generic
-- [461345](reports/2018/461345.md) Security issue: Github repo's wiki publicly editable — iandunn-projects — none —  — Improper Access Control - Generic
-- [460121](reports/2018/460121.md) Publicly editable GitHub wikis — liberapay — high —  — Improper Access Control - Generic
-- [461429](reports/2018/461429.md) Github repo's wiki publicly editable — paragonie — - —  — Improper Access Control - Generic
-- [345162](reports/2019/345162.md) Local File Download — ratelimited — critical —  — Improper Access Control - Generic
-- [471265](reports/2019/471265.md) unuse domain still in using at wechat by Starbucks East China — starbucks — critical —  — Improper Access Control - Generic
-- [470298](reports/2019/470298.md) [██████] Cross-origin resource sharing misconfiguration (CORS) — deptofdefense — high —  — Improper Access Control - Generic
-- [425314](reports/2019/425314.md) API request signature can be reused with other parameters/data than the original in certain cases — gatecoin — medium —  — Improper Access Control - Generic
-- [473742](reports/2019/473742.md) Bug in GraphQL and API integration leads to limited user address disclosure — starbucks — high —  — Improper Access Control - Generic
-- [490782](reports/2019/490782.md) Mssing Authorization on Private Message replies (BuddyPress) — wordpress — low —  — Improper Access Control - Generic
-- [462442](reports/2019/462442.md) Unauthorized access of Monero wallet by an unprivileged process — monero — high —  — Improper Access Control - Generic
-- [310185](reports/2019/310185.md) Removing a user from a private group doesn't remove him from group's project, if his project's role was changed — gitlab — medium —  — Improper Access Control - Generic
-- [423546](reports/2019/423546.md) H1514 Wholesale customer without checkout permission can complete purchases — shopify — medium —  — Improper Access Control - Generic
-- [439021](reports/2019/439021.md) Web cache deception attack - expose earning state information — semrush — low —  — Improper Access Control - Generic
-- [538651](reports/2019/538651.md) securitytemplate.site domain hijack — ed — medium —  — Improper Access Control - Generic
-- [330135](reports/2019/330135.md) S3 bucket unnecessarily discloses permissions — udemy — none —  — Improper Access Control - Generic
-- [499348](reports/2019/499348.md) Twitter lite(Android): Vulnerable to local file steal, Javascript injection, Open redirect  — x — critical —  — Improper Access Control - Generic
-- [472026](reports/2019/472026.md) The auto login link does not expire on changing email id — chaturbate — low —  — Improper Access Control - Generic
-- [577584](reports/2019/577584.md) ISteamAssets gives partners control over unrelated community market transactions — valve — high —  — Improper Access Control - Generic
-- [545052](reports/2019/545052.md) Github wikis are editable by anyone #Githubwikistakeover — curl — low —  — Improper Access Control - Generic
-- [322985](reports/2019/322985.md) Ability to reset password for account — upserve — critical —  — Improper Access Control - Generic
-- [423496](reports/2019/423496.md) H1514 Bypass Wholesale account signup restrictions — shopify — medium —  — Improper Access Control - Generic
-- [430249](reports/2019/430249.md) CORS Misconfiguration leading to Private Information Disclosure — ui — high —  — Improper Access Control - Generic
-- [491892](reports/2019/491892.md) Broken access control on apps  — rocket_chat — critical —  — Improper Access Control - Generic
-- [452854](reports/2019/452854.md) Expired reshare links allow access to all files in share — nextcloud — critical —  — Improper Access Control - Generic
-- [502593](reports/2019/502593.md) Attacker is able to access commit title and team member comments which are supposed to be private — gitlab — high —  — Improper Access Control - Generic
-- [634679](reports/2019/634679.md) Custom Field Attributes may be created and updated for customers with Custom Field Trial enabled — security — medium —  — Improper Access Control - Generic
-- [452559](reports/2019/452559.md) Possibility to overwrite any file in the vpe.cdn.vimeo.tv leads to the Stored XSS for the all customers on the embed.vhx.tv — vimeo — high —  — Improper Access Control - Generic
-- [629150](reports/2019/629150.md) any staff members have the ability to comment in [discounts] he/she can disable comment section it to other staff even the admin of the store — shopify — low —  — Improper Access Control - Generic
-- [460815](reports/2019/460815.md) Milestones leaked via search API — gitlab — low —  — Improper Access Control - Generic
-- [507172](reports/2019/507172.md) Able to bypass "Device credentials" Lock — nextcloud — low —  — Improper Access Control - Generic
-- [538008](reports/2019/538008.md) Add users to groups who have restricted group invites — wordpress — high —  — Improper Access Control - Generic
-- [522876](reports/2019/522876.md) In Dockerized Environments, Failing to Read config.php Grants Any Anonymous User Full Admin Access — nextcloud — high —  — Improper Access Control - Generic
-- [661977](reports/2019/661977.md) Github wikis are editable by anyone https://github.com/paragonie/password_lock/wiki — paragonie — medium —  — Improper Access Control - Generic
-- [667740](reports/2019/667740.md) Can register any mobile number in MFA without current code. — superhuman — low —  — Improper Access Control - Generic
-- [667739](reports/2019/667739.md) Previously created sessions continue being valid after MFA activation — superhuman — medium —  — Improper Access Control - Generic
-- [673384](reports/2019/673384.md) xmlrpc.php file enabled - data.gov — gsa_bbp — medium —  — Improper Access Control - Generic
-- [474798](reports/2019/474798.md) Subdomain takeover on healthyhackathon.khanacademy.org and hackweek.khanacademy.org — khanacademy — high —  — Improper Access Control - Generic
-- [540711](reports/2019/540711.md) Access Projects And create projects in gitlab pre production server — gitlab — low —  — Improper Access Control - Generic
-- [684099](reports/2019/684099.md) Periscope-all Firebase database takeover — x — critical —  — Improper Access Control - Generic
-- [526570](reports/2019/526570.md) Bypassing push rules via MRs created by Email — gitlab — medium —  — Improper Access Control - Generic
-- [687908](reports/2019/687908.md) Found Origin IP's Lead To Access To [ Grafana Instance , PgHero Instance [ Can SQL Injection ]   — omise — medium —  — Improper Access Control - Generic
-- [674741](reports/2019/674741.md) Examples directory is PUBLIC on https://████████mil, leading to multiple vulns — deptofdefense — critical —  — Improper Access Control - Generic
-- [698708](reports/2019/698708.md) Bypass report #416983 - Removed Staff members who had "Apps" permission can still modify flow app connections — shopify — medium —  — Improper Access Control - Generic
-- [473690](reports/2019/473690.md) доступ к com.vk.usersstore.UsersContentProvider, возможна утечка exchange_token на android < 21 — vkcom — low —  — Improper Access Control - Generic
-- [417360](reports/2019/417360.md) Thailand - a small number of SMB CCTV footage backup servers were accessible without authentication. — starbucks — medium —  — Improper Access Control - Generic
-- [258573](reports/2019/258573.md) Able to view Backend Database dur to improper authentication — deptofdefense — medium —  — Improper Access Control - Generic
-- [614355](reports/2019/614355.md) GraphQL query "namespace" leaks data — gitlab — medium —  — Improper Access Control - Generic
-- [667408](reports/2019/667408.md) Head pipeline leaked to unauthorized users via blocking merge request feature — gitlab — low —  — Improper Access Control - Generic
-- [676976](reports/2019/676976.md) Container scanning and Dependency scanning report leaked to unauthorized users — gitlab — medium —  — Improper Access Control - Generic
-- [708820](reports/2019/708820.md) Group search with Elastic search enable leaks unrelated data — gitlab — high —  — Improper Access Control - Generic
-- [692252](reports/2019/692252.md) Group search leaks private MRs, code, commits — gitlab — high —  — Improper Access Control - Generic
-- [633371](reports/2020/633371.md) Add store to new partner account without confirming email address. — shopify — medium —  — Improper Access Control - Generic
-- [736283](reports/2020/736283.md) open Firebase Database: msdict-dev.firebaseio.com — mobisystems_ltd — medium —  — Improper Access Control - Generic
-- [772778](reports/2020/772778.md) Disclosure of Users Information On Wordpress Api  [https://jitsi.org/] — 8x8-bounty — low —  — Improper Access Control - Generic
-- [761329](reports/2020/761329.md) Update App Store: Django account high jacking vulnerability — nextcloud — medium —  — Improper Access Control - Generic
-- [475114](reports/2020/475114.md) Github repo's wiki publicly editable — nextcloud — - —  — Improper Access Control - Generic
-- [777099](reports/2020/777099.md) [h1-415 2020] I got the flag — h1-ctf — critical —  — Improper Access Control - Generic
-- [781253](reports/2020/781253.md) [h1-415 2020] h1ctf{y3s_1m_c0sm1c_n0w} — h1-ctf — critical —  — Improper Access Control - Generic
-- [781265](reports/2020/781265.md) [h1-415 2020] Spent a week and failed at solving the last step. — h1-ctf — critical —  — Improper Access Control - Generic
-- [739858](reports/2020/739858.md) Able to download any hosted content on AWS S3 bucket(stripo) — stripo — low —  — Improper Access Control - Generic
-- [769058](reports/2020/769058.md) CORS misconfiguration which leads to the disclosure of certain data concerning the user. — semrush — low —  — Improper Access Control - Generic
-- [458696](reports/2020/458696.md) xmlrpc.php is enabled - Nextcloud — nextcloud — medium —  — Improper Access Control - Generic
-- [331302](reports/2020/331302.md) Improper protection of FileContentProvider — nextcloud — low —  — Improper Access Control - Generic
-- [781150](reports/2020/781150.md) HackerOne Pentesters can access any structured scope object through GraphQL node interface — security — high —  — Improper Access Control - Generic
-- [608656](reports/2020/608656.md) Disabled account can still use GraphQL endpoint — security — low —  — Improper Access Control - Generic
-- [314808](reports/2020/314808.md) Full account takeover — reverb — high —  — Improper Access Control - Generic
-- [739321](reports/2020/739321.md) User account compromised authentication bypass via oauth token impersonation — picsart — high —  — Improper Access Control - Generic
-- [781175](reports/2020/781175.md) Unauthenticated users can obtain information about Checklist objects with unclaimed ChecklistCheck objects — security — medium —  — Improper Access Control - Generic
-- [761617](reports/2020/761617.md) Information Disclosure FrontPage Configuration Information /_vti_inf.html in https://www.mtn.co.za/ — mtn_group — medium —  — Improper Access Control - Generic
-- [707748](reports/2020/707748.md) Subdomain takeover on mta1a1.spmail.uber.com — uber — medium —  — Improper Access Control - Generic
-- [788257](reports/2020/788257.md) "Secure View" aka "Hide Download" can be bypassed easily — nextcloud — high —  — Improper Access Control - Generic
-- [642515](reports/2020/642515.md) User can delete data in shared folders he's not autorized to access — nextcloud — medium —  — Improper Access Control - Generic
-- [777942](reports/2020/777942.md) Unrestricted access to any "connected pack" on docs — superhuman — medium —  — Improper Access Control - Generic
-- [764243](reports/2020/764243.md) API - Amazon S3 bucket misconfiguration — bcm — medium —  — Improper Access Control - Generic
-- [818848](reports/2020/818848.md) Read-only team members can read all properties of webhooks — security — low —  — Improper Access Control - Generic
-- [837400](reports/2020/837400.md) IDOR in the https://market.semrush.com/ — semrush — critical —  — Improper Access Control - Generic
-- [845677](reports/2020/845677.md) Sourcemaps and Unminified Source Code Exposed on Pages — imgur — medium —  — Improper Access Control - Generic
-- [683024](reports/2020/683024.md) Unrestricted File Upload — deptofdefense — critical —  — Improper Access Control - Generic
-- [648222](reports/2020/648222.md) [██████████] Unauthorized access to admin panel — deptofdefense — high —  — Improper Access Control - Generic
-- [733017](reports/2020/733017.md) CORS Misconfiguration Leads to Exposing User Data — deptofdefense — high —  — Improper Access Control - Generic
-- [809212](reports/2020/809212.md) No ACL on S3 Bucket in [https://www.██████████/] — deptofdefense — medium —  — Improper Access Control - Generic
-- [870709](reports/2020/870709.md) Unauthorised access to pagespeed global admin at https://webtools.paloalto.com/ — palo_alto_software — - —  — Improper Access Control - Generic
-- [761158](reports/2020/761158.md) SharePoint exposed web services in a  subdomain — mtn_group — medium —  — Improper Access Control - Generic
-- [837256](reports/2020/837256.md) Improper Access Control in Buddypress core allows reply,delete any user's activity — wordpress — medium —  — Improper Access Control - Generic
-- [796379](reports/2020/796379.md) [Critical] Insufficient Access Control On Registration Page of Webapps Website Allows Privilege Escalation to Administrator  — deptofdefense — critical —  — Improper Access Control - Generic
-- [889795](reports/2020/889795.md) Allows any user to share their "Root" level folder by sharing "." — nextcloud — none —  — Improper Access Control - Generic
-- [347296](reports/2020/347296.md) Docker Registry HTTP API v2 exposed in HTTP without authentication leads to docker images dumping and poisoning — semmle — critical —  — Improper Access Control - Generic
-- [418267](reports/2020/418267.md) Bypass Email activation on http://axa.dxi.eu — 8x8-bounty — high —  — Improper Access Control - Generic
-- [273099](reports/2020/273099.md) User with removed manage shops permissions is still able to make changes to a shop  — shopify — medium —  — Improper Access Control - Generic
-- [895798](reports/2020/895798.md) [H1-2006 2020] Bounty Pay CTF challenge — h1-ctf — critical —  — Improper Access Control - Generic
-- [894170](reports/2020/894170.md) [H1-2006 2020] Writeup — h1-ctf — - —  — Improper Access Control - Generic
-- [894174](reports/2020/894174.md) [H1-2006 2020] In-depth resolution of the h1-2006 CTF — h1-ctf — critical —  — Improper Access Control - Generic
-- [868146](reports/2020/868146.md) Unauthorised Account Detail Modification  — khanacademy — high —  — Improper Access Control - Generic
-- [889333](reports/2020/889333.md) [H1-2006 2020]  The Story of Making Bounty Hunters Happy — h1-ctf — - —  — Improper Access Control - Generic
-- [895778](reports/2020/895778.md) [H1-2006] CTF Writeup — h1-ctf — critical —  — Improper Access Control - Generic
-- [895202](reports/2020/895202.md) [H1-2006 2020] Multiple vulnerabilities allow to leak sensitive information  — h1-ctf — - —  — Improper Access Control - Generic
-- [804548](reports/2020/804548.md) [█████████] Administrative access to Oracle WebLogic Server using default credentials — deptofdefense — critical —  — Improper Access Control - Generic
-- [887167](reports/2020/887167.md) multiple email usage -my.stripo.email- — stripo — medium —  — Improper Access Control - Generic
-- [807915](reports/2020/807915.md)  SharePoint Web Services Exposed to Anonymous Access Users — deptofdefense — medium —  — Improper Access Control - Generic
-- [923759](reports/2020/923759.md) Edit Policy restriction does not prevent comments. — phabricator — medium —  — Improper Access Control - Generic
-- [937921](reports/2020/937921.md) app.lemlist.com : Admin Panel Access — lemlist — none —  — Improper Access Control - Generic
-- [915541](reports/2020/915541.md) Cross-Site WebSocket Hijacking Lead to Steal XSRF-TOKEN — stripo — high —  — Improper Access Control - Generic
-- [836081](reports/2020/836081.md) Insufficient access control on all BCRM instances leading to the ability to create admin accounts using the API — line — high —  — Improper Access Control - Generic
-- [885539](reports/2020/885539.md) Private list members disclosure via GraphQL — x — low —  — Improper Access Control - Generic
-- [745495](reports/2020/745495.md) Unauthenticated users can access all food.grammarly.io user's data — superhuman — low —  — Improper Access Control - Generic
-- [953866](reports/2020/953866.md) Unauthorized Access and updation of EMAIL settings of other user  at https://app.dropcontact.io/app/sponsorship/ by changing the " email " parameter. — dropcontact — high —  — Improper Access Control - Generic
-- [898841](reports/2020/898841.md) Password reset link not expired at Stocky App — shopify — - —  — Improper Access Control - Generic
-- [355859](reports/2020/355859.md) CRITICAL-CLICKJACKING at Yelp Reservations Resulting in exposure of victim Private Data (Email info) + Victim Credit Card MissUse.  — yelp — medium —  — Improper Access Control - Generic
-- [955286](reports/2020/955286.md) Graphql: Sorting the reports by jira_status field resulted to different value — security — low —  — Improper Access Control - Generic
-- [954512](reports/2020/954512.md) Cross-origin resource sharing misconfiguration (CORS) — brave — none —  — Improper Access Control - Generic
-- [790786](reports/2020/790786.md) Members from parent group keep their access level on a subgroup transfer and are invisible — gitlab — high —  — Improper Access Control - Generic
-- [972243](reports/2020/972243.md) Add apps to packages 0, 61, 62 with /store/ajaxpackagemerge — valve — high —  — Improper Access Control - Generic
-- [815547](reports/2020/815547.md) Unauthorized updates to extended_info properties in /store/ajaxpackagesave — valve — high —  — Improper Access Control - Generic
-- [874574](reports/2020/874574.md) Partner's non-verified business email change reflected into Shopify Collaborator Request — shopify — - —  — Improper Access Control - Generic
-- [947728](reports/2020/947728.md) staff can able to extend shopify trial period without admin permission — shopify — low —  — Improper Access Control - Generic
-- [860197](reports/2020/860197.md) A staff without export customers permissions can still export customers CSV file — shopify — - —  — Improper Access Control - Generic
-- [827816](reports/2020/827816.md) Missing server side controls when editing the board’s sharing permissions per user — nextcloud — high —  — Improper Access Control - Generic
-- [748375](reports/2020/748375.md) Transferring a public group to a private group doesn't remove code from the Elastichsearch API search result — gitlab — medium —  — Improper Access Control - Generic
-- [710006](reports/2020/710006.md) Elasticsearch leaks data through the notes scope — gitlab — medium —  — Improper Access Control - Generic
-- [455726](reports/2020/455726.md) Thailand - SNMP Publicly Accessible — starbucks — high —  — Improper Access Control - Generic
-- [1004007](reports/2020/1004007.md) ..; bypass leading to  tomcat scripts [Unauthenticated] — informatica — medium —  — Improper Access Control - Generic
-- [1011767](reports/2020/1011767.md) X-Forward-For Header allows to bypass access restrictions — yelp — medium —  — Improper Access Control - Generic
-- [1003455](reports/2020/1003455.md) Access to Unclassified / FOUO Advanced Motion Platform of █████████.mil — deptofdefense — medium —  — Improper Access Control - Generic
-- [999765](reports/2020/999765.md) Ticket Trick at https://account.acronis.com — acronis — high —  — Improper Access Control - Generic
-- [921717](reports/2020/921717.md) Improper access control to messages of Social app — nextcloud — medium —  — Improper Access Control - Generic
-- [920357](reports/2020/920357.md) Captcha checker "pd-captcha_form_SURVEYID" cookie is accepting any value — automattic — medium —  — Improper Access Control - Generic
-- [951230](reports/2020/951230.md) Can buy Atavist Magazine subscription for free — automattic — high —  — Improper Access Control - Generic
-- [915110](reports/2020/915110.md) No Email Checking at Invitation Confirmation Link leads to Account Takeover without User Interaction at CrowdSignal — automattic — critical —  — Improper Access Control - Generic
-- [1025217](reports/2020/1025217.md) Apparent ██████████ website is publicly exposed, suggests default account details on page and has expired SSL/TLS cert — deptofdefense — low —  — Improper Access Control - Generic
-- [1005374](reports/2020/1005374.md) CORS misconfiguration which leads to the disclosure  — deptofdefense — medium —  — Improper Access Control - Generic
-- [998981](reports/2020/998981.md) {███} It is posible download all information and files via S3 Bucket  Misconfiguration — deptofdefense — medium —  — Improper Access Control - Generic
-- [920403](reports/2020/920403.md)  SharePoint Web Services Exposed to Anonymous Access — deptofdefense — medium —  — Improper Access Control - Generic
-- [1027822](reports/2020/1027822.md) Unrestricted File Upload Leads to RCE on mobile.starbucks.com.sg — starbucks — critical —  — Improper Access Control - Generic
-- [1066790](reports/2020/1066790.md) Internal API endpoint is accesible for everyone — who-covid-19-mobile-app — medium —  — Improper Access Control - Generic
-- [837510](reports/2020/837510.md) Create an account on auth-sandbox.elastic.co with email @elastic.co or any other @domain.com — elastic — high —  — Improper Access Control - Generic
-- [1006524](reports/2020/1006524.md) CORS misconfiguration in TikTok ads portal  — tiktok — low —  — Improper Access Control - Generic
-- [1067533](reports/2021/1067533.md) Rate limit function bypass can leads to occur huge critical problem into website.  — trycourier — medium —  — Improper Access Control - Generic
-- [1049375](reports/2021/1049375.md) SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call — rocket_chat — critical —  — Improper Access Control - Generic
-- [1067912](reports/2021/1067912.md) A Visit from The Grinch ~ 'Twas the night before Hackmas... — h1-ctf — critical —  — Improper Access Control - Generic
-- [1069396](reports/2021/1069396.md) Hackyholidays [ h1-ctf] writeup [mission:- stop the grinch ] — h1-ctf — critical —  — Improper Access Control - Generic
-- [747726](reports/2021/747726.md) Bypassing Passcode/Device credentials — nextcloud — - —  — Improper Access Control - Generic
-- [906322](reports/2021/906322.md) Github wikis are editable by anyone https://github.com/nextcloud/bookmarks/wiki — nextcloud — - —  — Improper Access Control - Generic
-- [1051029](reports/2021/1051029.md) Public and secret api key leaked in JavaScript source — top_echelon_software — high —  — Improper Access Control - Generic
-- [1081211](reports/2021/1081211.md) [nextcloud.com] Control character allowed in Submit Question — nextcloud — medium —  — Improper Access Control - Generic
-- [1058015](reports/2021/1058015.md) Full account takeover on https://████████.mil — deptofdefense — critical —  — Improper Access Control - Generic
-- [867052](reports/2021/867052.md) Access Control: Inject tasks into other users decks — nextcloud — medium —  — Improper Access Control - Generic
-- [833735](reports/2021/833735.md) Broken Access Controls — acronis — none —  — Improper Access Control - Generic
-- [695041](reports/2021/695041.md) The authentication code when activating 2FA can be used again to log in — shopify — low —  — Improper Access Control - Generic
-- [1070889](reports/2021/1070889.md) [Bypass #870709] Unauthorised access to pagespeed global admin at https://webtools.paloalto.com/ — palo_alto_software — medium —  — Improper Access Control - Generic
-- [1028392](reports/2021/1028392.md) CVE-2020-6287  https://redapi2.acronis.com — acronis — critical —  — Improper Access Control - Generic
-- [293490](reports/2021/293490.md) [www.zomato.com] Leaking Email Addresses of merchants via reset password feature — eternal — - —  — Improper Access Control - Generic
-- [819911](reports/2021/819911.md) Knowledge Base Articles are Globally Modifiable via ██████ — deptofdefense — medium —  — Improper Access Control - Generic
-- [869450](reports/2021/869450.md) Support incident can be opened for any user via /███████ and PII leak via █████████ field — deptofdefense — high —  — Improper Access Control - Generic
-- [1061591](reports/2021/1061591.md) Acting under any different user via DB-stored credentials — nextcloud — high —  — Improper Access Control - Generic
-- [888261](reports/2021/888261.md) The password of a mail share is not set if the password is given when the share is created (Nextcloud < 18) — nextcloud — low —  — Improper Access Control - Generic
-- [805023](reports/2021/805023.md) Sensitive information of helpdesk is being leaked. — lark_technologies — medium —  — Improper Access Control - Generic
-- [995347](reports/2021/995347.md) param allows  any external resource to be downloadable | https://████████ — deptofdefense — high —  — Improper Access Control - Generic
-- [1121132](reports/2021/1121132.md) Account Confirmation bypass leads to acess some fucntionality  — acronis — medium —  — Improper Access Control - Generic
-- [980876](reports/2021/980876.md) [Fixed] KIS for macOS is vulnerable to AV bypass due to improper client authorization on XPC service — kaspersky — medium —  — Improper Access Control - Generic
-- [1137218](reports/2021/1137218.md) Access control issue on invoice documents downloading feature. — moneybird — low —  — Improper Access Control - Generic
-- [992618](reports/2021/992618.md) Improper Access Control - Generic on https://████ — deptofdefense — high —  — Improper Access Control - Generic
-- [1102780](reports/2021/1102780.md) bypassing dashboard without account + Information disclosure trough websockets  — nextcloud — high —  — Improper Access Control - Generic
-- [1087525](reports/2021/1087525.md) PI leakage By Brute Forcing and Phone number deleting without using password — x — medium —  — Improper Access Control - Generic
-- [1167767](reports/2021/1167767.md) Unexpected federated shares added via public link — nextcloud — medium —  — Improper Access Control - Generic
-- [587733](reports/2021/587733.md) Improper access control in place for "member only" groups via root.YUI_config.flickr.api.site_key — flickr — medium —  — Improper Access Control - Generic
-- [1183296](reports/2021/1183296.md) Subdomain Takeover At the Main Domain Of Your Site  — sifchain — low —  — Improper Access Control - Generic
-- [1175081](reports/2021/1175081.md) Full account takeover of any user through reset password — upchieve — critical —  — Improper Access Control - Generic
-- [1166500](reports/2021/1166500.md) Zero click account Takeover due to Api misconfiguration 🏂🎩 — upchieve — critical —  — Improper Access Control - Generic
-- [1198439](reports/2021/1198439.md) No Valid SPF Records/don't have DMARC record — upchieve — critical —  — Improper Access Control - Generic
-- [1169340](reports/2021/1169340.md) Improper Access Control on Lark Footer Feature — lark_technologies — high —  — Improper Access Control - Generic
-- [1195618](reports/2021/1195618.md) No Rate Limit On Forgot Password Page — kaspersky — low —  — Improper Access Control - Generic
-- [1167958](reports/2021/1167958.md) Nextcloud deck sharee search leaks searches to lookupserver by default — nextcloud — low —  — Improper Access Control - Generic
-- [1167919](reports/2021/1167919.md) Default Nextcloud server config and iOS Nextcloud client leak sharee searches to Nextcloud — nextcloud — low —  — Improper Access Control - Generic
-- [1129996](reports/2021/1129996.md) Create alias does not validate account id — nextcloud — medium —  — Improper Access Control - Generic
-- [1094063](reports/2021/1094063.md) Take over a mail account due missing validation of account id — nextcloud — medium —  — Improper Access Control - Generic
-- [1168528](reports/2021/1168528.md) Improper authorization on `/api/as/v1/credentials/` allows any App Search user to access all API keys and escalate privileges — elastic — high —  — Improper Access Control - Generic
-- [1167453](reports/2021/1167453.md) Add new development stores without permission — shopify — medium —  — Improper Access Control - Generic
-- [1195325](reports/2021/1195325.md) Default Admin Username and Password on █████ Server at █████████mil — deptofdefense — critical —  — Improper Access Control - Generic
-- [1173670](reports/2021/1173670.md) Trusted server shared secret stored unencrypted in the database — nextcloud — low —  — Improper Access Control - Generic
-- [1026146](reports/2021/1026146.md) Unauthorized access to admin panel of the Questionmark Perception system at https://██████████ — deptofdefense — critical —  — Improper Access Control - Generic
-- [1094702](reports/2021/1094702.md) Theft of arbitrary files in LINE Lite client for Android — line — medium —  — Improper Access Control - Generic
-- [1167753](reports/2021/1167753.md) Add new managed stores without permission — shopify — medium —  — Improper Access Control - Generic
-- [1245529](reports/2021/1245529.md) No Rate Limit On Forgot Password Page — acronis — medium —  — Improper Access Control - Generic
-- [1271710](reports/2021/1271710.md) Broken Authentication and Session Management lead to take over account — phabricator — high —  — Improper Access Control - Generic
-- [1210043](reports/2021/1210043.md) Enumerate all the class codes via google dorking  — khanacademy — high —  — Improper Access Control - Generic
-- [313457](reports/2021/313457.md) Publicly accessible Continuous Integration Tool — snapchat — critical —  — Improper Access Control - Generic
-- [1218680](reports/2021/1218680.md) Improper authorization on `/api/as/v1/credentials/` for  Dev Role User with Limited Engine Access — elastic — high —  — Improper Access Control - Generic
-- [1202590](reports/2021/1202590.md) Webauthn tokens are not removed on user deletion — nextcloud — medium —  — Improper Access Control - Generic
-- [1173598](reports/2021/1173598.md) S3 bucket listing/download — deptofdefense — medium —  — Improper Access Control - Generic
-- [824802](reports/2021/824802.md) URN Request bypass ACL Checks — ibb — critical —  — Improper Access Control - Generic
-- [1192460](reports/2021/1192460.md) A deactivated user can access data through GraphQL — gitlab — medium —  — Improper Access Control - Generic
-- [1283871](reports/2021/1283871.md) Bypass of the installation sandbox by injecting keystrokes with TIOCSTI — homebrew — low —  — Improper Access Control - Generic
-- [1312365](reports/2021/1312365.md) Subdomain takeover due to non registered TLD [ ██████████.█████.██████.com ] — affirm — low —  — Improper Access Control - Generic
-- [1095612](reports/2021/1095612.md) Node Validation Admission does not observe all oldObject fields — kubernetes — medium —  — Improper Access Control - Generic
-- [1061664](reports/2021/1061664.md) Access to alerta.khanacademy.org leak sensitive data  — khanacademy — critical —  — Improper Access Control - Generic
-- [1257428](reports/2021/1257428.md) Create free Shopify application credits. — shopify — medium —  — Improper Access Control - Generic
-- [975212](reports/2021/975212.md) Access to microtransaction sales data for lots of apps from 2014 to present at /valvefinance/sanity/ — valve — critical —  — Improper Access Control - Generic
-- [1167029](reports/2021/1167029.md) Broken Authendication And Session Management — reddit — - —  — Improper Access Control - Generic
-- [1276733](reports/2021/1276733.md) S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.amazonaws.com) — reddit — low —  — Improper Access Control - Generic
-- [1248852](reports/2021/1248852.md) Misuse of groups feature allows workspace members to join private channels without being invited — slack — high —  — Improper Access Control - Generic
-- [1298902](reports/2021/1298902.md) Outsider can affect Upvote Percentage of private subreddit post by calling /api/vote API — reddit — low —  — Improper Access Control - Generic
-- [1329792](reports/2021/1329792.md) AWS subdomain takeover of www.███████ — deptofdefense — high —  — Improper Access Control - Generic
-- [1331361](reports/2021/1331361.md) Broken Link Hijacking on kubernetes.io Documentation — kubernetes — low —  — Improper Access Control - Generic
-- [1394910](reports/2021/1394910.md) Unauthenticated Access to Admin Panel Functions at https://██████████/████████ — deptofdefense — critical —  — Improper Access Control - Generic
-- [1397564](reports/2021/1397564.md) Unauthenticated Access to Admin Panel Functions at https://███████/███ — deptofdefense — critical —  — Improper Access Control - Generic
-- [1394982](reports/2021/1394982.md) Unathorised access to admin endpoint on plus-website-staging5.shopifycloud.com — shopify — medium —  — Improper Access Control - Generic
-- [1398617](reports/2021/1398617.md) Broken Github Link Used in deployment docs of "github.com/kubernetes/kompose" — kubernetes — medium —  — Improper Access Control - Generic
-- [1398572](reports/2021/1398572.md) Broken Link Takeover from kubernetes.io docs — kubernetes — low —  — Improper Access Control - Generic
-- [1398706](reports/2021/1398706.md) Google storage bucket takeover which is used to load JS file in dashboard.html in "github.com/kubernetes/release" which can lead to XSS — kubernetes — medium —  — Improper Access Control - Generic
-- [968742](reports/2021/968742.md) Password reset by malicious input on air.line.me — line — - —  — Improper Access Control - Generic
-- [969605](reports/2021/969605.md) Developer uploaded files missing authentication on LINE GAME Developers site(gdc.game.line.me) — line — high —  — Improper Access Control - Generic
-- [1290170](reports/2021/1290170.md) Access to images and videos in drafts on LINE BLOG — line — medium —  — Improper Access Control - Generic
-- [1305432](reports/2021/1305432.md) Bot setting information leakage in OpenChat room — line — low —  — Improper Access Control - Generic
-- [1285226](reports/2022/1285226.md) Improper access control for users with expired password, giving the user full access through API and Git — gitlab — medium —  — Improper Access Control - Generic
-- [1124974](reports/2022/1124974.md) Attacker Can Access to any Ticket Support on https://www.devicelock.com/support/ — acronis — medium —  — Improper Access Control - Generic
-- [1022048](reports/2022/1022048.md) Critically Sensitive Spring Boot Endpoints Exposed — semrush — critical —  — Improper Access Control - Generic
-- [409237](reports/2022/409237.md) Broken Authentication — deptofdefense — high —  — Improper Access Control - Generic
-- [1470076](reports/2022/1470076.md) Normal User is able to EXPORT Feature Usage Statistics — lark_technologies — medium —  — Improper Access Control - Generic
-- [1492447](reports/2022/1492447.md) Public Jenkins instance with /script enabled — ibm — critical —  — Improper Access Control - Generic
-- [1472721](reports/2022/1472721.md) IDOR at https://demo.sftool.gov/TwsHome/ScorecardManage/ via scorecard name — gsa_vdp — high —  — Improper Access Control - Generic
-- [1493007](reports/2022/1493007.md) Broken access control, can lead to legitimate user data loss — deptofdefense — high —  — Improper Access Control - Generic
-- [1455987](reports/2022/1455987.md) Improper Implementation of SDK Allows Universal XSS in Webview Leading to Account Takeover — exness — low —  — Improper Access Control - Generic
-- [1486820](reports/2022/1486820.md) Invitation Email is resent as a Reminder after invalidating pending email invites — mattermost — low —  — Improper Access Control - Generic
-- [1084638](reports/2022/1084638.md) [h1-2102] Improper Access Control at https://shopify.plus/[id]/users/api in operation UpdateOrganizationUserRole — shopify — medium —  — Improper Access Control - Generic
-- [1370749](reports/2022/1370749.md) After changing the storefront password, the preview link is still valid — shopify — low —  — Improper Access Control - Generic
-- [1442118](reports/2022/1442118.md) Container escape on public GitLab CI runners — gitlab — high —  — Improper Access Control - Generic
-- [1525578](reports/2022/1525578.md) Github Account Takeover which is used as gradle vcs in "github.com/palantir/gradle-launch-config-plugin" — palantir_public — low —  — Improper Access Control - Generic
-- [1566462](reports/2022/1566462.md) error parse uri path in curl — curl — high —  — Improper Access Control - Generic
-- [1222873](reports/2022/1222873.md) Sensitive files/ data exists  post deletion of user account — nextcloud — low —  — Improper Access Control - Generic
-- [1494308](reports/2022/1494308.md) Waitlist bypass for accessing SIGN.PLUS Beta — alohi — low —  — Improper Access Control - Generic
-- [1434967](reports/2022/1434967.md) Github Account Takeover from Docs page of `kubernetes-csi.github.io` — kubernetes — low —  — Improper Access Control - Generic
-- [1375393](reports/2022/1375393.md) "External status checks" can be accepted by users below developer access if the user is either author or assignee of the target merge request — gitlab — medium —  — Improper Access Control - Generic
-- [1548067](reports/2022/1548067.md) Unauthorized Access to Internal Server Panel without Authentication — deptofdefense — medium —  — Improper Access Control - Generic
-- [1085042](reports/2022/1085042.md) [h1-2102] Improper Access Control at https://shopify.plus/[id]/users/api in operation UpdateOrganizationUserTfaEnforcement — shopify — medium —  — Improper Access Control - Generic
-- [1439355](reports/2022/1439355.md) Github base action takeover which is used in `github.com/Shopify/unity-buy-sdk` — shopify — low —  — Improper Access Control - Generic
-- [1654145](reports/2022/1654145.md) Open S3 Bucket Accessible by any Aws User — gocd — none —  — Improper Access Control - Generic
-- [1637577](reports/2022/1637577.md) Found Origin IP's lead to access to gitlab — gitlab — medium —  — Improper Access Control - Generic
-- [1567186](reports/2022/1567186.md) One-click account hijack for anyone using Apple sign-in with Reddit, due to response-type switch + leaking href to XSS on www.redditmedia.com — reddit — critical —  — Improper Access Control - Generic
-- [1647287](reports/2022/1647287.md) Disabling context isolation, nodeIntegrationInSubFrames using an unauthorised frame. — ibb — medium —  — Improper Access Control - Generic
-- [1464168](reports/2022/1464168.md) IDOR allowing to read another user's token on the Social Media Ads service — semrush — high —  — Improper Access Control - Generic
-- [1297480](reports/2022/1297480.md) Default Login Credentials on https://broadbandmaps.mtn.com.gh/  — mtn_group — critical —  — Improper Access Control - Generic
-- [1669176](reports/2022/1669176.md) Unauthorized access — gitlab — medium —  — Improper Access Control - Generic
-- [1618021](reports/2022/1618021.md) Enable 2Fa verification without verifying email — cloudflare — medium —  — Improper Access Control - Generic
-- [745171](reports/2022/745171.md) Unprotected ██████ and Test site API Exposes Documents, Credentials, and Emails in ██████████ Proposal System — deptofdefense — high —  — Improper Access Control - Generic
-- [1591412](reports/2022/1591412.md) Unauthenticated IP allowlist bypass when accessing job artifacts through gitlab pages at `{group_id}.gitlab.io` — gitlab — medium —  — Improper Access Control - Generic
-- [1632921](reports/2022/1632921.md) DNS rebinding in --inspect (insufficient fix of CVE-2022-32212 affecting macOS devices) — nodejs — high —  — Improper Access Control - Generic
-- [1521336](reports/2022/1521336.md) Staff can create workflows in Shopify Admin without apps permission — shopify — medium —  — Improper Access Control - Generic
-- [1624374](reports/2022/1624374.md) Broken access discloses users and PII at https://███████ [HtUS] — deptofdefense — high —  — Improper Access Control - Generic
-- [1690548](reports/2022/1690548.md) Authentication bypass leads to Information Disclosure at  U.S Air Force "https://███" — deptofdefense — high —  — Improper Access Control - Generic
-- [804534](reports/2022/804534.md) Access to private file's of helpdesk. — lark_technologies — medium —  — Improper Access Control - Generic
-- [1677541](reports/2022/1677541.md) Fully TaxJar account control and ability to disclose and modify business account settings Due to Broken Access Control in /current_user_data — stripe — medium —  — Improper Access Control - Generic
-- [1533220](reports/2022/1533220.md) Ability to View Non-Permitted Admin Log — lark_technologies — medium —  — Improper Access Control - Generic
-- [1335070](reports/2022/1335070.md) Removed user can still view comments on the file/documents. — lark_technologies — medium —  — Improper Access Control - Generic
-- [1670304](reports/2022/1670304.md) Card requirement bypass for business trial — krisp — low —  — Improper Access Control - Generic
-- [1700896](reports/2022/1700896.md) access nagios dashboard using default credentials in ** omon1.fpki.gov, 3.220.248.203** — gsa_vdp — critical —  — Improper Access Control - Generic
-- [1080700](reports/2022/1080700.md) Viewer is able to leak the previous versions of the file — lark_technologies — medium —  — Improper Access Control - Generic
-- [1074420](reports/2022/1074420.md) IDOR Allows Viewer to Delete Bin's Files — lark_technologies — medium —  — Improper Access Control - Generic
-- [1021460](reports/2022/1021460.md) Privilege Escalation to All-staff group — lark_technologies — medium —  — Improper Access Control - Generic
-- [1025881](reports/2022/1025881.md) Accessing/Editing Folders of Other Users in the Orginisation. — lark_technologies — high —  — Improper Access Control - Generic
-- [1711318](reports/2022/1711318.md) Archived / Deleted / Private Poll Can Be Viewed by Another Users [Crowdsignal WordPress plugins] — automattic — low —  — Improper Access Control - Generic
-- [1762927](reports/2022/1762927.md) api keys leaked — reddit — medium —  — Improper Access Control - Generic
-- [1596663](reports/2022/1596663.md) Admin can create a hidden admin account  which even the owner can not detect and remove and do administrative actions on the application. — reddit — high —  — Improper Access Control - Generic
-- [1767771](reports/2022/1767771.md) Able to take over .zyrosite.com subdomains via `/v3/publish/connect-domain-hostinger` API endpoint — hostinger — low —  — Improper Access Control - Generic
-- [1783001](reports/2022/1783001.md) Ability to change permissions across seller platform — tiktok — medium —  — Improper Access Control - Generic
-- [1653676](reports/2022/1653676.md) [MK8DX] Improper verification of Competition creation allows to create "Official" competitions — nintendo — high —  — Improper Access Control - Generic
-- [1672614](reports/2022/1672614.md) [Broken Access Control ] Unauthorized Linking accounts & Linked Accounts info DIsclosure — stripe — low —  — Improper Access Control - Generic
-- [1679124](reports/2022/1679124.md) Unauthorized Canceling/Unsubscribe TaxJar account & Payment information DIsclosure — stripe — medium —  — Improper Access Control - Generic
-- [1690427](reports/2022/1690427.md) Managing Pages  — github — medium —  — Improper Access Control - Generic
-- [1596459](reports/2022/1596459.md) Talk Android broadcast receiver is not protected by broadcastPermission allowing malicious apps to communicate — nextcloud — low —  — Improper Access Control - Generic
-- [1745766](reports/2022/1745766.md) Disabled download shares still allow download through preview images — nextcloud — low —  — Improper Access Control - Generic
-- [1784645](reports/2023/1784645.md) Passcode bypass on Talk Android app — nextcloud — low —  — Improper Access Control - Generic
-- [958459](reports/2023/958459.md) Cross Origin Resource Sharing Misconfiguration — acronis — medium —  — Improper Access Control - Generic
-- [1732595](reports/2023/1732595.md) Github app Privilege Escalation to Administrator/Owner of the Organization  — github — high —  — Improper Access Control - Generic
-- [1667998](reports/2023/1667998.md) 1 click Account takeover via deeplink in [com.kayak.android] — kayak — critical —  — Improper Access Control - Generic
-- [1711938](reports/2023/1711938.md) Github Apps can use Scoped-User-To-Server Tokens to Obtain Full Access to User's Projects in Project V2 GraphQL api — github — high —  — Improper Access Control - Generic
-- [1609955](reports/2023/1609955.md) Improper Access Control in Ali Express Importer — judgeme — medium —  — Improper Access Control - Generic
-- [1486310](reports/2023/1486310.md) admin.8x8.vc: Member users with no permission can integrate email to connect calendar via GET /meet-external/spot-roomkeeper/v1/calendar/auth/init?.. — 8x8-bounty — high —  — Improper Access Control - Generic
-- [1479894](reports/2023/1479894.md) jaas.8x8.vc: Removed users can still have READ/WRITE access to the workspace via different API endpoints — 8x8-bounty — high —  — Improper Access Control - Generic
-- [1473071](reports/2023/1473071.md) connect.8x8.com: deactivated users remain access to /api/v1/users/UUID/roles — 8x8-bounty — high —  — Improper Access Control - Generic
-- [1474536](reports/2023/1474536.md) connect.8x8.com: admin user can send invites on behalf of another admin user via POST /api/v1/users/<User ID>/invites — 8x8-bounty — high —  — Improper Access Control - Generic
-- [1757663](reports/2023/1757663.md) Low authorization level at server side API operation e2e.updateGroupKey, let an attacker break the E2E architecture. — rocket_chat — high —  — Improper Access Control - Generic
-- [1714767](reports/2023/1714767.md) Upload and delete files in debug page without access control. — deptofdefense — high —  — Improper Access Control - Generic
-- [1704035](reports/2023/1704035.md) AWS Credentials Disclosure at ███  — deptofdefense — medium —  — Improper Access Control - Generic
-- [1771149](reports/2023/1771149.md) CORS Misconfiguration in https://████████/accounts/login/ — deptofdefense — medium —  — Improper Access Control - Generic
-- [1121896](reports/2023/1121896.md) Verifying email bypass — stripe — low —  — Improper Access Control - Generic
-- [1868473](reports/2023/1868473.md) Scope information is leaked when visiting policy scopes tab of any External Program — security — medium —  — Improper Access Control - Generic
-- [1804174](reports/2023/1804174.md) Improper Access Control on Media Wiki allows an attackers to restart installation on DoD asset — deptofdefense — medium —  — Improper Access Control - Generic
-- [1850407](reports/2023/1850407.md) Chat room member disclosure via autocomplete API — nextcloud — medium —  — Improper Access Control - Generic
-- [1806387](reports/2023/1806387.md) Accessing unauthorized administration pages and seeing admin password - speakerkit.state.gov — us-department-of-state — high —  — Improper Access Control - Generic
-- [986679](reports/2023/986679.md) Debugging panel exposure — line — low —  — Improper Access Control - Generic
-- [1847368](reports/2023/1847368.md) Full Passcode bypass on Nextcloud App iOS — nextcloud — low —  — Improper Access Control - Generic
-- [337755](reports/2023/337755.md) Can delete other user's post and company page post — linkedin — - —  — Improper Access Control - Generic
-- [1525309](reports/2023/1525309.md) A malicious actor could rotate tokens of a victim, given that he knows the victim's token ID — cloudflare — high —  — Improper Access Control - Generic
-- [1668258](reports/2023/1668258.md) Reentrancy attack in eth-monero atomic swap — monero — - —  — Improper Access Control - Generic
-- [992280](reports/2023/992280.md) Improper Access Control - Generic — rocket_chat — low —  — Improper Access Control - Generic
-- [1791558](reports/2023/1791558.md) S3 Bucket Takeover : brave-apt — brave — medium —  — Improper Access Control - Generic
-- [1835133](reports/2023/1835133.md) S3 Bucket Takeover  "brave-browser-rpm-staging-release-test" — brave — - —  — Improper Access Control - Generic
-- [1943117](reports/2023/1943117.md) Cache purge requests are not authenticated — fastly-vdp — none —  — Improper Access Control - Generic
-- [1911568](reports/2023/1911568.md) Unauthenticated cache purging — fastly-vdp — none —  — Improper Access Control - Generic
-- [1745755](reports/2023/1745755.md) Hide download previews are accessible without a watermark — nextcloud — low —  — Improper Access Control - Generic
-- [1788222](reports/2023/1788222.md) Document content of files can be obtained through Collabora for files of other users — nextcloud — medium —  — Improper Access Control - Generic
-- [1869184](reports/2023/1869184.md) LDAP anonymous access enabled at certrep.pki.state.gov:389 — us-department-of-state — medium —  — Improper Access Control - Generic
-- [1801527](reports/2023/1801527.md) Delete any LinkedIn comment on learning API of other users — linkedin — medium —  — Improper Access Control - Generic
-- [1937235](reports/2023/1937235.md) LDAP Server NULL Bind Connection Information Disclosure — deptofdefense — high —  — Improper Access Control - Generic
-- [1895976](reports/2023/1895976.md) Users can set up workflows using restricted and invisible system tags — nextcloud — medium —  — Improper Access Control - Generic
-- [1966262](reports/2023/1966262.md) Huge amount of Subdomains Takeovers at Reddit.com — reddit — medium —  — Improper Access Control - Generic
-- [1918362](reports/2023/1918362.md) Any one can view collaborater email address via  path /reports/<id>/participants  — security — low —  — Improper Access Control - Generic
-- [1990338](reports/2023/1990338.md) Leaks of username and password leads to CVE-2018-18862 exploitation — deptofdefense — high —  — Improper Access Control - Generic
-- [1841408](reports/2023/1841408.md) Error in  Booking an appointment reveals the full path of the website — nextcloud — low —  — Improper Access Control - Generic
-- [1959540](reports/2023/1959540.md) ' Full Account Takeover ' at █████ — mars — critical —  — Improper Access Control - Generic
-- [1989884](reports/2023/1989884.md) Docker Registry without authentication leads to docker images download — deptofdefense — medium —  — Improper Access Control - Generic
-- [1960107](reports/2023/1960107.md) Rider can forcefully get passenger's order accepted resulting in multiple impacts including PII reveal  and more mentioned in the report. — indrive — high —  — Improper Access Control - Generic
-- [1959219](reports/2023/1959219.md) Banned user still able to invited to reports as a collabrator and reset the password — security — medium —  — Improper Access Control - Generic
-- [1987011](reports/2023/1987011.md) [Hubs] - Broken access control in placing objects in hubs room — mozilla — medium —  — Improper Access Control - Generic
-- [1966499](reports/2023/1966499.md) fs module's file watching is not restricted by --allow-fs-read — nodejs — medium —  — Improper Access Control - Generic
-- [1966492](reports/2023/1966492.md) fs.openAsBlob() bypasses permission system — nodejs — medium —  — Improper Access Control - Generic
-- [1962701](reports/2023/1962701.md) Process-based permissions can be bypassed with the "inspector" module.   — nodejs — high —  — Improper Access Control - Generic
-- [2088808](reports/2023/2088808.md) Disavowed an email without any authentication — liberapay — medium —  — Improper Access Control - Generic
-- [2047168](reports/2023/2047168.md) Any (non-admin) user from an instance can destroy any (user and/or global) external filesystem — nextcloud — medium —  — Improper Access Control - Generic
-- [1587246](reports/2023/1587246.md) Improper access control on Linkedin Page — linkedin — low —  — Improper Access Control - Generic
-- [2096271](reports/2023/2096271.md) Staff and Triage can modify the initial post of a report, including of already disclosed reports — security — medium —  — Improper Access Control - Generic
-- [2055081](reports/2023/2055081.md) Google dork lead to unsubscribe anyone from all Banfield emails — mars — low —  — Improper Access Control - Generic
-- [2082528](reports/2023/2082528.md) Adobe ColdFusion - Access Control Bypass [CVE-2023-38205] at ██████ — deptofdefense — high —  — Improper Access Control - Generic
-- [1808079](reports/2023/1808079.md) Permissions not respected when copying entire group folders — nextcloud — medium —  — Improper Access Control - Generic
-- [2051224](reports/2023/2051224.md) fs.statfs bypasses Permission Model — nodejs — low —  — Improper Access Control - Generic
-- [1995595](reports/2023/1995595.md) Response Manipulation to enable Account recovery key with out current password — mozilla — - —  — Improper Access Control - Generic
-- [2139190](reports/2023/2139190.md) IDOR: Authorization Bypass in LockReport Mutation for public reports — security — medium —  — Improper Access Control - Generic
-- [1805779](reports/2023/1805779.md) 2FA BYPASS — cloudflare — high —  — Improper Access Control - Generic
-- [2086301](reports/2023/2086301.md) Permanent CASB Integration Takeover due to Improper Access Controls+Confused Deputy Problem — cloudflare — high —  — Improper Access Control - Generic
-- [2120609](reports/2023/2120609.md) Circuit Breaker Authorization Issue — cosmos — medium —  — Improper Access Control - Generic
-- [1832126](reports/2023/1832126.md) Existance of calendars and addressbooks can be checked by unauthenticated users  — nextcloud — low —  — Improper Access Control - Generic
-- [1927360](reports/2023/1927360.md) Previously created sessions continue being valid after 2FA activation — wordpress — low —  — Improper Access Control - Generic
-- [2078707](reports/2023/2078707.md) Exposing Django Debug Panel and Sensitive Infrastructure Information at https://dev.fxprivaterelay.nonprod.cloudops.mozgcp.net — mozilla — low —  — Improper Access Control - Generic
-- [2081744](reports/2023/2081744.md) Deny Admin from Editing LinkedIn Company Page using Gen Form Visibility via POST /voyager/api/voyagerOrganizationDashCompanies/{id} — linkedin — medium —  — Improper Access Control - Generic
-- [2180018](reports/2023/2180018.md) Information Disclosure FrontPage Configuration Information — deptofdefense — medium —  — Improper Access Control - Generic
-- [1948506](reports/2023/1948506.md) Improper Access Control allows OTP bypass — lark_technologies — medium —  — Improper Access Control - Generic
-- [2144868](reports/2023/2144868.md) CVE-2023-40611: Apache Airflow Dag Runs Broken Access Control Vulnerability — ibb — low —  — Improper Access Control - Generic
-- [2190808](reports/2023/2190808.md) User automatically logged in as Sys Admin user on https://███/Administration/Administration.aspx — deptofdefense — critical —  — Improper Access Control - Generic
-- [2212627](reports/2023/2212627.md) Delete external storage of any user — nextcloud — high —  — Improper Access Control - Generic
-- [2203432](reports/2023/2203432.md) Organization members can delete reports in teams they have no access to — security — medium —  — Improper Access Control - Generic
-- [2192984](reports/2023/2192984.md) Unauthenticated Remote Access to Testing Endpoint — ibm — critical —  — Improper Access Control - Generic
-- [2090435](reports/2023/2090435.md) Adobe ColdFusion Access Control Bypass - CVE-2023-38205 — deptofdefense — high —  — Improper Access Control - Generic
-- [2248781](reports/2023/2248781.md) Unauthenticated File Read Adobe ColdFusion — deptofdefense — high —  — Improper Access Control - Generic
-- [2247231](reports/2023/2247231.md) Unauthorized access to Argo dashboard on █████ — deptofdefense — medium —  — Improper Access Control - Generic
-- [2262365](reports/2023/2262365.md) Default Admin Username and Password on ███ — deptofdefense — critical —  — Improper Access Control - Generic
-- [1897443](reports/2024/1897443.md) 1 Click to 'Close Account and Refund' via POSTMESSAGE — tiktok — medium —  — Improper Access Control - Generic
-- [2209433](reports/2024/2209433.md) [PATs] Token with Read-Only permissions on Issues able to modify issue comments using content write permission — github — medium —  — Improper Access Control - Generic
-- [2184950](reports/2024/2184950.md) [PATs] Ability to leak comments from issues without ANY "Issues" repo permissions by utilizing "Pull Request" permissions — github — medium —  — Improper Access Control - Generic
-- [2040756](reports/2024/2040756.md) An attacker can submit a Pentest Opportunity and change the status of the opportunity from submitted to in_review or reviewed — security — medium —  — Improper Access Control - Generic
-- [2197796](reports/2024/2197796.md) GHES Management console EoP (editor to site admin) — github — high —  — Improper Access Control - Generic
-- [1892888](reports/2024/1892888.md) Users can access exams in course without having to subscribe to PREMIUM — linkedin — medium —  — Improper Access Control - Generic
-- [2312029](reports/2024/2312029.md) View Titles of Private Reports with pending email invitation — security — high —  — Improper Access Control - Generic
-- [1084865](reports/2024/1084865.md) [h1-2102] [Oberlo] Least privileged user can cancel account owner's subscription via POST on  /payments/subscribe  — shopify — low —  — Improper Access Control - Generic
-- [1820953](reports/2024/1820953.md) Non-store owners can transfer Shopify-managed domain to another domain provider — shopify — medium —  — Improper Access Control - Generic
-- [2327238](reports/2024/2327238.md) Lack of Tenant Scoping Enables Limited Cross-Tenant Data Querying and Mutation — enjin — critical —  — Improper Access Control - Generic
-- [2184872](reports/2024/2184872.md) Exposed CDN access token allows modification of all newly uploaded Snapmatic photos — rockstargames — medium —  — Improper Access Control - Generic
-- [1933304](reports/2024/1933304.md) IBM Maximo Asset Management could allow a remote attacker to bypass authentication due to improper access controls — ibm — medium —  — Improper Access Control - Generic
-- [2257156](reports/2024/2257156.md) Improper handling of wildcards in --allow-fs-read and --allow-fs-write — nodejs — medium —  — Improper Access Control - Generic
-- [2221547](reports/2024/2221547.md) Multiple Open Redirect on TikTok domains — tiktok — low —  — Improper Access Control - Generic
-- [2247457](reports/2024/2247457.md) Can download files by zipping the folder — nextcloud — medium —  — Improper Access Control - Generic
-- [2299571](reports/2024/2299571.md) Employee-only Area Bypass — linkedin — medium —  — Improper Access Control - Generic
-- [1694304](reports/2024/1694304.md) Able to see Twitter Circle tweets due to improper access control on the "FavoriteTweet" endpoint — x — medium —  — Improper Access Control - Generic
-- [2323303](reports/2024/2323303.md) Program admins could add verified domains to an organization — security — low —  — Improper Access Control - Generic
-- [2383486](reports/2024/2383486.md) Insecure S3 Bucket Exposing Git Directory in Mozilla Foundation Infographics Project — mozilla — low —  — Improper Access Control - Generic
-- [2190827](reports/2024/2190827.md) Bypassing Collaborator Restrictions: Retaining Admin Access Post-Repository Transfer — github — medium —  — Improper Access Control - Generic
-- [2149124](reports/2024/2149124.md) PATCH method manipulation allowing the users to escalate their functionalities and edit (upgrade/downgrade) API Keys settings which is not allowed — frontegg — low —  — Improper Access Control - Generic
-- [1851818](reports/2024/1851818.md) Member role which doesn't have permission to send message can send by executing channel commands — mattermost — medium —  — Improper Access Control - Generic
-- [2140960](reports/2024/2140960.md) Ability to see hidden likes — x — medium —  — Improper Access Control - Generic
-- [2279010](reports/2024/2279010.md) A user with only [MODIFY_SETTINGS] permmision could takeover any user accounts — portswigger — low —  — Improper Access Control - Generic
-- [2490953](reports/2024/2490953.md) Able to Create  Testimonials for myself using Sandbox — security — medium —  — Improper Access Control - Generic
-- [2376929](reports/2024/2376929.md) ID4me feature of OpenID connect app available even when disabled  — nextcloud — medium —  — Improper Access Control - Generic
-- [2530242](reports/2024/2530242.md) [ Spot Check ] Team members can edit a user's write-up — security — low —  — Improper Access Control - Generic
-- [2516250](reports/2024/2516250.md) Access Control Vulnerability Enabling Unauthorized Access to Limited Disclosure Reports — security — high —  — Improper Access Control - Generic
-- [2289333](reports/2024/2289333.md) see card comments after remove shared board — nextcloud — medium —  — Improper Access Control - Generic
-- [2408480](reports/2024/2408480.md) CVE-2021-39226 Discovered on endpoint https://██████/api/snapshots — deptofdefense — high —  — Improper Access Control - Generic
-- [2431495](reports/2024/2431495.md) "package_name" can be set as desired when submitting a Pentest Opportunity form — security — medium —  — Improper Access Control - Generic
-- [2513082](reports/2024/2513082.md) Program Member Could Duplicate Report To A Non Related Program Original Report  — security — high —  — Improper Access Control - Generic
-- [2498255](reports/2024/2498255.md) S3 Bucket Takeover on apptio endpoint — ibm — medium —  — Improper Access Control - Generic
-- [2499178](reports/2024/2499178.md) Subdomain takeover ████████.mil — deptofdefense — critical —  — Improper Access Control - Generic
-- [2286745](reports/2024/2286745.md) Authentication Bypass on TikTok Seller Signup Process Allows Account Creation Without Phone Verification — tiktok — low —  — Improper Access Control - Generic
-- [2092749](reports/2024/2092749.md) Bypass network import restriction via data URL — nodejs — medium —  — Improper Access Control - Generic
-- [2472071](reports/2024/2472071.md) fs.fchown/fchmod bypasses permission model — nodejs — low —  — Improper Access Control - Generic
-- [2543342](reports/2024/2543342.md) Bypassing Two-Factor Authentication via Account Deactivation and Password Reset — security — none —  — Improper Access Control - Generic
-- [2492631](reports/2024/2492631.md) Reset the 2FA of the user which can lead to Account Takeover — security — medium —  — Improper Access Control - Generic
-- [2569993](reports/2024/2569993.md) Reports submitted by a non 2fa setupped user account can be transferred to a 2fa require submission program  — security — low —  — Improper Access Control - Generic
-- [1946298](reports/2024/1946298.md) Missing permission check when removing a photo from an album — nextcloud — low —  — Improper Access Control - Generic
-- [2518407](reports/2024/2518407.md) CVE-2023-26347 in https://████.mil/hax/..CFIDE/adminapi/administrator.cfc?method=getBuildNumber&_cfclient=true — deptofdefense — high —  — Improper Access Control - Generic
-- [2442229](reports/2024/2442229.md) Missing Access Control Allows for User Creation and Privilege Escalation  — deptofdefense — high —  — Improper Access Control - Generic
-- [1991290](reports/2024/1991290.md) Endpoint Redirects to Admin Page and Provides Admin role — deptofdefense — critical —  — Improper Access Control - Generic
-- [1991214](reports/2024/1991214.md) Automatic Admin Access — deptofdefense — critical —  — Improper Access Control - Generic
-- [2469713](reports/2024/2469713.md) View private repository NWO of deploy key via internal LFS API — github — medium —  — Improper Access Control - Generic
-- [1018368](reports/2024/1018368.md) Add any depot to your app and access its contents without decryption key;  via /apps/setcommonredists — valve — high —  — Improper Access Control - Generic
-- [2484635](reports/2024/2484635.md) GitHub Apps can access suspended installations via scoped user-to-server tokens — github — medium —  — Improper Access Control - Generic
-- [2567048](reports/2024/2567048.md) Possible Subdomain Takeover For Inbound Emails — smule — - —  — Improper Access Control - Generic
-- [1060837](reports/2024/1060837.md) Improper ACL in Message Starring — rocket_chat — medium —  — Improper Access Control - Generic
-- [1063164](reports/2024/1063164.md) Unauthenticated clients can modify Livechat Business Hours — rocket_chat — medium —  — Improper Access Control - Generic
-- [501077](reports/2024/501077.md) Online Status of arbitrary users can be changed — rocket_chat — medium —  — Improper Access Control - Generic
-- [501084](reports/2024/501084.md) Upload of Avatars for other Users — rocket_chat — medium —  — Improper Access Control - Generic
-- [501081](reports/2024/501081.md) Guest Privilege Escalation to admin group — rocket_chat — critical —  — Improper Access Control - Generic
-- [2633988](reports/2024/2633988.md) DoD workstation exposed to internet via TinyPilot KVM with no authentication — deptofdefense — critical —  — Improper Access Control - Generic
-- [2425873](reports/2024/2425873.md) [Monero wallet RPC] File precreation to file ownership and credentials leak — monero — - —  — Improper Access Control - Generic
-- [2679108](reports/2024/2679108.md) Bypass comment restriction — security — medium —  — Improper Access Control - Generic
-- [2579939](reports/2024/2579939.md) SAML Signature verification bypass allows logging into any user (with specific conditions) — github — critical —  — Improper Access Control - Generic
-- [2258950](reports/2024/2258950.md) Timeline API returns private post when target of a push notification — automattic — low —  — Improper Access Control - Generic
-- [2585855](reports/2024/2585855.md) Missing Line Terminator on allowedOrigins enables origin spoofing — metamask — high —  — Improper Access Control - Generic
-- [2764952](reports/2024/2764952.md) Unauthenticated phpinfo()files could lead to ability file read at █████████  — mtn_group — medium —  — Improper Access Control - Generic
-- [2805173](reports/2024/2805173.md) A potential risk in the cloudFrontExtensionsConsole which can be used to privilege escalation. — aws_vdp — medium —  — Improper Access Control - Generic
-- [2354888](reports/2024/2354888.md) unsubscribe anyone from all ████████ emails @ █████ — mars — low —  — Improper Access Control - Generic
-- [2623715](reports/2024/2623715.md) Sensitive data exposure: █████████ candidate resumes/CVs available to download with no authentication through BAC/IDOR/Improper Salesforce config — deptofdefense — high —  — Improper Access Control - Generic
-- [2632876](reports/2024/2632876.md) Access to limited confidential information of private program as a Ex-reporter, Report Participant(external user) & Ex-staff member — security — low —  — Improper Access Control - Generic
-- [2633888](reports/2025/2633888.md) OTP code Leaked in API Response  — mtn_group — critical —  — Improper Access Control - Generic
-- [2921905](reports/2025/2921905.md) WAF bypass and java script incomplete handling of Unicode characters might leads to dom-xss — doppler — - —  — Improper Access Control - Generic
-- [2925666](reports/2025/2925666.md) Blind SSRF Vulnerability in Appstore Release Upload Form — nextcloud — low —  — Improper Access Control - Generic
-- [2891449](reports/2025/2891449.md) Object Level access control leads to reading user's full requests, sessions, and error messages — yelp — medium —  — Improper Access Control - Generic
-- [2575105](reports/2025/2575105.md) Worker permission bypass via InternalWorker leak in diagnostics — nodejs — high —  — Improper Access Control - Generic
-- [2396571](reports/2025/2396571.md) Privilege Escalation - A Low Privilege User who does not have access to the user management module can remove the owner of the business account — yelp — low —  — Improper Access Control - Generic
-- [2396549](reports/2025/2396549.md) Privilege Escalation - A Non Owner User Who Does not Have access to the user management can invite other users to the restaurant page — yelp — low —  — Improper Access Control - Generic
-- [2319586](reports/2025/2319586.md) Broken Access Control(Horizontal Privilege Escalation). — mtn_group — medium —  — Improper Access Control - Generic
-- [2342461](reports/2025/2342461.md) Improper Access Controls(Admin Path) — mtn_group — high —  — Improper Access Control - Generic
-- [2682079](reports/2025/2682079.md) Publicly Editable U.S. Air Force Google Spreadsheet Exposing Student Leave Data  — deptofdefense — medium —  — Improper Access Control - Generic
-- [2950536](reports/2025/2950536.md) Applicant security exam Attachments/Documents accessible through an IDOR/BAC on the custom Apex controller on https://█████.mil  — deptofdefense — critical —  — Improper Access Control - Generic
-- [2801787](reports/2025/2801787.md) Admin Dashboard Access Leads to Updating Merchant Info — mtn_group — critical —  — Improper Access Control - Generic
-- [1457471](reports/2025/1457471.md) Limited Privilege User Can Create Unauthorized Referrals on partners.shopify.com — shopify — medium —  — Improper Access Control - Generic
-- [3101858](reports/2025/3101858.md) Unauthorized Table Creation by Member — dust — medium —  — Improper Access Control - Generic
-- [3101986](reports/2025/3101986.md) UI flaw allows unauthorized users to add documents to restricted folders — dust — medium —  — Improper Access Control - Generic
-- [3103755](reports/2025/3103755.md) Privilege Escalation in Edit and Create Secret Endpoints Leads to Unauthorized Secret Modification — dust — high —  — Improper Access Control - Generic
-- [3114132](reports/2025/3114132.md) Broken Access Control Exposes Email Verification Status and Privacy Settings via API Endpoint — wakatime — low —  — Improper Access Control - Generic
-- [3114554](reports/2025/3114554.md) Privilege Persistence via Cloned Agent — dust — medium —  — Improper Access Control - Generic
-- [3097900](reports/2025/3097900.md) `/names.nsf` and all `/names*` files route to public API on rubygems.org — rubygems — none —  — Improper Access Control - Generic
-- [2965723](reports/2025/2965723.md) Ability to access policy and updates for unauthorized program — security — medium —  — Improper Access Control - Generic
-- [3016540](reports/2025/3016540.md) Enable 2FA without verifying the email — xvideos — low —  — Improper Access Control - Generic
-- [2828693](reports/2025/2828693.md) change part of personal information all users — mars — critical —  — Improper Access Control - Generic
-- [2885269](reports/2025/2885269.md) Shopify Partners Invitation Process Allows Privilege Escalation Without Email Verification — shopify — medium —  — Improper Access Control - Generic
-- [2828641](reports/2025/2828641.md) unauthorized access and add user and change personal information all users — mars — critical —  — Improper Access Control - Generic
-- [3119034](reports/2025/3119034.md) Facebook Username Takeover via Broken Link in Footer — omise — low —  — Improper Access Control - Generic
-- [3081691](reports/2025/3081691.md) 1 Click Account Takeover via Auth Token Theft on marketing.hostinger.com — hostinger — high —  — Improper Access Control - Generic
-- [2209750](reports/2025/2209750.md) Exposed trip_no in WebSocket Responses Leading to Excessive information Disclosure — bykea — medium —  — Improper Access Control - Generic
-- [2976481](reports/2025/2976481.md) Unauthorized coins transfer from locking account(s) — cosmos — critical —  — Improper Access Control - Generic
-- [3231321](reports/2025/3231321.md) HTTP Proxy Bypass via `CURLOPT_CUSTOMREQUEST` Verb Tunneling — curl — high —  — Improper Access Control - Generic
-- [1577940](reports/2025/1577940.md) Banned user still has access to their deleted account via HackerOne's API using their API key — security — medium —  — Improper Access Control - Generic
-- [3178999](reports/2025/3178999.md) Account takeover of existing HackerOne accounts through SCIM provisioning — security — high —  — Improper Access Control - Generic
-- [2831902](reports/2025/2831902.md) [CRITICAL] 0-Click Account Takeover via Password Reset [AUTH-3243] /orchestrator/v1/password_reset/start — remitly — critical —  — Improper Access Control - Generic
-- [2855610](reports/2025/2855610.md) Staff with Restricted Permissions Could Access Customer Data After Company Removal — shopify — medium —  — Improper Access Control - Generic
-- [3304704](reports/2025/3304704.md) Invalid — wakatime — low —  — Improper Access Control - Generic
-- [2130385](reports/2025/2130385.md)  Unauthorized Blogs Creation — lichess — low —  — Improper Access Control - Generic
-- [3027461](reports/2025/3027461.md) Bypass of Cloudflare's Cache Keys and WAF via header overflow — cloudflare — high —  — Improper Access Control - Generic
-- [3398283](reports/2025/3398283.md) Authorization bypass allows changing email address of other users — revive_adserver — high —  — Improper Access Control - Generic
-- [3328291](reports/2025/3328291.md) Existence of completed pods allows for bypass of Kubernetes NetworkPolicy — aws_vdp — medium —  — Improper Access Control - Generic
-- [3247499](reports/2025/3247499.md) Deck app allowed user with "Can share" permission to modify permissions of other non-owners — nextcloud — medium —  — Improper Access Control - Generic
-- [3475613](reports/2025/3475613.md) HAProxy Connection Reuse leads to IP Spoofing and mTLS Context Smuggling — curl — high —  — Improper Access Control - Generic
-- [2968391](reports/2026/2968391.md) Air Force candidate PII + recruitment chat logs accessible via BAC/IDOR on █████████ (very large/significant exposure) — deptofdefense — critical —  — Improper Access Control - Generic
-- [2870951](reports/2026/2870951.md) Unauthenticated File Read Adobe ColdFusion — deptofdefense — high —  — Improper Access Control - Generic
-- [2954381](reports/2026/2954381.md) ASBS Analytics Dashboard — deptofdefense — medium —  — Improper Access Control - Generic
-- [3445710](reports/2026/3445710.md) Broken Access Control allows advertiser accounts to delete trackers they do not own — revive_adserver — high —  — Improper Access Control - Generic
-- [3390084](reports/2026/3390084.md) fs.futimes() Bypasses Read-Only Permission Model — nodejs — low —  — Improper Access Control - Generic
-- [3459285](reports/2026/3459285.md) [Critical] Unauthorized Cross-Tenant Data Access in Stripo AI Hub Campaign via Deleted Project. — stripo — critical —  — Improper Access Control - Generic
-- [3235855](reports/2026/3235855.md) Improper Access Control - Access to "Active Hiring" (Premium  feature) filter results  — linkedin — medium —  — Improper Access Control - Generic
-- [3151001](reports/2026/3151001.md) Previous commentor on post can still comment even after comment permission is changed to disabled — linkedin — low —  — Improper Access Control - Generic
-- [3356149](reports/2026/3356149.md) 2FA requirement bypass when inviting team members — omise — medium —  — Improper Access Control - Generic
-- [2339192](reports/2026/2339192.md) Blocking a company page admin prevents him from delete paid media admin or edit his roles — linkedin — medium —  — Improper Access Control - Generic
-- [3370430](reports/2026/3370430.md) Users can change project visibility which requires high subscription by just changing request body — lovable-vdp — medium —  — Improper Access Control - Generic
-- [3378540](reports/2026/3378540.md) Lack of Validation in Reward Redemption Allows Unlimited Burp Suite License Abuse — security — low —  — Improper Access Control - Generic
-- [3522254](reports/2026/3522254.md) PATs without the required scope can leak issues — github — medium —  — Improper Access Control - Generic
-- [3592387](reports/2026/3592387.md) Potential Subdomain Takeover on IBM.com domain. — ibm — high —  — Improper Access Control - Generic
-- [3449392](reports/2026/3449392.md) CVE-2024-36137 Patch Bypass - FileHandle.chmod/chown — nodejs — low —  — Improper Access Control - Generic
-- [3559715](reports/2026/3559715.md) Node.js Permission Model bypass: UDS server bind/listen works without `--allow-net` — nodejs — medium —  — Improper Access Control - Generic
-- [3650443](reports/2026/3650443.md) no_proxy IDN mismatch: Unicode hostnames bypass proxy exclusion list — curl — - —  — Improper Access Control - Generic
-- [3325582](reports/2026/3325582.md) User Can Delete Other Users' Personal Access Tokens at /delete-token/{token_id}/ on Mozilla Pontoon — mozilla — low —  — Improper Access Control - Generic
-- [3543475](reports/2026/3543475.md) Improper Access Control in `fizzy.do` import flow allows cross-tenant ActionText reference resolution and data disclosure — basecamp — low —  — Improper Access Control - Generic
-- [3589551](reports/2026/3589551.md) RBAC bypass on App log endpoints via `permissionRequired` typo — any authenticated user reads admin-only Enterprise App logs — rocket_chat — medium —  — Improper Access Control - Generic
-- [3100570](reports/2026/3100570.md) Bypassing Inbox Privacy Settings and Enabling Spam on Pixiv.net — pixiv — low —  — Improper Access Control - Generic
-- [3521434](reports/2026/3521434.md) View-only guests could see deleted Collectives pages in the trashbin — nextcloud — low —  — Improper Access Control - Generic
-- [3589247](reports/2026/3589247.md) Unauthenticated File Upload to CDN — enjin — medium —  — Improper Access Control - Generic
-- [3678828](reports/2026/3678828.md) Banner status override by advertiser‑level users — revive_adserver — medium —  — Improper Access Control - Generic
-- [3677576](reports/2026/3677576.md) Missing access control when modifying parent entities via XML‑RPC — revive_adserver — medium —  — Improper Access Control - Generic
-- [3650582](reports/2026/3650582.md) Missing access control when linking trackers to campaigns — revive_adserver — medium —  — Improper Access Control - Generic
-- [3650504](reports/2026/3650504.md) Missing access control when linking banners or campaigns to zones  — revive_adserver — medium —  — Improper Access Control - Generic
-- [3483708](reports/2026/3483708.md) Valid share tokens allow to access tempory upload files of share owner — nextcloud — medium —  — Improper Access Control - Generic
-- [3687142](reports/2026/3687142.md) Unauthenticated reading of every file via livechat auth and predicting MongoDB ObjectId() — rocket_chat — critical —  — Improper Access Control - Generic
-- [3692858](reports/2026/3692858.md) Permission Model Bypass via `process.report.writeReport()` Path Misvalidation — nodejs — low —  — Improper Access Control - Generic
-- [3723458](reports/2026/3723458.md) 1-Click Account Takeover via Open Redirect through Regex Bypass in Domain Validation — khanacademy — critical —  — Improper Access Control - Generic
-- [3656716](reports/2026/3656716.md) Embedded-nul hostnames can lead to silent authority rebinding due to c-string truncation in resolver bindings — nodejs — medium —  — Improper Access Control - Generic
-- [3656869](reports/2026/3656869.md) Uppercase sni context matching can lead to mtls authorization bypass due to case-sensitive hostname matching — nodejs — medium —  — Improper Access Control - Generic
-- [3618831](reports/2026/3618831.md) Unix domain socket server bypasses --permission network restrictions (incomplete CVE-2026-21636 fix) — nodejs — low —  — Improper Access Control - Generic
-- [3783738](reports/2026/3783738.md) XML‑RPC login leak exposes valid session ID enabling unauthorized API access — revive_adserver — medium —  — Improper Access Control - Generic
-- [3813932](reports/2026/3813932.md) [Splatoon 3] Kick other players with NplnLogin message — nintendo — medium —  — Improper Access Control - Generic
-- [3764217](reports/2026/3764217.md) Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity — basecamp — medium —  — Improper Access Control - Generic
-- [3738727](reports/2026/3738727.md) Restricted RPC leaks alternative block hashes via /get_alt_blocks_hashes — monero — low —  — Improper Access Control - Generic
-- [3641229](reports/2026/3641229.md) GitHub user to server tokens can create issues in any public repository — github — medium —  — Improper Access Control - Generic
-- [3838601](reports/2026/3838601.md) Permission Model Bypass: `trace_events.createTracing().enable()` Writes Trace Logs Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
-- [3761342](reports/2026/3761342.md) Permission Model: --allow-fs-read/--allow-fs-write radix-tree prefix-boundary over-grant — nodejs — high —  — Improper Access Control - Generic
-- [3638909](reports/2026/3638909.md) GitHub scoped user to server tokens can escape their installation — github — high —  — Improper Access Control - Generic
-- [3815767](reports/2026/3815767.md) Permission Model bypass: process.report writes (and overwrites) files outside --allow-fs-write paths — nodejs — low —  — Improper Access Control - Generic
-- [3687543](reports/2026/3687543.md)  `relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet state via attacker-controlled `pending_tx` — monero — low —  — Improper Access Control - Generic
-- [3930957](reports/2026/3930957.md)  Myndr CORS Misconfiguration — myndr — - —  — Improper Access Control - Generic
-- [3619409](reports/2026/3619409.md) Windows installer grants low-privileged users write access to executable P2Pool directory, enabling local code execution — monero — high —  — Improper Access Control - Generic
-- [3909372](reports/2026/3909372.md) Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint — ibm — - —  — Improper Access Control - Generic
-- [1534465](reports/2026/1534465.md) Ticket Trick Attack allows access to ████████' workspaces — rockstargames — high —  — Improper Access Control - Generic
-- [3876430](reports/2026/3876430.md) MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover — mariadb — high —  — Improper Access Control - Generic
-- [3930102](reports/2026/3930102.md) CORS Misconfiguration / Broken Access Control — myndr — - —  — Improper Access Control - Generic
-- [3533697](reports/2026/3533697.md) Public collectives allow to create pages — nextcloud — low —  — Improper Access Control - Generic
-- [3674940](reports/2026/3674940.md) Critical broken access control: API-only delegated admin can enumerate all Team Folders and grant access to arbitrary groups — nextcloud — medium —  — Improper Access Control - Generic
-- [3506873](reports/2026/3506873.md) Shared smart albums in the Photos app can expose files outside the album owner's configured source folders — nextcloud — medium —  — Improper Access Control - Generic
-- [3770482](reports/2026/3770482.md) files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies the file owner, survives share revocation and account delet — nextcloud — medium —  — Improper Access Control - Generic
-- [3893632](reports/2026/3893632.md) Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations — wordpress — medium —  — Improper Access Control - Generic
-- [3836021](reports/2026/3836021.md) Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write — mariadb — high —  — Improper Access Control - Generic
-- [3908943](reports/2026/3908943.md) DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation — mariadb — high —  — Improper Access Control - Generic
-- [3801107](reports/2026/3801107.md) Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint — wordpress — critical —  — Improper Access Control - Generic
-- [3938927](reports/2026/3938927.md) An organization admin can create an attacker-controlled organization owner via the gem transfer flow  — rubygems — high —  — Improper Access Control - Generic
-- [4035023](reports/2026/4035023.md) Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses — basecamp — high —  — Improper Access Control - Generic
-- [4038342](reports/2026/4038342.md) dns.resolve truncates names containing NUL char — nodejs — high —  — Improper Access Control - Generic
-- [3838675](reports/2026/3838675.md) Permission Model bypass with fs.realpathSync — nodejs — low —  — Improper Access Control - Generic
-- [3996423](reports/2026/3996423.md) Permission Model filesystem over-grant via wildcard radix lookup — nodejs — low —  — Improper Access Control - Generic
-- [3682163](reports/2026/3682163.md) Files Confidential tagging can be bypassed with # in filename  — nextcloud — medium —  — Improper Access Control - Generic
-- [3511955](reports/2026/3511955.md) Unauthorized users can enumerate internal team resources via the Teams API when a team is visible to everyone — nextcloud — medium —  — Improper Access Control - Generic
-- [3642236](reports/2026/3642236.md) Tables application does not respect sharing limitations set by admin — nextcloud — medium —  — Improper Access Control - Generic
-- [3568116](reports/2026/3568116.md) FederationController::remoteWopiToken() returns full Wopi entity without token type validation — nextcloud — low —  — Improper Access Control - Generic
-- [3999856](reports/2026/3999856.md) A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option — basecamp — high —  — Improper Access Control - Generic
-- [3871816](reports/2026/3871816.md) Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordCamp Reports — wordpress — high —  — Improper Access Control - Generic
-- [3941626](reports/2026/3941626.md) Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order — wordpress — high —  — Improper Access Control - Generic
-- [3942522](reports/2026/3942522.md) wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles — wordpress — high —  — Improper Access Control - Generic
-- [4029867](reports/2026/4029867.md) WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses — wordpress — medium —  — Improper Access Control - Generic
-- [4177724](reports/2026/4177724.md) curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt-Svc: clear — curl — high —  — Improper Access Control - Generic
-- [3417759](reports/2026/3417759.md) Broken Access Control on **healthwatch.trellix.com** Leading to Unauthorized Access and Sensitive Data Exposure — trellix — medium —  — Improper Access Control - Generic
-- [4062639](reports/2026/4062639.md) Unauthenticated UCP/MCP catalog access on a password-protected dev store — shopify — none —  — Improper Access Control - Generic
-- [4059370](reports/2026/4059370.md) Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write — rocket_chat — medium —  — Improper Access Control - Generic
-- [4119675](reports/2026/4119675.md) Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add — weblate — medium —  — Improper Access Control - Generic
-- [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
-- [4118627](reports/2026/4118627.md) weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners — weblate — medium —  — Improper Access Control - Generic
-- [4215622](reports/2026/4215622.md) Unauthenticated cross-tracker variable injection can suppress conversions — revive_adserver — medium —  — Improper Access Control - Generic
-- [4211442](reports/2026/4211442.md) Cross-advertiser tracker association exposes tracker metadata — revive_adserver — medium —  — Improper Access Control - Generic
-
-## Improper Authentication - Generic (675)
+## Improper Authentication - Generic (676)
 
 - [1328546](reports/2022/1328546.md) Incorrect authorization to the intelbot service leading to ticket information — tiktok — critical — $15,000 — Improper Authentication - Generic
 - [976603](reports/2021/976603.md) Ability to DOS any organization's SSO and open up the door to account takeovers — superhuman — high — $10,500 — Improper Authentication - Generic
@@ -5342,6 +5354,7 @@
 - [2256569](reports/2026/2256569.md) Access and see `reactions recieved` on the notification of any user — discourse — high —  — Improper Authentication - Generic
 - [4180338](reports/2026/4180338.md) Unauthenticated API Writes  to Full IBM Software Access — ibm — critical —  — Improper Authentication - Generic
 - [3883702](reports/2026/3883702.md) DNS Rebinding Enables Unauthorized MCP Tool Access — ibm — critical —  — Improper Authentication - Generic
+- [3883762](reports/2026/3883762.md) DNS rebinding vulnerability allows browser-based control of database management tools — ibm — critical —  — Improper Authentication - Generic
 
 ## Cross-site Scripting (XSS) - Reflected (525)
 
@@ -5871,7 +5884,7 @@
 - [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 
-## Uncontrolled Resource Consumption (511)
+## Uncontrolled Resource Consumption (512)
 
 - [183356](reports/2016/183356.md) Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
 - [181828](reports/2016/181828.md) Segfault in mruby, mruby_engine and the parent MRI Ruby due to null pointer dereference — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
@@ -6384,8 +6397,9 @@
 - [4088592](reports/2026/4088592.md) CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching — weblate — medium —  — Uncontrolled Resource Consumption
 - [4059744](reports/2026/4059744.md) Anonymous API Rate Limit Bypass via X-Forwarded-For — weblate — medium —  — Uncontrolled Resource Consumption
 - [4105212](reports/2026/4105212.md) CPU Exhaustion via Crafted TOML Files in translation-finder — weblate — medium —  — Uncontrolled Resource Consumption
+- [4260611](reports/2026/4260611.md) Quadratic-time parsing of an FTP PASV reply can stall curl — curl — high —  — Uncontrolled Resource Consumption
 
-## Cross-site Scripting (XSS) - Stored (475)
+## Cross-site Scripting (XSS) - Stored (476)
 
 - [1212067](reports/2021/1212067.md) Stored XSS in markdown via the DesignReferenceFilter  — gitlab — critical — $16,000 — Cross-site Scripting (XSS) - Stored
 - [1578400](reports/2022/1578400.md) New /add_contacts /remove_contacts quick commands susseptible to XSS from Customer Contact firstname/lastname fields — gitlab — high — $13,950 — Cross-site Scripting (XSS) - Stored
@@ -6862,8 +6876,9 @@
 - [3826207](reports/2026/3826207.md) Stored XSS via unescaped tracker name in append-code check — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
 - [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
 - [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
+- [3986667](reports/2026/3986667.md) Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ — essity — medium —  — Cross-site Scripting (XSS) - Stored
 
-## Cross-Site Request Forgery (CSRF) (423)
+## Cross-Site Request Forgery (CSRF) (424)
 
 - [1497169](reports/2022/1497169.md) CSRF protection bypass in GitHub Enterprise management console — github — high — $10,000 — Cross-Site Request Forgery (CSRF)
 - [2326194](reports/2024/2326194.md) Argo CD CSRF leads to Kubernetes cluster compromise — ibb — high — $4,660 — Cross-Site Request Forgery (CSRF)
@@ -7288,6 +7303,7 @@
 - [3781691](reports/2026/3781691.md) CSRF in zone‑include.php allows unauthorized banner and campaign linking — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
 - [3981932](reports/2026/3981932.md) CSRF in tracker invocation page — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
 - [3882740](reports/2026/3882740.md)  All stored Slack and Teams credentials can be deleted via Management Console CSRF — github — medium —  — Cross-Site Request Forgery (CSRF)
+- [3894647](reports/2026/3894647.md) Tokenless GET request releases held private messages and applies mailbox rules — phpbb — medium —  — Cross-Site Request Forgery (CSRF)
 
 ## Privilege Escalation (376)
 
@@ -7668,7 +7684,7 @@
 - [4081135](reports/2026/4081135.md) Privilege escalation via unfiltered role restoration in project backup import — weblate — critical —  — Privilege Escalation
 - [4004074](reports/2026/4004074.md) Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAccessible() classifies the admin target via IP-gated isAdmin() — nextcloud — medium —  — Privilege Escalation
 
-## Business Logic Errors (357)
+## Business Logic Errors (358)
 
 - [894569](reports/2020/894569.md) An attacker can run pipeline jobs as arbitrary user — gitlab — critical — $12,000 — Business Logic Errors
 - [307239](reports/2018/307239.md) Double Payout via PayPal — coinbase — critical — $10,000 — Business Logic Errors
@@ -8027,6 +8043,7 @@
 - [3508852](reports/2026/3508852.md) Application Data Hiding via Invalid `iconName` Causing Frontend Crash in Nextcloud Tables — nextcloud — low —  — Business Logic Errors
 - [3943436](reports/2026/3943436.md) Unauthenticated attacker can book appointments at arbitrary times, including outside availability and in the past — nextcloud — low —  — Business Logic Errors
 - [4004290](reports/2026/4004290.md) Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation — nodejs — low —  — Business Logic Errors
+- [4179257](reports/2026/4179257.md)  Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart — solidus — medium —  — Business Logic Errors
 
 ## Memory Corruption - Generic (308)
 
@@ -8643,7 +8660,7 @@
 - [3859000](reports/2026/3859000.md) Formula injection in conversion tracking report export — revive_adserver — medium —  — Code Injection
 - [4193662](reports/2026/4193662.md) Formula injection via entity names in XLS reports — revive_adserver — medium —  — Code Injection
 
-## Insecure Direct Object Reference (IDOR) (294)
+## Insecure Direct Object Reference (IDOR) (298)
 
 - [767770](reports/2022/767770.md) Private objects exposed through project import — gitlab — critical — $20,000 — Insecure Direct Object Reference (IDOR)
 - [743953](reports/2022/743953.md) Steal private objects of other projects via project import — gitlab — critical — $20,000 — Insecure Direct Object Reference (IDOR)
@@ -8939,6 +8956,10 @@
 - [3929216](reports/2026/3929216.md) Cross-agency delivery rule set creation — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
 - [4191937](reports/2026/4191937.md) IDOR: private ████████ post comments can be read and written by any authenticated user — essity — high —  — Insecure Direct Object Reference (IDOR)
 - [4204516](reports/2026/4204516.md) Cross-agency campaign and banner name disclosure in zone linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [4047639](reports/2026/4047639.md) Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/CardDAV endpoints use Sabre's ACL-less principal collection — nextcloud — high —  — Insecure Direct Object Reference (IDOR)
+- [4084889](reports/2026/4084889.md) end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks — nextcloud — low —  — Insecure Direct Object Reference (IDOR)
+- [4205414](reports/2026/4205414.md) customers PII leak on ████████.com from sequential IDOR — essity — high —  — Insecure Direct Object Reference (IDOR)
+- [4172573](reports/2026/4172573.md) In-Game Overlay UI Displays Spoofed Names in Received Game Invites — rockstargames — medium —  — Insecure Direct Object Reference (IDOR)
 
 ## Open Redirect (273)
 
@@ -9216,7 +9237,7 @@
 - [3972760](reports/2026/3972760.md) Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow — basecamp — medium —  — Open Redirect
 - [3933198](reports/2026/3933198.md) wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list — wordpress — medium —  — Open Redirect
 
-## Server-Side Request Forgery (SSRF) (234)
+## Server-Side Request Forgery (SSRF) (237)
 
 - [2262382](reports/2023/2262382.md) Server Side Request Forgery (SSRF) via Analytics Reports — security — critical — $25,000 — Server-Side Request Forgery (SSRF)
 - [826361](reports/2020/826361.md) SSRF on project import via the remote_attachment_url on a Note — gitlab — high — $10,000 — Server-Side Request Forgery (SSRF)
@@ -9269,6 +9290,7 @@
 - [3576823](reports/2026/3576823.md) SSRF on Nextcloud Whiteboard Application via Recordings to Unauthorised Access to Whiteboards — nextcloud — medium — $250 — Server-Side Request Forgery (SSRF)
 - [1108418](reports/2021/1108418.md) SSRF allows reading AWS EC2 metadata using "readapi" variable in Streamlabs Cloudbot — logitech — medium — $200 — Server-Side Request Forgery (SSRF)
 - [1716069](reports/2023/1716069.md) The endpoint '/test/webhooks' is vulnerable to DNS Rebinding — omise — medium — $200 — Server-Side Request Forgery (SSRF)
+- [4133874](reports/2026/4133874.md) SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check — security — low — $200 — Server-Side Request Forgery (SSRF)
 - [514224](reports/2019/514224.md) SSRF in Search.gov via ?url= parameter — gsa_bbp — low — $150 — Server-Side Request Forgery (SSRF)
 - [427835](reports/2019/427835.md) Server-Side request forgery in New-Subscription feature of the calendar app — nextcloud — medium — $100 — Server-Side Request Forgery (SSRF)
 - [736867](reports/2020/736867.md) SSRF protection bypass — nextcloud — medium — $100 — Server-Side Request Forgery (SSRF)
@@ -9452,6 +9474,8 @@
 - [3303283](reports/2026/3303283.md) Unauthenticated blind SSRF in Circles signature verification bypasses Nextcloud local-address protections — nextcloud — medium —  — Server-Side Request Forgery (SSRF)
 - [3623149](reports/2026/3623149.md) SSRF via User-Controlled Push proxyServer in Notifications Push Registration — nextcloud — medium —  — Server-Side Request Forgery (SSRF)
 - [4129950](reports/2026/4129950.md) IDN decoding inserts authority delimiters and can redirect proxy CONNECT to a different host — curl — high —  — Server-Side Request Forgery (SSRF)
+- [3943272](reports/2026/3943272.md) SSRF via Service Configuration — ibm — - —  — Server-Side Request Forgery (SSRF)
+- [3757841](reports/2026/3757841.md) POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding allows outbound requests to cloud IMDS (GCP/AWS) — vercel — critical —  — Server-Side Request Forgery (SSRF)
 
 ## SQL Injection (234)
 
@@ -10538,6 +10562,100 @@
 - [1584034](reports/2023/1584034.md) Clickjacking at open.rocket.chat — rocket_chat — medium —  — UI Redressing (Clickjacking)
 - [1031525](reports/2024/1031525.md) User Impersonation through sendMessage options — rocket_chat — medium —  — UI Redressing (Clickjacking)
 
+## Use After Free (91)
+
+- [826026](reports/2020/826026.md) Use-After-Free In IPV6_2292PKTOPTIONS leading To Arbitrary Kernel R/W Primitives — playstation — high — $10,000 — Use After Free
+- [1441103](reports/2022/1441103.md) Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457) — playstation — high — $10,000 — Use After Free
+- [2900606](reports/2025/2900606.md) sys_fsc2h_ctrl kernel stack free — playstation — high — $10,000 — Use After Free
+- [478367](reports/2020/478367.md) efree() on uninitialized Heap data in imagescale leads to use-after-free — ibb — critical — $1,500 — Use After Free
+- [477896](reports/2020/477896.md) Use after free and out of bounds read in xmlrpc_decode() — ibb — critical — $1,500 — Use After Free
+- [244904](reports/2017/244904.md) Use after free in mruby-mpdecimal — shopify-scripts — - — $800 — Use After Free
+- [295276](reports/2018/295276.md) heap-use-after-free in OP_RESCUE — shopify-scripts — - — $800 — Use After Free
+- [216151](reports/2019/216151.md) Use-after-free in _asyncio_Future_remove_done_callback — ibb — low — $500 — Use After Free
+- [269568](reports/2018/269568.md) Optionsbleed / CVE-2017-9798 — ibb — low — $100 — Use After Free
+- [221289](reports/2017/221289.md) heap-use-after-free in Sass::SharedPtr::incRefCount() — libsass — medium —  — Use After Free
+- [259390](reports/2017/259390.md) Use-after-free in XML::LibXML::Node::replaceChild — ibb — medium —  — Use After Free
+- [371135](reports/2018/371135.md) CVE-2018-12882: heap-use-after-free in PHP 7.2 through 7.2.6, possible 7.2.7 — ibb — medium —  — Use After Free
+- [261338](reports/2018/261338.md) Heap Use After Free in unserialize() — ibb — medium —  — Use After Free
+- [261335](reports/2018/261335.md) Heap Use After Free Read in unserialize() — ibb — medium —  — Use After Free
+- [511317](reports/2019/511317.md) Potential use-after-free due to struct array_entry_t lacking an explicit copy constructor — monero — low —  — Use After Free
+- [527042](reports/2019/527042.md) CVE-2019-0196: mod_http2 with scoreboard Use-After-Free (Read) — ibb — medium —  — Use After Free
+- [260414](reports/2019/260414.md) CVE-2017-12858: Heap UAF in _zip_buffer_free() / Double free in _zip_dirent_read() — ibb — high —  — Use After Free
+- [180909](reports/2019/180909.md) Use-after-free in ArrayObject Deserialization — ibb — medium —  — Use After Free
+- [198732](reports/2019/198732.md) Use After Free in unserialize() — ibb — medium —  — Use After Free
+- [245956](reports/2019/245956.md) Use-after-free in PHP7's unserialize() — ibb — medium —  — Use After Free
+- [247028](reports/2019/247028.md) CVE-2017-10966: Heap-use-after-free in Irssi <1.0.4 — ibb — high —  — Use After Free
+- [677557](reports/2019/677557.md) mod_http2, memory corruption on early pushes (CVE-2019-10081) — ibb — high —  — Use After Free
+- [680415](reports/2019/680415.md) mod_http2, read-after-free in h2 connection shutdown (CVE-2019-10082) — ibb — medium —  — Use After Free
+- [481532](reports/2019/481532.md) heap-use-after-free (READ of size 8) in main() — putty_h1c — low —  — Use After Free
+- [296991](reports/2019/296991.md) Exim use-after-free vulnerability while reading mail header involving BDAT commands — ibb — critical —  — Use After Free
+- [340053](reports/2020/340053.md) Use After Free in crypto.randomFill — nodejs — - —  — Use After Free
+- [692040](reports/2020/692040.md) PHP 7.3.3: Heap-use-after-free (READ of size 8) in match_at() — ibb — medium —  — Use After Free
+- [672245](reports/2020/672245.md) Use After Free in GC with Certain Destructors — ibb — medium —  — Use After Free
+- [950299](reports/2020/950299.md) Use after free vulnerability  in phar_parse_zipfile — ibb — medium —  — Use After Free
+- [895769](reports/2020/895769.md) [3DS][SSL] Use of uninitialized class member leads to RCE in eShop movie player — nintendo — none —  — Use After Free
+- [988103](reports/2021/988103.md) Node.js: use-after-free in TLSWrap — nodejs — high —  — Use After Free
+- [724134](reports/2021/724134.md) Race condition with CURL_LOCK_DATA_CONNECT can cause connections to be used at the same time — curl — low —  — Use After Free
+- [707006](reports/2021/707006.md) use after free in cookie.c — curl — low —  — Use After Free
+- [1180380](reports/2021/1180380.md) CVE-2021-22901: TLS session caching disaster — curl — high —  — Use After Free
+- [1463013](reports/2022/1463013.md) Occasional use-after-free in multi_done() libcurl-7.81.0 — curl — low —  — Use After Free
+- [1764858](reports/2022/1764858.md) CVE-2022-43552: HTTP Proxy deny use-after-free — curl — low —  — Use After Free
+- [1906897](reports/2023/1906897.md) UAF in OpenSSL up to 3.0.7 — ibb — medium —  — Use After Free
+- [1913733](reports/2023/1913733.md) CVE-2023-28319: UAF in SSH sha256 fingerprint check — curl — medium —  — Use After Free
+- [1997312](reports/2023/1997312.md) CVE-2023-28319: UAF in SSH sha256 fingerprint check — ibb — medium —  — Use After Free
+- [1977252](reports/2023/1977252.md) UAF on JSEthereumProvider — brave — critical —  — Use After Free
+- [2779070](reports/2024/2779070.md) Memory Leak in bytes_to_hexstring Function — hyperledger — low —  — Use After Free
+- [3022041](reports/2025/3022041.md) Use after free (read) in curl_multi_perform with DoH and Proxy options, and resolve timeouts — curl — - —  — Use After Free
+- [3037326](reports/2025/3037326.md) Free of uninitialized pointer in doh_decode_rdata_name() — curl — - —  — Use After Free
+- [3242005](reports/2025/3242005.md) Use-After-Free in OpenSSL Keylog Callback via SSL_get_ex_data() in libcurl — curl — high —  — Use After Free
+- [3264469](reports/2025/3264469.md) Use after free (or assert triggered) with failed allocations in openssl — curl — - —  — Use After Free
+- [3261310](reports/2025/3261310.md) OpenSSL HTTP/3 bogus CURLINFO_TLS_SSL_PTR — curl — - —  — Use After Free
+- [3279804](reports/2025/3279804.md) Stack use-after-scope in HTTP/3 POST request processing via CURLOPT_POSTFIELDS — curl — high —  — Use After Free
+- [3283232](reports/2025/3283232.md) Use After Free (that leads to arbitrary Write for some versions)  — curl — - —  — Use After Free
+- [3302518](reports/2025/3302518.md) ## Title  Heap Use-After-Free Vulnerability in `curl` Leading to Potential Code Execution — curl — medium —  — Use After Free
+- [3355213](reports/2025/3355213.md) Use-after-free when POST body buffer is freed before transfer — curl — medium —  — Use After Free
+- [3452725](reports/2025/3452725.md) Title: Use-After-Free in cURL Test Suite via Improper Cleanup of Global Handle — curl — high —  — Use After Free
+- [3508701](reports/2026/3508701.md) Use-After-Free in curl_easy_nextheader when reusing header handle across requests — curl — - —  — Use After Free
+- [3516202](reports/2026/3516202.md) Cookie Replacement Use-After-Free Vulnerability — curl — none —  — Use After Free
+- [3580247](reports/2026/3580247.md) Use after free in hyperfifo example — curl — none —  — Use After Free
+- [3591944](reports/2026/3591944.md) CVE-2026-3805: use after free in SMB connection reuse — curl — medium —  — Use After Free
+- [3638715](reports/2026/3638715.md) Use-After-Free race condition in url_move_hostname() via shared connection pool — curl — medium —  — Use After Free
+- [3682666](reports/2026/3682666.md) Use-after-free in `curl_easy_ssls_export()` during callback re-entrancy — curl — high —  — Use After Free
+- [3591956](reports/2026/3591956.md) Use-After-Free in SMB connection reuse (req->path dangling pointer after needle destruction) — curl — high —  — Use After Free
+- [3733934](reports/2026/3733934.md) CURLOPT_HSTS_CTRL disables shared HSTS without share guard — use-after-free and double-free — curl — - —  — Use After Free
+- [3751701](reports/2026/3751701.md) Use-after-free in `curl_easy_duphandle()` with HTTP/2 stream-dependency tree — curl — none —  — Use After Free
+- [3774279](reports/2026/3774279.md) heap-use-after-free in state.referer when CURLOPT_REFERER replaced or cleared after perform — curl — low —  — Use After Free
+- [3749204](reports/2026/3749204.md) CVE-2026-9080: UAF after pause in socket callback — curl — low —  — Use After Free
+- [3754343](reports/2026/3754343.md) CVE-2026-9546: sending old referer — curl — low —  — Use After Free
+- [3823985](reports/2026/3823985.md) Use-after-free in `mev_forget_socket` when `curl_easy_pause()` is called from a `CURL_POLL_REMOVE` socket callback (incomplete fix of CVE-2026-9080) — curl — low —  — Use After Free
+- [3824303](reports/2026/3824303.md) UAF read in mev_pollset_diff() trace path after curl_easy_pause() in socket callback — curl — low —  — Use After Free
+- [3831345](reports/2026/3831345.md) CURLSHOPT_UNSHARE race can cause UAF in shared SSL session cache during HTTPS transfer — curl — - —  — Use After Free
+- [3833577](reports/2026/3833577.md) heap-use-after-free in curl_easy_cleanup() called from callback — curl — - —  — Use After Free
+- [3911968](reports/2026/3911968.md) Heap use-after-free (write) in mev_forget_socket() via reentrant curl_easy_pause() — incomplete fix for CVE-2026-9080 — curl — medium —  — Use After Free
+- [3833629](reports/2026/3833629.md) Re-entrant `nghttp2_session_mem_send()` during `nghttp2_session_mem_recv()` causes heap-use-after-free in Node.js HTTP/2 — nodejs — high —  — Use After Free
+- [3916059](reports/2026/3916059.md) CVE-2026-18924: HTTP/2 server push UAF — curl — low —  — Use After Free
+- [3973213](reports/2026/3973213.md) 54: Rejected HTTP/2 push destroys MIME callback state still used by parent (use-after-free) — curl — - —  — Use After Free
+- [3771144](reports/2026/3771144.md) Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB Server — mariadb — - —  — Use After Free
+- [4033971](reports/2026/4033971.md) Use-after-free of the internal multi->admin easy handle via the documented CURLMOPT_NOTIFYFUNCTION callback — curl — medium —  — Use After Free
+- [3915935](reports/2026/3915935.md) Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation — mariadb — high —  — Use After Free
+- [3856148](reports/2026/3856148.md) Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read — mariadb — critical —  — Use After Free
+- [4030333](reports/2026/4030333.md) CVE-2026-92392: HTTP/2 upload Use-After-Free — curl — high —  — Use After Free
+- [4033108](reports/2026/4033108.md) Retry-independent time-condition HTTP/2 UAF — curl — - —  — Use After Free
+- [4122039](reports/2026/4122039.md) libcurl shared-HSTS-cache race leads to use-after-free with attacker-controlled function-pointer call — curl — critical —  — Use After Free
+- [4123749](reports/2026/4123749.md) WebSocket decoder use-after-free when curl_easy_pause() unpauses from a debug callback — curl — none —  — Use After Free
+- [4124722](reports/2026/4124722.md)  WebSocket send queue use-after-free during nested curl_ws_send() — curl — low —  — Use After Free
+- [4135291](reports/2026/4135291.md) Heap-use-after-free in libcurl's multi event machinery (curl_multi_remove_handle() from a socket callback nested under a notify callback) — curl — low —  — Use After Free
+- [4116527](reports/2026/4116527.md) CVE-2026-111878: OpenSSL provider UAF on TLS shutdown — curl — low —  — Use After Free
+- [4122239](reports/2026/4122239.md) CVE-2026-111952: OpenSSL provider use-after-free again — curl — medium —  — Use After Free
+- [4102061](reports/2026/4102061.md) CVE-2026-111480: pause UAF from within callback — curl — low —  — Use After Free
+- [4123190](reports/2026/4123190.md) CVE-2026-111954: upload reader failed redirect UAF — curl — low —  — Use After Free
+- [4118643](reports/2026/4118643.md) OpenSSL provider OSSL_LIB_CTX used after free via the connection shutdown list (CVE-2026-80229 fix incomplete) — curl — low —  — Use After Free
+- [4166602](reports/2026/4166602.md) Re-entrant curl_easy_pause UAF in cw-pause — curl — low —  — Use After Free
+- [4110110](reports/2026/4110110.md) HTTP/2 stream teardown can send freed response memory to the peer — nodejs — high —  — Use After Free
+- [4224454](reports/2026/4224454.md) Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset() — curl — high —  — Use After Free
+- [4237284](reports/2026/4237284.md) CVE-2026-125702: failed redirect another protocol upload UAF — curl — medium —  — Use After Free
+- [4265852](reports/2026/4265852.md) heap-use-after-free in HSTS cache save via reentrant HSTS write callback — curl — low —  — Use After Free
+
 ## Improper Restriction of Authentication Attempts (89)
 
 - [1363672](reports/2021/1363672.md) Bypass a fix for report #708013 — shopify — medium — $3,500 — Improper Restriction of Authentication Attempts
@@ -10630,98 +10748,6 @@
 - [3463619](reports/2025/3463619.md) testing hackerone functions — curl — none —  — Improper Restriction of Authentication Attempts
 - [3174778](reports/2026/3174778.md)  No Rate Limiting on Password Attempts After Insecure Registration Flow cause ATO — mars — medium —  — Improper Restriction of Authentication Attempts
 
-## Use After Free (89)
-
-- [826026](reports/2020/826026.md) Use-After-Free In IPV6_2292PKTOPTIONS leading To Arbitrary Kernel R/W Primitives — playstation — high — $10,000 — Use After Free
-- [1441103](reports/2022/1441103.md) Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457) — playstation — high — $10,000 — Use After Free
-- [2900606](reports/2025/2900606.md) sys_fsc2h_ctrl kernel stack free — playstation — high — $10,000 — Use After Free
-- [478367](reports/2020/478367.md) efree() on uninitialized Heap data in imagescale leads to use-after-free — ibb — critical — $1,500 — Use After Free
-- [477896](reports/2020/477896.md) Use after free and out of bounds read in xmlrpc_decode() — ibb — critical — $1,500 — Use After Free
-- [244904](reports/2017/244904.md) Use after free in mruby-mpdecimal — shopify-scripts — - — $800 — Use After Free
-- [295276](reports/2018/295276.md) heap-use-after-free in OP_RESCUE — shopify-scripts — - — $800 — Use After Free
-- [216151](reports/2019/216151.md) Use-after-free in _asyncio_Future_remove_done_callback — ibb — low — $500 — Use After Free
-- [269568](reports/2018/269568.md) Optionsbleed / CVE-2017-9798 — ibb — low — $100 — Use After Free
-- [221289](reports/2017/221289.md) heap-use-after-free in Sass::SharedPtr::incRefCount() — libsass — medium —  — Use After Free
-- [259390](reports/2017/259390.md) Use-after-free in XML::LibXML::Node::replaceChild — ibb — medium —  — Use After Free
-- [371135](reports/2018/371135.md) CVE-2018-12882: heap-use-after-free in PHP 7.2 through 7.2.6, possible 7.2.7 — ibb — medium —  — Use After Free
-- [261338](reports/2018/261338.md) Heap Use After Free in unserialize() — ibb — medium —  — Use After Free
-- [261335](reports/2018/261335.md) Heap Use After Free Read in unserialize() — ibb — medium —  — Use After Free
-- [511317](reports/2019/511317.md) Potential use-after-free due to struct array_entry_t lacking an explicit copy constructor — monero — low —  — Use After Free
-- [527042](reports/2019/527042.md) CVE-2019-0196: mod_http2 with scoreboard Use-After-Free (Read) — ibb — medium —  — Use After Free
-- [260414](reports/2019/260414.md) CVE-2017-12858: Heap UAF in _zip_buffer_free() / Double free in _zip_dirent_read() — ibb — high —  — Use After Free
-- [180909](reports/2019/180909.md) Use-after-free in ArrayObject Deserialization — ibb — medium —  — Use After Free
-- [198732](reports/2019/198732.md) Use After Free in unserialize() — ibb — medium —  — Use After Free
-- [245956](reports/2019/245956.md) Use-after-free in PHP7's unserialize() — ibb — medium —  — Use After Free
-- [247028](reports/2019/247028.md) CVE-2017-10966: Heap-use-after-free in Irssi <1.0.4 — ibb — high —  — Use After Free
-- [677557](reports/2019/677557.md) mod_http2, memory corruption on early pushes (CVE-2019-10081) — ibb — high —  — Use After Free
-- [680415](reports/2019/680415.md) mod_http2, read-after-free in h2 connection shutdown (CVE-2019-10082) — ibb — medium —  — Use After Free
-- [481532](reports/2019/481532.md) heap-use-after-free (READ of size 8) in main() — putty_h1c — low —  — Use After Free
-- [296991](reports/2019/296991.md) Exim use-after-free vulnerability while reading mail header involving BDAT commands — ibb — critical —  — Use After Free
-- [340053](reports/2020/340053.md) Use After Free in crypto.randomFill — nodejs — - —  — Use After Free
-- [692040](reports/2020/692040.md) PHP 7.3.3: Heap-use-after-free (READ of size 8) in match_at() — ibb — medium —  — Use After Free
-- [672245](reports/2020/672245.md) Use After Free in GC with Certain Destructors — ibb — medium —  — Use After Free
-- [950299](reports/2020/950299.md) Use after free vulnerability  in phar_parse_zipfile — ibb — medium —  — Use After Free
-- [895769](reports/2020/895769.md) [3DS][SSL] Use of uninitialized class member leads to RCE in eShop movie player — nintendo — none —  — Use After Free
-- [988103](reports/2021/988103.md) Node.js: use-after-free in TLSWrap — nodejs — high —  — Use After Free
-- [724134](reports/2021/724134.md) Race condition with CURL_LOCK_DATA_CONNECT can cause connections to be used at the same time — curl — low —  — Use After Free
-- [707006](reports/2021/707006.md) use after free in cookie.c — curl — low —  — Use After Free
-- [1180380](reports/2021/1180380.md) CVE-2021-22901: TLS session caching disaster — curl — high —  — Use After Free
-- [1463013](reports/2022/1463013.md) Occasional use-after-free in multi_done() libcurl-7.81.0 — curl — low —  — Use After Free
-- [1764858](reports/2022/1764858.md) CVE-2022-43552: HTTP Proxy deny use-after-free — curl — low —  — Use After Free
-- [1906897](reports/2023/1906897.md) UAF in OpenSSL up to 3.0.7 — ibb — medium —  — Use After Free
-- [1913733](reports/2023/1913733.md) CVE-2023-28319: UAF in SSH sha256 fingerprint check — curl — medium —  — Use After Free
-- [1997312](reports/2023/1997312.md) CVE-2023-28319: UAF in SSH sha256 fingerprint check — ibb — medium —  — Use After Free
-- [1977252](reports/2023/1977252.md) UAF on JSEthereumProvider — brave — critical —  — Use After Free
-- [2779070](reports/2024/2779070.md) Memory Leak in bytes_to_hexstring Function — hyperledger — low —  — Use After Free
-- [3022041](reports/2025/3022041.md) Use after free (read) in curl_multi_perform with DoH and Proxy options, and resolve timeouts — curl — - —  — Use After Free
-- [3037326](reports/2025/3037326.md) Free of uninitialized pointer in doh_decode_rdata_name() — curl — - —  — Use After Free
-- [3242005](reports/2025/3242005.md) Use-After-Free in OpenSSL Keylog Callback via SSL_get_ex_data() in libcurl — curl — high —  — Use After Free
-- [3264469](reports/2025/3264469.md) Use after free (or assert triggered) with failed allocations in openssl — curl — - —  — Use After Free
-- [3261310](reports/2025/3261310.md) OpenSSL HTTP/3 bogus CURLINFO_TLS_SSL_PTR — curl — - —  — Use After Free
-- [3279804](reports/2025/3279804.md) Stack use-after-scope in HTTP/3 POST request processing via CURLOPT_POSTFIELDS — curl — high —  — Use After Free
-- [3283232](reports/2025/3283232.md) Use After Free (that leads to arbitrary Write for some versions)  — curl — - —  — Use After Free
-- [3302518](reports/2025/3302518.md) ## Title  Heap Use-After-Free Vulnerability in `curl` Leading to Potential Code Execution — curl — medium —  — Use After Free
-- [3355213](reports/2025/3355213.md) Use-after-free when POST body buffer is freed before transfer — curl — medium —  — Use After Free
-- [3452725](reports/2025/3452725.md) Title: Use-After-Free in cURL Test Suite via Improper Cleanup of Global Handle — curl — high —  — Use After Free
-- [3508701](reports/2026/3508701.md) Use-After-Free in curl_easy_nextheader when reusing header handle across requests — curl — - —  — Use After Free
-- [3516202](reports/2026/3516202.md) Cookie Replacement Use-After-Free Vulnerability — curl — none —  — Use After Free
-- [3580247](reports/2026/3580247.md) Use after free in hyperfifo example — curl — none —  — Use After Free
-- [3591944](reports/2026/3591944.md) CVE-2026-3805: use after free in SMB connection reuse — curl — medium —  — Use After Free
-- [3638715](reports/2026/3638715.md) Use-After-Free race condition in url_move_hostname() via shared connection pool — curl — medium —  — Use After Free
-- [3682666](reports/2026/3682666.md) Use-after-free in `curl_easy_ssls_export()` during callback re-entrancy — curl — high —  — Use After Free
-- [3591956](reports/2026/3591956.md) Use-After-Free in SMB connection reuse (req->path dangling pointer after needle destruction) — curl — high —  — Use After Free
-- [3733934](reports/2026/3733934.md) CURLOPT_HSTS_CTRL disables shared HSTS without share guard — use-after-free and double-free — curl — - —  — Use After Free
-- [3751701](reports/2026/3751701.md) Use-after-free in `curl_easy_duphandle()` with HTTP/2 stream-dependency tree — curl — none —  — Use After Free
-- [3774279](reports/2026/3774279.md) heap-use-after-free in state.referer when CURLOPT_REFERER replaced or cleared after perform — curl — low —  — Use After Free
-- [3749204](reports/2026/3749204.md) CVE-2026-9080: UAF after pause in socket callback — curl — low —  — Use After Free
-- [3754343](reports/2026/3754343.md) CVE-2026-9546: sending old referer — curl — low —  — Use After Free
-- [3823985](reports/2026/3823985.md) Use-after-free in `mev_forget_socket` when `curl_easy_pause()` is called from a `CURL_POLL_REMOVE` socket callback (incomplete fix of CVE-2026-9080) — curl — low —  — Use After Free
-- [3824303](reports/2026/3824303.md) UAF read in mev_pollset_diff() trace path after curl_easy_pause() in socket callback — curl — low —  — Use After Free
-- [3831345](reports/2026/3831345.md) CURLSHOPT_UNSHARE race can cause UAF in shared SSL session cache during HTTPS transfer — curl — - —  — Use After Free
-- [3833577](reports/2026/3833577.md) heap-use-after-free in curl_easy_cleanup() called from callback — curl — - —  — Use After Free
-- [3911968](reports/2026/3911968.md) Heap use-after-free (write) in mev_forget_socket() via reentrant curl_easy_pause() — incomplete fix for CVE-2026-9080 — curl — medium —  — Use After Free
-- [3833629](reports/2026/3833629.md) Re-entrant `nghttp2_session_mem_send()` during `nghttp2_session_mem_recv()` causes heap-use-after-free in Node.js HTTP/2 — nodejs — high —  — Use After Free
-- [3916059](reports/2026/3916059.md) CVE-2026-18924: HTTP/2 server push UAF — curl — low —  — Use After Free
-- [3973213](reports/2026/3973213.md) 54: Rejected HTTP/2 push destroys MIME callback state still used by parent (use-after-free) — curl — - —  — Use After Free
-- [3771144](reports/2026/3771144.md) Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB Server — mariadb — - —  — Use After Free
-- [4033971](reports/2026/4033971.md) Use-after-free of the internal multi->admin easy handle via the documented CURLMOPT_NOTIFYFUNCTION callback — curl — medium —  — Use After Free
-- [3915935](reports/2026/3915935.md) Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation — mariadb — high —  — Use After Free
-- [3856148](reports/2026/3856148.md) Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read — mariadb — critical —  — Use After Free
-- [4030333](reports/2026/4030333.md) CVE-2026-92392: HTTP/2 upload Use-After-Free — curl — high —  — Use After Free
-- [4033108](reports/2026/4033108.md) Retry-independent time-condition HTTP/2 UAF — curl — - —  — Use After Free
-- [4122039](reports/2026/4122039.md) libcurl shared-HSTS-cache race leads to use-after-free with attacker-controlled function-pointer call — curl — critical —  — Use After Free
-- [4123749](reports/2026/4123749.md) WebSocket decoder use-after-free when curl_easy_pause() unpauses from a debug callback — curl — none —  — Use After Free
-- [4124722](reports/2026/4124722.md)  WebSocket send queue use-after-free during nested curl_ws_send() — curl — low —  — Use After Free
-- [4135291](reports/2026/4135291.md) Heap-use-after-free in libcurl's multi event machinery (curl_multi_remove_handle() from a socket callback nested under a notify callback) — curl — low —  — Use After Free
-- [4116527](reports/2026/4116527.md) CVE-2026-111878: OpenSSL provider UAF on TLS shutdown — curl — low —  — Use After Free
-- [4122239](reports/2026/4122239.md) CVE-2026-111952: OpenSSL provider use-after-free again — curl — medium —  — Use After Free
-- [4102061](reports/2026/4102061.md) CVE-2026-111480: pause UAF from within callback — curl — low —  — Use After Free
-- [4123190](reports/2026/4123190.md) CVE-2026-111954: upload reader failed redirect UAF — curl — low —  — Use After Free
-- [4118643](reports/2026/4118643.md) OpenSSL provider OSSL_LIB_CTX used after free via the connection shutdown list (CVE-2026-80229 fix incomplete) — curl — low —  — Use After Free
-- [4166602](reports/2026/4166602.md) Re-entrant curl_easy_pause UAF in cw-pause — curl — low —  — Use After Free
-- [4110110](reports/2026/4110110.md) HTTP/2 stream teardown can send freed response memory to the peer — nodejs — high —  — Use After Free
-- [4224454](reports/2026/4224454.md) Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset() — curl — high —  — Use After Free
-
 ## Misconfiguration (82)
 
 - [838635](reports/2020/838635.md) Spring Actuator endpoints publicly available and broken authentication — line — critical — $12,500 — Misconfiguration
@@ -10807,7 +10833,7 @@
 - [3475626](reports/2026/3475626.md) Session Cookie Leakage via Static Header Field in WebViewerFragment — linkedin — high —  — Misconfiguration
 - [4020767](reports/2026/4020767.md) Unauthenticated API allows reading, writing to and deleting any user's private chat history on ████████ — essity — critical —  — Misconfiguration
 
-## Privacy Violation (72)
+## Privacy Violation (73)
 
 - [434763](reports/2018/434763.md) Incorrect details on OAuth permissions screen allows DMs to be read without permission — x — medium — $2,940 — Privacy Violation
 - [472013](reports/2019/472013.md) Changing email address on Twitter for Android unsets "Protect your Tweets" — x — low — $2,940 — Privacy Violation
@@ -10881,6 +10907,7 @@
 - [3486747](reports/2026/3486747.md) SVG filter primitives bypass remote image blocking, enabling email tracking without consent. — nextcloud — medium —  — Privacy Violation
 - [3185083](reports/2026/3185083.md) Connection Count Bug in Monero Node Enables Outbound Peer Reset Attack — monero — - —  — Privacy Violation
 - [3720313](reports/2026/3720313.md) Proxy credentials leaked in ERR_PROXY_TUNNEL error message — nodejs — medium —  — Privacy Violation
+- [4045198](reports/2026/4045198.md) nextcloud/mail: avatars endpoint resolves any address to a local account id with user enumeration off (incomplete CVE-2026-61545 fix) — nextcloud — medium —  — Privacy Violation
 
 ## Cleartext Storage of Sensitive Information (72)
 
@@ -11772,6 +11799,46 @@
 - [4105790](reports/2026/4105790.md) FTP authentication options leak to a cross-origin FTP redirect with unrestricted auth disabled — curl — low —  — Insufficiently Protected Credentials
 - [4125043](reports/2026/4125043.md) netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections) — curl — medium —  — Insufficiently Protected Credentials
 
+## Insufficient Session Expiration (37)
+
+- [2123094](reports/2023/2123094.md) Argocd's web terminal session doesn't expire — ibb — medium — $2,540 — Insufficient Session Expiration
+- [1547684](reports/2022/1547684.md) Disconnecting an external login provider does not revoke session — shopify — medium — $1,600 — Insufficient Session Expiration
+- [347748](reports/2018/347748.md) Improper session handling on web browsers — x — medium — $560 — Insufficient Session Expiration
+- [417382](reports/2018/417382.md) Revoking user session in https://hackerone.com/settings/sessions does not revoke the GraphQL query session — security — low — $500 — Insufficient Session Expiration
+- [1162443](reports/2024/1162443.md) No Session Expiry after log-out, attacker can reuse the old cookies — shopify — low — $500 — Insufficient Session Expiration
+- [390126](reports/2019/390126.md) Узнаем несколько цифр номера телефона юзера (можно флудить смс), всего раз узнав его remixsid и его ид юзера, и установка оффлайна юзерам. — vkcom — high — $300 — Insufficient Session Expiration
+- [3062299](reports/2025/3062299.md) Logout Bypass Vulnerability in Hiro.so — hiro — medium — $150 — Insufficient Session Expiration
+- [1294231](reports/2021/1294231.md) Login session not expire — basecamp — low — $100 — Insufficient Session Expiration
+- [997127](reports/2021/997127.md) Lack of session expiration after password reset on TikTok Careers Portal — tiktok — low — $50 — Insufficient Session Expiration
+- [272839](reports/2017/272839.md) Weak Session ID Implementation - No Session change on Password change — unikrn — medium — $40 — Insufficient Session Expiration
+- [223327](reports/2017/223327.md) No expiration of session ID after Password change — weblate — low —  — Insufficient Session Expiration
+- [216294](reports/2017/216294.md) Session replay vulnerability in www.urbandictionary.com — urbandictionary — high —  — Insufficient Session Expiration
+- [250688](reports/2017/250688.md) The Federalsit session cookie (federalist.sid) is not properly invalidated - backdoor access to the account is possible — gsa_bbp — low —  — Insufficient Session Expiration
+- [273881](reports/2017/273881.md) Invalidate session after password reset on https://polldaddy.com — automattic — - —  — Insufficient Session Expiration
+- [293363](reports/2017/293363.md) The Microsoft Store Uber App Does Not Implement Server-side Token Revocation — uber — medium —  — Insufficient Session Expiration
+- [263873](reports/2019/263873.md) Improper Session management can cause account takeover[https://micropurchase.18f.gov] — gsa_bbp — medium —  — Insufficient Session Expiration
+- [514577](reports/2019/514577.md) Failure to Invalid Session after Password Change — omise — medium —  — Insufficient Session Expiration
+- [952035](reports/2020/952035.md) Admin web sessions remain active after logout of Shopify ID — shopify — - —  — Insufficient Session Expiration
+- [659957](reports/2020/659957.md) Session misconfiguration on forget password feature at https://ort-admin.pingone.com — pingidentity — low —  — Insufficient Session Expiration
+- [662108](reports/2021/662108.md) Being able to change account contents even after password change — kartpay — medium —  — Insufficient Session Expiration
+- [1069392](reports/2021/1069392.md) Old Session Does Not Expires After Password Change — deptofdefense — medium —  — Insufficient Session Expiration
+- [1108662](reports/2021/1108662.md) The POS app doesn't revoke the Xauth token  — shopify — low —  — Insufficient Session Expiration
+- [774393](reports/2021/774393.md) Web Server Predictable Session ID on EdgeSwitch  — ui — high —  — Insufficient Session Expiration
+- [1006677](reports/2021/1006677.md) [www.drive2.ru] Insufficient Session Expiration - Previously issued email change tokens do not expire upon issuing a new email change token — drive_net_inc — low —  — Insufficient Session Expiration
+- [996122](reports/2021/996122.md) Insufficient Session Expiration on Adobe Connect | https://█████████ — deptofdefense — medium —  — Insufficient Session Expiration
+- [1241483](reports/2021/1241483.md) Insufficient Session Expiration — urbancompany — low —  — Insufficient Session Expiration
+- [1295187](reports/2021/1295187.md) Failed to validate Session after Password Change — upchieve — low —  — Insufficient Session Expiration
+- [1319892](reports/2021/1319892.md) Possible to invite any team member without being logged in. [ Session Management Issue ] — trycourier — medium —  — Insufficient Session Expiration
+- [1172205](reports/2021/1172205.md) Insufficient session expiration in the **com.shopify.ping** android app — shopify — low —  — Insufficient Session Expiration
+- [948345](reports/2022/948345.md) Broken Authentication Session Token Bug — trycourier — medium —  — Insufficient Session Expiration
+- [1632186](reports/2022/1632186.md) Can use the Reddit android app as usual even though revoking the access of it from reddit.com — reddit — critical —  — Insufficient Session Expiration
+- [2469706](reports/2024/2469706.md) Session Not Expire / 2FA Bypass — security — medium —  — Insufficient Session Expiration
+- [3101207](reports/2025/3101207.md) Improper Session Invalidation – Auto Sign-In Without Credentials After Logout (Affects Chrome & Firefox) — dust — medium —  — Insufficient Session Expiration
+- [3073507](reports/2025/3073507.md) Apache Airflow Fab Provider: Application does not invalidate session after password change via Airflow cli — ibb — low —  — Insufficient Session Expiration
+- [3269777](reports/2025/3269777.md) Replayable Password Change Request Across Sessions. — malwarebytes — none —  — Insufficient Session Expiration
+- [4207136](reports/2026/4207136.md) Entity deletion can leave agency, advertiser, and publisher accounts active — revive_adserver — low —  — Insufficient Session Expiration
+- [4246282](reports/2026/4246282.md) Removed lemlist team member retains API read/write access via JWTs issued before removal — lemlist — medium —  — Insufficient Session Expiration
+
 ## NULL Pointer Dereference (36)
 
 - [2585375](reports/2024/2585375.md) important: Apache HTTP Server: Crash resulting in Denial of Service in mod_proxy via a malicious request (CVE-2024-38477) — ibb — high — $4,920 — NULL Pointer Dereference
@@ -11810,45 +11877,6 @@
 - [3736889](reports/2026/3736889.md) NULL pointer dereference in node:sqlite DatabaseSync#applyChangeset() via malformed SQLite changeset — nodejs — high —  — NULL Pointer Dereference
 - [3693636](reports/2026/3693636.md) wallet-rpc crash via malformed /gettransactions response (empty txs → vector::front() in check_tx_key / check_tx_proof) — monero — high —  — NULL Pointer Dereference
 - [3824331](reports/2026/3824331.md) Null Dereference in X509ToObject — nodejs — medium —  — NULL Pointer Dereference
-
-## Insufficient Session Expiration (36)
-
-- [2123094](reports/2023/2123094.md) Argocd's web terminal session doesn't expire — ibb — medium — $2,540 — Insufficient Session Expiration
-- [1547684](reports/2022/1547684.md) Disconnecting an external login provider does not revoke session — shopify — medium — $1,600 — Insufficient Session Expiration
-- [347748](reports/2018/347748.md) Improper session handling on web browsers — x — medium — $560 — Insufficient Session Expiration
-- [417382](reports/2018/417382.md) Revoking user session in https://hackerone.com/settings/sessions does not revoke the GraphQL query session — security — low — $500 — Insufficient Session Expiration
-- [1162443](reports/2024/1162443.md) No Session Expiry after log-out, attacker can reuse the old cookies — shopify — low — $500 — Insufficient Session Expiration
-- [390126](reports/2019/390126.md) Узнаем несколько цифр номера телефона юзера (можно флудить смс), всего раз узнав его remixsid и его ид юзера, и установка оффлайна юзерам. — vkcom — high — $300 — Insufficient Session Expiration
-- [3062299](reports/2025/3062299.md) Logout Bypass Vulnerability in Hiro.so — hiro — medium — $150 — Insufficient Session Expiration
-- [1294231](reports/2021/1294231.md) Login session not expire — basecamp — low — $100 — Insufficient Session Expiration
-- [997127](reports/2021/997127.md) Lack of session expiration after password reset on TikTok Careers Portal — tiktok — low — $50 — Insufficient Session Expiration
-- [272839](reports/2017/272839.md) Weak Session ID Implementation - No Session change on Password change — unikrn — medium — $40 — Insufficient Session Expiration
-- [223327](reports/2017/223327.md) No expiration of session ID after Password change — weblate — low —  — Insufficient Session Expiration
-- [216294](reports/2017/216294.md) Session replay vulnerability in www.urbandictionary.com — urbandictionary — high —  — Insufficient Session Expiration
-- [250688](reports/2017/250688.md) The Federalsit session cookie (federalist.sid) is not properly invalidated - backdoor access to the account is possible — gsa_bbp — low —  — Insufficient Session Expiration
-- [273881](reports/2017/273881.md) Invalidate session after password reset on https://polldaddy.com — automattic — - —  — Insufficient Session Expiration
-- [293363](reports/2017/293363.md) The Microsoft Store Uber App Does Not Implement Server-side Token Revocation — uber — medium —  — Insufficient Session Expiration
-- [263873](reports/2019/263873.md) Improper Session management can cause account takeover[https://micropurchase.18f.gov] — gsa_bbp — medium —  — Insufficient Session Expiration
-- [514577](reports/2019/514577.md) Failure to Invalid Session after Password Change — omise — medium —  — Insufficient Session Expiration
-- [952035](reports/2020/952035.md) Admin web sessions remain active after logout of Shopify ID — shopify — - —  — Insufficient Session Expiration
-- [659957](reports/2020/659957.md) Session misconfiguration on forget password feature at https://ort-admin.pingone.com — pingidentity — low —  — Insufficient Session Expiration
-- [662108](reports/2021/662108.md) Being able to change account contents even after password change — kartpay — medium —  — Insufficient Session Expiration
-- [1069392](reports/2021/1069392.md) Old Session Does Not Expires After Password Change — deptofdefense — medium —  — Insufficient Session Expiration
-- [1108662](reports/2021/1108662.md) The POS app doesn't revoke the Xauth token  — shopify — low —  — Insufficient Session Expiration
-- [774393](reports/2021/774393.md) Web Server Predictable Session ID on EdgeSwitch  — ui — high —  — Insufficient Session Expiration
-- [1006677](reports/2021/1006677.md) [www.drive2.ru] Insufficient Session Expiration - Previously issued email change tokens do not expire upon issuing a new email change token — drive_net_inc — low —  — Insufficient Session Expiration
-- [996122](reports/2021/996122.md) Insufficient Session Expiration on Adobe Connect | https://█████████ — deptofdefense — medium —  — Insufficient Session Expiration
-- [1241483](reports/2021/1241483.md) Insufficient Session Expiration — urbancompany — low —  — Insufficient Session Expiration
-- [1295187](reports/2021/1295187.md) Failed to validate Session after Password Change — upchieve — low —  — Insufficient Session Expiration
-- [1319892](reports/2021/1319892.md) Possible to invite any team member without being logged in. [ Session Management Issue ] — trycourier — medium —  — Insufficient Session Expiration
-- [1172205](reports/2021/1172205.md) Insufficient session expiration in the **com.shopify.ping** android app — shopify — low —  — Insufficient Session Expiration
-- [948345](reports/2022/948345.md) Broken Authentication Session Token Bug — trycourier — medium —  — Insufficient Session Expiration
-- [1632186](reports/2022/1632186.md) Can use the Reddit android app as usual even though revoking the access of it from reddit.com — reddit — critical —  — Insufficient Session Expiration
-- [2469706](reports/2024/2469706.md) Session Not Expire / 2FA Bypass — security — medium —  — Insufficient Session Expiration
-- [3101207](reports/2025/3101207.md) Improper Session Invalidation – Auto Sign-In Without Credentials After Logout (Affects Chrome & Firefox) — dust — medium —  — Insufficient Session Expiration
-- [3073507](reports/2025/3073507.md) Apache Airflow Fab Provider: Application does not invalidate session after password change via Airflow cli — ibb — low —  — Insufficient Session Expiration
-- [3269777](reports/2025/3269777.md) Replayable Password Change Request Across Sessions. — malwarebytes — none —  — Insufficient Session Expiration
-- [4207136](reports/2026/4207136.md) Entity deletion can leave agency, advertiser, and publisher accounts active — revive_adserver — low —  — Insufficient Session Expiration
 
 ## Information Exposure Through Directory Listing (36)
 
@@ -12293,7 +12321,7 @@
 - [2762462](reports/2025/2762462.md) Ability to Add and Verify Uncontrolled Mobile Numbers Leading to Account Takeover (ATO) — mtn_group — critical —  — Authentication Bypass Using an Alternate Path or Channel
 - [3287396](reports/2025/3287396.md) AWS | Self Registration Internal LibreChat : Access to internal/proprietary LLMs — aws_vdp — low —  — Authentication Bypass Using an Alternate Path or Channel
 
-## Authentication Bypass by Primary Weakness (20)
+## Authentication Bypass by Primary Weakness (21)
 
 - [1892780](reports/2023/1892780.md) CVE-2023-27535: FTP too eager connection reuse — curl — medium —  — Authentication Bypass by Primary Weakness
 - [1895135](reports/2023/1895135.md) CVE-2023-27536: GSS delegation too eager connection re-use — curl — low —  — Authentication Bypass by Primary Weakness
@@ -12315,8 +12343,9 @@
 - [4016541](reports/2026/4016541.md) TLS session resumption client cert bypass with CURLOPT_SSL_CTX_FUNCTION — curl — medium —  — Authentication Bypass by Primary Weakness
 - [3973190](reports/2026/3973190.md) CVE-2026-86411: FTP connection reuse inherits client-certificate — curl — - —  — Authentication Bypass by Primary Weakness
 - [4126768](reports/2026/4126768.md) SSH host-key policy is missing from the connection-reuse tuple: strict pins and knownhosts are silently skipped on reused SFTP/SCP connections — curl — low —  — Authentication Bypass by Primary Weakness
+- [4247943](reports/2026/4247943.md) Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache — curl — none —  — Authentication Bypass by Primary Weakness
 
-## Modification of Assumed-Immutable Data (MAID) (18)
+## Modification of Assumed-Immutable Data (MAID) (19)
 
 - [454365](reports/2019/454365.md) Prototype pollution attack through jQuery $.extend — nodejs-ecosystem — medium —  — Modification of Assumed-Immutable Data (MAID)
 - [719856](reports/2020/719856.md) Prototype pollution in dot-prop — nodejs-ecosystem — medium —  — Modification of Assumed-Immutable Data (MAID)
@@ -12336,6 +12365,7 @@
 - [1139535](reports/2021/1139535.md) Changing the 2FA secret key and backup codes without knowing the 2FA OTP — security — medium —  — Modification of Assumed-Immutable Data (MAID)
 - [1139528](reports/2021/1139528.md) Editing Pentest Summary Report Answers After Submitting Them — security — low —  — Modification of Assumed-Immutable Data (MAID)
 - [1431042](reports/2022/1431042.md) Prototype pollution via console.table properties — nodejs — low —  — Modification of Assumed-Immutable Data (MAID)
+- [3799145](reports/2026/3799145.md) JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate — nodejs — medium —  — Modification of Assumed-Immutable Data (MAID)
 
 ## Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) (18)
 
@@ -12437,7 +12467,7 @@
 - [3508799](reports/2026/3508799.md) Digest Authentication Header Injection — curl — low —  — HTTP Response Splitting
 - [3785919](reports/2026/3785919.md) libcurl: HTTP/1.x bare LF byte in response header value enables cookie jar pollution and POST body/credential exfiltration via redirect — RC=0, curl 8 — curl — high —  — HTTP Response Splitting
 
-## Incorrect Authorization (15)
+## Incorrect Authorization (16)
 
 - [452959](reports/2018/452959.md) A user can bypass approval step in Hacker Publishing feature, allowing them to publish reports immediately — security — medium — $2,500 — Incorrect Authorization
 - [1038658](reports/2021/1038658.md) Any meeting chat history can be read and modified by an arbitrary user — 8x8-bounty — critical — $1,337 — Incorrect Authorization
@@ -12454,6 +12484,7 @@
 - [3584903](reports/2026/3584903.md) CVE-2026-3784: wrong proxy connection reuse with credentials — curl — low —  — Incorrect Authorization
 - [3741135](reports/2026/3741135.md) Connection reuse ignores haproxyprotocol and HAPROXY_CLIENT_IP settings, allowing PROXY context to persist across transfers — curl — none —  — Incorrect Authorization
 - [3963330](reports/2026/3963330.md) libcurl Digest/NTLM authentication ignores an explicit Authorization header — curl — medium —  — Incorrect Authorization
+- [4180053](reports/2026/4180053.md) GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password — solidus — medium —  — Incorrect Authorization
 
 ## Client-Side Enforcement of Server-Side Security (15)
 
@@ -12707,6 +12738,28 @@
 - [3445332](reports/2026/3445332.md) INI Format string injection in Revive Adserver 6.0.4 settings — revive_adserver — low —  — Use of Externally-Controlled Format String
 - [4044441](reports/2026/4044441.md) Translation discovery crashes on crafted filenames (regex substitution injection) — weblate — low —  — Use of Externally-Controlled Format String
 
+## Missing Authentication for Critical Function (8)
+
+- [739737](reports/2020/739737.md) Token leak in security challenge flow allows retrieving victim's PayPal email and plain text password — paypal — high — $15,300 — Missing Authentication for Critical Function
+- [3954327](reports/2026/3954327.md) Unauthenticated access to Checkout Blocks employee-only endpoints exposed merchant metadata — shopify — medium — $3,100 — Missing Authentication for Critical Function
+- [858608](reports/2021/858608.md) anti_ransomware_service.exe REST API does not require authentication — acronis — medium —  — Missing Authentication for Critical Function
+- [1608151](reports/2022/1608151.md) Authentication bypass  for  ███  leads to  take over any users account. — krisp — critical —  — Missing Authentication for Critical Function
+- [3765476](reports/2026/3765476.md) Unauthenticated File Upload with CORS Wildcard and No Rate Limiting on ████████ and ████████ — essity — high —  — Missing Authentication for Critical Function
+- [4071064](reports/2026/4071064.md) Unauthenticated self-registration on ████████ grants full access to internal supplier procurement portal and vendor data — essity — medium —  — Missing Authentication for Critical Function
+- [3966599](reports/2026/3966599.md) Unauthenticated go-httpbin servers : Leads to Cookie Tossing on *.aws.dev and Open Redirect — aws_vdp — medium —  — Missing Authentication for Critical Function
+- [3794259](reports/2026/3794259.md) Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directory and global download analytics — essity — high —  — Missing Authentication for Critical Function
+
+## Missing Authorization (8)
+
+- [821896](reports/2020/821896.md) Access token stealing. — playstation — high — $1,200 — Missing Authorization
+- [993722](reports/2021/993722.md) Unrestricted access to quiesce functionality in dss.api.playstation.com REST API leads to unavailability of application — playstation — high — $1,000 — Missing Authorization
+- [3837634](reports/2026/3837634.md) JaaS SIP Gateway Authorization Bypass — 8x8-bounty — medium — $500 — Missing Authorization
+- [1199965](reports/2022/1199965.md) Bypassing authorization of linked Instagram account — tiktok — low — $170 — Missing Authorization
+- [963161](reports/2021/963161.md) Unauthorized access to choice.av.ru control panel — av — medium —  — Missing Authorization
+- [3839914](reports/2026/3839914.md) Unauthenticated Plugin Settings Modification on Three Crocoblock/Jet Plugins — essity — medium —  — Missing Authorization
+- [3780695](reports/2026/3780695.md) SELECT ... INTO OUTFILE does not enforce the FILE WRITE privilege  unprivileged arbitrary file write on the   server — singlestore — high —  — Missing Authorization
+- [3986567](reports/2026/3986567.md) Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████ — essity — medium —  — Missing Authorization
+
 ## Improper Validation of Certificate with Host Mismatch (8)
 
 - [2416725](reports/2024/2416725.md) CVE-2024-2466: TLS certificate check bypass with mbedTLS — curl — medium —  — Improper Validation of Certificate with Host Mismatch
@@ -12758,16 +12811,6 @@
 - [1590115](reports/2024/1590115.md) Production Key and Data Found on Subdomain No Longer Operated by Shopify / Dangling DNS — shopify — none —  — File and Directory Information Exposure
 - [1024749](reports/2025/1024749.md) Cookie exposure due to unexpected file permission change — curl — medium —  — File and Directory Information Exposure
 
-## Missing Authentication for Critical Function (7)
-
-- [739737](reports/2020/739737.md) Token leak in security challenge flow allows retrieving victim's PayPal email and plain text password — paypal — high — $15,300 — Missing Authentication for Critical Function
-- [3954327](reports/2026/3954327.md) Unauthenticated access to Checkout Blocks employee-only endpoints exposed merchant metadata — shopify — medium — $3,100 — Missing Authentication for Critical Function
-- [858608](reports/2021/858608.md) anti_ransomware_service.exe REST API does not require authentication — acronis — medium —  — Missing Authentication for Critical Function
-- [1608151](reports/2022/1608151.md) Authentication bypass  for  ███  leads to  take over any users account. — krisp — critical —  — Missing Authentication for Critical Function
-- [3765476](reports/2026/3765476.md) Unauthenticated File Upload with CORS Wildcard and No Rate Limiting on ████████ and ████████ — essity — high —  — Missing Authentication for Critical Function
-- [4071064](reports/2026/4071064.md) Unauthenticated self-registration on ████████ grants full access to internal supplier procurement portal and vendor data — essity — medium —  — Missing Authentication for Critical Function
-- [3966599](reports/2026/3966599.md) Unauthenticated go-httpbin servers : Leads to Cookie Tossing on *.aws.dev and Open Redirect — aws_vdp — medium —  — Missing Authentication for Critical Function
-
 ## Improper Privilege Management (7)
 
 - [3313408](reports/2025/3313408.md) OneAgent Unprivileged NTLM User Coercion — dynatrace — medium — $750 — Improper Privilege Management
@@ -12777,16 +12820,6 @@
 - [890209](reports/2022/890209.md) Sub-Dept User Can Add User's To Main Department. — lark_technologies — medium —  — Improper Privilege Management
 - [3726887](reports/2026/3726887.md) Privilege-relevant fields are clientModify in SAP CDC schema allowing role escalation to Admin — essity — critical —  — Improper Privilege Management
 - [3566607](reports/2026/3566607.md) No password confirmation required when using apptoken on sensitive endpoint — nextcloud — medium —  — Improper Privilege Management
-
-## Missing Authorization (7)
-
-- [821896](reports/2020/821896.md) Access token stealing. — playstation — high — $1,200 — Missing Authorization
-- [993722](reports/2021/993722.md) Unrestricted access to quiesce functionality in dss.api.playstation.com REST API leads to unavailability of application — playstation — high — $1,000 — Missing Authorization
-- [3837634](reports/2026/3837634.md) JaaS SIP Gateway Authorization Bypass — 8x8-bounty — medium — $500 — Missing Authorization
-- [1199965](reports/2022/1199965.md) Bypassing authorization of linked Instagram account — tiktok — low — $170 — Missing Authorization
-- [963161](reports/2021/963161.md) Unauthorized access to choice.av.ru control panel — av — medium —  — Missing Authorization
-- [3839914](reports/2026/3839914.md) Unauthenticated Plugin Settings Modification on Three Crocoblock/Jet Plugins — essity — medium —  — Missing Authorization
-- [3780695](reports/2026/3780695.md) SELECT ... INTO OUTFILE does not enforce the FILE WRITE privilege  unprivileged arbitrary file write on the   server — singlestore — high —  — Missing Authorization
 
 ## Inadequate Encryption Strength (6)
 
@@ -13440,3 +13473,11 @@
 ## Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') (1)
 
 - [3891423](reports/2026/3891423.md) Python Sandbox Escape in AWS MCP Server `run_script` — aws_vdp — medium —  — Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
+
+## XSS Targeting HTML Attributes (1)
+
+- [3761455](reports/2026/3761455.md) Stord HTML Injection in Contact Form — essity — medium —  — XSS Targeting HTML Attributes
+
+## ASI04: Agentic Supply Chain Vulnerabilities (1)
+
+- [3949474](reports/2026/3949474.md) Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (build-branch.yml) — duckduckgo — low —  — ASI04: Agentic Supply Chain Vulnerabilities

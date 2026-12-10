@@ -1,11 +1,120 @@
 # @str4d — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 71
-- Conversations/threads: 64
+- Posts in this file: 76
+- Conversations/threads: 66
 - Oldest post captured: 2013-09-06
-- Newest post captured: 2022-11-29
+- Newest post captured: 2026-12-03
+
+
+---
+
+## 2026-12-03 · Post · You know it's bad when I come back to this site to post update notifications. https://twitter.com/i/
+
+
+### Post — @str4d — 2026-12-03 05:27 UTC (2026-12-03 06:27 WAT)
+
+- URL: https://x.com/str4d/status/2128360507484582320
+- Metrics (at fetch): bookmark 1, impression 586, like 10, quote 0, reply 1, repost 2
+
+> You know it's bad when I come back to this site to post update notifications. https://twitter.com/i/status/2128360108262334761
+
+**Links in post:** https://twitter.com/i/status/2128360108262334761
+
+**Quoted post (full text):**
+
+    #### Quoted post — @str4d — 2026-12-03 05:26 UTC (2026-12-03 06:26 WAT)
+    
+    - URL: https://x.com/str4d/status/2128360108262334761
+    - Metrics (at fetch): bookmark 9, impression 2755, like 28, quote 3, reply 1, repost 5
+    
+    > age-plugin-yubikey 0.6.0 is out!
+    >
+    > 🆕 Post-quantum identities by default! Yes, even for current non-PQ YubiKeys! GOGOGO
+    >
+    > Also
+    > 🛠️ Supports AES management keys
+    > 📦 Binaries for more platforms
+    > 🐛 Bugfixes
+    >
+    > Available where all good crates are stored:
+    > cargo install age-plugin-yubikey
+    
+
+
+---
+
+## 2026-12-03 · Thread · age-plugin-yubikey 0.6.0 is out!
+
+
+### Post — @str4d — 2026-12-03 05:26 UTC (2026-12-03 06:26 WAT)
+
+- URL: https://x.com/str4d/status/2128360108262334761
+- Metrics (at fetch): bookmark 9, impression 2755, like 28, quote 3, reply 1, repost 5
+
+> age-plugin-yubikey 0.6.0 is out!
+>
+> 🆕 Post-quantum identities by default! Yes, even for current non-PQ YubiKeys! GOGOGO
+>
+> Also
+> 🛠️ Supports AES management keys
+> 📦 Binaries for more platforms
+> 🐛 Bugfixes
+>
+> Available where all good crates are stored:
+> cargo install age-plugin-yubikey
+
+
+### Thread part 2 — @str4d — 2026-12-03 05:26 UTC (2026-12-03 06:26 WAT)
+
+- URL: https://x.com/str4d/status/2128360111429361869
+- Metrics (at fetch): bookmark 1, impression 202, like 4, quote 0, reply 1, repost 0
+
+> Binaries and Debian packages here: https://github.com/str4d/age-plugin-yubikey/releases/tag/v0.6.0
+
+**Links in post:** https://github.com/str4d/age-plugin-yubikey/releases/tag/v0.6.0
+
+
+### Thread part 3 — @str4d — 2026-12-03 05:26 UTC (2026-12-03 06:26 WAT)
+
+- URL: https://x.com/str4d/status/2128360114264715347
+- Metrics (at fetch): bookmark 0, impression 173, like 2, quote 0, reply 1, repost 0
+
+> We support a hybrid post-quantum identity. YubiKeys with built-in PQC support are not out yet: https://x.com/Yubico/status/2117659348675514426
+>
+> In the interim (and for older YubiKeys), we store the PQ part in a PIV data object. It is PIN-protected when your identity is, but is extractable.
+
+**Links in post:** https://x.com/Yubico/status/2117659348675514426
+
+**Quoted post (full text):**
+
+    #### Quoted post — @21195097 — 2026-11-03 16:45 UTC (2026-11-03 17:45 WAT)
+    
+    - URL: https://x.com/21195097/status/2117659348675514426
+    - Metrics (at fetch): bookmark 4, impression 2323, like 14, quote 1, reply 2, repost 2
+    
+    > Securing identity must go beyond the login. 
+    >
+    > Today at the inaugural #YubiNation, we’re putting that vision into action by redefining digital trust for the era of AI and quantum computing: YubiID (Limited Early Access) for full identity lifecycle protection from enrollment to recovery, alongside the next-generation PQC-ready YubiKey (Beta) built on open standards to defend against post-quantum threats. 
+    >
+    > Interested in helping shape the future of trusted identity? Check out our new blog for more details and how to participate 🔗 https://www.yubico.com/blog/yubination-2026-future-of-digital-trust/
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HWNv9FbWQAASYDR.jpg — no alt text provided by author
+    
+    **Links in post:** https://www.yubico.com/blog/yubination-2026-future-of-digital-trust/
+    
+
+
+### Thread part 4 — @str4d — 2026-12-03 05:26 UTC (2026-12-03 06:26 WAT)
+
+- URL: https://x.com/str4d/status/2128360116709699835
+- Metrics (at fetch): bookmark 0, impression 90, like 3, quote 0, reply 0, repost 0
+
+> Once YubiKeys with firmware supporting PQC are released, we'll add support for using them to have fully hardware-backed PQ identities.
+>
+> In the meantime, don't leave your YubiKey next to a quantum computer 😅
 
 
 ---

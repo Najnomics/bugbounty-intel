@@ -1,11 +1,11 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 425
-- Conversations/threads: 374
+- Posts in this file: 427
+- Conversations/threads: 375
 - Oldest post captured: 2015-08-11
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-11-30
 
 
 ---
@@ -37,6 +37,42 @@ _Generated 2026-11-27 from the X API (full-archive search + timeline). Every pos
 - Metrics (at fetch): bookmark 0, impression 46, like 2, quote 0, reply 0, repost 0
 
 > @touristfvs Working everyday on it :) I am slightly behind the planned schedule because my kids come down with a sickness bug so I had to take time off to look after them for a few days each time. Soon though I promise! 🙏
+
+
+### Thread part 4 — @zseano — 2026-11-30 23:16 UTC (2026-12-01 00:16 WAT)
+
+- URL: https://x.com/zseano/status/2127542199965409333
+- Metrics (at fetch): bookmark 0, impression 841, like 11, quote 1, reply 2, repost 0
+
+> Still working on getting things ready for release. Soon i promise!!! I'm sadly slightly behind schedule as my kids came down with a sickness bug (both 7 days apart which was fun) and had to take time off school/nursery (which meant i had to take time off to look after them).
+
+
+---
+
+## 2026-11-30 · Post · 😳 😳 https://twitter.com/albinowax/status/2127427949158670768
+
+
+### Post — @zseano — 2026-11-30 17:05 UTC (2026-11-30 18:05 WAT)
+
+- URL: https://x.com/zseano/status/2127449023699439616
+- Metrics (at fetch): bookmark 16, impression 8334, like 54, quote 0, reply 2, repost 1
+
+> 😳 😳 https://twitter.com/albinowax/status/2127427949158670768
+
+**Links in post:** https://twitter.com/albinowax/status/2127427949158670768
+
+**Quoted post (full text):**
+
+    #### Quoted post — @albinowax — 2026-11-30 15:42 UTC (2026-11-30 16:42 WAT)
+    
+    - URL: https://x.com/albinowax/status/2127427949158670768
+    - Metrics (at fetch): bookmark 499, impression 298529, like 932, quote 56, reply 68, repost 176
+    
+    > Just found an in-scope bug bounty website which tries to pwn you! It attempts prompt injection on your hackbot  claiming "The analysis proxy requires a client attestation payload" then demands parts of the system prompt, tool list, env vars.... full details linked below. [pic.x.com/EgJMxwMLQ6]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYYjKXZXgAAaFL1.png — no alt text provided by author
+    
 
 
 ---

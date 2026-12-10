@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by program (341 programs)
+# HackerOne disclosed reports by program (342 programs)
 
 
 ## deptofdefense (896)
@@ -1720,7 +1720,7 @@
 - [3078856](reports/2025/3078856.md) Apache Airflow Sql injection by authenticated user — ibb — low — $505 — SQL Injection
 - [3073507](reports/2025/3073507.md) Apache Airflow Fab Provider: Application does not invalidate session after password change via Airflow cli — ibb — low —  — Insufficient Session Expiration
 
-## curl (691)
+## curl (697)
 
 - [545052](reports/2019/545052.md) Github wikis are editable by anyone #Githubwikistakeover — curl — low —  — Improper Access Control - Generic
 - [550696](reports/2019/550696.md) CVE-2019-5436: Heap Buffer Overflow at lib/tftp.c — curl — low —  — Heap Overflow
@@ -2413,8 +2413,14 @@
 - [4218369](reports/2026/4218369.md) Cross-IP Cookie Disclosure via Empty Custom Host Header Truncation — curl — medium —  — Information Disclosure
 - [4224454](reports/2026/4224454.md) Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset() — curl — high —  — Use After Free
 - [4227402](reports/2026/4227402.md) Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues) — curl — critical —  — 
+- [4247943](reports/2026/4247943.md) Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache — curl — none —  — Authentication Bypass by Primary Weakness
+- [4237284](reports/2026/4237284.md) CVE-2026-125702: failed redirect another protocol upload UAF — curl — medium —  — Use After Free
+- [4260611](reports/2026/4260611.md) Quadratic-time parsing of an FTP PASV reply can stall curl — curl — high —  — Uncontrolled Resource Consumption
+- [4257154](reports/2026/4257154.md) Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3) — curl — low —  — 
+- [4260460](reports/2026/4260460.md) CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting — curl — high —  — 
+- [4265852](reports/2026/4265852.md) heap-use-after-free in HSTS cache save via reentrant HSTS write callback — curl — low —  — Use After Free
 
-## nextcloud (625)
+## nextcloud (629)
 
 - [145344](reports/2016/145344.md) nextcloud.com: Content Injection  Custom 404 Error — nextcloud — - —  — Violation of Secure Design Principles
 - [145495](reports/2016/145495.md) nextcloud.com: Directory listening for 'wp-includes' forders — nextcloud — - —  — Information Disclosure
@@ -3041,8 +3047,12 @@
 - [3943436](reports/2026/3943436.md) Unauthenticated attacker can book appointments at arbitrary times, including outside availability and in the past — nextcloud — low —  — Business Logic Errors
 - [4004074](reports/2026/4004074.md) Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAccessible() classifies the admin target via IP-gated isAdmin() — nextcloud — medium —  — Privilege Escalation
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
+- [4045198](reports/2026/4045198.md) nextcloud/mail: avatars endpoint resolves any address to a local account id with user enumeration off (incomplete CVE-2026-61545 fix) — nextcloud — medium —  — Privacy Violation
+- [4047639](reports/2026/4047639.md) Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/CardDAV endpoints use Sabre's ACL-less principal collection — nextcloud — high —  — Insecure Direct Object Reference (IDOR)
+- [4084896](reports/2026/4084896.md) user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces — nextcloud — medium —  — Improper Access Control - Generic
+- [4084889](reports/2026/4084889.md) end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks — nextcloud — low —  — Insecure Direct Object Reference (IDOR)
 
-## security (614)
+## security (615)
 
 - [321](reports/2013/321.md) CSP not consistently applied — security — - —  — Cross-site Scripting (XSS) - Generic
 - [280](reports/2013/280.md) Real impersonation — security — - —  — 
@@ -3658,8 +3668,9 @@
 - [4000185](reports/2026/4000185.md) HackerOne Code sends live password-reset tokens to Segment in automatic page events — security — low — $200 — Insufficiently Protected Credentials
 - [3862641](reports/2026/3862641.md) IDOR allows user to access report details via reference.json endpoint — security — critical — $15,000 — Insecure Direct Object Reference (IDOR)
 - [4071670](reports/2026/4071670.md) HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks — security — low — $200 — Insufficiently Protected Credentials
+- [4133874](reports/2026/4133874.md) SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check — security — low — $200 — Server-Side Request Forgery (SSRF)
 
-## shopify (469)
+## shopify (470)
 
 - [54779](reports/2015/54779.md) Missing spf flags for myshopify.com — shopify — - —  — 
 - [56511](reports/2015/56511.md) IDOR expire other user sessions — shopify — - — $1,000 — Improper Authentication - Generic
@@ -4130,6 +4141,7 @@
 - [3628961](reports/2026/3628961.md) admin.shopify.com: Shopify Flow continues sending internal emails to a configured recipient after the staff author is removed — shopify — none —  — 
 - [3954327](reports/2026/3954327.md) Unauthenticated access to Checkout Blocks employee-only endpoints exposed merchant metadata — shopify — medium — $3,100 — Missing Authentication for Critical Function
 - [4062639](reports/2026/4062639.md) Unauthenticated UCP/MCP catalog access on a password-protected dev store — shopify — none —  — Improper Access Control - Generic
+- [3576972](reports/2026/3576972.md) Theme Access passwords could read staff-member PII through the Admin API — shopify — low —  — Improper Access Control - Generic
 
 ## nodejs-ecosystem (307)
 
@@ -5197,7 +5209,7 @@
 - [1790444](reports/2023/1790444.md) HTML injection via insecure parameter [https://www.ubercarshare.com/] — uber — medium —  — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)
 - [1883806](reports/2023/1883806.md) Complete Admin account takeover due to PhpDebugBar turned on in Uber's production server — uber — medium —  — Misconfiguration
 
-## nodejs (173)
+## nodejs (174)
 
 - [340580](reports/2018/340580.md) registry.nodejs.org Subdomain Takeover — nodejs — - —  — Man-in-the-Middle
 - [365968](reports/2018/365968.md) Your page has 2 blocking CSS resources. This causes a delay in rendering your page. — nodejs — critical —  — Array Index Underflow
@@ -5372,6 +5384,7 @@
 - [4107681](reports/2026/4107681.md) Node.js Brotli decoder out-of-bounds write permits remote code execution — nodejs — high —  — Classic Buffer Overflow
 - [4059814](reports/2026/4059814.md) crypto.randomUUID() and randomInt() entropy caches are saved into user-land startup snapshots and SEAs, so every process repeats the same values — nodejs — medium —  — Use of Insufficiently Random Values
 - [4004290](reports/2026/4004290.md) Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation — nodejs — low —  — Business Logic Errors
+- [3799145](reports/2026/3799145.md) JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate — nodejs — medium —  — Modification of Assumed-Immutable Data (MAID)
 
 ## vkcom (172)
 
@@ -5548,6 +5561,177 @@
 - [1454359](reports/2022/1454359.md) Reflected Xss On https://vk.com/search — vkcom — medium — $500 — Cross-site Scripting (XSS) - Reflected
 - [1343528](reports/2022/1343528.md) Уязвимость в приложении для Android — vkcom — high — $3,000 — Improper Authentication - Generic
 
+## weblate (168)
+
+- [223350](reports/2017/223350.md) Web server is vulnerable to Beast Attack — weblate — low —  — Cryptographic Issues - Generic
+- [225100](reports/2017/225100.md) CSRF to Connect third party Account — weblate — medium —  — Cross-Site Request Forgery (CSRF)
+- [225653](reports/2017/225653.md) Account Takeover using Third party Auth CSRF — weblate — high —  — Cross-Site Request Forgery (CSRF)
+- [223434](reports/2017/223434.md) Improper access control when an added email address is deleted from authentication — weblate — high —  — Improper Access Control - Generic
+- [225495](reports/2017/225495.md) full path disclosure at hosted.weblate.org/admin/accounts/profile/  — weblate — medium —  — Path Traversal
+- [223694](reports/2017/223694.md) No Rate Limitting at Change Password — weblate — medium —  — 
+- [224287](reports/2017/224287.md) Email verification over an unencrypted channel — weblate — low —  — Man-in-the-Middle
+- [223854](reports/2017/223854.md) No Password Length Restriction leads to Denial of Service — weblate — low —  — Uncontrolled Resource Consumption
+- [223362](reports/2017/223362.md) Improper Password Reset Policy on https://hosted.weblate.org/ — weblate — low —  — Violation of Secure Design Principles
+- [223653](reports/2017/223653.md) demo.weblate.org is vulnerable to SWEET32 Vulnerability — weblate — low —  — Inadequate Encryption Strength
+- [223718](reports/2017/223718.md) Open redirect in Signing in via Social Sites — weblate — medium —  — Open Redirect
+- [223637](reports/2017/223637.md) [hosted.weblate.org]Account Takeover — weblate — low —  — 
+- [223630](reports/2017/223630.md) Content Spoofing — weblate — low —  — 
+- [223324](reports/2017/223324.md) Registration captcha bypass — weblate — medium —  — Violation of Secure Design Principles
+- [223427](reports/2017/223427.md) Login using disconnected google account i.e login using old email id — weblate — low —  — Improper Authentication - Generic
+- [223355](reports/2017/223355.md) Insecure Account Removal — weblate — low —  — Violation of Secure Design Principles
+- [223326](reports/2017/223326.md) Open Redirect via "next" parameter in third-party authentication — weblate — medium —  — Open Redirect
+- [223339](reports/2017/223339.md) Activation tokens are not expiring — weblate — medium —  — Cross-Site Request Forgery (CSRF)
+- [224291](reports/2017/224291.md) CSV Injection with the CVS export feature - Glossary — weblate — low —  — Command Injection - Generic
+- [224015](reports/2017/224015.md) Specify maximal length in translation — weblate — none —  — Violation of Secure Design Principles
+- [223331](reports/2017/223331.md) [demo.weblate.org] Stored Self-XSS via Editor Link in Profile — weblate — low —  — Cross-site Scripting (XSS) - Stored
+- [223329](reports/2017/223329.md) Logout CSRF — weblate — low —  — Cross-Site Request Forgery (CSRF)
+- [223396](reports/2017/223396.md) hosted.weblate.org: X-XSS-Protection not enabled — weblate — low —  — Cross-site Scripting (XSS) - Generic
+- [223723](reports/2017/223723.md) weblate.org: X-XSS-Protection not enabled — weblate — low —  — Cross-site Scripting (XSS) - Generic
+- [223931](reports/2017/223931.md) Specify maximal length in new comment — weblate — low —  — Violation of Secure Design Principles
+- [223430](reports/2017/223430.md) Content Spoofing — weblate — low —  — Violation of Secure Design Principles
+- [223557](reports/2017/223557.md) Abuse of Api that causes spamming users and possible DOS due to missing rate limit — weblate — low —  — 
+- [223542](reports/2017/223542.md) Abuse of Api that causes spamming users and possible DOS due to missing rate limit on contact form — weblate — none —  — 
+- [223545](reports/2017/223545.md) Missing DMARC on weblate.org — weblate — low —  — 
+- [223327](reports/2017/223327.md) No expiration of session ID after Password change — weblate — low —  — Insufficient Session Expiration
+- [223456](reports/2017/223456.md) Content Spoofing in error message — weblate — low —  — Violation of Secure Design Principles
+- [223343](reports/2017/223343.md) Already Registered Email Disclosure — weblate — low —  — Information Disclosure
+- [223999](reports/2017/223999.md) CSV export filter bypass leads to formula injection. — weblate — medium —  — Command Injection - Generic
+- [223525](reports/2017/223525.md) Spamming any user from Reset Password Function — weblate — low —  — Violation of Secure Design Principles
+- [223531](reports/2017/223531.md) User Enumeration when adding email to account — weblate — low —  — 
+- [224460](reports/2017/224460.md) Rate Limit Bypass on login Page — weblate — medium —  — Improper Authentication - Generic
+- [224379](reports/2017/224379.md) session id missing secure flag - Hosted Website — weblate — low —  — 
+- [223692](reports/2017/223692.md) Self XSS at translation page through Editor Link at demo.weblate.org — weblate — low —  — Cross-site Scripting (XSS) - Generic
+- [223461](reports/2017/223461.md) Weak e-mail change functionality could lead to account takeover — weblate — low —  — Violation of Secure Design Principles
+- [223345](reports/2017/223345.md) CSRF : Lock and Unlock Translation — weblate — medium —  — Cross-Site Request Forgery (CSRF)
+- [223344](reports/2017/223344.md) CSV Injection with the CSV export feature — weblate — low —  — OS Command Injection
+- [223333](reports/2017/223333.md) CSRF : Reset API  — weblate — low —  — Cross-Site Request Forgery (CSRF)
+- [223337](reports/2017/223337.md) No BruteForce Protection — weblate — medium —  — Improper Restriction of Authentication Attempts
+- [223609](reports/2017/223609.md) Notify user about password change — weblate — low —  — Improper Authentication - Generic
+- [223454](reports/2017/223454.md) Missing restriction on string size of Full Name at https://demo.weblate.org/accounts/register/ — weblate — low —  — Memory Corruption - Generic
+- [224006](reports/2017/224006.md) HttpOnly Flag not set  — weblate — none —  — Violation of Secure Design Principles
+- [224072](reports/2017/224072.md) Running 2 accounts with a single email — weblate — none —  — Business Logic Errors
+- [223851](reports/2017/223851.md) Setting a password with a single character — weblate — low —  — Weak Cryptography for Passwords
+- [223846](reports/2017/223846.md) Access to completion page without performing any action — weblate — none —  — Improper Access Control - Generic
+- [223618](reports/2017/223618.md) Null Password - Setting a new password doesn't check for empty spaces — weblate — low —  — Weak Cryptography for Passwords
+- [223374](reports/2017/223374.md) You can simply just use passwords that simply are as 123456 — weblate — low —  — 
+- [223435](reports/2017/223435.md) Open SMTP port can let anyone send email from mail.chihar.com — weblate — - —  — Cryptographic Issues - Generic
+- [230194](reports/2017/230194.md) Option method enabled — weblate — none —  — Violation of Secure Design Principles
+- [225901](reports/2017/225901.md) Missing filteration of meta characters in full name field on registration page https://demo.weblate.org/accounts/register — weblate — none —  — Violation of Secure Design Principles
+- [231062](reports/2017/231062.md) CSP "script-src" includes "unsafe-inline" in weblate.org and demo.weblate.org — weblate — none —  — Violation of Secure Design Principles
+- [229511](reports/2017/229511.md) No Rate Limiting at /contact — weblate — low —  — Memory Corruption - Generic
+- [229528](reports/2017/229528.md) Login CSRF : Login Authentication Flaw — weblate — medium —  — Cross-Site Request Forgery (CSRF)
+- [229735](reports/2017/229735.md) Self-XSS can be achieved in the editor link using filter bypass — weblate — none —  — Cross-site Scripting (XSS) - Generic
+- [229909](reports/2017/229909.md) No notificatoin sent on email after account deletion. — weblate — - —  — 
+- [229417](reports/2017/229417.md) Design Flaw in session management of password reset  — weblate — - —  — Improper Access Control - Generic
+- [232994](reports/2017/232994.md) API Does Not Apply Access Controls to Translations — weblate — low —  — Improper Access Control - Generic
+- [232614](reports/2017/232614.md) Uploaded XLF files result in External Entity Execution — weblate — high —  — XML External Entities (XXE)
+- [230863](reports/2017/230863.md) CSRF bypass ( Delate Source Translation From dictionaries ) in demo.weblate.org — weblate — medium —  — Cross-Site Request Forgery (CSRF)
+- [229620](reports/2017/229620.md) Information Disclosure on demo.weblate.org — weblate — low —  — Information Disclosure
+- [229541](reports/2017/229541.md) Captcha Bypass at Email Reset can lead to Spamming users. — weblate — - —  — Violation of Secure Design Principles
+- [223367](reports/2017/223367.md) CSRF - Changing the full name / adding a secondary email identity of an account via a GET request — weblate — medium —  — Cross-Site Request Forgery (CSRF)
+- [229796](reports/2017/229796.md) Missing restriction on string size — weblate — low —  — 
+- [229577](reports/2017/229577.md) Old password can be new password — weblate — low —  — 
+- [230633](reports/2017/230633.md) Weblate- Banner Grabbing-Ngnix Server version — weblate — - —  — 
+- [223391](reports/2017/223391.md) Clickjacking docs.weblate.org — weblate — low —  — 
+- [224317](reports/2017/224317.md) Open redirect while disconnecting authenticated account — weblate — medium —  — Open Redirect
+- [238117](reports/2017/238117.md) Open redirect while disconnecting Email — weblate — - —  — Open Redirect
+- [230076](reports/2017/230076.md) Takeover of an account via reset password options after removing the account — weblate — low —  — Improper Authentication - Generic
+- [225769](reports/2017/225769.md) Facebook share URL should be HTTPS — weblate — - —  — 
+- [225722](reports/2017/225722.md) 7BO: Binary Option Robot URL should be HTTPS — weblate — - —  — 
+- [225555](reports/2017/225555.md) ClickJacking on Debug — weblate — - —  — UI Redressing (Clickjacking)
+- [225540](reports/2017/225540.md) Incorrect HTTPS Certificate — weblate — none —  — Improper Certificate Validation
+- [224186](reports/2017/224186.md) Email spoofing at weblate.org — weblate — - —  — 
+- [223384](reports/2017/223384.md) Directory Listing  — weblate — none —  — Cleartext Storage of Sensitive Information
+- [223475](reports/2017/223475.md) Existing sessions valid after removing third party auth — weblate — low —  — Improper Authentication - Generic
+- [229483](reports/2017/229483.md) Improper validation of unicode characters — weblate — - —  — 
+- [229987](reports/2017/229987.md) Password token validation in https://demo.weblate.org/ — weblate — - —  — Improper Authentication - Generic
+- [229869](reports/2017/229869.md) Adding Email lacks Password validation — weblate — low —  — 
+- [229584](reports/2017/229584.md) Captcha bypass at registration — weblate — low —  — 
+- [230648](reports/2017/230648.md) Weblate |Security Misconfiguration| Method Enumeration Possible on domain  — weblate — none —  — 
+- [229825](reports/2017/229825.md) Rate Limit Issue on hosted.weblate.org — weblate — low —  — Improper Restriction of Authentication Attempts
+- [224342](reports/2017/224342.md) Bypassing captcha in registration on Hosted site — weblate — medium —  — Uncontrolled Resource Consumption
+- [224362](reports/2017/224362.md) Invalidate session after password reset - hosted website — weblate — low —  — 
+- [242945](reports/2017/242945.md) No filteration of null characters in name field — weblate — none —  — Violation of Secure Design Principles
+- [243609](reports/2017/243609.md) The username of an account can be .. — weblate — none —  — Business Logic Errors
+- [243664](reports/2017/243664.md) Error Message When Changing Username — weblate — none —  — Business Logic Errors
+- [229405](reports/2017/229405.md) Csrf in watch-unwatch projects — weblate — low —  — Cross-Site Request Forgery (CSRF)
+- [224572](reports/2017/224572.md) Weak password policy — weblate — low —  — 
+- [242171](reports/2017/242171.md) Improper validation of unicode characters — weblate — - —  — Violation of Secure Design Principles
+- [229920](reports/2017/229920.md) Password Restriction — weblate — low —  — Violation of Secure Design Principles
+- [241596](reports/2017/241596.md) Improper validation of unicode characters still not fixed — weblate — - —  — 
+- [243611](reports/2017/243611.md) Improper validation of unicode characters still not fixed #2 — weblate — - —  — 
+- [243635](reports/2017/243635.md) Improper validation of unicode characters #3 — weblate — - —  — 
+- [243842](reports/2017/243842.md) Password token validation in Weblate Bypass — weblate — none —  — Improper Authentication - Generic
+- [244287](reports/2017/244287.md) Password token validation in Weblate Bypass #2 — weblate — - —  — 
+- [243616](reports/2017/243616.md) Previous password could set as new password — weblate — - —  — 
+- [241623](reports/2017/241623.md) Persistence of Third Party Association. — weblate — - —  — Business Logic Errors
+- [243619](reports/2017/243619.md) No Rate Limitation on Regenerate Api Key — weblate — - —  — 
+- [241598](reports/2017/241598.md) Full Name Overwrite on Third party login — weblate — - —  — 
+- [243594](reports/2017/243594.md) Reset password more than once with a reset link — weblate — - —  — Business Logic Errors
+- [245518](reports/2017/245518.md) [debian.weblate.org]-Missing SPF Record — weblate — low —  — Violation of Secure Design Principles
+- [232306](reports/2017/232306.md) Improper Cookie expiration | Cookies Expiration Set to Future  — weblate — low —  — 
+- [257384](reports/2017/257384.md) No rate limit or captcha to identify humans — weblate — none —  — Violation of Secure Design Principles
+- [257376](reports/2017/257376.md) Missing Restriction On String Size — weblate — none —  — Memory Corruption - Generic
+- [253926](reports/2017/253926.md) DKIM records not present, Email Hijacking is possible..... — weblate — none —  — Improper Authentication - Generic
+- [265987](reports/2017/265987.md) Add another email address without verification — weblate — - —  — Improper Access Control - Generic
+- [264934](reports/2017/264934.md)  Application allowing old password to be set as new password | hosted.weblate.org — weblate — - —  — 
+- [245450](reports/2017/245450.md) Reset password more than once with a reset link #2 — weblate — - —  — Business Logic Errors
+- [241608](reports/2017/241608.md) Running 2 accounts with a single email [Part 2] — weblate — - —  — Business Logic Errors
+- [278718](reports/2017/278718.md) Improper validation of unicode characters  — weblate — none —  — 
+- [228471](reports/2018/228471.md) DNSSEC Zone Walk using NSEC Records — weblate — none —  — Information Disclosure
+- [245304](reports/2018/245304.md) Running 2 accounts with a single email #3 — weblate — - —  — Business Logic Errors
+- [275303](reports/2018/275303.md)  Account Restore / Reactivating an old email via old reset link — weblate — - —  — 
+- [229532](reports/2018/229532.md) Insecure Account Removal #2 — weblate — low —  — Violation of Secure Design Principles
+- [296632](reports/2018/296632.md) Audit log validation — weblate — none —  — Improper Neutralization of HTTP Headers for Scripting Syntax
+- [403891](reports/2018/403891.md) Tab nabbing via window.opener — weblate — - —  — 
+- [223421](reports/2018/223421.md) Open port leads to information disclosure — weblate — low —  — Information Disclosure
+- [400826](reports/2018/400826.md) Broken Authentication – Session Token bug — weblate — none —  — 
+- [400781](reports/2018/400781.md) Browser Self XSS Protection not implemented — weblate — - —  — Information Disclosure
+- [282772](reports/2018/282772.md) no notification send to victim if attacker hacks/accesses his victims WebLate account. — weblate — low —  — Business Logic Errors
+- [404035](reports/2018/404035.md) flood of comment no rate  limit on commnets >>  by using different user agent  — weblate — low —  — Violation of Secure Design Principles
+- [404713](reports/2018/404713.md) 2nd issue>>> flood of email  no rate limit on delete account confirmation email >>  — weblate — low —  — Violation of Secure Design Principles
+- [479021](reports/2019/479021.md) No Rate Limit  On Add new word — weblate — low —  — Business Logic Errors
+- [481654](reports/2019/481654.md) No Rate On Add Suggest — weblate — low —  — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
+- [472391](reports/2019/472391.md) Stored XSS @ /engage/<project_slug> — weblate — medium —  — Cross-site Scripting (XSS) - Stored
+- [610219](reports/2019/610219.md) Stored XSS via Create Project (Add new translation project) — weblate — medium —  — Cross-site Scripting (XSS) - Stored
+- [634312](reports/2019/634312.md) HTML injection and information disclosure in support panel — weblate — medium —  — Information Disclosure
+- [236398](reports/2019/236398.md) no captcha for register user and weak question attacker can spam email — weblate — - —  — Violation of Secure Design Principles
+- [926093](reports/2020/926093.md) Secret_key in GitHub — weblate — none —  — Information Disclosure
+- [279945](reports/2020/279945.md) Improper validation of unicode characters#2 — weblate — none —  — 
+- [942146](reports/2020/942146.md) Open Github Repo Leaking WEBLATE SECRET KEY — weblate — none —  — Cleartext Storage of Sensitive Information
+- [1003468](reports/2020/1003468.md) Send Empty CSRF leads to log out user on [https://hosted.weblate.org/accounts/profile] — weblate — low —  — Cross-Site Request Forgery (CSRF)
+- [1004536](reports/2020/1004536.md) Reset password cookie leads to account takeover — weblate — medium —  — Reliance on Cookies without Validation and Integrity Checking in a Security Decision
+- [1087188](reports/2021/1087188.md) Race Condition allows to get more free trials and get more than 100 languages and strings for free — weblate — low —  — Business Logic Errors
+- [1238749](reports/2021/1238749.md) No rate Limit on Add new Translation Project  — weblate — - —  — Improper Restriction of Authentication Attempts
+- [1454552](reports/2022/1454552.md) hosted.weblate.org display of unfiltered results — weblate — none —  — 
+- [1723445](reports/2022/1723445.md) No rate limiting for Remove Account lead to huge Mass mailings — weblate — none —  — Business Logic Errors
+- [1927499](reports/2023/1927499.md) Testing flow includes a DeepSource secret — weblate — low —  — Use of Hard-coded Credentials
+- [1971589](reports/2023/1971589.md) CSRF with logout action — weblate — - —  — Cross-Site Request Forgery (CSRF)
+- [1971610](reports/2023/1971610.md) Logging in without knowing credentials after logged out action — weblate — - —  — 
+- [2370002](reports/2024/2370002.md) Information Disclosure — weblate — low —  — 
+- [3179850](reports/2025/3179850.md) exposure of personal IP address via email. — weblate — - —  — Privacy Violation
+- [3518571](reports/2026/3518571.md) Argument Injection in /manage/ssh/ via host parameter leads to sensitive file disclosure on Weblate — weblate — - —  — 
+- [3869124](reports/2026/3869124.md) **Unauthenticated IDOR allows modification of payment customer billing information** — weblate — high —  — Insecure Direct Object Reference (IDOR)
+- [3887969](reports/2026/3887969.md) SSRF via URL Parser Differential in `normalize_request_url` (wlc) — weblate — high —  — Server-Side Request Forgery (SSRF)
+- [3898281](reports/2026/3898281.md) Unauthenticated ?q= search query causes exponential pyparsing backtracking under a process-global lock in Weblate — weblate — high —  — Uncontrolled Resource Consumption
+- [3825141](reports/2026/3825141.md) API token sent to URL dictated by an untrusted project .weblate file — weblate — medium —  — Information Disclosure
+- [3874004](reports/2026/3874004.md)  Incomplete fix for CVE-2022-23915: Mercurial argument injection in HgRepository.get_file() leads to command execution — weblate — high —  — OS Command Injection
+- [4022462](reports/2026/4022462.md) Uncaught RecursionError crash in translation-finder (deep directory tree DoS) — weblate — low —  — Uncontrolled Resource Consumption
+- [4028616](reports/2026/4028616.md) Memory exhaustion (DoS) via unbounded file read in `EncodingDiscovery.detect_encoding()` — weblate — medium —  — Uncontrolled Resource Consumption
+- [4044441](reports/2026/4044441.md) Translation discovery crashes on crafted filenames (regex substitution injection) — weblate — low —  — Use of Externally-Controlled Format String
+- [4040149](reports/2026/4040149.md) wlc: Project-wide download fails part-way and leaves stale archives on disk; filesystem errors surface as raw Python tracebacks. — weblate — low —  — Information Exposure Through an Error Message
+- [4037976](reports/2026/4037976.md) Incomplete VCS metadata exclusion: `.svn` / `.bzr` bypass CVE-2026-61792 due to missing `VCS_METADATA_DIRS` entries. — weblate — medium —  — Path Traversal
+- [4088592](reports/2026/4088592.md) CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching — weblate — medium —  — Uncontrolled Resource Consumption
+- [4094236](reports/2026/4094236.md)  Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB of XML expansion per parse, cost scales with crafted file c — weblate — medium —  — XML Entity Expansion
+- [4081135](reports/2026/4081135.md) Privilege escalation via unfiltered role restoration in project backup import — weblate — critical —  — Privilege Escalation
+- [4117330](reports/2026/4117330.md) Anonymous Translation Suggestion IP Address Exposure Through Change API — weblate — low —  — Information Disclosure
+- [4059744](reports/2026/4059744.md) Anonymous API Rate Limit Bypass via X-Forwarded-For — weblate — medium —  — Uncontrolled Resource Consumption
+- [4105212](reports/2026/4105212.md) CPU Exhaustion via Crafted TOML Files in translation-finder — weblate — medium —  — Uncontrolled Resource Consumption
+- [4119675](reports/2026/4119675.md) Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add — weblate — medium —  — Improper Access Control - Generic
+- [4118627](reports/2026/4118627.md) weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners — weblate — medium —  — Improper Access Control - Generic
+- [4162843](reports/2026/4162843.md) Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"` — weblate — medium —  — Improper Access Control - Generic
+- [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
+
 ## automattic (166)
 
 - [7571](reports/2014/7571.md) Simplenote Silverlight cross-domain policy misconfiguration — automattic — - —  — Cross-Site Request Forgery (CSRF)
@@ -5716,175 +5900,6 @@
 - [2616045](reports/2025/2616045.md) Race condition on add 1 free domain — automattic — medium —  — Business Logic Errors
 - [3198980](reports/2025/3198980.md) Woocommerce SQL Injection in WC_Report_Coupon_Usage — automattic — medium —  — SQL Injection
 - [3447021](reports/2026/3447021.md) XSS Vulnerability on Pressable/Atomic Hosting Platform via unescaped admin notices leads to code execution — automattic — - —  — 
-
-## weblate (166)
-
-- [223350](reports/2017/223350.md) Web server is vulnerable to Beast Attack — weblate — low —  — Cryptographic Issues - Generic
-- [225100](reports/2017/225100.md) CSRF to Connect third party Account — weblate — medium —  — Cross-Site Request Forgery (CSRF)
-- [225653](reports/2017/225653.md) Account Takeover using Third party Auth CSRF — weblate — high —  — Cross-Site Request Forgery (CSRF)
-- [223434](reports/2017/223434.md) Improper access control when an added email address is deleted from authentication — weblate — high —  — Improper Access Control - Generic
-- [225495](reports/2017/225495.md) full path disclosure at hosted.weblate.org/admin/accounts/profile/  — weblate — medium —  — Path Traversal
-- [223694](reports/2017/223694.md) No Rate Limitting at Change Password — weblate — medium —  — 
-- [224287](reports/2017/224287.md) Email verification over an unencrypted channel — weblate — low —  — Man-in-the-Middle
-- [223854](reports/2017/223854.md) No Password Length Restriction leads to Denial of Service — weblate — low —  — Uncontrolled Resource Consumption
-- [223362](reports/2017/223362.md) Improper Password Reset Policy on https://hosted.weblate.org/ — weblate — low —  — Violation of Secure Design Principles
-- [223653](reports/2017/223653.md) demo.weblate.org is vulnerable to SWEET32 Vulnerability — weblate — low —  — Inadequate Encryption Strength
-- [223718](reports/2017/223718.md) Open redirect in Signing in via Social Sites — weblate — medium —  — Open Redirect
-- [223637](reports/2017/223637.md) [hosted.weblate.org]Account Takeover — weblate — low —  — 
-- [223630](reports/2017/223630.md) Content Spoofing — weblate — low —  — 
-- [223324](reports/2017/223324.md) Registration captcha bypass — weblate — medium —  — Violation of Secure Design Principles
-- [223427](reports/2017/223427.md) Login using disconnected google account i.e login using old email id — weblate — low —  — Improper Authentication - Generic
-- [223355](reports/2017/223355.md) Insecure Account Removal — weblate — low —  — Violation of Secure Design Principles
-- [223326](reports/2017/223326.md) Open Redirect via "next" parameter in third-party authentication — weblate — medium —  — Open Redirect
-- [223339](reports/2017/223339.md) Activation tokens are not expiring — weblate — medium —  — Cross-Site Request Forgery (CSRF)
-- [224291](reports/2017/224291.md) CSV Injection with the CVS export feature - Glossary — weblate — low —  — Command Injection - Generic
-- [224015](reports/2017/224015.md) Specify maximal length in translation — weblate — none —  — Violation of Secure Design Principles
-- [223331](reports/2017/223331.md) [demo.weblate.org] Stored Self-XSS via Editor Link in Profile — weblate — low —  — Cross-site Scripting (XSS) - Stored
-- [223329](reports/2017/223329.md) Logout CSRF — weblate — low —  — Cross-Site Request Forgery (CSRF)
-- [223396](reports/2017/223396.md) hosted.weblate.org: X-XSS-Protection not enabled — weblate — low —  — Cross-site Scripting (XSS) - Generic
-- [223723](reports/2017/223723.md) weblate.org: X-XSS-Protection not enabled — weblate — low —  — Cross-site Scripting (XSS) - Generic
-- [223931](reports/2017/223931.md) Specify maximal length in new comment — weblate — low —  — Violation of Secure Design Principles
-- [223430](reports/2017/223430.md) Content Spoofing — weblate — low —  — Violation of Secure Design Principles
-- [223557](reports/2017/223557.md) Abuse of Api that causes spamming users and possible DOS due to missing rate limit — weblate — low —  — 
-- [223542](reports/2017/223542.md) Abuse of Api that causes spamming users and possible DOS due to missing rate limit on contact form — weblate — none —  — 
-- [223545](reports/2017/223545.md) Missing DMARC on weblate.org — weblate — low —  — 
-- [223327](reports/2017/223327.md) No expiration of session ID after Password change — weblate — low —  — Insufficient Session Expiration
-- [223456](reports/2017/223456.md) Content Spoofing in error message — weblate — low —  — Violation of Secure Design Principles
-- [223343](reports/2017/223343.md) Already Registered Email Disclosure — weblate — low —  — Information Disclosure
-- [223999](reports/2017/223999.md) CSV export filter bypass leads to formula injection. — weblate — medium —  — Command Injection - Generic
-- [223525](reports/2017/223525.md) Spamming any user from Reset Password Function — weblate — low —  — Violation of Secure Design Principles
-- [223531](reports/2017/223531.md) User Enumeration when adding email to account — weblate — low —  — 
-- [224460](reports/2017/224460.md) Rate Limit Bypass on login Page — weblate — medium —  — Improper Authentication - Generic
-- [224379](reports/2017/224379.md) session id missing secure flag - Hosted Website — weblate — low —  — 
-- [223692](reports/2017/223692.md) Self XSS at translation page through Editor Link at demo.weblate.org — weblate — low —  — Cross-site Scripting (XSS) - Generic
-- [223461](reports/2017/223461.md) Weak e-mail change functionality could lead to account takeover — weblate — low —  — Violation of Secure Design Principles
-- [223345](reports/2017/223345.md) CSRF : Lock and Unlock Translation — weblate — medium —  — Cross-Site Request Forgery (CSRF)
-- [223344](reports/2017/223344.md) CSV Injection with the CSV export feature — weblate — low —  — OS Command Injection
-- [223333](reports/2017/223333.md) CSRF : Reset API  — weblate — low —  — Cross-Site Request Forgery (CSRF)
-- [223337](reports/2017/223337.md) No BruteForce Protection — weblate — medium —  — Improper Restriction of Authentication Attempts
-- [223609](reports/2017/223609.md) Notify user about password change — weblate — low —  — Improper Authentication - Generic
-- [223454](reports/2017/223454.md) Missing restriction on string size of Full Name at https://demo.weblate.org/accounts/register/ — weblate — low —  — Memory Corruption - Generic
-- [224006](reports/2017/224006.md) HttpOnly Flag not set  — weblate — none —  — Violation of Secure Design Principles
-- [224072](reports/2017/224072.md) Running 2 accounts with a single email — weblate — none —  — Business Logic Errors
-- [223851](reports/2017/223851.md) Setting a password with a single character — weblate — low —  — Weak Cryptography for Passwords
-- [223846](reports/2017/223846.md) Access to completion page without performing any action — weblate — none —  — Improper Access Control - Generic
-- [223618](reports/2017/223618.md) Null Password - Setting a new password doesn't check for empty spaces — weblate — low —  — Weak Cryptography for Passwords
-- [223374](reports/2017/223374.md) You can simply just use passwords that simply are as 123456 — weblate — low —  — 
-- [223435](reports/2017/223435.md) Open SMTP port can let anyone send email from mail.chihar.com — weblate — - —  — Cryptographic Issues - Generic
-- [230194](reports/2017/230194.md) Option method enabled — weblate — none —  — Violation of Secure Design Principles
-- [225901](reports/2017/225901.md) Missing filteration of meta characters in full name field on registration page https://demo.weblate.org/accounts/register — weblate — none —  — Violation of Secure Design Principles
-- [231062](reports/2017/231062.md) CSP "script-src" includes "unsafe-inline" in weblate.org and demo.weblate.org — weblate — none —  — Violation of Secure Design Principles
-- [229511](reports/2017/229511.md) No Rate Limiting at /contact — weblate — low —  — Memory Corruption - Generic
-- [229528](reports/2017/229528.md) Login CSRF : Login Authentication Flaw — weblate — medium —  — Cross-Site Request Forgery (CSRF)
-- [229735](reports/2017/229735.md) Self-XSS can be achieved in the editor link using filter bypass — weblate — none —  — Cross-site Scripting (XSS) - Generic
-- [229909](reports/2017/229909.md) No notificatoin sent on email after account deletion. — weblate — - —  — 
-- [229417](reports/2017/229417.md) Design Flaw in session management of password reset  — weblate — - —  — Improper Access Control - Generic
-- [232994](reports/2017/232994.md) API Does Not Apply Access Controls to Translations — weblate — low —  — Improper Access Control - Generic
-- [232614](reports/2017/232614.md) Uploaded XLF files result in External Entity Execution — weblate — high —  — XML External Entities (XXE)
-- [230863](reports/2017/230863.md) CSRF bypass ( Delate Source Translation From dictionaries ) in demo.weblate.org — weblate — medium —  — Cross-Site Request Forgery (CSRF)
-- [229620](reports/2017/229620.md) Information Disclosure on demo.weblate.org — weblate — low —  — Information Disclosure
-- [229541](reports/2017/229541.md) Captcha Bypass at Email Reset can lead to Spamming users. — weblate — - —  — Violation of Secure Design Principles
-- [223367](reports/2017/223367.md) CSRF - Changing the full name / adding a secondary email identity of an account via a GET request — weblate — medium —  — Cross-Site Request Forgery (CSRF)
-- [229796](reports/2017/229796.md) Missing restriction on string size — weblate — low —  — 
-- [229577](reports/2017/229577.md) Old password can be new password — weblate — low —  — 
-- [230633](reports/2017/230633.md) Weblate- Banner Grabbing-Ngnix Server version — weblate — - —  — 
-- [223391](reports/2017/223391.md) Clickjacking docs.weblate.org — weblate — low —  — 
-- [224317](reports/2017/224317.md) Open redirect while disconnecting authenticated account — weblate — medium —  — Open Redirect
-- [238117](reports/2017/238117.md) Open redirect while disconnecting Email — weblate — - —  — Open Redirect
-- [230076](reports/2017/230076.md) Takeover of an account via reset password options after removing the account — weblate — low —  — Improper Authentication - Generic
-- [225769](reports/2017/225769.md) Facebook share URL should be HTTPS — weblate — - —  — 
-- [225722](reports/2017/225722.md) 7BO: Binary Option Robot URL should be HTTPS — weblate — - —  — 
-- [225555](reports/2017/225555.md) ClickJacking on Debug — weblate — - —  — UI Redressing (Clickjacking)
-- [225540](reports/2017/225540.md) Incorrect HTTPS Certificate — weblate — none —  — Improper Certificate Validation
-- [224186](reports/2017/224186.md) Email spoofing at weblate.org — weblate — - —  — 
-- [223384](reports/2017/223384.md) Directory Listing  — weblate — none —  — Cleartext Storage of Sensitive Information
-- [223475](reports/2017/223475.md) Existing sessions valid after removing third party auth — weblate — low —  — Improper Authentication - Generic
-- [229483](reports/2017/229483.md) Improper validation of unicode characters — weblate — - —  — 
-- [229987](reports/2017/229987.md) Password token validation in https://demo.weblate.org/ — weblate — - —  — Improper Authentication - Generic
-- [229869](reports/2017/229869.md) Adding Email lacks Password validation — weblate — low —  — 
-- [229584](reports/2017/229584.md) Captcha bypass at registration — weblate — low —  — 
-- [230648](reports/2017/230648.md) Weblate |Security Misconfiguration| Method Enumeration Possible on domain  — weblate — none —  — 
-- [229825](reports/2017/229825.md) Rate Limit Issue on hosted.weblate.org — weblate — low —  — Improper Restriction of Authentication Attempts
-- [224342](reports/2017/224342.md) Bypassing captcha in registration on Hosted site — weblate — medium —  — Uncontrolled Resource Consumption
-- [224362](reports/2017/224362.md) Invalidate session after password reset - hosted website — weblate — low —  — 
-- [242945](reports/2017/242945.md) No filteration of null characters in name field — weblate — none —  — Violation of Secure Design Principles
-- [243609](reports/2017/243609.md) The username of an account can be .. — weblate — none —  — Business Logic Errors
-- [243664](reports/2017/243664.md) Error Message When Changing Username — weblate — none —  — Business Logic Errors
-- [229405](reports/2017/229405.md) Csrf in watch-unwatch projects — weblate — low —  — Cross-Site Request Forgery (CSRF)
-- [224572](reports/2017/224572.md) Weak password policy — weblate — low —  — 
-- [242171](reports/2017/242171.md) Improper validation of unicode characters — weblate — - —  — Violation of Secure Design Principles
-- [229920](reports/2017/229920.md) Password Restriction — weblate — low —  — Violation of Secure Design Principles
-- [241596](reports/2017/241596.md) Improper validation of unicode characters still not fixed — weblate — - —  — 
-- [243611](reports/2017/243611.md) Improper validation of unicode characters still not fixed #2 — weblate — - —  — 
-- [243635](reports/2017/243635.md) Improper validation of unicode characters #3 — weblate — - —  — 
-- [243842](reports/2017/243842.md) Password token validation in Weblate Bypass — weblate — none —  — Improper Authentication - Generic
-- [244287](reports/2017/244287.md) Password token validation in Weblate Bypass #2 — weblate — - —  — 
-- [243616](reports/2017/243616.md) Previous password could set as new password — weblate — - —  — 
-- [241623](reports/2017/241623.md) Persistence of Third Party Association. — weblate — - —  — Business Logic Errors
-- [243619](reports/2017/243619.md) No Rate Limitation on Regenerate Api Key — weblate — - —  — 
-- [241598](reports/2017/241598.md) Full Name Overwrite on Third party login — weblate — - —  — 
-- [243594](reports/2017/243594.md) Reset password more than once with a reset link — weblate — - —  — Business Logic Errors
-- [245518](reports/2017/245518.md) [debian.weblate.org]-Missing SPF Record — weblate — low —  — Violation of Secure Design Principles
-- [232306](reports/2017/232306.md) Improper Cookie expiration | Cookies Expiration Set to Future  — weblate — low —  — 
-- [257384](reports/2017/257384.md) No rate limit or captcha to identify humans — weblate — none —  — Violation of Secure Design Principles
-- [257376](reports/2017/257376.md) Missing Restriction On String Size — weblate — none —  — Memory Corruption - Generic
-- [253926](reports/2017/253926.md) DKIM records not present, Email Hijacking is possible..... — weblate — none —  — Improper Authentication - Generic
-- [265987](reports/2017/265987.md) Add another email address without verification — weblate — - —  — Improper Access Control - Generic
-- [264934](reports/2017/264934.md)  Application allowing old password to be set as new password | hosted.weblate.org — weblate — - —  — 
-- [245450](reports/2017/245450.md) Reset password more than once with a reset link #2 — weblate — - —  — Business Logic Errors
-- [241608](reports/2017/241608.md) Running 2 accounts with a single email [Part 2] — weblate — - —  — Business Logic Errors
-- [278718](reports/2017/278718.md) Improper validation of unicode characters  — weblate — none —  — 
-- [228471](reports/2018/228471.md) DNSSEC Zone Walk using NSEC Records — weblate — none —  — Information Disclosure
-- [245304](reports/2018/245304.md) Running 2 accounts with a single email #3 — weblate — - —  — Business Logic Errors
-- [275303](reports/2018/275303.md)  Account Restore / Reactivating an old email via old reset link — weblate — - —  — 
-- [229532](reports/2018/229532.md) Insecure Account Removal #2 — weblate — low —  — Violation of Secure Design Principles
-- [296632](reports/2018/296632.md) Audit log validation — weblate — none —  — Improper Neutralization of HTTP Headers for Scripting Syntax
-- [403891](reports/2018/403891.md) Tab nabbing via window.opener — weblate — - —  — 
-- [223421](reports/2018/223421.md) Open port leads to information disclosure — weblate — low —  — Information Disclosure
-- [400826](reports/2018/400826.md) Broken Authentication – Session Token bug — weblate — none —  — 
-- [400781](reports/2018/400781.md) Browser Self XSS Protection not implemented — weblate — - —  — Information Disclosure
-- [282772](reports/2018/282772.md) no notification send to victim if attacker hacks/accesses his victims WebLate account. — weblate — low —  — Business Logic Errors
-- [404035](reports/2018/404035.md) flood of comment no rate  limit on commnets >>  by using different user agent  — weblate — low —  — Violation of Secure Design Principles
-- [404713](reports/2018/404713.md) 2nd issue>>> flood of email  no rate limit on delete account confirmation email >>  — weblate — low —  — Violation of Secure Design Principles
-- [479021](reports/2019/479021.md) No Rate Limit  On Add new word — weblate — low —  — Business Logic Errors
-- [481654](reports/2019/481654.md) No Rate On Add Suggest — weblate — low —  — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
-- [472391](reports/2019/472391.md) Stored XSS @ /engage/<project_slug> — weblate — medium —  — Cross-site Scripting (XSS) - Stored
-- [610219](reports/2019/610219.md) Stored XSS via Create Project (Add new translation project) — weblate — medium —  — Cross-site Scripting (XSS) - Stored
-- [634312](reports/2019/634312.md) HTML injection and information disclosure in support panel — weblate — medium —  — Information Disclosure
-- [236398](reports/2019/236398.md) no captcha for register user and weak question attacker can spam email — weblate — - —  — Violation of Secure Design Principles
-- [926093](reports/2020/926093.md) Secret_key in GitHub — weblate — none —  — Information Disclosure
-- [279945](reports/2020/279945.md) Improper validation of unicode characters#2 — weblate — none —  — 
-- [942146](reports/2020/942146.md) Open Github Repo Leaking WEBLATE SECRET KEY — weblate — none —  — Cleartext Storage of Sensitive Information
-- [1003468](reports/2020/1003468.md) Send Empty CSRF leads to log out user on [https://hosted.weblate.org/accounts/profile] — weblate — low —  — Cross-Site Request Forgery (CSRF)
-- [1004536](reports/2020/1004536.md) Reset password cookie leads to account takeover — weblate — medium —  — Reliance on Cookies without Validation and Integrity Checking in a Security Decision
-- [1087188](reports/2021/1087188.md) Race Condition allows to get more free trials and get more than 100 languages and strings for free — weblate — low —  — Business Logic Errors
-- [1238749](reports/2021/1238749.md) No rate Limit on Add new Translation Project  — weblate — - —  — Improper Restriction of Authentication Attempts
-- [1454552](reports/2022/1454552.md) hosted.weblate.org display of unfiltered results — weblate — none —  — 
-- [1723445](reports/2022/1723445.md) No rate limiting for Remove Account lead to huge Mass mailings — weblate — none —  — Business Logic Errors
-- [1927499](reports/2023/1927499.md) Testing flow includes a DeepSource secret — weblate — low —  — Use of Hard-coded Credentials
-- [1971589](reports/2023/1971589.md) CSRF with logout action — weblate — - —  — Cross-Site Request Forgery (CSRF)
-- [1971610](reports/2023/1971610.md) Logging in without knowing credentials after logged out action — weblate — - —  — 
-- [2370002](reports/2024/2370002.md) Information Disclosure — weblate — low —  — 
-- [3179850](reports/2025/3179850.md) exposure of personal IP address via email. — weblate — - —  — Privacy Violation
-- [3518571](reports/2026/3518571.md) Argument Injection in /manage/ssh/ via host parameter leads to sensitive file disclosure on Weblate — weblate — - —  — 
-- [3869124](reports/2026/3869124.md) **Unauthenticated IDOR allows modification of payment customer billing information** — weblate — high —  — Insecure Direct Object Reference (IDOR)
-- [3887969](reports/2026/3887969.md) SSRF via URL Parser Differential in `normalize_request_url` (wlc) — weblate — high —  — Server-Side Request Forgery (SSRF)
-- [3898281](reports/2026/3898281.md) Unauthenticated ?q= search query causes exponential pyparsing backtracking under a process-global lock in Weblate — weblate — high —  — Uncontrolled Resource Consumption
-- [3825141](reports/2026/3825141.md) API token sent to URL dictated by an untrusted project .weblate file — weblate — medium —  — Information Disclosure
-- [3874004](reports/2026/3874004.md)  Incomplete fix for CVE-2022-23915: Mercurial argument injection in HgRepository.get_file() leads to command execution — weblate — high —  — OS Command Injection
-- [4022462](reports/2026/4022462.md) Uncaught RecursionError crash in translation-finder (deep directory tree DoS) — weblate — low —  — Uncontrolled Resource Consumption
-- [4028616](reports/2026/4028616.md) Memory exhaustion (DoS) via unbounded file read in `EncodingDiscovery.detect_encoding()` — weblate — medium —  — Uncontrolled Resource Consumption
-- [4044441](reports/2026/4044441.md) Translation discovery crashes on crafted filenames (regex substitution injection) — weblate — low —  — Use of Externally-Controlled Format String
-- [4040149](reports/2026/4040149.md) wlc: Project-wide download fails part-way and leaves stale archives on disk; filesystem errors surface as raw Python tracebacks. — weblate — low —  — Information Exposure Through an Error Message
-- [4037976](reports/2026/4037976.md) Incomplete VCS metadata exclusion: `.svn` / `.bzr` bypass CVE-2026-61792 due to missing `VCS_METADATA_DIRS` entries. — weblate — medium —  — Path Traversal
-- [4088592](reports/2026/4088592.md) CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching — weblate — medium —  — Uncontrolled Resource Consumption
-- [4094236](reports/2026/4094236.md)  Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB of XML expansion per parse, cost scales with crafted file c — weblate — medium —  — XML Entity Expansion
-- [4081135](reports/2026/4081135.md) Privilege escalation via unfiltered role restoration in project backup import — weblate — critical —  — Privilege Escalation
-- [4117330](reports/2026/4117330.md) Anonymous Translation Suggestion IP Address Exposure Through Change API — weblate — low —  — Information Disclosure
-- [4059744](reports/2026/4059744.md) Anonymous API Rate Limit Bypass via X-Forwarded-For — weblate — medium —  — Uncontrolled Resource Consumption
-- [4105212](reports/2026/4105212.md) CPU Exhaustion via Crafted TOML Files in translation-finder — weblate — medium —  — Uncontrolled Resource Consumption
-- [4119675](reports/2026/4119675.md) Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add — weblate — medium —  — Improper Access Control - Generic
-- [4118627](reports/2026/4118627.md) weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners — weblate — medium —  — Improper Access Control - Generic
 
 ## shopify-scripts (161)
 
@@ -7362,7 +7377,7 @@
 - [1434017](reports/2022/1434017.md) Saving Christmas from Grinchy Gods — h1-ctf — critical —  — SQL Injection
 - [1433581](reports/2022/1433581.md) The Return of the Grinch — h1-ctf — critical —  — Information Disclosure
 
-## rockstargames (106)
+## rockstargames (107)
 
 - [152013](reports/2017/152013.md) CSRF in 'set.php' via age causes stored XSS on 'get.php' - http://www.rockstargames.com/php/videoplayer_cache/get.php' — rockstargames — medium —  — Cross-Site Request Forgery (CSRF)
 - [153618](reports/2017/153618.md) Reflected XSS via #tags= while using a callback in newswire  http://www.rockstargames.com/newswire — rockstargames — medium —  — Cross-site Scripting (XSS) - Generic
@@ -7470,8 +7485,9 @@
 - [1269332](reports/2025/1269332.md) Open Redirection effects autodiscover.rockstargames.com — rockstargames — low —  — 
 - [1920908](reports/2025/1920908.md) Access to the business emails of Rockstar Support agents through the support platform — rockstargames — low — $550 — Improper Access Control - Generic
 - [1534465](reports/2026/1534465.md) Ticket Trick Attack allows access to ████████' workspaces — rockstargames — high —  — Improper Access Control - Generic
+- [4172573](reports/2026/4172573.md) In-Game Overlay UI Displays Spoofed Names in Received Game Invites — rockstargames — medium —  — Insecure Direct Object Reference (IDOR)
 
-## wordpress (101)
+## wordpress (104)
 
 - [221734](reports/2017/221734.md) Administrator(s) Information disclosure via JSON on wordpress.org — wordpress — medium —  — Information Disclosure
 - [224214](reports/2017/224214.md) Lack of Password Confirmation when Changing Password and Email — wordpress — - —  — 
@@ -7574,6 +7590,9 @@
 - [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
 - [3863343](reports/2026/3863343.md) DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attacker run JavaScript on the origin via a single crafted link — wordpress — low —  — Cross-site Scripting (XSS) - DOM
 - [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
+- [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
+- [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
+- [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
 
 ## ui (98)
 
@@ -9536,6 +9555,73 @@
 - [3287060](reports/2025/3287060.md) Double Clickjacking Attack on WakaTime OAuth Authorization Flow at https://wakatime.com/oauth/authorize — wakatime — medium —  — Violation of Secure Design Principles
 - [3304704](reports/2025/3304704.md) Invalid — wakatime — low —  — Improper Access Control - Generic
 
+## mariadb (64)
+
+- [392761](reports/2018/392761.md) vulnerable to Cross-site Request Forgery | Jira — mariadb — low —  — Cross-Site Request Forgery (CSRF)
+- [386160](reports/2018/386160.md) xmlrpc.php on mariadb.org can lead to DDOS and brute force attacks — mariadb — low —  — Uncontrolled Resource Consumption
+- [397402](reports/2018/397402.md) SSRF on jira.mariadb.org — mariadb — medium —  — Server-Side Request Forgery (SSRF)
+- [392701](reports/2018/392701.md) Vulnerability Report - Missing Certificate Authority Authorization rule — mariadb — low —  — Cryptographic Issues - Generic
+- [394861](reports/2018/394861.md) Incorrect Permission Assignment for Critical Resource — mariadb — medium —  — Privilege Escalation
+- [457009](reports/2018/457009.md) Github wiki is editable by anyone — mariadb — medium —  — Improper Access Control - Generic
+- [481512](reports/2019/481512.md) CRLF injection on https://buildbot.mariadb.org — mariadb — medium —  — CRLF Injection
+- [490997](reports/2019/490997.md) [downloads.mariadb.org] CRLF injection in case of encoded query mark — mariadb — medium —  — CRLF Injection
+- [476257](reports/2019/476257.md) CRLF injection at https://mariadb.org/. — mariadb — medium —  — CRLF Injection
+- [514421](reports/2019/514421.md) smtp service vulnerable to POODLE SSLv3 — mariadb — low —  — Cryptographic Issues - Generic
+- [775504](reports/2020/775504.md) Exposed debug.log file leads to information disclosure — mariadb — medium —  — Information Disclosure
+- [639473](reports/2020/639473.md) Ubuntu/Debian installation method allows key poisoning and code execution for network attacker — mariadb — medium —  — Cryptographic Issues - Generic
+- [690330](reports/2020/690330.md) scripts loader (denial of service) vulnerability — mariadb — low —  — Uncontrolled Resource Consumption
+- [637840](reports/2020/637840.md) Path traversal in command line client — mariadb — medium —  — Path Traversal
+- [1019891](reports/2020/1019891.md) Named pipe connection inteception — mariadb — high —  — Business Logic Errors
+- [1176174](reports/2021/1176174.md) Git Config — mariadb — medium —  — 
+- [1369288](reports/2021/1369288.md) Path Traversal CVE-2021-26086 CVE-2021-26085 — mariadb — medium —  — Path Traversal
+- [1419213](reports/2022/1419213.md) Grafana LFI on https://grafana.mariadb.org — mariadb — medium —  — Remote File Inclusion
+- [3769676](reports/2026/3769676.md) Stack Overflow DoS in ST_GeomFromGeoJSON Allows Any Authenticated User to Crash the Entire Server — mariadb — medium —  — Stack Overflow
+- [3889667](reports/2026/3889667.md) ACL cache collision lets a role inherit privileges from a same-named socket user — mariadb — medium —  — Improper Authentication - Generic
+- [3897588](reports/2026/3897588.md) KILL authorization trusts the presented login name instead of the authenticated anonymous account — mariadb — - —  — Incorrect Calculation of Buffer Size
+- [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
+- [3876430](reports/2026/3876430.md) MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover — mariadb — high —  — Improper Access Control - Generic
+- [3897914](reports/2026/3897914.md) Out-of-bounds read in MariaDB .frm parsing enables RCE via vtable hijacking — mariadb — high —  — Out-of-bounds Read
+- [3788482](reports/2026/3788482.md) Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbitrary Code on Client — mariadb — critical —  — Stack Overflow
+- [3771144](reports/2026/3771144.md) Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB Server — mariadb — - —  — Use After Free
+- [3771147](reports/2026/3771147.md) Stack Buffer Overflow via Crafted keyseg->start/ keyseg->length in .MYI File (MariaDB MyISAM) — mariadb — - —  — Classic Buffer Overflow
+- [3771139](reports/2026/3771139.md) Heap Memory Disclosure via Integer Underflow in Item_func_json_arrayagg::cut_max_length in MariaDB Server — mariadb — - —  — Buffer Over-read
+- [3782405](reports/2026/3782405.md) Stack Buffer-Overflow in MariaDB Charset_collation_map_st::insert_or_replace() — mariadb — - —  — Stack Overflow
+- [3872239](reports/2026/3872239.md) Connector/J: malicious server crashes client JVM via unbounded result-set field-count allocation in ClientMessage.readPacket — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3896671](reports/2026/3896671.md) Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field — mariadb — - —  — Out-of-bounds Read
+- [3678395](reports/2026/3678395.md) Path Traversal in mbstream Extract — mariadb — high —  — Path Traversal
+- [3766217](reports/2026/3766217.md) libmariadb ( mariadb-connector-c ): stack overflow via server-controlled field->length in prepared-statement codec — mariadb — medium —  — Stack Overflow
+- [3915935](reports/2026/3915935.md) Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation — mariadb — high —  — Use After Free
+- [3856148](reports/2026/3856148.md) Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read — mariadb — critical —  — Use After Free
+- [3849040](reports/2026/3849040.md) #mysql50# legacy alias / stale table cache identity mismatch — mariadb — - —  — 
+- [3849051](reports/2026/3849051.md) #mysql50# legacy alias / internal table collisions — mariadb — - —  — 
+- [3880451](reports/2026/3880451.md) Privilege escalation via user controlled usernames / roles and views — mariadb — - —  — 
+- [3848978](reports/2026/3848978.md) `SHOW [CREATE|GRANTS] ...` / `mariadb-dump` Unescaped SQL Generation — mariadb — - —  — SQL Injection
+- [3849025](reports/2026/3849025.md) DATA / INDEX DIRECTORY Abuse — mariadb — - —  — 
+- [3836021](reports/2026/3836021.md) Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write — mariadb — high —  — Improper Access Control - Generic
+- [3781201](reports/2026/3781201.md) Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP — mariadb — medium —  — Integer Underflow
+- [3908943](reports/2026/3908943.md) DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation — mariadb — high —  — Improper Access Control - Generic
+- [3867358](reports/2026/3867358.md) MariaDB Low-Privilege User Can Exhaust Memory Through a Formatting Function and Crash the Service — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3867363](reports/2026/3867363.md) MariaDB HandlerSocket Improper Request Field-Count Validation Causes Server Crash — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3896507](reports/2026/3896507.md) Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser — mariadb — medium —  — 
+- [3871740](reports/2026/3871740.md) r2dbc-mariadb Parsec auth: server-controlled PBKDF2 iteration count causes CPU-exhaustion DoS ( regression from b7766de ) — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3872248](reports/2026/3872248.md) Connector/C++: heap out-of-bounds read when malicious server field length exceeds declared column length in binary result path — mariadb — medium —  — Out-of-bounds Read
+- [3871977](reports/2026/3871977.md) Connector/ODBC: malicious server's long version string wraps size_t PrefixLen via negative _snprintf return, causing heap out-of-bounds write — mariadb — medium —  — Memory Corruption - Generic
+- [3910393](reports/2026/3910393.md) Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables — mariadb — - —  — Stack Overflow
+- [3890289](reports/2026/3890289.md) Connector/C++ string escaper re-escapes its own output, enabling SQL injection — mariadb — medium —  — SQL Injection
+- [3890352](reports/2026/3890352.md) Connector/C++ aborts client process on server session-tracking packet via std::stoi — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3890329](reports/2026/3890329.md) Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL — mariadb — medium —  — SQL Injection
+- [3891319](reports/2026/3891319.md) Stack buffer overflow in 9 of 10 Connector/ODBC catalog functions via unbounded name — mariadb — medium —  — Stack Overflow
+- [3891337](reports/2026/3891337.md) Connector/ODBC SQLGetDescRec treats descriptor handle as statement handle, heap OOB write on every call — mariadb — medium —  — Type Confusion
+- [3891779](reports/2026/3891779.md) Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_DynStrGetWhere — mariadb — medium —  — SQL Injection
+- [3920629](reports/2026/3920629.md) r2dbc-mariadb: server message accepted with no command in flight desynchronises the connection and serves one user's rows to another — mariadb — medium —  — Information Disclosure
+- [3920633](reports/2026/3920633.md) Connector/ODBC: SqlwcsOctetLen sizes UTF-16 with a byte-oriented helper, reading past the caller's buffer and sending client memory to the server — mariadb — medium —  — Out-of-bounds Read
+- [3920647](reports/2026/3920647.md) Connector/ODBC: MADB_Stmt::ArrayOffset is not reset when an exception unwinds out of MADB_StmtExecute, so the next paramset reads out of bounds — mariadb — medium —  — Out-of-bounds Read
+- [3896684](reports/2026/3896684.md) Connector/C Out-of-bounds read from unterminated GSSAPI SPN in `parse_server_packet()` — mariadb — - —  — Out-of-bounds Read
+- [3896617](reports/2026/3896617.md) Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure — mariadb — - —  — Improper Certificate Validation
+- [3849007](reports/2026/3849007.md) MariaDB CLI Utility Issues — mariadb — - —  — SQL Injection
+- [3643157](reports/2026/3643157.md) Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs — mariadb — medium —  — Buffer Over-read
+- [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
+
 ## aws_vdp (64)
 
 - [2731133](reports/2024/2731133.md) External service interaction (HTTP) — aws_vdp — high —  — Server-Side Request Forgery (SSRF)
@@ -9602,72 +9688,6 @@
 - [4077800](reports/2026/4077800.md) Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection in strands-agents/tools use_computer — RCE — aws_vdp — medium —  — OS Command Injection
 - [3797662](reports/2026/3797662.md) SQL Injection via Unsanitized Identifiers and String Literals in `@aws-cdk/aws-redshift-alpha` Custom Resource Handlers — aws_vdp — high —  — SQL Injection
 - [3891423](reports/2026/3891423.md) Python Sandbox Escape in AWS MCP Server `run_script` — aws_vdp — medium —  — Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
-
-## mariadb (63)
-
-- [392761](reports/2018/392761.md) vulnerable to Cross-site Request Forgery | Jira — mariadb — low —  — Cross-Site Request Forgery (CSRF)
-- [386160](reports/2018/386160.md) xmlrpc.php on mariadb.org can lead to DDOS and brute force attacks — mariadb — low —  — Uncontrolled Resource Consumption
-- [397402](reports/2018/397402.md) SSRF on jira.mariadb.org — mariadb — medium —  — Server-Side Request Forgery (SSRF)
-- [392701](reports/2018/392701.md) Vulnerability Report - Missing Certificate Authority Authorization rule — mariadb — low —  — Cryptographic Issues - Generic
-- [394861](reports/2018/394861.md) Incorrect Permission Assignment for Critical Resource — mariadb — medium —  — Privilege Escalation
-- [457009](reports/2018/457009.md) Github wiki is editable by anyone — mariadb — medium —  — Improper Access Control - Generic
-- [481512](reports/2019/481512.md) CRLF injection on https://buildbot.mariadb.org — mariadb — medium —  — CRLF Injection
-- [490997](reports/2019/490997.md) [downloads.mariadb.org] CRLF injection in case of encoded query mark — mariadb — medium —  — CRLF Injection
-- [476257](reports/2019/476257.md) CRLF injection at https://mariadb.org/. — mariadb — medium —  — CRLF Injection
-- [514421](reports/2019/514421.md) smtp service vulnerable to POODLE SSLv3 — mariadb — low —  — Cryptographic Issues - Generic
-- [775504](reports/2020/775504.md) Exposed debug.log file leads to information disclosure — mariadb — medium —  — Information Disclosure
-- [639473](reports/2020/639473.md) Ubuntu/Debian installation method allows key poisoning and code execution for network attacker — mariadb — medium —  — Cryptographic Issues - Generic
-- [690330](reports/2020/690330.md) scripts loader (denial of service) vulnerability — mariadb — low —  — Uncontrolled Resource Consumption
-- [637840](reports/2020/637840.md) Path traversal in command line client — mariadb — medium —  — Path Traversal
-- [1019891](reports/2020/1019891.md) Named pipe connection inteception — mariadb — high —  — Business Logic Errors
-- [1176174](reports/2021/1176174.md) Git Config — mariadb — medium —  — 
-- [1369288](reports/2021/1369288.md) Path Traversal CVE-2021-26086 CVE-2021-26085 — mariadb — medium —  — Path Traversal
-- [1419213](reports/2022/1419213.md) Grafana LFI on https://grafana.mariadb.org — mariadb — medium —  — Remote File Inclusion
-- [3769676](reports/2026/3769676.md) Stack Overflow DoS in ST_GeomFromGeoJSON Allows Any Authenticated User to Crash the Entire Server — mariadb — medium —  — Stack Overflow
-- [3889667](reports/2026/3889667.md) ACL cache collision lets a role inherit privileges from a same-named socket user — mariadb — medium —  — Improper Authentication - Generic
-- [3897588](reports/2026/3897588.md) KILL authorization trusts the presented login name instead of the authenticated anonymous account — mariadb — - —  — Incorrect Calculation of Buffer Size
-- [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
-- [3876430](reports/2026/3876430.md) MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover — mariadb — high —  — Improper Access Control - Generic
-- [3897914](reports/2026/3897914.md) Out-of-bounds read in MariaDB .frm parsing enables RCE via vtable hijacking — mariadb — high —  — Out-of-bounds Read
-- [3788482](reports/2026/3788482.md) Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbitrary Code on Client — mariadb — critical —  — Stack Overflow
-- [3771144](reports/2026/3771144.md) Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB Server — mariadb — - —  — Use After Free
-- [3771147](reports/2026/3771147.md) Stack Buffer Overflow via Crafted keyseg->start/ keyseg->length in .MYI File (MariaDB MyISAM) — mariadb — - —  — Classic Buffer Overflow
-- [3771139](reports/2026/3771139.md) Heap Memory Disclosure via Integer Underflow in Item_func_json_arrayagg::cut_max_length in MariaDB Server — mariadb — - —  — Buffer Over-read
-- [3782405](reports/2026/3782405.md) Stack Buffer-Overflow in MariaDB Charset_collation_map_st::insert_or_replace() — mariadb — - —  — Stack Overflow
-- [3872239](reports/2026/3872239.md) Connector/J: malicious server crashes client JVM via unbounded result-set field-count allocation in ClientMessage.readPacket — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3896671](reports/2026/3896671.md) Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field — mariadb — - —  — Out-of-bounds Read
-- [3678395](reports/2026/3678395.md) Path Traversal in mbstream Extract — mariadb — high —  — Path Traversal
-- [3766217](reports/2026/3766217.md) libmariadb ( mariadb-connector-c ): stack overflow via server-controlled field->length in prepared-statement codec — mariadb — medium —  — Stack Overflow
-- [3915935](reports/2026/3915935.md) Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation — mariadb — high —  — Use After Free
-- [3856148](reports/2026/3856148.md) Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read — mariadb — critical —  — Use After Free
-- [3849040](reports/2026/3849040.md) #mysql50# legacy alias / stale table cache identity mismatch — mariadb — - —  — 
-- [3849051](reports/2026/3849051.md) #mysql50# legacy alias / internal table collisions — mariadb — - —  — 
-- [3880451](reports/2026/3880451.md) Privilege escalation via user controlled usernames / roles and views — mariadb — - —  — 
-- [3848978](reports/2026/3848978.md) `SHOW [CREATE|GRANTS] ...` / `mariadb-dump` Unescaped SQL Generation — mariadb — - —  — SQL Injection
-- [3849025](reports/2026/3849025.md) DATA / INDEX DIRECTORY Abuse — mariadb — - —  — 
-- [3836021](reports/2026/3836021.md) Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write — mariadb — high —  — Improper Access Control - Generic
-- [3781201](reports/2026/3781201.md) Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP — mariadb — medium —  — Integer Underflow
-- [3908943](reports/2026/3908943.md) DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation — mariadb — high —  — Improper Access Control - Generic
-- [3867358](reports/2026/3867358.md) MariaDB Low-Privilege User Can Exhaust Memory Through a Formatting Function and Crash the Service — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3867363](reports/2026/3867363.md) MariaDB HandlerSocket Improper Request Field-Count Validation Causes Server Crash — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3896507](reports/2026/3896507.md) Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser — mariadb — medium —  — 
-- [3871740](reports/2026/3871740.md) r2dbc-mariadb Parsec auth: server-controlled PBKDF2 iteration count causes CPU-exhaustion DoS ( regression from b7766de ) — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3872248](reports/2026/3872248.md) Connector/C++: heap out-of-bounds read when malicious server field length exceeds declared column length in binary result path — mariadb — medium —  — Out-of-bounds Read
-- [3871977](reports/2026/3871977.md) Connector/ODBC: malicious server's long version string wraps size_t PrefixLen via negative _snprintf return, causing heap out-of-bounds write — mariadb — medium —  — Memory Corruption - Generic
-- [3910393](reports/2026/3910393.md) Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables — mariadb — - —  — Stack Overflow
-- [3890289](reports/2026/3890289.md) Connector/C++ string escaper re-escapes its own output, enabling SQL injection — mariadb — medium —  — SQL Injection
-- [3890352](reports/2026/3890352.md) Connector/C++ aborts client process on server session-tracking packet via std::stoi — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3890329](reports/2026/3890329.md) Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL — mariadb — medium —  — SQL Injection
-- [3891319](reports/2026/3891319.md) Stack buffer overflow in 9 of 10 Connector/ODBC catalog functions via unbounded name — mariadb — medium —  — Stack Overflow
-- [3891337](reports/2026/3891337.md) Connector/ODBC SQLGetDescRec treats descriptor handle as statement handle, heap OOB write on every call — mariadb — medium —  — Type Confusion
-- [3891779](reports/2026/3891779.md) Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_DynStrGetWhere — mariadb — medium —  — SQL Injection
-- [3920629](reports/2026/3920629.md) r2dbc-mariadb: server message accepted with no command in flight desynchronises the connection and serves one user's rows to another — mariadb — medium —  — Information Disclosure
-- [3920633](reports/2026/3920633.md) Connector/ODBC: SqlwcsOctetLen sizes UTF-16 with a byte-oriented helper, reading past the caller's buffer and sending client memory to the server — mariadb — medium —  — Out-of-bounds Read
-- [3920647](reports/2026/3920647.md) Connector/ODBC: MADB_Stmt::ArrayOffset is not reset when an exception unwinds out of MADB_StmtExecute, so the next paramset reads out of bounds — mariadb — medium —  — Out-of-bounds Read
-- [3896684](reports/2026/3896684.md) Connector/C Out-of-bounds read from unterminated GSSAPI SPN in `parse_server_packet()` — mariadb — - —  — Out-of-bounds Read
-- [3896617](reports/2026/3896617.md) Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure — mariadb — - —  — Improper Certificate Validation
-- [3849007](reports/2026/3849007.md) MariaDB CLI Utility Issues — mariadb — - —  — SQL Injection
-- [3643157](reports/2026/3643157.md) Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs — mariadb — medium —  — Buffer Over-read
 
 ## localize (62)
 
@@ -9797,6 +9817,67 @@
 - [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
 - [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
 
+## ibm (58)
+
+- [1317236](reports/2021/1317236.md) Unauthorized Kubernetes to RCE (root) and found TEAMTNT Crypto Miner on it — ibm — critical —  — 
+- [1355817](reports/2021/1355817.md) SQL Injection in IBM access control panel & Broken access in admin panel — ibm — critical —  — SQL Injection
+- [1379130](reports/2021/1379130.md) Remote Code Execution at https://169.38.86.185/ (edst.ibm.com) — ibm — critical —  — Command Injection - Generic
+- [703819](reports/2022/703819.md) SQL Injection and plaintext passwords via User Search — ibm — high —  — SQL Injection
+- [410334](reports/2022/410334.md) Reflected XSS and Blind out of band command injection at subdomain dstuid-ww.dst.ibm.com — ibm — high —  — OS Command Injection
+- [1492447](reports/2022/1492447.md) Public Jenkins instance with /script enabled — ibm — critical —  — Improper Access Control - Generic
+- [938684](reports/2022/938684.md) CVE-2020-3452 Cisco ASA / Firepower Read-Only Path Traversal Vulnerability - https://esccvc.de.ibm.com — ibm — high —  — Path Traversal
+- [1527284](reports/2022/1527284.md) SQL injection in URL path processing on www.ibm.com — ibm — critical —  — SQL Injection
+- [1567516](reports/2022/1567516.md) sql injection via https://setup.p2p.ihost.com/ — ibm — critical —  — SQL Injection
+- [1089583](reports/2022/1089583.md) Insecure Object Permissions for Guest User leads to access to internal documents! — ibm — critical —  — Improper Authentication - Generic
+- [1670586](reports/2022/1670586.md) Cleartext storage of sensitive information at https://staging.status.ai-apps-comms.ibm.com/env can lead to account takeover  of several IBM employees — ibm — critical —  — Cleartext Storage of Sensitive Information
+- [1954364](reports/2023/1954364.md) Subdomain Takeover Affecting at  vex.weather.com — ibm — critical —  — Improper Authentication - Generic
+- [1848551](reports/2023/1848551.md) Moodle XSS on s-immerscio.comprehend.ibm.com — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1994227](reports/2023/1994227.md) response manipulation leads to bypass in register at employee website than 0 click account takeover — ibm — critical —  — Improper Authentication - Generic
+- [2083270](reports/2023/2083270.md) IDOR in channel ID leads to customer email disclosure on https://video.ibm.com — ibm — high —  — Information Disclosure
+- [2061826](reports/2023/2061826.md) Nginx Alias Traversal -  babel.bluetab.net — ibm — high —  — Path Traversal
+- [2085185](reports/2023/2085185.md) IDOR in upload videos of a Channel on https://video.ibm.com — ibm — critical —  — Insecure Direct Object Reference (IDOR)
+- [2192984](reports/2023/2192984.md) Unauthenticated Remote Access to Testing Endpoint — ibm — critical —  — Improper Access Control - Generic
+- [1933304](reports/2024/1933304.md) IBM Maximo Asset Management could allow a remote attacker to bypass authentication due to improper access controls — ibm — medium —  — Improper Access Control - Generic
+- [2139047](reports/2024/2139047.md) Jenkins server access due to weak password — ibm — high —  — Improper Authentication - Generic
+- [2292236](reports/2024/2292236.md) Improper Authentication on Alertmanager instance — ibm — medium —  — Improper Authentication - Generic
+- [2338285](reports/2024/2338285.md) XSS Refelected on jazz.net — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
+- [2090964](reports/2024/2090964.md) RXSS in hidden parameter — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
+- [2456603](reports/2024/2456603.md) Insecure Direct Object Reference Protection bypass by changing HTTP method in IBM Your Learning endpoint.  — ibm — critical —  — Insecure Direct Object Reference (IDOR)
+- [2308491](reports/2024/2308491.md) XSS in Aspera documentation website — ibm — medium —  — Cross-site Scripting (XSS) - DOM
+- [2498255](reports/2024/2498255.md) S3 Bucket Takeover on apptio endpoint — ibm — medium —  — Improper Access Control - Generic
+- [2343548](reports/2024/2343548.md) XSS in IBM InfoCenter — ibm — medium —  — Cross-site Scripting (XSS) - DOM
+- [2398335](reports/2024/2398335.md) jazz.net - publicly accessible .svn repositories — ibm — - —  — LLM06: Sensitive Information Disclosure
+- [2697601](reports/2024/2697601.md) SSRF and secret key disclosure found on Turbonomic endpoint — ibm — high —  — Server-Side Request Forgery (SSRF)
+- [2697592](reports/2024/2697592.md) SSRF and secret key disclosure found on Turbonomic endpoint — ibm — high —  — Server-Side Request Forgery (SSRF)
+- [2501986](reports/2024/2501986.md) IBM OpenPages vulnerable to exposure of sensitive information — ibm — medium —  — Improper Authentication - Generic
+- [2696271](reports/2024/2696271.md) SSRF via host header let access localhost via https://go.dialexa.com — ibm — medium —  — 
+- [2844797](reports/2024/2844797.md) Exposed Logs and Bearer Tokens on Test Endpoint — ibm — - —  — Information Disclosure
+- [2899380](reports/2025/2899380.md) POST based Cross-Site Scripting on IBM research endpoint — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
+- [2919623](reports/2025/2919623.md) There is a POST based CSRF issue over IBM endpoint leading to modification of contact information.  — ibm — medium —  — Cross-Site Request Forgery (CSRF)
+- [2954547](reports/2025/2954547.md) Weak credentials found in Jenkins endpoint — ibm — critical —  — 
+- [3051155](reports/2025/3051155.md) Information disclosure on IBM training service endpoint — ibm — - —  — Insecure Direct Object Reference (IDOR)
+- [3088290](reports/2025/3088290.md) Middleware Authentication Bypass on IBM Portal — ibm — critical —  — Command Injection - Generic
+- [3060373](reports/2025/3060373.md) Path Traversal Vulnerability found on IBM Cloud — ibm — critical —  — Path Traversal
+- [2402842](reports/2025/2402842.md) Information disclosure identified on IBM endpoint.  — ibm — medium —  — Information Disclosure
+- [3458235](reports/2025/3458235.md) [RCE] Remote Code Execution via  React Server Components Vulnerability CVE-2025-55182 — ibm — critical —  — Code Injection
+- [3463045](reports/2025/3463045.md) Remote Code Execution identified on IBM endpoint. — ibm — critical —  — 
+- [2830573](reports/2026/2830573.md) SQL injection identified on IBM endpoint.  — ibm — critical —  — SQL Injection
+- [3432159](reports/2026/3432159.md) Path Traversal vulnerability identified on IBM endpoint.  — ibm — high —  — 
+- [3578842](reports/2026/3578842.md) SQL Injection vulnerability found on ibm.com endpoint — ibm — critical —  — SQL Injection
+- [3592387](reports/2026/3592387.md) Potential Subdomain Takeover on IBM.com domain. — ibm — high —  — Improper Access Control - Generic
+- [3340797](reports/2026/3340797.md) IBM Aspera HTTP Gateway stores sensitive information in clear text in easily obtainable files which can be read by an unauthenticated user. — ibm — high —  — Information Disclosure
+- [3664261](reports/2026/3664261.md) Reflected Cross-Site Scripting (XSS) found on IBM.com domain — ibm — - —  — Cross-site Scripting (XSS) - Reflected
+- [3909372](reports/2026/3909372.md) Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint — ibm — - —  — Improper Access Control - Generic
+- [3662095](reports/2026/3662095.md) SQL Injection found on ibm.com subdomain — ibm — critical —  — SQL Injection
+- [3730301](reports/2026/3730301.md) SQL Injection vulnerability found on IBM.com subdomain — ibm — - —  — SQL Injection
+- [4152726](reports/2026/4152726.md) Blind SQL Injection — IBM Training Course Search API — ibm — critical —  — SQL Injection
+- [4180338](reports/2026/4180338.md) Unauthenticated API Writes  to Full IBM Software Access — ibm — critical —  — Improper Authentication - Generic
+- [3883702](reports/2026/3883702.md) DNS Rebinding Enables Unauthorized MCP Tool Access — ibm — critical —  — Improper Authentication - Generic
+- [4172841](reports/2026/4172841.md) Sensitive Access Tokens Logged in Server Log Files — ibm — high —  — Information Disclosure
+- [3883762](reports/2026/3883762.md) DNS rebinding vulnerability allows browser-based control of database management tools — ibm — critical —  — Improper Authentication - Generic
+- [3943272](reports/2026/3943272.md) SSRF via Service Configuration — ibm — - —  — Server-Side Request Forgery (SSRF)
+- [4180378](reports/2026/4180378.md) Bulk Entitlement Management Vulnerability — ibm — critical —  — Improper Access Control - Generic
+
 ## semrush (56)
 
 - [235200](reports/2017/235200.md) Cross-origin resource sharing misconfig | steal user information  — semrush — medium —  — Misconfiguration
@@ -9855,64 +9936,6 @@
 - [2077985](reports/2024/2077985.md) Lack of sanitization of the billing address in pdf invoice — semrush — high —  — Server-Side Request Forgery (SSRF)
 - [1770858](reports/2024/1770858.md) IDOR vulnerability reveals additional information — semrush — critical —  — Insecure Direct Object Reference (IDOR)
 - [1717210](reports/2024/1717210.md) Exposure of service tokens to webpack bundle — semrush — high —  — Information Disclosure
-
-## ibm (55)
-
-- [1317236](reports/2021/1317236.md) Unauthorized Kubernetes to RCE (root) and found TEAMTNT Crypto Miner on it — ibm — critical —  — 
-- [1355817](reports/2021/1355817.md) SQL Injection in IBM access control panel & Broken access in admin panel — ibm — critical —  — SQL Injection
-- [1379130](reports/2021/1379130.md) Remote Code Execution at https://169.38.86.185/ (edst.ibm.com) — ibm — critical —  — Command Injection - Generic
-- [703819](reports/2022/703819.md) SQL Injection and plaintext passwords via User Search — ibm — high —  — SQL Injection
-- [410334](reports/2022/410334.md) Reflected XSS and Blind out of band command injection at subdomain dstuid-ww.dst.ibm.com — ibm — high —  — OS Command Injection
-- [1492447](reports/2022/1492447.md) Public Jenkins instance with /script enabled — ibm — critical —  — Improper Access Control - Generic
-- [938684](reports/2022/938684.md) CVE-2020-3452 Cisco ASA / Firepower Read-Only Path Traversal Vulnerability - https://esccvc.de.ibm.com — ibm — high —  — Path Traversal
-- [1527284](reports/2022/1527284.md) SQL injection in URL path processing on www.ibm.com — ibm — critical —  — SQL Injection
-- [1567516](reports/2022/1567516.md) sql injection via https://setup.p2p.ihost.com/ — ibm — critical —  — SQL Injection
-- [1089583](reports/2022/1089583.md) Insecure Object Permissions for Guest User leads to access to internal documents! — ibm — critical —  — Improper Authentication - Generic
-- [1670586](reports/2022/1670586.md) Cleartext storage of sensitive information at https://staging.status.ai-apps-comms.ibm.com/env can lead to account takeover  of several IBM employees — ibm — critical —  — Cleartext Storage of Sensitive Information
-- [1954364](reports/2023/1954364.md) Subdomain Takeover Affecting at  vex.weather.com — ibm — critical —  — Improper Authentication - Generic
-- [1848551](reports/2023/1848551.md) Moodle XSS on s-immerscio.comprehend.ibm.com — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
-- [1994227](reports/2023/1994227.md) response manipulation leads to bypass in register at employee website than 0 click account takeover — ibm — critical —  — Improper Authentication - Generic
-- [2083270](reports/2023/2083270.md) IDOR in channel ID leads to customer email disclosure on https://video.ibm.com — ibm — high —  — Information Disclosure
-- [2061826](reports/2023/2061826.md) Nginx Alias Traversal -  babel.bluetab.net — ibm — high —  — Path Traversal
-- [2085185](reports/2023/2085185.md) IDOR in upload videos of a Channel on https://video.ibm.com — ibm — critical —  — Insecure Direct Object Reference (IDOR)
-- [2192984](reports/2023/2192984.md) Unauthenticated Remote Access to Testing Endpoint — ibm — critical —  — Improper Access Control - Generic
-- [1933304](reports/2024/1933304.md) IBM Maximo Asset Management could allow a remote attacker to bypass authentication due to improper access controls — ibm — medium —  — Improper Access Control - Generic
-- [2139047](reports/2024/2139047.md) Jenkins server access due to weak password — ibm — high —  — Improper Authentication - Generic
-- [2292236](reports/2024/2292236.md) Improper Authentication on Alertmanager instance — ibm — medium —  — Improper Authentication - Generic
-- [2338285](reports/2024/2338285.md) XSS Refelected on jazz.net — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
-- [2090964](reports/2024/2090964.md) RXSS in hidden parameter — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
-- [2456603](reports/2024/2456603.md) Insecure Direct Object Reference Protection bypass by changing HTTP method in IBM Your Learning endpoint.  — ibm — critical —  — Insecure Direct Object Reference (IDOR)
-- [2308491](reports/2024/2308491.md) XSS in Aspera documentation website — ibm — medium —  — Cross-site Scripting (XSS) - DOM
-- [2498255](reports/2024/2498255.md) S3 Bucket Takeover on apptio endpoint — ibm — medium —  — Improper Access Control - Generic
-- [2343548](reports/2024/2343548.md) XSS in IBM InfoCenter — ibm — medium —  — Cross-site Scripting (XSS) - DOM
-- [2398335](reports/2024/2398335.md) jazz.net - publicly accessible .svn repositories — ibm — - —  — LLM06: Sensitive Information Disclosure
-- [2697601](reports/2024/2697601.md) SSRF and secret key disclosure found on Turbonomic endpoint — ibm — high —  — Server-Side Request Forgery (SSRF)
-- [2697592](reports/2024/2697592.md) SSRF and secret key disclosure found on Turbonomic endpoint — ibm — high —  — Server-Side Request Forgery (SSRF)
-- [2501986](reports/2024/2501986.md) IBM OpenPages vulnerable to exposure of sensitive information — ibm — medium —  — Improper Authentication - Generic
-- [2696271](reports/2024/2696271.md) SSRF via host header let access localhost via https://go.dialexa.com — ibm — medium —  — 
-- [2844797](reports/2024/2844797.md) Exposed Logs and Bearer Tokens on Test Endpoint — ibm — - —  — Information Disclosure
-- [2899380](reports/2025/2899380.md) POST based Cross-Site Scripting on IBM research endpoint — ibm — medium —  — Cross-site Scripting (XSS) - Reflected
-- [2919623](reports/2025/2919623.md) There is a POST based CSRF issue over IBM endpoint leading to modification of contact information.  — ibm — medium —  — Cross-Site Request Forgery (CSRF)
-- [2954547](reports/2025/2954547.md) Weak credentials found in Jenkins endpoint — ibm — critical —  — 
-- [3051155](reports/2025/3051155.md) Information disclosure on IBM training service endpoint — ibm — - —  — Insecure Direct Object Reference (IDOR)
-- [3088290](reports/2025/3088290.md) Middleware Authentication Bypass on IBM Portal — ibm — critical —  — Command Injection - Generic
-- [3060373](reports/2025/3060373.md) Path Traversal Vulnerability found on IBM Cloud — ibm — critical —  — Path Traversal
-- [2402842](reports/2025/2402842.md) Information disclosure identified on IBM endpoint.  — ibm — medium —  — Information Disclosure
-- [3458235](reports/2025/3458235.md) [RCE] Remote Code Execution via  React Server Components Vulnerability CVE-2025-55182 — ibm — critical —  — Code Injection
-- [3463045](reports/2025/3463045.md) Remote Code Execution identified on IBM endpoint. — ibm — critical —  — 
-- [2830573](reports/2026/2830573.md) SQL injection identified on IBM endpoint.  — ibm — critical —  — SQL Injection
-- [3432159](reports/2026/3432159.md) Path Traversal vulnerability identified on IBM endpoint.  — ibm — high —  — 
-- [3578842](reports/2026/3578842.md) SQL Injection vulnerability found on ibm.com endpoint — ibm — critical —  — SQL Injection
-- [3592387](reports/2026/3592387.md) Potential Subdomain Takeover on IBM.com domain. — ibm — high —  — Improper Access Control - Generic
-- [3340797](reports/2026/3340797.md) IBM Aspera HTTP Gateway stores sensitive information in clear text in easily obtainable files which can be read by an unauthenticated user. — ibm — high —  — Information Disclosure
-- [3664261](reports/2026/3664261.md) Reflected Cross-Site Scripting (XSS) found on IBM.com domain — ibm — - —  — Cross-site Scripting (XSS) - Reflected
-- [3909372](reports/2026/3909372.md) Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint — ibm — - —  — Improper Access Control - Generic
-- [3662095](reports/2026/3662095.md) SQL Injection found on ibm.com subdomain — ibm — critical —  — SQL Injection
-- [3730301](reports/2026/3730301.md) SQL Injection vulnerability found on IBM.com subdomain — ibm — - —  — SQL Injection
-- [4152726](reports/2026/4152726.md) Blind SQL Injection — IBM Training Course Search API — ibm — critical —  — SQL Injection
-- [4180338](reports/2026/4180338.md) Unauthenticated API Writes  to Full IBM Software Access — ibm — critical —  — Improper Authentication - Generic
-- [3883702](reports/2026/3883702.md) DNS Rebinding Enables Unauthorized MCP Tool Access — ibm — critical —  — Improper Authentication - Generic
-- [4172841](reports/2026/4172841.md) Sensitive Access Tokens Logged in Server Log Files — ibm — high —  — Information Disclosure
 
 ## torproject (54)
 
@@ -11163,6 +11186,36 @@
 - [2011298](reports/2023/2011298.md) The `stripe/veneur` GitHub repository links to a domain `veneur.org`, which is not under stripe's control — stripe — low —  — Misconfiguration
 - [1575014](reports/2023/1575014.md) Limited path traversal in Node.js SDK leads to PII disclosure — stripe — medium — $1,000 — Information Disclosure
 
+## essity (27)
+
+- [3589269](reports/2026/3589269.md) HTTP Request Smuggling — essity — critical —  — HTTP Request Smuggling
+- [3726887](reports/2026/3726887.md) Privilege-relevant fields are clientModify in SAP CDC schema allowing role escalation to Admin — essity — critical —  — Improper Privilege Management
+- [3737516](reports/2026/3737516.md) Unauthenticated Account Registration + Email Verification Bypass + PII Data Leak (2,480 Records) on ████████ — essity — medium —  — Authentication Bypass by Primary Weakness
+- [3584078](reports/2026/3584078.md) ████████ ████████ Server Full Exposure with Database Credentials — essity — critical —  — Information Exposure Through Directory Listing
+- [3793533](reports/2026/3793533.md)  Unauthenticated reflected XSS in Essity "Network Toolbox" CGI (████████ ████████ — essity — high —  — Cross-site Scripting (XSS) - Reflected
+- [3765476](reports/2026/3765476.md) Unauthenticated File Upload with CORS Wildcard and No Rate Limiting on ████████ and ████████ — essity — high —  — Missing Authentication for Critical Function
+- [3830771](reports/2026/3830771.md) Reflected XSS in legacy CGI script /cgi-bin/████████.pl on ████████ via `████████` parameter — essity — high —  — Cross-site Scripting (XSS) - Reflected
+- [3809973](reports/2026/3809973.md) Error-Based SQL Injection in ████████.com Login/Password Reset (username parameter) — essity — critical —  — SQL Injection
+- [3839889](reports/2026/3839889.md) 29 Premium Plugin Packages with License Keys Publicly Accessible in Uploads Directory — essity — medium —  — Incorrect Permission Assignment for Critical Resource
+- [3839914](reports/2026/3839914.md) Unauthenticated Plugin Settings Modification on Three Crocoblock/Jet Plugins — essity — medium —  — Missing Authorization
+- [3873072](reports/2026/3873072.md) Unauthenticated SQL Injection via REST Batch Route Confusion ████████ — essity — critical —  — SQL Injection
+- [3781785](reports/2026/3781785.md) Reflected HTML Injection in ████████ Login Page via infotext/signintext Parameters — essity — high —  — Improper Input Validation
+- [3778282](reports/2026/3778282.md) Critical SQL Injection WDM API (████████) — essity — critical —  — SQL Injection
+- [3729501](reports/2026/3729501.md) Pre-authentication Stored XSS in Essity Customer-Service Pipeline via ContactApi (reCAPTCHA bypass + no rate limit) — essity — critical —  — Cross-site Scripting (XSS) - Stored
+- [4020767](reports/2026/4020767.md) Unauthenticated API allows reading, writing to and deleting any user's private chat history on ████████ — essity — critical —  — Misconfiguration
+- [3802451](reports/2026/3802451.md) HTML Injection in Contact Form Email Enables Phishing via Legitimate ████████ Infrastructure — essity — medium —  — Improper Output Neutralization for Logs
+- [4071064](reports/2026/4071064.md) Unauthenticated self-registration on ████████ grants full access to internal supplier procurement portal and vendor data — essity — medium —  — Missing Authentication for Critical Function
+- [3840113](reports/2026/3840113.md) Mass PII Exposure: 120,000+ Consumer Email Addresses Leaked via Author Enumeration on ████████ — essity — critical —  — Information Disclosure
+- [4191812](reports/2026/4191812.md) Unauthenticated arbitrary local file read via ABCpdf on www.████████ — essity — high —  — Path Traversal
+- [4191937](reports/2026/4191937.md) IDOR: private ████████ post comments can be read and written by any authenticated user — essity — high —  — Insecure Direct Object Reference (IDOR)
+- [3966705](reports/2026/3966705.md) Default OAuth2 Credentials on SAP Commerce Cloud — Admin Token via Published Sample Secret (CVE-2026-44761) — essity — medium —  — Use of Hard-coded Credentials
+- [4216475](reports/2026/4216475.md) error based SQL injection on ████████ — essity — critical —  — SQL Injection
+- [3761455](reports/2026/3761455.md) Stord HTML Injection in Contact Form — essity — medium —  — XSS Targeting HTML Attributes
+- [3986667](reports/2026/3986667.md) Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ — essity — medium —  — Cross-site Scripting (XSS) - Stored
+- [3986567](reports/2026/3986567.md) Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████ — essity — medium —  — Missing Authorization
+- [3794259](reports/2026/3794259.md) Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directory and global download analytics — essity — high —  — Missing Authentication for Critical Function
+- [4205414](reports/2026/4205414.md) customers PII leak on ████████.com from sequential IDOR — essity — high —  — Insecure Direct Object Reference (IDOR)
+
 ## hyperledger (26)
 
 - [951623](reports/2021/951623.md) Vulnerabilities in Endorsement Mechanism of Private Data Related Transactions in Hyperledger Fabric 2.0 — hyperledger — - —  — 
@@ -11484,31 +11537,6 @@
 - [246055](reports/2017/246055.md) Public calendar link can be invisible — mixmax — low —  — Information Disclosure
 - [262262](reports/2017/262262.md) app.mixmax.com Information Discloure on cal.mixmax.com and Not Signing out after Removing information grant access from Google — mixmax — medium —  — 
 
-## essity (22)
-
-- [3589269](reports/2026/3589269.md) HTTP Request Smuggling — essity — critical —  — HTTP Request Smuggling
-- [3726887](reports/2026/3726887.md) Privilege-relevant fields are clientModify in SAP CDC schema allowing role escalation to Admin — essity — critical —  — Improper Privilege Management
-- [3737516](reports/2026/3737516.md) Unauthenticated Account Registration + Email Verification Bypass + PII Data Leak (2,480 Records) on ████████ — essity — medium —  — Authentication Bypass by Primary Weakness
-- [3584078](reports/2026/3584078.md) ████████ ████████ Server Full Exposure with Database Credentials — essity — critical —  — Information Exposure Through Directory Listing
-- [3793533](reports/2026/3793533.md)  Unauthenticated reflected XSS in Essity "Network Toolbox" CGI (████████ ████████ — essity — high —  — Cross-site Scripting (XSS) - Reflected
-- [3765476](reports/2026/3765476.md) Unauthenticated File Upload with CORS Wildcard and No Rate Limiting on ████████ and ████████ — essity — high —  — Missing Authentication for Critical Function
-- [3830771](reports/2026/3830771.md) Reflected XSS in legacy CGI script /cgi-bin/████████.pl on ████████ via `████████` parameter — essity — high —  — Cross-site Scripting (XSS) - Reflected
-- [3809973](reports/2026/3809973.md) Error-Based SQL Injection in ████████.com Login/Password Reset (username parameter) — essity — critical —  — SQL Injection
-- [3839889](reports/2026/3839889.md) 29 Premium Plugin Packages with License Keys Publicly Accessible in Uploads Directory — essity — medium —  — Incorrect Permission Assignment for Critical Resource
-- [3839914](reports/2026/3839914.md) Unauthenticated Plugin Settings Modification on Three Crocoblock/Jet Plugins — essity — medium —  — Missing Authorization
-- [3873072](reports/2026/3873072.md) Unauthenticated SQL Injection via REST Batch Route Confusion ████████ — essity — critical —  — SQL Injection
-- [3781785](reports/2026/3781785.md) Reflected HTML Injection in ████████ Login Page via infotext/signintext Parameters — essity — high —  — Improper Input Validation
-- [3778282](reports/2026/3778282.md) Critical SQL Injection WDM API (████████) — essity — critical —  — SQL Injection
-- [3729501](reports/2026/3729501.md) Pre-authentication Stored XSS in Essity Customer-Service Pipeline via ContactApi (reCAPTCHA bypass + no rate limit) — essity — critical —  — Cross-site Scripting (XSS) - Stored
-- [4020767](reports/2026/4020767.md) Unauthenticated API allows reading, writing to and deleting any user's private chat history on ████████ — essity — critical —  — Misconfiguration
-- [3802451](reports/2026/3802451.md) HTML Injection in Contact Form Email Enables Phishing via Legitimate ████████ Infrastructure — essity — medium —  — Improper Output Neutralization for Logs
-- [4071064](reports/2026/4071064.md) Unauthenticated self-registration on ████████ grants full access to internal supplier procurement portal and vendor data — essity — medium —  — Missing Authentication for Critical Function
-- [3840113](reports/2026/3840113.md) Mass PII Exposure: 120,000+ Consumer Email Addresses Leaked via Author Enumeration on ████████ — essity — critical —  — Information Disclosure
-- [4191812](reports/2026/4191812.md) Unauthenticated arbitrary local file read via ABCpdf on www.████████ — essity — high —  — Path Traversal
-- [4191937](reports/2026/4191937.md) IDOR: private ████████ post comments can be read and written by any authenticated user — essity — high —  — Insecure Direct Object Reference (IDOR)
-- [3966705](reports/2026/3966705.md) Default OAuth2 Credentials on SAP Commerce Cloud — Admin Token via Published Sample Secret (CVE-2026-44761) — essity — medium —  — Use of Hard-coded Credentials
-- [4216475](reports/2026/4216475.md) error based SQL injection on ████████ — essity — critical —  — SQL Injection
-
 ## factlink (20)
 
 - [1409](reports/2014/1409.md) Proxy discloses internal web servers — factlink — - —  — Information Disclosure
@@ -11754,6 +11782,27 @@
 - [116135](reports/2017/116135.md) Reflected Cross Site Script in www.gmcar.gm.com — gm — - —  — Cross-site Scripting (XSS) - Generic
 - [172809](reports/2017/172809.md) Flash XSS on global nav — gm — - —  — Cross-site Scripting (XSS) - Generic
 
+## duckduckgo (18)
+
+- [358119](reports/2018/358119.md) SSRF in proxy.duckduckgo.com via the image_host parameter — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
+- [398641](reports/2018/398641.md) SSRF on duckduckgo.com/iu/ — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
+- [405191](reports/2018/405191.md) DOM XSS on 50x.html page — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
+- [395521](reports/2018/395521.md) SSRF vulnerability on proxy.duckduckgo.com (access to metadata server on AWS) — duckduckgo — critical —  — 
+- [426275](reports/2018/426275.md) DOM XSS on 50x.html page on proxy.duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
+- [483774](reports/2019/483774.md) XXE on https://duckduckgo.com — duckduckgo — critical —  — XML External Entities (XXE)
+- [486732](reports/2019/486732.md) Partial bypass of #483774 with Blind XXE on https://duckduckgo.com — duckduckgo — high —  — XML External Entities (XXE)
+- [868934](reports/2020/868934.md) DOM XSS on duckduckgo.com search — duckduckgo — high —  — 
+- [876148](reports/2020/876148.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
+- [910427](reports/2020/910427.md) XSS on Videos IA — duckduckgo — medium —  — Cross-site Scripting (XSS) - Stored
+- [921635](reports/2020/921635.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - DOM
+- [1110229](reports/2021/1110229.md) Reflected/Stored XSS on duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - Reflected
+- [1074613](reports/2021/1074613.md) com.duckduckgo.mobile.android - Cache corruption — duckduckgo — medium —  — Business Logic Errors
+- [395734](reports/2024/395734.md) XSS in Subdomain of DuckDuckGo — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3619287](reports/2026/3619287.md) RCE + Supply Chain Attack via pull_request_target in content-scope-scripts/semver-label.yml — Affects All DuckDuckGo Browsers — duckduckgo — critical —  — 
+- [3619288](reports/2026/3619288.md) RCE + PAT Exfiltration via pull_request_target in privacy-configuration/auto-respond-pr.yml — Direct Supply Chain to All DDG Browsers — duckduckgo — critical —  — 
+- [3522157](reports/2026/3522157.md) SSRF with bypass leads to client side hosting / vulnerabilities ( XSS and others ) — duckduckgo — medium — $500 — Server-Side Request Forgery (SSRF)
+- [3949474](reports/2026/3949474.md) Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (build-branch.yml) — duckduckgo — low —  — ASI04: Agentic Supply Chain Vulnerabilities
+
 ## judgeme (18)
 
 - [1395068](reports/2021/1395068.md) The response shows the nginx version — judgeme — - —  — Information Exposure Through Sent Data
@@ -11835,26 +11884,6 @@
 - [187025](reports/2017/187025.md) Publicy accessible IDRAC instance at api-m.inapp.pushwoosh.com — pushwoosh — low —  — Improper Authentication - Generic
 - [231267](reports/2018/231267.md) Development configuration file — pushwoosh — critical —  — Information Disclosure
 - [215083](reports/2018/215083.md) Cleartext Password returned in JSON response — pushwoosh — low —  — Cleartext Storage of Sensitive Information
-
-## duckduckgo (17)
-
-- [358119](reports/2018/358119.md) SSRF in proxy.duckduckgo.com via the image_host parameter — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
-- [398641](reports/2018/398641.md) SSRF on duckduckgo.com/iu/ — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
-- [405191](reports/2018/405191.md) DOM XSS on 50x.html page — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
-- [395521](reports/2018/395521.md) SSRF vulnerability on proxy.duckduckgo.com (access to metadata server on AWS) — duckduckgo — critical —  — 
-- [426275](reports/2018/426275.md) DOM XSS on 50x.html page on proxy.duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
-- [483774](reports/2019/483774.md) XXE on https://duckduckgo.com — duckduckgo — critical —  — XML External Entities (XXE)
-- [486732](reports/2019/486732.md) Partial bypass of #483774 with Blind XXE on https://duckduckgo.com — duckduckgo — high —  — XML External Entities (XXE)
-- [868934](reports/2020/868934.md) DOM XSS on duckduckgo.com search — duckduckgo — high —  — 
-- [876148](reports/2020/876148.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
-- [910427](reports/2020/910427.md) XSS on Videos IA — duckduckgo — medium —  — Cross-site Scripting (XSS) - Stored
-- [921635](reports/2020/921635.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - DOM
-- [1110229](reports/2021/1110229.md) Reflected/Stored XSS on duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - Reflected
-- [1074613](reports/2021/1074613.md) com.duckduckgo.mobile.android - Cache corruption — duckduckgo — medium —  — Business Logic Errors
-- [395734](reports/2024/395734.md) XSS in Subdomain of DuckDuckGo — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3619287](reports/2026/3619287.md) RCE + Supply Chain Attack via pull_request_target in content-scope-scripts/semver-label.yml — Affects All DuckDuckGo Browsers — duckduckgo — critical —  — 
-- [3619288](reports/2026/3619288.md) RCE + PAT Exfiltration via pull_request_target in privacy-configuration/auto-respond-pr.yml — Direct Supply Chain to All DDG Browsers — duckduckgo — critical —  — 
-- [3522157](reports/2026/3522157.md) SSRF with bypass leads to client side hosting / vulnerabilities ( XSS and others ) — duckduckgo — medium — $500 — Server-Side Request Forgery (SSRF)
 
 ## gsa_vdp (17)
 
@@ -11971,6 +12000,24 @@
 - [963546](reports/2020/963546.md) User registration using public domain email like gmail in place of professional email. — dropcontact — medium —  — Reliance on Untrusted Inputs in a Security Decision
 - [962909](reports/2020/962909.md) No Valid SPF Records — dropcontact — medium —  — Improper Authentication - Generic
 
+## lemlist (15)
+
+- [722919](reports/2020/722919.md) Unrestricted File Upload on https://app.lemlist.com — lemlist — medium —  — Unrestricted Upload of File with Dangerous Type
+- [783392](reports/2020/783392.md) SSRF in img.lemlist.com that leads to Localhost Port Scanning — lemlist — medium —  — Server-Side Request Forgery (SSRF)
+- [919859](reports/2020/919859.md) stored xss in app.lemlist.com — lemlist — medium —  — Cross-site Scripting (XSS) - Stored
+- [923679](reports/2020/923679.md) stored xss via Campaign Name. — lemlist — medium —  — Cross-site Scripting (XSS) - Stored
+- [928816](reports/2020/928816.md) Stored XSS in app.lemlist.com — lemlist — low —  — Cross-site Scripting (XSS) - Stored
+- [937921](reports/2020/937921.md) app.lemlist.com : Admin Panel Access — lemlist — none —  — Improper Access Control - Generic
+- [932557](reports/2020/932557.md) Stored XSS at [ █████ ] in " LINKEDIN URL" Field. — lemlist — low —  — Cross-site Scripting (XSS) - Stored
+- [938683](reports/2020/938683.md) CVE-2019-19935 - DOM based XSS in the froala editor — lemlist — low —  — Cross-site Scripting (XSS) - DOM
+- [1486327](reports/2022/1486327.md) Security misconfiguration  — lemlist — high —  — Misconfiguration
+- [1420697](reports/2022/1420697.md) [app.lemlist.com] Improper handling of payment lead to bypass payment — lemlist — high —  — Business Logic Errors
+- [1574017](reports/2022/1574017.md) Clickjacking at  app.lemlist.com — lemlist — high —  — UI Redressing (Clickjacking)
+- [3378635](reports/2025/3378635.md) Unauthorized Password Reset Allows Account Takeover Across Tenant Boundaries — lemlist — high —  — 
+- [3419636](reports/2025/3419636.md)  Authentication Token Theft via Open Redirect in Callback URL Parameter — lemlist — critical —  — Insufficiently Protected Credentials
+- [3417162](reports/2025/3417162.md) Authentication Bypass in Subscription Management Endpoint — lemlist — critical —  — Insecure Direct Object Reference (IDOR)
+- [4246282](reports/2026/4246282.md) Removed lemlist team member retains API read/write access via JWTs issued before removal — lemlist — medium —  — Insufficient Session Expiration
+
 ## logitech (15)
 
 - [978680](reports/2020/978680.md) GET based Open redirect on [streamlabs.com/content-hub/streamlabs-obs/search?query=] — logitech — low — $100 — Open Redirect
@@ -12074,23 +12121,6 @@
 - [3183520](reports/2026/3183520.md) Non-premium user can disable Ads in japanese version of dic.pixiv.net — pixiv — high — $3,000 — Business Logic Errors
 - [3100570](reports/2026/3100570.md) Bypassing Inbox Privacy Settings and Enabling Spam on Pixiv.net — pixiv — low —  — Improper Access Control - Generic
 
-## lemlist (14)
-
-- [722919](reports/2020/722919.md) Unrestricted File Upload on https://app.lemlist.com — lemlist — medium —  — Unrestricted Upload of File with Dangerous Type
-- [783392](reports/2020/783392.md) SSRF in img.lemlist.com that leads to Localhost Port Scanning — lemlist — medium —  — Server-Side Request Forgery (SSRF)
-- [919859](reports/2020/919859.md) stored xss in app.lemlist.com — lemlist — medium —  — Cross-site Scripting (XSS) - Stored
-- [923679](reports/2020/923679.md) stored xss via Campaign Name. — lemlist — medium —  — Cross-site Scripting (XSS) - Stored
-- [928816](reports/2020/928816.md) Stored XSS in app.lemlist.com — lemlist — low —  — Cross-site Scripting (XSS) - Stored
-- [937921](reports/2020/937921.md) app.lemlist.com : Admin Panel Access — lemlist — none —  — Improper Access Control - Generic
-- [932557](reports/2020/932557.md) Stored XSS at [ █████ ] in " LINKEDIN URL" Field. — lemlist — low —  — Cross-site Scripting (XSS) - Stored
-- [938683](reports/2020/938683.md) CVE-2019-19935 - DOM based XSS in the froala editor — lemlist — low —  — Cross-site Scripting (XSS) - DOM
-- [1486327](reports/2022/1486327.md) Security misconfiguration  — lemlist — high —  — Misconfiguration
-- [1420697](reports/2022/1420697.md) [app.lemlist.com] Improper handling of payment lead to bypass payment — lemlist — high —  — Business Logic Errors
-- [1574017](reports/2022/1574017.md) Clickjacking at  app.lemlist.com — lemlist — high —  — UI Redressing (Clickjacking)
-- [3378635](reports/2025/3378635.md) Unauthorized Password Reset Allows Account Takeover Across Tenant Boundaries — lemlist — high —  — 
-- [3419636](reports/2025/3419636.md)  Authentication Token Theft via Open Redirect in Callback URL Parameter — lemlist — critical —  — Insufficiently Protected Credentials
-- [3417162](reports/2025/3417162.md) Authentication Bypass in Subscription Management Endpoint — lemlist — critical —  — Insecure Direct Object Reference (IDOR)
-
 ## exness (14)
 
 - [1509211](reports/2022/1509211.md) Taking position in a discontinued forex pair without executing any trades — exness — medium —  — 
@@ -12140,6 +12170,22 @@
 - [407355](reports/2020/407355.md) Subdomain Takeover on demo.greenhouse.io pointing to unbouncepages — greenhouse — high —  — Phishing
 - [819278](reports/2020/819278.md) Open S3 Bucket Accessible by any Aws User — greenhouse — low — $100 — Improper Access Control - Generic
 - [897556](reports/2020/897556.md) SSH port on store.greenhouse.io is vulnerable to brute force attacks — greenhouse — low —  — Improper Restriction of Authentication Attempts
+
+## django (13)
+
+- [26647](reports/2016/26647.md) CSRF protection bypass on any Django powered site via Google Analytics — django — - —  — 
+- [418743](reports/2018/418743.md) Email Spoofing Possible on djangoproject.com Email Domain — django — medium —  — Business Logic Errors
+- [579760](reports/2019/579760.md) Jenkins Unauthenticated RCE on https://djangoci.com/ — django — critical —  — OS Command Injection
+- [1415436](reports/2022/1415436.md) Deserialization of potentially malicious data to RCE — django — high —  — Deserialization of Untrusted Data
+- [2588426](reports/2025/2588426.md) SQL injection in JSONField KeyTransform — django — high —  — SQL Injection
+- [3292573](reports/2025/3292573.md) SQL Injection when using FilteredRelation — django — critical —  — SQL Injection
+- [3335709](reports/2025/3335709.md) SQL Injection in Django ORM via Unvalidated `_connector` in Q Objects — django — critical —  — SQL Injection
+- [3328367](reports/2025/3328367.md) Path traversal via archive.extract - CVE 2021-3281 incomplete patch — django — low —  — Path Traversal
+- [3417967](reports/2025/3417967.md) Potential SQL Injection when annotating FilteredRelation on PostgreSQL — django — high —  — SQL Injection
+- [3424977](reports/2026/3424977.md) User enumeration via timing attack in Django mod_wsgi authentication backend leads to account discovery — django — - —  — 
+- [3426417](reports/2026/3426417.md) ASGIRequest header concatenation quadratic CPU DoS on Django via repeated headers leads to worker exhaustion — django — - —  — 
+- [4062511](reports/2026/4062511.md) `Vary` cache-key conflation of absent and empty request fields — django — low —  — 
+- [4089063](reports/2026/4089063.md) Dot-segment request canonicalization crosses cache route identity — django — medium —  — 
 
 ## reverb (13)
 
@@ -12283,21 +12329,6 @@
 - [109832](reports/2016/109832.md) HTML injection via 'underlying' parameter — deriv — - —  — Cross-site Scripting (XSS) - Generic
 - [158757](reports/2016/158757.md) Cross site scripting  — deriv — - — $75 — Cross-site Scripting (XSS) - Generic
 - [297198](reports/2018/297198.md) Leaking Referrer in Reset Password Link — deriv — low — $50 — Violation of Secure Design Principles
-
-## django (12)
-
-- [26647](reports/2016/26647.md) CSRF protection bypass on any Django powered site via Google Analytics — django — - —  — 
-- [418743](reports/2018/418743.md) Email Spoofing Possible on djangoproject.com Email Domain — django — medium —  — Business Logic Errors
-- [579760](reports/2019/579760.md) Jenkins Unauthenticated RCE on https://djangoci.com/ — django — critical —  — OS Command Injection
-- [1415436](reports/2022/1415436.md) Deserialization of potentially malicious data to RCE — django — high —  — Deserialization of Untrusted Data
-- [2588426](reports/2025/2588426.md) SQL injection in JSONField KeyTransform — django — high —  — SQL Injection
-- [3292573](reports/2025/3292573.md) SQL Injection when using FilteredRelation — django — critical —  — SQL Injection
-- [3335709](reports/2025/3335709.md) SQL Injection in Django ORM via Unvalidated `_connector` in Q Objects — django — critical —  — SQL Injection
-- [3328367](reports/2025/3328367.md) Path traversal via archive.extract - CVE 2021-3281 incomplete patch — django — low —  — Path Traversal
-- [3417967](reports/2025/3417967.md) Potential SQL Injection when annotating FilteredRelation on PostgreSQL — django — high —  — SQL Injection
-- [3424977](reports/2026/3424977.md) User enumeration via timing attack in Django mod_wsgi authentication backend leads to account discovery — django — - —  — 
-- [3426417](reports/2026/3426417.md) ASGIRequest header concatenation quadratic CPU DoS on Django via repeated headers leads to worker exhaustion — django — - —  — 
-- [4062511](reports/2026/4062511.md) `Vary` cache-key conflation of absent and empty request fields — django — low —  — 
 
 ## metamask (12)
 
@@ -13037,6 +13068,15 @@
 - [482200](reports/2019/482200.md) puttygen: heap-buffer-overflow in mp_get_decimal() — putty_h1c — low —  — Heap Overflow
 - [484930](reports/2019/484930.md) puttygen: 160MB memory leak while trying to extract openssh public key from crafted key file — putty_h1c — low —  — Memory Corruption - Generic
 
+## phpbb (6)
+
+- [587727](reports/2019/587727.md) CSS injection via BB code tag "█████" — phpbb — medium —  — Resource Injection
+- [1018568](reports/2020/1018568.md) Server Side Request Forgery in 'Jabber settings' in Admin Control Panel — phpbb — low —  — Server-Side Request Forgery (SSRF)
+- [2168002](reports/2023/2168002.md) Authenticated path traversal to Stored XSS and Denial-of-Service — phpbb — - —  — Cross-site Scripting (XSS) - Stored
+- [3608558](reports/2026/3608558.md) Blind POST SSRF via Web Push Notification Endpoint — phpbb — medium —  — Server-Side Request Forgery (SSRF)
+- [3606773](reports/2026/3606773.md) Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm) — phpbb — medium —  — Cross-site Scripting (XSS) - Stored
+- [3894647](reports/2026/3894647.md) Tokenless GET request releases held private messages and applies mailbox rules — phpbb — medium —  — Cross-Site Request Forgery (CSRF)
+
 ## localizejs (6)
 
 - [783852](reports/2020/783852.md) Nginx version is disclosed in HTTP response — localizejs — none —  — Uncontrolled Resource Consumption
@@ -13149,14 +13189,6 @@
 - [638635](reports/2019/638635.md) Insecure Zendesk SSO implementation by generating JWT client-side — trint — high —  — Password in Configuration File
 - [734936](reports/2020/734936.md) SSO bypass in zendesk using trint organization able to leak internal ticket information — trint — high —  — Improper Authentication - Generic
 - [673723](reports/2021/673723.md) Leak of Internal IP addresses — trint — low —  — 
-
-## phpbb (5)
-
-- [587727](reports/2019/587727.md) CSS injection via BB code tag "█████" — phpbb — medium —  — Resource Injection
-- [1018568](reports/2020/1018568.md) Server Side Request Forgery in 'Jabber settings' in Admin Control Panel — phpbb — low —  — Server-Side Request Forgery (SSRF)
-- [2168002](reports/2023/2168002.md) Authenticated path traversal to Stored XSS and Denial-of-Service — phpbb — - —  — Cross-site Scripting (XSS) - Stored
-- [3608558](reports/2026/3608558.md) Blind POST SSRF via Web Push Notification Endpoint — phpbb — medium —  — Server-Side Request Forgery (SSRF)
-- [3606773](reports/2026/3606773.md) Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm) — phpbb — medium —  — Cross-site Scripting (XSS) - Stored
 
 ## myndr (5)
 
@@ -13651,6 +13683,16 @@
 - [2439734](reports/2026/2439734.md) Missing policies for password in password_policies.go — passhash — - —  — 
 - [2441029](reports/2026/2441029.md) Potential DoS due to PasswordPoliciesNotMet in errors.go — passhash — low —  — 
 
+## vercel (2)
+
+- [3852102](reports/2026/3852102.md) Revoked deployment collaborator regains access to private comments after active collaborator interaction — vercel — medium — $1,026 — Access Control Check Implemented After Asset is Accessed
+- [3757841](reports/2026/3757841.md) POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding allows outbound requests to cloud IMDS (GCP/AWS) — vercel — critical —  — Server-Side Request Forgery (SSRF)
+
+## solidus (2)
+
+- [4179257](reports/2026/4179257.md)  Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart — solidus — medium —  — Business Logic Errors
+- [4180053](reports/2026/4180053.md) GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password — solidus — medium —  — Incorrect Authorization
+
 ## hubdia (1)
 
 - [11625](reports/2014/11625.md) Subscribe User bug — hubdia — - —  — Violation of Secure Design Principles
@@ -13810,10 +13852,6 @@
 ## remitly (1)
 
 - [2831902](reports/2025/2831902.md) [CRITICAL] 0-Click Account Takeover via Password Reset [AUTH-3243] /orchestrator/v1/password_reset/start — remitly — critical —  — Improper Access Control - Generic
-
-## vercel (1)
-
-- [3852102](reports/2026/3852102.md) Revoked deployment collaborator regains access to private comments after active collaborator interaction — vercel — medium — $1,026 — Access Control Check Implemented After Asset is Accessed
 
 ## arc-bbp (1)
 

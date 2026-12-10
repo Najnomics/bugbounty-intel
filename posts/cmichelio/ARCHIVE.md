@@ -1,11 +1,26 @@
 # @cmichelio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 244
-- Conversations/threads: 198
+- Posts in this file: 245
+- Conversations/threads: 199
 - Oldest post captured: 2016-07-31
-- Newest post captured: 2026-11-13
+- Newest post captured: 2026-12-02
+
+
+---
+
+## 2026-12-02 · Post · what are all these "I moved to Shenzhen to create a hardware startup" bros actually building? they'r
+
+
+### Post — @cmichelio — 2026-12-02 11:31 UTC (2026-12-02 12:31 WAT)
+
+- URL: https://x.com/cmichelio/status/2128089602280046609
+- Metrics (at fetch): bookmark 26, impression 11985, like 148, quote 2, reply 25, repost 2
+
+> what are all these "I moved to Shenzhen to create a hardware startup" bros actually building? they're so vague about it and all you see are travel vlogs. are these just the bali digital nomads that pivoted to hardware?
+>
+> genuinely curious about actual products
 
 
 ---

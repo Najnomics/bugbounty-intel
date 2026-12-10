@@ -1,11 +1,53 @@
 # @NahamSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1214
-- Conversations/threads: 1028
+- Posts in this file: 1218
+- Conversations/threads: 1031
 - Oldest post captured: 2016-09-01
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-07
+
+
+---
+
+## 2026-12-07 · Post · I Hosted My First Hacker Conference With Live Targets (NahamCon2026 vlog)  https://youtu.be/1jygR80
+
+
+### Post — @NahamSec — 2026-12-07 13:57 UTC (2026-12-07 14:57 WAT)
+
+- URL: https://x.com/NahamSec/status/2129938226987036674
+- Metrics (at fetch): bookmark 13, impression 7836, like 100, quote 0, reply 5, repost 6
+
+> I Hosted My First Hacker Conference With Live Targets (#NahamCon2026 vlog)  https://youtu.be/1jygR80A9Hs [pic.x.com/8z394DjxAm]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY6T_SJaUAAzpbN.jpg — no alt text provided by author
+
+**Links in post:** https://youtu.be/1jygR80A9Hs
+
+
+---
+
+## 2026-12-04 · Thread · I just got my first sandbox escape on an AI agent using DeepSeek via @pdiscoveryio's Neo 🤯
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @NahamSec — 2026-12-04 01:46 UTC (2026-12-04 02:46 WAT)
+
+- URL: https://x.com/NahamSec/status/2128667260252553694
+- Metrics (at fetch): bookmark 130, impression 26443, like 398, quote 2, reply 17, repost 11
+
+> I just got my first sandbox escape on an AI agent using DeepSeek via @pdiscoveryio's Neo 🤯
+
+
+### Thread part 2 — @NahamSec — 2026-12-04 01:47 UTC (2026-12-04 02:47 WAT)
+
+- URL: https://x.com/NahamSec/status/2128667362664853686
+- Metrics (at fetch): bookmark 1, impression 3018, like 20, quote 0, reply 1, repost 0
+
+> @pdiscoveryio It's for a pentest but it's my first time ever and f*ck it feels good lol
 
 
 ---
@@ -2094,6 +2136,19 @@ Tags (automatic): XSS
 - Metrics (at fetch): bookmark 0, impression 3238, like 9, quote 0, reply 1, retweet 0
 
 > About to spam @BuildHackSecure for a bounty for the next 7 days
+
+
+---
+
+## 2026-07-16 · Post · Hi 👋🏽
+
+
+### Post — @NahamSec — 2026-07-16 02:12 UTC (2026-07-16 03:12 WAT)
+
+- URL: https://x.com/NahamSec/status/2077577139634032695
+- Metrics (at fetch): bookmark 2, impression 12358, like 175, quote 0, reply 47, retweet 0
+
+> Hi 👋🏽
 
 
 ---

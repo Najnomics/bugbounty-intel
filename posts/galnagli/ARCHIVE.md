@@ -1,11 +1,120 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 315
-- Conversations/threads: 218
+- Posts in this file: 319
+- Conversations/threads: 222
 - Oldest post captured: 2020-07-24
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · iis2shell is the real deal, great job by @hash_kitten @infosec_au and team - a single GET request to
+
+
+Tags (automatic): RCE
+
+
+### Post — @galnagli — 2026-12-09 10:55 UTC (2026-12-09 11:55 WAT)
+
+- URL: https://x.com/galnagli/status/2130617237266727357
+- Metrics (at fetch): bookmark 21, impression 10111, like 137, quote 0, reply 3, repost 6
+
+> iis2shell is the real deal, great job by @hash_kitten @infosec_au and team - a single GET request to Remote Code Execution, please patch asap :)
+
+
+---
+
+## 2026-12-05 · Post · These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to th
+
+
+### Post — @galnagli — 2026-12-05 17:23 UTC (2026-12-05 18:23 WAT)
+
+- URL: https://x.com/galnagli/status/2129265537058492867
+- Metrics (at fetch): bookmark 7, impression 7229, like 68, quote 1, reply 3, repost 0
+
+> These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
+>
+> 🐺 https://twitter.com/anthropicai/status/2129264898932899987
+
+**Links in post:** https://twitter.com/anthropicai/status/2129264898932899987
+
+**Quoted post (full text):**
+
+    #### Quoted post — @AnthropicAI — 2026-12-05 17:21 UTC (2026-12-05 18:21 WAT)
+    
+    - URL: https://x.com/AnthropicAI/status/2129264898932899987
+    - Metrics (at fetch): bookmark 7382, impression 10188354, like 23932, quote 3121, reply 2359, repost 4305
+    
+    > Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography
+    
+    **Links in post:** https://www.anthropic.com/news/joint-statement-cryptography
+    
+
+
+---
+
+## 2026-12-03 · Post · 😴 https://twitter.com/eastdakota/status/2128381823898337691
+
+
+### Post — @galnagli — 2026-12-03 07:40 UTC (2026-12-03 08:40 WAT)
+
+- URL: https://x.com/galnagli/status/2128394018002481162
+- Metrics (at fetch): bookmark 3, impression 4044, like 28, quote 0, reply 2, repost 0
+
+> 😴 https://twitter.com/eastdakota/status/2128381823898337691
+
+**Links in post:** https://twitter.com/eastdakota/status/2128381823898337691
+
+**Quoted post (full text):**
+
+    #### Quoted post — @23275456 — 2026-12-03 06:52 UTC (2026-12-03 07:52 WAT)
+    
+    - URL: https://x.com/23275456/status/2128381823898337691
+    - Metrics (at fetch): bookmark 3085, impression 3408334, like 18694, quote 1087, reply 2556, repost 2093
+    
+    > The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.
+    
+
+
+---
+
+## 2026-12-01 · Post · Pathetic, “The results do not have practical, real-world consequences for today’s security systems.”
+
+
+### Post — @galnagli — 2026-12-01 05:55 UTC (2026-12-01 06:55 WAT)
+
+- URL: https://x.com/galnagli/status/2127642790507041102
+- Metrics (at fetch): bookmark 9, impression 6589, like 93, quote 0, reply 4, repost 6
+
+> Pathetic, “The results do not have practical, real-world consequences for today’s security systems.”
+>
+> Similar to some recent cyber vulnerabilities 🙃 https://twitter.com/anthropicai/status/2127538548119339339
+
+**Links in post:** https://twitter.com/anthropicai/status/2127538548119339339
+
+**Quoted post (full text):**
+
+    #### Quoted post — @AnthropicAI — 2026-11-30 23:01 UTC (2026-12-01 00:01 WAT)
+    
+    - URL: https://x.com/AnthropicAI/status/2127538548119339339
+    - Metrics (at fetch): bookmark 17206, impression 10669315, like 45011, quote 3640, reply 2940, repost 7193
+    
+    > Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.
+    >
+    > The results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).
+    >
+    > For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.
+    >
+    > We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.
+    >
+    > The statement can be found here: https://cirg.org/statements/1/
+    >
+    > All four papers are available here: https://github.com/anthropics/formal-math/tree/main/lattices
+    
+    **Links in post:** https://cirg.org/statements/1/, https://github.com/anthropics/formal-math/tree/main/lattices
+    
 
 
 ---

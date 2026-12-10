@@ -1,11 +1,92 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 439
-- Conversations/threads: 339
+- Posts in this file: 443
+- Conversations/threads: 342
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Classic @hash_kitten and @SLCyberSec team - dropping a real, 1-req 2shell in the midst of fear monge
+
+
+### Post — @Rhynorater — 2026-12-09 13:07 UTC (2026-12-09 14:07 WAT)
+
+- URL: https://x.com/Rhynorater/status/2130650537041293744
+- Metrics (at fetch): bookmark 23, impression 5005, like 124, quote 0, reply 2, repost 5
+
+> Classic @hash_kitten and @SLCyberSec team - dropping a real, 1-req 2shell in the midst of fear mongering. These guys the real deal. https://twitter.com/hash_kitten/status/2130370721524351417
+
+**Links in post:** https://twitter.com/hash_kitten/status/2130370721524351417
+
+**Quoted post (full text):**
+
+    #### Quoted post — @hash_kitten — 2026-12-08 18:35 UTC (2026-12-08 19:35 WAT)
+    
+    - URL: https://x.com/hash_kitten/status/2130370721524351417
+    - Metrics (at fetch): bookmark 1376, impression 412430, like 2819, quote 84, reply 52, retweet 605
+    
+    > I reported NemesIIS (CVE-2026-142748), an RCE in IIS + https://dotnet.microsoft.com/en-us/apps/aspnet. This affects the stock configuration and leads to pre-auth RCE by default in any app running .NET Framework. It’s a chain of logic bugs only - no memory corruption! [pic.x.com/TuhOnNDAJA]
+    
+    **Media:**
+    - video: https://video.twimg.com/amplify_video/2130370242111213568/vid/avc1/1226x720/3f9KeSty64RikoiB.mp4?tag=14 — no alt text provided by author
+    
+    **Links in post:** https://dotnet.microsoft.com/en-us/apps/aspnet
+    
+
+
+---
+
+## 2026-12-03 · Thread · I recently bought a Bluetooth adapter for my UPLIFT desk and had AI reverse the APK for it and code 
+
+
+Tags (automatic): Mobile / Android / iOS, AI-assisted hunting
+
+
+### Post — @Rhynorater — 2026-12-03 18:10 UTC (2026-12-03 19:10 WAT)
+
+- URL: https://x.com/Rhynorater/status/2128552590753361991
+- Metrics (at fetch): bookmark 9, impression 6395, like 97, quote 1, reply 9, repost 3
+
+> I recently bought a Bluetooth adapter for my UPLIFT desk and had AI reverse the APK for it and code up a daemon that raises and lowers my desk every 30 minutes...
+>
+> I hate it, but it's doing the job.
+
+
+### Thread part 2 — @Rhynorater — 2026-12-03 18:11 UTC (2026-12-03 19:11 WAT)
+
+- URL: https://x.com/Rhynorater/status/2128552709057921140
+- Metrics (at fetch): bookmark 0, impression 816, like 7, quote 0, reply 0, repost 0
+
+> Love how AI enables us to really simply knock out a lot of these little side projects that make life better.
+
+
+---
+
+## 2026-11-30 · Post · These guys are so good https://twitter.com/xssdoctor/status/2127487409818419654
+
+
+### Post — @Rhynorater — 2026-11-30 19:48 UTC (2026-11-30 20:48 WAT)
+
+- URL: https://x.com/Rhynorater/status/2127489978628513979
+- Metrics (at fetch): bookmark 27, impression 4896, like 70, quote 0, reply 2, repost 0
+
+> These guys are so good https://twitter.com/xssdoctor/status/2127487409818419654
+
+**Links in post:** https://twitter.com/xssdoctor/status/2127487409818419654
+
+**Quoted post (full text):**
+
+    #### Quoted post — @xssdoctor — 2026-11-30 19:38 UTC (2026-11-30 20:38 WAT)
+    
+    - URL: https://x.com/xssdoctor/status/2127487409818419654
+    - Metrics (at fetch): bookmark 57, impression 10556, like 133, quote 2, reply 2, repost 4
+    
+    > Watching @busf4ctor and @monkehack prompt inject and pwn a hardened target during hackalong. This should be required viewing for anyone interested in prompt injection or just being awesome in general. @ctbbpodcast hackalongs are amazing
+    
 
 
 ---

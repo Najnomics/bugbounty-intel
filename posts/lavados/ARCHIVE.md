@@ -1,11 +1,57 @@
 # @lavados — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 90
-- Conversations/threads: 81
+- Posts in this file: 93
+- Conversations/threads: 83
 - Oldest post captured: 2014-06-13
-- Newest post captured: 2026-05-14
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Back in September, I took the Graz Security Week group on a walking tour with plenty of fun facts :)
+
+
+### Post — @lavados — 2026-12-09 23:03 UTC (2026-12-10 00:03 WAT)
+
+- URL: https://x.com/lavados/status/2130800575352594717
+- Metrics (at fetch): bookmark 0, impression 207, like 2, quote 0, reply 0, repost 0
+
+> Back in September, I took the Graz Security Week group on a walking tour with plenty of fun facts :) Here we are on the Bürgerbastei looking toward the clock tower, with the Rathaus in the background.
+>
+> #GrazSecurityWeek #TUGraz #Graz @tugraz  @tugraz_csbme  @isec_tugraz [pic.x.com/DtIbPryWXY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZIex-PWEAED9mR.jpg — alt text: "The walking tour group stands on a garden path on the Bürgerbastei, looking toward the clock tower. The red rooftops of Graz and the Rathaus are in the background."
+
+
+---
+
+## 2026-12-04 · Thread · Happy that DREAMS was accepted at NDSS 2027! On standard RAM, we got the DRAM bank mappings right on
+
+
+### Post — @lavados — 2026-12-04 17:27 UTC (2026-12-04 18:27 WAT)
+
+- URL: https://x.com/lavados/status/2128903957544042969
+- Metrics (at fetch): bookmark 16, impression 2618, like 41, quote 0, reply 2, repost 6
+
+> Happy that DREAMS was accepted at NDSS 2027! On standard RAM, we got the DRAM bank mappings right on 15/15 systems. The best prior tool got 3/15. DREAMS brings more Intel and AMD systems with asymmetric RAM into reach for Rowhammer research.
+>
+> https://gruss.cc/files/dreams.pdf [pic.x.com/ZDzd4kFs20]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYtieTPW8AEw-rJ.jpg — alt text: "Figure 2 compares dual-channel DRAM mappings. A purple outline highlights conditional mappings that prior approaches did not cover."
+
+**Links in post:** https://gruss.cc/files/dreams.pdf
+
+
+### Thread part 2 — @lavados — 2026-12-04 17:28 UTC (2026-12-04 18:28 WAT)
+
+- URL: https://x.com/lavados/status/2128904349241725369
+- Metrics (at fetch): bookmark 1, impression 366, like 3, quote 0, reply 0, repost 0
+
+> Great work by Carina Fiedler, @v4m1n (Fabian Rauscher), Markus Pfeifenberger, Li-Chung Chiang, Martin Heckel and Florian Adamsky (DFG-FWF RAMsys). Rowhammer might be possible on many more systems than we previously knew.
 
 
 ---

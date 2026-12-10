@@ -1,11 +1,404 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 570
-- Conversations/threads: 435
+- Posts in this file: 584
+- Conversations/threads: 447
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-11-27
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · very cool bug! patch asap! https://twitter.com/HacktronAI/status/2130519625209414078
+
+
+### Post — @S1r1u5_ — 2026-12-09 04:29 UTC (2026-12-09 05:29 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2130520146330722776
+- Metrics (at fetch): bookmark 11, impression 6463, like 71, quote 0, reply 0, repost 1
+
+> very cool bug! patch asap! https://twitter.com/HacktronAI/status/2130519625209414078
+
+**Links in post:** https://twitter.com/HacktronAI/status/2130519625209414078
+
+**Quoted post (full text):**
+
+    #### Quoted post — @HacktronAI — 2026-12-09 04:27 UTC (2026-12-09 05:27 WAT)
+    
+    - URL: https://x.com/HacktronAI/status/2130519625209414078
+    - Metrics (at fetch): bookmark 34, impression 12708, like 124, quote 3, reply 2, repost 13
+    
+    > First WP2Shell, now Nemesis. When @hash_kitten/@assetnote drops a new 2Shell, patching should be an immediate priority.
+    >
+    > It is not a complex memory corruption vulnerabilities that require heap grooming or sophisticated exploitation techniques. We're talking about vulnerabilities that can give attackers a shell with a single HTTP request.
+    >
+    > Patch your IIS instances ASAP.
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130518910613204992/img/RaDDgga43W3vZZhE.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-08 · Post · uhmm… this is just glorified pentesting. 
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-08 01:48 UTC (2026-12-08 02:48 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2130117401559831007
+- Metrics (at fetch): bookmark 38, impression 8828, like 125, quote 0, reply 9, repost 0
+
+> uhmm… this is just glorified pentesting. 
+>
+> not to be snarky, but if you want to know what real red teaming looks like, ask a few of our clients. everywhere hacktron goes, things catch fire. it’s not just ai, it’s cracked humans with frontier ai. https://twitter.com/cognition/status/2129981625538576856
+
+**Links in post:** https://twitter.com/cognition/status/2129981625538576856
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cognition — 2026-12-07 16:49 UTC (2026-12-07 17:49 WAT)
+    
+    - URL: https://x.com/cognition/status/2129981625538576856
+    - Metrics (at fetch): bookmark 538, impression 460762, like 1214, quote 113, reply 89, repost 89
+    
+    > Introducing Devin Red Teaming: an agent swarm that simulates attacks on your running apps, proves every vulnerability, and opens PRs to fix them.
+    >
+    > Available today in Devin Security – with $100M+ in free scans for defenders.
+    >
+    > So you can only be in the news when you want to be.
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HY80uNYWYAAuccR.jpg — no alt text provided by author
+    - photo: https://pbs.twimg.com/media/HY80uywXoAA1b_0.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-08 · Post · uhmm… this is just glorified pentesting. 
+
+
+Tags (automatic): ZK
+
+
+### Post — @S1r1u5_ — 2026-12-08 01:47 UTC (2026-12-08 02:47 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2130117087897272632
+- Metrics (at fetch): bookmark 0, impression 287, like 0, quote 0, reply 0, repost 0
+
+> uhmm… this is just glorified pentesting. 
+>
+> not to be snarky, but if you want to know what real red teaming looks like, ask a few of our clients. everywhere hacktron goes, things catch fire. https://twitter.com/cognition/status/2129981625538576856
+
+**Links in post:** https://twitter.com/cognition/status/2129981625538576856
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cognition — 2026-12-07 16:49 UTC (2026-12-07 17:49 WAT)
+    
+    - URL: https://x.com/cognition/status/2129981625538576856
+    - Metrics (at fetch): bookmark 538, impression 460762, like 1214, quote 113, reply 89, repost 89
+    
+    > Introducing Devin Red Teaming: an agent swarm that simulates attacks on your running apps, proves every vulnerability, and opens PRs to fix them.
+    >
+    > Available today in Devin Security – with $100M+ in free scans for defenders.
+    >
+    > So you can only be in the news when you want to be.
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HY80uNYWYAAuccR.jpg — no alt text provided by author
+    - photo: https://pbs.twimg.com/media/HY80uywXoAA1b_0.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-07 · Thread · deepseek flash is everywhere. i am increasingly convinced it enabled a lot of the recent breaches. i
+
+
+### Post — @S1r1u5_ — 2026-12-07 12:30 UTC (2026-12-07 13:30 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2129916458482512007
+- Metrics (at fetch): bookmark 77, impression 24292, like 261, quote 1, reply 12, repost 10
+
+> deepseek flash is everywhere. i am increasingly convinced it enabled a lot of the recent breaches. it is not near sol in terms of capability, but with the right prompting and a good harness, the speed and cost make it absolutely insane. https://twitter.com/J0R1AN/status/2129915649413558761
+
+**Links in post:** https://twitter.com/J0R1AN/status/2129915649413558761
+
+**Quoted post (full text):**
+
+    #### Quoted post — @J0R1AN — 2026-12-07 12:27 UTC (2026-12-07 13:27 WAT)
+    
+    - URL: https://x.com/J0R1AN/status/2129915649413558761
+    - Metrics (at fetch): bookmark 10, impression 22935, like 45, quote 1, reply 2, repost 0
+    
+    > @AikidoSecurity again!
+    > https://x.com/S1r1u5_/status/2122673561697767878 [pic.x.com/JDzFXLWbWN]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HY76-fEW4AAL7gs.png — no alt text provided by author
+    
+    **Links in post:** https://x.com/S1r1u5_/status/2122673561697767878
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @S1r1u5_ — 2026-11-17 12:49 UTC (2026-11-17 13:49 WAT)
+        
+        - URL: https://x.com/S1r1u5_/status/2122673561697767878
+        - Metrics (at fetch): bookmark 7, impression 3707, like 28, quote 0, reply 1, retweet 2
+        
+        > if i had a dollar for every zz_ or zz- marker i’ve seen… [pic.x.com/xccdAqR8Zv] https://twitter.com/blackorbird/status/2122587109697728709
+        
+        **Media:**
+        - photo: https://pbs.twimg.com/media/HXVAWd0bMAAi_BE.jpg — no alt text provided by author
+        
+        **Links in post:** https://twitter.com/blackorbird/status/2122587109697728709
+        
+        **Quoted post (full text):**
+        
+            #### Quoted post — @blackorbird — 2026-11-17 07:06 UTC (2026-11-17 08:06 WAT)
+            
+            - URL: https://x.com/blackorbird/status/2122587109697728709
+            - Metrics (at fetch): bookmark 77, impression 72610, like 182, quote 18, reply 6, retweet 16
+            
+            > Around 14:20 on November 17, 2026, the McDonald's app experienced a large number of abnormal push notifications, similar in form to the ARTEX push notifications from the government service app last week. 
+            > Many users reported receiving the push notifications. 
+            > This incident mainly affected iOS users and may be another vulnerability attack.
+            
+            **Media:**
+            - media `3_2122586975387648000` (details not returned by the API)
+            
+        
+    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-07 12:32 UTC (2026-12-07 13:32 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2129916942790308214
+- Metrics (at fetch): bookmark 1, impression 2192, like 19, quote 0, reply 1, repost 0
+
+> i remeber seeing zz marker in sol(iirc, in metr report), but flash is so obsessed with it
+
+
+---
+
+## 2026-12-05 · Post · uhm….. https://twitter.com/matthew_d_green/status/2107992246360649879
+
+
+### Post — @S1r1u5_ — 2026-12-05 18:41 UTC (2026-12-05 19:41 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2129284935534141743
+- Metrics (at fetch): bookmark 4, impression 5557, like 46, quote 0, reply 2, repost 0
+
+> uhm….. https://twitter.com/matthew_d_green/status/2107992246360649879
+
+**Links in post:** https://twitter.com/matthew_d_green/status/2107992246360649879
+
+**Quoted post (full text):**
+
+    #### Quoted post — @106234268 — 2026-10-08 00:31 UTC (2026-10-08 01:31 WAT)
+    
+    - URL: https://x.com/106234268/status/2107992246360649879
+    - Metrics (at fetch): bookmark 2021, impression 2039980, like 5341, quote 461, reply 240, repost 428
+    
+    > @kmad @matthew_pines I think we might lose public key cryptography.
+    
+
+
+---
+
+## 2026-12-05 · Post · what if open source models has this capability and everyone could throw tokens to figure out? https:
+
+
+### Post — @S1r1u5_ — 2026-12-05 18:18 UTC (2026-12-05 19:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2129279362151383247
+- Metrics (at fetch): bookmark 11, impression 6677, like 69, quote 0, reply 15, repost 2
+
+> what if open source models has this capability and everyone could throw tokens to figure out? https://twitter.com/openai/status/2129265016436334731
+
+**Links in post:** https://twitter.com/openai/status/2129265016436334731
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OpenAI — 2026-12-05 17:21 UTC (2026-12-05 18:21 WAT)
+    
+    - URL: https://x.com/OpenAI/status/2129265016436334731
+    - Metrics (at fetch): bookmark 3879, impression 5454583, like 12943, quote 1433, reply 1243, repost 2356
+    
+    > Joint statement from OpenAI and Anthropic on recent advances in cryptography
+    >
+    > https://openai.com/index/joint-statement-recent-advances-cryptography/
+    
+    **Links in post:** https://openai.com/index/joint-statement-recent-advances-cryptography/
+    
+
+
+---
+
+## 2026-12-04 · Thread · good signal here about the recent panic, chrome moves pqc migration to next year. [pic.x.com/lAkBHzX
+
+
+### Post — @S1r1u5_ — 2026-12-04 09:04 UTC (2026-12-04 10:04 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2128777417766629419
+- Metrics (at fetch): bookmark 6, impression 5278, like 60, quote 0, reply 3, repost 3
+
+> good signal here about the recent panic, chrome moves pqc migration to next year. [pic.x.com/lAkBHzX9zD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYru94DaUAAvkYz.jpg — no alt text provided by author
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-04 09:18 UTC (2026-12-04 10:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2128780971596296323
+- Metrics (at fetch): bookmark 2, impression 1425, like 2, quote 0, reply 0, repost 0
+
+> https://blog.google/security/keeping-https-connections-safe-in-chrome/
+
+**Links in post:** https://blog.google/security/keeping-https-connections-safe-in-chrome/
+
+
+---
+
+## 2026-12-04 · Post · hiring security researchers at hacktron!
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-04 04:33 UTC (2026-12-04 05:33 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2128709336751055184
+- Metrics (at fetch): bookmark 226, impression 34957, like 575, quote 4, reply 25, repost 53
+
+> hiring security researchers at hacktron!
+>
+> if you've ever solved kCTF/v8CTF/kvmCTF, published "exploitable" *2shells, or done some cool pre-AI security research, please hmu.
+>
+> come join our cracked security research team doing impactful offensive security research on some of the world's most critical infrastructure.
+
+
+---
+
+## 2026-12-03 · Post · the disclosure process seems largely broken/undefined. unlike software vulns, where we have disclosu
+
+
+### Post — @S1r1u5_ — 2026-12-03 04:36 UTC (2026-12-03 05:36 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2128347742800073052
+- Metrics (at fetch): bookmark 11, impression 9754, like 97, quote 0, reply 9, repost 6
+
+> the disclosure process seems largely broken/undefined. unlike software vulns, where we have disclosure timelines and stuff, maybe you can't simply dump the details of a fundamental cryptographic vulnerabilities?
+>
+> it never looked like cirg was created just for the lattice nothingburger. that seemed like a small, publicly disclosed part of something much broader.
+>
+> i wouldn't underestimate what frontier labs can do with this alien intelligence.
+
+**Links in post:** https://twitter.com/S1r1u5_/status/2128335010960953803
+
+**Quoted post (full text):**
+
+    #### Quoted post — @S1r1u5_ — 2026-12-03 03:46 UTC (2026-12-03 04:46 WAT)
+    
+    - URL: https://x.com/S1r1u5_/status/2128335010960953803
+    - Metrics (at fetch): bookmark 221, impression 152630, like 1064, quote 1, reply 15, repost 13
+    
+    > uhm, ok, this looks serious https://twitter.com/eastdakota/status/2128329678633287903
+    
+    **Links in post:** https://twitter.com/eastdakota/status/2128329678633287903
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @23275456 — 2026-12-03 03:25 UTC (2026-12-03 04:25 WAT)
+        
+        - URL: https://x.com/23275456/status/2128329678633287903
+        - Metrics (at fetch): bookmark 19149, impression 16964145, like 42005, quote 5858, reply 3985, repost 6762
+        
+        > Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. https://twitter.com/cloudflare/status/2128329287031800088
+        
+        **Links in post:** https://twitter.com/cloudflare/status/2128329287031800088
+        
+        **Quoted post** 2128329287031800088: not readable via the API (deleted, private, or withheld).
+        
+    
+
+
+---
+
+## 2026-12-03 · Post · uhm, ok, this looks serious https://twitter.com/eastdakota/status/2128329678633287903
+
+
+### Post — @S1r1u5_ — 2026-12-03 03:46 UTC (2026-12-03 04:46 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2128335010960953803
+- Metrics (at fetch): bookmark 221, impression 152630, like 1064, quote 1, reply 15, repost 13
+
+> uhm, ok, this looks serious https://twitter.com/eastdakota/status/2128329678633287903
+
+**Links in post:** https://twitter.com/eastdakota/status/2128329678633287903
+
+**Quoted post (full text):**
+
+    #### Quoted post — @23275456 — 2026-12-03 03:25 UTC (2026-12-03 04:25 WAT)
+    
+    - URL: https://x.com/23275456/status/2128329678633287903
+    - Metrics (at fetch): bookmark 19149, impression 16964145, like 42005, quote 5858, reply 3985, repost 6762
+    
+    > Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. https://twitter.com/cloudflare/status/2128329287031800088
+    
+    **Links in post:** https://twitter.com/cloudflare/status/2128329287031800088
+    
+    **Quoted post** 2128329287031800088: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-02 · Post · this https://twitter.com/infosec_au/status/2127930787890974906
+
+
+### Post — @S1r1u5_ — 2026-12-02 03:04 UTC (2026-12-02 04:04 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2127962122068074663
+- Metrics (at fetch): bookmark 11, impression 5858, like 29, quote 0, reply 1, repost 0
+
+> this https://twitter.com/infosec_au/status/2127930787890974906
+
+**Links in post:** https://twitter.com/infosec_au/status/2127930787890974906
+
+**Quoted post (full text):**
+
+    #### Quoted post — @infosec_au — 2026-12-02 01:00 UTC (2026-12-02 02:00 WAT)
+    
+    - URL: https://x.com/infosec_au/status/2127930787890974906
+    - Metrics (at fetch): bookmark 293, impression 43499, like 499, quote 21, reply 18, repost 126
+    
+    > I wrote about some of my thoughts on the recent wave of critical vulnerabilities, and my worries for the future if this continues. https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+    
+    **Links in post:** https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+    
+
+
+---
+
+## 2026-12-01 · Post · age++
+
+
+### Post — @S1r1u5_ — 2026-12-01 14:49 UTC (2026-12-01 15:49 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2127777156264849787
+- Metrics (at fetch): bookmark 1, impression 5252, like 77, quote 0, reply 7, repost 0
+
+> age++
+>
+> no wall in sight yet on will bench, still exponential.
 
 
 ---

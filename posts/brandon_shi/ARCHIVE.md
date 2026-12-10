@@ -1,11 +1,63 @@
 # @brandon_shi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 68
-- Conversations/threads: 68
+- Posts in this file: 71
+- Conversations/threads: 71
 - Oldest post captured: 2021-06-04
-- Newest post captured: 2026-10-15
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · imagining participating in a $21000 pot contest with $25 submission fees and see this [pic.x.com/KwH
+
+
+### Post — @brandon_shi — 2026-12-09 09:17 UTC (2026-12-09 10:17 WAT)
+
+- URL: https://x.com/brandon_shi/status/2130592711313138023
+- Metrics (at fetch): bookmark 13, impression 4397, like 55, quote 0, reply 11, repost 0
+
+> imagining participating in a $21000 pot contest with $25 submission fees and see this [pic.x.com/KwHfDHCT8K]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZFinKEbgAA-7f4.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-06 · Post · downloaded qwen3.5 9b and trying to fine tune it, not sure if this'd be helpful to my workflow, but 
+
+
+### Post — @brandon_shi — 2026-12-06 11:10 UTC (2026-12-06 12:10 WAT)
+
+- URL: https://x.com/brandon_shi/status/2129533995578970313
+- Metrics (at fetch): bookmark 0, impression 430, like 2, quote 0, reply 0, repost 0
+
+> downloaded qwen3.5 9b and trying to fine tune it, not sure if this'd be helpful to my workflow, but would be an interesting side project
+
+
+---
+
+## 2026-12-04 · Post · Yeay, I was awarded for a valid submission on @HackenProof  https://hackenproof.com/ hackenproofed 
+
+
+Tags (automatic): Platform: HackenProof
+
+
+### Post — @brandon_shi — 2026-12-04 07:58 UTC (2026-12-04 08:58 WAT)
+
+- URL: https://x.com/brandon_shi/status/2128760924395999598
+- Metrics (at fetch): bookmark 5, impression 2407, like 136, quote 0, reply 12, repost 0
+
+> Yeay, I was awarded for a valid submission on @HackenProof  https://hackenproof.com/ #hackenproofed #bugbounty 
+>
+> A tiny bounty from like 3 month ago lol [pic.x.com/dm739oHKIG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYrgs82asAANifY.jpg — no alt text provided by author
+
+**Links in post:** https://hackenproof.com/
 
 
 ---

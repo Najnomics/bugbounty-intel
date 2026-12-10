@@ -1,11 +1,56 @@
 # @xssdoctor — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 207
-- Conversations/threads: 141
+- Posts in this file: 210
+- Conversations/threads: 144
 - Oldest post captured: 2018-11-20
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-02
+
+
+---
+
+## 2026-12-02 · Post · The best thing about bug bounty is the people
+
+
+### Post — @xssdoctor — 2026-12-02 21:27 UTC (2026-12-02 22:27 WAT)
+
+- URL: https://x.com/xssdoctor/status/2128239659025322119
+- Metrics (at fetch): bookmark 2, impression 11871, like 189, quote 3, reply 14, repost 13
+
+> The best thing about bug bounty is the people
+
+
+---
+
+## 2026-11-30 · Post · Watching @busf4ctor and @monkehack prompt inject and pwn a hardened target during hackalong. This sh
+
+
+### Post — @xssdoctor — 2026-11-30 19:38 UTC (2026-11-30 20:38 WAT)
+
+- URL: https://x.com/xssdoctor/status/2127487409818419654
+- Metrics (at fetch): bookmark 57, impression 10556, like 133, quote 2, reply 2, repost 4
+
+> Watching @busf4ctor and @monkehack prompt inject and pwn a hardened target during hackalong. This should be required viewing for anyone interested in prompt injection or just being awesome in general. @ctbbpodcast hackalongs are amazing
+
+
+---
+
+## 2026-11-27 · Post · Yes, yes! 1000 times yes!
+
+
+### Post — @xssdoctor — 2026-11-27 15:19 UTC (2026-11-27 16:19 WAT)
+
+- URL: https://x.com/xssdoctor/status/2126334985124851850
+- Metrics (at fetch): bookmark 101, impression 6021, like 116, quote 0, reply 0, repost 6
+
+> Yes, yes! 1000 times yes!
+>
+> @7urb01 @monkehack 
+>
+> https://youtu.be/ZOETYWZLokc?is=D_CzVHnOP63BK8fn y
+
+**Links in post:** https://youtu.be/ZOETYWZLokc?is=D_CzVHnOP63BK8fn
 
 
 ---

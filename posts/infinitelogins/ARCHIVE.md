@@ -1,11 +1,116 @@
 # @infinitelogins — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 129
-- Conversations/threads: 123
+- Posts in this file: 133
+- Conversations/threads: 127
 - Oldest post captured: 2020-01-17
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-07
+
+
+---
+
+## 2026-12-07 · Post · A bug bounty site that tried to hack the hackbots, the *2Shell RCE wave, HackerOne's new HSP tiers, 
+
+
+Tags (automatic): RCE, AI-assisted hunting, Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @infinitelogins — 2026-12-07 14:02 UTC (2026-12-07 15:02 WAT)
+
+- URL: https://x.com/infinitelogins/status/2129939515234029619
+- Metrics (at fetch): bookmark 12, impression 1986, like 26, quote 0, reply 1, repost 5
+
+> A bug bounty site that tried to hack the hackbots, the *2Shell RCE wave, HackerOne's new HSP tiers, Bugcrowd Signal, Sam Curry & Shubs remotely controlling cars, and more.
+>
+> This week, Disclosed. #BugBounty
+>
+> Full issue → http://getdisclosed.com
+>
+> Highlights below 👇
+>
+> @albinowax found an in-scope target on a @Hacker0x01 program that tried to prompt-inject hunters' hackbots into leaking their system prompts, tools and env vars.
+>
+> @HacktronAI's *2Shell wave: AI-found pre-auth RCEs in PHP, Node.js, Java and nginx. @yeswehack went offline to patch, and HackerOne put its patched PHP hosts in scope.
+>
+> @Hacker0x01 sent out HSP placements: Apex, Paragon, Vanguard, Established, Ascendant. Same week, @Bugcrowd launched Signal, a private 0–100 score that now drives submission throttling.
+>
+> Live hacking season: @HackerOn2Wheels and @ledz1996 took MVH at #h1-045 in Copenhagen, and @NahamSec x @intigriti's Prompt2Pwn put hackers on AI scope from OpenAI, Meta, Vercel and Dropbox.
+>
+> Bounty tables moved: OpenAI critical payouts up to $172K with backpay, a $250K Google Cloud VRP tier, and up to $300K for Meta's Muse.
+>
+> @samwcyo and @infosec_au chained a ForgeRock WAF bypass into RCE on two automakers' identity platform, and from there into remote unlock, start and tracking of cars.
+>
+> The @bugbountydefcon DEF CON 34 talks are up, led by Pedro Paniago's AI-first pipeline that found 11 valid bugs at a live event.
+>
+> @garethheyes broke 15 HTML sanitizers, @SLCyberSec turned resource limits into pre-auth RCE in Drupal, and @quarkslab leaked a LangChain assistant's internals with "raw JSON, please".
+>
+> New tools: JSHound and vhound from @Behi_Sec, plus NVIDIA's SkillSpector for scanning AI agent skills.
+>
+> That's not all. Full links, writeups & more → http://getdisclosed.com
+>
+> Bug bounty and offensive AI, curated.
+
+**Links in post:** https://getdisclosed.com, http://getdisclosed.com
+
+
+---
+
+## 2026-12-06 · Post · Teaser for tomorrow's Disclosed drop. We're back after a few weeks off, so this one's packed.
+
+
+Tags (automatic): AI-assisted hunting, Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @infinitelogins — 2026-12-06 22:49 UTC (2026-12-06 23:49 WAT)
+
+- URL: https://x.com/infinitelogins/status/2129709743782629677
+- Metrics (at fetch): bookmark 4, impression 1132, like 12, quote 0, reply 0, repost 4
+
+> Teaser for tomorrow's Disclosed drop. We're back after a few weeks off, so this one's packed.
+>
+> @albinowax found an in-scope bug bounty site that tried to prompt-inject hunters' hackbots.
+>
+> @HacktronAI's *2Shell wave: AI-found pre-auth RCEs across PHP, Node.js, Java, and nginx.
+>
+> @Hacker0x01's new HSP tiers are out, and @Bugcrowd launched Signal.
+>
+> @samwcyo and @infosec_au chained a ForgeRock bypass into remote control of cars from two automakers.
+>
+> @HackerOn2Wheels and @ledz1996  took MVH at #h1-045 in Copenhagen.
+>
+> Subscribe at http://getdisclosed.com to get the drop first.
+
+**Links in post:** http://getdisclosed.com
+
+
+---
+
+## 2026-12-05 · Post · Using abliterated models for hacking feels like running with scissors.. be very careful out there fo
+
+
+### Post — @infinitelogins — 2026-12-05 18:40 UTC (2026-12-05 19:40 WAT)
+
+- URL: https://x.com/infinitelogins/status/2129284839685988700
+- Metrics (at fetch): bookmark 16, impression 4685, like 51, quote 1, reply 8, repost 2
+
+> Using abliterated models for hacking feels like running with scissors.. be very careful out there folks
+
+
+---
+
+## 2026-12-05 · Post · Took about a month off from hacking because I wasn't really feeling it. Decided to hack tonight and 
+
+
+Tags (automatic): Account takeover
+
+
+### Post — @infinitelogins — 2026-12-05 05:40 UTC (2026-12-05 06:40 WAT)
+
+- URL: https://x.com/infinitelogins/status/2129088515766186017
+- Metrics (at fetch): bookmark 7, impression 4805, like 146, quote 0, reply 9, repost 2
+
+> Took about a month off from hacking because I wasn't really feeling it. Decided to hack tonight and just found a sick ATO. We're so back.
 
 
 ---

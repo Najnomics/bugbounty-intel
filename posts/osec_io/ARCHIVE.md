@@ -1,11 +1,116 @@
 # @osec_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 389
-- Conversations/threads: 345
+- Posts in this file: 393
+- Conversations/threads: 348
 - Oldest post captured: 2022-02-09
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Excited to work with @solana on securing the post-quantum future 🤝 https://twitter.com/9513297448043
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @osec_io — 2026-12-09 17:45 UTC (2026-12-09 18:45 WAT)
+
+- URL: https://x.com/osec_io/status/2130720382915412138
+- Metrics (at fetch): bookmark 1, impression 709, like 11, quote 0, reply 0, repost 0
+
+> Excited to work with @solana on securing the post-quantum future 🤝 https://twitter.com/951329744804392960/status/2130665286491672655
+
+**Links in post:** https://twitter.com/951329744804392960/status/2130665286491672655
+
+**Quoted post (full text):**
+
+    #### Quoted post — @solana — 2026-12-09 14:06 UTC (2026-12-09 15:06 WAT)
+    
+    - URL: https://x.com/solana/status/2130665286491672655
+    - Metrics (at fetch): bookmark 170, impression 299798, like 2758, quote 235, reply 381, repost 552
+    
+    > Announcing Solana’s Post-Quantum Working Group.
+    >
+    > Bringing developers, cryptographers, wallets, and institutions together to prepare Solana for a post-quantum future.
+    >
+    > The initial members of the Post-Quantum Working Group:
+    >
+    > Alchemy, Anchorage Digital, Anza, Arcium, Asymmetric Research, Backpack, Bastion, Binance, BitGo, Blockdaemon, Blueshift, Brale, Bridge, Bullish, BVNK, Certora, Chainlink, Circle, Coinbase, Crossmint, DFNS, Figment, Fireblocks, Firedancer, Formation (Orca), Forward Industries, Google Cloud, Helius, Jito, Jupiter, Kamino, Kraken (Payward), Ledger, Mastercard, Meteora, OKX, OtterSec, Paxos, Phantom, Privy, Project Eleven, Pyth, Qedit, Quicknode, Raydium, Safeheron, Sanctum, Silence Laboratories, Solana Company, Solana Mobile, Solflare, Sombra, Squads, Stripe, Temporal, Tether, Trezor, Triton One, Turnkey, Unruggable, Utila, Zakura.
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130664305334890496/img/oOxWKaQoTft6R3G7.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-09 · Thread · We turned an incompletely patched core Linux kernel timer UAF into Android LPE.
+
+
+Tags (automatic): Mobile / Android / iOS, Memory corruption / native
+
+
+### Post — @osec_io — 2026-12-09 16:30 UTC (2026-12-09 17:30 WAT)
+
+- URL: https://x.com/osec_io/status/2130701614508019914
+- Metrics (at fetch): bookmark 37, impression 2677, like 77, quote 0, reply 2, repost 15
+
+> We turned an incompletely patched core Linux kernel timer UAF into Android LPE.
+>
+> The writeup covers the cross-cache reclaim, arbitrary NULL writes leading to a page-level UAF, and the Dirty Pagetable path for reliable arbitrary read / write in the kernel. [pic.x.com/rIqlTdIMJK]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZHF08yboAAPuVy.jpg — no alt text provided by author
+
+
+### Thread part 2 — @osec_io — 2026-12-09 16:30 UTC (2026-12-09 17:30 WAT)
+
+- URL: https://x.com/osec_io/status/2130701626432442597
+- Metrics (at fetch): bookmark 4, impression 445, like 10, quote 0, reply 0, repost 1
+
+> @ryaagard Read more here: https://osec.io/blog/timer-uaf-android-lpe/
+
+**Links in post:** https://osec.io/blog/timer-uaf-android-lpe/
+
+
+---
+
+## 2026-12-09 · Post · Proud to be part of this! https://twitter.com/solana/status/2130665286491672655
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @osec_io — 2026-12-09 16:03 UTC (2026-12-09 17:03 WAT)
+
+- URL: https://x.com/osec_io/status/2130694920600174805
+- Metrics (at fetch): bookmark 4, impression 1570, like 35, quote 0, reply 3, repost 4
+
+> Proud to be part of this! https://twitter.com/solana/status/2130665286491672655
+
+**Links in post:** https://twitter.com/solana/status/2130665286491672655
+
+**Quoted post (full text):**
+
+    #### Quoted post — @solana — 2026-12-09 14:06 UTC (2026-12-09 15:06 WAT)
+    
+    - URL: https://x.com/solana/status/2130665286491672655
+    - Metrics (at fetch): bookmark 170, impression 299798, like 2758, quote 235, reply 381, repost 552
+    
+    > Announcing Solana’s Post-Quantum Working Group.
+    >
+    > Bringing developers, cryptographers, wallets, and institutions together to prepare Solana for a post-quantum future.
+    >
+    > The initial members of the Post-Quantum Working Group:
+    >
+    > Alchemy, Anchorage Digital, Anza, Arcium, Asymmetric Research, Backpack, Bastion, Binance, BitGo, Blockdaemon, Blueshift, Brale, Bridge, Bullish, BVNK, Certora, Chainlink, Circle, Coinbase, Crossmint, DFNS, Figment, Fireblocks, Firedancer, Formation (Orca), Forward Industries, Google Cloud, Helius, Jito, Jupiter, Kamino, Kraken (Payward), Ledger, Mastercard, Meteora, OKX, OtterSec, Paxos, Phantom, Privy, Project Eleven, Pyth, Qedit, Quicknode, Raydium, Safeheron, Sanctum, Silence Laboratories, Solana Company, Solana Mobile, Solflare, Sombra, Squads, Stripe, Temporal, Tether, Trezor, Triton One, Turnkey, Unruggable, Utila, Zakura.
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130664305334890496/img/oOxWKaQoTft6R3G7.jpg — no alt text provided by author
+    
 
 
 ---

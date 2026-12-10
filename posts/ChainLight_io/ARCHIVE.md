@@ -1,6 +1,6 @@
 # @ChainLight_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 1081
 - Conversations/threads: 321
@@ -3640,9 +3640,9 @@ Tags (automatic): ZK
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1463851728403640326 — 2024-09-19 23:09 UTC (2024-09-20 00:09 WAT)
+    #### Quoted post — @zkSyncDevs — 2024-09-19 23:09 UTC (2024-09-20 00:09 WAT)
     
-    - URL: https://x.com/1463851728403640326/status/1836905471774437648
+    - URL: https://x.com/zkSyncDevs/status/1836905471774437648
     - Metrics (at fetch): bookmark 0, impression 24100, like 118, quote 3, reply 6, retweet 22
     
     > Celebrate @zksync’s Security Council and security in general with @OpenZeppelin  @SpearbitDAO @ChainLight_io @alpeh_v and more!!
@@ -4026,9 +4026,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge, ZK
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1463851728403640326 — 2024-08-29 10:55 UTC (2024-08-29 11:55 WAT)
+    #### Quoted post — @zkSyncDevs — 2024-08-29 10:55 UTC (2024-08-29 11:55 WAT)
     
-    - URL: https://x.com/1463851728403640326/status/1829110498471621003
+    - URL: https://x.com/zkSyncDevs/status/1829110498471621003
     - Metrics (at fetch): not returned
     
     > http://x.com/i/article/1829094759178350592
@@ -11884,9 +11884,9 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, ZK
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1463851728403640326 — 2023-12-25 07:36 UTC (2023-12-25 08:36 WAT)
+    #### Quoted post — @zkSyncDevs — 2023-12-25 07:36 UTC (2023-12-25 08:36 WAT)
     
-    - URL: https://x.com/1463851728403640326/status/1739188416875765797
+    - URL: https://x.com/zkSyncDevs/status/1739188416875765797
     - Metrics (at fetch): bookmark 13, impression 129970, like 481, quote 37, reply 52, retweet 9200
     
     > zkSync Era is currently encountering network issues.
@@ -11895,7 +11895,9 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, ZK
     >
     > We will share a post-mortem report once the issue has been fully addressed and analyzed.
     >
-    > For updates:
+    > For updates: https://uptime.com/statuspage/era
+    
+    **Links in post:** https://uptime.com/statuspage/era
     
 
 

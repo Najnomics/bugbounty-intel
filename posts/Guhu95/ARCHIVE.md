@@ -1,6 +1,6 @@
 # @Guhu95 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 75
 - Conversations/threads: 63
@@ -1371,9 +1371,9 @@ Tags (automatic): AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1373304198448709632 — 2024-07-15 19:54 UTC (2024-07-15 20:54 WAT)
+    #### Quoted post — @0xngmi — 2024-07-15 19:54 UTC (2024-07-15 20:54 WAT)
     
-    - URL: https://x.com/1373304198448709632/status/1812938853835313461
+    - URL: https://x.com/0xngmi/status/1812938853835313461
     - Metrics (at fetch): bookmark 56, impression 32115, like 208, quote 3, reply 21, retweet 11
     
     > breakdown of the 41m costs maker spent in operations over the last year https://t.co/3r2ggZvoQJ

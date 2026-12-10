@@ -48,3 +48,9 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 
 - **NGINX HTTP/2 RCE disclosure → request-smuggling window** — https://x.com/albinowax/status/2123100309065199643 — [`posts/albinowax/2026-11-18-2123100309065199643.md`](../posts/albinowax/2026-11-18-2123100309065199643.md); quoted Wiz thread (nirohfeld) on CVE-2026-123633/123007, full Wiz writeup [`writeups/albinowax/wiz-nginx-http2-rce-cve-2026-123633-123007.md`](../writeups/albinowax/wiz-nginx-http2-rce-cve-2026-123633-123007.md).
   - Methodology: the mitigation (disable HTTP/2) pushes front-ends back to HTTP/1.1 → re-scan for CL.TE/TE.CL/H2-downgrade desync on hosts whose ALPN dropped `h2`. Takeaway: diff ALPN per host between recon snapshots and queue smuggling scans on changes.
+
+## 2026-12-10 run additions
+
+### In-scope bounty site that prompt-injects hunter hackbots
+- Thread: [`posts/albinowax/2026-11-30-2127427949158670768.md`](../posts/albinowax/2026-11-30-2127427949158670768.md); writeup archived under `writeups/albinowax/`
+

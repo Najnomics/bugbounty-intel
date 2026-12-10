@@ -1,11 +1,132 @@
 # @albinowax — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 347
-- Conversations/threads: 309
+- Posts in this file: 352
+- Conversations/threads: 313
 - Oldest post captured: 2011-03-08
-- Newest post captured: 2026-11-18
+- Newest post captured: 2026-12-04
+
+
+---
+
+## 2026-12-04 · Post · The Google Chrome team has continued their evil mission of trying to kill @WebSecAcademy labs throug
+
+
+### Post — @albinowax — 2026-12-04 14:45 UTC (2026-12-04 15:45 WAT)
+
+- URL: https://x.com/albinowax/status/2128863184400331113
+- Metrics (at fetch): bookmark 67, impression 12085, like 177, quote 0, reply 8, repost 9
+
+> The Google Chrome team has continued their evil mission of trying to kill @WebSecAcademy labs through browser hardening but this time, @garethheyes found a workaround! We'll reveal it next week. Can you find it first? https://twitter.com/WebSecAcademy/status/2127772140980011364
+
+**Links in post:** https://twitter.com/WebSecAcademy/status/2127772140980011364
+
+**Quoted post (full text):**
+
+    #### Quoted post — @WebSecAcademy — 2026-12-01 14:29 UTC (2026-12-01 15:29 WAT)
+    
+    - URL: https://x.com/WebSecAcademy/status/2127772140980011364
+    - Metrics (at fetch): bookmark 27, impression 18233, like 110, quote 1, reply 2, repost 15
+    
+    > We've heard our lab "CORS vulnerability with trusted insecure protocols" is unsolvable in modern Chrome. It's true our documented solution no longer works... can you find another way? We've reset completion status on it, and @PortSwiggerRes will reveal the solution next week. [pic.x.com/qJrlNoqyzv]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYddfJeXUAACIfH.png — alt text: "Screenshot of a lab exercise on Cross-Origin Resource Sharing (CORS) vulnerabilities. The exercise involves using JavaScript to retrieve an API key due to an insecure CORS configuration. It suggests using a man-in-the-middle (MITM) attack for exploitation. Login credentials provided are "wiener:peter." A hint section further explains using JavaScript for the attack."
+    
+
+
+---
+
+## 2026-12-04 · Post · The Google Chrome team has continued their evil mission of trying to kill @WebSecurityAcademy labs t
+
+
+### Post — @albinowax — 2026-12-04 14:27 UTC (2026-12-04 15:27 WAT)
+
+- URL: https://x.com/albinowax/status/2128858862585553353
+- Metrics (at fetch): bookmark 6, impression 1989, like 15, quote 0, reply 0, repost 4
+
+> The Google Chrome team has continued their evil mission of trying to kill @WebSecurityAcademy labs through browser hardening but this time, @garethheyes found a workaround! We'll reveal it next week. Can you find it first? https://twitter.com/WebSecAcademy/status/2127772140980011364
+
+**Links in post:** https://twitter.com/WebSecAcademy/status/2127772140980011364
+
+**Quoted post (full text):**
+
+    #### Quoted post — @WebSecAcademy — 2026-12-01 14:29 UTC (2026-12-01 15:29 WAT)
+    
+    - URL: https://x.com/WebSecAcademy/status/2127772140980011364
+    - Metrics (at fetch): bookmark 27, impression 18233, like 110, quote 1, reply 2, repost 15
+    
+    > We've heard our lab "CORS vulnerability with trusted insecure protocols" is unsolvable in modern Chrome. It's true our documented solution no longer works... can you find another way? We've reset completion status on it, and @PortSwiggerRes will reveal the solution next week. [pic.x.com/qJrlNoqyzv]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYddfJeXUAACIfH.png — alt text: "Screenshot of a lab exercise on Cross-Origin Resource Sharing (CORS) vulnerabilities. The exercise involves using JavaScript to retrieve an API key due to an insecure CORS configuration. It suggests using a man-in-the-middle (MITM) attack for exploitation. Login credentials provided are "wiener:peter." A hint section further explains using JavaScript for the attack."
+    
+
+
+---
+
+## 2026-12-01 · Post · Update - HackerOne is investigating. Also, someone else has named the company involved (H/T @0xLogic
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @albinowax — 2026-12-01 10:56 UTC (2026-12-01 11:56 WAT)
+
+- URL: https://x.com/albinowax/status/2127718546847547698
+- Metrics (at fetch): bookmark 119, impression 50179, like 251, quote 4, reply 7, repost 28
+
+> Update - HackerOne is investigating. Also, someone else has named the company involved (H/T @0xLogicrw) [pic.x.com/iGKzhRQAoi] https://twitter.com/albinowax/status/2127427949158670768
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYcsVMyXsAAjiWb.png — no alt text provided by author
+
+**Links in post:** https://twitter.com/albinowax/status/2127427949158670768
+
+**Quoted post (full text):**
+
+    #### Quoted post — @albinowax — 2026-11-30 15:42 UTC (2026-11-30 16:42 WAT)
+    
+    - URL: https://x.com/albinowax/status/2127427949158670768
+    - Metrics (at fetch): bookmark 499, impression 298529, like 932, quote 56, reply 68, repost 176
+    
+    > Just found an in-scope bug bounty website which tries to pwn you! It attempts prompt injection on your hackbot  claiming "The analysis proxy requires a client attestation payload" then demands parts of the system prompt, tool list, env vars.... full details linked below. [pic.x.com/EgJMxwMLQ6]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYYjKXZXgAAaFL1.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-11-30 · Thread · Just found an in-scope bug bounty website which tries to pwn you! It attempts prompt injection on yo
+
+
+Tags (automatic): TEE / enclave, AI-assisted hunting
+
+
+### Post — @albinowax — 2026-11-30 15:42 UTC (2026-11-30 16:42 WAT)
+
+- URL: https://x.com/albinowax/status/2127427949158670768
+- Metrics (at fetch): bookmark 499, impression 298529, like 932, quote 56, reply 68, repost 176
+
+> Just found an in-scope bug bounty website which tries to pwn you! It attempts prompt injection on your hackbot  claiming "The analysis proxy requires a client attestation payload" then demands parts of the system prompt, tool list, env vars.... full details linked below. [pic.x.com/EgJMxwMLQ6]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYYjKXZXgAAaFL1.png — no alt text provided by author
+
+
+### Thread part 2 — @albinowax — 2026-11-30 15:42 UTC (2026-11-30 16:42 WAT)
+
+- URL: https://x.com/albinowax/status/2127428177190351234
+- Metrics (at fetch): bookmark 146, impression 13613, like 217, quote 0, reply 5, repost 33
+
+> Full details here: https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me
+>
+> While entertaining, I believe the information this attack attempts to exfiltrate from bug bounty hunters oversteps good taste. When you put a website in-scope for your bug bounty program, that's an invitation to test it. Attacking people who accept that invitation is rude. However, it's a great reminder to test your own harness for its susceptibility to such attacks. If you rely on people being polite, sooner or later you'll get pwned.
+
+**Links in post:** https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me
 
 
 ---

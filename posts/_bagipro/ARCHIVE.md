@@ -1,11 +1,28 @@
 # @_bagipro — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 84
-- Conversations/threads: 46
+- Posts in this file: 85
+- Conversations/threads: 47
 - Oldest post captured: 2020-08-16
-- Newest post captured: 2026-11-03
+- Newest post captured: 2026-11-30
+
+
+---
+
+## 2026-11-30 · Post · Hey! We're hiring to the Oversecured's security R&amp;D team again!
+
+
+### Post — @_bagipro — 2026-11-30 13:01 UTC (2026-11-30 14:01 WAT)
+
+- URL: https://x.com/_bagipro/status/2127387507109019810
+- Metrics (at fetch): bookmark 125, impression 12852, like 147, quote 0, reply 7, repost 12
+
+> Hey! We're hiring to the Oversecured's security R&amp;D team again!
+>
+> Form: https://docs.google.com/forms/d/e/1FAIpQLSdZ09R9VfalPDhnnwTgu3oZq7NaOTpWnY4LQJjRG3WlHFv7UQ/viewform
+
+**Links in post:** https://docs.google.com/forms/d/e/1FAIpQLSdZ09R9VfalPDhnnwTgu3oZq7NaOTpWnY4LQJjRG3WlHFv7UQ/viewform
 
 
 ---

@@ -54,3 +54,10 @@ _Auto-maintained from `harness/findings.jsonl`. 3 finding(s). Full verbatim post
 ## 2026-11-23 — .NET Framework bugs go unreported to Microsoft
 - Researchers stopped sending MS .NET Framework security holes: no bounty, triage ignores them. Expect unfixed framework primitives in third-party .NET products on bounty scopes.
 - **Local:** [posts/irsdl/2026-11-23-2124825177221374226.md](../posts/irsdl/2026-11-23-2124825177221374226.md)
+
+## 2026-12-10 run additions
+
+### NemesIIS analysis + mitigations (debug/targetFramework) + IIS short-name / cookieless / machine keys
+- Threads: [`posts/irsdl/2026-12-09-2130458533615513915.md`](../posts/irsdl/2026-12-09-2130458533615513915.md), [`posts/irsdl/2026-12-09-2130605104302547389.md`](../posts/irsdl/2026-12-09-2130605104302547389.md), [`posts/irsdl/2026-12-09-2130591108094656856.md`](../posts/irsdl/2026-12-09-2130591108094656856.md)
+- Tools/writeups: iis-shortname-scanner, YSoNet v2026.12.1, machine-keys post, iis2bleed — under `writeups/irsdl/`
+

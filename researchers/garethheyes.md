@@ -99,3 +99,15 @@ _Auto-maintained from `harness/findings.jsonl`. 6 finding(s). Full verbatim post
 - **Root cause:** `ProtocolIsJavaScript` via full `KURL` parse missed invalid URLs such as `javascript://://-alert(1)//`.
 - **How found:** diffing a suspicious Chromium commit (c7d115c0) touching `sanitizer.cc`; patch-diffing of fixes.
 - **Takeaways:** see writeup [`writeups/SLCyberSec/two-bypasses-for-chromes-sanitizer-api.md`](../writeups/SLCyberSec/two-bypasses-for-chromes-sanitizer-api.md) and harness digest [`harness/bug-classes/2026-11-26-human-model-differentials-sanitizer-api-url-reparse-lightwalletd.md`](../harness/bug-classes/2026-11-26-human-model-differentials-sanitizer-api-url-reparse-lightwalletd.md).
+
+## 2026-12-10 run additions
+
+### Hypertext Mischief Language (sanitizer bypasses + mXSS)
+- Thread: [`posts/garethheyes/2026-12-02-2128138367447564596.md`](../posts/garethheyes/2026-12-02-2128138367447564596.md)
+
+### Safari 0x0f-as-slash (Shazzer)
+- Related post in window (parser quirk)
+
+### Racing past HTTPS-First (CORS lab revived)
+- Thread: [`posts/garethheyes/2026-12-08-2130308925258142187.md`](../posts/garethheyes/2026-12-08-2130308925258142187.md)
+

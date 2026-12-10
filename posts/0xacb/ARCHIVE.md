@@ -1,11 +1,240 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 223
-- Conversations/threads: 185
+- Posts in this file: 233
+- Conversations/threads: 192
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Always a pleasure working with @ShopifyEng. One of the best bug bounty programs out there.
+
+
+### Post — @0xacb — 2026-12-09 17:36 UTC (2026-12-09 18:36 WAT)
+
+- URL: https://x.com/0xacb/status/2130718329610399814
+- Metrics (at fetch): bookmark 15, impression 3796, like 141, quote 0, reply 12, repost 1
+
+> Always a pleasure working with @ShopifyEng. One of the best bug bounty programs out there.
+>
+> Miss the Shopify LHEs though 👀 https://twitter.com/i/status/2130691913733067255
+
+**Links in post:** https://twitter.com/i/status/2130691913733067255
+
+**Quoted post (full text):**
+
+    #### Quoted post — @hakluke — 2026-12-09 15:51 UTC (2026-12-09 16:51 WAT)
+    
+    - URL: https://x.com/hakluke/status/2130691913733067255
+    - Metrics (at fetch): bookmark 77, impression 18805, like 475, quote 3, reply 10, repost 18
+    
+    > $121k bounty on Shopify!
+    >
+    > the folks over at @ethiack have been cooking 👨‍🍳 CC @0xacb @s3np41k1r1t0 [pic.x.com/xzd7XEgxnN]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZG8xQBbIAAXeRe.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-09 · Thread · Here’s a quick story of a Cloudflare WAF bypass to trigger XSS on Perplexity AI subdomain using chin
+
+
+Tags (automatic): XSS, AI-assisted hunting
+
+
+### Post — @0xacb — 2026-12-09 10:33 UTC (2026-12-09 11:33 WAT)
+
+- URL: https://x.com/0xacb/status/2130611781445792247
+- Metrics (at fetch): bookmark 66, impression 4027, like 103, quote 0, reply 1, repost 9
+
+> Here’s a quick story of a Cloudflare WAF bypass to trigger XSS on Perplexity AI subdomain using chinese characters by @S1r1u5_ [pic.x.com/t7NmT3QyQH]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/2130611737086787584/pu/img/EesZfu8tRGXSgH9l.jpg — no alt text provided by author
+
+
+### Thread part 2 — @0xacb — 2026-12-09 10:33 UTC (2026-12-09 11:33 WAT)
+
+- URL: https://x.com/0xacb/status/2130611783081603532
+- Metrics (at fetch): bookmark 5, impression 531, like 3, quote 0, reply 0, repost 1
+
+> @S1r1u5_ Watch the full talk:
+> https://www.youtube.com/watch?v=yAOb7ko9ogI
+
+**Links in post:** https://www.youtube.com/watch?v=yAOb7ko9ogI
+
+
+---
+
+## 2026-12-08 · Thread · AI agents execute arbitrary code on machines. If the isolation layer fails, it can compromise the ho
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @0xacb — 2026-12-08 12:50 UTC (2026-12-08 13:50 WAT)
+
+- URL: https://x.com/0xacb/status/2130283836378406973
+- Metrics (at fetch): bookmark 20, impression 2426, like 23, quote 0, reply 8, repost 2
+
+> AI agents execute arbitrary code on machines. If the isolation layer fails, it can compromise the host.
+>
+> Great technical writeup by Nils Amiet from @KudelskiSec comparing four sandboxing approaches for AI coding agents: nono, Docker Sandboxes, Microsandbox, and OpenShell 👇
+
+
+### Thread part 2 — @0xacb — 2026-12-08 12:50 UTC (2026-12-08 13:50 WAT)
+
+- URL: https://x.com/0xacb/status/2130283838311903601
+- Metrics (at fetch): bookmark 6, impression 499, like 5, quote 0, reply 1, repost 1
+
+> @KudelskiSec https://kudelskisecurity.com/research/sandboxing-coding-agents
+
+**Links in post:** https://kudelskisecurity.com/research/sandboxing-coding-agents
+
+
+---
+
+## 2026-12-04 · Post · Cool preauth RCE chain on LISTSERV by @castilho101 
+
+
+Tags (automatic): RCE
+
+
+### Post — @0xacb — 2026-12-04 14:23 UTC (2026-12-04 15:23 WAT)
+
+- URL: https://x.com/0xacb/status/2128857632245191126
+- Metrics (at fetch): bookmark 16, impression 1540, like 22, quote 0, reply 3, repost 6
+
+> Cool preauth RCE chain on LISTSERV by @castilho101 
+>
+> Predictable reset tokens → postmaster takeover → command injection https://twitter.com/i/status/2128794425178394636
+
+**Links in post:** https://twitter.com/i/status/2128794425178394636
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ethiack — 2026-12-04 10:11 UTC (2026-12-04 11:11 WAT)
+    
+    - URL: https://x.com/ethiack/status/2128794425178394636
+    - Metrics (at fetch): bookmark 5, impression 2009, like 13, quote 1, reply 1, repost 6
+    
+    > 🚨 LISTSERV: two flaws chain into unauthenticated remote code execution.
+    >
+    > @castilho101 spotted LISTSERV on a pentest, got curious and that’s how we got here. We reported both flaws to L-Soft, who shipped a fix 15 days later.
+    >
+    > If you’re still running LISTSERV, update to 17.5-2026a.
+    >
+    > Full write-up → https://ethiack.com/info-hub/research/listserv-pre-authentication-remote-code-execution
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYr_BVyXoAACiTn.jpg — no alt text provided by author
+    
+    **Links in post:** https://ethiack.com/info-hub/research/listserv-pre-authentication-remote-code-execution
+    
+
+
+---
+
+## 2026-12-03 · Post · Nginx location = /admin { deny all; } looks like it blocks /admin, but not always.
+
+
+### Post — @0xacb — 2026-12-03 15:19 UTC (2026-12-03 16:19 WAT)
+
+- URL: https://x.com/0xacb/status/2128509374763082070
+- Metrics (at fetch): bookmark 154, impression 6925, like 170, quote 1, reply 2, repost 19
+
+> Nginx location = /admin { deny all; } looks like it blocks /admin, but not always.
+>
+> Nginx normalizes the path (%-decoding, /../) and then does an exact string match. The backend parses the same request again and drops characters Nginx keeps. Nginx sees "/admin\xa0", which isn't "/admin", so it forwards the request. If the backend sees "/admin", it can serve it.
+>
+> Bypasses that still work against current Nginx:
+> 💥 Spring Boot: /admin; → the /admin handler runs (still works on Spring Boot 4.2)
+> 💥 PHP-FPM: /admin.php/index.php → the exact match misses, and PHP runs admin.php with /index.php as PATH_INFO
+> 💥 Flask: /admin\x85 or /admin\xa0 → stripped by the Werkzeug dev server (gunicorn rejects it)
+> 💥 Express: /admin\xa0 → routed to /admin on Node up to 20.19.1 (newer Node returns 400)
+>
+> Older Nginx versions also let control characters through, so \x09, \x0c and \x1f can potentially result in more bypasses.
+>
+> Fixes:
+> ✅ Use a case-insensitive regex: location ~* ^/admin { deny all; }. Put it above your other regex locations (like \.php$), because Nginx uses the first regex that matches.
+> ✅ Enforce authorization in the app, not only at the proxy.
+>
+> Great research by Rafael Santos: https://rafaxlabs.com/articles/exploiting-http-parsers-inconsistencies/
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYn770mWgAE0Qp7.jpg — no alt text provided by author
+
+**Links in post:** https://rafaxlabs.com/articles/exploiting-http-parsers-inconsistencies/
+
+
+---
+
+## 2026-12-02 · Post · We've been seeing a new 2shell almost every week now. AI is finding real bugs in software everyone u
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @0xacb — 2026-12-02 14:35 UTC (2026-12-02 15:35 WAT)
+
+- URL: https://x.com/0xacb/status/2128135979915530467
+- Metrics (at fetch): bookmark 5, impression 1974, like 23, quote 0, reply 1, repost 0
+
+> We've been seeing a new 2shell almost every week now. AI is finding real bugs in software everyone uses, and every single one gets a name, a logo and a headline. And defenders can't keep up.
+>
+> But are all of them urgent? No. If everything is urgent, nothing is. If everything is 2shell, nothing is. 
+>
+> I absolutely agree with @infosec_au here
+
+**Links in post:** https://twitter.com/i/status/2127930787890974906
+
+**Quoted post (full text):**
+
+    #### Quoted post — @infosec_au — 2026-12-02 01:00 UTC (2026-12-02 02:00 WAT)
+    
+    - URL: https://x.com/infosec_au/status/2127930787890974906
+    - Metrics (at fetch): bookmark 293, impression 43499, like 499, quote 21, reply 18, repost 126
+    
+    > I wrote about some of my thoughts on the recent wave of critical vulnerabilities, and my worries for the future if this continues. https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+    
+    **Links in post:** https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+    
+
+
+---
+
+## 2026-11-27 · Thread · When evaluating pentesting agents, most people get it wrong. Partly because everyone scores these mo
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @0xacb — 2026-11-27 12:31 UTC (2026-11-27 13:31 WAT)
+
+- URL: https://x.com/0xacb/status/2126292719311962257
+- Metrics (at fetch): bookmark 12, impression 2802, like 26, quote 0, reply 5, repost 2
+
+> When evaluating pentesting agents, most people get it wrong. Partly because everyone scores these models differently. Partly because of how the agents are actually used.
+>
+> Ethiack researcher Pedro Conde breaks down how to evaluate the agent harness properly.
+>
+> Read the full blog to see how we tested this. 👇
+
+
+### Thread part 2 — @0xacb — 2026-11-27 12:31 UTC (2026-11-27 13:31 WAT)
+
+- URL: https://x.com/0xacb/status/2126292720670966102
+- Metrics (at fetch): bookmark 6, impression 582, like 4, quote 0, reply 1, repost 0
+
+> https://ethiack.com/info-hub/blog/ai-pentesting-harness-matters
+
+**Links in post:** https://ethiack.com/info-hub/blog/ai-pentesting-harness-matters
 
 
 ---

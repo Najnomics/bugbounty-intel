@@ -1,11 +1,77 @@
 # @Assass1nmarcos — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 141
-- Conversations/threads: 107
+- Posts in this file: 144
+- Conversations/threads: 110
 - Oldest post captured: 2018-11-24
-- Newest post captured: 2026-11-21
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · [pic.x.com/gEbI1lGoEa]
+
+
+### Post — @Assass1nmarcos — 2026-12-09 16:36 UTC (2026-12-09 17:36 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2130703064902553976
+- Metrics (at fetch): bookmark 9, impression 1724, like 68, quote 0, reply 4, repost 1
+
+> [pic.x.com/gEbI1lGoEa]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZHG2AbaUAc9D6N.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-04 · Post · Yay, I was awarded a $4,975 bounty on @Hacker0x01! 
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @Assass1nmarcos — 2026-12-04 16:53 UTC (2026-12-04 17:53 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2128895460060663903
+- Metrics (at fetch): bookmark 45, impression 11307, like 334, quote 1, reply 7, repost 7
+
+> Yay, I was awarded a $4,975 bounty on @Hacker0x01! 
+>
+>   https://hackerone.com/assassin_marcos #TogetherWeHitHarder [pic.x.com/CIbiYsXXlS]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYtbIgkbkAA6N1l.jpg — no alt text provided by author
+
+**Links in post:** https://hackerone.com/assassin_marcos
+
+
+---
+
+## 2026-12-03 · Post · Yay, I was awarded a $12,056 bounty on
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @Assass1nmarcos — 2026-12-03 16:12 UTC (2026-12-03 17:12 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2128522865662476566
+- Metrics (at fetch): bookmark 69, impression 10973, like 386, quote 0, reply 13, repost 9
+
+> Yay, I was awarded a $12,056 bounty on
+> @Hacker0x01! 
+>
+>   https://hackerone.com/assassin_marcos #TogetherWeHitHarder 
+>
+> A good head-start for December...  Total bounty got yet $19,036 [pic.x.com/2WPN46Aldr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYoINnnagAAfukb.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYoIO9VakAApgDu.jpg — no alt text provided by author
+
+**Links in post:** https://hackerone.com/assassin_marcos
 
 
 ---

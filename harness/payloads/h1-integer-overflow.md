@@ -966,6 +966,65 @@ Sent CONNACK
 Client disconnected immediately
 ```
 
+## #591770 Signed integer overflow in tool_progress_cb() — curl — - — Integer Overflow
+Source: `hackerone/reports/2019/591770.md` (https://hackerone.com/reports/591770)
+
+```
+tool_cb_prg.c:129:22: runtime error: signed integer overflow: 9223372036854775807 - -1 cannot be represented in type 'long'
+    #0 0x42fc40 in tool_progress_cb /root/curl/src/tool_cb_prg.c:129:22
+    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
+    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
+    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
+    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
+    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
+    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
+    #7 0x47fbb6 in operate_do /root/curl/src/tool_operate.c:1604:20
+    #8 0x46a606 in operate /root/curl/src/tool_operate.c:2098:20
+    #9 0x469176 in main /root/curl/src/tool_main.c:326:14
+    #10 0x7f9199d682e0 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x202e0)
+    #11 0x409fe9 in _start (/root/curl/src/curl+0x409fe9)
+
+tool_cb_prg.c:135:22: runtime error: signed integer overflow: 9223372036854775807 - -1 cannot be represented in type 'long'
+    #0 0x42fe09 in tool_progress_cb /root/curl/src/tool_cb_prg.c:135:22
+    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
+    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
+    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
+    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
+    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
+    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
+
+```
+
+```
+    #0 0x42fc40 in tool_progress_cb /root/curl/src/tool_cb_prg.c:129:22
+    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
+    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
+    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
+    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
+    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
+    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
+    #7 0x47fbb6 in operate_do /root/curl/src/tool_operate.c:1604:20
+    #8 0x46a606 in operate /root/curl/src/tool_operate.c:2098:20
+    #9 0x469176 in main /root/curl/src/tool_main.c:326:14
+    #10 0x7f9199d682e0 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x202e0)
+    #11 0x409fe9 in _start (/root/curl/src/curl+0x409fe9)
+```
+
+```
+    #0 0x42fe09 in tool_progress_cb /root/curl/src/tool_cb_prg.c:135:22
+    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
+    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
+    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
+    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
+    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
+    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
+    #7 0x47fbb6 in operate_do /root/curl/src/tool_operate.c:1604:20
+    #8 0x46a606 in operate /root/curl/src/tool_operate.c:2098:20
+    #9 0x469176 in main /root/curl/src/tool_main.c:326:14
+    #10 0x7f9199d682e0 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x202e0)
+    #11 0x409fe9 in _start (/root/curl/src/curl+0x409fe9)
+```
+
 ## #6389 Integer overflow in strop.expandtabs — ibb — - — None
 Source: `hackerone/reports/2014/6389.md` (https://hackerone.com/reports/6389)
 
@@ -1087,63 +1146,11 @@ allocated by thread T0 here:
 argb = (uint8_t *)gdMalloc(gdImageSX(im) * 4 * gdImageSY(im));  // integer overflow!!!
 ```
 
-## #591770 Signed integer overflow in tool_progress_cb() — curl — - — Integer Overflow
-Source: `hackerone/reports/2019/591770.md` (https://hackerone.com/reports/591770)
+## #3238249 Integer Overflow Risk in HTTP/2 Proxy Window Size Calculations — curl — - — Integer Overflow
+Source: `hackerone/reports/2025/3238249.md` (https://hackerone.com/reports/3238249)
 
 ```
-tool_cb_prg.c:129:22: runtime error: signed integer overflow: 9223372036854775807 - -1 cannot be represented in type 'long'
-    #0 0x42fc40 in tool_progress_cb /root/curl/src/tool_cb_prg.c:129:22
-    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
-    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
-    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
-    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
-    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
-    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
-    #7 0x47fbb6 in operate_do /root/curl/src/tool_operate.c:1604:20
-    #8 0x46a606 in operate /root/curl/src/tool_operate.c:2098:20
-    #9 0x469176 in main /root/curl/src/tool_main.c:326:14
-    #10 0x7f9199d682e0 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x202e0)
-    #11 0x409fe9 in _start (/root/curl/src/curl+0x409fe9)
-
-tool_cb_prg.c:135:22: runtime error: signed integer overflow: 9223372036854775807 - -1 cannot be represented in type 'long'
-    #0 0x42fe09 in tool_progress_cb /root/curl/src/tool_cb_prg.c:135:22
-    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
-    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
-    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
-    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
-    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
-    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
-
-```
-
-```
-    #0 0x42fc40 in tool_progress_cb /root/curl/src/tool_cb_prg.c:129:22
-    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
-    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
-    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
-    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
-    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
-    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
-    #7 0x47fbb6 in operate_do /root/curl/src/tool_operate.c:1604:20
-    #8 0x46a606 in operate /root/curl/src/tool_operate.c:2098:20
-    #9 0x469176 in main /root/curl/src/tool_main.c:326:14
-    #10 0x7f9199d682e0 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x202e0)
-    #11 0x409fe9 in _start (/root/curl/src/curl+0x409fe9)
-```
-
-```
-    #0 0x42fe09 in tool_progress_cb /root/curl/src/tool_cb_prg.c:135:22
-    #1 0x562090 in Curl_pgrsUpdate /root/curl/lib/progress.c:484:16
-    #2 0x4d3da1 in multi_runsingle /root/curl/lib/multi.c:2009:29
-    #3 0x4cce1b in curl_multi_perform /root/curl/lib/multi.c:2066:14
-    #4 0x4a7740 in easy_transfer /root/curl/lib/easy.c:624:15
-    #5 0x4a7740 in easy_perform /root/curl/lib/easy.c:718
-    #6 0x4a7740 in curl_easy_perform /root/curl/lib/easy.c:737
-    #7 0x47fbb6 in operate_do /root/curl/src/tool_operate.c:1604:20
-    #8 0x46a606 in operate /root/curl/src/tool_operate.c:2098:20
-    #9 0x469176 in main /root/curl/src/tool_main.c:326:14
-    #10 0x7f9199d682e0 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x202e0)
-    #11 0x409fe9 in _start (/root/curl/src/curl+0x409fe9)
+                                     PROXY_HTTP2_HUGE_WINDOW_SIZE);
 ```
 
 ## #167512 CVE-2016-7163 OpenJPEG opj_pi_create_decode Integer Overflow Vulnerability — ibb — - — Memory Corruption - Generic
@@ -1218,13 +1225,6 @@ Source: `hackerone/reports/2021/600359.md` (https://hackerone.com/reports/600359
 83  buf[pos] = '#';
 84  pos = sinus[(bar->tick + 15)%200] / (10000 / check);
 85  buf[pos] = '#';
-```
-
-## #3238249 Integer Overflow Risk in HTTP/2 Proxy Window Size Calculations — curl — - — Integer Overflow
-Source: `hackerone/reports/2025/3238249.md` (https://hackerone.com/reports/3238249)
-
-```
-                                     PROXY_HTTP2_HUGE_WINDOW_SIZE);
 ```
 
 ## #28640 Ericsson Erlang OTP Core Allocation Subsystem Integer Overflow (All Versions) — ibb — - — Memory Corruption - Generic
@@ -1375,36 +1375,6 @@ Source: `hackerone/reports/2015/73260.md` (https://hackerone.com/reports/73260)
 #  > Python 3
 ```
 
-## #304115 Integer Underflow @ ossl_cipher_pkcs5_keyivgen  — ruby — - — Integer Underflow
-Source: `hackerone/reports/2018/304115.md` (https://hackerone.com/reports/304115)
-
-```
-cipher.pkcs5_keyivgen(pass, salt = nil, iterations = 2048, digest = "MD5") -> nil
-```
-
-```
-for (i = 1; i < (unsigned int)count; i++) {
-  if (!EVP_DigestInit_ex(c, md, NULL))
-  [code redacted]
-]
-```
-
-```
-require 'digest'
-require 'openssl'
-require 'base64'
-
-data = 'abc'
-key = '1234567887654321'
-iv = key[0..7]
-cipher = OpenSSL::Cipher::Cipher.new('DES-EDE3-CBC') # or any other algorithm?
-
-cipher.encrypt
-cipher.pkcs5_keyivgen(key, iv, -1)
-output = cipher.update(data)
-output << cipher.final
-```
-
 ## #1564922 Integer overflows in unescape_word() — curl — - — Integer Overflow
 Source: `hackerone/reports/2022/1564922.md` (https://hackerone.com/reports/1564922)
 
@@ -1436,5 +1406,35 @@ static char *unescape_word(const char *inputbuff)
 
 ```
                                    REJECT_NADA);
+```
+
+## #304115 Integer Underflow @ ossl_cipher_pkcs5_keyivgen  — ruby — - — Integer Underflow
+Source: `hackerone/reports/2018/304115.md` (https://hackerone.com/reports/304115)
+
+```
+cipher.pkcs5_keyivgen(pass, salt = nil, iterations = 2048, digest = "MD5") -> nil
+```
+
+```
+for (i = 1; i < (unsigned int)count; i++) {
+  if (!EVP_DigestInit_ex(c, md, NULL))
+  [code redacted]
+]
+```
+
+```
+require 'digest'
+require 'openssl'
+require 'base64'
+
+data = 'abc'
+key = '1234567887654321'
+iv = key[0..7]
+cipher = OpenSSL::Cipher::Cipher.new('DES-EDE3-CBC') # or any other algorithm?
+
+cipher.encrypt
+cipher.pkcs5_keyivgen(key, iv, -1)
+output = cipher.update(data)
+output << cipher.final
 ```
 

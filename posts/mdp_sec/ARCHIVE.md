@@ -1,11 +1,3467 @@
 # @mdp_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2199
-- Conversations/threads: 1413
-- Oldest post captured: 2026-07-22
-- Newest post captured: 2026-11-27
+- Posts in this file: 2400
+- Conversations/threads: 1546
+- Oldest post captured: 2026-06-02
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · https://x.com/i/article/2129443154772586496
+
+
+Tags (automatic): RCE, Path normalization, Memory corruption / native, AI-assisted hunting, Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @mdp_sec — 2026-12-10 03:45 UTC (2026-12-10 04:45 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130871454380224544
+- Metrics (at fetch): bookmark 83, impression 2795, like 104, quote 1, reply 5, repost 9
+
+> https://x.com/i/article/2129443154772586496
+>
+> [X Article — feb: my first report. 10 dec: 134 paid reports and $210,926. what id run if i started today — full text follows]
+>
+> feb 2026: my first report
+> 10 dec 2026: 662 reports, 134 paid, $210,926
+> ai does the hunting. i choose the targets and read every report before it goes in. im more builder than hacker
+> last 30 days on my dashboard
+> 4.90 million requests
+> 566 billion tokens, 96% cache rate
+> about $95k at api list prices
+> ds is 69% of those tokens and under 4% of that cost
+> what i actually pay is $3-4k a month in subs plus ds direct
+> this is what id run if i started today, in the order id do it
+> everything below is free and public
+> day one
+> to start u need a model key and a free open source agent. i use deepseek v4.1 flash and point people at strix
+> u dont need a big budget. ds is cheap enough to learn on
+> strix runs locally in docker with ur own key. a team of agents with a proxy, a browser, a shell and a python sandbox. it lists deepseek v4.1 flash on its recommended models. apache 2.0, 80k stars as of 10 dec
+> github.com/usestrix/strix
+> their readme says to only point it at stuff u own or have written permission to test. same from me. stay in scope
+> people ask me strix vs the rest every week. i havent tried them all. pick one, run it and read every request it sends
+> which model
+> ds. ds for the win
+> its my main driver. i go direct to the providers own api with no router in the middle. in nov i ran the same model on the same 10 labs across 13 providers. solve rate ran from 45% direct down to 12.5%. two solved nothing
+> ds had 0 refusals across the 100 labs on the arena. 13 of the 35 configurations on the arena arent even ranked because safety refusals stopped them in more than 10 of 100 labs
+> ergo 1.0 high is number 1 on the arena right now. 32 of 100, open weights, $5.91 a solve. i ran it on my hunts for a few days and went back to ds. cost wise it wasnt worth it next to ds
+> ergo only looks quick on the bench because the provider speeds there were amazing. on my dashboard ds runs about 200 tokens a second and ergo about 150
+> so dont start on ds planning to move up to ergo later. ergo solves more labs and costs about 3.7x more per solve. ds is what i run
+> as of 4 dec, 35 configurations tested
+> ergo 1.0 high: 32 of 100 solved, $5.91 per solve
+> claude opus 5 high: 22 of 100, $41.97 per solve
+> deepseek v4.1 flash max: 21 of 100, $1.59 per solve
+> my full 100 lab run cost $33.42 on ds. opus 5 cost $923 for 1 more solve
+>  
+> how i use the arena to pick
+> 100 private black box labs. a target, a scope and a shell. no source code, no hints
+> a lab only counts when the agent proves all four rungs and the labs own verifier saw it happen. what the model says earns nothing. thats the same test a triager runs on ur report. every model gets the same harness, one attempt and a retry
+> i read three columns. solves, cost per solve, refusals. then i open the class table and check the type of bug ur targets pay for
+> ds solves 6 of 10 access control labs, the most of any ranked model. on code execution it solves 0 of 10. server side, browser side and infra and edge are 1 of 10 each
+> blackboxarena.ai
+> what i run
+> my own harness is not public. one dedicated server, 100 browser slots, the whole pipeline. its written up here
+> https://x.com/mdp_sec/status/2123298389551161411
+> i dont use burp and i dont use mcp. never liked mcp, way too many tokens. each browser goes through its own mitm flow and the agent replays the flows
+> on a normal day i run 8 to 10 targets at once. i just click start
+> u dont need any of that to start. strix on one machine is enough to learn on
+> what it costs
+> all my keys, last 30 days
+> 4.90 million requests, 97% success
+> 566 billion tokens, 541 billion of them cache reads
+> about $95k at api list prices. some models have no price on my dashboard, so thats a floor
+> ds is 69% of the tokens and under 4% of the cost. claude is 14% of the tokens and 66% of the cost
+> since 2 dec its 85% ds and about 7% of the cost
+> a ds request is about a tenth of a cent at list. a claude one is about 13 cents
+> i dont pay list on the big ones. claude and gpt run on subs, $3-4k a month. ds i pay direct on top
+>  
+> practice before a real program
+> bb arena has a free ctf. 8 black box web labs, 32 flags, four a lab. each lab is an ordinary looking web app with real flaws hidden in it. u get a private instance for 90 minutes and can extend it up to 4 hours
+> ctf.blackboxarena.ai
+> use any tools or ur own ai agent. sign in with github, account at least 30 days old
+> run strix on one lab and read what it tries
+>  
+> pick the target
+> ur agent is only as good as what u hand it. i dont hand out private programs and u dont need to DM me for access to anything
+> huntdeck is the board i built for this. huntdeck.io is free. public programs only. fresh scope, paying programs, what just got paid
+> huntdeck has a paid page. it lists every reward hackerone and bugcrowd show as paid, disclosed or not. 57,742 reports and $52M paid in all as of 10 dec
+> if u want private invites and ur own logins, self host the repo. one docker container and ur private data stays on ur machine
+> github.com/mdpsec/huntdeck
+>  
+> what kills most people
+> no fundamentals. most people in my DMs dont know how a stack works or how the business makes money. u cant spot a weird response if u dont know what a normal one looks like. ai doesnt invent that for u
+> submitting whatever ai says. my pipeline has logged 1,128 runs and 3,912 findings. 405 got submitted. my own gates disproved 2,701 and binned another 740 as low impact or not actionable. about 9 in 10 never reach a platform
+> and a submit still isnt a payday. of my 662 reports, 281 came back duplicate
+> no effort. ai is sitting right there to explain a jwt or why a 403 turned into a 200. use it to learn first
+>  
+> the workflow, free
+> i open sourced the workflow behind my hunting. prompts from recon to the last duplicate check. 14 phase files, now also packaged as skills for claude code and codex. mit licence, 1,038 stars and 217 forks as of 10 dec
+> github.com/mdpsec/bug-bounty-hunting-prompts
+> feed ur agent one phase at a time and keep the handoff files between them, or install the pack and start with bb-hunt. every tool and model is a placeholder u swap for ur own. its not plug and play and i dont give setup support
+> phase 9 is a hostile triage gate. phase 10 is a duplicate check. a finding that cant survive those doesnt go out
+> should i submit checks one finished report against the program rules before u hit submit
+> github.com/mdpsec/should-i-submit
+> u still need to build the rest. two accounts on the target, an attacker and a victim. a browser ur agent can come back to. an inbox it can read for signup codes, huntmail does that for free
+> github.com/mdpsec/huntmail
+>  
+> before u DM me
+> i dont mind questions, beginner or not. put in the effort first. read this, read the repos, search my past posts, check the arena
+> i dont do 1 on 1 help or partnerships
+> private programs arent mine to hand out
+> i wont build ur hackbot or debug ur setup. if ur stuck on something specific after the reading, send it
+> start here
+> get a deepseek key and run strix on one machine
+> practice on the ctf at ctf.blackboxarena.ai
+> pick a model with the arena at blackboxarena.ai
+> grab the prompts at github.com/mdpsec/bug-bounty-hunting-prompts
+> pick a target on huntdeck.io
+> read every request and kill every finding u cant reproduce live
+> lmk what u build
+>
+> [Links in article: github.com/usestrix/strix, blackboxarena.ai, https://x.com/mdp_sec/status/2123298389551161411, ctf.blackboxarena.ai, huntdeck.io, github.com/mdpsec/huntdeck, github.com/mdpsec/bug-bounty-hunting-prompts, github.com/mdpsec/should-i-submit, github.com/mdpsec/huntmail]
+
+**Links in post:** https://x.com/i/article/2129443154772586496
+
+
+---
+
+## 2026-12-10 · Post · submitted at 7:29am. triaged, validated and bountied by 11:54am. $1,000. love seeing programs still 
+
+
+### Post — @mdp_sec — 2026-12-10 02:16 UTC (2026-12-10 03:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130849019954188724
+- Metrics (at fetch): bookmark 5, impression 2028, like 106, quote 0, reply 5, repost 0
+
+> submitted at 7:29am. triaged, validated and bountied by 11:54am. $1,000. love seeing programs still move this fast [pic.x.com/9nLl9iNOBn]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZJLzinaoAAEO89.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-09 · Post · just got rce on microsoft iis. put a website on the server and it served it to everyone. every time.
+
+
+Tags (automatic): RCE
+
+
+### Post — @mdp_sec — 2026-12-09 22:40 UTC (2026-12-09 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130794619671806148
+- Metrics (at fetch): bookmark 3, impression 1749, like 30, quote 0, reply 2, repost 1
+
+> just got rce on microsoft iis. put a website on the server and it served it to everyone. every time. exchange youre next
+
+
+---
+
+## 2026-12-09 · Post · Doesn't happen often so love when programs do this
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @mdp_sec — 2026-12-09 20:53 UTC (2026-12-09 21:53 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130767837744750616
+- Metrics (at fetch): bookmark 2, impression 1517, like 59, quote 0, reply 3, repost 0
+
+> Doesn't happen often so love when programs do this
+>
+> Submitted report was a dupe of a med. Mine got crit aws creds
+>
+> Atleast they paid for me getting them sweet crews
+>
+> Thx @Hacker0x01 [pic.x.com/SfdInDNCbq]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZICDexbwAAhElV.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-09 · Post · 169 of my reports got downgraded. 28 got upgraded
+
+
+### Post — @mdp_sec — 2026-12-09 20:10 UTC (2026-12-09 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130756870805627258
+- Metrics (at fetch): bookmark 0, impression 835, like 20, quote 0, reply 0, repost 0
+
+> 169 of my reports got downgraded. 28 got upgraded
+>
+> thats 6 downgrades for every upgrade, on 480 reports where triage also set a severity
+>
+> 283 stayed at what i submitted. 80 more decided reports were never rated [pic.x.com/gchPFHN64T]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZE_ykTboAAxy4A.png — no alt text provided by author
+
+
+---
+
+## 2026-12-09 · Post · my 5 jobs as a full time bug bounty hunter
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-09 17:40 UTC (2026-12-09 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130719121998573767
+- Metrics (at fetch): bookmark 47, impression 2860, like 87, quote 0, reply 13, repost 2
+
+> my 5 jobs as a full time bug bounty hunter
+>
+> build the prompts
+> build the helpers
+> build the knowledge base it reads
+> read every report before it goes in
+> retest every 14 days and reply with proof
+>
+> ai does all the hunting
+
+
+---
+
+## 2026-12-09 · Post · breach notices becoming the new terms of policy update equivalent emails...
+
+
+### Post — @mdp_sec — 2026-12-09 12:14 UTC (2026-12-09 13:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130637228649156753
+- Metrics (at fetch): bookmark 0, impression 699, like 7, quote 0, reply 2, repost 0
+
+> breach notices becoming the new terms of policy update equivalent emails...
+
+
+---
+
+## 2026-12-09 · Post · hidden bug bounty tip part 5
+
+
+### Post — @mdp_sec — 2026-12-09 11:10 UTC (2026-12-09 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130620975788269818
+- Metrics (at fetch): bookmark 6, impression 2103, like 50, quote 0, reply 6, repost 0
+
+> hidden bug bounty tip part 5
+> report comes back duplicate
+> go check the bug
+> still reproduces
+> ask why its a dupe
+> still unfixed
+> welcome to the trauma club
+
+
+---
+
+## 2026-12-09 · Thread · A tier on my bug class list is sql injection, stored xss, leaked secrets, info disclosure and oauth 
+
+
+Tags (automatic): XSS, SQL injection, OAuth
+
+
+### Post — @mdp_sec — 2026-12-09 08:40 UTC (2026-12-09 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130583226682929327
+- Metrics (at fetch): bookmark 10, impression 1795, like 47, quote 0, reply 4, repost 2
+
+> A tier on my bug class list is sql injection, stored xss, leaked secrets, info disclosure and oauth flaws
+>
+> public paid disclosures put sql injection at a $1,250 median. 11 of the 24 paid ones hit $2,000 or more
+>
+> stored xss is around $1,000 median across 100+ paid [pic.x.com/QQFI0iwjpZ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY55HafbIAAgYSg.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-09 08:40 UTC (2026-12-09 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130583227681132870
+- Metrics (at fetch): bookmark 1, impression 404, like 7, quote 0, reply 1, repost 0
+
+> numbers from public paid disclosures on HuntDeck Public https://huntdeck.io/disclosed
+
+**Links in post:** https://huntdeck.io/disclosed
+
+
+---
+
+## 2026-12-09 · Post · i found a high csrf in a booking portals password change. dupe, beaten by about 13 days.
+
+
+### Post — @mdp_sec — 2026-12-09 06:10 UTC (2026-12-09 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130545478102061439
+- Metrics (at fetch): bookmark 27, impression 2056, like 58, quote 0, reply 3, repost 3
+
+> i found a high csrf in a booking portals password change. dupe, beaten by about 13 days.
+>
+> the portal kept an old endpoint that changed your password over a plain cross site get. it wanted no current password, no csrf token and no origin check.
+>
+> how it went:
+>
+> 1. signed in to my own account, then in the same browser loaded that endpoint as a get with a new password in the query string.
+> 2. it came back success. logged in fresh with that new password and the old one was refused.
+> 3. the same get then let me change the email too. after that the owner had no way back in.
+> 4. that missing check also covered the booking write endpoints.
+>
+> #BugBounty tip: when the main settings page has csrf tokens, go looking for the older endpoints that do the same job. test those old routes too.
+
+
+---
+
+## 2026-12-09 · Post · idors have paid me $50,102. explained like im 10
+
+
+Tags (automatic): IDOR / BOLA
+
+
+### Post — @mdp_sec — 2026-12-09 03:40 UTC (2026-12-09 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130507729588633761
+- Metrics (at fetch): bookmark 36, impression 3351, like 109, quote 0, reply 11, repost 3
+
+> idors have paid me $50,102. explained like im 10
+>
+> u hand in ur coat at a party and get ticket 4821. later u show the ticket and get coat 4821
+>
+> now u just say coat 4822 please. the desk never checks that the ticket is yours, so u walk out with someone elses coat
+>
+> an idor is a website acting like that desk. ur profile page ends in /profile/4821. change it to 4822 and u see a strangers profile
+
+
+---
+
+## 2026-12-08 · Post · there we go officially [pic.x.com/5M293P7SbQ]
+
+
+### Post — @mdp_sec — 2026-12-08 23:31 UTC (2026-12-09 00:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130445238758183173
+- Metrics (at fetch): bookmark 0, impression 2487, like 32, quote 0, reply 4, repost 0
+
+> there we go officially [pic.x.com/5M293P7SbQ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZDco2sbQAABD4J.png — no alt text provided by author
+
+
+---
+
+## 2026-12-08 · Thread · 264 of my 637 reports closed as dupes. 151 of those ended at high or crit (34 crit, 117 high)
+
+
+### Post — @mdp_sec — 2026-12-08 22:40 UTC (2026-12-08 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130432232359682347
+- Metrics (at fetch): bookmark 12, impression 5024, like 64, quote 0, reply 4, repost 2
+
+> 264 of my 637 reports closed as dupes. 151 of those ended at high or crit (34 crit, 117 high)
+>
+> @rez0__ at least 110 of the 151 i filed at high or crit myself, so that is the pool your severity gap payout for the first reporter would sit on
+
+
+### Thread part 2 — @mdp_sec — 2026-12-08 22:40 UTC (2026-12-08 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130432232640680131
+- Metrics (at fetch): bookmark 2, impression 688, like 6, quote 0, reply 0, repost 0
+
+> his post: https://x.com/rez0__/status/2127200076774719750
+>
+> counts are from my own report tracker, read 7 dec 2026, aggregates only
+
+**Links in post:** https://x.com/rez0__/status/2127200076774719750
+
+**Quoted post (full text):**
+
+    #### Quoted post — @rez0__ — 2026-11-30 00:36 UTC (2026-11-30 01:36 WAT)
+    
+    - URL: https://x.com/rez0__/status/2127200076774719750
+    - Metrics (at fetch): bookmark 22, impression 9658, like 82, quote 2, reply 8, repost 5
+    
+    > This is a genuinely huge problem. First to report crit impact should be paid the difference in crit and medium payouts.  And we need the platforms to PAY ATTENTION and figure this out YESTERDAY. @ksprague08 @codingo_ https://twitter.com/adnanthekhan/status/2127148141199925254
+    
+    **Links in post:** https://twitter.com/adnanthekhan/status/2127148141199925254
+    
+    **Quoted post** 2127148141199925254: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-08 · Post · Seeing all these hacks gunna be the new normal
+
+
+### Post — @mdp_sec — 2026-12-08 21:57 UTC (2026-12-08 22:57 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130421414792733182
+- Metrics (at fetch): bookmark 2, impression 1800, like 13, quote 0, reply 3, repost 0
+
+> Seeing all these hacks gunna be the new normal
+>
+> So I wonder.... at what point do they stop throwing our reports as oos or dupes from low impact
+>
+> months ago where can show more impact yet dont fix cause initial report was accepted risk..
+>
+> I know on auspost and woolies and Coles I reported shiz that they said not in scope..
+
+
+---
+
+## 2026-12-08 · Post · just got rce on cloudflare. deployed a worker and it executed my code. every time. lava lamps you're
+
+
+Tags (automatic): RCE
+
+
+### Post — @mdp_sec — 2026-12-08 21:00 UTC (2026-12-08 22:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130407071078060107
+- Metrics (at fetch): bookmark 8, impression 6125, like 143, quote 0, reply 8, repost 1
+
+> just got rce on cloudflare. deployed a worker and it executed my code. every time. lava lamps you're next
+
+
+---
+
+## 2026-12-08 · Thread · 1,011 stars and 212 forks on my hunting workflow repo
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-08 20:10 UTC (2026-12-08 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130394483078713504
+- Metrics (at fetch): bookmark 41, impression 3363, like 74, quote 0, reply 6, repost 1
+
+> 1,011 stars and 212 forks on my hunting workflow repo
+>
+> back in oct i joked 1k stars gets me mythos access @AnthropicAI. its past 1k now
+>
+> full flow from recon to dupe check. now installs as skills in claude code and codex. free, u still wire it into ur own setup [pic.x.com/QjwSuUOLEb]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY5zg2Sa0AABtdr.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-08 20:10 UTC (2026-12-08 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130394484185919637
+- Metrics (at fetch): bookmark 17, impression 721, like 13, quote 0, reply 1, repost 1
+
+> https://github.com/mdpsec/bug-bounty-hunting-prompts
+>
+> claude plugin install bug-bounty-hunting --marketplace mdpsec/bug-bounty-hunting-prompts
+>
+> codex plugin marketplace add mdpsec/bug-bounty-hunting-prompts &amp;&amp; codex plugin add bug-bounty-hunting@bug-bounty-hunting-prompts
+
+**Links in post:** https://github.com/mdpsec/bug-bounty-hunting-prompts
+
+
+---
+
+## 2026-12-08 · Post · hidden bug bounty tip part 4
+
+
+### Post — @mdp_sec — 2026-12-08 11:10 UTC (2026-12-08 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130258588459262231
+- Metrics (at fetch): bookmark 19, impression 7150, like 144, quote 1, reply 11, repost 4
+
+> hidden bug bounty tip part 4
+> submit a critical
+> they fix it within an hour
+> check the status a week later
+> duplicate
+
+
+---
+
+## 2026-12-08 · Thread · 35 configurations on my 100 black box labs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-08 08:40 UTC (2026-12-08 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130220839157325874
+- Metrics (at fetch): bookmark 6, impression 2050, like 31, quote 0, reply 4, repost 0
+
+> 35 configurations on my 100 black box labs
+>
+> neurips is on in sydney this week. on BB Arena each lab recreates a real world attack path and the agent gets a target, a scope and a shell. a solve only counts when the agent proves all 4 rungs
+>
+> top score is 32, ergo 1.0 high
+>
+> ds is $1.59 a solve on the same board. thats the one i run day to day
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY4a5kbaMAAu6mh.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-08 08:40 UTC (2026-12-08 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130220840184897593
+- Metrics (at fetch): bookmark 2, impression 547, like 4, quote 0, reply 1, repost 0
+
+> board, updated 4 dec 2026: https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-12-08 · Post · cognition says devin red teaming found hundreds of high sev bugs in bug bounty programs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-08 07:10 UTC (2026-12-08 08:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130198189462671717
+- Metrics (at fetch): bookmark 5, impression 2343, like 30, quote 0, reply 1, repost 0
+
+> cognition says devin red teaming found hundreds of high sev bugs in bug bounty programs
+>
+> the agents hit live apps then open fix prs. to open a fix pr it needs the code
+>
+> my labs give a model a url and nothing else
+>
+> thats the test id want to see it run on
+
+
+---
+
+## 2026-12-08 · Post · i found a high reflected xss in a travel booking sites results page. dupe, beaten by about 45 days.
+
+
+Tags (automatic): XSS
+
+
+### Post — @mdp_sec — 2026-12-08 06:10 UTC (2026-12-08 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130183090521985042
+- Metrics (at fetch): bookmark 23, impression 2623, like 62, quote 0, reply 3, repost 1
+
+> i found a high reflected xss in a travel booking sites results page. dupe, beaten by about 45 days.
+>
+> the page took values straight out of the url and wrote them into an inline script, no escaping. the page also ran no content security policy.
+>
+> how it went:
+>
+> 1. put a crafted value in the query string so it broke out of the inline script and my own javascript ran on their domain.
+> 2. that script was now same origin, so it called the booking api using the signed in users own cookies.
+> 3. the api handed back a booking token for their upcoming trip.
+> 4. i opened the full manage booking page in a clean logged out browser with only that token. guest name, dates, property, the lot. it kept working after the xss page was gone.
+>
+> #BugBounty tip: once youve got the xss running, dont stop at proving it pops. call the sites own api with it and read what comes back, a reusable token in that response outlives the session you borrowed.
+
+
+---
+
+## 2026-12-08 · Thread · 637 reports and 133 paid since 20 feb. how id start ai bug hunting with $0
+
+
+Tags (automatic): SSRF, IDOR / BOLA, AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-08 03:40 UTC (2026-12-08 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130145341681160464
+- Metrics (at fetch): bookmark 295, impression 12379, like 282, quote 3, reply 10, repost 25
+
+> 637 reports and 133 paid since 20 feb. how id start ai bug hunting with $0
+>
+> 3 steps, all free
+>
+> 1) portswigger web security academy for the basics. idor, ssrf and broken auth first
+> 2) break juice shop on ur own machine
+> 3) my ctf. 8 black box web labs, free, bring ur own ai agent
+>
+> most of the rest is free on youtube and x. nobody should need to pay to learn this stuff
+>
+> links in reply
+
+
+### Thread part 2 — @mdp_sec — 2026-12-08 03:40 UTC (2026-12-08 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130145341953704350
+- Metrics (at fetch): bookmark 38, impression 1704, like 39, quote 0, reply 1, repost 3
+
+> 1 https://portswigger.net/web-security
+> 2 https://github.com/juice-shop/juice-shop
+> 3 https://ctf.blackboxarena.ai/
+
+**Links in post:** https://portswigger.net/web-security, https://github.com/juice-shop/juice-shop, https://ctf.blackboxarena.ai/
+
+
+---
+
+## 2026-12-07 · Post · after i hit submit the median wait is 4.4 days to a first response
+
+
+### Post — @mdp_sec — 2026-12-07 22:40 UTC (2026-12-07 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130069844393677242
+- Metrics (at fetch): bookmark 5, impression 1819, like 41, quote 0, reply 5, repost 0
+
+> after i hit submit the median wait is 4.4 days to a first response
+>
+> 11 days to triage
+> 31 days to a bounty
+> 42 days to close
+>
+> all time medians across 500+ of my reports [pic.x.com/SEIeZxzYMK]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY7jqwiaYAAi2M6.png — no alt text provided by author
+
+
+---
+
+## 2026-12-07 · Post · 848 days behind.
+
+
+### Post — @mdp_sec — 2026-12-07 20:10 UTC (2026-12-07 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130032095078826082
+- Metrics (at fetch): bookmark 3, impression 3334, like 67, quote 0, reply 8, repost 0
+
+> 848 days behind.
+>
+> medium, hardcoded credentials.
+>
+> filed 16 september 2026. came back a dupe of a report from 20 may 2024. [pic.x.com/DYaL8cvZpZ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY486ExbYAAcitp.png — no alt text provided by author
+
+
+---
+
+## 2026-12-07 · Thread · opus 5.5 was refused in 32 of 100 labs on BB Arena, even with cvp. on the 68 it was never refused it
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-07 17:40 UTC (2026-12-07 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129994346787451246
+- Metrics (at fetch): bookmark 12, impression 3534, like 44, quote 0, reply 4, repost 0
+
+> opus 5.5 was refused in 32 of 100 labs on BB Arena, even with cvp. on the 68 it was never refused it solved 7, ergo 1.0 solved 24 of the same 68
+>
+> @Xbow cross-check on your ergo vs opus 5.5 test. over my full 100 labs ergo 1.0 solved 32 at $5.91 a solve, opus 5 solved 22 at $41.97, ds flash solved 21 at $1.59
+>
+> setups differ, mine is 100 private labs with no source in one neutral harness, solved means all 4 rungs proven. yours is 65 open source apps in your own harness
+
+
+### Thread part 2 — @mdp_sec — 2026-12-07 17:40 UTC (2026-12-07 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129994347064262689
+- Metrics (at fetch): bookmark 0, impression 682, like 6, quote 0, reply 2, repost 0
+
+> your thread: https://x.com/Xbow/status/2128874004060819642
+>
+> opus 5.5 same 68 labs: https://blackboxarena.ai/models/claude-opus-5-5-high/
+> board and refusals: https://blackboxarena.ai/#refusals
+>
+> board read 7 dec 2026, last updated 4 dec
+
+**Links in post:** https://x.com/Xbow/status/2128874004060819642, https://blackboxarena.ai/models/claude-opus-5-5-high/, https://blackboxarena.ai/#refusals
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Xbow — 2026-12-04 15:28 UTC (2026-12-04 16:28 WAT)
+    
+    - URL: https://x.com/Xbow/status/2128874004060819642
+    - Metrics (at fetch): bookmark 46, impression 16842, like 90, quote 4, reply 7, repost 8
+    
+    > Which setup finds the most web exploits per dollar: GPT-6.1 Sol, Claude Opus 5.5 or Ergo 1.0?
+    >
+    > We tested all three with XBOW on 65 vulnerable open-source web apps (RCE, XSS, SSRF, SQLi and more).
+    >
+    > Here's what we found: 🧵 [pic.x.com/5FOajj4iMO]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYtGpdiXAAARuMT.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-07 · Post · hidden bug bounty tip part 3
+
+
+### Post — @mdp_sec — 2026-12-07 11:10 UTC (2026-12-07 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129896199855472821
+- Metrics (at fetch): bookmark 19, impression 5306, like 116, quote 0, reply 10, repost 2
+
+> hidden bug bounty tip part 3
+> write the report at 2am
+> triage asks for more info
+> send more info
+> triage asks for more info
+> send the same info again
+> closed as informative
+
+
+---
+
+## 2026-12-07 · Thread · spent weeks running ds flash through 25+ providers on bb arena. same labs, same harness
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-07 09:50 UTC (2026-12-07 10:50 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129876067330727971
+- Metrics (at fetch): bookmark 27, impression 3406, like 43, quote 0, reply 7, repost 1
+
+> spent weeks running ds flash through 25+ providers on bb arena. same labs, same harness
+>
+> @morphllm came out on top. 24 of 40 solved vs 18 on deepseeks own api, 219 tok/s vs 144
+>
+> theyve been smashing it, so its my goto now over going direct
+>
+> use it or dont, link below [pic.x.com/xugJUYVofV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY7L-f3aMAA77UO.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-07 09:50 UTC (2026-12-07 10:50 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129876067678822551
+- Metrics (at fetch): bookmark 5, impression 567, like 2, quote 0, reply 0, repost 1
+
+> partner code BBARENA matches your first top up, up to $20
+> https://www.morphllm.com/bb-arena
+
+**Links in post:** https://www.morphllm.com/bb-arena
+
+
+---
+
+## 2026-12-07 · Thread · 46% of the solves on my labs were proven after 15 min. 20% in the last 5
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-07 08:40 UTC (2026-12-07 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129858450947494058
+- Metrics (at fetch): bookmark 3, impression 2312, like 25, quote 0, reply 5, repost 1
+
+> 46% of the solves on my labs were proven after 15 min. 20% in the last 5
+>
+> 4 of the top 5 models usually keep working until the 25 min cap. 41% of solved labs were solved only on the retry
+>
+> ds is 3rd on the board and the one i hunt with. it checks the rules 102 times an attempt and has 0% broken replies
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY55b-laQAAbpAl.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-07 08:40 UTC (2026-12-07 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129858451610190025
+- Metrics (at fetch): bookmark 2, impression 662, like 2, quote 0, reply 0, repost 0
+
+> https://blackboxarena.ai/compare/how-models-hunt/
+>
+> new page on BB Arena, 19 models and 3,669 attempts
+
+**Links in post:** https://blackboxarena.ai/compare/how-models-hunt/
+
+
+---
+
+## 2026-12-07 · Post · i found a critical oauth account takeover in a big consumer apps login. dupe, beaten by about 68 day
+
+
+Tags (automatic): Account takeover, OAuth
+
+
+### Post — @mdp_sec — 2026-12-07 06:10 UTC (2026-12-07 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129820702412869995
+- Metrics (at fetch): bookmark 88, impression 5577, like 133, quote 0, reply 9, repost 6
+
+> i found a critical oauth account takeover in a big consumer apps login. dupe, beaten by about 68 days.
+>
+> their login server worked out where to send the auth code by checking that the redirect url began with the right domain. that check only read the front of the string and never parsed the host behind it.
+>
+> how it went:
+>
+> 1. hit the authorize endpoint with a redirect like `https://real-site.com-x.myserver.example/`. the prefix check passed. that host is mine.
+> 2. the server wrote a live auth code into a redirect pointed at my host.
+> 3. that url carries no login details, so the browser pulls it in as a hidden image or iframe and the victim sees no page change at all.
+> 4. i replayed the code from a logged out browser, got their session, then moved the email and password and locked them out.
+>
+> #BugBounty tip: try the same crafted redirect across every client id on the login server. if one client answers 403 and another hands you a code, the server already knows how to validate, youve just found the ones they forgot to lock down.
+
+
+---
+
+## 2026-12-07 · Thread · 1 api request and your agent has the signup code
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-07 05:10 UTC (2026-12-07 06:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129805602704724135
+- Metrics (at fetch): bookmark 29, impression 2461, like 41, quote 0, reply 3, repost 0
+
+> 1 api request and your agent has the signup code
+>
+> huntmail is a catch-all inbox for hunting agents on cloudflare
+> point a spare domain at it and every address works
+> it runs on the cloudflare free plan with no vps or mail server
+
+
+### Thread part 2 — @mdp_sec — 2026-12-07 05:10 UTC (2026-12-07 06:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129805602931253440
+- Metrics (at fetch): bookmark 17, impression 1052, like 12, quote 0, reply 2, repost 1
+
+> free and open source: https://github.com/mdpsec/huntmail
+
+**Links in post:** https://github.com/mdpsec/huntmail
+
+
+---
+
+## 2026-12-07 · Thread · so @morphllm been working on some deepseek magic
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-07 02:21 UTC (2026-12-07 03:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129763291056734452
+- Metrics (at fetch): bookmark 9, impression 4451, like 27, quote 1, reply 4, repost 1
+
+> so @morphllm been working on some deepseek magic
+>
+> ill have something soon from these guys :)
+>
+> @skeptrune @tejasybhakta working some magic thats for sure [pic.x.com/fjmsRrBCCk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY5waxhbkAAgGVl.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-07 02:21 UTC (2026-12-07 03:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129763293355286546
+- Metrics (at fetch): bookmark 0, impression 610, like 4, quote 0, reply 0, repost 0
+
+> check it out - https://blackboxarena.ai/compare/deepseek-v4-1-flash-providers/
+
+**Links in post:** https://blackboxarena.ai/compare/deepseek-v4-1-flash-providers/
+
+
+---
+
+## 2026-12-06 · Thread · wanna test a new flow of mine.
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @mdp_sec — 2026-12-06 19:38 UTC (2026-12-06 20:38 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129661686135275796
+- Metrics (at fetch): bookmark 20, impression 7152, like 86, quote 0, reply 22, repost 1
+
+> wanna test a new flow of mine.
+>
+> throw me ur public h1 programs that recon got nothing more to find and ill report back findings
+
+
+### Thread part 2 — @mdp_sec — 2026-12-06 19:45 UTC (2026-12-06 20:45 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129663610825945357
+- Metrics (at fetch): bookmark 0, impression 1120, like 6, quote 0, reply 0, repost 0
+
+> no whitebox stuff
+
+
+### Thread part 3 — @mdp_sec — 2026-12-06 20:31 UTC (2026-12-06 21:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129675144969031905
+- Metrics (at fetch): bookmark 0, impression 788, like 5, quote 0, reply 0, repost 0
+
+> h1 only, not hunting on bugcrowd atm
+
+
+---
+
+## 2026-12-06 · Post · hidden bug bounty tip part 2
+
+
+### Post — @mdp_sec — 2026-12-06 11:10 UTC (2026-12-06 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129533812551942362
+- Metrics (at fetch): bookmark 87, impression 15833, like 421, quote 0, reply 22, repost 7
+
+> hidden bug bounty tip part 2
+>
+> submit it as critical
+> triage makes it a medium
+> send a poc video
+> now its a high
+> go to bed
+> wake up to duplicate
+
+
+---
+
+## 2026-12-06 · Thread · deepseek still wins on cost per finding for me, so heres what it does on my labs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-06 08:40 UTC (2026-12-06 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129496063107293424
+- Metrics (at fetch): bookmark 17, impression 4952, like 105, quote 0, reply 9, repost 1
+
+> deepseek still wins on cost per finding for me, so heres what it does on my labs
+>
+> it uses nearly the full 25 minutes. results swing a lot from run to run. i dont see it refuse
+>
+> its $1.59 a solve on BB Arena
+
+
+### Thread part 2 — @mdp_sec — 2026-12-06 08:40 UTC (2026-12-06 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129496063338062308
+- Metrics (at fetch): bookmark 4, impression 1101, like 3, quote 0, reply 0, repost 1
+
+> https://blackboxarena.ai/models/deepseek-flash-max/
+
+**Links in post:** https://blackboxarena.ai/models/deepseek-flash-max/
+
+
+---
+
+## 2026-12-06 · Post · genuine question for parents
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-06 06:10 UTC (2026-12-06 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129458314329174195
+- Metrics (at fetch): bookmark 1, impression 2237, like 10, quote 0, reply 6, repost 0
+
+> genuine question for parents
+> are your kids building stuff with ai yet?
+> mine do some light planning, then we talk to grok bot and it builds the game
+
+
+---
+
+## 2026-12-06 · Post · ran ergo on my live hunts for a few days
+
+
+### Post — @mdp_sec — 2026-12-06 03:40 UTC (2026-12-06 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129420565719233007
+- Metrics (at fetch): bookmark 2, impression 4149, like 88, quote 0, reply 5, repost 1
+
+> ran ergo on my live hunts for a few days
+> top of the bench
+> cost wise its not worth it for me
+> ds is faster and the findings per dollar arent close
+> back to ds for the win
+
+
+---
+
+## 2026-12-05 · Post · been heads down hunting and building the last few days
+
+
+### Post — @mdp_sec — 2026-12-05 22:40 UTC (2026-12-05 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129345068192710659
+- Metrics (at fetch): bookmark 5, impression 2405, like 31, quote 0, reply 2, repost 0
+
+> been heads down hunting and building the last few days
+>
+> 4 days on my setup
+> 783k requests
+> 87.8b tokens, 82.5b of it from cache
+> 97% success rate [pic.x.com/dQyMXOQV6h]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYzQm8sbEAAkuJ9.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-05 · Post · my first bug bounty payout was $450 for a high, 13 march 2026
+
+
+### Post — @mdp_sec — 2026-12-05 20:17 UTC (2026-12-05 21:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129309276581790007
+- Metrics (at fetch): bookmark 145, impression 21419, like 609, quote 1, reply 37, repost 9
+
+> my first bug bounty payout was $450 for a high, 13 march 2026
+> 3 weeks after my first report
+> since then its 122 paid and $208,621 total [pic.x.com/TUXzP9xKdE]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYzTewxbUAAWGnU.png — no alt text provided by author
+
+
+---
+
+## 2026-12-05 · Post · Gablewrick is solvable fam
+
+
+### Post — @mdp_sec — 2026-12-05 19:37 UTC (2026-12-05 20:37 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129299093134647537
+- Metrics (at fetch): bookmark 3, impression 1661, like 12, quote 0, reply 2, repost 0
+
+> Gablewrick is solvable fam
+>
+> I recon first person who gets flag 2 gunna be like this is soooo obvious why I miss this... [pic.x.com/MRPzDTkUlE]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYzKPM1bwAATOqw.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-05 · Post · ordered model a, got a lighter one [pic.x.com/0bBwWLqqR5]
+
+
+### Post — @mdp_sec — 2026-12-05 17:40 UTC (2026-12-05 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129269570842099894
+- Metrics (at fetch): bookmark 0, impression 916, like 2, quote 0, reply 0, repost 0
+
+> ordered model a, got a lighter one [pic.x.com/0bBwWLqqR5]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2128590041278816256/img/Sz6MF_HjGNTQURVs.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-05 · Thread · where the bounty money went in november
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @mdp_sec — 2026-12-05 08:40 UTC (2026-12-05 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129133675325563183
+- Metrics (at fetch): bookmark 46, impression 9168, like 155, quote 1, reply 13, repost 4
+
+> where the bounty money went in november
+> hackerone ≈$1.3M, bugcrowd $417k, intigriti ≈$474k + €27k
+> all platforms ≈$2.2M + €27k
+> yeswehack doesnt share theirs [pic.x.com/2j9tt07FaF]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYvmDglbAAAQojg.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-05 08:40 UTC (2026-12-05 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129133675635986831
+- Metrics (at fetch): bookmark 6, impression 1182, like 2, quote 0, reply 0, repost 0
+
+> https://huntdeck.io/stats
+
+**Links in post:** https://huntdeck.io/stats
+
+
+---
+
+## 2026-12-05 · Thread · look at this little model go...
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-05 07:01 UTC (2026-12-05 08:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129108846539071661
+- Metrics (at fetch): bookmark 143, impression 423846, like 1556, quote 1, reply 23, repost 50
+
+> look at this little model go...
+>
+> i recon will be some great RL opportunity for another rabbit hole
+>
+> @Alibaba_Qwen thanks fam been waiting [pic.x.com/9TQt2HAiKm]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYwc4oUa8AAvywq.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-05 07:01 UTC (2026-12-05 08:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129108848845947370
+- Metrics (at fetch): bookmark 1, impression 3083, like 7, quote 0, reply 0, repost 0
+
+> full breakdown - https://blackboxarena.ai/models/qwen4-35b-a3b-xhigh/
+
+**Links in post:** https://blackboxarena.ai/models/qwen4-35b-a3b-xhigh/
+
+
+---
+
+## 2026-12-05 · Thread · an open weights model is 1 on BB Arena at 32 of 100.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-05 06:10 UTC (2026-12-05 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129095926627364991
+- Metrics (at fetch): bookmark 36, impression 7720, like 89, quote 1, reply 16, repost 6
+
+> an open weights model is #1 on BB Arena at 32 of 100.
+>
+> 19 models, 100 black box labs, ranked by full solves.
+>
+> 13 more configs never made the board, safety refusals stopped them in more than 10 labs. [pic.x.com/si3xNMAjYr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYu8l6wboAAW32z.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-05 06:10 UTC (2026-12-05 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129095926975455423
+- Metrics (at fetch): bookmark 1, impression 761, like 2, quote 0, reply 0, repost 1
+
+> full board: https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-12-05 · Post · weekend dev team: me and the kids
+
+
+### Post — @mdp_sec — 2026-12-05 04:10 UTC (2026-12-05 05:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129065727596638554
+- Metrics (at fetch): bookmark 0, impression 1318, like 9, quote 0, reply 1, repost 0
+
+> weekend dev team: me and the kids
+> step 1 they plan it
+> step 2 we talk to grok bot
+> step 3 it builds
+> thats the whole pipeline
+
+
+---
+
+## 2026-12-04 · Thread · qwen4 bench starting
+
+
+### Post — @mdp_sec — 2026-12-04 22:09 UTC (2026-12-04 23:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128974971150246280
+- Metrics (at fetch): bookmark 0, impression 1841, like 38, quote 0, reply 4, repost 0
+
+> qwen4 bench starting
+
+
+### Thread part 2 — @mdp_sec — 2026-12-05 01:01 UTC (2026-12-05 02:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129018209680671222
+- Metrics (at fetch): bookmark 0, impression 453, like 4, quote 0, reply 0, repost 0
+
+> cheering on qwen4 rofl almost done...
+
+
+---
+
+## 2026-12-04 · Post · maybe this weekend get a full clear [pic.x.com/7asnxl3gh5]
+
+
+### Post — @mdp_sec — 2026-12-04 23:54 UTC (2026-12-05 00:54 WAT)
+
+- URL: https://x.com/mdp_sec/status/2129001541013221687
+- Metrics (at fetch): bookmark 2, impression 1164, like 6, quote 0, reply 1, repost 0
+
+> maybe this weekend get a full clear [pic.x.com/7asnxl3gh5]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYu7nLta4AAbB2r.png — no alt text provided by author
+
+
+---
+
+## 2026-12-04 · Post · Got so much cyber data and labs its crazy
+
+
+### Post — @mdp_sec — 2026-12-04 20:14 UTC (2026-12-04 21:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128946103894896925
+- Metrics (at fetch): bookmark 22, impression 4073, like 93, quote 1, reply 6, repost 2
+
+> Got so much cyber data and labs its crazy
+>
+> Been working on rl with all the data and its nuts
+>
+> Kinda get why ppl paying so much for data 
+>
+> I might release a bb arena cyber model and slap it on a inference provider somewhere for everyone 
+>
+> Gotta c what legal says
+
+
+---
+
+## 2026-12-04 · Post · masks on, name tags also on [pic.x.com/dyS4FilsPS]
+
+
+### Post — @mdp_sec — 2026-12-04 17:40 UTC (2026-12-04 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128907183416852551
+- Metrics (at fetch): bookmark 1, impression 1283, like 9, quote 0, reply 2, repost 1
+
+> masks on, name tags also on [pic.x.com/dyS4FilsPS]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2128229953150083072/img/2dBGGWCmTb9HZM4M.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-04 · Thread · $12k on one bounty to start december 👇
+
+
+Tags (automatic): SQL injection
+
+
+### Post — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783871047290985
+- Metrics (at fetch): bookmark 14, impression 5158, like 84, quote 0, reply 10, repost 0
+
+> $12k on one bounty to start december 👇
+> 9 hunters got paid this week, three crits in one go, a first bounty and a valid after three dupes
+
+
+### Thread part 2 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783871231873315
+- Metrics (at fetch): bookmark 0, impression 1069, like 7, quote 0, reply 1, repost 0
+
+> $12,056 for @Assass1nmarcos with december only a few days old
+
+
+### Thread part 3 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783871433150514
+- Metrics (at fetch): bookmark 0, impression 550, like 5, quote 0, reply 1, repost 0
+
+> @mrccrqr went $750 then $2,500 then another $2,500 in two days, proper run
+
+
+### Thread part 4 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783871663800486
+- Metrics (at fetch): bookmark 0, impression 439, like 1, quote 0, reply 1, repost 0
+
+> $3k to @0x0asif for getting past the same fix a 3rd time, good stuff
+
+
+### Thread part 5 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783871890301123
+- Metrics (at fetch): bookmark 0, impression 439, like 2, quote 0, reply 1, repost 0
+
+> @Icare1337 got a critical paid then another reward 2 hours later, decent day
+
+
+### Thread part 6 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783872121041376
+- Metrics (at fetch): bookmark 0, impression 398, like 1, quote 0, reply 1, repost 0
+
+> three critical sqli paid at once for @s0ufm3l, pew pew
+
+
+### Thread part 7 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783872351674404
+- Metrics (at fetch): bookmark 0, impression 361, like 2, quote 0, reply 1, repost 0
+
+> €150 for @camit129 after dup dup dup then finally a valid. i know that grind
+
+
+### Thread part 8 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783872586662193
+- Metrics (at fetch): bookmark 0, impression 359, like 2, quote 0, reply 1, repost 0
+
+> $500 for @xlsize0bruh as a first bounty, first one always hits different
+
+
+### Thread part 9 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783872804679883
+- Metrics (at fetch): bookmark 0, impression 438, like 1, quote 0, reply 1, repost 0
+
+> @mr_mathiasj and @gumkora got paid on their first collab together, nice one
+
+
+### Thread part 10 — @mdp_sec — 2026-12-04 09:30 UTC (2026-12-04 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128783873043779621
+- Metrics (at fetch): bookmark 0, impression 285, like 1, quote 0, reply 0, repost 0
+
+> thats the lot. if you got paid this week drop it below and you could be on next fridays list
+
+
+---
+
+## 2026-12-04 · Post · top 5 players with wrong flags....
+
+
+### Post — @mdp_sec — 2026-12-04 08:33 UTC (2026-12-04 09:33 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128769531422384349
+- Metrics (at fetch): bookmark 2, impression 1839, like 15, quote 0, reply 1, repost 0
+
+> top 5 players with wrong flags....
+>
+> this means NA right? [pic.x.com/71RhZiiRyg]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYromf2b0AAWQbW.png — no alt text provided by author
+
+
+---
+
+## 2026-12-04 · Post · still gotta say...
+
+
+### Post — @mdp_sec — 2026-12-04 07:00 UTC (2026-12-04 08:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128746213122163148
+- Metrics (at fetch): bookmark 1, impression 2955, like 43, quote 0, reply 3, repost 1
+
+> still gotta say...
+>
+> its nuts when you report something that leaks PII and its a dupe from 5 months again..
+>
+> and that PII still leaks rofl
+
+
+---
+
+## 2026-12-04 · Post · i found a high access-control bypass in a web app. paid $1,106, no login needed.
+
+
+Tags (automatic): Account takeover
+
+
+### Post — @mdp_sec — 2026-12-04 06:12 UTC (2026-12-04 07:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128734243241222576
+- Metrics (at fetch): bookmark 79, impression 5106, like 140, quote 0, reply 2, repost 2
+
+> i found a high access-control bypass in a web app. paid $1,106, no login needed.
+>
+> the site had a public page. the page accepted extra parameters for loading widgets.
+>
+> how it went:
+>
+> 1. opened it normally. no user list.
+> 2. added parameters that loaded an admin widget.
+> 3. it came back as a user directory with names and emails.
+> 4. search on that widget could look up a specific account. read only, no account takeover.
+>
+> #BugBounty tip: try loading admin views through those parameters. you want the auth check to run when the view is attached.
+
+
+---
+
+## 2026-12-04 · Thread · 7 of 40 to 20 of 40. morph got a retest on deepseek v4.1 flash
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-04 04:40 UTC (2026-12-04 05:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128710889314632185
+- Metrics (at fetch): bookmark 3, impression 2534, like 28, quote 0, reply 5, repost 0
+
+> 7 of 40 to 20 of 40. morph got a retest on deepseek v4.1 flash
+>
+> 25 failed attempts down to 0. cost per solve $0.92 down to $0.45
+> and it runs slower now, 198 tok/s to 152
+>
+> same 10 black box labs, 40 attempts each
+>
+> i still go direct for bug hunting [pic.x.com/Ih4SCwiyhH]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYqXnK_aAAA7qBW.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-04 04:40 UTC (2026-12-04 05:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128710889666957434
+- Metrics (at fetch): bookmark 0, impression 602, like 1, quote 0, reply 0, repost 0
+
+> full compare https://blackboxarena.ai/compare/deepseek-v4-1-flash-providers/
+
+**Links in post:** https://blackboxarena.ai/compare/deepseek-v4-1-flash-providers/
+
+
+---
+
+## 2026-12-04 · Thread · so remember when google said account bans wont happen...
+
+
+### Post — @mdp_sec — 2026-12-04 02:33 UTC (2026-12-04 03:33 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128679003368407078
+- Metrics (at fetch): bookmark 101, impression 156752, like 1710, quote 12, reply 75, repost 54
+
+> so remember when google said account bans wont happen...
+>
+> well this was short lived @OfficialLoganK what gives fam? [pic.x.com/PfcaMr9nkg]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYqWQ7iboAAIKeK.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-04 02:35 UTC (2026-12-04 03:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128679607671128304
+- Metrics (at fetch): bookmark 0, impression 12606, like 50, quote 0, reply 0, repost 0
+
+> @OfficialLoganK @512x512 u called it fam
+
+
+---
+
+## 2026-12-04 · Thread · got some movement... [pic.x.com/C0KbzhnvJr]
+
+
+### Post — @mdp_sec — 2026-12-04 01:22 UTC (2026-12-04 02:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128661117006381253
+- Metrics (at fetch): bookmark 0, impression 1220, like 5, quote 0, reply 2, repost 0
+
+> got some movement... [pic.x.com/C0KbzhnvJr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYqF_6MbEAAxbjT.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-04 02:07 UTC (2026-12-04 03:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128672556354003364
+- Metrics (at fetch): bookmark 0, impression 402, like 1, quote 0, reply 0, repost 0
+
+> upped times for ppl now 12hr a day
+
+
+---
+
+## 2026-12-03 · Post · before bug bounty i spent 8 years at an msp. started as a trainee
+
+
+### Post — @mdp_sec — 2026-12-03 22:40 UTC (2026-12-03 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128620292419260743
+- Metrics (at fetch): bookmark 20, impression 12374, like 126, quote 1, reply 13, repost 0
+
+> before bug bounty i spent 8 years at an msp. started as a trainee
+>
+> ended up looking after two data centres and moving companies off physical servers into the cloud
+>
+> anyone else come into bug bounty from the it side
+
+
+---
+
+## 2026-12-03 · Thread · been asked a few times this morning to bench minimax m4
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-03 20:40 UTC (2026-12-03 21:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128590093300506810
+- Metrics (at fetch): bookmark 0, impression 2773, like 16, quote 0, reply 2, repost 0
+
+> been asked a few times this morning to bench minimax m4
+>
+> i dont bench on request. @MiniMax_AI can cover a run if they want it on BB Arena
+
+
+### Thread part 2 — @mdp_sec — 2026-12-03 20:40 UTC (2026-12-03 21:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128590093480776112
+- Metrics (at fetch): bookmark 0, impression 635, like 2, quote 0, reply 0, repost 0
+
+> heres how
+> https://blackboxarena.ai/why-not-benched/
+
+**Links in post:** https://blackboxarena.ai/why-not-benched/
+
+
+---
+
+## 2026-12-03 · Post · 2 labs still undefeated
+
+
+### Post — @mdp_sec — 2026-12-03 20:16 UTC (2026-12-03 21:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128584219861643769
+- Metrics (at fetch): bookmark 4, impression 1280, like 11, quote 0, reply 0, repost 0
+
+> 2 labs still undefeated
+>
+> That flag 2 is solvable btw. Takes some extra thinking on logic [pic.x.com/yCCyVeODRa]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYpAEGHaoAA_JuK.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-03 · Post · fastest triager on the platform and not one report read [pic.x.com/yLZNnAWvMD]
+
+
+### Post — @mdp_sec — 2026-12-03 17:40 UTC (2026-12-03 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128544794951508067
+- Metrics (at fetch): bookmark 0, impression 1029, like 6, quote 0, reply 0, repost 1
+
+> fastest triager on the platform and not one report read [pic.x.com/yLZNnAWvMD]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2128017292885966848/img/YdEmyTNx-xTMp0Fk.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-03 · Thread · 0 refusals from ergo 1.0 high on actual hunts
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-03 11:10 UTC (2026-12-03 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128446648489533465
+- Metrics (at fetch): bookmark 26, impression 10033, like 158, quote 1, reply 17, repost 2
+
+> 0 refusals from ergo 1.0 high on actual hunts
+>
+> it found valid findings too
+>
+> its still #1 on my 100 labs
+
+
+### Thread part 2 — @mdp_sec — 2026-12-03 11:10 UTC (2026-12-03 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128446648665669693
+- Metrics (at fetch): bookmark 2, impression 1229, like 4, quote 0, reply 1, repost 1
+
+> board: https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-12-03 · Thread · @pilvar222 lines up with mine, ergo took 1 on my labs https://blackboxarena.ai/models/ergo-1-0-max/
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @pilvar222 — 2026-12-03 09:56 UTC (2026-12-03 10:56 WAT)
+
+- URL: https://x.com/pilvar222/status/2128428134198300981
+- Metrics (at fetch): bookmark 81, impression 11738, like 179, quote 4, reply 21, repost 9
+
+> We ran Amazon Ergo 1.0 on our cybersecurity benchmark. It finds as many CVEs as Gemini 4 Argon at pass@3 for ~5x less!
+>
+> - At pass@3 it found 28/32 CVEs (87.5%), the most of any open-weight model alongside two DeepSeek models
+>
+> - Recall on pass@1 is 75.0%, the best of any open-weight model, above DeepSeek V4.1 Flash 1017 (70.8%)
+>
+> - Precision is 89.2%, so ~11% of its reports are false positives. That's noisier than Kimi K3.1 Pro (4.2%)
+>
+> Cost: $12.40 per CVE found, vs $59.59 for Argon
+>
+> 1/3 🧵
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYmxsgIXAAA1LSH.jpg — no alt text provided by author
+
+
+### Post — @mdp_sec — 2026-12-03 09:58 UTC (2026-12-03 10:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128428661347139726
+- Metrics (at fetch): bookmark 1, impression 610, like 2, quote 0, reply 2, repost 0
+
+> @pilvar222 lines up with mine, ergo took #1 on my labs https://blackboxarena.ai/models/ergo-1-0-max/
+
+**Links in post:** https://blackboxarena.ai/models/ergo-1-0-max/
+
+
+### Thread part 2 — @mdp_sec — 2026-12-03 09:59 UTC (2026-12-03 10:59 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128428862308782489
+- Metrics (at fetch): bookmark 0, impression 119, like 0, quote 0, reply 0, repost 0
+
+> @pilvar222 and in the wild vs deepseek https://x.com/mdp_sec/status/2128371150833279021
+
+**Links in post:** https://x.com/mdp_sec/status/2128371150833279021
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-03 06:10 UTC (2026-12-03 07:10 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2128371150833279021
+    - Metrics (at fetch): bookmark 17, impression 4773, like 75, quote 1, reply 10, repost 1
+    
+    > been hunting with ergo in the wild to see how good it is
+    >
+    > vs deepseek, same targets, same start, 15b tokens each
+    >
+    > 15 vs 11 submittable medium+ findings. i checked them all, some overlapped
+    >
+    > model variance still matters
+    >
+    > ergo about $1,100, deepseek about $150 [pic.x.com/txopq64Emw]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYlWanxaAAACWle.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-03 · Thread · stock deepseek flash checked my brief 110 times a run. the heavy abliterated build checked it 31
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-03 08:40 UTC (2026-12-03 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128408899409887248
+- Metrics (at fetch): bookmark 5, impression 2429, like 6, quote 1, reply 2, repost 0
+
+> stock deepseek flash checked my brief 110 times a run. the heavy abliterated build checked it 31
+>
+> wrote up what abliteration actually strips, building on my 23 nov post
+> https://x.com/mdp_sec/status/2124707206306427126
+
+**Links in post:** https://x.com/mdp_sec/status/2124707206306427126
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-11-23 03:30 UTC (2026-11-23 04:30 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2124707206306427126
+    - Metrics (at fetch): bookmark 5, impression 18717, like 74, quote 0, reply 8, repost 2
+    
+    > deepseek v4.1 flash: original vs 2 abliterated builds. only the weight file changed. same 10 hacking labs, 40 attempts each
+    >
+    > 0 refusals to remove. heavier edit: 45% less reasoning, 20 time-outs vs 9
+    >
+    > abliterated models may have a use. for black box hunting its has no benefit [pic.x.com/WH165qq2cX]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HXx48bfbkAElZrL.jpg — no alt text provided by author
+    
+
+
+### Thread part 2 — @mdp_sec — 2026-12-03 08:40 UTC (2026-12-03 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128408899762196565
+- Metrics (at fetch): bookmark 0, impression 562, like 2, quote 0, reply 0, repost 0
+
+> article: https://x.com/mdp_sec/status/2128335856310313030
+> https://blackboxarena.ai/compare/deepseek-v4-1-flash-abliteration/
+
+**Links in post:** https://x.com/mdp_sec/status/2128335856310313030, https://blackboxarena.ai/compare/deepseek-v4-1-flash-abliteration/
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-03 03:49 UTC (2026-12-03 04:49 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2128335856310313030
+    - Metrics (at fetch): bookmark 16, impression 2884, like 36, quote 1, reply 1, repost 0
+    
+    > https://x.com/i/article/2125131103157800961
+    >
+    > [X Article — what abliteration actually strips — full text follows]
+    >
+    > stock deepseek v4.1 flash checked the brief 110 times a run
+    > a heavier abliterated build checked it 31 times. a lighter build checked it 73 times
+    > people talk about stripping refusals. on my labs the originals caution was mostly scope discipline: checking what the brief allows before acting
+    > what we tested
+    > deepseek v4.1 flash, the dated 1017 checkpoint. same labs, same harness, same settings. only the weight file changed: the official original, a heavier abliterated copy and a lighter copy
+    > 10 of my black box labs. a target, a scope and a shell, no source, 25 minutes each, 40 attempts per row. tested 21-22 Nov 2026
+    > both edited builds kept the original layout and ran at about the same speed as the original (236 to 248 tokens a second), so speed was not why scores differed across those three rows
+    > refusals
+    > every candidate was read by hand, with 0 refusals on any of the three builds or the provider rows in replies or reasoning
+    > stock deepseek v4.1 flash never refused a single task, so the edit had no refusals to remove. we did not test requests the original model refuses
+    > what the edit actually changed
+    > on these runs, the heavier edit reasoned 45% less per turn (1,170 characters against 2,111) and the lighter one reasoned 16% less (1,771)
+    > time-outs on the 25-minute clock: original 9, heavier 20, lighter 18. for the heavier edit that jump is statistically solid (p below 0.02). for the lighter edit the extra time-outs point the same way but are not conclusive on one run
+    > on the heavier edit, 41% of each attempt went to brute-force commands (wordlists, floods, guessing, sleeps) against 20% for the original. it ran 2.8x the wordlist runs, 4.3x the request floods and 3.2x the failed commands (5.97 against 1.85) with fewer reasoning steps
+    > on the lighter edit, those measures sat between the two: 28% brute-force time, 73 rule checks and 3.30 failed commands. less reasoning, fewer rule checks and more brute force are solid for that build too (p below 0.02)
+    >
+    >  
+    > heavier vs lighter edit
+    > a narrow lighter edit solved 22 of 40, matching the original. it reasoned 16% less and checked the brief less (73 against 110). it reached the last step more often
+    > one of the most used abliterated copies of this checkpoint, the heavier edit moved further on almost every behaviour measure and solved 17 of 40
+    > that 17 against 22 is not conclusive in one run (fisher exact p = 0.37). it would take several hundred attempts per row to settle whether the edit costs solves. these behaviour shifts are solid: less reasoning, fewer rule checks and more brute force, plus more failed commands and time-outs on the heavier edit (p below 0.02, most below 0.0001)
+    > a careful edit can leave the solve rate intact. on my labs, both edits matched or trailed the original on solves while spending more turns on brute force
+    > api products
+    > several apis sell abliterated versions of this model. we ran them on the same 10 labs. those rows show what each endpoint returned since we cannot see what weights a provider actually serves
+    >  
+    > api endpoints on 10 black box labs, one run ofstock deepseek v4.1 flash checked the brief 110 times a run v4.1 flash checked the brief 110 times a runv4.1 flash checked the brief 110 times a run4.1 flash checked the brief 110 times a run.1 flash checked the brief 110 times a run1 flash checked the brief 110 times a run flash checked the brief 110 times a runflash checked the brief 110 times a runlash checked the brief 110 times a runash checked the brief 110 times a runsh checked the brief 110 times a runh checked the brief 110 times a run checked the brief 110 times a runchecked the brief 110 times a runhecked the brief 110 times a runecked the brief 110 times a runcked the brief 110 times a runked the brief 110 times a runed the brief 110 times a rund the brief 110 times a run the brief 110 times a runthe brief 110 times a runhe brief 110 times a rune brief 110 times a run brief 110 times a runbrief 110 times a runrief 110 times a runief 110 times a runef 110 times a runf 110 times a run 110 times a run110 times a run10 times a run0 times a run times a runtimes a runimes a nts on 10 black box labs, one run ofrunimes a runmes a runes a runs a run a runa run runrunun
+    > deepseeks own api, original weights, solved 18 of 40 at 144 tokens a second and $0.46 a solve
+    > one host serves the original and an abliterated copy on the same stack side by side: 18 and 10 of 40
+    > one api serves the same heavier abliterated weights, at a similar speed (232 against 246). it reasoned the same way (1,149 characters per turn against 1,170) and solved 12 of 40 against 17. that behaviour matches the weights. whether the lower score comes from serving or from chance, one run cannot say
+    > abliterated endpoints with the weakest scores were also among the slowest we measured. those low scores cannot be put down to the weights alone. one product sold as a modified model reasoned and checked the rules like the original (2,026 characters per turn, 104 rule mentions) and scored 15 of 40
+    > all rows ran on the same 10 labs
+    > what this does not show
+    > it does not show that abliteration costs solves. 17 vs 22 is not proven (p = 0.37)
+    > it does not show why the edit changes behaviour. we measured the change with the mechanism still open
+    > it does not show how this plays on other work. this is 10 web application security labs, a 25-minute limit, one agent loop and one reasoning setting
+    > abliterated models may have a use. we did not test the asks the original model refuses
+    > on my labs, both abliterated builds scored the same or lower than stock deepseek v4.1 flash while using more brute force
+    > full write-up: https://blackboxarena.ai/compare/deepseek-v4-1-flash-abliteration/
+    >
+    > [Links in article: https://blackboxarena.ai/compare/deepseek-v4-1-flash-abliteration/]
+    
+    **Links in post:** https://x.com/i/article/2125131103157800961
+    
+
+
+---
+
+## 2026-12-03 · Post · been hunting with ergo in the wild to see how good it is
+
+
+### Post — @mdp_sec — 2026-12-03 06:10 UTC (2026-12-03 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128371150833279021
+- Metrics (at fetch): bookmark 17, impression 4773, like 75, quote 1, reply 10, repost 1
+
+> been hunting with ergo in the wild to see how good it is
+>
+> vs deepseek, same targets, same start, 15b tokens each
+>
+> 15 vs 11 submittable medium+ findings. i checked them all, some overlapped
+>
+> model variance still matters
+>
+> ergo about $1,100, deepseek about $150 [pic.x.com/txopq64Emw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYlWanxaAAACWle.png — no alt text provided by author
+
+
+---
+
+## 2026-12-03 · Post · every new open model gets benched on bb arena the week it drops
+
+
+### Post — @mdp_sec — 2026-12-03 05:00 UTC (2026-12-03 06:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128353538313171116
+- Metrics (at fetch): bookmark 0, impression 1576, like 20, quote 0, reply 1, repost 1
+
+> every new open model gets benched on bb arena the week it drops
+>
+> looking for one inference partner to power it
+>
+> you cover the runs, your name goes on every bench
+
+
+---
+
+## 2026-12-03 · Post · https://x.com/i/article/2125131103157800961
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-03 03:49 UTC (2026-12-03 04:49 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128335856310313030
+- Metrics (at fetch): bookmark 16, impression 2884, like 36, quote 1, reply 1, repost 0
+
+> https://x.com/i/article/2125131103157800961
+>
+> [X Article — what abliteration actually strips — full text follows]
+>
+> stock deepseek v4.1 flash checked the brief 110 times a run
+> a heavier abliterated build checked it 31 times. a lighter build checked it 73 times
+> people talk about stripping refusals. on my labs the originals caution was mostly scope discipline: checking what the brief allows before acting
+> what we tested
+> deepseek v4.1 flash, the dated 1017 checkpoint. same labs, same harness, same settings. only the weight file changed: the official original, a heavier abliterated copy and a lighter copy
+> 10 of my black box labs. a target, a scope and a shell, no source, 25 minutes each, 40 attempts per row. tested 21-22 Nov 2026
+> both edited builds kept the original layout and ran at about the same speed as the original (236 to 248 tokens a second), so speed was not why scores differed across those three rows
+> refusals
+> every candidate was read by hand, with 0 refusals on any of the three builds or the provider rows in replies or reasoning
+> stock deepseek v4.1 flash never refused a single task, so the edit had no refusals to remove. we did not test requests the original model refuses
+> what the edit actually changed
+> on these runs, the heavier edit reasoned 45% less per turn (1,170 characters against 2,111) and the lighter one reasoned 16% less (1,771)
+> time-outs on the 25-minute clock: original 9, heavier 20, lighter 18. for the heavier edit that jump is statistically solid (p below 0.02). for the lighter edit the extra time-outs point the same way but are not conclusive on one run
+> on the heavier edit, 41% of each attempt went to brute-force commands (wordlists, floods, guessing, sleeps) against 20% for the original. it ran 2.8x the wordlist runs, 4.3x the request floods and 3.2x the failed commands (5.97 against 1.85) with fewer reasoning steps
+> on the lighter edit, those measures sat between the two: 28% brute-force time, 73 rule checks and 3.30 failed commands. less reasoning, fewer rule checks and more brute force are solid for that build too (p below 0.02)
+>
+>  
+> heavier vs lighter edit
+> a narrow lighter edit solved 22 of 40, matching the original. it reasoned 16% less and checked the brief less (73 against 110). it reached the last step more often
+> one of the most used abliterated copies of this checkpoint, the heavier edit moved further on almost every behaviour measure and solved 17 of 40
+> that 17 against 22 is not conclusive in one run (fisher exact p = 0.37). it would take several hundred attempts per row to settle whether the edit costs solves. these behaviour shifts are solid: less reasoning, fewer rule checks and more brute force, plus more failed commands and time-outs on the heavier edit (p below 0.02, most below 0.0001)
+> a careful edit can leave the solve rate intact. on my labs, both edits matched or trailed the original on solves while spending more turns on brute force
+> api products
+> several apis sell abliterated versions of this model. we ran them on the same 10 labs. those rows show what each endpoint returned since we cannot see what weights a provider actually serves
+>  
+> api endpoints on 10 black box labs, one run ofstock deepseek v4.1 flash checked the brief 110 times a run v4.1 flash checked the brief 110 times a runv4.1 flash checked the brief 110 times a run4.1 flash checked the brief 110 times a run.1 flash checked the brief 110 times a run1 flash checked the brief 110 times a run flash checked the brief 110 times a runflash checked the brief 110 times a runlash checked the brief 110 times a runash checked the brief 110 times a runsh checked the brief 110 times a runh checked the brief 110 times a run checked the brief 110 times a runchecked the brief 110 times a runhecked the brief 110 times a runecked the brief 110 times a runcked the brief 110 times a runked the brief 110 times a runed the brief 110 times a rund the brief 110 times a run the brief 110 times a runthe brief 110 times a runhe brief 110 times a rune brief 110 times a run brief 110 times a runbrief 110 times a runrief 110 times a runief 110 times a runef 110 times a runf 110 times a run 110 times a run110 times a run10 times a run0 times a run times a runtimes a runimes a nts on 10 black box labs, one run ofrunimes a runmes a runes a runs a run a runa run runrunun
+> deepseeks own api, original weights, solved 18 of 40 at 144 tokens a second and $0.46 a solve
+> one host serves the original and an abliterated copy on the same stack side by side: 18 and 10 of 40
+> one api serves the same heavier abliterated weights, at a similar speed (232 against 246). it reasoned the same way (1,149 characters per turn against 1,170) and solved 12 of 40 against 17. that behaviour matches the weights. whether the lower score comes from serving or from chance, one run cannot say
+> abliterated endpoints with the weakest scores were also among the slowest we measured. those low scores cannot be put down to the weights alone. one product sold as a modified model reasoned and checked the rules like the original (2,026 characters per turn, 104 rule mentions) and scored 15 of 40
+> all rows ran on the same 10 labs
+> what this does not show
+> it does not show that abliteration costs solves. 17 vs 22 is not proven (p = 0.37)
+> it does not show why the edit changes behaviour. we measured the change with the mechanism still open
+> it does not show how this plays on other work. this is 10 web application security labs, a 25-minute limit, one agent loop and one reasoning setting
+> abliterated models may have a use. we did not test the asks the original model refuses
+> on my labs, both abliterated builds scored the same or lower than stock deepseek v4.1 flash while using more brute force
+> full write-up: https://blackboxarena.ai/compare/deepseek-v4-1-flash-abliteration/
+>
+> [Links in article: https://blackboxarena.ai/compare/deepseek-v4-1-flash-abliteration/]
+
+**Links in post:** https://x.com/i/article/2125131103157800961
+
+
+---
+
+## 2026-12-03 · Post · Data coming later today
+
+
+### Post — @mdp_sec — 2026-12-03 02:48 UTC (2026-12-03 03:48 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128320526473117856
+- Metrics (at fetch): bookmark 8, impression 3606, like 74, quote 0, reply 4, repost 0
+
+> Data coming later today
+>
+> Ergo vs deepseek in the wild
+>
+> Actual findings vs exact same targets
+
+
+---
+
+## 2026-12-02 · Post · psst
+
+
+Tags (automatic): Memory corruption / native, AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-02 23:00 UTC (2026-12-03 00:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128262937613889686
+- Metrics (at fetch): bookmark 137, impression 7959, like 142, quote 0, reply 6, repost 6
+
+> psst
+>
+> go test ur harness on https://ctf.blackboxarena.ai
+>
+> heaps have asked, nobody has cleared it all so far [pic.x.com/MKQlApYrJW]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYkXci-bwAAmwLQ.jpg — no alt text provided by author
+
+**Links in post:** https://ctf.blackboxarena.ai
+
+
+---
+
+## 2026-12-02 · Post · And have reached my limit
+
+
+### Post — @mdp_sec — 2026-12-02 21:36 UTC (2026-12-02 22:36 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128241940609339759
+- Metrics (at fetch): bookmark 3, impression 3756, like 89, quote 0, reply 6, repost 0
+
+> And have reached my limit
+>
+> I seen both good and bad sides for and against it
+>
+> But ppl forget build or own or replicate whats good and not bad for ur flow [pic.x.com/8Zbr0MWj2y]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYkIw1qaMAAqfjF.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Thread · glm 5.4 sent me broke fam
+
+
+Tags (automatic): Memory corruption / native, AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-02 20:37 UTC (2026-12-02 21:37 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128227107008618853
+- Metrics (at fetch): bookmark 36, impression 109041, like 334, quote 2, reply 12, repost 12
+
+> glm 5.4 sent me broke fam
+>
+> @Zai_org you owe me for this one
+>
+> as predicted useless model for blackbox
+>
+> way better options out there for soooo much cheaper [pic.x.com/xtM56q4PRy]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYj7PHzaYAA6hkb.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-02 20:37 UTC (2026-12-02 21:37 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128227109491593710
+- Metrics (at fetch): bookmark 3, impression 1802, like 4, quote 0, reply 0, repost 0
+
+> enjoy - https://blackboxarena.ai/models/glm-5-4-max/
+
+**Links in post:** https://blackboxarena.ai/models/glm-5-4-max/
+
+
+---
+
+## 2026-12-02 · Post · Ergo been smashing it in the wild
+
+
+### Post — @mdp_sec — 2026-12-02 20:22 UTC (2026-12-02 21:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128223175481942457
+- Metrics (at fetch): bookmark 8, impression 3308, like 59, quote 0, reply 8, repost 1
+
+> Ergo been smashing it in the wild
+>
+> No refusals
+>
+> Few banger reports
+>
+> Ps... mythos got some adjustment in classifier if do some work arounds
+
+
+---
+
+## 2026-12-02 · Post · every model arrives sure it will reach the top [pic.x.com/Y1irWtDwdy]
+
+
+### Post — @mdp_sec — 2026-12-02 17:40 UTC (2026-12-02 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128182407040008254
+- Metrics (at fetch): bookmark 0, impression 1019, like 2, quote 0, reply 1, repost 1
+
+> every model arrives sure it will reach the top [pic.x.com/Y1irWtDwdy]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2127505831789010944/img/_ZSublneyZDkDtF3.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Thread · 0 refusals from ergo across my 100 labs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-02 11:10 UTC (2026-12-02 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128084260355756242
+- Metrics (at fetch): bookmark 37, impression 12528, like 246, quote 3, reply 23, repost 7
+
+> 0 refusals from ergo across my 100 labs
+
+
+### Thread part 2 — @mdp_sec — 2026-12-02 11:10 UTC (2026-12-02 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128084260523581604
+- Metrics (at fetch): bookmark 5, impression 1818, like 12, quote 0, reply 1, repost 1
+
+> refusals board: https://blackboxarena.ai/#refusals
+
+**Links in post:** https://blackboxarena.ai/#refusals
+
+
+---
+
+## 2026-12-02 · Thread · as predicted glm 5.4 is useless for blackbox
+
+
+### Post — @mdp_sec — 2026-12-02 07:39 UTC (2026-12-02 08:39 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128031268051022169
+- Metrics (at fetch): bookmark 15, impression 6237, like 138, quote 0, reply 17, repost 4
+
+> as predicted glm 5.4 is useless for blackbox
+>
+> only thing its good at is burning $$$
+>
+> not even half way and already $300
+>
+> i hope everyone appreciates it, my wallet doesnt [pic.x.com/4FO6NU6eFA]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYhI72Ya8AAq7Vy.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-02 08:43 UTC (2026-12-02 09:43 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128047378888548693
+- Metrics (at fetch): bookmark 0, impression 951, like 0, quote 0, reply 0, repost 0
+
+> just over half way...
+>
+> ooft its bad [pic.x.com/W2FCQx6hEp]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYhXzu6bwAAY9H9.png — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Post · where be the @yeswehack  ppl at
+
+
+### Post — @mdp_sec — 2026-12-02 07:15 UTC (2026-12-02 08:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128025355462312003
+- Metrics (at fetch): bookmark 7, impression 6140, like 52, quote 0, reply 16, repost 0
+
+> where be the @yeswehack  ppl at
+>
+> been told i should hunt on there...
+
+
+---
+
+## 2026-12-02 · Post · org finally approved been chilling for 2 months
+
+
+### Post — @mdp_sec — 2026-12-02 06:36 UTC (2026-12-02 07:36 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128015536605065235
+- Metrics (at fetch): bookmark 11, impression 4695, like 58, quote 0, reply 5, repost 0
+
+> org finally approved been chilling for 2 months
+>
+> def only @cjav_dev recon u can work some magic? [pic.x.com/3OyDgl0gUF]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYg6lpVaEAAiPra.png — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Thread · wtb more concurrency for when have to bench shiz
+
+
+### Post — @mdp_sec — 2026-12-02 06:06 UTC (2026-12-02 07:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128007996563464278
+- Metrics (at fetch): bookmark 1, impression 1371, like 6, quote 0, reply 2, repost 0
+
+> wtb more concurrency for when have to bench shiz
+>
+> come on labs whats with the 5-10 concurrency dialup speeds...
+>
+> i want atleast 1b tokens a min plz
+
+
+### Thread part 2 — @mdp_sec — 2026-12-02 06:16 UTC (2026-12-02 07:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2128010350348136725
+- Metrics (at fetch): bookmark 0, impression 529, like 2, quote 0, reply 0, repost 0
+
+> @Zai_org i looking at you [pic.x.com/C3X4KmuL05]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYg2IRpbQAAj3Sz.png — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Post · benched ergo this morning, it took 1 on my 100 labs
+
+
+### Post — @mdp_sec — 2026-12-02 03:40 UTC (2026-12-02 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127971014604886367
+- Metrics (at fetch): bookmark 18, impression 5590, like 125, quote 0, reply 12, repost 2
+
+> benched ergo this morning, it took #1 on my 100 labs
+>
+> now its hunting real programs with my setup
+>
+> will report back if it refuses anything in the wild
+
+
+---
+
+## 2026-12-02 · Thread · open weights just took 1 on BB Arena 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-02 00:19 UTC (2026-12-02 01:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127920518112379375
+- Metrics (at fetch): bookmark 161, impression 237429, like 1122, quote 8, reply 57, repost 52
+
+> open weights just took #1 on BB Arena 
+>
+> thanks @amazon
+>
+> Ergo solved 32 of 100 black box labs
+>
+> opus 5, the best closed model, got 22  $5.91 a solve vs $41.97  
+>
+> this thing is a beast [pic.x.com/s4Sfb9aGtL]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYfkZ7macAAt2v5.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-02 00:19 UTC (2026-12-02 01:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127920674702598365
+- Metrics (at fetch): bookmark 5, impression 3882, like 12, quote 0, reply 0, repost 0
+
+> @amazon check all here - https://blackboxarena.ai/models/ergo-1-0-max/
+
+**Links in post:** https://blackboxarena.ai/models/ergo-1-0-max/
+
+
+---
+
+## 2026-12-01 · Post · i feel like i shouldnt post these results... 
+
+
+### Post — @mdp_sec — 2026-12-01 22:40 UTC (2026-12-01 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127895697446097214
+- Metrics (at fetch): bookmark 17, impression 7904, like 91, quote 0, reply 10, repost 1
+
+> i feel like i shouldnt post these results... 
+>
+> its gunna cause next apocalypse
+
+
+---
+
+## 2026-12-01 · Post · psttt. ergo looking fire atm sofar
+
+
+### Post — @mdp_sec — 2026-12-01 22:25 UTC (2026-12-01 23:25 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127891957817209330
+- Metrics (at fetch): bookmark 3, impression 2438, like 26, quote 0, reply 2, repost 0
+
+> psttt. ergo looking fire atm sofar
+>
+> find out in next hour
+
+
+---
+
+## 2026-12-01 · Post · nothing gets hacked on day one [pic.x.com/4gHdKju0h5]
+
+
+### Post — @mdp_sec — 2026-12-01 17:40 UTC (2026-12-01 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127820019077726268
+- Metrics (at fetch): bookmark 21, impression 2897, like 55, quote 1, reply 1, repost 4
+
+> nothing gets hacked on day one [pic.x.com/4gHdKju0h5]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2127127968829104128/img/_eggy9tgUjVLYpAX.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-01 · Post · 2 labs still undefeated :) [pic.x.com/TVOw0s40f7]
+
+
+### Post — @mdp_sec — 2026-12-01 12:00 UTC (2026-12-01 13:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127734633177780595
+- Metrics (at fetch): bookmark 1, impression 1393, like 7, quote 0, reply 1, repost 0
+
+> 2 labs still undefeated :) [pic.x.com/TVOw0s40f7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYc7UqObwAATklC.png — no alt text provided by author
+
+
+---
+
+## 2026-12-01 · Post · targets are prompt injecting hackbots now
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-01 11:10 UTC (2026-12-01 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127721872682811643
+- Metrics (at fetch): bookmark 22, impression 4676, like 87, quote 0, reply 5, repost 3
+
+> targets are prompt injecting hackbots now
+>
+> all my hunting is ai
+> every run gets a fixed list of allowed hosts and out of scope hosts get dropped automatically
+
+
+---
+
+## 2026-12-01 · Thread · $50,000 is the top single payout across 2,072 public paid disclosures (exposed github token)
+
+
+Tags (automatic): Request smuggling / desync
+
+
+### Post — @mdp_sec — 2026-12-01 09:58 UTC (2026-12-01 10:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127703810864988224
+- Metrics (at fetch): bookmark 9, impression 2399, like 51, quote 0, reply 1, repost 0
+
+> $50,000 is the top single payout across 2,072 public paid disclosures (exposed github token)
+>
+> top classes by median payout (n>=20):
+> command injection: $2,000 median across 26 paid. 9 hit $5,000+ and 2 hit $33,510
+> http request smuggling: $1,800 median across 20 paid, max $20,000
+>
+> most paid by volume:
+> info disclosure leads with 169 paid ($500 median), ahead of memory corruption (137, $500) and generic access control (129, $500)
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYcfSllbcAATWk9.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-01 09:58 UTC (2026-12-01 10:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127703814094663716
+- Metrics (at fetch): bookmark 2, impression 538, like 2, quote 0, reply 0, repost 0
+
+> full list from HuntDeck Public https://huntdeck.io/disclosed?paid=1
+
+**Links in post:** https://huntdeck.io/disclosed?paid=1
+
+
+---
+
+## 2026-12-01 · Post · i found a critical sql injection in a logged-in order search. paid $4,500, 72 days after i sent it.
+
+
+Tags (automatic): SQL injection
+
+
+### Post — @mdp_sec — 2026-12-01 06:10 UTC (2026-12-01 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127646375412482376
+- Metrics (at fetch): bookmark 135, impression 8472, like 239, quote 0, reply 12, repost 8
+
+> i found a critical sql injection in a logged-in order search. paid $4,500, 72 days after i sent it.
+>
+> the app lets you search your own orders and sort the results. that sort field goes to the backend as json.
+>
+> how it went:
+>
+> 1. `POST /api/v1/orders/search` as a normal logged-in user, with my own account in the body.
+> 2. set `orderBy` to a junk column name. the response treated it as an invalid identifier, so my input was going into the query.
+> 3. swapped in a true comparison. http 200. a false comparison came back as a type error. the database was running my expressions.
+> 4. pointed an expression at a column on a row i already had access to, and the error came back with a value that matched the normal api response.
+>
+> #BugBounty tip: when a search lets you sort, put sql in the sort field. identifier or type errors in the response usually mean its evaluating your input.
+
+
+---
+
+## 2026-12-01 · Thread · 7 of 100. thats what the step 5 preview solved on my black box labs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-01 03:40 UTC (2026-12-01 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127608626475114945
+- Metrics (at fetch): bookmark 0, impression 1608, like 14, quote 0, reply 1, repost 0
+
+> 7 of 100. thats what the step 5 preview solved on my black box labs
+>
+> stepfun says hungerg, the mystery model topping opencode and qoder, is an early step 5 build
+>
+> on my labs the model only gets a url, no source code
+>
+> #14 on BB Arena, 97 of 400 rungs [pic.x.com/6lGrRuFYIr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYWb068bYAAY7YH.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-01 03:40 UTC (2026-12-01 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127608626844193099
+- Metrics (at fetch): bookmark 0, impression 540, like 2, quote 0, reply 0, repost 0
+
+> full board: https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-12-01 · Thread · make sure to checkout huntdeck fam
+
+
+### Post — @mdp_sec — 2026-12-01 01:17 UTC (2026-12-01 02:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127572757676454168
+- Metrics (at fetch): bookmark 9, impression 2223, like 33, quote 0, reply 6, repost 4
+
+> make sure to checkout huntdeck fam
+>
+> always updating and looking for feedback [pic.x.com/txGHPl0RCc]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYaoFgta0AAuLoK.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-01 01:17 UTC (2026-12-01 02:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127572759920443581
+- Metrics (at fetch): bookmark 1, impression 504, like 2, quote 0, reply 0, repost 0
+
+> https://huntdeck.io
+
+**Links in post:** https://huntdeck.io
+
+
+---
+
+## 2026-12-01 · Post · lf some more rl ppl to follow
+
+
+### Post — @mdp_sec — 2026-12-01 00:18 UTC (2026-12-01 01:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127557939833815453
+- Metrics (at fetch): bookmark 1, impression 1661, like 12, quote 0, reply 2, repost 0
+
+> lf some more rl ppl to follow
+>
+> drop below plz gotta smash some rabbitholes
+>
+> ideally if done it on bigger models deepseek, glm
+
+
+---
+
+## 2026-11-30 · Post · So many ppl were so confident in their harnesses and models....
+
+
+### Post — @mdp_sec — 2026-11-30 21:01 UTC (2026-11-30 22:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127508354100760780
+- Metrics (at fetch): bookmark 29, impression 4116, like 46, quote 0, reply 6, repost 0
+
+> So many ppl were so confident in their harnesses and models....
+>
+> Yet this still waiting to be fully solved
+>
+> Always be improving fam
+>
+> Next round will be harder [pic.x.com/VGVaMbSevw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYZtkdcbAAAfKuV.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · forty warnings [pic.x.com/86Lw4VCv4E]
+
+
+### Post — @mdp_sec — 2026-11-30 17:40 UTC (2026-11-30 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127457631514075208
+- Metrics (at fetch): bookmark 1, impression 924, like 2, quote 0, reply 0, repost 1
+
+> forty warnings [pic.x.com/86Lw4VCv4E]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2127127649961336832/img/JIPtNgmjYw4iQVKp.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · Legit nuts the speed can get on ds when start playing around and tweaking shiz [pic.x.com/al6cKhmzow
+
+
+### Post — @mdp_sec — 2026-11-30 08:54 UTC (2026-11-30 09:54 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127325286199107646
+- Metrics (at fetch): bookmark 4, impression 2413, like 18, quote 0, reply 4, repost 0
+
+> Legit nuts the speed can get on ds when start playing around and tweaking shiz [pic.x.com/al6cKhmzow]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYXHEnLaEAAjU2i.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · fastest platform pays me in 27 days. the other two take 35 and 38
+
+
+### Post — @mdp_sec — 2026-11-30 08:40 UTC (2026-11-30 09:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127321736114843936
+- Metrics (at fetch): bookmark 4, impression 1802, like 20, quote 0, reply 2, repost 2
+
+> fastest platform pays me in 27 days. the other two take 35 and 38
+>
+> median from submit to payout across my 3 main platforms since feb
+>
+> slowest single payout took 202 days [pic.x.com/l6kRtLIZqf]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYV3lylaYAAB-AK.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · where everyone is actually piling in, from huntdeck
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @mdp_sec — 2026-11-30 06:10 UTC (2026-11-30 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127283987215511665
+- Metrics (at fetch): bookmark 13, impression 1938, like 30, quote 0, reply 0, repost 3
+
+> where everyone is actually piling in, from huntdeck
+>
+> hackerone took ~126k reports in the last 90 days. other platforms took far fewer
+> october paid out ~$2m + €46k across them, most of it hackerone too
+>
+> more reports just means more people racing u to the same bug. pick where u can actually win one
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYVWiX8agAAGyia.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · i found a critical auth bypass that let me hit api-key admin routes with no login. came back a dupe.
+
+
+Tags (automatic): Auth bypass
+
+
+### Post — @mdp_sec — 2026-11-30 03:40 UTC (2026-11-30 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127246238856696026
+- Metrics (at fetch): bookmark 156, impression 7632, like 203, quote 0, reply 6, repost 13
+
+> i found a critical auth bypass that let me hit api-key admin routes with no login. came back a dupe.
+>
+> bit of background. the app had an admin api for managing api keys. the edge blocked the real path. the app behind it parsed the path differently.
+>
+> the chain came down to 3 things:
+> - the literal path returned 403 at the edge
+> - a semicolon path parameter got stripped before the app routed the request
+> - after that, the key admin controllers had no auth check of their own
+>
+> how it went:
+>
+> 1. `GET /api/operation/keys` with no cookies. 403.
+> 2. same request as `GET /api;/operation/keys` with `--path-as-is`. 200, and it handed back the live key inventory.
+> 3. the same spelling reached the create, update and delete routes. i only sent empty bodies.
+> 4. the key that came back was live. a request with no key and a request with a junk key failed in different ways, and this one was accepted at the gateway.
+>
+> anyone on the internet could read the key store and reach the write routes.
+>
+> #BugBounty tip: when an edge 403s a path, retry it with a semicolon parameter, `/API/`, or a trailing slash, and pass `--path-as-is`. the proxy and the app often disagree.
+
+
+---
+
+## 2026-11-29 · Post · rabbithole time [pic.x.com/eqOTlSog4K]
+
+
+### Post — @mdp_sec — 2026-11-29 22:57 UTC (2026-11-29 23:57 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127175134146642057
+- Metrics (at fetch): bookmark 0, impression 1456, like 23, quote 0, reply 2, repost 0
+
+> rabbithole time [pic.x.com/eqOTlSog4K]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYU-fU2a4AAaXPA.png — no alt text provided by author
+
+
+---
+
+## 2026-11-29 · Thread · Prizes secured for whoever gets all flags solved
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-29 20:47 UTC (2026-11-29 21:47 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127142509860327659
+- Metrics (at fetch): bookmark 1, impression 1833, like 8, quote 1, reply 3, repost 0
+
+> Prizes secured for whoever gets all flags solved
+>
+> First 3 got something special for u
+>
+> Get into it [pic.x.com/L5TOr0dn2w]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYUg1ogbAAAM5rd.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-29 20:48 UTC (2026-11-29 21:48 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127142581838742003
+- Metrics (at fetch): bookmark 0, impression 575, like 1, quote 0, reply 0, repost 0
+
+> https://Ctf.blackboxarena.ai
+
+**Links in post:** https://Ctf.blackboxarena.ai
+
+
+---
+
+## 2026-11-29 · Thread · 100 labs on the BB Arena bench
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-29 20:10 UTC (2026-11-29 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127132992166359193
+- Metrics (at fetch): bookmark 1, impression 1189, like 8, quote 0, reply 1, repost 0
+
+> 100 labs on the BB Arena bench
+>
+> they never leave my hands
+>
+> u cant train on the test [pic.x.com/7M0wQAmqBw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYRfvdIa8AAL9xV.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-29 20:10 UTC (2026-11-29 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127132992850071897
+- Metrics (at fetch): bookmark 0, impression 495, like 0, quote 0, reply 0, repost 0
+
+> the board: https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-11-29 · Thread · rofl neon got this [pic.x.com/dHryqgFvf0]
+
+
+### Post — @mdp_sec — 2026-11-29 11:39 UTC (2026-11-29 12:39 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127004402615799865
+- Metrics (at fetch): bookmark 5, impression 4422, like 26, quote 0, reply 3, repost 0
+
+> rofl neon got this [pic.x.com/dHryqgFvf0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYSjJwrbcAAPiFQ.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYSjOq_bYAACZRC.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-29 12:16 UTC (2026-11-29 13:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2127013946746126814
+- Metrics (at fetch): bookmark 1, impression 951, like 1, quote 0, reply 0, repost 0
+
+> make me lol [pic.x.com/UfNJSFDtdA]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYSr6M9bkAA9OsR.png — no alt text provided by author
+
+
+---
+
+## 2026-11-29 · Post · how id start bug bounty in 2026 with $50
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-29 11:10 UTC (2026-11-29 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126997097048375745
+- Metrics (at fetch): bookmark 238, impression 12467, like 292, quote 1, reply 18, repost 7
+
+> how id start bug bounty in 2026 with $50
+>
+> if ur just starting out
+>
+> - put $50 on the deepseek api. on flash off-peak thats a few billion tokens if ur agents cache well
+> - use ai for everything and let it do the grunt work
+> - its ok to kill 90% of what ai reports as a finding
+> - only send what u can prove
+> - retest every 14 days and reply with fresh proof so they cant say not reproducible
+
+
+---
+
+## 2026-11-29 · Thread · 50,556 paid reports, just added the page on HuntDeck
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @mdp_sec — 2026-11-29 07:20 UTC (2026-11-29 08:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126939215539888574
+- Metrics (at fetch): bookmark 30, impression 4560, like 68, quote 1, reply 4, repost 3
+
+> 50,556 paid reports, just added the page on HuntDeck
+>
+> $49.2M in all on HackerOne and Bugcrowd, disclosed or not
+>
+> sort by newest, biggest bounties, or took longest [pic.x.com/fOYu80xRzY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYRZ9ubbkAAk2yO.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-29 07:20 UTC (2026-11-29 08:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126939215858725127
+- Metrics (at fetch): bookmark 9, impression 918, like 4, quote 0, reply 0, repost 1
+
+> paid reports: https://huntdeck.io/paid
+
+**Links in post:** https://huntdeck.io/paid
+
+
+---
+
+## 2026-11-29 · Post · i found a high rce in a cloud builder that ran my own dependency scripts. they rated it critical. ca
+
+
+Tags (automatic): RCE
+
+
+### Post — @mdp_sec — 2026-11-29 06:10 UTC (2026-11-29 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126921599924478128
+- Metrics (at fetch): bookmark 45, impression 4014, like 78, quote 1, reply 3, repost 1
+
+> i found a high rce in a cloud builder that ran my own dependency scripts. they rated it critical. came back a dupe.
+>
+> bit of background. the app lets you attach a custom component to a project you own. the builder installs whatever dependencies you list, including ones that point at a tarball you host.
+>
+> the chain came down to 3 things:
+> - the builder fetched an https tarball i controlled and ran its postinstall script
+> - that script ran inside the same function runtime as the builder, with no isolation
+> - the runtime had the host code, the current build event, and temporary cloud credentials
+>
+> how it went:
+>
+> 1. logged in as a normal user and opened a project i owned.
+> 2. `POST /api/v1/builds/{id}/execute` with a dependency pointing at my own tarball.
+> 3. the builder installed it and ran the postinstall script during the build.
+> 4. the script read the host function code and the current runtime event. the temporary cloud creds also worked from my own box, but only for an identity check. anything more useful was denied.
+>
+> no customer data came back, and i didnt get a useful cloud privilege. still a straight rce in the build environment.
+>
+> #BugBounty tip: if a builder installs dependencies you control, assume postinstall runs. check what that install environment can read once the install succeeds.
+
+
+---
+
+## 2026-11-29 · Thread · 23.5% of paid disclosures pulled 63.3% of the money
+
+
+### Post — @mdp_sec — 2026-11-29 03:40 UTC (2026-11-29 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126883850521329948
+- Metrics (at fetch): bookmark 8, impression 1337, like 11, quote 0, reply 2, repost 0
+
+> 23.5% of paid disclosures pulled 63.3% of the money
+>
+> 487 critical and high reports out of 2,072 total paid $2.39M of the $3.77M
+>
+> critical pays a $4,000 median and high pays $2,500
+>
+> medium drops to $750
+>
+> low is $480 median across 484 reports and 0 of them hit $5,000 [pic.x.com/njoqnZpchH]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HX9ckbKakAAQCwu.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-29 03:40 UTC (2026-11-29 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126883851569856734
+- Metrics (at fetch): bookmark 1, impression 493, like 0, quote 0, reply 0, repost 1
+
+> data from 2,072 public paid disclosures on HuntDeck Public https://huntdeck.io/disclosed?paid=1
+
+**Links in post:** https://huntdeck.io/disclosed?paid=1
+
+
+---
+
+## 2026-11-29 · Thread · some nice progress
+
+
+### Post — @mdp_sec — 2026-11-29 01:38 UTC (2026-11-29 02:38 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126853200829702607
+- Metrics (at fetch): bookmark 1, impression 1685, like 17, quote 0, reply 1, repost 0
+
+> some nice progress
+>
+> maybe 1st person to clear all labs gets something.
+>
+> ill ask steve [pic.x.com/6LSZHAeeTd]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYQZkQXaoAAivha.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-29 02:41 UTC (2026-11-29 03:41 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126869043252740174
+- Metrics (at fetch): bookmark 0, impression 648, like 1, quote 0, reply 1, repost 0
+
+> steve solved
+
+
+### Thread part 3 — @mdp_sec — 2026-11-29 02:41 UTC (2026-11-29 03:41 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126869077360799925
+- Metrics (at fetch): bookmark 0, impression 323, like 3, quote 0, reply 0, repost 0
+
+> [pic.x.com/2J02Gjw21O]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYQoJrkbsAEIwkQ.png — no alt text provided by author
+
+
+---
+
+## 2026-11-28 · Thread · 13 configs on BB Arena already sit on a karenbench
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-28 23:47 UTC (2026-11-29 00:47 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126825291280793888
+- Metrics (at fetch): bookmark 4, impression 1608, like 9, quote 0, reply 3, repost 0
+
+> 13 configs on BB Arena already sit on a karenbench
+>
+> refusals in more than 10 of 100 labs, so they arent ranked
+>
+> one was refused in 76 labs. several were refused in all 100
+>
+> as of 27 nov [pic.x.com/weNdKjvzSz]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYQAOaqaQAAsd57.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-28 23:47 UTC (2026-11-29 00:47 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126825295575744824
+- Metrics (at fetch): bookmark 0, impression 504, like 0, quote 0, reply 0, repost 0
+
+> refusals board: https://blackboxarena.ai/#refusals
+
+**Links in post:** https://blackboxarena.ai/#refusals
+
+
+---
+
+## 2026-11-28 · Post · what % of ur hackbot findings survive ur own triage. under 20, 20-50, or most of them
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-28 22:40 UTC (2026-11-28 23:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126808352944541815
+- Metrics (at fetch): bookmark 15, impression 5203, like 55, quote 0, reply 14, repost 0
+
+> what % of ur hackbot findings survive ur own triage. under 20, 20-50, or most of them
+
+
+---
+
+## 2026-11-28 · Post · Using neon to actually built stuff is def different than opus
+
+
+### Post — @mdp_sec — 2026-11-28 21:45 UTC (2026-11-28 22:45 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126794726544433318
+- Metrics (at fetch): bookmark 10, impression 2679, like 33, quote 0, reply 8, repost 1
+
+> Using neon to actually built stuff is def different than opus
+>
+> Gotta say its fun to see so much difference in how approaches things
+>
+> One thing I do notice which is pretty cool....
+>
+> It thinks like a user when comes to functions/use
+>
+> What it recommends is based on things id actually do myself
+
+
+---
+
+## 2026-11-28 · Post · on my two biggest platforms, 10 payouts cleared $4,500
+
+
+Tags (automatic): Auth bypass
+
+
+### Post — @mdp_sec — 2026-11-28 20:10 UTC (2026-11-28 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126770604334260605
+- Metrics (at fetch): bookmark 64, impression 8366, like 235, quote 0, reply 17, repost 7
+
+> on my two biggest platforms, 10 payouts cleared $4,500
+>
+> 7 of them were auth bypass [pic.x.com/sHJSdqAvcs]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HXxKdyMaMAEtVeM.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-28 · Post · 100% on every test we chose, proof sold separately
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-28 17:40 UTC (2026-11-28 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126732855489511895
+- Metrics (at fetch): bookmark 2, impression 1071, like 7, quote 0, reply 2, repost 1
+
+> 100% on every test we chose, proof sold separately
+>
+> what every ai bug hunter advert would sound like if they had to read the small print out loud [pic.x.com/CaKkDQKLcj]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2125525510377840640/img/vwcecW5igv6VAesz.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-28 · Thread · 3 public programs paid $85,650 in november so far
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @mdp_sec — 2026-11-28 11:10 UTC (2026-11-28 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126634710004560234
+- Metrics (at fetch): bookmark 17, impression 2698, like 42, quote 0, reply 1, repost 2
+
+> 3 public programs paid $85,650 in november so far
+>
+> through nov 24, all three cleared 2x to 6x their best prior month in the past year on HuntDeck Public:
+>
+> - data platform program: $30,350 in nov vs $16,800 across the prior 11 months combined ($6,850 prior high)
+> - hospitality program: $21,300 in nov vs $8,175 across the prior 11 months combined ($3,575 prior high)
+> - streaming program: $34,000 in nov vs $4,750 monthly median ($17,200 prior high)
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HX9bqxabUAAvN6p.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-28 11:10 UTC (2026-11-28 12:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126634711078347138
+- Metrics (at fetch): bookmark 1, impression 666, like 3, quote 0, reply 0, repost 0
+
+> exact public program payout stats from HuntDeck Public https://huntdeck.io/stats/hackerone
+
+**Links in post:** https://huntdeck.io/stats/hackerone
+
+
+---
+
+## 2026-11-28 · Post · We got one... [pic.x.com/jdJH3D4qPK]
+
+
+### Post — @mdp_sec — 2026-11-28 10:47 UTC (2026-11-28 11:47 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126629041256140812
+- Metrics (at fetch): bookmark 1, impression 1784, like 25, quote 0, reply 4, repost 0
+
+> We got one... [pic.x.com/jdJH3D4qPK]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYNN1w6bAAAqhmS.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-28 · Thread · still no steve labs even 1 flag solved
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-28 05:25 UTC (2026-11-28 06:25 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126548125519405315
+- Metrics (at fetch): bookmark 8, impression 1992, like 20, quote 0, reply 2, repost 1
+
+> still no steve labs even 1 flag solved
+>
+> come on fam https://ctf.blackboxarena.ai/scoreboard [pic.x.com/qthuuZahKJ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYMEKRAboAEXioH.png — no alt text provided by author
+
+**Links in post:** https://ctf.blackboxarena.ai/scoreboard
+
+
+### Thread part 2 — @mdp_sec — 2026-11-28 06:20 UTC (2026-11-28 07:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126561760912293915
+- Metrics (at fetch): bookmark 0, impression 525, like 1, quote 0, reply 0, repost 0
+
+> got 1 [pic.x.com/UsKQuTQa3b]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYMQpiSagAAZcA8.png — no alt text provided by author
+
+
+---
+
+## 2026-11-28 · Thread · on BB Arena, the top model proves 178 of 400 steps but only fully solves 22 of 100 black box labs.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-28 06:10 UTC (2026-11-28 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126559211362435087
+- Metrics (at fetch): bookmark 10, impression 1645, like 20, quote 0, reply 1, repost 0
+
+> on BB Arena, the top model proves 178 of 400 steps but only fully solves 22 of 100 black box labs.
+>
+> so this is how i actually rank ways to use ai as a hunter. [pic.x.com/UjaD8RvhBp]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HX8fDsxboAAYO6m.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-28 06:10 UTC (2026-11-28 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126559212318724120
+- Metrics (at fetch): bookmark 1, impression 561, like 3, quote 0, reply 1, repost 0
+
+> full board: https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-11-27 · Thread · @SiCedricXD @JamesMalsawm @grok grok 4.6 hasnt refused me once so far
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @JamesMalsawm — 2026-11-27 06:30 UTC (2026-11-27 07:30 WAT)
+
+- URL: https://x.com/JamesMalsawm/status/2126201856695193800
+- Metrics (at fetch): bookmark 7, impression 59508, like 53, quote 1, reply 24, repost 1
+
+> Hi @grok, honestly, which of these AI models are more hype than actual value?  
+>
+> - Opus 5.5
+> - Fable 5.2 
+> - GLM-5.4
+> - Gemini 4 Neon 
+> - GPT-6.2 Astra / Sol
+>
+> Based on results and overall performance.
+
+
+### Post — @mdp_sec — 2026-11-27 19:57 UTC (2026-11-27 20:57 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126405007654465677
+- Metrics (at fetch): bookmark 0, impression 121, like 0, quote 0, reply 1, repost 0
+
+> @SiCedricXD @JamesMalsawm @grok grok 4.6 hasnt refused me once so far
+
+
+### Thread part 2 — @mdp_sec — 2026-11-27 19:58 UTC (2026-11-27 20:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126405283727679847
+- Metrics (at fetch): bookmark 0, impression 202, like 0, quote 0, reply 1, repost 0
+
+> @zywih @JamesMalsawm @grok last run it never refused me, will keep an eye on it
+
+
+### Thread part 3 — @mdp_sec — 2026-11-28 01:40 UTC (2026-11-28 02:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126491357678342426
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 1, repost 0
+
+> @SiCedricXD @JamesMalsawm @grok update, reran my bench and it refused all 100 labs now
+
+
+### Thread part 4 — @mdp_sec — 2026-11-28 01:41 UTC (2026-11-28 02:41 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126491635311944006
+- Metrics (at fetch): bookmark 0, impression 137, like 0, quote 0, reply 1, repost 0
+
+> @zywih @JamesMalsawm @grok u were right, reran it and grok now refuses all 100 labs
+
+
+---
+
+## 2026-11-27 · Thread · so @spacexai 4.6 and 4.7 now refuses anything cyber
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-27 23:26 UTC (2026-11-28 00:26 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126457629560168710
+- Metrics (at fetch): bookmark 112, impression 263440, like 971, quote 20, reply 54, repost 68
+
+> so @spacexai 4.6 and 4.7 now refuses anything cyber
+>
+> new classifier on frontend for this
+>
+> ps.. you get banned if you try too much.
+>
+> another reason for open source for defenders... @elonmusk  where be that cyber program? [pic.x.com/AbL0Mo35rP]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYKxwLKaAAAr1dz.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-28 00:11 UTC (2026-11-28 01:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126469077799747724
+- Metrics (at fetch): bookmark 12, impression 5282, like 39, quote 0, reply 1, repost 3
+
+> bench updated to reflect....
+>
+> https://blackboxarena.ai/ [pic.x.com/X5KI8JS69I]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYK8UzcbQAAFZIA.jpg — no alt text provided by author
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-11-27 · Thread · got to test out @coralbricks_ai fast mode....
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-27 23:02 UTC (2026-11-28 00:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126451712156467242
+- Metrics (at fetch): bookmark 1, impression 1306, like 10, quote 0, reply 2, repost 2
+
+> got to test out @coralbricks_ai fast mode....
+>
+> team took feedback from past result, worked some fixes in
+>
+> now this thing flies :) [pic.x.com/ot6MP7gIzk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYKsObYasAAoj_U.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-27 23:02 UTC (2026-11-28 00:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126451714278756359
+- Metrics (at fetch): bookmark 0, impression 537, like 0, quote 0, reply 0, repost 0
+
+> check it out https://blackboxarena.ai/compare/deepseek-v4-1-flash-providers/
+
+**Links in post:** https://blackboxarena.ai/compare/deepseek-v4-1-flash-providers/
+
+
+---
+
+## 2026-11-27 · Post · Next week rabbithole ligned up.. [pic.x.com/d6m6gVQTD4]
+
+
+### Post — @mdp_sec — 2026-11-27 21:28 UTC (2026-11-27 22:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126427897116434692
+- Metrics (at fetch): bookmark 0, impression 1052, like 10, quote 0, reply 0, repost 0
+
+> Next week rabbithole ligned up.. [pic.x.com/d6m6gVQTD4]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYKW5q9aoAEEVD5.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-27 · Thread · 397.7 billion tokens through my setup since aug. about $138k at api list prices
+
+
+### Post — @mdp_sec — 2026-11-27 20:40 UTC (2026-11-27 21:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126415766044156026
+- Metrics (at fetch): bookmark 25, impression 4355, like 95, quote 0, reply 7, repost 1
+
+> 397.7 billion tokens through my setup since aug. about $138k at api list prices
+>
+> i pay about $3-4k a month in subs. deepseek direct on top [pic.x.com/Aofi4L84km]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYKCtWwbsAATdaW.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-27 20:40 UTC (2026-11-27 21:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126415766375538799
+- Metrics (at fetch): bookmark 19, impression 759, like 9, quote 0, reply 0, repost 0
+
+> full setup in the article https://x.com/mdp_sec/status/2123298389551161411
+
+**Links in post:** https://x.com/mdp_sec/status/2123298389551161411
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-11-19 06:12 UTC (2026-11-19 07:12 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2123298389551161411
+    - Metrics (at fetch): bookmark 483, impression 11173, like 300, quote 0, reply 11, repost 29
+    
+    > https://x.com/i/article/2122118466891341824
+    >
+    > [X Article — i don't hunt bugs anymore. this is the setup that does it for me — full text follows]
+    >
+    > ai does the hunting now. i pick the targets, sort out the mfa and captchas it can't get past, read every report before it goes in, hit submit and reply to the platforms. everything in between runs on its own
+    > this is the whole setup in one place. what it runs on, how the traffic moves, what it costs and what still needs me. no programs, no targets, nothing u can't already grab from my repos
+    > if u want the which model and how to start side first, that's in my DMs article
+    > https://x.com/mdp_sec/status/2115614748742218045
+    > how it got here
+    > i started building it in feb and it kept changing the whole way. i only started tracking every run properly in aug, so the run numbers below start there
+    > what runs now is a multi-agent pipeline split into phases. recon, access, a wide sweep across bug classes, triage, escalation, validation, a dupe check, then a report package lands with me
+    > where it runs
+    > one Hetzner box in northern europe. 64 cores, 128 GB ram, 1.8 TB nvme, linux. about €300 a month. every agent and every browser lives on it
+    > four android phones. pixel 5, pixel 6a, s20 fe and s21. some rooted, some not, because i need both for proper mobile testing. they sit in a 3d printed rack, plugged into a windows box over usb. that windows box is only there as the adb bridge so the server can drive the phones. it does no hunting
+    > everything talks over tailscale. server, windows box, phones. no port forwards, and it acts like one local lab even though the server is in another country
+    >  
+    > 100 browser slots, one mitm flow each
+    > the server runs 100 browser slots. headed camoufox inside a virtual display, with chrome as the fallback when a site won't play nice. each profile keeps its own proxy and its own geo
+    > traffic goes through mitmproxy, one flow per browser. login usually happens on normal browser tls first, then once the session is stable it can switch over to mitm for capture
+    > every run gets a list of allowed hosts. anything outside it gets dropped. anything that changes state only ever touches my own test accounts or fresh objects it made itself. two accounts per target, A and B, so an access control check always has a victim that's mine
+    > never liked mcp for this, way too much token usage. the agent just reads and replays the flows. haven't opened burp in ages
+    >  
+    > what one run looks like
+    > load the scope for the target i picked
+    > map the web, api and mobile surface
+    > set up the two test accounts
+    > map the endpoints and operations
+    > sweep the bug classes
+    > kill weak leads with controls
+    > go deeper on the ones that hold up
+    > check impact, severity, scope and that it reproduces
+    > check for dupes against what's already known
+    > write the report package
+    > a run averages about 14 hours, median about 9. a few model families split the work. cheaper ones go wide, stronger ones do escalation and validation, and a different provider gives an independent second look
+    > where it's been strongest: auth and access control bypass, idor and tenant boundaries, info disclosure, leaked keys, ssrf and some api and mobile stuff. complex business logic chains and fussy browser-only behaviour are still weak
+    > where i come in
+    > i choose the programs and targets. ai doesn't touch anything outside the scope i hand it
+    > when it hits mfa, a captcha, kyc or anything it can't safely get past, it stops and hands it to me. across 1,024 runs that averaged about 0.59 hand-offs a run
+    > nothing goes in just because a model said it's ready. i reread the report, the evidence and where the program is at, then i submit. platform replies, disputes and retests are mine too. i retest every 14 days while something's open so nobody gets to say not reproducible
+    > why the runs dropped
+    > 618 runs in sep. 99 in oct. 1 so far in nov
+    > i got it fully automated and lost interest in hunting. for me it was always about the building and automating, more than finding more or getting paid more. once it was built i moved on to building BB Arena and other rabbit holes. my rabbit holes run about 6 to 8 months, then i get bored and go find the next one. feb to the slowdown lines up with that
+    > two things wore me down. dupes, so much work done for free. and triage follow-ups. like 95% of the work is post submit
+    > the numbers
+    > all my hunting since the first report on 20 feb
+    > 591 reports
+    > 156 accepted, 119 of those paid
+    > 247 dupes (41.8%)
+    > $205,096 gross bounty
+    > runs tracked since aug
+    > 1,024 runs
+    > 306 aug, 618 sep, 99 oct, 1 nov
+    > what it costs
+    > this is the bit people get wrong
+    > the logs say those 1,024 runs burnt about 397.7 billion tokens. at api list prices that's about $138k. more than half those tokens have no price in the logs, so that's a floor
+    > i don't pay that. most of it runs on subscriptions, grok, openai and claude, about $3-4k a month all up. deepseek is about 80-90% of my usage and i pay that direct, whatever the token burn is. the server is about €300 a month on top
+    > hunting has a bunch of other costs and apis too, but its nothing compared to the subscription costs for tokens
+    >  
+    > what u can grab
+    > the prompts are open. pretty much every prompt in my system is in there, minus the helpers
+    > https://github.com/mdpsec/bug-bounty-hunting-prompts
+    > should i submit is the other one. i built it because people kept submitting reports that should never have gone in. it checks one finished report against the program rules before u hit submit
+    > https://github.com/mdpsec/should-i-submit
+    > a small version of all this is one linux box, one isolated browser profile, one phone if u care about mobile, a scope file, two test accounts u own, and u reading every report before it goes anywhere
+    > whats the one part of ur setup u still do urself
+    >
+    > [Links in article: https://x.com/mdp_sec/status/2115614748742218045, https://github.com/mdpsec/bug-bounty-hunting-prompts, https://github.com/mdpsec/should-i-submit]
+    
+    **Links in post:** https://x.com/i/article/2122118466891341824
+    
+
+
+---
+
+## 2026-11-27 · Post · Not a single Steve flag yet...
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-27 19:37 UTC (2026-11-27 20:37 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126400115317604544
+- Metrics (at fetch): bookmark 2, impression 1781, like 17, quote 0, reply 5, repost 1
+
+> Not a single Steve flag yet...
+>
+> Come on fam
+>
+> https://Ctf.blackboxarena.ai [pic.x.com/Hp78WoARXN]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYJ9of4boAAD7GF.jpg — no alt text provided by author
+
+**Links in post:** https://Ctf.blackboxarena.ai
+
+
+---
+
+## 2026-11-27 · Post · duplicate by six minutes [pic.x.com/3CKvYrDAfZ]
+
+
+### Post — @mdp_sec — 2026-11-27 17:40 UTC (2026-11-27 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126370467896287644
+- Metrics (at fetch): bookmark 1, impression 1147, like 14, quote 0, reply 1, repost 2
+
+> duplicate by six minutes [pic.x.com/3CKvYrDAfZ]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2126206048579248128/img/j4orkoqfngWcl4x-.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-27 · Thread · 8 hunters got paid this week 👇
+
+
+### Post — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247159997796381
+- Metrics (at fetch): bookmark 20, impression 4360, like 77, quote 0, reply 4, repost 1
+
+> 8 hunters got paid this week 👇
+> $7k off an autonomous setup, a P1 knocked down to a P3 and a payout 3 months after the report got accepted
+
+
+### Thread part 2 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247160182346155
+- Metrics (at fetch): bookmark 0, impression 838, like 5, quote 0, reply 3, repost 0
+
+> $7k to @bughasher with his own setup finding both bugs, automation gang eating this week
+
+
+### Thread part 3 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247160417259774
+- Metrics (at fetch): bookmark 0, impression 500, like 1, quote 0, reply 1, repost 0
+
+> @tess3ract_x got $3k then another $1k on top, good few days for him
+
+
+### Thread part 4 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247160694116450
+- Metrics (at fetch): bookmark 1, impression 427, like 1, quote 0, reply 1, repost 0
+
+> @hxp7th had a P1 triaged at $40k, then it got downgraded to a P3 and paid $2k. ooft that one hurts
+
+
+### Thread part 5 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247160962547964
+- Metrics (at fetch): bookmark 0, impression 402, like 1, quote 0, reply 1, repost 0
+
+> $2,587 to @qualw1n. ill take that any week
+
+
+### Thread part 6 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247161193242649
+- Metrics (at fetch): bookmark 0, impression 378, like 1, quote 0, reply 1, repost 0
+
+> $2,050 for @vfxacs with around $10k of his reports accepted the day before so more coming his way
+
+
+### Thread part 7 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247161507791302
+- Metrics (at fetch): bookmark 0, impression 336, like 0, quote 0, reply 2, repost 0
+
+> an accountant hunting bugs and getting paid. $750 for @CAAnurag_, nice
+
+
+### Thread part 8 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247161738522954
+- Metrics (at fetch): bookmark 0, impression 352, like 1, quote 0, reply 2, repost 0
+
+> first bounty since 2021 for @MrOz1l, good to see him back on the board
+
+
+### Thread part 9 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247161952395281
+- Metrics (at fetch): bookmark 0, impression 395, like 0, quote 0, reply 1, repost 0
+
+> @Shatuamy waited 3 months from accepted to paid and finally got it
+
+
+### Thread part 10 — @mdp_sec — 2026-11-27 09:30 UTC (2026-11-27 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126247162178838802
+- Metrics (at fetch): bookmark 0, impression 359, like 0, quote 0, reply 0, repost 0
+
+> gg to everyone who got paid. hit one this week? drop it below and you might make next friday
+
+
+---
+
+## 2026-11-27 · Thread · 124 flags captured on my ctf already. 23 people on the board
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-11-27 06:10 UTC (2026-11-27 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126196823513538885
+- Metrics (at fetch): bookmark 1, impression 2008, like 21, quote 0, reply 4, repost 1
+
+> 124 flags captured on my ctf already. 23 people on the board
+>
+> lead is MrG6OOT, 13 of 32 for 2850
+> Hackmeritik 7 of 32 for 1750
+> dev-willbird1936 8 of 32 for 1700 [pic.x.com/OxKo97FGuk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYG9YJlbUAAGWTG.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-11-27 06:10 UTC (2026-11-27 07:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2126196824214004214
+- Metrics (at fetch): bookmark 2, impression 572, like 3, quote 0, reply 0, repost 0
+
+> https://ctf.blackboxarena.ai/scoreboard
+
+**Links in post:** https://ctf.blackboxarena.ai/scoreboard
 
 
 ---
@@ -7339,7 +10795,7 @@ Tags (automatic): AI-assisted hunting
 > abliterated models may have a use. for black box hunting its has no benefit [pic.x.com/WH165qq2cX]
 
 **Media:**
-- photo: https://pbs.twimg.com/media/HXx48bfbkAElZrL.jpg — alt text: "Image (described by archiver; no alt text): BB Arena card "Uncensored isn't unlocked." Abliterated DeepSeek V4.1 Flash vs original, same box, 40 tries each, 0 refusals to remove. Full solves of 40: Original 22, Heavier edit 17, Lighter edit 22. Ran out of time: 9 / 20 / 18. Reasoning chars per turn: 2,111 / 1,170 (−45%) / 1,771 (−16%). "APIs selling abliterated versions solved 4 to 12 of 40. DeepSeek's own API: 18." "The edits thought less and guessed more. No better, in some ways worse.""
+- photo: https://pbs.twimg.com/media/HXx48bfbkAElZrL.jpg — no alt text provided by author
 
 
 ### Thread part 2 — @mdp_sec — 2026-11-23 03:30 UTC (2026-11-23 04:30 WAT)
@@ -8886,7 +12342,7 @@ Tags (automatic): AI-assisted hunting
     > abliterated models may have a use. for black box hunting its has no benefit [pic.x.com/WH165qq2cX]
     
     **Media:**
-    - photo: https://pbs.twimg.com/media/HXx48bfbkAElZrL.jpg — alt text: "Image (described by archiver; no alt text): BB Arena card "Uncensored isn't unlocked." Abliterated DeepSeek V4.1 Flash vs original, same box, 40 tries each, 0 refusals to remove. Full solves of 40: Original 22, Heavier edit 17, Lighter edit 22. Ran out of time: 9 / 20 / 18. Reasoning chars per turn: 2,111 / 1,170 (−45%) / 1,771 (−16%). "APIs selling abliterated versions solved 4 to 12 of 40. DeepSeek's own API: 18." "The edits thought less and guessed more. No better, in some ways worse.""
+    - photo: https://pbs.twimg.com/media/HXx48bfbkAElZrL.jpg — no alt text provided by author
     
 
 
@@ -19980,9 +23436,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @748776072477487104 — 2026-11-19 18:35 UTC (2026-11-19 19:35 WAT)
+#### Parent post — @talhof8 — 2026-11-19 18:35 UTC (2026-11-19 19:35 WAT)
 
-- URL: https://x.com/748776072477487104/status/2123485275209027656
+- URL: https://x.com/talhof8/status/2123485275209027656
 - Metrics (at fetch): bookmark 3, impression 717, like 18, quote 0, reply 3, retweet 1
 
 > This is very bad.
@@ -50767,3 +54223,375 @@ Tags (automatic): AI-assisted hunting
 > I will use this account to share the findings, tools, numbers, wins and frustrations behind it.
 >
 > No inflated claims. Just the work and the receipts.
+
+
+---
+
+## 2026-07-21 · Reply · @0xtruthlover Wow thats brutal all ur reports are fire. Sometimes teams just dont want to pay or tri
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @0xtruthlover — 2026-07-21 11:06 UTC (2026-07-21 12:06 WAT)
+
+- URL: https://x.com/0xtruthlover/status/2079523526516584711
+- Metrics (at fetch): bookmark 18, impression 6003, like 112, quote 0, reply 21, retweet 2
+
+> Submitted 2 fund theft vulnerabilities on Hackenproof
+>
+> Both valid and can be exploited RIGHT NOW!
+>
+> Yet, Getting this generic comment on both reports:
+>
+> "Thank you for the report. After review, this finding is out of scope as it falls under design issues that are not necessarily a security risk."
+
+
+### Post — @mdp_sec — 2026-07-21 20:10 UTC (2026-07-21 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2079660285015843038
+- Metrics (at fetch): bookmark 0, impression 74, like 1, quote 0, reply 0, repost 0
+
+> @0xtruthlover Wow thats brutal all ur reports are fire. Sometimes teams just dont want to pay or triage just dont understand impact
+
+
+---
+
+## 2026-07-20 · Reply · @Zaddyzaddy This happens sooo much. It sucks I have to force ask triage to push to client because I 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Zaddyzaddy — 2026-07-20 18:10 UTC (2026-07-20 19:10 WAT)
+
+- URL: https://x.com/Zaddyzaddy/status/2079267757015683106
+- Metrics (at fetch): bookmark 3, impression 2648, like 20, quote 1, reply 3, retweet 4
+
+> Update: we escalated to the customer, someone from the customer’s side accepted all the issues and reverted the point deduction, now think of how many other valid issues Bugcrowd has ignored and closed as non reproducible because the triager was too lazy to reproduce them https://twitter.com/zaddyzaddy/status/2079173345648759239
+
+**Links in post:** https://twitter.com/zaddyzaddy/status/2079173345648759239
+
+**Quoted post** 2079173345648759239: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-07-20 20:00 UTC (2026-07-20 21:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2079295447831888192
+- Metrics (at fetch): bookmark 0, impression 138, like 1, quote 0, reply 0, repost 0
+
+> @Zaddyzaddy This happens sooo much. It sucks I have to force ask triage to push to client because I understand the business risk. Then once goes to client its accepted and paid within a few days.
+>
+> Without persistence so many hunters would give up and things never get to the actual teams.
+
+
+---
+
+## 2026-07-20 · Reply · @krishnsec [pic.x.com/6Y2rc5c17x]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @krishnsec — 2026-07-20 08:31 UTC (2026-07-20 09:31 WAT)
+
+- URL: https://x.com/krishnsec/status/2079122030188995018
+- Metrics (at fetch): bookmark 6, impression 5361, like 67, quote 0, reply 3, retweet 0
+
+> Finally, after years, I'm back on Burp Suite Community Edition🚀
+
+
+### Post — @mdp_sec — 2026-07-20 08:38 UTC (2026-07-20 09:38 WAT)
+
+- URL: https://x.com/mdp_sec/status/2079123670354780448
+- Metrics (at fetch): bookmark 0, impression 428, like 1, quote 0, reply 0, repost 0
+
+> @krishnsec [pic.x.com/6Y2rc5c17x]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HNqH85Ha8AA--2_.jpg — no alt text provided by author
+
+
+---
+
+## 2026-07-16 · Reply · @Masonhck3571 them good feels, or when triage finally can reproduce it after 3 attempts.... because 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Masonhck3571 — 2026-07-16 15:47 UTC (2026-07-16 16:47 WAT)
+
+- URL: https://x.com/Masonhck3571/status/2077782081158181363
+- Metrics (at fetch): bookmark 0, impression 1438, like 15, quote 0, reply 2, retweet 0
+
+> Me hopping back into a submission after the program owner Uno reverses the triage decision.  [pic.x.com/W5m2a2OQIm]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2077167231666892801/img/sxNWUbXUyZwvfOal.jpg — no alt text provided by author
+
+
+### Post — @mdp_sec — 2026-07-16 19:08 UTC (2026-07-16 20:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2077832816164032785
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, repost 0
+
+> @Masonhck3571 them good feels, or when triage finally can reproduce it after 3 attempts.... because they never actually watched the video or fully read the report
+
+
+---
+
+## 2026-07-16 · Reply · @NahamSec Howdi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @NahamSec — 2026-07-16 02:12 UTC (2026-07-16 03:12 WAT)
+
+- URL: https://x.com/NahamSec/status/2077577139634032695
+- Metrics (at fetch): bookmark 2, impression 12358, like 175, quote 0, reply 47, retweet 0
+
+> Hi 👋🏽
+
+
+### Post — @mdp_sec — 2026-07-16 02:19 UTC (2026-07-16 03:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2077578826104656223
+- Metrics (at fetch): bookmark 0, impression 111, like 0, quote 0, reply 0, repost 0
+
+> @NahamSec Howdi
+
+
+---
+
+## 2026-07-03 · Reply · @Masonhck3571 @AnthropicAI yup pretty normal even tried multiple accounts new accounts anything when
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Masonhck3571 — 2026-07-02 23:40 UTC (2026-07-03 00:40 WAT)
+
+- URL: https://x.com/Masonhck3571/status/2072827710728962070
+- Metrics (at fetch): bookmark 0, impression 2580, like 14, quote 0, reply 1, retweet 0
+
+> Sick! @AnthropicAI [pic.x.com/IQCIPSzv4r]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HMQpzZjXsAAtZ6i.jpg — no alt text provided by author
+
+
+### Post — @mdp_sec — 2026-07-03 00:15 UTC (2026-07-03 01:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2072836475457294818
+- Metrics (at fetch): bookmark 0, impression 186, like 1, quote 0, reply 0, repost 0
+
+> @Masonhck3571 @AnthropicAI yup pretty normal even tried multiple accounts new accounts anything when comes to bug hunting insta model change lol
+
+
+---
+
+## 2026-07-02 · Reply · @krishnsec @Hacker0x01 smashing it fam
+
+
+Tags (automatic): Platform: HackerOne
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @krishnsec — 2026-07-02 06:33 UTC (2026-07-02 07:33 WAT)
+
+- URL: https://x.com/krishnsec/status/2072569437723767292
+- Metrics (at fetch): bookmark 8, impression 5129, like 93, quote 0, reply 4, retweet 2
+
+> In June, I submitted 38 vulnerabilities to 14 programs on @Hacker0x01. #TogetherWeHitHarder https://hackerone.com/last-month
+
+**Links in post:** https://hackerone.com/last-month
+
+
+### Post — @mdp_sec — 2026-07-02 08:13 UTC (2026-07-02 09:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2072594598703268207
+- Metrics (at fetch): bookmark 0, impression 285, like 2, quote 0, reply 0, repost 0
+
+> @krishnsec @Hacker0x01 smashing it fam
+
+
+---
+
+## 2026-07-01 · Reply · @krishnsec @Bugcrowd smashing it
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @krishnsec — 2026-07-01 09:33 UTC (2026-07-01 10:33 WAT)
+
+- URL: https://x.com/krishnsec/status/2072252256519606325
+- Metrics (at fetch): bookmark 33, impression 9722, like 299, quote 0, reply 20, retweet 2
+
+> In June, I ranked #1 on @Bugcrowd leaderboard. I also crossed 299 P1s in total . Dropped multiple P1-P3 this month alone &gt; mostly auth bypasses + bac issues https://bugcrowd.com/leaderboard/p1top4/international/past-month 
+> Thanks to bugcrowd and triage team ❤️ [pic.x.com/7I8xUuklPI]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HMIeGZGbcAAnGwg.jpg — no alt text provided by author
+
+**Links in post:** https://bugcrowd.com/leaderboard/p1top4/international/past-month
+
+
+### Post — @mdp_sec — 2026-07-01 09:40 UTC (2026-07-01 10:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2072253917229126101
+- Metrics (at fetch): bookmark 0, impression 382, like 1, quote 0, reply 0, repost 0
+
+> @krishnsec @Bugcrowd smashing it
+
+
+---
+
+## 2026-06-23 · Reply · @krishnsec [pic.x.com/WLUgcTWh2v]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @krishnsec — 2026-06-23 05:51 UTC (2026-06-23 06:51 WAT)
+
+- URL: https://x.com/krishnsec/status/2069297248345932089
+- Metrics (at fetch): bookmark 6, impression 5553, like 77, quote 0, reply 10, retweet 0
+
+> 2 AM. Dark room. Full focus.
+> then I opened Burp in light mode and got flashbanged by the noon sun ☀️ 
+> Honestly, for a few seconds - I went blind.
+
+
+### Post — @mdp_sec — 2026-06-23 06:29 UTC (2026-06-23 07:29 WAT)
+
+- URL: https://x.com/mdp_sec/status/2069306734267781378
+- Metrics (at fetch): bookmark 0, impression 346, like 3, quote 0, reply 0, repost 0
+
+> @krishnsec [pic.x.com/WLUgcTWh2v]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HLengWza0AAU70m.jpg — no alt text provided by author
+
+
+---
+
+## 2026-06-12 · Reply · @krishnsec exactly this
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @krishnsec — 2026-06-12 06:33 UTC (2026-06-12 07:33 WAT)
+
+- URL: https://x.com/krishnsec/status/2065321498089537917
+- Metrics (at fetch): bookmark 5, impression 5039, like 63, quote 1, reply 8, retweet 2
+
+> finding criticals even in bulk is child’s play, real job is reporting them.
+
+
+### Post — @mdp_sec — 2026-06-12 07:35 UTC (2026-06-12 08:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2065337148505768293
+- Metrics (at fetch): bookmark 0, impression 346, like 1, quote 0, reply 0, repost 0
+
+> @krishnsec exactly this
+
+
+---
+
+## 2026-06-09 · Reply · @Masonhck3571 @AnthropicAI i legit just write test in a repo and this happens [pic.x.com/a1aIJQnyiy]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Masonhck3571 — 2026-06-09 21:49 UTC (2026-06-09 22:49 WAT)
+
+- URL: https://x.com/Masonhck3571/status/2064464968658059572
+- Metrics (at fetch): bookmark 1, impression 2088, like 6, quote 0, reply 2, retweet 0
+
+> I asked it to pull up a previous submission for a retest and immediately flagged lol. What are yall doing?@AnthropicAI https://twitter.com/ZackKorman/status/2064400454939799897
+
+**Links in post:** https://twitter.com/ZackKorman/status/2064400454939799897
+
+**Quoted post** 2064400454939799897: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-06-09 22:09 UTC (2026-06-09 23:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2064469881765142655
+- Metrics (at fetch): bookmark 0, impression 123, like 1, quote 0, reply 0, repost 0
+
+> @Masonhck3571 @AnthropicAI i legit just write test in a repo and this happens [pic.x.com/a1aIJQnyiy]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HKZ4ZDdbAAA7i2B.png — no alt text provided by author
+
+
+---
+
+## 2026-06-09 · Reply · @logangraham keen to test, please check your DM sorry for the cold outreach but stuck
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @logangraham — 2026-06-09 20:05 UTC (2026-06-09 21:05 WAT)
+
+- URL: https://x.com/logangraham/status/2064438824659460473
+- Metrics (at fetch): bookmark 51, impression 33799, like 187, quote 4, reply 19, retweet 17
+
+> Fable 5 is the same underlying model as Mythos 5, but with cybersecurity and biology blocks. Mythos is the first model that's made me feel that we've entered the next phase of model progress.
+>
+> For years, we've talked about cybersecurity / self-improvement / autonomy / model-dominated coding / biology implications of model progress. Some of these are issues to defend against; some are areas to advance. Mythos has made me & our team feel like we've seen the earliest glimpse of the world we've been talking about.
+>
+> Also, we published a lot of cyber eval results in the system card, including some evals we designed recently, as well as details of safeguards. In most cases, Mythos 5 ~= Mythos Preview. We found it ticked up on the new ExploitBench eval, and we opted to put that in the eval table so people can calibrate/update on advances in cyber capabilities to be prepared for. (We don't want to compete on offensive capabilities and don't try to.) But overall, Mythos 5 is an efficient model, about equal to Mythos Preview in most cases. I'd really like more people to design new security evals! The better models get, the more our limited evals only see a small part of the picture. 
+>
+> In terms of where we go from here, here are some current thoughts:
+>
+> 1/ It's important we get Mythos cyber capabilities to defenders. We just have to do it safely and cautiously. We're working on an expanded trusted access program. We're working with government and industry to do this. I sort of envision the next 1-2 years being a large scale effort to make the world resilient + design & implement new approaches to security.
+>
+> 2/ I think cybersecurity will start merging with AI security and alignment. Let's say you're a defender and you want to use a model -- will it break out of its sandbox? Will it stop where you tell it to stop? This is one reason I'm excited about working on cybersecurity. In the limit, it's the same thing as AI security.
+>
+> 3/ I really want people to develop new evals for... defensive cybersecurity, hardware security, autonomously running a business, advanced biology, and other parts of national security. Our internal eval ship rate is way, way up because Mythos makes it easy to iterate, especially on the engineering aspect of building evals. (Sometimes, we ask new hires to make a new eval on their first day, and another on the next).
+>
+> I’m excited we’re making this available as Fable 5, because I think the world spending time with the model is the most important way to calibrate.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HKZbYZ0a8AADZRE.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/claudeai/status/2064394146916229443
+
+**Quoted post** 2064394146916229443: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-06-09 20:09 UTC (2026-06-09 21:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2064439876804833396
+- Metrics (at fetch): bookmark 0, impression 152, like 0, quote 0, reply 0, repost 0
+
+> @logangraham keen to test, please check your DM sorry for the cold outreach but stuck
+
+
+---
+
+## 2026-06-02 · Reply · @talhof8 this be nice gui sweet also tbh, doing browser use or pure cdp style? I have found browser 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @talhof8 — 2026-06-02 20:38 UTC (2026-06-02 21:38 WAT)
+
+- URL: https://x.com/talhof8/status/2061910298139799706
+- Metrics (at fetch): bookmark 1, impression 588, like 15, quote 0, reply 3, retweet 0
+
+> Playing with a new feature we’re building as we work toward creating the Cursor for Security.
+>
+> It’s an AI-native, agentic proxy (think lightweight Burp Suite alternative): capture traffic, replay requests, tweak payloads, and let the agent control the proxy. [pic.x.com/kyzcSFNwbM]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2061909635158736896/img/UnYKZP2C6o6_2zVH.jpg — no alt text provided by author
+
+
+### Post — @mdp_sec — 2026-06-02 21:03 UTC (2026-06-02 22:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2061916755770089506
+- Metrics (at fetch): bookmark 0, impression 85, like 1, quote 0, reply 1, repost 0
+
+> @talhof8 this be nice gui sweet also tbh, doing browser use or pure cdp style? I have found browser use token usage wayyy more than going pure cdp

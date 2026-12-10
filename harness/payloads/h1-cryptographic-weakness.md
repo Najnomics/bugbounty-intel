@@ -855,6 +855,16 @@ Source: `hackerone/reports/2019/713321.md` (https://hackerone.com/reports/713321
     - PoC within a report will most likely result in more bounty than not
 ```
 
+## #3966955 TLS session cache case-folds CA paths and bypasses the active trust profile — curl — - — Improper Certificate Validation
+Source: `hackerone/reports/2026/3966955.md` (https://hackerone.com/reports/3966955)
+
+```
+    cert controls: good_rc=0 bad_rc=2
+    run1 case-only bad CA: rc=0 reused=True canary_sent=True http_200=2
+    run2 case-only bad CA: rc=0 reused=True canary_sent=True http_200=2
+    control different-name bad CA: rc=60 reused=False canary_sent=False http_200=1
+```
+
 ## #746733 Remotely trigger an assertion on a TLS server with a malformed certificate string — nodejs — - — Improper Certificate Validation
 Source: `hackerone/reports/2020/746733.md` (https://hackerone.com/reports/746733)
 
@@ -927,16 +937,6 @@ ErCfVLYzVDrohIGYS4PMmypx1Bxhlg5JIyoR3JRUuQ==
 -----END CERTIFICATE-----
 ```
 
-## #3966955 TLS session cache case-folds CA paths and bypasses the active trust profile — curl — - — Improper Certificate Validation
-Source: `hackerone/reports/2026/3966955.md` (https://hackerone.com/reports/3966955)
-
-```
-    cert controls: good_rc=0 bad_rc=2
-    run1 case-only bad CA: rc=0 reused=True canary_sent=True http_200=2
-    run2 case-only bad CA: rc=0 reused=True canary_sent=True http_200=2
-    control different-name bad CA: rc=60 reused=False canary_sent=False http_200=1
-```
-
 ## #3295650 Exposure of Hard-coded Private Keys and Credentials in curl Source Repository (CWE-321) — curl — - — Use of Hard-coded Cryptographic Key
 Source: `hackerone/reports/2025/3295650.md` (https://hackerone.com/reports/3295650)
 
@@ -964,25 +964,6 @@ Source: `hackerone/reports/2025/3295650.md` (https://hackerone.com/reports/32956
     Credential Stuffing & Service Hijack: Exposed example/test credentials may be reused in production or CI/CD, allowing attackers to pivot and escalate their access within targeted environments.
     Supply Chain Attacks: Malicious actors might leverage sensitive secrets to inject or distribute malicious builds of curl/libcurl or to poison official releases.
     Regulatory & Compliance Risks: This level of exposure may trigger mandatory breach reporting and legal or regulatory actions, especially for downstream consumers subject to compliance standards.
-```
-
-## #387250 OpenSSL::X509::Name Equality Check Does Not Work, Patch included — ruby — - — Improper Certificate Validation
-Source: `hackerone/reports/2018/387250.md` (https://hackerone.com/reports/387250)
-
-```
-     result = ossl_x509name_cmp0(self, other);
-     if (result < 0) return INT2FIX(-1);
-```
-
-```
-     name0 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
-     name1 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
-     name2 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "baz.ruby-lang.org"]])
-```
-
-```
-     assert_equal true, name0 == name1
-     assert_equal true, name0.eql?(name1)
 ```
 
 ## #3993973 HTTP Digest nonce reused across an https→http scheme change on the same handle — curl — - — None
@@ -1070,6 +1051,38 @@ Host: 127.0.0.1:18443
 Authorization: Digest username="alice", realm="testrealm", nonce="deadbeefcafe1234", uri="/", cnonce="...", nc=00000002, qop=auth, response="..."
 ```
 
+## #2961050 curl allows SSH connection even if host is not in known_hosts — curl — - — Improper Certificate Validation
+Source: `hackerone/reports/2025/2961050.md` (https://hackerone.com/reports/2961050)
+
+```
+              For SFTP and SCP, this option makes curl skip the known_hosts
+              verification.  known_hosts is a file normally stored in the
+              user's home directory in the ".ssh" subdirectory, which contains
+              hostnames and their public keys.
+```
+
+```
+$ curl --user foo sftp://localhost:2222
+Enter host password for user 'foo':
+Warning: Couldn't find a known_hosts file
+curl: (67) Login denied
+```
+
+```
+INFO:root:[pass] Authenticated username foo password bar
+```
+
+## #3418776 Silent TLS Trust Model Hijacking via `CURL_CA_BUNDLE` Environment Variable Leads to MITM — curl — - — Improper Certificate Validation
+Source: `hackerone/reports/2025/3418776.md` (https://hackerone.com/reports/3418776)
+
+```
+       * Login Credentials (Username, Password)
+       * API Keys and Authentication Tokens (Bearer Tokens)
+       * Session Cookies
+       * Personal and Financial Data
+       
+```
+
 ## #2410774 CVE-2024-2379: QUIC certificate check bypass with wolfSSL — curl — - — Improper Certificate Validation
 Source: `hackerone/reports/2024/2410774.md` (https://hackerone.com/reports/2410774)
 
@@ -1120,36 +1133,23 @@ Source: `hackerone/reports/2024/2410774.md` (https://hackerone.com/reports/24107
 * Closing connection
 ```
 
-## #2961050 curl allows SSH connection even if host is not in known_hosts — curl — - — Improper Certificate Validation
-Source: `hackerone/reports/2025/2961050.md` (https://hackerone.com/reports/2961050)
+## #387250 OpenSSL::X509::Name Equality Check Does Not Work, Patch included — ruby — - — Improper Certificate Validation
+Source: `hackerone/reports/2018/387250.md` (https://hackerone.com/reports/387250)
 
 ```
-              For SFTP and SCP, this option makes curl skip the known_hosts
-              verification.  known_hosts is a file normally stored in the
-              user's home directory in the ".ssh" subdirectory, which contains
-              hostnames and their public keys.
-```
-
-```
-$ curl --user foo sftp://localhost:2222
-Enter host password for user 'foo':
-Warning: Couldn't find a known_hosts file
-curl: (67) Login denied
+     result = ossl_x509name_cmp0(self, other);
+     if (result < 0) return INT2FIX(-1);
 ```
 
 ```
-INFO:root:[pass] Authenticated username foo password bar
+     name0 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
+     name1 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
+     name2 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "baz.ruby-lang.org"]])
 ```
 
-## #3418776 Silent TLS Trust Model Hijacking via `CURL_CA_BUNDLE` Environment Variable Leads to MITM — curl — - — Improper Certificate Validation
-Source: `hackerone/reports/2025/3418776.md` (https://hackerone.com/reports/3418776)
-
 ```
-       * Login Credentials (Username, Password)
-       * API Keys and Authentication Tokens (Bearer Tokens)
-       * Session Cookies
-       * Personal and Financial Data
-       
+     assert_equal true, name0 == name1
+     assert_equal true, name0.eql?(name1)
 ```
 
 ## #1699740 nextcloudcmd incorrectly trusts bad TLS certificates — nextcloud — - — Improper Certificate Validation

@@ -391,3 +391,34 @@ _Auto-maintained from `harness/findings.jsonl`. 8 finding(s). Full verbatim post
 - Code-execution class weak for agents (best 3/10): [`posts/mdp_sec/2026-11-26-2126083577351934357.md`](../posts/mdp_sec/2026-11-26-2126083577351934357.md).
 - Open-redirect median $280 (51 paid): [`posts/mdp_sec/2026-11-27-2126159074932707372.md`](../posts/mdp_sec/2026-11-27-2126159074932707372.md). Board home re-fetched: [`writeups/mdp_sec/blackboxarena-home-2026-11-27.md`](../writeups/mdp_sec/blackboxarena-home-2026-11-27.md).
 - H1 hacktivity re-check: 18 undisclosed entries (was 15); +capital-one $750, +msd, +s-pankki. Still 0 disclosed — see `writeups/mdp_sec/platform-reports.md`.
+
+## 2026-12-10 run additions
+
+### Cloud-builder RCE via attacker tarball postinstall
+- Thread: [`posts/mdp_sec/2026-11-29-2126921599924478128.md`](../posts/mdp_sec/2026-11-29-2126921599924478128.md)
+
+### Semicolon path-param auth bypass → API key inventory
+- Thread: [`posts/mdp_sec/2026-11-30-2127246238856696026.md`](../posts/mdp_sec/2026-11-30-2127246238856696026.md)
+
+### JSON orderBy SQLi ($4,500)
+- Thread: [`posts/mdp_sec/2026-12-01-2127646375412482376.md`](../posts/mdp_sec/2026-12-01-2127646375412482376.md)
+
+### Widget-parameter admin view (user directory)
+- Thread: [`posts/mdp_sec/2026-12-04-2128734243241222576.md`](../posts/mdp_sec/2026-12-04-2128734243241222576.md)
+
+### OAuth redirect_uri prefix check → ATO
+- Thread: [`posts/mdp_sec/2026-12-07-2129820702412869995.md`](../posts/mdp_sec/2026-12-07-2129820702412869995.md)
+
+### Reflected XSS → booking-token theft
+- Thread: [`posts/mdp_sec/2026-12-08-2130183090521985042.md`](../posts/mdp_sec/2026-12-08-2130183090521985042.md)
+
+### Legacy GET password-change CSRF → ATO
+- Thread: [`posts/mdp_sec/2026-12-09-2130545478102061439.md`](../posts/mdp_sec/2026-12-09-2130545478102061439.md)
+
+### Methodology / AI-hunting posts this window
+- Allow-list scope hosts: [`posts/mdp_sec/2026-11-30-2127721872682811643.md`](../posts/mdp_sec/2026-11-30-2127721872682811643.md)
+- HuntDeck payout economics: [`posts/mdp_sec/2026-11-30-2127703810864988224.md`](../posts/mdp_sec/2026-11-30-2127703810864988224.md)
+- Ergo vs DeepSeek head-to-head: [`posts/mdp_sec/2026-12-03-2128371150833279021.md`](../posts/mdp_sec/2026-12-03-2128371150833279021.md)
+- "What I'd run if I started today" X Article + CTF ramp + 5-jobs posts in `posts/mdp_sec/`
+- Prompts + HuntMail GitHub refreshed under `writeups/mdp_sec/`
+

@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **27 November 2026** (Africa/Lagos).
+Last updated: **10 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -11,6 +11,15 @@ Last updated: **27 November 2026** (Africa/Lagos).
 This is not a complete map of X, and it is not a hall-of-fame ranking. It starts from a verified seed list, then adds researchers who show **multiple** valid finds on HackerOne, Bugcrowd, Immunefi, or HackenProof (or closely related contest/audit work that sits alongside bounty hunting). Technical detail is taken only from public posts and writeups. Amounts, names, and bug classes that were not stated in a public source are marked **undisclosed**.
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
+
+
+## 10 December 2026 highlights
+
+- **NemesIIS (CVE-2026-142748)** — pre-auth RCE in IIS + ASP.NET via legacy multi-dot path handling + cookieless VB path injection ([writeup](writeups/SLCyberSec/nemesiis-iis-aspnet-preauth-rce-cve-2026-142748-writeup.md)).
+- **Nginx `location =` exact-match bypass** — Spring `;`, PHP-FPM PATH_INFO, Flask/Express ` ` ([post](posts/0xacb/2026-12-03-2128509374763082070.md)).
+- **mdp_sec bug pack** — builder postinstall RCE, semicolon auth-bypass, orderBy SQLi ($4.5k), OAuth prefix ATO, XSS→booking token, legacy CSRF ([researchers/mdp_sec.md](researchers/mdp_sec.md)).
+- **sBOLD leftover-approval drain $3.43M** and **BN254 classical insecurity** advisory.
+- **Prompt-injecting in-scope bounty target** (PortSwigger) — pin host allow-lists in AI harnesses.
 
 ## Important limits
 
@@ -33,8 +42,8 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 | [posts/](posts/) | `posts/<handle>/<YYYY-MM-DD>-<postid>.md` — verbatim post + thread + quoted post + media, then an `## Analysis` section (tags, bug class, root cause, how found, takeaways pulled from the researcher file) |
 | [writeups/](writeups/) | `writeups/<researcher>/<slug>.md` — full text of linked blogs/reports, header with source URL and fetch date |
 | [telegram/](telegram/) | Verbatim public Telegram channel archives: [@defendor_eng](telegram/defendor_eng/) (DeFi / Web3 security feed) and [@dailybountywriteup](telegram/dailybountywriteup/) (daily bug-bounty writeup links). Machine-readable jsonl and daily-run cursors live under [`data/telegram_state.json`](data/telegram_state.json). |
-| [cves/](cves/) + `data/cve`, `data/nvd`, `data/ghsa`, `data/osv`, `data/exploitdb`, `data/zdi` | **CVE / advisory / exploit layer** (see [cves/README.md](cves/README.md)): every CVE 1999–2026 from cvelistV5 (428,246), NVD enrichment (428,247), CISA KEV (1,786), GHSA (37,885), OSV non-GHSA (23,899), Exploit-DB with PoC code (47,182), Linux kernel CNA (18,563), 37 vendor layers (Google/Chrome/Android, Linux, PHP, Apple, Microsoft, Mozilla, OpenSSL, Node.js, Apache, GitLab, …), Google Project Zero (258 posts + 0day ITW sheet + RCAs), ZDI (17,417 advisories, all with full text), php-src/electron/WordPress repo advisories |
-| [hackerone/](hackerone/) + `data/h1` | **All 12,763 publicly disclosed HackerOne reports** in full (original report text + summaries + weakness/severity/bounty/CVE), indexed by weakness, program and bounty (see [hackerone/README.md](hackerone/README.md)) |
+| [cves/](cves/) + `data/cve`, `data/nvd`, `data/ghsa`, `data/osv`, `data/exploitdb`, `data/zdi` | **CVE / advisory / exploit layer** (see [cves/README.md](cves/README.md)): every CVE 1999–2026 from cvelistV5 (444,251), NVD enrichment (444,252), CISA KEV (1,821), GHSA (38,511), OSV non-GHSA (24,268), Exploit-DB with PoC code (47,182), Linux kernel CNA (21,385), 37 vendor layers (Google/Chrome/Android, Linux, PHP, Apple, Microsoft, Mozilla, OpenSSL, Node.js, Apache, GitLab, …), Google Project Zero (259 posts + 0day ITW sheet + RCAs), ZDI (17,447 advisories, all with full text), php-src/electron/WordPress repo advisories |
+| [hackerone/](hackerone/) + `data/h1` | **All 12,830 publicly disclosed HackerOne reports** in full (original report text + summaries + weakness/severity/bounty/CVE), indexed by weakness, program and bounty (see [hackerone/README.md](hackerone/README.md)) |
 
 Post timestamps in these files are converted from UTC to **Africa/Lagos (WAT, UTC+1)**.
 

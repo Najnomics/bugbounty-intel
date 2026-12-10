@@ -1,11 +1,51 @@
 # @krishnsec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 213
-- Conversations/threads: 203
+- Posts in this file: 219
+- Conversations/threads: 209
 - Oldest post captured: 2021-08-17
-- Newest post captured: 2026-11-15
+- Newest post captured: 2026-12-08
+
+
+---
+
+## 2026-12-08 · Post · Crossed 400+ valid P1 submissions on @Bugcrowd ✅
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+### Post — @krishnsec — 2026-12-08 11:06 UTC (2026-12-08 12:06 WAT)
+
+- URL: https://x.com/krishnsec/status/2130257799976550707
+- Metrics (at fetch): bookmark 12, impression 4296, like 186, quote 1, reply 14, repost 2
+
+> Crossed 400+ valid P1 submissions on @Bugcrowd ✅
+> Currently ranked #3 worldwide on the P1 warrior leaderboard 🌏 
+> #BugBounty [pic.x.com/WY6aNKIVUg]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZAyLMDa0AAY9Uy.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-04 · Post · alright 📝 @Hacker0x01 [pic.x.com/FDsaPhjxDM]
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @krishnsec — 2026-12-04 14:08 UTC (2026-12-04 15:08 WAT)
+
+- URL: https://x.com/krishnsec/status/2128853942864081060
+- Metrics (at fetch): bookmark 7, impression 4799, like 77, quote 0, reply 3, repost 0
+
+> alright 📝 @Hacker0x01 [pic.x.com/FDsaPhjxDM]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYs1YDubsAAbPRP.jpg — no alt text provided by author
 
 
 ---
@@ -572,6 +612,19 @@ Tags (automatic): Platform: Bugcrowd
 
 ---
 
+## 2026-07-20 · Post · Finally, after years, I'm back on Burp Suite Community Edition🚀
+
+
+### Post — @krishnsec — 2026-07-20 08:31 UTC (2026-07-20 09:31 WAT)
+
+- URL: https://x.com/krishnsec/status/2079122030188995018
+- Metrics (at fetch): bookmark 6, impression 5361, like 67, quote 0, reply 3, retweet 0
+
+> Finally, after years, I'm back on Burp Suite Community Edition🚀
+
+
+---
+
 ## 2026-07-08 · Post · Crossed 16K reputation on @Bugcrowd ✅ https://t.co/3cuHEMc2CJ
 
 
@@ -614,6 +667,24 @@ Tags (automatic): Platform: Bugcrowd
 
 ---
 
+## 2026-07-02 · Post · In June, I submitted 38 vulnerabilities to 14 programs on @Hacker0x01. TogetherWeHitHarder https://
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @krishnsec — 2026-07-02 06:33 UTC (2026-07-02 07:33 WAT)
+
+- URL: https://x.com/krishnsec/status/2072569437723767292
+- Metrics (at fetch): bookmark 8, impression 5129, like 93, quote 0, reply 4, retweet 2
+
+> In June, I submitted 38 vulnerabilities to 14 programs on @Hacker0x01. #TogetherWeHitHarder https://hackerone.com/last-month
+
+**Links in post:** https://hackerone.com/last-month
+
+
+---
+
 ## 2026-07-01 · Post · In June, I ranked 1 on @Bugcrowd leaderboard. I also crossed 299 P1s in total . Dropped multiple P1
 
 
@@ -625,11 +696,13 @@ Tags (automatic): Auth bypass, Platform: Bugcrowd
 - URL: https://x.com/krishnsec/status/2072252256519606325
 - Metrics (at fetch): bookmark 33, impression 9722, like 299, quote 0, reply 20, retweet 2
 
-> In June, I ranked #1 on @Bugcrowd leaderboard. I also crossed 299 P1s in total . Dropped multiple P1-P3 this month alone &gt; mostly auth bypasses + bac issues https://t.co/SyiLrARILV 
-> Thanks to bugcrowd and triage team ❤️ https://t.co/7I8xUuklPI
+> In June, I ranked #1 on @Bugcrowd leaderboard. I also crossed 299 P1s in total . Dropped multiple P1-P3 this month alone &gt; mostly auth bypasses + bac issues https://bugcrowd.com/leaderboard/p1top4/international/past-month 
+> Thanks to bugcrowd and triage team ❤️ [pic.x.com/7I8xUuklPI]
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HMIeGZGbcAAnGwg.jpg — no alt text provided by author
+
+**Links in post:** https://bugcrowd.com/leaderboard/p1top4/international/past-month
 
 
 ---
@@ -684,6 +757,21 @@ Tags (automatic): Platform: Bugcrowd
 
 ---
 
+## 2026-06-23 · Post · 2 AM. Dark room. Full focus.
+
+
+### Post — @krishnsec — 2026-06-23 05:51 UTC (2026-06-23 06:51 WAT)
+
+- URL: https://x.com/krishnsec/status/2069297248345932089
+- Metrics (at fetch): bookmark 6, impression 5553, like 77, quote 0, reply 10, retweet 0
+
+> 2 AM. Dark room. Full focus.
+> then I opened Burp in light mode and got flashbanged by the noon sun ☀️ 
+> Honestly, for a few seconds - I went blind.
+
+
+---
+
 ## 2026-06-16 · Reply · @RootxRavi 😂😂
 
 
@@ -734,6 +822,19 @@ Tags (automatic): Auth bypass
 - Metrics (at fetch): bookmark 16, impression 13329, like 120, quote 1, reply 10, retweet 0
 
 > I’ve decided to cap myself at 5 Critical reports/day and around 2 findings on average . Health comes first, so I’ll be cutting back on hacking time starting today. Time to touch some grass 🍀
+
+
+---
+
+## 2026-06-12 · Post · finding criticals even in bulk is child’s play, real job is reporting them.
+
+
+### Post — @krishnsec — 2026-06-12 06:33 UTC (2026-06-12 07:33 WAT)
+
+- URL: https://x.com/krishnsec/status/2065321498089537917
+- Metrics (at fetch): bookmark 5, impression 5039, like 63, quote 1, reply 8, retweet 2
+
+> finding criticals even in bulk is child’s play, real job is reporting them.
 
 
 ---

@@ -1,11 +1,26 @@
 # @infosec_au — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 251
-- Conversations/threads: 225
+- Posts in this file: 252
+- Conversations/threads: 226
 - Oldest post captured: 2015-07-16
-- Newest post captured: 2026-11-16
+- Newest post captured: 2026-12-02
+
+
+---
+
+## 2026-12-02 · Post · I wrote about some of my thoughts on the recent wave of critical vulnerabilities, and my worries for
+
+
+### Post — @infosec_au — 2026-12-02 01:00 UTC (2026-12-02 02:00 WAT)
+
+- URL: https://x.com/infosec_au/status/2127930787890974906
+- Metrics (at fetch): bookmark 293, impression 43499, like 499, quote 21, reply 18, repost 126
+
+> I wrote about some of my thoughts on the recent wave of critical vulnerabilities, and my worries for the future if this continues. https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
+
+**Links in post:** https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
 
 
 ---

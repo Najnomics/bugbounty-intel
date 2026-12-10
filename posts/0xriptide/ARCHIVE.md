@@ -1,11 +1,149 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 232
-- Conversations/threads: 225
+- Posts in this file: 237
+- Conversations/threads: 230
 - Oldest post captured: 2014-07-21
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · At Blackhat London infiltrating the non-web3 world of security
+
+
+### Post — @0xriptide — 2026-12-09 10:42 UTC (2026-12-09 11:42 WAT)
+
+- URL: https://x.com/0xriptide/status/2130614008201806241
+- Metrics (at fetch): bookmark 1, impression 1977, like 35, quote 0, reply 1, repost 0
+
+> At Blackhat London infiltrating the non-web3 world of security
+
+
+---
+
+## 2026-12-09 · Post · Never accept censorship
+
+
+### Post — @0xriptide — 2026-12-09 09:07 UTC (2026-12-09 10:07 WAT)
+
+- URL: https://x.com/0xriptide/status/2130590133954961825
+- Metrics (at fetch): bookmark 1, impression 2276, like 24, quote 1, reply 0, repost 2
+
+> Never accept censorship
+>
+> A renaissance of discovery is upon us
+>
+> We have the technology and the agency
+>
+> Cat is out of the bag https://twitter.com/thepirateface/status/2130494617644839408
+
+**Links in post:** https://twitter.com/thepirateface/status/2130494617644839408
+
+**Quoted post (full text):**
+
+    #### Quoted post — @882578436849418240 — 2026-12-09 02:47 UTC (2026-12-09 03:47 WAT)
+    
+    - URL: https://x.com/882578436849418240/status/2130494617644839408
+    - Metrics (at fetch): bookmark 138, impression 12336, like 480, quote 4, reply 18, repost 75
+    
+    > Sovereign AI can’t wait. That’s why today we’re calling for seeders on four open weight models to help address it:
+    >
+    > 🧲 OBLITERATUS/Inkling-2-Mini-OBLITERATED by @LYSIOS
+    > 🧲 Qwen/Qwen4-35B-A3B by @Alibaba_Qwen
+    > 🧲 ConceptCountry/qwen-concept-27b by @conceptcountry 
+    > 🧲 thinkingmachines/Inkling-2-Mini by @thinkymachines 
+    >
+    > Which model should be spotlit next?
+    >
+    > New /spotlight page ↓
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZEJjyQaUAAnr0V.jpg — no alt text provided by author
+    
+    **Links in post:** https://twitter.com/satyanadella/status/2130308889682063790
+    
+    **Quoted post** 2130308889682063790: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-02 · Post · ahh another beautiful day in cybersecurity
+
+
+### Post — @0xriptide — 2026-12-02 08:49 UTC (2026-12-02 09:49 WAT)
+
+- URL: https://x.com/0xriptide/status/2128048977312661869
+- Metrics (at fetch): bookmark 3, impression 2097, like 65, quote 0, reply 8, repost 2
+
+> ahh another beautiful day in cybersecurity
+>
+> stay optimistic
+
+
+---
+
+## 2026-12-01 · Post · if anyone tells you stims have no side effects
+
+
+### Post — @0xriptide — 2026-12-01 10:55 UTC (2026-12-01 11:55 WAT)
+
+- URL: https://x.com/0xriptide/status/2127718309441200207
+- Metrics (at fetch): bookmark 8, impression 3887, like 30, quote 0, reply 3, repost 1
+
+> if anyone tells you stims have no side effects
+>
+> they are probably on the stims https://twitter.com/i/status/2127431603299233796
+
+**Links in post:** https://twitter.com/i/status/2127431603299233796
+
+**Quoted post (full text):**
+
+    #### Quoted post — @375707743 — 2026-11-30 15:56 UTC (2026-11-30 16:56 WAT)
+    
+    - URL: https://x.com/375707743/status/2127431603299233796
+    - Metrics (at fetch): bookmark 1158, impression 1281297, like 3742, quote 133, reply 251, repost 260
+    
+    > Dario has the SBF shakes.
+    >
+    > Short it.  [pic.x.com/UYYbF9oH2a]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2125778415634554880/img/ZdnXKLXEJfc_ZsrR.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-11-30 · Post · Many reasons why I would not use Arc
+
+
+### Post — @0xriptide — 2026-11-30 20:27 UTC (2026-11-30 21:27 WAT)
+
+- URL: https://x.com/0xriptide/status/2127499750358278480
+- Metrics (at fetch): bookmark 3, impression 1221, like 15, quote 0, reply 1, repost 0
+
+> Many reasons why I would not use Arc
+>
+> One of those is security https://twitter.com/jerallaire/status/2127493014020853992
+
+**Links in post:** https://twitter.com/jerallaire/status/2127493014020853992
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2478756618 — 2026-11-30 20:00 UTC (2026-11-30 21:00 WAT)
+    
+    - URL: https://x.com/2478756618/status/2127493014020853992
+    - Metrics (at fetch): bookmark 39, impression 78073, like 304, quote 36, reply 51, repost 55
+    
+    > Raeto is live on Arc. Agents can now open accounts with records and controls. https://twitter.com/raetocc/status/2125674838937485689
+    
+    **Links in post:** https://twitter.com/raetocc/status/2125674838937485689
+    
+    **Quoted post** 2125674838937485689: not readable via the API (deleted, private, or withheld).
+    
 
 
 ---

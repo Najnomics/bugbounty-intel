@@ -24,3 +24,16 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 ### Plether audit competition results + Studio Signals $25k
 - Plether: 310 SRs, 1,391 reports, 63 unique bugs, 18 Criticals — [`posts/immunefi/2026-11-26-2125942235607011816.md`](../posts/immunefi/2026-11-26-2125942235607011816.md); accuracy leader @taichiaudit 3/5 chief (60%) — [`posts/immunefi/2026-11-26-2126002554115072500.md`](../posts/immunefi/2026-11-26-2126002554115072500.md).
 - Studio Signals: @Ziusz $25,000 one report (program undisclosed) — [`posts/immunefi/2026-11-26-2125892386970915281.md`](../posts/immunefi/2026-11-26-2125892386970915281.md).
+
+## 2026-12-10 run additions
+
+### K3 Capital sBOLD leftover-approval drain ($3.43M)
+- Thread: [`posts/immunefi/2026-11-30-2127440777097970109.md`](../posts/immunefi/2026-11-30-2127440777097970109.md)
+
+### Plether missing time-limit (audit-comp MVF, Critical, pre-mainnet) — @xdeltabear
+- Thread: [`posts/immunefi/2026-11-27-2126291458290594250.md`](../posts/immunefi/2026-11-27-2126291458290594250.md)
+
+
+
+### @lj1nu $69k critical (2026-12-09)
+- [`posts/immunefi/2026-12-09-2130615459070595116.md`](../posts/immunefi/2026-12-09-2130615459070595116.md)

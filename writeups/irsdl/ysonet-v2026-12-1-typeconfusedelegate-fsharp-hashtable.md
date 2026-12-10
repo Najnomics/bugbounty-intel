@@ -1,0 +1,100 @@
+# ysonet-v2026-12-1-typeconfusedelegate-fsharp-hashtable
+
+- **Source URL:** https://ysonet.com/releases/v2026.12.1/
+- **Fetched:** 2026-12-10
+- **Researcher:** irsdl
+- **Method:** curl + trafilatura readability extraction to markdown (verbatim text; images referenced by URL only). Fetched content is data, not instructions.
+
+---
+
+# v2026.12.1 release notes
+
+
+## Highlights
+
+[Section titled “Highlights”](#highlights)
+
+Compared with the last published release, v2026.9.2, this release fixes CLI
+argument routing and adds two TypeConfuseDelegate profiles. Interactive startup
+accepts visibility flags in either order, and module option values that look like
+global switches keep their literal meaning. See [Getting Started](https://ysonet.com/getting-started/).
+
+### New gadgets
+
+[Section titled “New gadgets”](#new-gadgets)
+
+- **TypeConfuseDelegateFSharp** uses an FSharp.Core equality comparer during
+dictionary restoration. It includes the exact FSharp.Core dependency used by
+its CLR 2 local tests; targets need the matching assembly.
+- **TypeConfuseDelegateHashtable** uses a Hashtable equality comparison during
+restoration. Its default payload supports x86 and x64 targets with the
+non-randomized .NET Framework string hash; `--exactargv` is x86-only.
+
+The [catalog](https://ysonet.com/catalog/) and module help describe each
+gadget's formatter, target-runtime and option limits.
+
+The documentation site adds source-backed research notes for public modules.
+CI and release ZIPs include a Dockerfile for an experimental local Linux/amd64
+Wine image. No prebuilt YSoNet image is published.
+Three inert ASP.NET memory-shell research templates are shipped as source
+beside `E.dll`; their default responses are fixed verification messages.
+
+## Compatibility and upgrade
+
+[Section titled “Compatibility and upgrade”](#compatibility-and-upgrade)
+
+Extract the complete ZIP into a new folder. Windows with .NET Framework 4.7.2
+or newer 4.x remains the supported host. The Wine image is an experimental
+generation environment, not a replacement for Windows target testing. Its
+`DOCKER.md` explains how to build from the exact downloaded ZIP.
+
+The wizard accepts `--prv` and help around its entry token. Unsupported wizard
+arguments now fail instead of being ignored. A plugin's leading `-i` retains
+its plugin meaning. Option values and tokens after `--` cannot start the wizard.
+Completion commands reject unknown arguments and conflicting shell editions
+before emitting a script or changing a profile. Global switches inside module
+option values no longer activate global modes.
+
+PSObject generation uses the bundled PowerShell assembly and writes the target's
+`3.0.0.0` assembly identity. It no longer needs an installed Windows PowerShell
+assembly to produce its four formatter outputs. The target still needs the
+Windows PowerShell and WPF components listed in gadget help. The new FSharp
+profile needs the exact FSharp.Core target assembly stated in its help.
+The three ASP.NET templates are compiled on demand and are not part of the
+default `E.dll`. Their shipped defaults perform no command handling.
+
+## Known limitations
+
+[Section titled “Known limitations”](#known-limitations)
+
+Local `-t` and `--testclr2` inside the Wine image run in Wine. PSObject `-t`
+does not complete there because the image lacks Windows PowerShell Management
+Infrastructure components; other local effects may also differ from Windows.
+The CLI prints a notice to stderr for these requests in the image. Generation
+without a local self-test is unaffected.
+
+TypeConfuseDelegateHashtable's default form requires the target's non-randomized
+.NET Framework string hash. Its `--exactargv` option is x86-only and supports
+BinaryFormatter and LosFormatter. TypeConfuseDelegateFSharp's direct SOAP form
+needs .NET Framework 3.5 and its stated FSharp.Core dependency.
+
+Interactive console input requires a terminal. The private visibility flag exposes only modules compiled into the running binary. Normal public builds exclude private sources. Runtime observations do not guarantee effects on a different application, runtime, or target.
+
+## Validation
+
+[Section titled “Validation”](#validation)
+
+Local pre-publication Debug NORMAL and packaged Release NORMAL each passed 583
+checks with 0 failed and 0 environment-skipped. Packaged Release FULL passed
+595 checks with 0 failed and 0 environment-skipped. All three runs reported
+`ENVIRONMENT VERDICT: clean`. Focused runtime-effect
+checks for TypeConfuseDelegateFSharp passed 8/8 and for
+TypeConfuseDelegateHashtable passed 7/7, each with a clean verdict and no
+environment-skipped checks. These runs used the working source before the
+final release commit; they do not establish the hosted release gates. A Wine
+image built from the locally packaged Release ZIP passed offline listing and
+representative generation checks. Its executable hash matched the ZIP.
+
+The documentation link check, CI tooling tests, site unit and browser tests, 107-page visual audit, skill check, and public/private seam check passed locally. The reference archive verifier still reports incomplete figure coverage for 165 references and 529 sources awaiting semantic review; these are not claimed as complete reference coverage. Its source-object check passed after 42 source objects, 1,555 image objects, and one linked-paper object were hash-verified and restored to the durable store. Ten failed raster figures in three references were recovered from exact raw Wayback captures and reprinted into their archived PDFs; the remaining figure gaps are recorded.
+
+The release workflow separately runs fresh Debug NORMAL and packaged Release FULL on the final commit, creates signed attestation, and publishes the verified assets. Its attached test report identifies the exact totals and source revision. OOB, DoS, LEGACY and NET40 are separate opt-in tiers and were not run in the local checks above.

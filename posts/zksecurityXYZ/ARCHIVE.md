@@ -1,11 +1,387 @@
 # @zksecurityXYZ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 462
-- Conversations/threads: 383
+- Posts in this file: 485
+- Conversations/threads: 394
 - Oldest post captured: 2023-05-16
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-08
+
+
+---
+
+## 2026-12-08 · Post · A year of security on https://www.zkao.io. Get yourself an AI security engineer for Christmas 🎄! [pi
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-08 22:44 UTC (2026-12-08 23:44 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2130433320723116482
+- Metrics (at fetch): bookmark 7, impression 2614, like 21, quote 2, reply 8, repost 1
+
+> A year of security on https://www.zkao.io. Get yourself an AI security engineer for Christmas 🎄! [pic.x.com/ZHo2IQciUS]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2130433184269545472/img/w7yBOOVnNl6Ouhks.jpg — no alt text provided by author
+
+**Links in post:** https://www.zkao.io
+
+
+---
+
+## 2026-12-08 · Post · Folks, we've been doing this for a while, if you're looking to hire your first AI security engineer,
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-08 01:32 UTC (2026-12-08 02:32 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2130113158564225458
+- Metrics (at fetch): bookmark 9, impression 1544, like 15, quote 0, reply 0, repost 1
+
+> Folks, we've been doing this for a while, if you're looking to hire your first AI security engineer, head to https://www.zkao.io https://twitter.com/zkaol/status/2130112827461644488
+
+**Links in post:** https://www.zkao.io, https://twitter.com/zkaol/status/2130112827461644488
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2061553879557279744 — 2026-12-08 01:30 UTC (2026-12-08 02:30 WAT)
+    
+    - URL: https://x.com/2061553879557279744/status/2130112827461644488
+    - Metrics (at fetch): bookmark 11, impression 3113, like 19, quote 3, reply 1, repost 2
+    
+    > A visualization of all the bugs our AI security engineer found [pic.x.com/RvFstAcERm]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130112696016068608/img/nv1db9plLmbiAYgK.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-07 · Thread · We ran Amazon's Ergo on our cryptography vulnerability evals: 50 real bugs in ZK circuits, MPC, sign
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-07 15:41 UTC (2026-12-07 16:41 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2129964469430222925
+- Metrics (at fetch): bookmark 10, impression 2968, like 56, quote 0, reply 3, repost 10
+
+> We ran Amazon's Ergo on our cryptography vulnerability evals: 50 real bugs in ZK circuits, MPC, signatures and encryption, 3 epochs each, one hour per attempt.
+>
+> It found 33 of 50 in at least one epoch for $59.53 per epoch. Among 12 models, only Grok 4.7 found more. [pic.x.com/7744QljObw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY8mny6WMAI3yhy.jpg — no alt text provided by author
+
+
+### Thread part 2 — @zksecurityXYZ — 2026-12-07 15:41 UTC (2026-12-07 16:41 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2129964473364414702
+- Metrics (at fetch): bookmark 0, impression 283, like 2, quote 0, reply 2, repost 0
+
+> Ergo ties Grok 4.6 at 33 of 50 for half the cost, $59.53 per epoch against $118.18.
+>
+> Of the 10 open-weight models here, Ergo found the most, one more than DeepSeek V4.1 Flash 1017. DeepSeek costs $10.99 per epoch, so it pays $1.03 per bug found where Ergo pays $5.41. [pic.x.com/UXBVECMAUJ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY8mqfeX0AAKbRZ.jpg — no alt text provided by author
+
+
+### Thread part 3 — @zksecurityXYZ — 2026-12-07 15:41 UTC (2026-12-07 16:41 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2129964477219242233
+- Metrics (at fetch): bookmark 0, impression 206, like 1, quote 0, reply 1, repost 0
+
+> Ergo found 13 bugs in all 3 epochs, where Grok 4.6 found 23 and DeepSeek V4.1 Flash 1017 found 19. Of its 33 bugs, 7 turned up in only one epoch.
+>
+> It was correct on 72 of 150 attempts (48%), 5th of 12, and 17 attempts hit the time limit. [pic.x.com/MPKDL0GLsH]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY8mtNrWoAASgnQ.jpg — no alt text provided by author
+
+
+### Thread part 4 — @zksecurityXYZ — 2026-12-07 15:41 UTC (2026-12-07 16:41 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2129964480465379456
+- Metrics (at fetch): bookmark 1, impression 139, like 1, quote 0, reply 1, repost 0
+
+> By area, Ergo was correct on 86% of encryption and key exchange attempts and 80% of signature attempts. The other models' medians are 81% and 53%.
+>
+> On ZK proofs it got 52% (median 47%), and on multi-party computation 17% (median 14%). [pic.x.com/KrN0RmD1QD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY8mwgiXwAEzxqA.jpg — no alt text provided by author
+
+
+### Thread part 5 — @zksecurityXYZ — 2026-12-07 15:41 UTC (2026-12-07 16:41 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2129964482969391138
+- Metrics (at fetch): bookmark 0, impression 134, like 1, quote 0, reply 0, repost 0
+
+> Ergo also found 2 bugs that no other model here found.
+>
+> Every model ran in a vanilla harness with a simple prompt (Ergo in OpenCode at high effort).
+>
+> https://zkao.io/public/evals
+
+**Links in post:** https://zkao.io/public/evals
+
+
+---
+
+## 2026-12-05 · Post · Looking for help with your PQ migration?
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-05 11:58 UTC (2026-12-05 12:58 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2129183596556542029
+- Metrics (at fetch): bookmark 7, impression 2278, like 40, quote 1, reply 0, repost 7
+
+> Looking for help with your PQ migration?
+> Even beyond just signatures and public key encryption?
+> We are here to help with both the easy and especially the tough parts...
+>
+> https://zksecurity.xyz/post-quantum
+
+**Links in post:** https://zksecurity.xyz/post-quantum
+
+
+---
+
+## 2026-12-04 · Post · Fast, but not reckless, and compassionate https://blog.zksecurity.xyz/posts/fast-not-reckless-compas
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-04 14:31 UTC (2026-12-04 15:31 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128859686862541008
+- Metrics (at fetch): bookmark 3, impression 774, like 16, quote 0, reply 0, repost 4
+
+> Fast, but not reckless, and compassionate https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+
+
+---
+
+## 2026-12-03 · Post · On AI and cryptography; a.k.a. are we borked? https://blog.zksecurity.xyz/posts/are-we-borked/
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-03 15:39 UTC (2026-12-03 16:39 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128514501565960697
+- Metrics (at fetch): bookmark 5, impression 1989, like 20, quote 1, reply 0, repost 10
+
+> On AI and cryptography; a.k.a. are we borked? https://blog.zksecurity.xyz/posts/are-we-borked/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/are-we-borked/
+
+
+---
+
+## 2026-12-02 · Post · Attackers don't sleep, they run their agentic tools 24/7, you should do to https://twitter.com/zkaol
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-02 20:45 UTC (2026-12-02 21:45 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128228996186038542
+- Metrics (at fetch): bookmark 2, impression 1531, like 6, quote 1, reply 0, repost 1
+
+> Attackers don't sleep, they run their agentic tools 24/7, you should do to https://twitter.com/zkaol/status/2128228844020584919
+
+**Links in post:** https://twitter.com/zkaol/status/2128228844020584919
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2061553879557279744 — 2026-12-02 20:44 UTC (2026-12-02 21:44 WAT)
+    
+    - URL: https://x.com/2061553879557279744/status/2128228844020584919
+    - Metrics (at fetch): bookmark 1, impression 966, like 5, quote 1, reply 0, repost 1
+    
+    > Hire your first (sleepless) security engineer! https://www.zkao.io [pic.x.com/Q3uMH9LJ6h]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2128228802580877312/img/einnwfJ4qGogHOcV.jpg — no alt text provided by author
+    
+    **Links in post:** https://www.zkao.io
+    
+
+
+---
+
+## 2026-12-02 · Thread · We gave 11 AI models a test. We took 50 real bugs in cryptography software, went back to the code be
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226141727338631
+- Metrics (at fetch): bookmark 2, impression 1003, like 9, quote 1, reply 2, repost 1
+
+> We gave 11 AI models a test. We took 50 real bugs in cryptography software, went back to the code before each bug was fixed, and asked the models to find it. One of the simplest things we learned was what happens when you ask the same model twice. [pic.x.com/0ENsjzlttL]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2128226109623853056/img/3qCAyK_hJLvpKaWj.jpg — no alt text provided by author
+
+
+### Thread part 2 — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226144684257482
+- Metrics (at fetch): bookmark 0, impression 194, like 2, quote 0, reply 1, repost 0
+
+> Imagine testing a lock by putting your key in it. The door opens, so you go home happy. What you forgot to check was whether someone else’s key opens it too. Cryptography bugs can look like that. The software does what you want. It also allows something you never intended.
+
+
+### Thread part 3 — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226147234414933
+- Metrics (at fetch): bookmark 0, impression 71, like 0, quote 0, reply 1, repost 0
+
+> The bugs came from 36 open-source projects. We told each model which folder to look in and what kind of mistake to look for. It had an hour. To get credit, it had to point to the faulty code and explain what could go wrong. We gave it three fresh tries at each bug.
+
+
+### Thread part 4 — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226149474120061
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 1, repost 0
+
+> Grok 4.7 found 34 of the 50 bugs at least once. It found only 24 on all three tries. Think about those other ten. The same model could explain exactly what was wrong with the code on one try and read right past it on another.
+
+
+### Thread part 5 — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226151844004057
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 1, repost 0
+
+> The price difference was bigger than the difference in scores. Grok found 34 bugs across its three tries. DeepSeek V4.1 Flash found 32. One pass over all 50 bugs cost about $163 with Grok and $11 with DeepSeek.
+
+
+### Thread part 6 — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226154519884141
+- Metrics (at fetch): bookmark 0, impression 85, like 0, quote 0, reply 1, repost 0
+
+> Different models caught different things. When we pooled the reports from all 11, we had answers for 40 of the 50 bugs. The ten they all missed are the ones we’re studying now. What makes a mistake hard to see even when you know roughly where to look?
+
+
+### Thread part 7 — @zksecurityXYZ — 2026-12-02 20:33 UTC (2026-12-02 21:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2128226156516151304
+- Metrics (at fetch): bookmark 1, impression 94, like 0, quote 0, reply 0, repost 0
+
+> If an AI finds a bug, you have a specific claim you can check. If it gives your code a clean bill of health, it’s worth remembering those ten bugs. We knew they were there because someone had already found and fixed them. Stefanos and Hao wrote up the experiment here. https://blog.zksecurity.xyz/posts/crypto-vuln-evals/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/crypto-vuln-evals/
+
+
+---
+
+## 2026-12-01 · Post · Post-Confusion: Disentangling Post-AI and Post-Quantum Cryptography https://blog.zksecurity.xyz/post
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-01 20:44 UTC (2026-12-01 21:44 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2127866402191413612
+- Metrics (at fetch): bookmark 9, impression 1808, like 39, quote 1, reply 0, repost 10
+
+> Post-Confusion: Disentangling Post-AI and Post-Quantum Cryptography https://blog.zksecurity.xyz/posts/post-ai-post-quantum/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/post-ai-post-quantum/
+
+
+---
+
+## 2026-12-01 · Thread · Get your gears oiled! 🤖 ⛳ 
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-01 11:02 UTC (2026-12-01 12:02 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2127719967005216883
+- Metrics (at fetch): bookmark 3, impression 3026, like 26, quote 2, reply 1, repost 6
+
+> Get your gears oiled! 🤖 ⛳ 
+>
+> Our first PLONK challenge is up on https://zk.golf.
+> @MidnightNtwrk's SHA2 circuit is ready to be optimized.
+>
+> How far can you push it? 1/3 [pic.x.com/1JQCRIqcT6]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYcqQR9WMAAUKJg.jpg — no alt text provided by author
+
+**Links in post:** https://zk.golf
+
+
+### Thread part 2 — @zksecurityXYZ — 2026-12-01 11:02 UTC (2026-12-01 12:02 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2127719971182805456
+- Metrics (at fetch): bookmark 0, impression 353, like 2, quote 0, reply 1, repost 0
+
+> For the first time, zkGolf goes beyond R1CS.
+>
+> Instead, you get the full power of Halo2: Define custom gates, lookups, the column layout, ... anything to optimize the circuit.
+>
+> What's better - fewer rows or lower degree? Far from obvious! 2/3
+
+
+### Thread part 3 — @zksecurityXYZ — 2026-12-01 11:02 UTC (2026-12-01 12:02 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2127719973682311454
+- Metrics (at fetch): bookmark 0, impression 180, like 1, quote 0, reply 0, repost 0
+
+> Those choices can affect both proving performance and proof size. For this challenge, we've combined the two into a single score.
+>
+> The baseline is Midnight's own, carefully optimized SHA-256 circuit. Can an army of robot golfers beat it?
+>
+> Happy golfing! ⛳
+> https://zk.golf 3/3
+
+**Links in post:** https://zk.golf
+
+
+---
+
+## 2026-11-30 · Post · Revisiting the Proofs Behind Pairing Checks
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-11-30 21:56 UTC (2026-11-30 22:56 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2127522059039174744
+- Metrics (at fetch): bookmark 4, impression 826, like 12, quote 0, reply 0, repost 5
+
+> Revisiting the Proofs Behind Pairing Checks
+> https://blog.zksecurity.xyz/posts/pairing-residue-proofs/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/pairing-residue-proofs/
 
 
 ---

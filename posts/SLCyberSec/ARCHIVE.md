@@ -1,11 +1,76 @@
 # @SLCyberSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 4
-- Conversations/threads: 4
+- Posts in this file: 8
+- Conversations/threads: 6
 - Oldest post captured: 2026-11-16
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · We have seen PoCs of NemesIIS publicly released and in the wild exploitation. We have published the
+
+
+### Post — @SLCyberSec — 2026-12-09 07:06 UTC (2026-12-09 08:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/2130559630405402949
+- Metrics (at fetch): bookmark 11, impression 2402, like 26, quote 1, reply 1, repost 10
+
+> We have seen PoCs of #NemesIIS publicly released and in the wild exploitation. We have published the full technical write up to assist defenders in understanding the complete technical details of our finding:
+>
+> https://www.slcyber.io/research/nemesiis-writeup
+
+**Links in post:** https://www.slcyber.io/research/nemesiis-writeup
+
+
+---
+
+## 2026-12-08 · Thread · BREAKING: Searchlight Cyber's security research team discovered NemesIIS – a pre-authentication, rem
+
+
+Tags (automatic): RCE, AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2026-12-08 18:40 UTC (2026-12-08 19:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/2130371844012122620
+- Metrics (at fetch): bookmark 45, impression 13468, like 91, quote 8, reply 4, repost 23
+
+> BREAKING: Searchlight Cyber's security research team discovered NemesIIS – a pre-authentication, remote code execution (RCE) vulnerability affecting Microsoft IIS and ASP . NET Framework, tracked as CVE-2026-142748.
+>
+> Read the full advisory now: https://www.slcyber.io/research/nemesiis
+>
+> #nemesiis [pic.x.com/atzcEzKHDZ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZCZ3vpXAAAVUTN.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/research/nemesiis
+
+
+### Thread part 2 — @SLCyberSec — 2026-12-08 18:41 UTC (2026-12-08 19:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/2130372211311825130
+- Metrics (at fetch): bookmark 10, impression 20283, like 44, quote 5, reply 0, repost 4
+
+> Here is a preview of the vulnerability and exploit in action across a range of targets: [pic.x.com/HYRBeLEI2n]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2130372062560563200/img/Tq0wzffr9m8Nxko1.jpg — no alt text provided by author
+
+
+### Thread part 3 — @SLCyberSec — 2026-12-08 20:30 UTC (2026-12-08 21:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/2130399704433434935
+- Metrics (at fetch): bookmark 1, impression 445, like 1, quote 0, reply 0, repost 0
+
+> Further details here from @OpenAI : https://openai.com/index/vulnerability-response-with-ai/ 
+>
+> #nemesiis
+
+**Links in post:** https://openai.com/index/vulnerability-response-with-ai/
 
 
 ---

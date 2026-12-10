@@ -16,3 +16,10 @@ Index of captured posts and analysis (already-watched handle; index file created
 - **Signal:** Vendor-dependent FHE privacy fails walkaway when license grants no patent rights and commercial use needs vendor permission.
 - **Takeaways:** Audit FHE/TEE privacy stacks for independent reimplementability, patent/license walkaway, maintainer succession, attestation independent of vendor keys.
 - **Local:** [posts/pcaversaccio/2026-11-21-2124077434697846817.md](../posts/pcaversaccio/2026-11-21-2124077434697846817.md)
+
+## 2026-12-10 run additions
+
+### BN254 security warning (classical attackers) — Tornado Cash / privacy anonymity-set impact
+- Thread: [`posts/pcaversaccio/2026-12-06-2129580532292002217.md`](../posts/pcaversaccio/2026-12-06-2129580532292002217.md)
+- Advisory: [`projects/ethereum/advisories/bn254-security-warning-2026-12-06.md`](../projects/ethereum/advisories/bn254-security-warning-2026-12-06.md)
+

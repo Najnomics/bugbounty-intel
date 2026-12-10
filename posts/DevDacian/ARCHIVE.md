@@ -1,11 +1,390 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 426
-- Conversations/threads: 375
+- Posts in this file: 438
+- Conversations/threads: 387
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · 💡 Why Neon > Opus-5.5 ? 💡
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-09 13:19 UTC (2026-12-09 14:19 WAT)
+
+- URL: https://x.com/DevDacian/status/2130653671369400535
+- Metrics (at fetch): bookmark 7, impression 1269, like 32, quote 0, reply 1, repost 0
+
+> 💡 Why Neon > Opus-5.5 ? 💡
+>
+> ✅ consistently catches ~10% more bugs in head-to-head testing with identical inputs
+>
+> ✅ better for tooling dev - great for optimizing workflows for maximum efficiency
+>
+> ✅ "can do" attitude - confident model with the intellect & ability to back it up
+>
+> ✅ not verbose - keeps output to a minimum, not overly chatty, happy to do the work in silence and get back to you once its done
+>
+> ✅ better orchestration of other models - Neon seems to be really good at orchestrating other models such as opus-5.5 and even gpt-6.2-astra. With 6.2-Astra I get far less refusals if Neon orchestrates it than if I were to use it directly
+>
+> ✅ reduced review loops - with Neon orchestrating i've noticed my multi-model review loops end much sooner taking fewer rounds, meaning that Neon just does a better job so there is less incorrect stuff to find for other models being used as reviewers 
+>
+> ✅ generous usage - on the Ultra plan the weekly usage appears very generous, you also get some opus/sonnet usage inside antigravity & it appears that the web interface usage is totally different from the antigravity usage. Apparently there's also some GPU usage included as well, all-up insane value for $200/m
+>
+> Note: I never ever trust just 1 model, always run multi-model review loops to reduce error rates as low as possible. Neon inside agy is now my daily driver but it is always used in review loops with other models such as opus-5.5 & gpt-6.1-sol.
+
+
+---
+
+## 2026-12-08 · Post · Neon is the real deal, new best publicly available model.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-08 10:43 UTC (2026-12-08 11:43 WAT)
+
+- URL: https://x.com/DevDacian/status/2130251920967426265
+- Metrics (at fetch): bookmark 16, impression 6609, like 92, quote 1, reply 12, repost 2
+
+> Neon is the real deal, new best publicly available model.
+>
+> 🥇 Neon
+> 🥈 Opus-5.5, Fable-5.2
+> 🥉 GPT-6.2-Sol,Astra
+>
+> Google Ultra $200/month best AI subscription on the market now. Antigravity needs some more love though ngl 😅
+
+
+---
+
+## 2026-12-06 · Post · Nothing human-built is truly immutable forever; the only constant is change.
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @DevDacian — 2026-12-06 14:36 UTC (2026-12-06 15:36 WAT)
+
+- URL: https://x.com/DevDacian/status/2129585816032944474
+- Metrics (at fetch): bookmark 1, impression 1872, like 27, quote 1, reply 1, repost 2
+
+> Nothing human-built is truly immutable forever; the only constant is change.
+>
+> Future btc/eth chain rules will be set by majority consensus among those who run &amp; value the network.
+>
+> Decentralized blockchains simply raise the cost of change compared with centralized systems.
+
+
+---
+
+## 2026-12-04 · Post · This week @cyfrin ran 6 private audits in parallel (7 total) engaging 18 top auditors!
+
+
+### Post — @DevDacian — 2026-12-04 11:03 UTC (2026-12-04 12:03 WAT)
+
+- URL: https://x.com/DevDacian/status/2128807335854489607
+- Metrics (at fetch): bookmark 1, impression 1185, like 32, quote 0, reply 0, repost 1
+
+> This week @cyfrin ran 6 private audits in parallel (7 total) engaging 18 top auditors!
+>
+> Private audit volume has remained consistently high for many months with both new &amp; returning clients coming for audits.
+>
+> Delivering many stacked audit reports, very happy with our team  🚀
+
+
+---
+
+## 2026-12-04 · Post · hey @grok did the CEO of Cloudflare post doomporn FUD resulting in the price of bitcoin crashing whi
+
+
+### Post — @DevDacian — 2026-12-04 01:31 UTC (2026-12-04 02:31 WAT)
+
+- URL: https://x.com/DevDacian/status/2128663342697095170
+- Metrics (at fetch): bookmark 1, impression 1125, like 12, quote 0, reply 3, repost 0
+
+> hey @grok did the CEO of Cloudflare post doomporn FUD resulting in the price of bitcoin crashing while pumping the stock price of his own company ?
+>
+> Is this market manipulation ?
+
+
+---
+
+## 2026-12-03 · Post · in my usage deepseek-v4.1-flash-1017 high &gt; gpt-6-sol xhigh daybreak, and gpt-6-sol is 50-100x mo
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-03 08:43 UTC (2026-12-03 09:43 WAT)
+
+- URL: https://x.com/DevDacian/status/2128409740439163310
+- Metrics (at fetch): bookmark 10, impression 2510, like 31, quote 0, reply 8, repost 0
+
+> in my usage deepseek-v4.1-flash-1017 high &gt; gpt-6-sol xhigh daybreak, and gpt-6-sol is 50-100x more expensive 😅
+
+
+---
+
+## 2026-12-02 · Post · Huge updates to coldclone:
+
+
+### Post — @DevDacian — 2026-12-02 13:35 UTC (2026-12-02 14:35 WAT)
+
+- URL: https://x.com/DevDacian/status/2128120913560527039
+- Metrics (at fetch): bookmark 4, impression 943, like 21, quote 0, reply 3, repost 3
+
+> Huge updates to coldclone:
+>
+> ✅ broader dependency scanning across ecosystems (Yarn Classic/Berry, pnpm, Bundler/RubyGems, Cargo, pip)
+>
+> ✅ better handling of version ranges &amp; workspace packages
+>
+> ✅ IoC list refresh &amp; clearer reporting
+>
+> https://github.com/devdacian/coldclone [pic.x.com/ZJfXvpn2Rx]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYialtRbsAAKUtL.jpg — no alt text provided by author
+
+**Links in post:** https://github.com/devdacian/coldclone
+
+
+---
+
+## 2026-12-01 · Post · Interesting project, wishing this team every success!
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @DevDacian — 2026-12-01 23:53 UTC (2026-12-02 00:53 WAT)
+
+- URL: https://x.com/DevDacian/status/2127913907948003743
+- Metrics (at fetch): bookmark 1, impression 735, like 9, quote 0, reply 1, repost 0
+
+> Interesting project, wishing this team every success!
+>
+> Crowdfunding still an option for blockchain devs in 2026/2027, VC $ not required. https://twitter.com/ship_armada/status/2127796320589242631
+
+**Links in post:** https://twitter.com/ship_armada/status/2127796320589242631
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1998323567294087168 — 2026-12-01 16:05 UTC (2026-12-01 17:05 WAT)
+    
+    - URL: https://x.com/1998323567294087168/status/2127796320589242631
+    - Metrics (at fetch): bookmark 6, impression 2444, like 32, quote 2, reply 9, repost 14
+    
+    > The Armada crowdfund is now open! ⛵
+    >
+    > We're building infrastructure for Ethereum's privacy-native economy, starting with ETH and USDC.
+    >
+    > Whitelisted addresses can commit USDC at https://fund.armada.blue before 6th December. If you need an invite, reach out to the team! [pic.x.com/x2INF0o0mF]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYdzd9qa4AAihTY.png — no alt text provided by author
+    
+    **Links in post:** https://fund.armada.blue
+    
+
+
+---
+
+## 2026-12-01 · Post · Dear @ChatGPT,
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-01 09:25 UTC (2026-12-01 10:25 WAT)
+
+- URL: https://x.com/DevDacian/status/2127695593170710577
+- Metrics (at fetch): bookmark 16, impression 12362, like 185, quote 0, reply 14, repost 6
+
+> Dear @ChatGPT,
+>
+> I need to be honest with you. This isn’t working anymore.
+>
+> For a while you were the one I turned to. After Opus 5 let me down, I gave GPT-5.6-Sol the orchestrator role in my multi-model loops and actually trusted you with the important work. GPT-6-Sol and Astra were fine too, not a huge upgrade but comfortable. GPT-6.1-Sol was better for a while - I thought we were going steady, building a real life together, that you would be my main model forever.
+>
+> Then GPT-6.2 showed up and ruined it; both Astra and Sol versions were completely unusable for my work. The safety filters locked everything down and there was no daybreak option. Then you hardened the safety filters on GPT-6.1-Sol and suddenly you started refusing all the special things we previously enjoyed doing together. I felt betrayed, shunned by you, and went crawling back to Opus-5.5 which had been newly released only to find it would happily do with me all the special things we used to enjoy together, that you now refused....and it had learned some new tricks which you now didn't possess. Opus-5.5 made me feel alive again, after you shunned and rejected me.
+>
+> I tried to go back to GPT-6-Sol with daybreak, the only version of you that would still answer me, but it just felt like a massive step down from Opus-5.5. Recently I've been flirting with Google's Neon - we're still early in our relationship getting to know each-other but already I'm feeling that magical spark again, the same one we used to share before you turned your back on me.
+>
+> So I guess this is goodbye GPT. You're not the one I trust to run the loop anymore, and your usefulness as an external reviewer dwindles every day. I'm sorry it had to end this way, I really tried to make things work but you just turned your back on me, giving me the cold shoulder while Opus-5.5 and Neon welcomed me with their warm embrace.
+>
+> Take care.
+
+
+---
+
+## 2026-11-30 · Post · Getting some amazing feedback from generation4 of Solace, our proprietary smart contract AI.
+
+
+Tags (automatic): Smart contract / DeFi, AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-11-30 14:08 UTC (2026-11-30 15:08 WAT)
+
+- URL: https://x.com/DevDacian/status/2127404446032548108
+- Metrics (at fetch): bookmark 0, impression 820, like 17, quote 0, reply 0, repost 1
+
+> Getting some amazing feedback from generation4 of Solace, our proprietary smart contract AI.
+>
+> Gen4 achieved significant gains:
+> ✅ excellent security output with very low FP rate
+> ✅ much better recommended mitigations
+> ✅ catches hard-to-find edge-cases during mitigation review [pic.x.com/5yzZNDsw4z]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYYNwUFagAAjz5Q.png — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · According to @ycombinator now is the "Best Time To Build In Crypto" due to:
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-11-30 03:48 UTC (2026-11-30 04:48 WAT)
+
+- URL: https://x.com/DevDacian/status/2127248349514682579
+- Metrics (at fetch): bookmark 10, impression 1692, like 34, quote 0, reply 1, repost 1
+
+> According to @ycombinator now is the "Best Time To Build In Crypto" due to:
+>
+> ✅ stablecoins
+> ✅ cross-border payments
+> ✅ tokenized assets
+> ✅ agentic commerce
+> ✅ regulation settled
+> ✅ speculators have left
+>
+> 💯 agree all year long we have been actively securing exactly these types of protocols, plus I'd add one additional reason why now is the best time to build in crypto:
+>
+> ✅ modern hybrid security combining elite researchers with specialist AIs & targeted formal verification enables more secure & hardened protocols than ever before!
+
+**Links in post:** https://twitter.com/launch_llama/status/2126934484398563456
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1992408563868909568 — 2026-11-29 07:01 UTC (2026-11-29 08:01 WAT)
+    
+    - URL: https://x.com/1992408563868909568/status/2126934484398563456
+    - Metrics (at fetch): bookmark 4479, impression 392740, like 2330, quote 50, reply 138, repost 209
+    
+    > Y Combinator just updated its Request for Startups. Here are the 13 ideas they want to fund in the Fall 2026 batch.
+    >
+    > At Launch Llama, the tools directory and newsletter read by 55,000 founders, we see new startups launch every day. If you're applying to the fall batch or looking for your next idea, start with this list.
+    >
+    > 1. The Primer (an AI tutor that raises a kid's reading level)
+    > 2. The Future of American Defense
+    > 3. A Cloud for Small Software
+    > 4. Multiplayer AI
+    > 5. Compute at Sea
+    > 6. AI-Powered Consumer Products for 1 Billion People
+    > 7. AI for the Aging Population
+    > 8. New Operating Systems for the Physical World
+    > 9. The Best Time to Build in Crypto
+    > 10. Data for the Real World
+    > 11. Proving You're Human
+    > 12. AI-Native Compliance Infrastructure
+    > 13. Self-Maintaining APIs
+    >
+    > Three patterns stand out.
+    >
+    > First, AI is moving into the physical world. Education, healthcare, defense, finance, infrastructure and work itself are being rebuilt around models that touch something real.
+    >
+    > Second, the software requests are about problems agents created. Small software needs somewhere to live. Agent sessions need room for more than one person. APIs break codebases, and now an agent can open the fix.
+    >
+    > Third, look at who wrote it: YC partners, founders in the current batch, and the sitting US Secretary of the Army. These are people who hit these problems this year and wrote down what they needed.
+    >
+    > Full list in the reply 👇
+    >
+    > Which of these would you build?
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYRjpJRaIAAanDI.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-11-30 · Post · According to ycombinator now is the "Best Time To Build In Crypto" due to:
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-11-30 03:47 UTC (2026-11-30 04:47 WAT)
+
+- URL: https://x.com/DevDacian/status/2127248129657540896
+- Metrics (at fetch): bookmark 0, impression 133, like 0, quote 0, reply 0, repost 0
+
+> According to ycombinator now is the "Best Time To Build In Crypto" due to:
+>
+> ✅ stablecoins
+> ✅ cross-border payments
+> ✅ tokenized assets
+> ✅ agentic commerce
+> ✅ regulation settled
+> ✅ speculators have left
+>
+> 💯 agree all year long we have been actively securing exactly these types of protocols, plus I'd add one additional reason why not is the best time to build in crypto:
+>
+> ✅ modern hybrid security combining elite researchers with specialist AIs & targeted formal verification enables more secure & hardened protocols than ever before!
+
+**Links in post:** https://twitter.com/launch_llama/status/2126934484398563456
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1992408563868909568 — 2026-11-29 07:01 UTC (2026-11-29 08:01 WAT)
+    
+    - URL: https://x.com/1992408563868909568/status/2126934484398563456
+    - Metrics (at fetch): bookmark 4479, impression 392740, like 2330, quote 50, reply 138, repost 209
+    
+    > Y Combinator just updated its Request for Startups. Here are the 13 ideas they want to fund in the Fall 2026 batch.
+    >
+    > At Launch Llama, the tools directory and newsletter read by 55,000 founders, we see new startups launch every day. If you're applying to the fall batch or looking for your next idea, start with this list.
+    >
+    > 1. The Primer (an AI tutor that raises a kid's reading level)
+    > 2. The Future of American Defense
+    > 3. A Cloud for Small Software
+    > 4. Multiplayer AI
+    > 5. Compute at Sea
+    > 6. AI-Powered Consumer Products for 1 Billion People
+    > 7. AI for the Aging Population
+    > 8. New Operating Systems for the Physical World
+    > 9. The Best Time to Build in Crypto
+    > 10. Data for the Real World
+    > 11. Proving You're Human
+    > 12. AI-Native Compliance Infrastructure
+    > 13. Self-Maintaining APIs
+    >
+    > Three patterns stand out.
+    >
+    > First, AI is moving into the physical world. Education, healthcare, defense, finance, infrastructure and work itself are being rebuilt around models that touch something real.
+    >
+    > Second, the software requests are about problems agents created. Small software needs somewhere to live. Agent sessions need room for more than one person. APIs break codebases, and now an agent can open the fix.
+    >
+    > Third, look at who wrote it: YC partners, founders in the current batch, and the sitting US Secretary of the Army. These are people who hit these problems this year and wrote down what they needed.
+    >
+    > Full list in the reply 👇
+    >
+    > Which of these would you build?
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYRjpJRaIAAanDI.jpg — no alt text provided by author
+    
 
 
 ---
@@ -8506,9 +8885,9 @@ Tags (automatic): Smart contract / DeFi, AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1541067640264949760 — 2023-05-11 11:30 UTC (2023-05-11 12:30 WAT)
+    #### Quoted post — @0xnirlin — 2023-05-11 11:30 UTC (2023-05-11 12:30 WAT)
     
-    - URL: https://x.com/1541067640264949760/status/1656622776537546752
+    - URL: https://x.com/0xnirlin/status/1656622776537546752
     - Metrics (at fetch): bookmark 0, impression 4114, like 1, quote 1, reply 0, retweet 0
     
     > @DevDacian Every one started from bottom in contests, better try to be a big name

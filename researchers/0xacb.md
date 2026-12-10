@@ -72,3 +72,12 @@ _Auto-maintained from `harness/findings.jsonl`. 4 finding(s). Full verbatim post
 - Writeup (@mdisec): [`writeups/0xacb/mdisec-pg-clickhouse-type-confusion-rce-cve-2026-6460.md`](../writeups/0xacb/mdisec-pg-clickhouse-type-confusion-rce-cve-2026-6460.md)
 - **Root cause:** (1) pg_clickhouse Array→Datum conversion OOB (fixed 2026-06-23); (2) core: `PREPARE` a composite typed as uuid, `ALTER TYPE … ALTER ATTRIBUTE … TYPE bytea`, `EXECUTE` — prepared bytes not rewritten → `byteaout` detoasts attacker UUID as ExpandedObjectHeader → fake methods → `system()`; same primitive leaks pointers via array `unnest` text→bigint. Lowest-privilege login role.
 - **Takeaway:** fuzz `CREATE TYPE`/`ALTER TYPE` against prepared statements on managed Postgres; hunt Datum-rebuilding extensions.
+
+## 2026-12-10 run additions
+
+### Nginx `location =` exact-match bypass (Spring/PHP-FPM/Flask/Express payloads)
+- Thread: [`posts/0xacb/2026-12-03-2128509374763082070.md`](../posts/0xacb/2026-12-03-2128509374763082070.md); rafaxlabs writeup archived
+
+### Cloudflare WAF CJK bypass → XSS on Perplexity (via @S1r1u5_)
+- Thread: [`posts/0xacb/2026-12-09-2130611781445792247.md`](../posts/0xacb/2026-12-09-2130611781445792247.md)
+

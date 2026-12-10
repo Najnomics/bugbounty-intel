@@ -1,11 +1,138 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2285
-- Conversations/threads: 2206
+- Posts in this file: 2290
+- Conversations/threads: 2209
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · only the most paranoid will survive this "war". everyone else will walk straight into cryptographic 
+
+
+### Post — @pcaversaccio — 2026-12-09 11:13 UTC (2026-12-09 12:13 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2130621953455304923
+- Metrics (at fetch): bookmark 11, impression 6899, like 281, quote 2, reply 14, repost 29
+
+> only the most paranoid will survive this "war". everyone else will walk straight into cryptographic honeypots disguised as "the solution". we must paranoidmaxxing.
+
+
+---
+
+## 2026-12-06 · Thread · first things first: **do not panic. your funds are safu.** no need to rush anything. enjoy your week
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, ZK
+
+
+### Post — @pcaversaccio — 2026-12-06 14:15 UTC (2026-12-06 15:15 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2129580532292002217
+- Metrics (at fetch): bookmark 94, impression 40145, like 578, quote 25, reply 28, repost 100
+
+> first things first: **do not panic. your funds are safu.** no need to rush anything. enjoy your weekend beers and deal with this on monday.
+>
+> the tl;dr: BN254 (aka BN128 or alt_bn128), a curve deeply embedded in the zero-knowledge ecosystem, is effectively cooked. _nothing_ has been exploited, and no immediate exploitation is expected in the coming days or weeks. however, if you have funds in an immutable (privacy) protocol _exclusively_ relying on BN254 for security (e.g. tornado cash), start planning your withdrawal over the coming days. if you're interacting with an upgradeable protocol that _exclusively_ relies on BN254 for security, it needs to upgrade (i recommend to upgrade to hash-based SNARKs).
+>
+> the uncomfortable reality is that we're losing the anonymity sets accumulated by tornado cash (and other impacted privacy protocols) over the years. the way forward is to enshrine full, unconditional, post-quantum privacy at the L1 level. privacy as a native property of the protocol.
+>
+> don't panic. you have time. but act pls.
+>
+> we shall endure. we shall rebuild. we shall prevail.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY3KJQQaoAAoKcs.png — no alt text provided by author
+
+**Links in post:** https://twitter.com/ethereumfndn/status/2129579712187949567
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ethereumfndn — 2026-12-06 14:12 UTC (2026-12-06 15:12 WAT)
+    
+    - URL: https://x.com/ethereumfndn/status/2129579712187949567
+    - Metrics (at fetch): bookmark 689, impression 1200200, like 3742, quote 398, reply 205, repost 749
+    
+    > Security update: BN254 should now be treated as insecure.
+    >
+    > BN254 is an elliptic curve used by some zero-knowledge protocols and applications to verify proofs. This update applies to classical (non-quantum) attackers.
+    >
+    > Users of Tornado Cash are advised to withdraw funds over the coming weeks.
+    >
+    > Ethereum L1 is not at risk. ETH and tokens in normal accounts don’t depend on BN254, so no action is needed.
+    >
+    > https://blog.ethereum.org/2026/12/06/bn254-security-warning
+    
+    **Links in post:** https://blog.ethereum.org/2026/12/06/bn254-security-warning
+    
+
+
+### Thread part 2 — @pcaversaccio — 2026-12-06 14:16 UTC (2026-12-06 15:16 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2129580693848248830
+- Metrics (at fetch): bookmark 0, impression 2034, like 23, quote 0, reply 1, repost 1
+
+> also read https://x.com/drakefjustin/status/2129579814008893844
+
+**Links in post:** https://x.com/drakefjustin/status/2129579814008893844
+
+**Quoted post (full text):**
+
+    #### Quoted post — @drakefjustin — 2026-12-06 14:12 UTC (2026-12-06 15:12 WAT)
+    
+    - URL: https://x.com/drakefjustin/status/2129579814008893844
+    - Metrics (at fetch): bookmark 898, impression 591590, like 3617, quote 238, reply 261, repost 637
+    
+    > Dear Ethereum community,
+    >
+    > This is an important, time-sensitive message. It is a call to action, primarily for Tornado Cash users. More broadly, infrastructure using the BN254 curve (including several privacy pools and rollups) should pay close attention. Ethereum L1 is not at risk.
+    >
+    > This is cryptographic warfare.
+    > We shall survive. We shall thrive.
+    > Do not panic. Do not rush.
+    >
+    > I invite Tornado Cash users to calmly start planning to withdraw any assets beyond pocket change. An orderly evacuation, ideally over the coming weeks, will help safeguard user funds. For privacy, spread withdrawals across fresh addresses. Beware of scams.
+    >
+    > The BN254 curve can no longer be trusted. It should be considered cryptographically insecure even against a classical (non-quantum) attacker. Assume it is cooked, i.e. practical attacks are within reach of well-resourced adversaries.
+    >
+    > BN254 has been the bedrock of curve-based SNARKs on Ethereum since the introduction of the pairing precompile in 2017. For nine years it has served us well. This is the end of an era.
+    >
+    > There is now a material chance that draining Tornado Cash, with a single forged proof, costs far less in compute than the hundreds of millions of dollars it currently secures.
+    >
+    > The BN254 curve, immutably hardcoded in Tornado Cash smart contracts, has been known to be quantum-unsafe since day one. The unexpected dawn of mathematical superintelligence is bringing forward the quantum sunset.
+    >
+    > Cryptanalytic discoveries by Anthropic and OpenAI are closely guarded secrets, but they will eventually see the light of day. Expect rediscovery by open-weight models within months. Conservatively, plan for accidental leaks within weeks.
+    >
+    > The RAILGUN privacy pool is also at risk. With a smaller total value secured (roughly $100M), it is a less juicy target. Additionally, unlike Tornado Cash, it has a 7-day governance mechanism that can enact cryptographic upgrades.
+    >
+    > Many rollups use BN254 proofs, but I found none that relies solely on the curve for security. Each appears to have defence in depth, e.g. permissioned proving, settlement delays monitored by security councils, and TEE multi-proving.
+    >
+    > I encourage rollups and apps using BN254 proofs to upgrade to hash-based SNARKs in due course. To minimise contract risk, do not rush. In the meantime, a careful review of defence-in-depth infrastructure and policies, both onchain and offchain, is justified.
+    >
+    > The folks at @SEAL_911 have been given a heads-up and stand ready to help. This incident is one of several cryptographic battles upon us. I am fully convinced we shall win every one of them. We shall be PQAI (PQ & post-AI) within months.
+    >
+    > Looking ahead, leanPCS is a planned Ethereum upgrade that would provide enshrined support for scalable PQAI privacy and proofs. Today, onchain privacy takes a hit. Expect the phoenix of Ethereum privacy to rise from the ashes, orders of magnitude stronger.
+    >
+    > The last few days and weeks have been some the most testing of my career. Calling for the rebuild of cryptographic work crafted by so many friends and colleagues over so many years is painful. I stand by every word, and I hope you will trust that they are warranted.
+    >
+    > Believe in something. Believe in winning the PQAI war.
+    
+
+
+---
+
+## 2026-12-03 · Post · a somewhat contrarian take on the current news: what if the greatest threat is _not_ quantum computi
+
+
+### Post — @pcaversaccio — 2026-12-03 10:12 UTC (2026-12-03 11:12 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2128432266175193098
+- Metrics (at fetch): bookmark 51, impression 22988, like 603, quote 26, reply 41, repost 126
+
+> a somewhat contrarian take on the current news: what if the greatest threat is _not_ quantum computing, but actually the _institutional capture_ of cryptography under the banner of quantum resistance? look, idk man, but a legitimate yet _rushed_ technological transition could become the "perfect" vehicle for centralising control over cryptographic standards, roots of trust, hardware implementations & global security infra. the result: cryptographic monocultures, vendor lock-in, institutional deps & less room for independent scrutiny.
 
 
 ---
@@ -9867,9 +9994,9 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, ZK
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2024-09-13 20:37 UTC (2024-09-13 21:37 WAT)
+    #### Quoted post — @jtriley2p — 2024-09-13 20:37 UTC (2024-09-13 21:37 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1834692924204105915
+    - URL: https://x.com/jtriley2p/status/1834692924204105915
     - Metrics (at fetch): bookmark 721, impression 151053, like 933, quote 22, reply 30, retweet 122
     
     > http://x.com/i/article/1834654675003752448
@@ -18137,9 +18264,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2023-11-18 13:53 UTC (2023-11-18 14:53 WAT)
+    #### Quoted post — @jtriley2p — 2023-11-18 13:53 UTC (2023-11-18 14:53 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1725874872297931247
+    - URL: https://x.com/jtriley2p/status/1725874872297931247
     - Metrics (at fetch): bookmark 27, impression 29576, like 151, quote 10, reply 19, retweet 34
     
     > the  @edge_language  specification is public!
@@ -19761,9 +19888,9 @@ Tags (automatic): Smart contract / DeFi
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2023-09-21 17:52 UTC (2023-09-21 18:52 WAT)
+    #### Quoted post — @jtriley2p — 2023-09-21 17:52 UTC (2023-09-21 18:52 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1704916518306255047
+    - URL: https://x.com/jtriley2p/status/1704916518306255047
     - Metrics (at fetch): bookmark 0, impression 9266, like 37, quote 1, reply 6, retweet 3
     
     > subtyping good
@@ -20011,9 +20138,9 @@ Tags (automatic): ZK
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1463851728403640326 — 2023-09-15 15:03 UTC (2023-09-15 16:03 WAT)
+    #### Quoted post — @zkSyncDevs — 2023-09-15 15:03 UTC (2023-09-15 16:03 WAT)
     
-    - URL: https://x.com/1463851728403640326/status/1702699621561008375
+    - URL: https://x.com/zkSyncDevs/status/1702699621561008375
     - Metrics (at fetch): bookmark 1, impression 44907, like 93, quote 3, reply 5, retweet 30
     
     > 📢 Upgrade to v1.3.10 of zkEVM Vyper Compiler 
@@ -21751,9 +21878,9 @@ Tags (automatic): Smart contract / DeFi
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2023-08-05 16:46 UTC (2023-08-05 17:46 WAT)
+    #### Quoted post — @jtriley2p — 2023-08-05 16:46 UTC (2023-08-05 17:46 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1687867647168479234
+    - URL: https://x.com/jtriley2p/status/1687867647168479234
     - Metrics (at fetch): bookmark 58, impression 26118, like 130, quote 4, reply 4, retweet 25
     
     > the vyper compiler deep dive is live!
@@ -26425,9 +26552,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2023-05-11 16:12 UTC (2023-05-11 17:12 WAT)
+    #### Quoted post — @jtriley2p — 2023-05-11 16:12 UTC (2023-05-11 17:12 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1656693705376665602
+    - URL: https://x.com/jtriley2p/status/1656693705376665602
     - Metrics (at fetch): bookmark 0, impression 9263, like 60, quote 2, reply 1, retweet 2
     
     > lmeow [pic.x.com/4zHBACtYhs]
@@ -26514,9 +26641,9 @@ Tags (automatic): Smart contract / DeFi
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1104258707091791872 — 2023-05-10 06:48 UTC (2023-05-10 07:48 WAT)
+    #### Quoted post — @Sabnock66 — 2023-05-10 06:48 UTC (2023-05-10 07:48 WAT)
     
-    - URL: https://x.com/1104258707091791872/status/1656189408196919297
+    - URL: https://x.com/Sabnock66/status/1656189408196919297
     - Metrics (at fetch): bookmark 1, impression 4100, like 9, quote 1, reply 1, retweet 0
     
     > Pleased to see all the EIP-6789 enjoyoors fighting the good fight for @pcaversaccio [pic.x.com/087QISAWYn] https://twitter.com/high_byte/status/1656184048249872384
@@ -30829,7 +30956,7 @@ Tags (automatic): Smart contract / DeFi
 
 ---
 
-## 2023-03-04 · Post · I repeat: `uint` as an alias for `uint256` is a bug, not a feature! Ok, fair enough, I added some sp
+## 2023-03-04 · Thread · I repeat: `uint` as an alias for `uint256` is a bug, not a feature! Ok, fair enough, I added some sp
 
 
 ### Post — @pcaversaccio — 2023-03-04 10:08 UTC (2023-03-04 11:08 WAT)
@@ -30841,6 +30968,17 @@ Tags (automatic): Smart contract / DeFi
 
 **Media:**
 - photo: https://pbs.twimg.com/media/FqXiOTVWYAEArd9.jpg — no alt text provided by author
+
+
+### Thread part 2 — @pcaversaccio — 2023-03-04 18:25 UTC (2023-03-04 19:25 WAT)
+
+- URL: https://x.com/pcaversaccio/status/1632084887019692033
+- Metrics (at fetch): bookmark 0, impression 500, like 8, quote 0, reply 2, retweet 0
+
+> @realgmhacker @kethcode what's wrong here [pic.x.com/j0Dx1tZLP6]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FqZUjQzWAAEC1M9.jpg — no alt text provided by author
 
 
 ---
@@ -31647,9 +31785,9 @@ Tags (automatic): Smart contract / DeFi
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2023-02-13 23:37 UTC (2023-02-14 00:37 WAT)
+    #### Quoted post — @jtriley2p — 2023-02-13 23:37 UTC (2023-02-14 00:37 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1625278094335684609
+    - URL: https://x.com/jtriley2p/status/1625278094335684609
     - Metrics (at fetch): bookmark 2, impression 12030, like 86, quote 2, reply 7, retweet 7
     
     > i don't rule the evm, i just live in it https://t.co/eozm5C6Qmy
@@ -41706,9 +41844,9 @@ Tags (automatic): Smart contract / DeFi
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1069169219957374976 — 2022-08-24 13:32 UTC (2022-08-24 14:32 WAT)
+    #### Quoted post — @wschwab_ — 2022-08-24 13:32 UTC (2022-08-24 14:32 WAT)
     
-    - URL: https://x.com/1069169219957374976/status/1562432745623543808
+    - URL: https://x.com/wschwab_/status/1562432745623543808
     - Metrics (at fetch): bookmark 0, impression 0, like 7, quote 1, reply 2, retweet 0
     
     > interesting to compare the two
@@ -46554,9 +46692,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1413556220955332610 — 2022-07-03 14:25 UTC (2022-07-03 15:25 WAT)
+    #### Quoted post — @jtriley2p — 2022-07-03 14:25 UTC (2022-07-03 15:25 WAT)
     
-    - URL: https://x.com/1413556220955332610/status/1543601754465599488
+    - URL: https://x.com/jtriley2p/status/1543601754465599488
     - Metrics (at fetch): bookmark 236, impression 0, like 320, quote 3, reply 14, retweet 29
     
     > The highest impact thing you can do as a Solidity engineer is write a contract (or 10) in Yul and Yul alone.

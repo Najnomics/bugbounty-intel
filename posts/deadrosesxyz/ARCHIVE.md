@@ -1,11 +1,54 @@
 # @deadrosesxyz — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 86
-- Conversations/threads: 74
+- Posts in this file: 88
+- Conversations/threads: 75
 - Oldest post captured: 2023-03-14
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-11-27
+
+
+---
+
+## 2026-11-27 · Thread · @x256xx ok but who wants to own the *4th* on-chain perp dex? surely you could make a point for ownin
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @x256xx — 2026-11-27 13:29 UTC (2026-11-27 14:29 WAT)
+
+- URL: https://x.com/x256xx/status/2126307547095408978
+- Metrics (at fetch): bookmark 17, impression 10745, like 120, quote 0, reply 17, repost 2
+
+> Not in or planning to be in, just thinking it's a bit too cheap, at this point, just the TGE TWAP from the generated fees would buy off around 50% of the whole TGE float
+>
+> $XTEN [pic.x.com/puQUubqjB7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYIpJekWIAAqjpv.jpg — no alt text provided by author
+
+
+### Post — @deadrosesxyz — 2026-11-27 13:33 UTC (2026-11-27 14:33 WAT)
+
+- URL: https://x.com/deadrosesxyz/status/2126308373620564220
+- Metrics (at fetch): bookmark 0, impression 1164, like 8, quote 0, reply 3, repost 0
+
+> @x256xx ok but who wants to own the *4th* on-chain perp dex? surely you could make a point for owning the 1st, the 2nd, and maybe even stretch for the 3rd. but beyond that it just doesn't make any sense.
+>
+> especially when they don't bring anything significant to the table.
+
+
+### Thread part 2 — @deadrosesxyz — 2026-11-27 13:34 UTC (2026-11-27 14:34 WAT)
+
+- URL: https://x.com/deadrosesxyz/status/2126308690034905338
+- Metrics (at fetch): bookmark 1, impression 277, like 2, quote 0, reply 0, repost 0
+
+> @x256xx and the protocol was def overfarmed, and we're in a risk off market. people are not willing to speculate on this and at the same time likely don't have much cash - so airdrop will just get sold instantly.
+>
+> and then slow bleed to 0.
 
 
 ---

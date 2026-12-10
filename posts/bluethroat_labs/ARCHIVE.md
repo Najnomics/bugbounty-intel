@@ -1,11 +1,44 @@
 # @bluethroat_labs — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 148
-- Conversations/threads: 60
+- Posts in this file: 149
+- Conversations/threads: 61
 - Oldest post captured: 2025-12-02
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-03
+
+
+---
+
+## 2026-12-03 · Post · If the TEE Security Handbook has helped you understand a privacy claim, audit a protocol, or make a 
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, TEE / enclave, AI-assisted hunting
+
+
+### Post — @bluethroat_labs — 2026-12-03 09:16 UTC (2026-12-03 10:16 WAT)
+
+- URL: https://x.com/bluethroat_labs/status/2128417999275356624
+- Metrics (at fetch): bookmark 1, impression 1318, like 18, quote 2, reply 3, repost 7
+
+> If the TEE Security Handbook has helped you understand a privacy claim, audit a protocol, or make a design decision, we’re asking you to donate today. If your team builds with TEEs, please consider a pledge toward our $18,000 goal.
+>
+> Why today? @thedaofund’s S-Tier tally starts Dec 3 at 21:00 UTC. Every dollar donated onchain before the tally reduces what the Handbook needs from the fund. If you hold an ETHSecurity Badge, we’d be grateful if you put the Handbook in S-Tier.
+>
+> https://initiatives.thedao.fund/initiative/tee-security-handbook-practical-verification-failure-analysi
+>
+> • We’ve found and responsibly disclosed vulnerabilities across major TEE projects, including Criticals and Highs. Some earned bounties. Many didn’t. We’re turning what we learned from all of them into design guidance and checklists that any Web3 team can use.
+>
+> • We’ve long believed TEEs are here to stay. As wallets, protocols, and AI services rely on them for privacy, users deserve a clear answer to “who can read my data?” Builders have to answer harder questions too. Can an old enclave still receive secrets after an upgrade? If the signer goes offline, how do users get their funds back?
+>
+> • We’ve already hired a full-time TEE security researcher. Donations help pay for their time and the hardware to test those questions on real systems. That lets us publish original research that helps teams design safer protocols and test their recovery plans before users have to rely on them.
+>
+> https://tee-security-handbook.bluethroatlabs.com/
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYmoz0waIAA_DEX.jpg — no alt text provided by author
+
+**Links in post:** https://initiatives.thedao.fund/initiative/tee-security-handbook-practical-verification-failure-analysi, https://tee-security-handbook.bluethroatlabs.com/
 
 
 ---
@@ -1834,7 +1867,9 @@ Tags (automatic): TEE / enclave
 >
 > Fruitful collaboration 🤝
 >
-> https://t.co/vlxx06GWpB
+> https://github.com/Phala-Network/dcap-qvl/security/advisories/GHSA-2cjj-h43h-m6xj
+
+**Links in post:** https://github.com/Phala-Network/dcap-qvl/security/advisories/GHSA-2cjj-h43h-m6xj
 
 
 ---
@@ -1886,7 +1921,7 @@ Tags (automatic): Platform: Immunefi
 
 ---
 
-## 2026-07-22 · Post · https://t.co/3qSnhIO7JW
+## 2026-07-22 · Post · http://x.com/i/article/2079834557642162176
 
 
 ### Post — @bluethroat_labs — 2026-07-22 09:45 UTC (2026-07-22 10:45 WAT)
@@ -1894,7 +1929,9 @@ Tags (automatic): Platform: Immunefi
 - URL: https://x.com/bluethroat_labs/status/2079865288611225978
 - Metrics (at fetch): bookmark 9, impression 3848, like 10, quote 1, reply 0, retweet 0
 
-> https://t.co/3qSnhIO7JW
+> http://x.com/i/article/2079834557642162176
+
+**Links in post:** http://x.com/i/article/2079834557642162176
 
 
 ---
@@ -1922,7 +1959,7 @@ Tags (automatic): AI-assisted hunting
 ## 2026-05-08 · Post · Our founder @saxenism has been selected to present at @confcompsummit 2026, hosted by @linuxfoundati
 
 
-Tags (automatic): TEE / enclave
+Tags (automatic): TEE / enclave, AI-assisted hunting
 
 
 ### Post — @bluethroat_labs — 2026-05-08 07:56 UTC (2026-05-08 08:56 WAT)
@@ -1935,7 +1972,32 @@ Tags (automatic): TEE / enclave
 > Topic:
 > Trusted Execution, Broken Assumptions: Real-World Failures in TEE Attestation Systems
 >
-> What makes this meaningful is the room itself: CCS is not a Web3 https://t.co/FPieDHSB43
+> What makes this meaningful is the room itself: CCS is not a Web3 conference.
+>
+> It is a serious conference for confidential computing, secure AI infrastructure, privacy-preserving systems, data security, and real-world deployment.
+>
+> For Bluethroat Labs, the opportunity is to show that Web3 is not just a consumer of confidential computing. It is becoming one of its harshest production testbeds.
+>
+> Web3 has a reputation problem.
+> Outside our ecosystem, many people still see crypto as scams, speculation, and chaos.
+>
+> But under the noise, Web3 is also where some of the most aggressive real-world experiments in confidential computing are happening:
+>
+> + TEE-backed protocols
+> + attestation-based security models
+> + decentralized key management
+> + private AI/inference systems
+> + MPC/FHE/TEE hybrid architectures
+> + verifiable offchain compute
+>
+> These systems are not theoretical anymore. They are live, adversarial, and holding real value.
+>
+> That makes Web3 an extremely useful stress test for the broader confidential computing world.
+>
+> We are excited to represent that perspective at CCS 2026.
+>
+> Question for builders and security researchers:
+> What should we make sure the confidential computing crowd understands about Web3?
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HHyCMVNb0AAYhg2.jpg — no alt text provided by author
@@ -2006,13 +2068,15 @@ Tags (automatic): TEE / enclave
     #### Quoted post — @saxenism — 2026-04-23 09:35 UTC (2026-04-23 10:35 WAT)
     
     - URL: https://x.com/saxenism/status/2047248003497693600
-    - Metrics (at fetch): bookmark 0, impression 444, like 10, quote 1, reply 1, retweet 0
+    - Metrics (at fetch): bookmark 0, impression 452, like 10, quote 1, reply 1, repost 0
     
     > Honoured to be selected as an ETHSecurity Badge holder.
     >
     > Ethereum security public goods do not magically fund themselves. Researchers, tools, education, infra, incident response, all of this needs real support.
     >
-    > Glad to play a small part in actually making Ethereum safer. https://t.co/qaZbcel5me
+    > Glad to play a small part in actually making Ethereum safer. https://twitter.com/thedaofund/status/2046971025443713460
+    
+    **Links in post:** https://twitter.com/thedaofund/status/2046971025443713460
     
     **Quoted post (full text):**
     
@@ -2097,13 +2161,15 @@ Tags (automatic): TEE / enclave
     #### Quoted post — @saxenism — 2026-04-17 11:17 UTC (2026-04-17 12:17 WAT)
     
     - URL: https://x.com/saxenism/status/2045099241547374824
-    - Metrics (at fetch): bookmark 0, impression 1034, like 9, quote 1, reply 3, retweet 1
+    - Metrics (at fetch): bookmark 0, impression 1040, like 9, quote 1, reply 3, repost 1
     
     > The Drift hack was the most impactful in our industry in recent times, b/c it forced everyone out of their slumbers.
     >
     > The industry had to pause and notice the new realities of securing web3 protocol.
     >
-    > Join me as we have a short discussion around it and the potential solutions. https://t.co/GT842q9Q22
+    > Join me as we have a short discussion around it and the potential solutions. https://twitter.com/QuillAudits_AI/status/2045059795942826394
+    
+    **Links in post:** https://twitter.com/QuillAudits_AI/status/2045059795942826394
     
     **Quoted post (full text):**
     
@@ -2121,7 +2187,7 @@ Tags (automatic): TEE / enclave
         > 🗓️ 17th April, 3:30 PM UTC with @saxenism and @Schnilch
         
         **Media:**
-        - media `3_2045059626698518528` (details not returned by the API)
+        - photo: https://pbs.twimg.com/media/HGGC5THbsAA3Idm.jpg — no alt text provided by author
         
     
 
@@ -2159,7 +2225,7 @@ Tags (automatic): AI-assisted hunting
 
 ---
 
-## 2026-04-08 · Post · https://t.co/LqRsWBbDPp
+## 2026-04-08 · Post · http://x.com/i/article/2041564238851010565
 
 
 ### Post — @bluethroat_labs — 2026-04-08 13:17 UTC (2026-04-08 14:17 WAT)
@@ -2167,12 +2233,14 @@ Tags (automatic): AI-assisted hunting
 - URL: https://x.com/bluethroat_labs/status/2041868158571835631
 - Metrics (at fetch): bookmark 0, impression 435, like 5, quote 1, reply 0, retweet 0
 
-> https://t.co/LqRsWBbDPp
+> http://x.com/i/article/2041564238851010565
+
+**Links in post:** http://x.com/i/article/2041564238851010565
 
 
 ---
 
-## 2026-04-03 · Post · https://t.co/adO9YthjRM
+## 2026-04-03 · Post · http://x.com/i/article/2039511548960587777
 
 
 ### Post — @bluethroat_labs — 2026-04-03 10:27 UTC (2026-04-03 11:27 WAT)
@@ -2180,12 +2248,14 @@ Tags (automatic): AI-assisted hunting
 - URL: https://x.com/bluethroat_labs/status/2040013262230868171
 - Metrics (at fetch): bookmark 2, impression 535, like 5, quote 1, reply 0, retweet 1
 
-> https://t.co/adO9YthjRM
+> http://x.com/i/article/2039511548960587777
+
+**Links in post:** http://x.com/i/article/2039511548960587777
 
 
 ---
 
-## 2026-03-24 · Post · https://t.co/eYEWvqa5fu
+## 2026-03-24 · Post · http://x.com/i/article/2034489865719685120
 
 
 ### Post — @bluethroat_labs — 2026-03-24 09:23 UTC (2026-03-24 10:23 WAT)
@@ -2193,12 +2263,14 @@ Tags (automatic): AI-assisted hunting
 - URL: https://x.com/bluethroat_labs/status/2036373409563812243
 - Metrics (at fetch): bookmark 1, impression 883, like 2, quote 1, reply 0, retweet 0
 
-> https://t.co/eYEWvqa5fu
+> http://x.com/i/article/2034489865719685120
+
+**Links in post:** http://x.com/i/article/2034489865719685120
 
 
 ---
 
-## 2026-03-18 · Post · https://t.co/KRvwk5cChh
+## 2026-03-18 · Post · http://x.com/i/article/2034016174644813824
 
 
 ### Post — @bluethroat_labs — 2026-03-18 09:03 UTC (2026-03-18 10:03 WAT)
@@ -2206,7 +2278,9 @@ Tags (automatic): AI-assisted hunting
 - URL: https://x.com/bluethroat_labs/status/2034194089487520134
 - Metrics (at fetch): bookmark 2, impression 1424, like 9, quote 1, reply 2, retweet 1
 
-> https://t.co/KRvwk5cChh
+> http://x.com/i/article/2034016174644813824
+
+**Links in post:** http://x.com/i/article/2034016174644813824
 
 
 ---
@@ -2238,7 +2312,7 @@ Tags (automatic): TEE / enclave, AI-assisted hunting
 
 ---
 
-## 2026-03-13 · Post · https://t.co/kZqct9UScu
+## 2026-03-13 · Post · http://x.com/i/article/2032167240234385409
 
 
 ### Post — @bluethroat_labs — 2026-03-13 06:38 UTC (2026-03-13 07:38 WAT)
@@ -2246,7 +2320,9 @@ Tags (automatic): TEE / enclave, AI-assisted hunting
 - URL: https://x.com/bluethroat_labs/status/2032345609924198619
 - Metrics (at fetch): bookmark 7, impression 3630, like 20, quote 1, reply 0, retweet 6
 
-> https://t.co/kZqct9UScu
+> http://x.com/i/article/2032167240234385409
+
+**Links in post:** http://x.com/i/article/2032167240234385409
 
 
 ---
@@ -2266,10 +2342,12 @@ Tags (automatic): Blockchain / L1-L2 / bridge, TEE / enclave, AI-assisted huntin
 >
 > Bluethroat Labs is now live.
 >
-> https://t.co/n5nlEAUnLO https://t.co/nCfZeE2XkQ
+> http://www.bluethroatlabs.com [pic.x.com/nCfZeE2XkQ]
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HDIAtTRbAAAiePW.jpg — no alt text provided by author
+
+**Links in post:** http://www.bluethroatlabs.com
 
 
 ### Thread part 2 — @bluethroat_labs — 2026-03-11 11:18 UTC (2026-03-11 12:18 WAT)
@@ -2321,7 +2399,7 @@ Tags (automatic): AI-assisted hunting
 > Much of that work is still under disclosure.
 > But we will be talking about it soon.
 >
-> New Bluethroat website launches March 7 🛠️🔬 https://t.co/bcXMFUUGtI
+> New Bluethroat website launches March 7 🛠️🔬 [pic.x.com/bcXMFUUGtI]
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HCplbX0bcAEKwvc.png — no alt text provided by author
@@ -3246,7 +3324,7 @@ Tags (automatic): TEE / enclave, Memory corruption / native
 >
 > The Confidential Computing Consortium (CCC) lays out key security must-haves, without dictating the exact tech to get there.
 >
-> Any TEE solution needs to deliver
+> Any TEE solution needs to deliver these basics to earn the label.
 
 
 ### Thread part 2 — @bluethroat_labs — 2026-01-19 15:48 UTC (2026-01-19 16:48 WAT)

@@ -1,11 +1,33 @@
 # @SuyashS91823422 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 139
-- Conversations/threads: 111
+- Posts in this file: 140
+- Conversations/threads: 112
 - Oldest post captured: 2021-10-06
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-11-30
+
+
+---
+
+## 2026-11-30 · Post · Happy to announce that I’ve secured Top 4 in India this month on @Bugcrowd , along with a Global Ran
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+### Post — @SuyashS91823422 — 2026-11-30 05:48 UTC (2026-11-30 06:48 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2127278531256234195
+- Metrics (at fetch): bookmark 12, impression 3587, like 125, quote 0, reply 10, repost 2
+
+> Happy to announce that I’ve secured Top 4 in India this month on @Bugcrowd , along with a Global Rank of #12! 🇮🇳🌍
+>
+> 77 valid submissions and 562 points — every finding, every rejection, and every accepted report has been part of the journey. [pic.x.com/TqhMzbTJmp]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYWDReea4AAzIxo.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HYWDZBrbUAA213K.jpg — no alt text provided by author
 
 
 ---

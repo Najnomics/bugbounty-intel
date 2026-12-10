@@ -1,11 +1,389 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 142
-- Conversations/threads: 124
+- Posts in this file: 158
+- Conversations/threads: 140
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · Learning about learning with errors, with errors https://twitter.com/annarrose/status/21306750882864
+
+
+### Post — @kobigurk — 2026-12-09 16:52 UTC (2026-12-09 17:52 WAT)
+
+- URL: https://x.com/kobigurk/status/2130707049549832512
+- Metrics (at fetch): bookmark 1, impression 1124, like 28, quote 0, reply 3, repost 0
+
+> Learning about learning with errors, with errors https://twitter.com/annarrose/status/2130675088286478475
+
+**Links in post:** https://twitter.com/annarrose/status/2130675088286478475
+
+**Quoted post (full text):**
+
+    #### Quoted post — @412148596 — 2026-12-09 14:45 UTC (2026-12-09 15:45 WAT)
+    
+    - URL: https://x.com/412148596/status/2130675088286478475
+    - Metrics (at fetch): bookmark 0, impression 2085, like 12, quote 1, reply 2, repost 3
+    
+    > That time when I conflated Learning with Errors and Error-Correcting Codes 🤦‍♀️ https://twitter.com/zeroknowledgefm/status/2130672472110579826
+    
+    **Links in post:** https://twitter.com/zeroknowledgefm/status/2130672472110579826
+    
+    **Quoted post** 2130672472110579826: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-09 · Post · Always a fun time with @rel_zeta_tech 😃 https://twitter.com/zeroknowledgefm/status/21306745181001649
+
+
+### Post — @kobigurk — 2026-12-09 14:55 UTC (2026-12-09 15:55 WAT)
+
+- URL: https://x.com/kobigurk/status/2130677778462749009
+- Metrics (at fetch): bookmark 1, impression 952, like 16, quote 0, reply 0, repost 1
+
+> Always a fun time with @rel_zeta_tech 😃 https://twitter.com/zeroknowledgefm/status/2130674518100164992
+
+**Links in post:** https://twitter.com/zeroknowledgefm/status/2130674518100164992
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zeroknowledgefm — 2026-12-09 14:42 UTC (2026-12-09 15:42 WAT)
+    
+    - URL: https://x.com/zeroknowledgefm/status/2130674518100164992
+    - Metrics (at fetch): bookmark 1, impression 1536, like 11, quote 1, reply 0, repost 4
+    
+    > 🎙️This week, @nico_mnbl, @annarrose &amp; @kobigurk catch up w @rel_zeta_tech on AI's math breakthroughs, list decoding beyond the Johnson bound, his quantum skepticism, and the case for elliptic-curve SNARKs
+    >
+    > ** recorded before the lattice news &amp; NSA PSA
+    > https://zeroknowledge.fm/podcast/420/
+    
+    **Links in post:** https://zeroknowledge.fm/podcast/420/
+    
+
+
+---
+
+## 2026-12-09 · Post · We should measure constants on the kardashev scale
+
+
+### Post — @kobigurk — 2026-12-09 04:26 UTC (2026-12-09 05:26 WAT)
+
+- URL: https://x.com/kobigurk/status/2130519319784370530
+- Metrics (at fetch): bookmark 1, impression 944, like 6, quote 0, reply 1, repost 0
+
+> We should measure constants on the kardashev scale
+
+
+---
+
+## 2026-12-08 · Post · As the song goes, all I want for Christmas is an AI security engineer https://twitter.com/zksecurity
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @kobigurk — 2026-12-08 23:24 UTC (2026-12-09 00:24 WAT)
+
+- URL: https://x.com/kobigurk/status/2130443323009872134
+- Metrics (at fetch): bookmark 0, impression 631, like 4, quote 0, reply 0, repost 1
+
+> As the song goes, all I want for Christmas is an AI security engineer https://twitter.com/zksecurityxyz/status/2130433320723116482
+
+**Links in post:** https://twitter.com/zksecurityxyz/status/2130433320723116482
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zksecurityXYZ — 2026-12-08 22:44 UTC (2026-12-08 23:44 WAT)
+    
+    - URL: https://x.com/zksecurityXYZ/status/2130433320723116482
+    - Metrics (at fetch): bookmark 7, impression 2614, like 21, quote 2, reply 8, repost 1
+    
+    > A year of security on https://www.zkao.io. Get yourself an AI security engineer for Christmas 🎄! [pic.x.com/ZHo2IQciUS]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130433184269545472/img/w7yBOOVnNl6Ouhks.jpg — no alt text provided by author
+    
+    **Links in post:** https://www.zkao.io
+    
+
+
+---
+
+## 2026-12-07 · Post · AIs having more context the humans + that nudged often leading to galactic constants means our compl
+
+
+### Post — @kobigurk — 2026-12-07 12:19 UTC (2026-12-07 13:19 WAT)
+
+- URL: https://x.com/kobigurk/status/2129913642560950580
+- Metrics (at fetch): bookmark 0, impression 863, like 13, quote 0, reply 2, repost 0
+
+> AIs having more context the humans + that nudged often leading to galactic constants means our complexity definitions aren’t granular enough to capture what we need for cryptography 
+>
+> It was ok when it was only humans https://twitter.com/vitalikbuterin/status/2129805681176051802
+
+**Links in post:** https://twitter.com/vitalikbuterin/status/2129805681176051802
+
+**Quoted post (full text):**
+
+    #### Quoted post — @VitalikButerin — 2026-12-07 05:10 UTC (2026-12-07 06:10 WAT)
+    
+    - URL: https://x.com/VitalikButerin/status/2129805681176051802
+    - Metrics (at fetch): bookmark 1331, impression 978045, like 4341, quote 165, reply 247, repost 559
+    
+    > What AI math is like: a look into the sub-n-log-n multiplication algorithm
+    >
+    > https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+    >
+    > The goal of this was not to study multiplication. Rather, it's a look into what "superhuman AI math" actually looks like on the inside.
+    >
+    > My verdict: it's the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.
+    >
+    > Furthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic.
+    >
+    > This is important to understand. It's also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be "wounded" relative to today, but few will be "broken" - we'll settle down at a new normal and cryptography will go on with firmer foundations.
+    
+    **Links in post:** https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+    
+
+
+---
+
+## 2026-12-06 · Post · BN254
+
+
+### Post — @kobigurk — 2026-12-06 14:38 UTC (2026-12-06 15:38 WAT)
+
+- URL: https://x.com/kobigurk/status/2129586376639148336
+- Metrics (at fetch): bookmark 8, impression 3916, like 52, quote 0, reply 3, repost 7
+
+> BN254
+>
+> Don’t rush into unsafe solutions, don’t panic
+>
+> In many cases your proof system can be upgraded with the exact same program (or a migration alternative), running the proof but with cryptography you feel safe with 
+>
+> Talk to us if you need advice
+
+
+---
+
+## 2026-12-05 · Reply · @grittygrease is up to some post quantum memes today if that’s your ☕️
+
+
+### Post — @kobigurk — 2026-12-05 23:55 UTC (2026-12-06 00:55 WAT)
+
+- URL: https://x.com/kobigurk/status/2129363979701289126
+- Metrics (at fetch): bookmark 0, impression 560, like 2, quote 0, reply 0, repost 0
+
+> @grittygrease is up to some post quantum memes today if that’s your ☕️
+
+
+---
+
+## 2026-12-05 · Post · Not me thinking I’m watching Don Knut’s talk about Claude and the Art of Programming and instead puz
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @kobigurk — 2026-12-05 01:35 UTC (2026-12-05 02:35 WAT)
+
+- URL: https://x.com/kobigurk/status/2129026720783360132
+- Metrics (at fetch): bookmark 0, impression 883, like 6, quote 0, reply 4, repost 0
+
+> Not me thinking I’m watching Don Knut’s talk about Claude and the Art of Programming and instead puzzled about why is there a 20 minutes intro about Knight’s Tours
+
+
+---
+
+## 2026-12-04 · Post · Note: even if some elliptic curves end up being problematic, not everything based on elliptic curves
+
+
+### Post — @kobigurk — 2026-12-04 17:17 UTC (2026-12-04 18:17 WAT)
+
+- URL: https://x.com/kobigurk/status/2128901548491121029
+- Metrics (at fetch): bookmark 2, impression 2081, like 37, quote 0, reply 3, repost 1
+
+> Note: even if some elliptic curves end up being problematic, not everything based on elliptic curves is broken
+>
+> Pedersen commitments stay hiding indefinitely, even though they lose their binding https://twitter.com/kobigurk/status/2128840936876900388
+
+**Links in post:** https://twitter.com/kobigurk/status/2128840936876900388
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kobigurk — 2026-12-04 13:16 UTC (2026-12-04 14:16 WAT)
+    
+    - URL: https://x.com/kobigurk/status/2128840936876900388
+    - Metrics (at fetch): bookmark 30, impression 10866, like 69, quote 3, reply 2, repost 8
+    
+    > It's going to be a scary year with a lot of uncertainty for many of us: engineers, researchers, CEOs.
+    >
+    > We have to move fast, but not be reckless, and be compassionate. We can do it well, together.
+    >
+    > https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+    
+    **Links in post:** https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+    
+
+
+---
+
+## 2026-12-04 · Post · A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to fi
+
+
+### Post — @kobigurk — 2026-12-04 14:47 UTC (2026-12-04 15:47 WAT)
+
+- URL: https://x.com/kobigurk/status/2128863778322161712
+- Metrics (at fetch): bookmark 21, impression 29930, like 115, quote 4, reply 10, repost 6
+
+> A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to field and then multiply by the generator
+>
+> Breaks security completely
+>
+> PQ cryptography will have versions of this, so we need to start teaching early, especially since there’s a rush https://twitter.com/kobigurk/status/2128840936876900388
+
+**Links in post:** https://twitter.com/kobigurk/status/2128840936876900388
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kobigurk — 2026-12-04 13:16 UTC (2026-12-04 14:16 WAT)
+    
+    - URL: https://x.com/kobigurk/status/2128840936876900388
+    - Metrics (at fetch): bookmark 30, impression 10866, like 69, quote 3, reply 2, repost 8
+    
+    > It's going to be a scary year with a lot of uncertainty for many of us: engineers, researchers, CEOs.
+    >
+    > We have to move fast, but not be reckless, and be compassionate. We can do it well, together.
+    >
+    > https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+    
+    **Links in post:** https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+    
+
+
+---
+
+## 2026-12-04 · Post · It's going to be a scary year with a lot of uncertainty for many of us: engineers, researchers, CEOs
+
+
+Tags (automatic): ZK
+
+
+### Post — @kobigurk — 2026-12-04 13:16 UTC (2026-12-04 14:16 WAT)
+
+- URL: https://x.com/kobigurk/status/2128840936876900388
+- Metrics (at fetch): bookmark 30, impression 10866, like 69, quote 3, reply 2, repost 8
+
+> It's going to be a scary year with a lot of uncertainty for many of us: engineers, researchers, CEOs.
+>
+> We have to move fast, but not be reckless, and be compassionate. We can do it well, together.
+>
+> https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/fast-not-reckless-compassionate/
+
+
+---
+
+## 2026-12-03 · Post · Is there still room?? https://twitter.com/kobigurk/status/2113016451921596896
+
+
+### Post — @kobigurk — 2026-12-03 08:13 UTC (2026-12-03 09:13 WAT)
+
+- URL: https://x.com/kobigurk/status/2128402110513316275
+- Metrics (at fetch): bookmark 4, impression 2322, like 53, quote 0, reply 2, repost 0
+
+> Is there still room?? https://twitter.com/kobigurk/status/2113016451921596896
+
+**Links in post:** https://twitter.com/kobigurk/status/2113016451921596896
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kobigurk — 2026-10-21 21:15 UTC (2026-10-21 22:15 WAT)
+    
+    - URL: https://x.com/kobigurk/status/2113016451921596896
+    - Metrics (at fetch): bookmark 0, impression 3987, like 43, quote 1, reply 3, repost 3
+    
+    > Just a usual day [pic.x.com/H7qTQSdJMg]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HVLxQ9GXYAEXQX8.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-01 · Post · Check it out, the first PLONK challenge in Clean + optimizing on many axes including custom gates an
+
+
+Tags (automatic): ZK
+
+
+### Post — @kobigurk — 2026-12-01 12:05 UTC (2026-12-01 13:05 WAT)
+
+- URL: https://x.com/kobigurk/status/2127735756395348287
+- Metrics (at fetch): bookmark 1, impression 1514, like 19, quote 0, reply 0, repost 1
+
+> Check it out, the first PLONK challenge in Clean + optimizing on many axes including custom gates and lookups + a Halo 2 compiler in Clean https://twitter.com/zksecurityXYZ/status/2127719967005216883
+
+**Links in post:** https://twitter.com/zksecurityXYZ/status/2127719967005216883
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zksecurityXYZ — 2026-12-01 11:02 UTC (2026-12-01 12:02 WAT)
+    
+    - URL: https://x.com/zksecurityXYZ/status/2127719967005216883
+    - Metrics (at fetch): bookmark 3, impression 3026, like 26, quote 2, reply 1, repost 6
+    
+    > Get your gears oiled! 🤖 ⛳ 
+    >
+    > Our first PLONK challenge is up on https://zk.golf.
+    > @MidnightNtwrk's SHA2 circuit is ready to be optimized.
+    >
+    > How far can you push it? 1/3 [pic.x.com/1JQCRIqcT6]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYcqQR9WMAAUKJg.jpg — no alt text provided by author
+    
+    **Links in post:** https://zk.golf
+    
+
+
+---
+
+## 2026-12-01 · Post · Everyone talking about galactic algorithms
+
+
+### Post — @kobigurk — 2026-12-01 02:27 UTC (2026-12-01 03:27 WAT)
+
+- URL: https://x.com/kobigurk/status/2127590409534677434
+- Metrics (at fetch): bookmark 0, impression 11363, like 21, quote 3, reply 1, repost 0
+
+> Everyone talking about galactic algorithms
+>
+> In the optimistic case some day humanity will span galaxies so galactic isn’t hard enough!
+
+
+---
+
+## 2026-12-01 · Post · Everyone talking about galactic algorithms
+
+
+### Post — @kobigurk — 2026-12-01 02:27 UTC (2026-12-01 03:27 WAT)
+
+- URL: https://x.com/kobigurk/status/2127590376521490682
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, repost 0
+
+> Everyone talking about galactic algorithms
+>
+> Int the optimistic case some day humanity will span galaxies so galactic isn’t hard enough!
 
 
 ---
@@ -635,6 +1013,22 @@ Tags (automatic): ZK
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HWeftFHWoAAQ322.jpg — no alt text provided by author
+
+
+---
+
+## 2026-10-21 · Post · Just a usual day [pic.x.com/H7qTQSdJMg]
+
+
+### Post — @kobigurk — 2026-10-21 21:15 UTC (2026-10-21 22:15 WAT)
+
+- URL: https://x.com/kobigurk/status/2113016451921596896
+- Metrics (at fetch): bookmark 0, impression 3987, like 43, quote 1, reply 3, repost 3
+
+> Just a usual day [pic.x.com/H7qTQSdJMg]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HVLxQ9GXYAEXQX8.jpg — no alt text provided by author
 
 
 ---
@@ -2106,9 +2500,9 @@ Tags (automatic): ZK
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1053330435676098560 — 2022-12-08 23:40 UTC (2022-12-09 00:40 WAT)
+    #### Quoted post — @bfarmer — 2022-12-08 23:40 UTC (2022-12-09 00:40 WAT)
     
-    - URL: https://x.com/1053330435676098560/status/1600998666445418496
+    - URL: https://x.com/bfarmer/status/1600998666445418496
     - Metrics (at fetch): bookmark 36, impression 0, like 162, quote 16, reply 10, retweet 48
     
     > On zk-rollups, rapid innovation, and optimizing for the right things.

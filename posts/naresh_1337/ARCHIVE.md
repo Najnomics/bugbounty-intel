@@ -1,11 +1,208 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 94
-- Conversations/threads: 54
+- Posts in this file: 105
+- Conversations/threads: 64
 - Oldest post captured: 2026-05-22
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-08
+
+
+---
+
+## 2026-12-08 · Post · I just found a confirmed bug on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=critica
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-08 21:03 UTC (2026-12-08 22:03 WAT)
+
+- URL: https://x.com/naresh_1337/status/2130408056249028608
+- Metrics (at fetch): bookmark 1, impression 167, like 14, quote 0, reply 0, repost 1
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=2&programType=audit-competition&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=2&programType=audit-competition&studio=1
+
+
+---
+
+## 2026-12-05 · Post · I have 4 invites left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?car
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-05 17:41 UTC (2026-12-05 18:41 WAT)
+
+- URL: https://x.com/naresh_1337/status/2129269912723964114
+- Metrics (at fetch): bookmark 1, impression 179, like 3, quote 0, reply 0, repost 1
+
+> I have 4 invites left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=4&t=1796492433&sig=5c369784d74e388ae142e4b94ca0ea4e0ed358d300d247f7e57fb49246e42c50
+
+**Links in post:** https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=4&t=1796492433&sig=5c369784d74e388ae142e4b94ca0ea4e0ed358d300d247f7e57fb49246e42c50
+
+
+---
+
+## 2026-12-05 · Thread · @RiderGlovo @immunefi https://studio.immunefi.com/invite/G4Tg0pWAUxpH8zcfHX4t6A
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @RiderGlovo — 2026-12-05 03:22 UTC (2026-12-05 04:22 WAT)
+
+- URL: https://x.com/RiderGlovo/status/2129053895108280374
+- Metrics (at fetch): bookmark 0, impression 380, like 1, quote 0, reply 1, repost 0
+
+> Looking for an invite to @immunefi Studio. Got one to spare? #ImmunefiStudio https://studio.immunefi.com/r/sharkoonvictus
+
+**Links in post:** https://studio.immunefi.com/r/sharkoonvictus
+
+
+### Post — @naresh_1337 — 2026-12-05 03:27 UTC (2026-12-05 04:27 WAT)
+
+- URL: https://x.com/naresh_1337/status/2129055049405935998
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 1, repost 0
+
+> @RiderGlovo @immunefi https://studio.immunefi.com/invite/G4Tg0pWAUxpH8zcfHX4t6A
+
+**Links in post:** https://studio.immunefi.com/invite/G4Tg0pWAUxpH8zcfHX4t6A
+
+
+### Thread part 2 — @naresh_1337 — 2026-12-05 03:28 UTC (2026-12-05 04:28 WAT)
+
+- URL: https://x.com/naresh_1337/status/2129055172521570338
+- Metrics (at fetch): bookmark 0, impression 11, like 0, quote 0, reply 0, repost 0
+
+> @RiderGlovo @immunefi You can use this to join studios
+
+
+---
+
+## 2026-12-05 · Post · I have 1 invite left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?card
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-05 01:27 UTC (2026-12-05 02:27 WAT)
+
+- URL: https://x.com/naresh_1337/status/2129024954847113600
+- Metrics (at fetch): bookmark 0, impression 84, like 0, quote 0, reply 0, repost 0
+
+> I have 1 invite left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=1&t=1796433954&sig=c637dd362f64aa1c4d39bec5664cf83356de2036bafcddde0b52045acbb10ba5
+
+**Links in post:** https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=1&t=1796433954&sig=c637dd362f64aa1c4d39bec5664cf83356de2036bafcddde0b52045acbb10ba5
+
+
+---
+
+## 2026-12-05 · Post · 3 friends have joined me on @immunefi Studio. I have 1 invite left. Reply if you want in. https://im
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-05 01:27 UTC (2026-12-05 02:27 WAT)
+
+- URL: https://x.com/naresh_1337/status/2129024898232438824
+- Metrics (at fetch): bookmark 0, impression 70, like 1, quote 0, reply 0, repost 0
+
+> 3 friends have joined me on @immunefi Studio. I have 1 invite left. Reply if you want in. https://immunefi.com/s/studio/?card=friend_joined&u=Naresh_Kandula&f=3&i=1&t=1796433954&sig=cb2ef73e90bcc989048ec25f757bfbc67bd601d09a6d404799be921a45c2f70d
+
+**Links in post:** https://immunefi.com/s/studio/?card=friend_joined&u=Naresh_Kandula&f=3&i=1&t=1796433954&sig=cb2ef73e90bcc989048ec25f757bfbc67bd601d09a6d404799be921a45c2f70d
+
+
+---
+
+## 2026-12-04 · Post · I have 3 invites left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?car
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-04 19:27 UTC (2026-12-04 20:27 WAT)
+
+- URL: https://x.com/naresh_1337/status/2128934321373499577
+- Metrics (at fetch): bookmark 0, impression 197, like 6, quote 0, reply 2, repost 0
+
+> I have 3 invites left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=3&t=1796412453&sig=a11fa250f955b3e31851583aa6168cfb630e6dd9720671d760f0e8d18eb21387
+
+**Links in post:** https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=3&t=1796412453&sig=a11fa250f955b3e31851583aa6168cfb630e6dd9720671d760f0e8d18eb21387
+
+
+---
+
+## 2026-12-03 · Post · I just found a confirmed bug on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=low&sta
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-03 19:09 UTC (2026-12-03 20:09 WAT)
+
+- URL: https://x.com/naresh_1337/status/2128567371275132985
+- Metrics (at fetch): bookmark 0, impression 287, like 15, quote 0, reply 1, repost 0
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=low&status=confirmed&gifId=1&programType=audit-competition
+
+**Links in post:** https://immunefi.com/s/ss/?severity=low&status=confirmed&gifId=1&programType=audit-competition
+
+
+---
+
+## 2026-12-01 · Post · I have 3 invites left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?car
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-01 13:13 UTC (2026-12-01 14:13 WAT)
+
+- URL: https://x.com/naresh_1337/status/2127753070482542862
+- Metrics (at fetch): bookmark 0, impression 258, like 6, quote 0, reply 1, repost 1
+
+> I have 3 invites left for @immunefi Studio. Reply if you want in. https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=3&t=1796130805&sig=b7993a8d05e03d9c386bd1fe08289cbb1ce636cfb5f140fcd88ec6322be12f51
+
+**Links in post:** https://immunefi.com/s/studio/?card=ambassador&u=Naresh_Kandula&i=3&t=1796130805&sig=b7993a8d05e03d9c386bd1fe08289cbb1ce636cfb5f140fcd88ec6322be12f51
+
+
+---
+
+## 2026-11-30 · Post · Just got a reward for a vulnerability submitted on @yeswehack -- Use of Cryptographically Weak PRNG 
+
+
+### Post — @naresh_1337 — 2026-11-30 18:36 UTC (2026-11-30 19:36 WAT)
+
+- URL: https://x.com/naresh_1337/status/2127471851630887269
+- Metrics (at fetch): bookmark 2, impression 473, like 7, quote 0, reply 3, repost 0
+
+> Just got a reward for a vulnerability submitted on @yeswehack -- Use of Cryptographically Weak PRNG (CWE-338). https://yeswehack.com/hunters/nottiboy-1337 #YesWeRHackers
+
+**Links in post:** https://yeswehack.com/hunters/nottiboy-1337
+
+
+---
+
+## 2026-11-30 · Post · I just found a bug and got paid on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=high
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-11-30 13:02 UTC (2026-11-30 14:02 WAT)
+
+- URL: https://x.com/naresh_1337/status/2127387861221839154
+- Metrics (at fetch): bookmark 3, impression 1506, like 82, quote 0, reply 15, repost 0
+
+> I just found a bug and got paid on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=high&status=paid&gifId=0&programType=bug-bounty
+
+**Links in post:** https://immunefi.com/s/ss/?severity=high&status=paid&gifId=0&programType=bug-bounty
 
 
 ---

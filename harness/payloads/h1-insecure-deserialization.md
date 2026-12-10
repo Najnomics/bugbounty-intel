@@ -458,30 +458,6 @@ Source: `hackerone/reports/2021/921288.md` (https://hackerone.com/reports/921288
     }
 ```
 
-## #461308 Remote attacker can impersonate Social users via ActivityPub API — nextcloud — - — Deserialization of Untrusted Data
-Source: `hackerone/reports/2019/461308.md` (https://hackerone.com/reports/461308)
-
-```
-    // Use same key type and generation code as inside Nextcloud social
-    $res = openssl_pkey_new(
-            [
-                    "digest_alg"       => "rsa",
-                    "private_key_bits" => 2048,
-                    "private_key_type" => OPENSSL_KEYTYPE_RSA,
-            ]
-    );
-```
-
-```
-    openssl_pkey_export($res, $privateKey);
-    $publicKey = openssl_pkey_get_details($res)['key'];
-```
-
-```
-    // Generate a valid request
-    $data = "(request-target): post /nextcloud/index.php/apps/social/inbox";
-```
-
 ## #1702859 Unexpected deserialization in Kredis — rails — - — Deserialization of Untrusted Data
 Source: `hackerone/reports/2023/1702859.md` (https://hackerone.com/reports/1702859)
 
@@ -527,6 +503,30 @@ irb(main):003:0> json.value = abc
 
 irb(main):004:0> json.value
 => "abc"
+```
+
+## #461308 Remote attacker can impersonate Social users via ActivityPub API — nextcloud — - — Deserialization of Untrusted Data
+Source: `hackerone/reports/2019/461308.md` (https://hackerone.com/reports/461308)
+
+```
+    // Use same key type and generation code as inside Nextcloud social
+    $res = openssl_pkey_new(
+            [
+                    "digest_alg"       => "rsa",
+                    "private_key_bits" => 2048,
+                    "private_key_type" => OPENSSL_KEYTYPE_RSA,
+            ]
+    );
+```
+
+```
+    openssl_pkey_export($res, $privateKey);
+    $publicKey = openssl_pkey_get_details($res)['key'];
+```
+
+```
+    // Generate a valid request
+    $data = "(request-target): post /nextcloud/index.php/apps/social/inbox";
 ```
 
 ## #1739099 CVE-2017-5929: Hyperledger - Arbitrary Deserialization of Untrusted Data  — hyperledger — - — None

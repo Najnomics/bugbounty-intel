@@ -1,11 +1,91 @@
 # @depi_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 10
-- Conversations/threads: 7
+- Posts in this file: 14
+- Conversations/threads: 10
 - Oldest post captured: 2026-11-11
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-04
+
+
+---
+
+## 2026-12-04 · Post · Never thought Depi would grow enough to consider following the sun, but here we are. 🌍☀️
+
+
+### Post — @depi_ — 2026-12-04 16:12 UTC (2026-12-04 17:12 WAT)
+
+- URL: https://x.com/depi_/status/2128885187316478095
+- Metrics (at fetch): bookmark 0, impression 2634, like 12, quote 2, reply 0, repost 0
+
+> Never thought Depi would grow enough to consider following the sun, but here we are. 🌍☀️
+>
+> Our hackers in the US needed sleep. The EU team took over.
+>
+> Turns out sleep deprivation doesn't scale.
+>
+> #Cybersecurity #HackerLife #LifeAtDepi [pic.x.com/yy6jSSiU6M]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYtRwQJWsAAPcGI.png — no alt text provided by author
+
+
+---
+
+## 2026-12-03 · Thread · 👾 ThrowbackThursday to 3 weeks ago when we casually compromised OpenAI Codex.
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @depi_ — 2026-12-03 17:01 UTC (2026-12-03 18:01 WAT)
+
+- URL: https://x.com/depi_/status/2128534981010248030
+- Metrics (at fetch): bookmark 3, impression 693, like 12, quote 0, reply 1, repost 6
+
+> 👾 #ThrowbackThursday to 3 weeks ago when we casually compromised OpenAI Codex.
+>
+> Prompt injection ✅
+> Sandbox escape ✅
+> Secret exfiltration ✅
+> Supply chain compromise ✅
+>
+> Missed @_Worty  and @0xMadder's research? 👇 [pic.x.com/ihW3mjg0l3]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYmsJfHWMAAQauV.jpg — no alt text provided by author
+
+
+### Thread part 2 — @depi_ — 2026-12-03 17:01 UTC (2026-12-03 18:01 WAT)
+
+- URL: https://x.com/depi_/status/2128534981664530883
+- Metrics (at fetch): bookmark 1, impression 76, like 0, quote 0, reply 0, repost 0
+
+> https://depi.security/blog/20261111-backdooring-codex/
+
+**Links in post:** https://depi.security/blog/20261111-backdooring-codex/
+
+
+---
+
+## 2026-12-01 · Post · 👾 Last month, @_Worty  spoke at @GrehackConf  to talk about a nasty GitHub Actions vulnerability.
+
+
+### Post — @depi_ — 2026-12-01 17:01 UTC (2026-12-01 18:01 WAT)
+
+- URL: https://x.com/depi_/status/2127810396224696685
+- Metrics (at fetch): bookmark 2, impression 719, like 19, quote 0, reply 1, repost 8
+
+> 👾 Last month, @_Worty  spoke at @GrehackConf  to talk about a nasty GitHub Actions vulnerability.
+>
+> Imagine approving a PR, only for your workflow to execute completely different code. 💀
+>
+> Even actions/checkout@v7 won't save you from bad workflow logic.
+>
+> #SupplyChainSecurity [pic.x.com/9QvZeWOiMa]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYeAHDsWgAAhCs1.jpg — no alt text provided by author
 
 
 ---

@@ -1,11 +1,183 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 195
-- Conversations/threads: 181
+- Posts in this file: 200
+- Conversations/threads: 186
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-08
+
+
+---
+
+## 2026-12-08 · Post · 🎓 Graduation Time!
+
+
+### Post — @asanso — 2026-12-08 15:39 UTC (2026-12-08 16:39 WAT)
+
+- URL: https://x.com/asanso/status/2130326331363659867
+- Metrics (at fetch): bookmark 3, impression 1058, like 31, quote 0, reply 7, repost 2
+
+> 🎓 Graduation Time!
+>
+> Post Quantum Transaction Signatures (PQTS), you've turned 19, and it's time to let you go! ❤️
+>
+> Two weeks ago, we held our 19th PQTS breakout call (our last one!!).
+>
+> https://github.com/ethereum/pm/issues/2312
+>
+> It all started with this tweet by @drakefjustin:
+> https://x.com/drakefjustin/status/2014791629408784816
+> Since then, we've had 19 breakout calls, exploring the possibilities from first principles.
+>
+> Back then, Falcon was our main candidate. We played with some ephemeral key ideas (Matteo, I'm looking at you 👀), explored ECC and FORS, and eventually found our way to stateless hash based signatures like SPHINCS.
+>
+> Looking at how things have evolved since then, I'd say we weren't too far off after all! 😄
+>
+> What started as a small group of people exploring ideas has grown into something much bigger.
+>
+> A huge thank you to everyone who joined, challenged assumptions, shared ideas, and contributed along the way. We started small, but the future looks bright.
+>
+> And now, like any proud parent at graduation, it's time to let you go, spread your wings, and chase your dreams. ❤️🕊️
+>
+> Most of the conversation has now moved to Discord:
+> https://discord.gg/Fmy2sFHsK
+>
+> And of course, this is not really goodbye!
+> See you at ACDT, ACDE, and the PQ-EL Breakout. Keep an eye on the calendar!
+>
+> So proud of you! 🎓❤️
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZBwQYUWoAAXmYv.jpg — no alt text provided by author
+
+**Links in post:** https://github.com/ethereum/pm/issues/2312, https://twitter.com/asanso/status/2019319427859095675, https://x.com/drakefjustin/status/2014791629408784816, https://discord.gg/Fmy2sFHsK
+
+**Quoted post (full text):**
+
+    #### Quoted post — @asanso — 2026-02-05 07:57 UTC (2026-02-05 08:57 WAT)
+    
+    - URL: https://x.com/asanso/status/2019319427859095675
+    - Metrics (at fetch): bookmark 14, impression 9696, like 73, quote 8, reply 4, retweet 15
+    
+    > http://x.com/i/article/2019310561335373824
+    >
+    > [X Article — Post-Quantum Transaction Signatures (PQTS): Kickoff Call Recap — full text follows]
+    >
+    > On Feb 4, 2026, the first Post-Quantum Transaction Signatures (PQTS) breakout room kickoff set the stage for why Ethereum’s current elliptic-curve crypto (ECDSA for transactions, plus other curve-based primitives across the stack) needs a migration path in the face of Shor’s algorithm and accelerating quantum progress. The call emphasized that standards and deployment timelines are long (NIST began in 2016; major selections in 2022), so planning and “time-buying” mitigations matter.
+    > @RenaudDUBOIS10  and @SimonMasson2   presented execution layer progress already in motion. Two draft EIPs propose post quantum signature verification precompiles: EIP 8051 for MLDSA Dilithium and EIP 8052 for Falcon FNDSA. They also showed a working demo with non native account abstraction (ERC 4337), demonstrating that it is already possible to do a post quantum transaction signature today for just a few dollars!!!They compared tradeoffs as well. Falcon is smaller and cheaper than Dilithium for Solidity verification, but it is harder to implement, especially on hardware, and the standardization maturity differs. 
+    > @ncsgy  highlighted native account abstraction as a key enabling layer. A recent proposal, EIP 8141 “frame transactions,” was discussed as a flexible transaction format that separates payload framing, validation, and execution, and supports broader signature flexibility, which is seen as important groundwork for PQTS adoption and future migration paths.
+    > A second mitigation track was presented by @StefanoGogioso , with @fabgenovese  helping answer the numerous questions in the chat. It covered a ZK based proof of seed / proof of state approach intended as a graceful emergency fallback, requiring minimal user action and designed to be deployable without hard forks. The idea leverages hashing based “lift” proofs from HD wallet derivations such as BIP32 and BIP39, with practical constraints around secure element memory and proof generation.
+    > Finally, @shemnon  framed cryptographic agility as a design requirement. In the same spirit as EIP 8141 “frame transactions,” he noted he will likely bring these ideas into EIP 8141. Ethereum likely needs to support multiple signature schemes concurrently, reflecting different user needs and risk profiles, with the ability to add or remove algorithms over time without rewriting transaction formats.
+    > The group noted follow ups for future calls, including multisig and threshold compatibility, signature aggregation, and potential synergies around BIP 39 seed derivation, as a few groups are currently working on related approaches in parallel.
+    > And that’s all, folks. See you in two weeks!
+    >
+    > [Links in article: https://github.com/ethereum/pm/issues/1889, https://visionary-nougat-217eaa.netlify.app/, https://blog.neverlocal.com/graceful-emergency-fallback/]
+    
+    **Links in post:** http://x.com/i/article/2019310561335373824
+    
+
+
+---
+
+## 2026-12-06 · Post · Cambridge is a special place. Some ideas follow you home and refuse to leave. 
+
+
+### Post — @asanso — 2026-12-06 12:11 UTC (2026-12-06 13:11 WAT)
+
+- URL: https://x.com/asanso/status/2129549284680831100
+- Metrics (at fetch): bookmark 9, impression 5065, like 53, quote 3, reply 6, repost 11
+
+> Cambridge is a special place. Some ideas follow you home and refuse to leave. 
+> Others have been with you for years, quietly dormant, until something brings them back to life. 
+> I came back from this year’s Etheeum PQ workshop with a suggestion that quickly turned into something of an obsession: ECDLP → O(p^1/3) 
+> What started as an intriguing possibility became a conviction I couldn't quite shake off. 
+> I started pinging friends, sharing thoughts, asking questions, and trying to see whether others could see what I was beginning to see. 
+> Most of those messages are dated 26/10/2026. The timestamps are here. 
+> My DMs are open. 👀
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY2sedgXkAEDSC2.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HY2sj2-X0AAfqFA.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HY2shVBWoAA4UCG.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/ethereum/status/2116576765506437319
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ethereum — 2026-10-31 17:03 UTC (2026-10-31 18:03 WAT)
+    
+    - URL: https://x.com/ethereum/status/2116576765506437319
+    - Metrics (at fetch): bookmark 489, impression 400124, like 3894, quote 167, reply 398, repost 713
+    
+    > Quantum computing poses a serious threat to the cryptography blockchains currently rely on, while advances in AI compress best estimates for the threat's timeline.
+    >
+    > That's why experts gathered in Cambridge to coordinate research upgrading our cryptography to be quantum-resistant. [pic.x.com/VHGbEO3l7p]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2116569425449226240/img/at1NfITALrcZC7t3.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-06 · Post · Cambridge is a special place. Some ideas follow you home and refuse to leave. Others have been with 
+
+
+### Post — @asanso — 2026-12-06 12:06 UTC (2026-12-06 13:06 WAT)
+
+- URL: https://x.com/asanso/status/2129547952418943063
+- Metrics (at fetch): bookmark 0, impression 118, like 1, quote 0, reply 0, repost 0
+
+> Cambridge is a special place. Some ideas follow you home and refuse to leave. Others have been with you for years, quietly dormant, until something brings them back to life. I came back from this year’s Etheeum PQ workshop with a suggestion that quickly turned into something of an obsession: ECDLP → O(p^1/3) What started as an intriguing possibility became a conviction I couldn't quite shake off. I started pinging friends, sharing thoughts, asking questions, and trying to see whether others could see what I was beginning to see. Most of those messages are dated 26/10/2026. The timestamps are here. My DMs are open. 👀
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY2sedgXkAEDSC2.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HY2sj2-X0AAfqFA.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HY2shVBWoAA4UCG.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/ethereum/status/2116576765506437319
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ethereum — 2026-10-31 17:03 UTC (2026-10-31 18:03 WAT)
+    
+    - URL: https://x.com/ethereum/status/2116576765506437319
+    - Metrics (at fetch): bookmark 489, impression 400124, like 3894, quote 167, reply 398, repost 713
+    
+    > Quantum computing poses a serious threat to the cryptography blockchains currently rely on, while advances in AI compress best estimates for the threat's timeline.
+    >
+    > That's why experts gathered in Cambridge to coordinate research upgrading our cryptography to be quantum-resistant. [pic.x.com/VHGbEO3l7p]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2116569425449226240/img/at1NfITALrcZC7t3.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-01 · Post · Guys, guys, in all this mess, what happened to the Eurocrypt notifications? :D
+
+
+### Post — @asanso — 2026-12-01 09:23 UTC (2026-12-01 10:23 WAT)
+
+- URL: https://x.com/asanso/status/2127694964423291266
+- Metrics (at fetch): bookmark 0, impression 2292, like 17, quote 0, reply 3, repost 0
+
+> Guys, guys, in all this mess, what happened to the Eurocrypt notifications? :D
+
+
+---
+
+## 2026-12-01 · Post · Now that the dust has settled, the question you need to ask yourself is: Had NIST known about this n
+
+
+### Post — @asanso — 2026-12-01 08:25 UTC (2026-12-01 09:25 WAT)
+
+- URL: https://x.com/asanso/status/2127680462214594835
+- Metrics (at fetch): bookmark 7, impression 8107, like 61, quote 2, reply 19, repost 11
+
+> Now that the dust has settled, the question you need to ask yourself is: Had NIST known about this new attack, would it still have standardized ML-KEM and ML-DSA?
 
 
 ---

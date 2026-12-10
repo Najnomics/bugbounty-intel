@@ -1,11 +1,1283 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 83
-- Conversations/threads: 72
+- Posts in this file: 139
+- Conversations/threads: 107
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-09
+
+
+---
+
+## 2026-12-09 · Post · DefiLlama registered 50 crypto hacks last month, against 14 in Nov 2025.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-09 16:54 UTC (2026-12-09 17:54 WAT)
+
+- URL: https://x.com/immunefi/status/2130707552522678307
+- Metrics (at fetch): bookmark 4, impression 2924, like 29, quote 1, reply 1, repost 3
+
+> DefiLlama registered 50 crypto hacks last month, against 14 in Nov 2025.
+>
+> Researchers on Immunefi confirmed 37 critical bugs in that period, against 6 a year earlier.
+>
+> Hacks are on the rise, but so are bug reports. A bug bounty program is what separates one group from the other. [pic.x.com/ycxTOzVJhz] https://twitter.com/1945821625862987776/status/2130321153793094109
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZHLOlNboAAiGDY.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/1945821625862987776/status/2130321153793094109
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1945821625862987776 — 2026-12-08 15:18 UTC (2026-12-08 16:18 WAT)
+    
+    - URL: https://x.com/1945821625862987776/status/2130321153793094109
+    - Metrics (at fetch): bookmark 4, impression 2160, like 14, quote 1, reply 1, repost 5
+    
+    > November 2026 on Immunefi: researchers earned $1,008,840, up 34% from November 2025.
+    >
+    > ➡️ Immunefi Studio went live on November 18
+    > ➡️ 18 unique critical bugs found in the Plether audit competition
+    > ➡️ $366,046 paid for critical bugs in November
+    >
+    > The November Ecosystem Update: https://docs.immunefi.foundation/p/7c44ff4a-8384-404f-8a0f-37a2e26912c5/
+    
+    **Links in post:** https://docs.immunefi.foundation/p/7c44ff4a-8384-404f-8a0f-37a2e26912c5/
+    
+
+
+---
+
+## 2026-12-09 · Thread · "Something that is broken for a cryptographer is not something that is broken for the world." becaus
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-09 13:32 UTC (2026-12-09 14:32 WAT)
+
+- URL: https://x.com/immunefi/status/2130656754023440602
+- Metrics (at fetch): bookmark 6, impression 2273, like 16, quote 0, reply 2, repost 4
+
+> "Something that is broken for a cryptographer is not something that is broken for the world." because it's "completely obviously out of reach. Even with a very, very, very powerful quantum computer, it would be completely unfeasible."
+>
+> @manel1874 on the lattice result behind this month's headlines, from Immunefi Roundtables Ep. 01.
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2130656713527480320/img/HIdRjPFqtzgu5uVD.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-09 13:32 UTC (2026-12-09 14:32 WAT)
+
+- URL: https://x.com/immunefi/status/2130656765947875410
+- Metrics (at fetch): bookmark 0, impression 375, like 2, quote 0, reply 0, repost 0
+
+> Full episode: https://x.com/immunefi/status/2130335097635197121
+
+**Links in post:** https://x.com/immunefi/status/2130335097635197121
+
+**Quoted post (full text):**
+
+    #### Quoted post — @immunefi — 2026-12-08 16:14 UTC (2026-12-08 17:14 WAT)
+    
+    - URL: https://x.com/immunefi/status/2130335097635197121
+    - Metrics (at fetch): bookmark 15, impression 6192, like 48, quote 10, reply 5, repost 6
+    
+    > Quantum rumors, AI labs reporting cryptography weaknesses to the US government, and a warning that BN254 is insecure. If the last two weeks left you unsure what's broken, you're not alone.
+    >
+    > In Immunefi Roundtables Ep. 01, three experts clear the air as we cover:
+    >
+    > ✦ Why the weaknesses reported so far came from AI cryptanalysis and not anything post-quantum-related
+    > ✦ Whether the labs should publish what they found
+    > ✦ Bitcoin's likely path: opt-in post-quantum addresses first, then switching off old signatures
+    > ✦ Whether immutable contracts still make sense, and how to keep the cryptography swappable
+    >
+    > With @aszepieniec and @ThorkilVaerge of @NeptuneCash, and @manel1874 of @QuantumFDN
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130333888949968896/img/MWVufC9efau3ywP6.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-09 · Post · $69,000 for one critical bug.
+
+
+Tags (automatic): Smart contract / DeFi, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-09 10:48 UTC (2026-12-09 11:48 WAT)
+
+- URL: https://x.com/immunefi/status/2130615459070595116
+- Metrics (at fetch): bookmark 37, impression 6890, like 161, quote 0, reply 7, repost 4
+
+> $69,000 for one critical bug.
+>
+> @lj1nu found a smart contract vulnerability that could have drained or permanently frozen user funds.
+>
+> He is now 5th on the 90-day Immunefi leaderboard and 33rd for 2026, with 3 paid criticals across 6 paid reports.
+>
+> Congrats! [pic.x.com/oGgF8XJmgR]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZF3d-kaUAE0gKn.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-08 · Post · Zama keeps balances and transfer amounts encrypted on public blockchains, and its bug bounty pays up
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @immunefi — 2026-12-08 19:45 UTC (2026-12-08 20:45 WAT)
+
+- URL: https://x.com/immunefi/status/2130388215878336838
+- Metrics (at fetch): bookmark 19, impression 3418, like 52, quote 1, reply 5, repost 8
+
+> Zama keeps balances and transfer amounts encrypted on public blockchains, and its bug bounty pays up to $250,000 for decrypting a value without permission.
+>
+> Every new line of code is a potential vulnerability. A bug bounty keeps researchers looking at it, release after release. https://twitter.com/zama/status/2130290761006829923
+
+**Links in post:** https://twitter.com/zama/status/2130290761006829923
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zama — 2026-12-08 13:17 UTC (2026-12-08 14:17 WAT)
+    
+    - URL: https://x.com/zama/status/2130290761006829923
+    - Metrics (at fetch): bookmark 30, impression 15378, like 142, quote 4, reply 9, repost 31
+    
+    > Security is a constant contest between attack and defense.
+    >
+    > Zama's bug bounty is now live on @immunefi. Find a critical vulnerability in the Zama Protocol smart contracts and earn up to $250,000 in Confidential USDC (cUSDC).
+    >
+    > Start hunting: https://immunefi.com/bug-bounty/zama [pic.x.com/HAI3bk1XnK]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZBPdBXWYAAjQvr.jpg — no alt text provided by author
+    
+    **Links in post:** https://immunefi.com/bug-bounty/zama
+    
+
+
+---
+
+## 2026-12-08 · Post · Quantum rumors, AI labs reporting cryptography weaknesses to the US government, and a warning that B
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-08 16:14 UTC (2026-12-08 17:14 WAT)
+
+- URL: https://x.com/immunefi/status/2130335097635197121
+- Metrics (at fetch): bookmark 15, impression 6192, like 48, quote 10, reply 5, repost 6
+
+> Quantum rumors, AI labs reporting cryptography weaknesses to the US government, and a warning that BN254 is insecure. If the last two weeks left you unsure what's broken, you're not alone.
+>
+> In Immunefi Roundtables Ep. 01, three experts clear the air as we cover:
+>
+> ✦ Why the weaknesses reported so far came from AI cryptanalysis and not anything post-quantum-related
+> ✦ Whether the labs should publish what they found
+> ✦ Bitcoin's likely path: opt-in post-quantum addresses first, then switching off old signatures
+> ✦ Whether immutable contracts still make sense, and how to keep the cryptography swappable
+>
+> With @aszepieniec and @ThorkilVaerge of @NeptuneCash, and @manel1874 of @QuantumFDN
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2130333888949968896/img/MWVufC9efau3ywP6.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-08 · Post · For teams working through this, @realgmhacker's piece covers what we're seeing at Immunefi: https://
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-08 15:05 UTC (2026-12-08 16:05 WAT)
+
+- URL: https://x.com/immunefi/status/2130317859108659511
+- Metrics (at fetch): bookmark 0, impression 291, like 2, quote 0, reply 0, repost 0
+
+> For teams working through this, @realgmhacker's piece covers what we're seeing at Immunefi: https://immunefi.com/blog/expert-insights/quantum-rumors-ai-disclosures-vulnerabilities/?utm_source=x&utm_medium=social&utm_campaign=roundtables-ep01
+
+**Links in post:** https://immunefi.com/blog/expert-insights/quantum-rumors-ai-disclosures-vulnerabilities/?utm_source=x&utm_medium=social&utm_campaign=roundtables-ep01
+
+
+---
+
+## 2026-12-08 · Thread · A new bug bounty is live!
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-08 13:05 UTC (2026-12-08 14:05 WAT)
+
+- URL: https://x.com/immunefi/status/2130287754827419916
+- Metrics (at fetch): bookmark 58, impression 11757, like 150, quote 3, reply 7, repost 20
+
+> A new bug bounty is live!
+>
+> @zama has joined the Immunefi security ecosystem, placing their code under the scrutiny of thousands of whitehats.
+>
+> The Zama Protocol keeps balances and transfer amounts encrypted on public blockchains.
+>
+> Decrypt a value without permission, and earn up to $250,000!
+>
+> For researchers:
+> ✦ Reward: up to $250,000, paid in cUSDC
+> ✦ Scope: FHEVM host contracts on Ethereum, the confidential token wrappers and their registry
+> ✦ Live: now
+>
+> Ready?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZBNbDCbQAAVOMo.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-08 13:05 UTC (2026-12-08 14:05 WAT)
+
+- URL: https://x.com/immunefi/status/2130287768106631528
+- Metrics (at fetch): bookmark 2, impression 1177, like 9, quote 0, reply 0, repost 1
+
+> Start here: https://immunefi.com/bug-bounty/zama
+
+**Links in post:** https://immunefi.com/bug-bounty/zama
+
+
+---
+
+## 2026-12-08 · Thread · The @polyester audit competition is now live!
+
+
+Tags (automatic): Smart contract / DeFi, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-08 10:00 UTC (2026-12-08 11:00 WAT)
+
+- URL: https://x.com/immunefi/status/2130241013684068517
+- Metrics (at fetch): bookmark 80, impression 15788, like 388, quote 6, reply 50, repost 66
+
+> The @polyester audit competition is now live!
+>
+> Polyester is a DEX where you can trade any coin on any chain.
+>
+> For researchers:
+> ✦ Reward pool: $25,000 in USDC
+> ✦ Scope: ~2.2K lines of Solidity
+> ✦ Runs: Dec 8 to Dec 20
+>
+> Researchers, start hunting ↓ [pic.x.com/FnUHZY8QIy]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZAi6bRbcAAvEFj.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-08 10:00 UTC (2026-12-08 11:00 WAT)
+
+- URL: https://x.com/immunefi/status/2130241026120106171
+- Metrics (at fetch): bookmark 4, impression 2704, like 15, quote 0, reply 1, repost 2
+
+> https://immunefi.com/audit-competition/audit-comp-polyester/information/
+
+**Links in post:** https://immunefi.com/audit-competition/audit-comp-polyester/information/
+
+
+---
+
+## 2026-12-07 · Post · A new audit competition with @polyester goes live on tomorrow (December 8)!
+
+
+### Post — @immunefi — 2026-12-07 19:25 UTC (2026-12-07 20:25 WAT)
+
+- URL: https://x.com/immunefi/status/2130020839475278247
+- Metrics (at fetch): bookmark 30, impression 16651, like 208, quote 4, reply 48, repost 25
+
+> A new audit competition with @polyester goes live on tomorrow (December 8)!
+>
+> Another chance to put your skills to the test.
+>
+> More details coming soon. Get ready 🚀 [pic.x.com/XGFeZJC5cT]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY9aqmNaAAAziWx.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-07 · Thread · Every headline this week said quantum. The practical weaknesses reported so far came from AI and cla
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-07 14:51 UTC (2026-12-07 15:51 WAT)
+
+- URL: https://x.com/immunefi/status/2129951954474615127
+- Metrics (at fetch): bookmark 5, impression 2883, like 30, quote 0, reply 4, repost 6
+
+> Every headline this week said quantum. The practical weaknesses reported so far came from AI and classical attacks, not quantum computers.
+>
+> Tomorrow on Immunefi Roundtables, three cryptographers break down what actually changed:
+> ✦ @aszepieniec and @ThorkilVaerge of @neptuneprivacy, a quantum-safe layer 1
+> ✦ @manel1874, Chief Cryptographer at MultiVM Labs and co-author of http://ECDSA.Fail
+>
+> Should the labs publish what they found? What do BN254 and Tornado Cash mean for immutable code? What should teams do this month?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY8cA9taQAEnYTT.jpg — no alt text provided by author
+
+**Links in post:** http://ECDSA.Fail
+
+
+### Thread part 2 — @immunefi — 2026-12-07 14:51 UTC (2026-12-07 15:51 WAT)
+
+- URL: https://x.com/immunefi/status/2129951966839374069
+- Metrics (at fetch): bookmark 0, impression 674, like 5, quote 0, reply 0, repost 0
+
+> While you wait, @realgmhacker's take on what we're seeing at Immunefi: https://immunefi.com/blog/expert-insights/quantum-rumors-ai-disclosures-vulnerabilities/?utm_source=x&utm_medium=social&utm_campaign=roundtables-ep01
+
+**Links in post:** https://immunefi.com/blog/expert-insights/quantum-rumors-ai-disclosures-vulnerabilities/?utm_source=x&utm_medium=social&utm_campaign=roundtables-ep01
+
+
+---
+
+## 2026-12-07 · Post · What is the real threat to crypto and cryptography?
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @immunefi — 2026-12-07 12:45 UTC (2026-12-07 13:45 WAT)
+
+- URL: https://x.com/immunefi/status/2129920336443719921
+- Metrics (at fetch): bookmark 3, impression 2753, like 23, quote 1, reply 7, repost 2
+
+> What is the real threat to crypto and cryptography?
+>
+> Our Head of Security cuts through last week’s noise and lays out concrete suggestions for teams worried about attacks using AI. https://twitter.com/1461619763159961603/status/2129913877475282987
+
+**Links in post:** https://twitter.com/1461619763159961603/status/2129913877475282987
+
+**Quoted post (full text):**
+
+    #### Quoted post — @realgmhacker — 2026-12-07 12:20 UTC (2026-12-07 13:20 WAT)
+    
+    - URL: https://x.com/realgmhacker/status/2129913877475282987
+    - Metrics (at fetch): bookmark 5, impression 2875, like 12, quote 4, reply 6, repost 2
+    
+    > AI labs have privately disclosed cryptography findings to the US government. This article will look at what has been published, what is still unknown, what we see at Immunefi, and what my advice for moving forward. https://x.com/i/article/2129909650917126144
+    >
+    > [X Article — Quantum rumors, AI disclosures and the vulnerabilities we are seeing today — full text follows]
+    >
+    > AI labs have privately disclosed cryptography findings to the US government. This article will look at what has been published, what is still unknown, what we see at Immunefi, and what my advice for moving forward.
+    > People have worried about quantum computers breaking encryption for decades. This week, the warning came from AI companies.
+    > On December 2, the NSA, CISA and the Office of the National Cyber Director said "American SI companies" (SI meaning super intelligence) had privately disclosed discoveries affecting "some cryptographic systems currently in use" [1]. The same day, Amazon, Apple, Google, Microsoft, OpenAI and others urged everyone to move to post-quantum cryptography "as soon as possible" [2].
+    > In my view, two different stories got mixed up along the way. One is Anthropic's papers on lattice cryptography, which are public and theoretical. The other is what was disclosed privately to the government, and so far nothing about it has been published. For those of us securing value onchain, telling the two apart is the first step to preparing for either.
+    > As I told Forbes the week before [3], "AI breaking the cryptography under Zcash or Ethereum is still a future risk... AI that finds bugs in live code is already here." That is still how I read it.
+    > The noise
+    > The rumors started a week earlier. On November 25, the computer scientist Scott Aaronson wrote [4] that he was "virtually certain" AI labs held cryptography "bombshells", while admitting he did not know what they were.
+    > On November 30, Anthropic published four theoretical papers on lattice cryptography [5], the math behind the new NIST post-quantum standards. In simple terms, the researchers showed a quantum attack on those standards, but it only wins at key sizes far beyond anything deployed today. Anthropic says the results "do not have practical, real-world consequences for today's security systems".
+    > The independent cryptographers who reviewed the work first [6] called its scale "galactic", and they still recommend continuing the move to post-quantum cryptography. A later post [7] claimed OpenAI had disclosed P=BQP to the intelligence community, meaning regular computers would be able to break cryptography, but it was later denied by OpenAI [8]. So the rumor that AI cracked RSA has no proof, at least in these papers. The only thing we get from them is lower long-term confidence in this kind of cryptography.
+    > The serious story
+    > Only one of these two stories is public, and fear piles up when there's confusion. The serious story is the private disclosure. The same December 2 statement said the disclosed discoveries "do not present an immediate and widespread threat" and the NSA advised national security operators to accelerate their post-quantum migration.
+    > Cloudflare's Matthew Prince went even further and described the briefing as "a big deal" [9]. When asked what was impacted, he said "assume anything that uses RSA or Elliptic Curve cryptography" [10] (which covers the curves that pretty much all cryptography runs on). He later added [11] "we're not doomed... this is no longer a drill".
+    >  
+    > Matthew Prince on X, December 3, 2026.
+    > The UK's National Cyber Security Centre added an important detail. Its CTO, Ollie Whitehouse, described the finding as "new" and "valid" [12], and said there is "no immediate threat".
+    > We don't know who found it, which algorithms it impacts, or indeed if quantum computers are even involved. There has been no attack and nothing of the sort (e.g. signature manipulation) has occurred to date. On December 5, Anthropic and OpenAI said the weaknesses are "unrelated to Anthropic's recent papers on lattice cryptography", but they still named no algorithm [13].
+    >  
+    > Vitalik Buterin on X, December 2, 2026.
+    > Some teams had already got going. A week earlier, Zakura, a team building a Zcash full node, asked the remaining holders in the older Sapling pool to migrate, warning that a break would put the 400,000 ZEC there at risk [14]. As I said to Forbes at the time, "the exposure collects in the funds that never move" [3].
+    > My gut feeling is that most of this is overreaction. I also take seriously that the cryptography we use as the standard for a safe internet may be closer to being at risk. As the government said, there doesn't seem to be an immediate and widespread threat. That's what we know so far.
+    > What we see at Immunefi
+    > AI and quantum computers are different risks. A large enough quantum computer could break older cryptography later, but AI is already helping attackers find software bugs they can exploit today.
+    > Whatever this disclosure turns out to be, AI is already changing security in ways I can measure, because I see it in our triage queue every day.
+    > As I wrote in November [15], in 2023 no report made with ChatGPT contained anything real. It was all spam.
+    > Today, virtually all reports are written with AI. Proofs of concept are definitely created with AI, and even researchers' answers to our questions might be. The reports have also changed their format. They are around five times longer than they used to be, they carry a ton of code, and they describe far more complex issues.
+    > Amid all the spam, AI is also finding real bugs. Since 2024, submissions on Immunefi have grown almost five times, valid findings have doubled and high-severity findings have more than doubled [16]. A single researcher can now report complex bugs in different projects on the same day, work that used to take weeks or months.
+    >  
+    > Data: Immunefi bug bounty programs, January 2024 to November 2026 [16].
+    > AI is a future threat too, but its consequences are already part of our daily work, and we keep adapting as it evolves.
+    > The AI risk I'd watch most closely is AI that sits next to the people and systems able to move funds. In three big hacks this year, compromising one point of control was enough to move the money.
+    >  
+    > Data: Immunefi analysis of DefiLlama, January to November 2026 [17].
+    > What I would do this month
+    > We don't know what the US government will publish, so this part is my opinion. I don't think founders need to be worried enough to move their treasury or change their cryptographic primitives right now. I'd be worried enough to start a plan this month, especially if your protocol depends heavily on certain primitives, because you need to be ready for a migration.
+    > For most protocols, the heaviest part of this migration happens at the chain level, and on Ethereum that timeline has just moved forward. In November, Ethlabs, a separate research lab, set out a plan for Ethereum to be post-quantum in 2027 [18]. On December 2, the Ethereum Foundation said it is putting its "full weight" behind reaching post-quantum security before the end of 2027 [19]. When the new signatures arrive, protocols will still need to move their keys and contracts onto them.
+    > The first step costs nothing. Write down the keys that move money, the keys that deploy code, and the keys to your front-end hosting and server access. Then map every point where one person or system can move funds alone, and ask what it would cost if that point failed.
+    > Two other steps follow:
+    > Make keys and schemes replaceable. Rotatable admin roles and smart-contract accounts let you swap signature schemes when your chain supports them. The cryptographers who reviewed Anthropic's work recommend the same kind of agility [6], along with hybrids that combine schemes.
+    > Keep treasury wallets separate from the wallets that sign day-to-day transactions. If a treasury holds more than $10M, it is also worth knowing what "bunker mode" is [20]. In simple terms, every key signs only once and is then replaced, so no key that has already signed keeps control of the funds. Nothing published today calls for it, so I would keep it in the plan as an option and leave it off this week's list.
+    > A bug that AI can find this month is a bigger threat to your users than a signature scheme that may weaken in the coming years. What decides the outcome is whether the right people find it first.
+    > If you want a second pair of eyes on your key inventory, or on code that is already live, get in touch with our team.
+    > Sources
+    > [1] NSA, "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems", and CISA, "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities", December 2, 2026.
+    > [2] Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others, "Joint statement on transition to post-quantum cryptography", published by Anthropic, December 2, 2026.
+    > [3] Forbes, "The AI threat to crypto is here, and it's not breaking codes", November 27, 2026.
+    > [4] Scott Aaronson, post on Shtetl-Optimized, November 25, 2026.
+    > [5] Anthropic on X, post announcing four papers on lattice cryptography, November 30, 2026, and the papers on GitHub.
+    > [6] Cryptography Incident Review Group, "Initial Assessment of Anthropic's Findings on Lattice Cryptography", November 30, 2026.
+    > [7] Martin Shkreli on X, post on OpenAI and P=BQP, December 4, 2026.
+    > [8] Mark Chen on X, post saying OpenAI hasn't proved P=BQP, December 5, 2026.
+    > [9] Matthew Prince on X, "Do not ignore this", December 3, 2026.
+    > [10] Matthew Prince on X, reply on what is affected, December 3, 2026.
+    > [11] Matthew Prince on X, "The best advice right now", December 3, 2026.
+    > [12] The Record, "UK cyber agency confirms new encryption threat, separate from Anthropic research", December 3, 2026.
+    > [13] Anthropic and OpenAI, joint statement on cryptography, December 5, 2026.
+    > [14] Zakura on X, "Riemann is solved. Zcash adapts.", November 26, 2026.
+    > [15] Gonçalo Magalhães, "From AI spam to PHP2Shell", November 10, 2026.
+    > [16] Immunefi platform data, bug bounty programs, January 2024 to November 2026, pulled from Immunefi's Metabase on December 4, 2026.
+    > [17] DefiLlama, hacks dataset, pulled December 4, 2026, with Immunefi's analysis.
+    > [18] Ethlabs, "An Ethlabs view on post-quantum and post-AI timelines: pqai27", November 11, 2026.
+    > [19] Ethereum Foundation on X, post on reaching post-quantum security before the end of 2027, December 2, 2026.
+    > [20] @mzeller on X, post on bunker mode for a Safe, December 3, 2026.
+    >
+    > [Links in article: https://cirg.org/statements/1/, https://www.forbes.com/sites/murtuza-merchant/2026/11/27/the-ai-threat-to-crypto-is-here-and-its-not-breaking-codes/, https://www.anthropic.com/news/joint-statement-cryptography, https://ethlabs.org/writings/pqai27.html, https://immunefi.com/blog/expert-insights/quantum-rumors-ai-disclosures-vulnerabilities/?utm_source=x&utm_medium=social&utm_campaign=pq-ai-explainer&utm_content=goncalo#second-pair-of-eyes, https://x.com/eastdakota/status/2128329678633287903, https://github.com/anthropics/formal-math/tree/main/lattices, https://scottaaronson.blog/?p=10379, https://defillama.com/hacks, https://x.com/MartinShkreli/status/2128941103760220336, https://x.com/ethereumfndn/status/2128199550837948711, https://x.com/eastdakota/status/2128333858798186982, https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/, https://x.com/AnthropicAI/status/2127538548119339339, https://goncalomagalhaes.com/en/blog/from-ai-spam-to-php2shell, https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities, https://x.com/eastdakota/status/2128381823898337691, https://x.com/mzeller/status/2128562140571381953, https://x.com/markchen90/status/2129032404861907422, https://x.com/ZakuraZcash/status/2125766531393228908, https://therecord.media/uk-cryptography-cyber-encryption, https://www.anthropic.com/news/joint-statement-post-quantum-cryptography]
+    
+    **Links in post:** https://x.com/i/article/2129909650917126144
+    
+
+
+---
+
+## 2026-12-07 · Thread · The @intmaxIO audit competition is now live 🚀
+
+
+Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-07 10:47 UTC (2026-12-07 11:47 WAT)
+
+- URL: https://x.com/immunefi/status/2129890434520633686
+- Metrics (at fetch): bookmark 41, impression 12505, like 95, quote 4, reply 8, repost 9
+
+> The @intmaxIO audit competition is now live 🚀
+>
+> 💰 $21,000 in USDC rewards for finding bugs in a payment rollup built on Ethereum.
+>
+> In scope: ~28K lines of Rust and Solidity, covering payment channels, encrypted balances, and onchain proof verification.
+>
+> Researchers, start hunting ↓
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY7kD-cbYAAXqoI.png — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-07 10:47 UTC (2026-12-07 11:47 WAT)
+
+- URL: https://x.com/immunefi/status/2129890447439069684
+- Metrics (at fetch): bookmark 2, impression 1302, like 7, quote 0, reply 0, repost 1
+
+> Intmax V3 Audit Competition: https://immunefi.com/audit-competition/audit-comp-intmax-v3?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=audit-comp-intmax-v3
+
+**Links in post:** https://immunefi.com/audit-competition/audit-comp-intmax-v3?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=audit-comp-intmax-v3
+
+
+---
+
+## 2026-12-07 · Thread · "Studio Reviews has the potential to become the most powerful feedback loop available to web3 and we
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-07 09:56 UTC (2026-12-07 10:56 WAT)
+
+- URL: https://x.com/immunefi/status/2129877584586682643
+- Metrics (at fetch): bookmark 1, impression 3282, like 29, quote 1, reply 5, repost 4
+
+> "Studio Reviews has the potential to become the most powerful feedback loop available to web3 and web2 researchers, at only $20 per submission." @Infosec_us_team
+>
+> Every Review verdict says why your draft is ready, uncertain, high risk, a duplicate or a known issue, before it reaches the program.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY7YYB_aIAAZkFx.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-07 09:56 UTC (2026-12-07 10:56 WAT)
+
+- URL: https://x.com/immunefi/status/2129877597073113429
+- Metrics (at fetch): bookmark 0, impression 843, like 3, quote 0, reply 1, repost 0
+
+> Studio is live, invite-only. Ask a researcher you know who's already in Studio for an invite, or request one at https://studio.immunefi.com
+>
+> Learn more about Studio: https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+**Links in post:** https://studio.immunefi.com, https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+
+---
+
+## 2026-12-04 · Post · 2,722 reports from 398 researchers in 15 days.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-04 20:13 UTC (2026-12-04 21:13 WAT)
+
+- URL: https://x.com/immunefi/status/2128945693285093641
+- Metrics (at fetch): bookmark 9, impression 4362, like 50, quote 1, reply 8, repost 6
+
+> 2,722 reports from 398 researchers in 15 days.
+>
+> The security game is changing, and we're seeing it firsthand.
+>
+> The @base Everest audit competition drew nearly 2x our previous record.
+>
+> The more researchers hunting, the more bugs are found.
+>
+> Results soon: https://immunefi.com/audit-competition/audit-comp-base-everest/information/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=base-everest-record [pic.x.com/jRQ4PlyWav]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYuI02ragAAZ6-N.jpg — no alt text provided by author
+
+**Links in post:** https://immunefi.com/audit-competition/audit-comp-base-everest/information/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=base-everest-record
+
+
+---
+
+## 2026-12-04 · Post · Want to run an audit competition for your project?
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-04 18:03 UTC (2026-12-04 19:03 WAT)
+
+- URL: https://x.com/immunefi/status/2128913189085872548
+- Metrics (at fetch): bookmark 0, impression 785, like 2, quote 0, reply 0, repost 0
+
+> Want to run an audit competition for your project?
+>
+> Talk to us: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+**Links in post:** https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+
+---
+
+## 2026-12-04 · Thread · A new bug bounty is live!
+
+
+Tags (automatic): ZK, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-04 12:00 UTC (2026-12-04 13:00 WAT)
+
+- URL: https://x.com/immunefi/status/2128821703820406976
+- Metrics (at fetch): bookmark 20, impression 5211, like 57, quote 1, reply 5, repost 6
+
+> A new bug bounty is live!
+>
+> @AleoHQ has joined the Immunefi security ecosystem, placing their code under the scrutiny of thousands of whitehats.
+>
+> Aleo runs private stablecoin payments, so businesses can move money without exposing their transaction history.
+>
+> For researchers:
+> ✦ Reward: up to $30,000, paid in USDCx
+> ✦ Scope: snarkOS, snarkVM and the Leo compiler
+> ✦ Live: now
+>
+> Ready?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYsYDumbcAAyPW5.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-04 12:00 UTC (2026-12-04 13:00 WAT)
+
+- URL: https://x.com/immunefi/status/2128821716025848298
+- Metrics (at fetch): bookmark 0, impression 904, like 4, quote 0, reply 0, repost 0
+
+> Start here: https://immunefi.com/bug-bounty/aleo
+
+**Links in post:** https://immunefi.com/bug-bounty/aleo
+
+
+---
+
+## 2026-12-04 · Thread · Studio Review checks your draft against Immunefi's report history, including the private known issue
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-04 10:03 UTC (2026-12-04 11:03 WAT)
+
+- URL: https://x.com/immunefi/status/2128792182303920224
+- Metrics (at fetch): bookmark 2, impression 3394, like 28, quote 2, reply 6, repost 5
+
+> Studio Review checks your draft against Immunefi's report history, including the private known issues that projects share with us. If it finds an overlap, it shows you where, without exposing the original report.
+>
+> "[...] catching private duplicates, since that's the one thing I can't check on my own. That's the real strength of the product." @coinsspor
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYr9NTNbAAEmx8k.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-04 10:03 UTC (2026-12-04 11:03 WAT)
+
+- URL: https://x.com/immunefi/status/2128792194811384045
+- Metrics (at fetch): bookmark 0, impression 604, like 2, quote 0, reply 1, repost 0
+
+> Studio is live, invite-only. Ask a researcher you know who's already in Studio for an invite, or request one at https://studio.immunefi.com
+>
+> Learn more about Studio: https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+**Links in post:** https://studio.immunefi.com, https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+
+---
+
+## 2026-12-04 · Thread · The @base Everest Audit Competition is officially closed! Researchers have completed their work, and
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-04 09:36 UTC (2026-12-04 10:36 WAT)
+
+- URL: https://x.com/immunefi/status/2128785550882832558
+- Metrics (at fetch): bookmark 3, impression 2989, like 40, quote 0, reply 3, repost 7
+
+> The @base Everest Audit Competition is officially closed! Researchers have completed their work, and the results are now under review.
+>
+> Thanks to everyone who participated 🫶
+>
+> Security is an ongoing commitment. Bringing independent researchers in to review code is an important part of building and maintaining secure protocols.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYr3LKqbUAAyePp.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-04 09:36 UTC (2026-12-04 10:36 WAT)
+
+- URL: https://x.com/immunefi/status/2128785563784462724
+- Metrics (at fetch): bookmark 0, impression 652, like 1, quote 0, reply 0, repost 0
+
+> Building a crypto project?
+>
+> Talk to us about running an audit competition or a bug bounty for your team: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+**Links in post:** https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+
+---
+
+## 2026-12-03 · Post · Protocols are always pushing code and upgrading their products. Rysk is proof of that.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-03 19:05 UTC (2026-12-03 20:05 WAT)
+
+- URL: https://x.com/immunefi/status/2128566187558916371
+- Metrics (at fetch): bookmark 3, impression 3312, like 36, quote 0, reply 3, repost 4
+
+> Protocols are always pushing code and upgrading their products. Rysk is proof of that.
+>
+> We congratulate them on their success with V12 and the launch of V8, and welcome them to Immunefi through their new Bug Bounty Program.
+>
+> For teams that ship fast, bug bounties add an extra layer of security to your code, so if you miss something, researchers can let you know.
+
+**Links in post:** https://twitter.com/1446424992623828994/status/2128536935677178107
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1446424992623828994 — 2026-12-03 17:08 UTC (2026-12-03 18:08 WAT)
+    
+    - URL: https://x.com/1446424992623828994/status/2128536935677178107
+    - Metrics (at fetch): bookmark 108, impression 47650, like 352, quote 32, reply 53, repost 31
+    
+    > Introducing the first HYPE Accumulator.
+    >
+    > Get paid to buy HYPE at $55.
+    >
+    > Deposit @USDC once. It rolls automatically.
+    >
+    > Live now: https://app.rysk.finance/accumulator/999/0xade51f1c5de15010adacccf2d19ad0d0bb610204/
+    >
+    > Hyperliquid [pic.x.com/fKmOP3IdxM]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2128536148632907776/img/bBRv31dtO1LvCnvs.jpg — no alt text provided by author
+    
+    **Links in post:** https://app.rysk.finance/accumulator/999/0xade51f1c5de15010adacccf2d19ad0d0bb610204/
+    
+
+
+---
+
+## 2026-12-03 · Thread · A new Bug Bounty is live!
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-03 16:14 UTC (2026-12-03 17:14 WAT)
+
+- URL: https://x.com/immunefi/status/2128523170819039502
+- Metrics (at fetch): bookmark 49, impression 11530, like 101, quote 5, reply 13, repost 8
+
+> A new Bug Bounty is live!
+>
+> @ryskfinance has joined the Immunefi security ecosystem, placing their code under the scrutiny of thousands of researchers.
+>
+> The program covers their new V8 product, an automated options income engine that abstracts complexity away.
+>
+> For researchers:
+> ✦ Reward: up to $150,000
+> ✦ Scope: new V8 contracts
+> ✦ Live: now
+>
+> Ready?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYoIizXbAAAOyUq.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-03 16:14 UTC (2026-12-03 17:14 WAT)
+
+- URL: https://x.com/immunefi/status/2128523183225786514
+- Metrics (at fetch): bookmark 3, impression 1138, like 5, quote 0, reply 0, repost 1
+
+> Start here: https://immunefi.com/bug-bounty/rysk-finance/information/
+
+**Links in post:** https://immunefi.com/bug-bounty/rysk-finance/information/
+
+
+---
+
+## 2026-12-03 · Thread · Studio works inside the agents you already run.
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-03 13:49 UTC (2026-12-03 14:49 WAT)
+
+- URL: https://x.com/immunefi/status/2128486666692370813
+- Metrics (at fetch): bookmark 1, impression 2620, like 19, quote 1, reply 3, repost 5
+
+> Studio works inside the agents you already run.
+>
+> "I am super happy because now I can fully focus on the agent and just connect to mcps, I don't need maintain a separated interface, api etc" @asyncmarcin1337
+>
+> Through the Studio MCP, your agents read Signals, scope, Instascope, Blueprint and your Workspace cases straight from the source, with no scraping. Webhooks tell them when a scope or codebase changes, and every Review verdict comes back with its feedback.
+>
+> Works with Claude Code, Codex or any MCP client.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYnnV9YbsAAbiOW.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-03 13:49 UTC (2026-12-03 14:49 WAT)
+
+- URL: https://x.com/immunefi/status/2128486679514345500
+- Metrics (at fetch): bookmark 0, impression 486, like 4, quote 0, reply 0, repost 0
+
+> Studio is live, invite-only. Ask a researcher you know who's already in Studio for an invite, or request one at https://studio.immunefi.com
+>
+> Learn more about Studio: https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+**Links in post:** https://studio.immunefi.com, https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+
+---
+
+## 2026-12-02 · Post · How cooked is your crypto protocol? [pic.x.com/CBwmGDT0eO]
+
+
+### Post — @immunefi — 2026-12-02 15:03 UTC (2026-12-02 16:03 WAT)
+
+- URL: https://x.com/immunefi/status/2128142903449112931
+- Metrics (at fetch): bookmark 8, impression 4574, like 41, quote 1, reply 3, repost 2
+
+> How cooked is your crypto protocol? [pic.x.com/CBwmGDT0eO]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYiusUcaEAAb7Po.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Thread · A new audit competition with @intmaxIO goes live on December 7!
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-02 12:01 UTC (2026-12-02 13:01 WAT)
+
+- URL: https://x.com/immunefi/status/2128097108536512950
+- Metrics (at fetch): bookmark 16, impression 9957, like 106, quote 6, reply 9, repost 12
+
+> A new audit competition with @intmaxIO goes live on December 7!
+>
+> Another chance to put your skills to the test.
+>
+> More details coming soon. Get ready 🚀 [pic.x.com/m6sSvDEj8i]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYiFCtuakAAx29F.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-02 12:42 UTC (2026-12-02 13:42 WAT)
+
+- URL: https://x.com/immunefi/status/2128107489527046298
+- Metrics (at fetch): bookmark 0, impression 854, like 4, quote 0, reply 0, repost 0
+
+> @intmaxIO Immunefi SRs ending the year with back to back ACs [pic.x.com/11p5AB5Gfy]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYiOdSLWkAA4ia_.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Thread · In the Studio beta, 24 researchers ran at least as many Reviews as reports they submitted.
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-02 10:01 UTC (2026-12-02 11:01 WAT)
+
+- URL: https://x.com/immunefi/status/2128066904925655483
+- Metrics (at fetch): bookmark 3, impression 3265, like 26, quote 1, reply 5, repost 5
+
+> In the Studio beta, 24 researchers ran at least as many Reviews as reports they submitted.
+>
+> Compared with advanced and top-ranking researchers without Studio, they:
+> - had a 2.5x higher valid rate
+> - were closed as duplicates 63% less often
+> - saw their valid rate rise 73% after they started using Review, while the other group's fell 17%
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYhpkmJbUAA4ODc.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-02 10:01 UTC (2026-12-02 11:01 WAT)
+
+- URL: https://x.com/immunefi/status/2128066917462360155
+- Metrics (at fetch): bookmark 0, impression 576, like 2, quote 0, reply 1, repost 0
+
+> Studio is live, invite-only. Ask a researcher you know who's already in Studio for an invite, or request one at https://studio.immunefi.com
+>
+> Learn more about Studio: https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+**Links in post:** https://studio.immunefi.com, https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+
+---
+
+## 2026-12-01 · Thread · A researcher just found a high-severity bug that could have knocked nodes offline or broken how a bl
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-01 16:00 UTC (2026-12-01 17:00 WAT)
+
+- URL: https://x.com/immunefi/status/2127794939505623549
+- Metrics (at fetch): bookmark 18, impression 6501, like 95, quote 2, reply 8, repost 5
+
+> A researcher just found a high-severity bug that could have knocked nodes offline or broken how a blockchain runs. It was reported through an @Immunefi bug bounty, fixed first, and paid $25,000!
+>
+> That is far less than the cost of an attack on a live network.
+>
+> Projects can still be hit after launch, even after an audit. A bug bounty keeps researchers and teams like @therealgregoAI looking.
+>
+> Considering a bounty for your project? Talk to us ↓
+>
+> Congrats to the @therealgregoAI team!
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYdyOI6bEAAPhmd.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-01 16:00 UTC (2026-12-01 17:00 WAT)
+
+- URL: https://x.com/immunefi/status/2127794951975211107
+- Metrics (at fetch): bookmark 0, impression 795, like 0, quote 0, reply 0, repost 0
+
+> Talk to us: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=high-severity-bug-bounty&utm_content=cta
+
+**Links in post:** https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=high-severity-bug-bounty&utm_content=cta
+
+
+---
+
+## 2026-12-01 · Thread · Here's what @realgmhacker, Head of Security at @Immunefi, told @Forbes about where the real threat f
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-01 13:01 UTC (2026-12-01 14:01 WAT)
+
+- URL: https://x.com/immunefi/status/2127749811583738131
+- Metrics (at fetch): bookmark 9, impression 3932, like 42, quote 0, reply 2, repost 5
+
+> Here's what @realgmhacker, Head of Security at @Immunefi, told @Forbes about where the real threat for protocols lies:
+>
+> "AI that finds bugs in live code is already here."
+>
+> A single researcher can now report complex bugs in different projects on the same day, work that used to take weeks or months.
+>
+> Attackers have the same tools, so your defense has to move just as fast.
+>
+> That's what @Immunefi's bug bounties and audit competitions enable:
+>
+> ✦ 46 confirmed criticals in October, up from 11 a year earlier
+> ✦ Virtually every researcher on the platform now works with AI
+> ✦ 47 live programs offering $500K+ for a single critical (as of mid-November) to incentivize hordes of researchers
+
+
+### Thread part 2 — @immunefi — 2026-12-01 13:01 UTC (2026-12-01 14:01 WAT)
+
+- URL: https://x.com/immunefi/status/2127749825060130901
+- Metrics (at fetch): bookmark 0, impression 730, like 1, quote 0, reply 1, repost 0
+
+> Launching something with user funds at stake?
+>
+> Reach out: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=ai-threat-bug-bounties&utm_content=cta
+
+**Links in post:** https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=ai-threat-bug-bounties&utm_content=cta
+
+
+### Thread part 3 — @immunefi — 2026-12-01 13:01 UTC (2026-12-01 14:01 WAT)
+
+- URL: https://x.com/immunefi/status/2127749838343410061
+- Metrics (at fetch): bookmark 1, impression 402, like 2, quote 0, reply 0, repost 0
+
+> Full report: https://www.forbes.com/sites/murtuza-merchant/2026/11/27/the-ai-threat-to-crypto-is-here-and-its-not-breaking-codes/
+
+**Links in post:** https://www.forbes.com/sites/murtuza-merchant/2026/11/27/the-ai-threat-to-crypto-is-here-and-its-not-breaking-codes/
+
+
+---
+
+## 2026-12-01 · Post · The @base Everest Audit Competition has been extended.
+
+
+Tags (automatic): Smart contract / DeFi, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-01 11:47 UTC (2026-12-01 12:47 WAT)
+
+- URL: https://x.com/immunefi/status/2127731211581952109
+- Metrics (at fetch): bookmark 5, impression 3319, like 31, quote 0, reply 4, repost 3
+
+> The @base Everest Audit Competition has been extended.
+>
+> New deadline: December 3rd, 11pm CET.
+>
+> That's two more days to hunt for bugs in Base Everest. 135K lines of Rust and Solidity, with up to $250K in USDC to win.
+>
+> Hunt: https://immunefi.com/audit-competition/audit-comp-base-everest/information/ [pic.x.com/kSQMa1NQcI]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYc4Quob0AAFF3x.jpg — no alt text provided by author
+
+**Links in post:** https://immunefi.com/audit-competition/audit-comp-base-everest/information/
+
+
+---
+
+## 2026-11-30 · Thread · Attackers stole $3.43M from K3 Capital's sBOLD vault on Nov 18.
+
+
+Tags (automatic): Path normalization, Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-11-30 16:33 UTC (2026-11-30 17:33 WAT)
+
+- URL: https://x.com/immunefi/status/2127440777097970109
+- Metrics (at fetch): bookmark 18, impression 5360, like 42, quote 2, reply 9, repost 5
+
+> Attackers stole $3.43M from K3 Capital's sBOLD vault on Nov 18.
+>
+> The vault went live in June 2025, two weeks after two audits. The bug sat on-chain for 17 months, callable by anyone.
+>
+> The bug: anyone could call the vault's swap() function with their own 1inch order. The vault approved the router to take its collateral, ran the order, and only checked that enough BOLD came back. It never checked that the collateral actually left, and it never cleared the approval.
+>
+> The attackers deposited borrowed BOLD until they held most of the vault's shares, then sent the vault 4 WETH. Next they ran a fake swap that delivered BOLD but sold none of the WETH. Both deposits pushed the share price up. They redeemed at the higher price, then used the leftover approval to pull the 4 WETH back out. They repeated this across 99 transactions.
+>
+> Audits review code at a point in time. An Immunefi bug bounty keeps researchers looking for as long as the code is live and pays them to report what they find. A missing check like this is exactly what they hunt for. Of the bug bounty programs live on Immunefi for five years or more, 93.9% have paid out for at least one critical.
+>
+> The math:
+> Median critical bounty payout on Immunefi: $20,000
+> Loss: $3,430,000
+> That's 171x.
+>
+> After the hack, K3 offered a 15% bounty to anyone who returns funds. Up to $515K if it all comes back.
+>
+> K3 is working hard to recover funds for its depositors, and that matters. But the best time to pay a bounty is before anyone loses a dollar.
+>
+> Pay for the bug, not the hack. Talk to us about a bug bounty for your project ↓
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYYwHMTaQAEa3hN.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-11-30 16:33 UTC (2026-11-30 17:33 WAT)
+
+- URL: https://x.com/immunefi/status/2127440789265662308
+- Metrics (at fetch): bookmark 0, impression 792, like 0, quote 0, reply 0, repost 0
+
+> Talk to us: https://immunefi.com/bug-bounty-program/?utm_source=x&utm_medium=social&utm_campaign=k3-capital-hack
+
+**Links in post:** https://immunefi.com/bug-bounty-program/?utm_source=x&utm_medium=social&utm_campaign=k3-capital-hack
+
+
+---
+
+## 2026-11-30 · Post · The @base team is putting $250,000 on the table for security researchers to find vulnerabilities in 
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-11-30 14:03 UTC (2026-11-30 15:03 WAT)
+
+- URL: https://x.com/immunefi/status/2127403023769207077
+- Metrics (at fetch): bookmark 9, impression 3731, like 39, quote 1, reply 2, repost 2
+
+> The @base team is putting $250,000 on the table for security researchers to find vulnerabilities in its code.
+>
+> An audit competition brings some of the world's best security researchers together to attack your code from different angles, before malicious hackers get the chance.
+>
+> Finding a critical vulnerability before launch can save millions in potential losses.
+>
+> Launching soon?
+>
+> Talk to our team: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+**Links in post:** https://twitter.com/1628067904083181570/status/2126599133511254486, https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+**Quoted post (full text):**
+
+    #### Quoted post — @base — 2026-11-28 08:48 UTC (2026-11-28 09:48 WAT)
+    
+    - URL: https://x.com/base/status/2126599133511254486
+    - Metrics (at fetch): bookmark 40, impression 81665, like 595, quote 46, reply 92, repost 107
+    
+    > https://x.com/i/article/2126597941578108930
+    >
+    > [X Article — This Week on Base: DeFi TVL, Stocks Maxxing, and more — full text follows]
+    >
+    > News
+    > ■ Base added 27 new tokenized stocks, including PayPal, Reddit, Lululemon, and more
+    > ■ Base launched in August 2023 and has since become the second-largest chain in DeFi by TVL, with $4.62B as of today. Source: DefiLlama
+    > ■ 200+ teams building with tokenized stocks have applied to Stocks Maxxing, competing for $100k. Submissions are open until December 12
+    > ■ $MSTRc, $SNDKc and $NVDAc have now passed $1B in DEX volume on Base
+    > ■ $NVDAc and $GOOGLc have now passed $10M in circulating supply on Base
+    > ■ More than 100k addresses now hold tokenized stocks on Base
+    > ■ @immunefi’s Base Everest audit competition is still open until December 1, with $250k in rewards for Base builders and researchers
+    > ■ @aave hit $30M in total tokenized stock deposits on Base
+    >  
+    > Launches
+    > ■ @coinbasewallet introduced Direct Deposit on Base, letting users receive all or part of their paycheck as USDC with zero deposit fees
+    > ■ @gamestockhq launched GameStock packs on Base, letting users open packs to reveal and hold tokenized stocks
+    > ■ @forecastfdn launched on Base mainnet, allowing whitelisted users to trade BTC at high leverage with no liquidations
+    > ■ @techgrity launched on Base, turning verified e-commerce revenue into onchain assets that distribute daily stablecoin payouts
+    > ■ @injective expanded to Base, enabling access through @aeroxyz liquidity and swaps on major dApps
+    > ■ @spicenet added Portfolio Hedge and Stock Collateral to Spice Stocks on Base, enabling one-click longs and shorts on @verantaxyz using eligible stocks powered by @aave
+    > ■ @nansen_ai added tokenized stock rewards for referring and trading on Nansen mobile, available across supported chains including Base
+    > ■ @numpayapp integrated Base for USDC settlement, enabling cross-border payments by phone number or email with sponsored gas
+    > ■ @okutrade launched mystery boxes on Base featuring tokenized stocks and a reward pool
+    > ■ @superformxyz partnered with Armitage to enable earning on eight SuperStocks on Base
+    > ■ @aave opened the Aave App to everyone, with deposits on Base supported from day one
+    > ■ @beefyfinance launched rewards on Take-Two and Anthropic vaults on Base
+    > ■ @aeroxyz added Aero liquidity to the @o1_exchange terminal on Base
+    
+    **Links in post:** https://x.com/i/article/2126597941578108930
+    
+
+
+---
+
+## 2026-11-30 · Thread · A critical flaw was found in a live blockchain by an Immunefi whitehat.
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-11-30 11:59 UTC (2026-11-30 12:59 WAT)
+
+- URL: https://x.com/immunefi/status/2127371823201599758
+- Metrics (at fetch): bookmark 28, impression 6401, like 147, quote 0, reply 12, repost 9
+
+> A critical flaw was found in a live blockchain by an Immunefi whitehat.
+>
+> It was fixed. The bounty cost $45,000!
+>
+> It could have halted the network or let someone steal funds.
+>
+> Congrats, QuietVector556 for the find!
+>
+> The average onchain hack costs about $25M in stolen funds. That's before any drop in token price and months of cleanup.
+>
+> Find out from a whitehat first ↓
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYXxZiyawAA9XsD.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-11-30 11:59 UTC (2026-11-30 12:59 WAT)
+
+- URL: https://x.com/immunefi/status/2127371836107506038
+- Metrics (at fetch): bookmark 1, impression 915, like 3, quote 0, reply 0, repost 0
+
+> Talk to us: https://immunefi.com/bug-bounty/?utm_source=x&utm_medium=social&utm_campaign=whitehat-win&utm_content=quietvector556
+
+**Links in post:** https://immunefi.com/bug-bounty/?utm_source=x&utm_medium=social&utm_campaign=whitehat-win&utm_content=quietvector556
+
+
+---
+
+## 2026-11-27 · Post · tick tock... [pic.x.com/K9Q2yjIRfU]
+
+
+### Post — @immunefi — 2026-11-27 18:01 UTC (2026-11-27 19:01 WAT)
+
+- URL: https://x.com/immunefi/status/2126375762320355572
+- Metrics (at fetch): bookmark 0, impression 3379, like 54, quote 0, reply 2, repost 3
+
+> tick tock... [pic.x.com/K9Q2yjIRfU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYJnfHpaUAAyxf6.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-27 · Thread · Congrats to @0xfrsmln, Best Community Contributor in the @plether_fi audit competition. 🏆
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-11-27 15:15 UTC (2026-11-27 16:15 WAT)
+
+- URL: https://x.com/immunefi/status/2126333988516298782
+- Metrics (at fetch): bookmark 6, impression 4998, like 106, quote 0, reply 10, repost 6
+
+> Congrats to @0xfrsmln, Best Community Contributor in the @plether_fi audit competition. 🏆
+>
+> They answered other researchers' questions and shared clear feedback from start to finish. That kind of help means more eyes on a project's code, which can catch problems before attackers do.
+>
+> Building a crypto project? Many researchers can test your code at once.
+>
+> Talk to us ↓
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYJBfnPbMAAkyLx.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-11-27 15:15 UTC (2026-11-27 16:15 WAT)
+
+- URL: https://x.com/immunefi/status/2126334001258623330
+- Metrics (at fetch): bookmark 0, impression 997, like 2, quote 0, reply 0, repost 0
+
+> Talk to us: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+**Links in post:** https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=social&utm_campaign=social-post&utm_content=get-started
+
+
+---
+
+## 2026-11-27 · Thread · A serious bug was found in @plether_fi's code before mainnet by an Immunefi researcher.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-11-27 12:26 UTC (2026-11-27 13:26 WAT)
+
+- URL: https://x.com/immunefi/status/2126291458290594250
+- Metrics (at fetch): bookmark 12, impression 5704, like 66, quote 2, reply 11, repost 7
+
+> A serious bug was found in @plether_fi's code before mainnet by an Immunefi researcher.
+>
+> In fact, it was rated Critical and named the Most Valuable Finding of the entire audit competition.
+>
+> Plether's team: "Huge win catching this before mainnet."
+>
+> A missing time limit let a trader bet both ways before big news. They could take the winning side at an old price and get a full refund on the losing side. Free money from the pool, again and again.
+>
+> Our audit competition caught it before launch.
+>
+> Found by @xdeltabear
+>
+> Launching soon? Talk to us about an audit competition.
+>
+> Already live? A bug bounty keeps catching bugs after launch.
+>
+> Link below ↓
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYIa0B_agAA8vwy.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-11-27 12:26 UTC (2026-11-27 13:26 WAT)
+
+- URL: https://x.com/immunefi/status/2126291471267770406
+- Metrics (at fetch): bookmark 0, impression 888, like 2, quote 0, reply 0, repost 0
+
+> Talk to us: https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=organic_social&utm_campaign=plether_audit_competition
+
+**Links in post:** https://immunefi.com/projects/get-started/?utm_source=x&utm_medium=organic_social&utm_campaign=plether_audit_competition
+
+
+---
+
+## 2026-11-27 · Thread · Get a second opinion on your report before the program sees it.
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-11-27 09:57 UTC (2026-11-27 10:57 WAT)
+
+- URL: https://x.com/immunefi/status/2126253957614043585
+- Metrics (at fetch): bookmark 0, impression 2873, like 19, quote 0, reply 1, repost 6
+
+> Get a second opinion on your report before the program sees it.
+>
+> "I especially value the structured second opinion. Reviews challenges my assumptions, identifies weak evidence or overstated impact, and gives me actionable suggestions." @heisenberg_btc
+>
+> Studio Review gives a verdict on your draft in about 3 minutes, with what to fix.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYH4tMxaUAASNuT.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-11-27 09:57 UTC (2026-11-27 10:57 WAT)
+
+- URL: https://x.com/immunefi/status/2126253970209558731
+- Metrics (at fetch): bookmark 0, impression 784, like 0, quote 0, reply 0, repost 0
+
+> Studio is live, invite-only. Ask a researcher you know who's already in Studio for an invite, or request one at https://studio.immunefi.com
+>
+> Learn more about Studio: https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
+
+**Links in post:** https://studio.immunefi.com, https://immunefi.com/blog/company-announcement/immunefi-studio-the-all-in-one-research-suite-for-the-ai-era/
 
 
 ---
@@ -2186,6 +3458,26 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 >
 > Find bugs - get $100,000!
 > https://t.co/dfBD5J3Gld
+
+
+---
+
+## 2022-11-30 · Post · We heard from our community that you love Spot the Bug Challenges, so we're going to try to do two a
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2022-11-30 10:13 UTC (2022-11-30 11:13 WAT)
+
+- URL: https://x.com/immunefi/status/1597896579041501184
+- Metrics (at fetch): not returned
+
+> We heard from our community that you love Spot the Bug Challenges, so we're going to try to do two a week. 
+>
+> They're great exercises to quickly testing your coding knowledge. 
+>
+> The next one will be Thursday. Future challenges may have Immunefi swag as prizes...
 
 
 ---

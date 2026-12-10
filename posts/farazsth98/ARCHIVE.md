@@ -1,11 +1,187 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 164
-- Conversations/threads: 129
+- Posts in this file: 172
+- Conversations/threads: 137
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-08
+
+
+---
+
+## 2026-12-08 · Reply · @brokenpacifist damn... https://twitter.com/taisic_/status/2130342410786161019
+
+
+### Post — @farazsth98 — 2026-12-08 19:16 UTC (2026-12-08 20:16 WAT)
+
+- URL: https://x.com/farazsth98/status/2130381076631785542
+- Metrics (at fetch): bookmark 2, impression 1435, like 3, quote 0, reply 1, repost 0
+
+> @brokenpacifist damn... https://twitter.com/taisic_/status/2130342410786161019
+
+**Links in post:** https://twitter.com/taisic_/status/2130342410786161019
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1770695750609260544 — 2026-12-08 16:43 UTC (2026-12-08 17:43 WAT)
+    
+    - URL: https://x.com/1770695750609260544/status/2130342410786161019
+    - Metrics (at fetch): bookmark 139, impression 22925, like 318, quote 2, reply 8, repost 54
+    
+    > I found & reported a full sandbox escape to host root in #gVisor (originally developed by #Google) with @xint_official.
+    >
+    > Full write-up: https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape
+    >
+    > I originally planned to use this exploit chain at http://zeroday.cloud, but found the bugs a bit too early, so I ended up reporting them instead 😅
+    >
+    > I'm now in London to demonstrate some of our other entries at http://zeroday.cloud. Really looking forward to tomorrow's competition!
+    
+    **Links in post:** https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape, https://zeroday.cloud, http://zeroday.cloud
+    
+
+
+---
+
+## 2026-12-08 · Post · A real 2shell bug has been spotted in the wild !? https://twitter.com/hash_kitten/status/21303707215
+
+
+### Post — @farazsth98 — 2026-12-08 19:13 UTC (2026-12-08 20:13 WAT)
+
+- URL: https://x.com/farazsth98/status/2130380346076410264
+- Metrics (at fetch): bookmark 6, impression 4722, like 41, quote 0, reply 0, repost 2
+
+> A real 2shell bug has been spotted in the wild !? https://twitter.com/hash_kitten/status/2130370721524351417
+
+**Links in post:** https://twitter.com/hash_kitten/status/2130370721524351417
+
+**Quoted post (full text):**
+
+    #### Quoted post — @hash_kitten — 2026-12-08 18:35 UTC (2026-12-08 19:35 WAT)
+    
+    - URL: https://x.com/hash_kitten/status/2130370721524351417
+    - Metrics (at fetch): bookmark 1376, impression 412430, like 2819, quote 84, reply 52, retweet 605
+    
+    > I reported NemesIIS (CVE-2026-142748), an RCE in IIS + https://dotnet.microsoft.com/en-us/apps/aspnet. This affects the stock configuration and leads to pre-auth RCE by default in any app running .NET Framework. It’s a chain of logic bugs only - no memory corruption! [pic.x.com/TuhOnNDAJA]
+    
+    **Media:**
+    - video: https://video.twimg.com/amplify_video/2130370242111213568/vid/avc1/1226x720/3f9KeSty64RikoiB.mp4?tag=14 — no alt text provided by author
+    
+    **Links in post:** https://dotnet.microsoft.com/en-us/apps/aspnet
+    
+
+
+---
+
+## 2026-12-07 · Post · Damn four gVisor entries? 👀 can't wait to see what the bugs are 👀 [pic.x.com/ae6Q6ObbVL]
+
+
+### Post — @farazsth98 — 2026-12-07 19:23 UTC (2026-12-07 20:23 WAT)
+
+- URL: https://x.com/farazsth98/status/2130020497350082617
+- Metrics (at fetch): bookmark 3, impression 3229, like 37, quote 0, reply 2, repost 1
+
+> Damn four gVisor entries? 👀 can't wait to see what the bugs are 👀 [pic.x.com/ae6Q6ObbVL]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY9aNSGaMAA3u7P.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-04 · Post · New day new meme [pic.x.com/PHwoH0cjvd]
+
+
+### Post — @farazsth98 — 2026-12-04 20:34 UTC (2026-12-04 21:34 WAT)
+
+- URL: https://x.com/farazsth98/status/2128951208538960326
+- Metrics (at fetch): bookmark 1, impression 927, like 26, quote 0, reply 0, repost 1
+
+> New day new meme [pic.x.com/PHwoH0cjvd]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYuN1lra4AAcKap.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-02 · Post · [pic.x.com/b7tL7JlCRj] https://twitter.com/Polymarket/status/2128168608832291256
+
+
+### Post — @farazsth98 — 2026-12-02 20:41 UTC (2026-12-02 21:41 WAT)
+
+- URL: https://x.com/farazsth98/status/2128228032196559343
+- Metrics (at fetch): bookmark 3, impression 967, like 28, quote 0, reply 0, repost 3
+
+> [pic.x.com/b7tL7JlCRj] https://twitter.com/Polymarket/status/2128168608832291256
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYj8HLha0AEcbMm.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/Polymarket/status/2128168608832291256
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Polymarket — 2026-12-02 16:45 UTC (2026-12-02 17:45 WAT)
+    
+    - URL: https://x.com/Polymarket/status/2128168608832291256
+    - Metrics (at fetch): bookmark 597, impression 531555, like 4921, quote 180, reply 202, repost 561
+    
+    > BREAKING: NSA urges an immediate transition to post-quantum cryptography following Anthropic’s recent cryptographic discoveries.
+    
+
+
+---
+
+## 2026-12-01 · Post · officially my new favorite meme [pic.x.com/pCbMnoqsIY]
+
+
+### Post — @farazsth98 — 2026-12-01 16:23 UTC (2026-12-01 17:23 WAT)
+
+- URL: https://x.com/farazsth98/status/2127800871635587220
+- Metrics (at fetch): bookmark 5, impression 1763, like 55, quote 1, reply 1, repost 7
+
+> officially my new favorite meme [pic.x.com/pCbMnoqsIY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYd3nTgbEAIsXvh.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-01 · Post · My agents have cracked something that will completely change the security landscape in the next coup
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @farazsth98 — 2026-12-01 07:54 UTC (2026-12-01 08:54 WAT)
+
+- URL: https://x.com/farazsth98/status/2127672664135442850
+- Metrics (at fetch): bookmark 7, impression 3277, like 74, quote 1, reply 3, repost 2
+
+> My agents have cracked something that will completely change the security landscape in the next couple of months. More soon...
+>
+> c839bc2658e4d77eaf9c4e9414680a62fe18f3dd134fb713d864fceb7561abee [pic.x.com/LkJppZQuGD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYcDAnaaUAA3bLr.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Post · Omp / Tern might just be goated like that [pic.x.com/bU47q1mD88]
+
+
+### Post — @farazsth98 — 2026-11-30 09:43 UTC (2026-11-30 10:43 WAT)
+
+- URL: https://x.com/farazsth98/status/2127337664894652420
+- Metrics (at fetch): bookmark 1, impression 1298, like 12, quote 0, reply 0, repost 0
+
+> Omp / Tern might just be goated like that [pic.x.com/bU47q1mD88]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYXSOetaAAAgLw-.jpg — no alt text provided by author
 
 
 ---

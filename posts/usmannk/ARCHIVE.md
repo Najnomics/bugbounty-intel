@@ -1,6 +1,6 @@
 # @usmannk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 65
 - Conversations/threads: 61
@@ -851,16 +851,66 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 #### Root post — @saxenism — 2026-02-13 14:27 UTC (2026-02-13 15:27 WAT)
 
 - URL: https://x.com/saxenism/status/2022316820410302790
-- Metrics (at fetch): bookmark 7, impression 7331, like 42, quote 3, reply 5, retweet 2
+- Metrics (at fetch): bookmark 7, impression 7339, like 43, quote 3, reply 5, repost 2
 
 > Several public claims have been made about this disclosure. The factual record differs. Correcting once, with citations.
 >
-> For context: findings were submitted on January 6. A bounty expectation was explicitly stated on Day 1. No discussion of bounty amount occurred until the team https://t.co/Av2V5DC90N https://t.co/fdXJDcANAg
+> For context: findings were submitted on January 6. A bounty expectation was explicitly stated on Day 1. No discussion of bounty amount occurred until the team unilaterally posted a $2,500 Snapshot proposal on February 2. 
+> When we responded with our assessment of what the findings were worth and explicitly stated we were open to negotiation, the response from dStack's co-founder, verbatim: "Can I take it as a threatening to us? Sorry then we don't need to continue this conversation. Feel free to publish everything in this group."
+>
+> ------
+> Onto the public claims made:
+>
+> "Dude ask us a bounty $100000"
+>
+> The message sent to the dStack team contained a stated position referencing industry comparables, specifically Oasis Protocol's $100K Critical ceiling on Immunefi for equivalent TEE infrastructure. The $100K figure was a valuation for Findings #4 and #7, which together form the compound attestation bypass, reflecting their trust-root impact and platform-wide blast radius. 
+> For the remaining findings, the message stated: "For the remaining confirmed issues, including the two High findings and the two Medium findings, I am open to discussing a consolidated bounty." It closed with: "I would prefer to resolve this constructively and privately."
+>
+> That is a negotiation position with an explicit invitation to discuss. No counter-offer was made. No revised amount was proposed. No mention of what the protocol could and could not afford.
+>
+> "He threaten us to make PR crisis"
+>
+> The message explicitly separated publication from bounty: "Publication proceeds regardless of the bounty outcome. These are separate tracks." A disclosure timeline was provided. The message stated more than once a preference for private resolution, including closing with: "I would prefer to resolve this constructively and privately." The co-founder's response is quoted above.
+>
+> We mentioned our writeup would go out on Wednesday, and that is exactly when it was published.
+>
+> "Fixed in a week"
+>
+> Jan 6 to Feb 10. One month. Telegram group, shared Notion pages, multiple PDFs exchanged, severity rebuttals, fix reviews, and a second researcher added for validation. 
+> dstack's own blog post timeline reads "Jan–Feb 2026." A Critical vulnerability present since the library's first commit does not become less Critical because the patch was fast.
+>
+> "Most of them are AI slops"
+>
+> 7 findings were submitted to the team, and 6 were accepted by them. Code fixes were committed for each one. CVE-2026-22696 was published as Critical by dStack's own lead developer on GitHub Security Advisories. The description reads: "bypasses the entire remote attestation security model."
+>
+> Either the findings were valid and required fixes, or they were not. The commit history, the CVE, and the GHSA reflect the former.
+>
+> "We paid $100k to security researchers in 2025" and "We are not able to afford that"
+>
+> Both statements were posted publicly within hours of each other.
+>
+> ------
+>
+> What remains unaddressed:
+>
+> 1. Why do severity classifications differ across the Snapshot proposal, the GHSA, and the blog post?
+>
+> 2. Why was the shared Notion page that documented mutually agreed severity classifications cleared after Feb 8?
+>
+> 3. If the verifier omitted required verification steps since inception, and users relied on that verifier for hardware trust decisions, how is 'no action required' the correct conclusion in your blog?
+>
+> ------
+>
+> Every factual claim in this thread and this response is supported by Telegram logs, shared documents, and screenshots. Private communications have not been published. That is a choice, not a limitation.
+>
+> We stand by the findings and the disclosure process. We will not be engaging further on characterisations. The technical record speaks for itself.
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HBC0DPGbcAAlJ0Q.jpg — no alt text provided by author
 - photo: https://pbs.twimg.com/media/HBC0FHRawAA8qaB.jpg — no alt text provided by author
 - photo: https://pbs.twimg.com/media/HBC0KEObQAAEEZc.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/saxenism/status/2021943382155899351
 
 **Quoted post (full text):**
 
@@ -1209,9 +1259,9 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1044242451475632129 — 2024-05-10 19:44 UTC (2024-05-10 20:44 WAT)
+    #### Quoted post — @brockjelmore — 2024-05-10 19:44 UTC (2024-05-10 20:44 WAT)
     
-    - URL: https://x.com/1044242451475632129/status/1789018722805707184
+    - URL: https://x.com/brockjelmore/status/1789018722805707184
     - Metrics (at fetch): not returned
     
     > Lets look at an example and compare the two:

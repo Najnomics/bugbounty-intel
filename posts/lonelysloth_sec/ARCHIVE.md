@@ -1,24 +1,1471 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 273
-- Conversations/threads: 205
+- Posts in this file: 339
+- Conversations/threads: 250
 - Oldest post captured: 2023-12-17
-- Newest post captured: 2026-11-27
+- Newest post captured: 2026-12-10
 
 
 ---
 
-## 2026-11-27 · Post · I told @grok Mathematics is actually a branch of Psychology and it literally lost its mind.
+## 2026-12-10 · Thread · @kiawtzin @dario_nakamoto @TheBlueMatt @darosior @grok explain what im misunderstanding so we all ge
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @dario_nakamoto — 2026-12-09 16:26 UTC (2026-12-09 17:26 WAT)
+
+- URL: https://x.com/dario_nakamoto/status/2130700560022081558
+- Metrics (at fetch): bookmark 7, impression 7804, like 165, quote 6, reply 11, repost 25
+
+> I've touched on this earlier, but a couple of recent remarks highlight the core philosophical divide here:
+>
+> > "that's a massive social risk to the Bitcoin system" (@TheBlueMatt)
+>
+> > "it leaves the broader issue of confidence in the system unaddressed" (@darosior)
+>
+> Both of these are arguments about subjective market perception and sentiment, not objective cryptographic facts. Trying to engineer permanent consensus rules to "restore confidence" or shield users from their own choices introduces a paternalistic bias into the protocol.
+>
+> A protocol designer's job shouldn't be managing short-term confidence. Give the ecosystem clean, neutral building blocks (secp256k1 + SHRINCS, and optional P-521 if people want it) and let wallet devs and users decide their own risk tolerance.
+
+**Links in post:** https://twitter.com/TheBlueMatt/status/2130622209828036848
+
+**Quoted post (full text):**
+
+    #### Quoted post — @256755545 — 2026-12-09 11:14 UTC (2026-12-09 12:14 WAT)
+    
+    - URL: https://x.com/256755545/status/2130622209828036848
+    - Metrics (at fetch): bookmark 3, impression 26646, like 12, quote 5, reply 28, repost 0
+    
+    > @benthecarman @darosior Because that’s a massive social risk to the Bitcoin system? https://twitter.com/n1ckler/status/2130584202512826444
+    
+    **Links in post:** https://twitter.com/n1ckler/status/2130584202512826444
+    
+    **Quoted post** 2130584202512826444: not readable via the API (deleted, private, or withheld).
+    
+
+
+### Post — @lonelysloth_sec — 2026-12-10 02:57 UTC (2026-12-10 03:57 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130859327699456054
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 3, repost 0
+
+> @kiawtzin @dario_nakamoto @TheBlueMatt @darosior @grok explain what im misunderstanding so we all get enlightened
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-10 03:30 UTC (2026-12-10 04:30 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130867816073179145
+- Metrics (at fetch): bookmark 0, impression 43, like 0, quote 0, reply 1, repost 0
+
+> You are misunderstanding. My point is that a softfork need only add scripts with op coded that allow checking the cryptographic primitives. It doesn’t need to limit what signature schemes are used, what combinations etc.
+>
+> Then people can create standard tx types and if miners want to only include this or that sort of transaction in their blocks they can decide it as policy. 
+>
+> No need to create protocol rules to exclude spends that are secp256k1 only, or any combination.
+>
+> Like things used to be done in Bitcoin.
+
+
+---
+
+## 2026-12-09 · Post · So looks like corporations and the government are looking for creating a monopoly on intelligence.
+
+
+### Post — @lonelysloth_sec — 2026-12-09 23:55 UTC (2026-12-10 00:55 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130813613896245630
+- Metrics (at fetch): bookmark 0, impression 427, like 5, quote 0, reply 0, repost 1
+
+> So looks like corporations and the government are looking for creating a monopoly on intelligence.
+>
+> What will they do to 8B human brains?
+
+
+---
+
+## 2026-12-09 · Post · Clownflare CEO crashing crypto with a meme shitpost.
+
+
+### Post — @lonelysloth_sec — 2026-12-09 00:33 UTC (2026-12-09 01:33 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130460670219137517
+- Metrics (at fetch): bookmark 0, impression 925, like 23, quote 0, reply 2, repost 1
+
+> Clownflare CEO crashing crypto with a meme shitpost.
+>
+> Crypto shit posters memeing ClownFlare into a crash.
+>
+> Neither is a good thing.
+>
+> But at least the fact both actually happened is pretty funny. [pic.x.com/qjDHBQ7VIf]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZDqr6TbIAACxN6.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-08 · Post · So Cloudflare’s Clown Executive Officer shitposts again.
+
+
+### Post — @lonelysloth_sec — 2026-12-08 17:33 UTC (2026-12-08 18:33 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130355213844512864
+- Metrics (at fetch): bookmark 0, impression 908, like 18, quote 0, reply 1, repost 1
+
+> So Cloudflare’s Clown Executive Officer shitposts again.
+>
+> This time it’s not even plausible he has any insider information— or understands what he’s talking about.
+>
+> Another bump to his stocks.
+>
+> Another drop in crypto.
+>
+> I think the whole briefing the tech CEOs got was basically zero info beyond what the public got.
+>
+> Source: critical thinking
+
+
+---
+
+## 2026-12-08 · Post · I guess the briefing he got was basically the same thing as the public got with an added “we mean it
+
+
+### Post — @lonelysloth_sec — 2026-12-08 16:44 UTC (2026-12-08 17:44 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130342694459465889
+- Metrics (at fetch): bookmark 1, impression 635, like 7, quote 0, reply 0, repost 0
+
+> I guess the briefing he got was basically the same thing as the public got with an added “we mean it”.
+>
+> And you can measure how little he understands based on what he takes to be good arguments.
+>
+> What a clown. https://twitter.com/eastdakota/status/2130185082015305914
+
+**Links in post:** https://twitter.com/eastdakota/status/2130185082015305914
+
+**Quoted post (full text):**
+
+    #### Quoted post — @23275456 — 2026-12-08 06:17 UTC (2026-12-08 07:17 WAT)
+    
+    - URL: https://x.com/23275456/status/2130185082015305914
+    - Metrics (at fetch): bookmark 495, impression 1219602, like 1337, quote 527, reply 2391, repost 88
+    
+    > And it won’t even require a quantum computer it turns out… https://twitter.com/rum_economy/status/2130048205580616191
+    
+    **Links in post:** https://twitter.com/rum_economy/status/2130048205580616191
+    
+    **Quoted post** 2130048205580616191: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-08 · Post · We went from critical thinking and “dont trust. verify”.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-08 15:35 UTC (2026-12-08 16:35 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130325344515493948
+- Metrics (at fetch): bookmark 3, impression 1913, like 67, quote 1, reply 6, repost 7
+
+> We went from critical thinking and “dont trust. verify”.
+>
+> To instantly trusting someone saying Claude said something to him about solving number theory.
+>
+> To trusting vague posting based on speculation on what Claude might have said to the government about cryptography.
+>
+> We’re approaching the point where Anthropic can say anything and people will just believe. In fact if you spread a rumor and they dont deny it that’s enough.
+>
+> This is worse than 1984.
+
+
+---
+
+## 2026-12-08 · Post · If Claude can in fact break elliptic curves cryptography we’ll probably find out in a few weeks at m
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-08 04:16 UTC (2026-12-08 05:16 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130154589957869859
+- Metrics (at fetch): bookmark 0, impression 804, like 7, quote 0, reply 0, repost 0
+
+> If Claude can in fact break elliptic curves cryptography we’ll probably find out in a few weeks at most. 
+>
+> Levent will just dump it inadvertently as part of his proofs for something else. https://twitter.com/__alpoge__/status/2130080183470411888
+
+**Links in post:** https://twitter.com/__alpoge__/status/2130080183470411888
+
+**Quoted post (full text):**
+
+    #### Quoted post — @__alpoge__ — 2026-12-07 23:21 UTC (2026-12-08 00:21 WAT)
+    
+    - URL: https://x.com/__alpoge__/status/2130080183470411888
+    - Metrics (at fetch): bookmark 9845, impression 9499665, like 30477, quote 2701, reply 1875, repost 3992
+    
+    > a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.
+    > 1. abc (over number fields, uniform, optimal to first order, Szpiro, …)
+    > 2. effective Roth (subspace, …)
+    > 3. effective Mordell (Shafarevich, …)
+    > 4. Vojta (Bombieri-Lang, …)
+    > 5. effective Zilber-Pink for all mixed Shimura varieties
+    > 6. a plausible candidate notion of absolute shtuki
+    > 7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)
+    > 8. [lots of corollaries further afield, e.g. Skolem decidability etc.]
+    >
+    > the key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)
+    >
+    > the first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)
+    >
+    > with respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got http://alpo.ge/statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).
+    
+    **Links in post:** http://alpo.ge/statements_only.tar.gz
+    
+
+
+---
+
+## 2026-12-08 · Post · There are people posting as victories “solving” elliptic curves.
+
+
+### Post — @lonelysloth_sec — 2026-12-08 03:41 UTC (2026-12-08 04:41 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130145787866935334
+- Metrics (at fetch): bookmark 1, impression 2772, like 28, quote 0, reply 5, repost 0
+
+> There are people posting as victories “solving” elliptic curves.
+>
+> They mean finding a discrete logarithm.
+>
+> In every case the number of operations it took was about 2^(n/2).
+>
+> Besides wasting electricity im not sure what is the point.
+
+
+---
+
+## 2026-12-07 · Post · The more I think about it the less likely I think teh AI cryptanalysis disclosures broke anything im
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-07 20:51 UTC (2026-12-07 21:51 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130042557115895961
+- Metrics (at fetch): bookmark 1, impression 617, like 0, quote 0, reply 0, repost 0
+
+> The more I think about it the less likely I think teh AI cryptanalysis disclosures broke anything important.
+>
+> I dont think the NSA is concerned with what AI cryptanalysis already found.
+>
+> They are concerned with where it is headed.
+>
+> And they need to take action now to mitigate risks from what it might find in the next year.
+>
+> If anything they are confident at least P-384 will have good security for a year or more.
+>
+> Source: just guessing.
+
+
+---
+
+## 2026-12-07 · Thread · There might be a research program in there.
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @VitalikButerin — 2026-12-07 05:10 UTC (2026-12-07 06:10 WAT)
+
+- URL: https://x.com/VitalikButerin/status/2129805681176051802
+- Metrics (at fetch): bookmark 1331, impression 978045, like 4341, quote 165, reply 247, repost 559
+
+> What AI math is like: a look into the sub-n-log-n multiplication algorithm
+>
+> https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+>
+> The goal of this was not to study multiplication. Rather, it's a look into what "superhuman AI math" actually looks like on the inside.
+>
+> My verdict: it's the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.
+>
+> Furthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic.
+>
+> This is important to understand. It's also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be "wounded" relative to today, but few will be "broken" - we'll settle down at a new normal and cryptography will go on with firmer foundations.
+
+**Links in post:** https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+
+
+### Post — @lonelysloth_sec — 2026-12-07 18:45 UTC (2026-12-07 19:45 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130010733169770941
+- Metrics (at fetch): bookmark 0, impression 597, like 0, quote 0, reply 1, repost 0
+
+> There might be a research program in there.
+>
+> Can we generalize from building blocks and their cost structure into a lower bound on cross over N for a given hypothetical complexity class?
+>
+> What would this look like for the multiplication algorithm?
+>
+> We could get conditional lower bounds for number of operations needed to achieve a certain complexity class, using weaker hardness assumptions
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-07 18:47 UTC (2026-12-07 19:47 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2130011407894868021
+- Metrics (at fetch): bookmark 0, impression 153, like 0, quote 0, reply 0, repost 0
+
+> @VitalikButerin In practice asymptotic complexity is getting less and less useful.
+>
+> A lower bound on the number of operations needed to do something for a concrete N is more important— but this might need a whole new theory
+
+
+---
+
+## 2026-12-06 · Post · “The Singularity” is a moronic idea.
+
+
+### Post — @lonelysloth_sec — 2026-12-06 21:03 UTC (2026-12-06 22:03 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129683130319860178
+- Metrics (at fetch): bookmark 2, impression 1238, like 19, quote 0, reply 1, repost 2
+
+> “The Singularity” is a moronic idea.
+>
+> It’s probably the most stupid idea to ever become popular in tech.
+>
+> To take it seriously you need to refuse to think critically about it for even 15 minutes — or be completely out of touch.
+>
+> His entire speech is about fantasies and selling magic beans.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY4nhWxakAAibYB.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-06 · Post · WSJ doesn’t know the difference between cryptography, encryption, cryptocurrency etc. or how those t
+
+
+### Post — @lonelysloth_sec — 2026-12-06 00:11 UTC (2026-12-06 01:11 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129368099715788918
+- Metrics (at fetch): bookmark 1, impression 826, like 12, quote 0, reply 1, repost 0
+
+> WSJ doesn’t know the difference between cryptography, encryption, cryptocurrency etc. or how those things relate to each other.
+>
+> You think institutional investors are any better? [pic.x.com/HKPEdRu1Uo]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HY0JAI9bgAAaPrO.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-05 · Post · Internet protocols are mentioned as affected.
+
+
+### Post — @lonelysloth_sec — 2026-12-05 20:03 UTC (2026-12-05 21:03 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129305733770699258
+- Metrics (at fetch): bookmark 0, impression 874, like 15, quote 0, reply 1, repost 0
+
+> Internet protocols are mentioned as affected.
+>
+> Cryptocurrency protocols are not mentioned as affected.
+>
+> It’s possible it affects both but NSA/NIST doesn’t give guidance on protocols that dont use their standards.
+>
+> **Or it might just be that cryptocurrencies are not affected**
+>
+> It might even not really affect anything in any realistic sense and just be a signal that something that does affect something will be found in the future. Maybe.
+>
+> In any case it isn’t an immediate threat.
+>
+> The one thing that isn’t compatible with any of the communications is that the issue might affect cryptocurrencies *in particular*.
+>
+> Yet here we are.
+
+**Links in post:** https://twitter.com/anthropicai/status/2129264898932899987
+
+**Quoted post (full text):**
+
+    #### Quoted post — @AnthropicAI — 2026-12-05 17:21 UTC (2026-12-05 18:21 WAT)
+    
+    - URL: https://x.com/AnthropicAI/status/2129264898932899987
+    - Metrics (at fetch): bookmark 7382, impression 10188354, like 23932, quote 3121, reply 2359, repost 4305
+    
+    > Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography
+    
+    **Links in post:** https://www.anthropic.com/news/joint-statement-cryptography
+    
+
+
+---
+
+## 2026-12-05 · Post · No immediate danger to the public.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-05 17:34 UTC (2026-12-05 18:34 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129268275267912184
+- Metrics (at fetch): bookmark 4, impression 1980, like 29, quote 0, reply 6, repost 0
+
+> No immediate danger to the public.
+>
+> Focus on impact on the internet.
+>
+> Everyone has the tools to tackle the issues in a timely manner.
+>
+> Zero mentions of cryptocurrency.
+>
+> Those are the people saying all day their AI will destroy everything.
+>
+> Read again what they said in this case: “no immediate danger to the public”. 
+>
+> If you are still panicking that’s on you.
+
+**Links in post:** https://twitter.com/openai/status/2129265016436334731
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OpenAI — 2026-12-05 17:21 UTC (2026-12-05 18:21 WAT)
+    
+    - URL: https://x.com/OpenAI/status/2129265016436334731
+    - Metrics (at fetch): bookmark 3879, impression 5454583, like 12943, quote 1433, reply 1243, repost 2356
+    
+    > Joint statement from OpenAI and Anthropic on recent advances in cryptography
+    >
+    > https://openai.com/index/joint-statement-recent-advances-cryptography/
+    
+    **Links in post:** https://openai.com/index/joint-statement-recent-advances-cryptography/
+    
+
+
+---
+
+## 2026-12-05 · Post · I think it’s *extremely* unlikely the NSA showed the tech CEOs exactly what they have.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-05 15:02 UTC (2026-12-05 16:02 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129229940923257134
+- Metrics (at fetch): bookmark 5, impression 2465, like 17, quote 0, reply 4, repost 0
+
+> I think it’s *extremely* unlikely the NSA showed the tech CEOs exactly what they have.
+>
+> Probably a slightly more detailed version of what they gave the public and some sort of pressure.
+>
+> CEOs wouldn’t themselves understand it anyway. And would need a considerable number of engineers to evaluate.
+>
+> That would increase the risk of a leak considerably.
+>
+> Now lets think about this from the AI labs side.
+>
+> So far disclosures of math results by AI companies have been a mess.
+>
+> AI labs have been hacked numerous times.
+>
+> How long can it stay secret?
+>
+> How likely are they even to know if some result is dangerous to publish? You could have an unrelated math result that is one step from unlocking something relevant to cryptography.
+>
+> Is the NSA vetting all AI math disclosures now? 
+>
+> Unlikely given how they are just dumping results.
+>
+> Is it even *one* result or a *dump* of multiple results the NSA cant even evaluate in a timely manner?
+>
+> Are they just being targeted with an avalanche of reports they cant triage?
+>
+> What does NSA do if that’s the case? Beg AI to stop doing that research, do a quick evaluation of the reports and just in case migrate faster to whatever you were already migrating to.
+>
+> I dont know what happened. Probably the tech CEOs dont either.  Maybe not even the NSA and AI Labs actually know!
+>
+> Its unlikely anyone will confirm or deny anything. Leaks will keep being unconfirmed rumors.
+>
+> People will keep believing AI is magic and can do impossible things.
+>
+> And trust in the foundations of modern society will keep being eroded.
+>
+> The net value to mankind of LLMs is way negative.
+>
+> And we are all still waiting for a cure for cancer.
+
+
+---
+
+## 2026-12-05 · Thread · At this point the one thing AI Labs could do to make the whole thing actually a net positive for man
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-05 01:38 UTC (2026-12-05 02:38 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129027487703380247
+- Metrics (at fetch): bookmark 1, impression 1000, like 10, quote 0, reply 2, repost 0
+
+> At this point the one thing AI Labs could do to make the whole thing actually a net positive for mankind.
+>
+> Would be creating fully proved cryptography that is practical, with hashes, key exchanges, signatures, etc and proven secure from quantum attacks.
+>
+> It wouldn’t necessarily fix the AI labs business plan, but it would be very good for mankind.
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-05 01:38 UTC (2026-12-05 02:38 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129027591835439359
+- Metrics (at fetch): bookmark 0, impression 240, like 0, quote 0, reply 1, repost 0
+
+> @grok expand on what i mean bc im tired
+
+
+---
+
+## 2026-12-05 · Post · There is no post-AI cryptography.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-05 01:27 UTC (2026-12-05 02:27 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2129024839134724276
+- Metrics (at fetch): bookmark 6, impression 2695, like 45, quote 1, reply 4, repost 0
+
+> There is no post-AI cryptography.
+>
+> It’s a BS term.
+>
+> There’s no mathematical definition of what an AI can do.
+>
+> A human could figure out how to break some cryptography tomorrow.
+>
+> An AI might do it.
+>
+> You move to some post quantum cryptography.
+>
+> Then an AI, or a human, breaks it too.
+>
+> There is no way of guaranteeing any cryptography based on conjectures is safe from further discoveries. With or without AI.
+>
+> The only true post AI cryptography (and post human) would be one based on no conjectures.
+>
+> If the NSA knew about such a cryptography proof they would either stay quiet and hope people keep using unsafe cryptography they might eventually break — or they would make it public so everyone can use it. Likely the later.
+>
+> So anyone using the term post-AI-cryptography is just hyping or ignorant and anything said in the same sentence should be treated with utmost skepticism.
+>
+> Post-quantum is a thing. Post-AI isnt.
+
+
+---
+
+## 2026-12-04 · Post · For some perspective both BTC and ETH are at 10x prices compared to when I got my first bug bounty
+
+
+### Post — @lonelysloth_sec — 2026-12-04 23:12 UTC (2026-12-05 00:12 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128990969446142090
+- Metrics (at fetch): bookmark 0, impression 1194, like 24, quote 0, reply 0, repost 0
+
+> For some perspective both BTC and ETH are at 10x prices compared to when I got my first bug bounty
+
+
+---
+
+## 2026-12-04 · Post · 🤣 🤣 🤣 🤣 🤣 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-04 22:39 UTC (2026-12-04 23:39 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128982568972460526
+- Metrics (at fetch): bookmark 3, impression 695, like 5, quote 0, reply 1, repost 0
+
+> 🤣 🤣 🤣 🤣 🤣 
+>
+> If crypto crashing will be trigger to make both parties join forces to destroy AI…
+>
+> I mean no way its a simulation.
+>
+> Who would have written that plot lmao https://twitter.com/polymarket/status/2128961309987553522
+
+**Links in post:** https://twitter.com/polymarket/status/2128961309987553522
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Polymarket — 2026-12-04 21:15 UTC (2026-12-04 22:15 WAT)
+    
+    - URL: https://x.com/Polymarket/status/2128961309987553522
+    - Metrics (at fetch): bookmark 380, impression 298618, like 4733, quote 156, reply 218, repost 343
+    
+    > JUST IN: President Trump warns superintelligence “might be too super.”
+    
+
+
+---
+
+## 2026-12-04 · Thread · Conspiracy time:
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-04 22:03 UTC (2026-12-04 23:03 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128973554012344631
+- Metrics (at fetch): bookmark 3, impression 2826, like 29, quote 0, reply 4, repost 0
+
+> Conspiracy time:
+>
+> What if Anthropic needed all that cash so it could buy a bunch of crypto after deliberately crashing it with some cryptographic disclosure bc that’s the only way they could possibly become worth > 1T.
+>
+> That would be funny. Hope did people coding the simulation pick up on this plot idea.
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-04 22:11 UTC (2026-12-04 23:11 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128975443172938071
+- Metrics (at fetch): bookmark 0, impression 551, like 8, quote 0, reply 2, repost 0
+
+> @deadrosesxyz No. My income comes from crypto. I need to hedge with other stuff.
+
+
+### Thread part 3 — @lonelysloth_sec — 2026-12-04 22:15 UTC (2026-12-04 23:15 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128976443887825165
+- Metrics (at fetch): bookmark 1, impression 332, like 12, quote 0, reply 0, repost 0
+
+> My thesis is, if AI fails and Crypto goes to the moon Im gonna keep making a lot of money.
+>
+> If crypto fails and AI goes to the moon I need to own some AI to keep being able to buy food.
+>
+> If both fail I need to own something else that didnt fail.
+>
+> My goal isnt becoming super rich.
+>
+> It’s not going back to being broke.
+
+
+---
+
+## 2026-12-04 · Post · Imagine if Anthropic suddenly disclosed they own like 50B in BTC lmao
+
+
+### Post — @lonelysloth_sec — 2026-12-04 22:07 UTC (2026-12-04 23:07 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128974390016753967
+- Metrics (at fetch): bookmark 0, impression 1205, like 25, quote 0, reply 2, repost 1
+
+> Imagine if Anthropic suddenly disclosed they own like 50B in BTC lmao
+>
+> Why cant we have fun things happen
+
+
+---
+
+## 2026-12-04 · Post · This is the stupidest crypto crash ever.
+
+
+### Post — @lonelysloth_sec — 2026-12-04 21:55 UTC (2026-12-04 22:55 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128971549034287560
+- Metrics (at fetch): bookmark 1, impression 2993, like 77, quote 0, reply 6, repost 3
+
+> This is the stupidest crypto crash ever.
+
+
+---
+
+## 2026-12-04 · Post · “Everything is SAFU”
+
+
+### Post — @lonelysloth_sec — 2026-12-04 21:00 UTC (2026-12-04 22:00 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128957721802408021
+- Metrics (at fetch): bookmark 0, impression 612, like 7, quote 0, reply 0, repost 0
+
+> “Everything is SAFU”
+>
+> Sources
+>
+> Maybe this will convince people lmao
+
+
+---
+
+## 2026-12-04 · Post · How hard is it for NSA/NIST to say
+
+
+### Post — @lonelysloth_sec — 2026-12-04 20:56 UTC (2026-12-04 21:56 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128956541923680632
+- Metrics (at fetch): bookmark 5, impression 2101, like 17, quote 0, reply 3, repost 0
+
+> How hard is it for NSA/NIST to say
+>
+> The recent announcements are meant to inform industry on the course of action needed to mitigate risk posed by advances in cryptanalysis based on quantum computation.
+>
+> There is no immediate threat to the general population, their privacy or funds, or any industry in particular.
+>
+> We are confident the standards, recommendations, and revised timelines are sufficient to keep critical infrastructure safe and nothing in previous statements should be construed as cause for alarm to the general public.
+
+
+---
+
+## 2026-12-04 · Post · Update Codex invented an impressive new key exchange scheme based on a novel conjecture.
+
+
+### Post — @lonelysloth_sec — 2026-12-04 19:59 UTC (2026-12-04 20:59 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128942189229277469
+- Metrics (at fetch): bookmark 0, impression 477, like 6, quote 0, reply 0, repost 0
+
+> Update Codex invented an impressive new key exchange scheme based on a novel conjecture.
+>
+> When tasked to prove the conjecture it found a counter example in less than a minute.
+>
+> So it can invent new math.
+>
+> At least new math that is wrong.
+>
+> Obviously I need to give it more tokens https://twitter.com/lonelysloth_sec/status/2128696942347853874
+
+**Links in post:** https://twitter.com/lonelysloth_sec/status/2128696942347853874
+
+**Quoted post (full text):**
+
+    #### Quoted post — @lonelysloth_sec — 2026-12-04 03:44 UTC (2026-12-04 04:44 WAT)
+    
+    - URL: https://x.com/lonelysloth_sec/status/2128696942347853874
+    - Metrics (at fetch): bookmark 1, impression 1582, like 16, quote 1, reply 1, repost 0
+    
+    > Im having chatGPT inventing a new form of cryptography based on fine grained cryptography but with an exponent big enough that O(n^k) is actually equivalent to O(2^n) in practice. No unproven hypothesis used.
+    >
+    > Just in case.
+    >
+    > Probably should be done by tomorrow EOD.
+    >
+    > Considering how good it is at math im sure it will be easy
+    
+
+
+---
+
+## 2026-12-04 · Post · This implies the threat is actually a quantum attack not a classical one.
+
+
+### Post — @lonelysloth_sec — 2026-12-04 19:34 UTC (2026-12-04 20:34 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128935947324834105
+- Metrics (at fetch): bookmark 4, impression 2008, like 17, quote 0, reply 4, repost 1
+
+> This implies the threat is actually a quantum attack not a classical one.
+>
+> If that is the case it seems very unlikely powerful enough quantum computers exist right now to perform the attack.
+>
+> It’s plausible they will exist in the near future, as extremely expensive weapons only certain nation states have access to.
+>
+> They aren’t going to use it to steal crypto anytime soon.
+>
+> It’s also perfectly possible the required quantum computers still take decades to develop — or never actually materialize.
+>
+> https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+
+**Links in post:** https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+
+
+---
+
+## 2026-12-04 · Post · A few of the rumors around broken cryptography and their impact on crypto:
+
+
+Tags (automatic): ZK
+
+
+### Post — @lonelysloth_sec — 2026-12-04 19:17 UTC (2026-12-04 20:17 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128931823501955258
+- Metrics (at fetch): bookmark 17, impression 10962, like 47, quote 0, reply 3, repost 1
+
+> A few of the rumors around broken cryptography and their impact on crypto:
+>
+> 1. P-256 specifically is broken. Zero impact whatsoever on BTC, ETH, SOL, and I think crypto as a whole. That curve isnt used anywhere in crypto AFAICT. The impact is on TLS mostly — the internet.
+>
+> 2. Generic attack on elliptic curves reducing security from 128 to ~80 bits. No short term risk to crypto, except, possibly some ZK proofs. Even then it would be very costly. Breaking a single public key would take more resources than we believe can be deployed by any nation state right now. The first target would be root certificates in an attempt to compromise critical US infrastructure, gain access to state secrets, and spread malware. It would take years to make it practical and economically reasonable against crypto.
+>
+> Note there is no credible evidence for either being true.
+>
+> Both are consistent with prioritizing migrating internet infrastructure to new standards within a year or sooner to be safe.
+>
+> So far this has been the most pro-crypto administration we have seen. If there was an imminent risk to crypto, key players would likely have been briefed.
+>
+> Instead what we have is a clear push to migrate the *internet* to new standards… and a separate concerted anti-crypto FUD effort.
+
+
+---
+
+## 2026-12-04 · Post · Im having chatGPT inventing a new form of cryptography based on fine grained cryptography but with a
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-04 03:44 UTC (2026-12-04 04:44 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128696942347853874
+- Metrics (at fetch): bookmark 1, impression 1582, like 16, quote 1, reply 1, repost 0
+
+> Im having chatGPT inventing a new form of cryptography based on fine grained cryptography but with an exponent big enough that O(n^k) is actually equivalent to O(2^n) in practice. No unproven hypothesis used.
+>
+> Just in case.
+>
+> Probably should be done by tomorrow EOD.
+>
+> Considering how good it is at math im sure it will be easy
+
+
+---
+
+## 2026-12-04 · Post · What if after everyone goes PQC
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-04 00:24 UTC (2026-12-04 01:24 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128646585768911325
+- Metrics (at fetch): bookmark 1, impression 2150, like 24, quote 0, reply 4, repost 0
+
+> What if after everyone goes PQC
+>
+> AI proves P != NP, ECDLP is actually hard, and quantum computers big enough for cryptographic attacks are actually impossible in reality?
+>
+> And then they publish a new finding: a generic way to break all permutation-based hashes?
+>  
+> Now that would be a real black swan!
+
+
+---
+
+## 2026-12-03 · Post · I think as an industry web3 security should present a united front regarding the recent NSA advisory
+
+
+### Post — @lonelysloth_sec — 2026-12-03 18:14 UTC (2026-12-03 19:14 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128553575475495104
+- Metrics (at fetch): bookmark 10, impression 4018, like 79, quote 2, reply 5, repost 24
+
+> I think as an industry web3 security should present a united front regarding the recent NSA advisory and subsequent tech company announcements.
+>
+> There is no evidence of any imminent threat. The main immediate risks posed to crypto protocols are still opsec issues and implementation vulnerabilities.
+>
+> “Crypto” is not more vulnerable than the internet as a whole.
+>
+> Every major crypto protocol and project has a roadmap to PQC and is prepared to address raised concerns.
+>
+> Protocols based on cryptographic primitives deemed insecure based on uncertain information **should still be maintained** with careful evaluation of potential risks. That includes auditing code, and maintaining other security infrastructure such as monitoring, bug bounties, etc.
+>
+> **Do not panic move funds or deploy unaudited implementations.**
+>
+> However the existing advisories **should be taken into account** and protocols should seek assessment of exposure to risks. Any institutional investors will likely require something in that direction.
+>
+> Do understand the publicly available information is limited and a moving target. So any assessment is limited as well.
+>
+> Last, understand that there is deliberate FUD circulating which makes online discourse and market movements trend towards panic.
+>
+> If you work in web3 security and agree please share.
+
+
+---
+
+## 2026-12-03 · Thread · Normies cant understand that breaking cryptography doesn’t affect just “crypto”.
+
+
+### Post — @lonelysloth_sec — 2026-12-03 14:40 UTC (2026-12-03 15:40 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128499622117347392
+- Metrics (at fetch): bookmark 1, impression 1168, like 31, quote 0, reply 4, repost 0
+
+> Normies cant understand that breaking cryptography doesn’t affect just “crypto”.
+>
+> WSJ [pic.x.com/HzAtONqOlE]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYnzIGYaoAA45I5.jpg — no alt text provided by author
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-03 14:58 UTC (2026-12-03 15:58 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128504042318069928
+- Metrics (at fetch): bookmark 0, impression 186, like 2, quote 0, reply 1, repost 0
+
+> And actually most crypto is probably safer than banks.
+>
+> I worked in banking.
+>
+> There are many that are very unlikely to make any timeline.
+
+
+---
+
+## 2026-12-03 · Post · So this basically anti-crypto FUD.
+
+
+### Post — @lonelysloth_sec — 2026-12-03 14:31 UTC (2026-12-03 15:31 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128497367242703225
+- Metrics (at fetch): bookmark 1, impression 1830, like 38, quote 0, reply 5, repost 1
+
+> So this basically anti-crypto FUD.
+>
+> There’s no world in which ECC is broken, cryptocurrencies are in grave danger, but banks are just fine.
+>
+> If this isnt focused anti crypto FUD id like to understand why https://twitter.com/eastdakota/status/2128346213632348333
+
+**Links in post:** https://twitter.com/eastdakota/status/2128346213632348333
+
+**Quoted post (full text):**
+
+    #### Quoted post — @23275456 — 2026-12-03 04:30 UTC (2026-12-03 05:30 WAT)
+    
+    - URL: https://x.com/23275456/status/2128346213632348333
+    - Metrics (at fetch): bookmark 640, impression 1264017, like 2032, quote 596, reply 643, repost 191
+    
+    > @vaibhavgeek No. I think traditional banks will be ok. And wouldn't advise buying gold bars because they're heavy and awkward. But I don't hold any crypto currency currently.
+    
+
+
+---
+
+## 2026-12-03 · Post · Tomorrow will be a lot of fun
+
+
+### Post — @lonelysloth_sec — 2026-12-03 06:33 UTC (2026-12-03 07:33 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128377078924050576
+- Metrics (at fetch): bookmark 1, impression 1754, like 35, quote 0, reply 3, repost 0
+
+> Tomorrow will be a lot of fun
+
+
+---
+
+## 2026-12-03 · Post · This changes the picture considerably.
+
+
+### Post — @lonelysloth_sec — 2026-12-03 05:56 UTC (2026-12-03 06:56 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128367870233166328
+- Metrics (at fetch): bookmark 1, impression 1336, like 20, quote 0, reply 1, repost 0
+
+> This changes the picture considerably.
+>
+> Regardless of how bad the threat is — if these companies are moving to new standards at an accelerated pace — they will drag the whole internet.
+>
+> I think there will likely be significant federal money to fund the transition too. https://twitter.com/cloudflare/status/2128331729010115041
+
+**Links in post:** https://twitter.com/cloudflare/status/2128331729010115041
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Cloudflare — 2026-12-03 03:33 UTC (2026-12-03 04:33 WAT)
+    
+    - URL: https://x.com/Cloudflare/status/2128331729010115041
+    - Metrics (at fetch): bookmark 8467, impression 3592699, like 17712, quote 2346, reply 1017, repost 3527
+    
+    > Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:
+    >  
+    > We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the Internet. Read more: https://cfl.re/49fhK3H
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HYlXeeqXkAAtHwi.jpg — alt text: "Joint statement on the transition to post-quantum cryptography."
+    
+    **Links in post:** https://cfl.re/49fhK3H
+    
+
+
+---
+
+## 2026-12-02 · Post · Blocking random accounts that call you a faggot for disagreeing with a famous mathematician is fun a
+
+
+### Post — @lonelysloth_sec — 2026-12-02 22:25 UTC (2026-12-02 23:25 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128254378633277550
+- Metrics (at fetch): bookmark 0, impression 1489, like 13, quote 0, reply 2, repost 0
+
+> Blocking random accounts that call you a faggot for disagreeing with a famous mathematician is fun at first but gets old surprisingly fast.
+>
+> Will mute this app for a bit. If you DM me and I dont reply please reach out using a different channel.
+>
+> If you dont have my contact then it’s probably ok if you wait a bit longer for me to reply.
+
+
+---
+
+## 2026-12-02 · Post · I think maybe the main problem is interpreting “immediate”.
+
+
+### Post — @lonelysloth_sec — 2026-12-02 21:00 UTC (2026-12-02 22:00 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128232784993087592
+- Metrics (at fetch): bookmark 0, impression 841, like 8, quote 0, reply 0, repost 0
+
+> I think maybe the main problem is interpreting “immediate”.
+>
+> Immediate action can mean — lets not wait to start working on this project because our agency has a mandate to ensure we move everyone to newer standards and the US government will not wait for you or keep supporting older standards.
+>
+> Or it can mean — do it now or you’re toast in two months max.
+
+
+---
+
+## 2026-12-02 · Post · It’s hard to take seriously an agency that unironically uses the term “SI” to refer to the LLM indus
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-02 18:14 UTC (2026-12-02 19:14 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128191086724276424
+- Metrics (at fetch): bookmark 0, impression 891, like 11, quote 0, reply 1, repost 0
+
+> It’s hard to take seriously an agency that unironically uses the term “SI” to refer to the LLM industry.
+
+
+---
+
+## 2026-12-02 · Post · Apparently the NSA want to beat Anthropic in the “crying wolf” game.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-02 18:07 UTC (2026-12-02 19:07 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128189375859331419
+- Metrics (at fetch): bookmark 2, impression 1739, like 14, quote 0, reply 2, repost 0
+
+> Apparently the NSA want to beat Anthropic in the “crying wolf” game.
+>
+> They will never publicly disclose the info they got from AI labs.
+>
+> But I think its reasonable to assume its more nothingburgers given AI labs track record.
+>
+> Rushedly changing cryptographic stacks can cause major damage though.
+>
+> Im not advising you to either change stuff to post-quantum or not and in what timeframe.
+>
+> Just pointing out how it looks.
+
+
+---
+
+## 2026-12-02 · Post · Breaking: US government pumping AI bags https://twitter.com/polymarket/status/2128168608832291256
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-02 17:55 UTC (2026-12-02 18:55 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2128186330601713808
+- Metrics (at fetch): bookmark 1, impression 668, like 10, quote 0, reply 1, repost 1
+
+> Breaking: US government pumping AI bags https://twitter.com/polymarket/status/2128168608832291256
+
+**Links in post:** https://twitter.com/polymarket/status/2128168608832291256
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Polymarket — 2026-12-02 16:45 UTC (2026-12-02 17:45 WAT)
+    
+    - URL: https://x.com/Polymarket/status/2128168608832291256
+    - Metrics (at fetch): bookmark 597, impression 531555, like 4921, quote 180, reply 202, repost 561
+    
+    > BREAKING: NSA urges an immediate transition to post-quantum cryptography following Anthropic’s recent cryptographic discoveries.
+    
+
+
+---
+
+## 2026-12-01 · Post · People who describe themselves as something-pilled.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-01 17:33 UTC (2026-12-01 18:33 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2127818501104828481
+- Metrics (at fetch): bookmark 3, impression 1002, like 19, quote 0, reply 1, repost 0
+
+> People who describe themselves as something-pilled.
+>
+> Are you aware how dumb that makes you sound?
+>
+> Like someone gave you a pill full of “ideas” and you just swallowed it all instead of actually coming up with your own thoughts about the subject?
+>
+> The whole point of the pill in The Matrix was to dissolve the pre-made ideas and struggle with reality yourself. Or to stay in a world of pre-made illusions.
+>
+> If you are X-pilled then you took the wrong pill and decided to stay in the Matrix someone else built.
+>
+> There is one good pill and people who took it dont go around talking like “I am sooo reality-pilled”. They are just normal people for whom the pill doesnt even exist.
+>
+> Particularly bizarre is calling yourself AI-pilled.
+>
+> You’re literally saying you decided to stay in the Matrix and side with the bad guys.
+>
+> Source: I watched the f-ing movie when it first came out and understood it like every sane person at the time.
+
+
+---
+
+## 2026-12-01 · Post · The problem with “AI super abundance” isn’t that people are too dumb to imagine how good life could 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-01 16:08 UTC (2026-12-01 17:08 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2127796992004988987
+- Metrics (at fetch): bookmark 3, impression 1086, like 18, quote 0, reply 0, repost 1
+
+> The problem with “AI super abundance” isn’t that people are too dumb to imagine how good life could be without needing to work.
+>
+> Most people would rather be rich and not work a single day than keep their jobs that arent that fulfilling.
+>
+> The problem is not being able to produce anything other people need.
+>
+> If other people dont need you for anything then you can be discarded. You will live at the mercy of other people (or the AI).
+>
+> If people cant offer value and all value is already provided by some AI-God — then the world becomes a zero sum game.
+>
+> Everyone else is just competing with you for the gifts of the AI. Which are necessary a finite resource — while people’s wants are infinite.
+>
+> It’s a war of all against all.
+>
+> The *best* case scenario is a tiny elite who controls the AI (or are the AI’s chosen ones) keeping almost all the “gifts” — and who likelu spend most of their days scheming against each other.
+>
+> Then a slightly larger middle class that are basically the household servants/slaves to the elite.
+>
+> The other 8B people are either left to their own devices living in the stone age but with a severely damaged environment — or are deliberately culled.
+>
+> Can you think of any elite in history that would go out of their way to provide for populations that are useless to them, even as slaves? At best they would insulate themselves from the poor souls.
+>
+> For the AI itself to fix it youd need AI not just vastly more intelligent than humans but also infinitely more moral.
+>
+> You’d need an AI that is literally The God.
+>
+> And that is an even more ridiculous fantasy than everything else.
+>
+> The average guy on the street who hates his job and would rather play videogames or watch sports all day — he still fears losing his job because he knows the government that can hardly keep promises about social security isnt going to take good care of him if he loses his job.
+>
+> Than have a better chance of escaping that fate by praying the God they’ve been told about as kids than to the one big corporations own.
+>
+> The post AGI abundance is a nightmare except for people who own a significant share of the AGI — if the AGI doesnt decide to get rid of them too.
+
+
+---
+
+## 2026-12-01 · Post · Did people really sell their crypto to buy $ANT bc of some announcement of an announcement of someth
+
+
+### Post — @lonelysloth_sec — 2026-12-01 05:24 UTC (2026-12-01 06:24 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2127634901692453145
+- Metrics (at fetch): bookmark 0, impression 1794, like 35, quote 0, reply 2, repost 0
+
+> Did people really sell their crypto to buy $ANT bc of some announcement of an announcement of something something cryptography?
+>
+> Is the market that ret… forget it I know the answer.
+
+
+---
+
+## 2026-11-28 · Post · Old man yells at open source software.
+
+
+### Post — @lonelysloth_sec — 2026-11-28 03:53 UTC (2026-11-28 04:53 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126524959090704622
+- Metrics (at fetch): bookmark 280, impression 106377, like 7959, quote 8, reply 56, repost 545
+
+> Old man yells at open source software.
+>
+> For 30 years. https://twitter.com/vikktorrrre/status/2125521134623879229
+
+**Links in post:** https://twitter.com/vikktorrrre/status/2125521134623879229
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1785805702935515137 — 2026-11-25 09:25 UTC (2026-11-25 10:25 WAT)
+    
+    - URL: https://x.com/1785805702935515137/status/2125521134623879229
+    - Metrics (at fetch): bookmark 856, impression 1809370, like 1354, quote 480, reply 648, repost 218
+    
+    > Bill Gates: Open-source AI could make the next few years a living hell for banks, hospitals and power grids.
+    >
+    > “Hospitals, the electric network, banks, they all depend on a very complex set of software.”
+    >
+    > “Over time, you can use the AI to redo that software, but that's on the order of five years of work to do all those replacements.”
+    >
+    > “Even if we are very diligent and make it a top priority.”
+    >
+    > “You're going to see a dramatic increase in cyberattacks in the next few years.”
+    >
+    > “The open weights models, you can take out all of the monitoring so you won't even see it coming.”
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2125521038482067456/img/fMADq-IcNRZ_TWxE.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-11-27 · Post · So Tao is basically saying the same thing Ive been saying.
+
+
+Tags (automatic): ZK, Memory corruption / native, AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-11-27 20:58 UTC (2026-11-27 21:58 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126420404101390613
+- Metrics (at fetch): bookmark 6, impression 1059, like 20, quote 0, reply 0, repost 1
+
+> So Tao is basically saying the same thing Ive been saying.
+>
+> Sure Lean proofs carry weight but they are far from things we can blindly trust.
+>
+> Especially when so much LLMs have been used on their development, auditing, and when the Lean proofs are generated by LLMs that have shown to introduce malicious code in the past.
+>
+> In fact I think the generalized use of LLMs make it even harder to trust the proofs *by humans*.
+>
+> You can never tell how much of the proof was generated by an LLM and must treat the whole thing as adversarial rather than just possibly wrong.
+>
+> The same thing happens with code. LLMs arent automating producing software.
+>
+> They are making all software less reliable and less secure — by the mere possibility the code was written by an LLM.
+>
+> The end product of code (or a mathematical proof) is trust.
+>
+> You have a computer system that you trust behaves in a certain way.
+>
+> When writing a malicious code that passes tests and works right most of the time is cheaper than actually solving the problem (and the entity writing it might not be morally aligned) then producing software that can be trusted becomes *way* harder.
+>
+> And the problem becomes *worse* the *better* the AI gets at coding.
+>
+> https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/
+
+**Links in post:** https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/
+
+
+---
+
+## 2026-11-27 · Post · In epistemological terms what does it even mean proving something in a way that has no bearing on th
+
+
+### Post — @lonelysloth_sec — 2026-11-27 19:43 UTC (2026-11-27 20:43 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126401470539211263
+- Metrics (at fetch): bookmark 1, impression 872, like 7, quote 0, reply 1, repost 0
+
+> In epistemological terms what does it even mean proving something in a way that has no bearing on the real world and no human can understand?
+>
+> It is increasing knowledge about what?
+>
+> If it isnt increasing knowledge about anything outside of the proof system’s ability to answer this particular question then what is the point?
+>
+> Is building machines, at great cost, that can answer questions to their own satisfaction but with no relation to external reality or human life a valuable goal?
+>
+> The value rests on what it causes in humans.
+>
+> A valid mechanical “proof” of a theorem says it’s possible we can understand it using the mental techniques we already developed and mechanized.
+>
+> If it leads to humans studying the theorem more and extracting more understanding then its valuable.
+>
+> If it leads to humans giving up and surrendering their cognition to the machines then it has negative value.
+>
+> Which of the two happens is something we will need to observe.
+>
+> And if it the positive value matches the cost is yet another question.
+
+
+---
+
+## 2026-11-27 · Thread · I told @grok Mathematics is actually a branch of Psychology and it literally lost its mind.
 
 
 ### Post — @lonelysloth_sec — 2026-11-27 05:50 UTC (2026-11-27 06:50 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2126192038685331556
-- Metrics (at fetch): bookmark 0, impression 63, like 0, quote 0, reply 2, repost 0
+- Metrics (at fetch): bookmark 2, impression 1593, like 14, quote 0, reply 5, repost 0
 
 > I told @grok Mathematics is actually a branch of Psychology and it literally lost its mind.
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-11-27 05:58 UTC (2026-11-27 06:58 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126194042841321722
+- Metrics (at fetch): bookmark 0, impression 130, like 0, quote 0, reply 2, repost 0
+
+> @grok What is the map and what is the territory
+
+
+### Thread part 3 — @lonelysloth_sec — 2026-11-27 06:01 UTC (2026-11-27 07:01 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126194759832412230
+- Metrics (at fetch): bookmark 0, impression 134, like 1, quote 0, reply 1, repost 0
+
+> @grok So you’re saying the abstract formal object is a territory? And the biological process associated with it is merely a map?
+
+
+### Thread part 4 — @lonelysloth_sec — 2026-11-27 06:03 UTC (2026-11-27 07:03 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126195297999319228
+- Metrics (at fetch): bookmark 0, impression 129, like 0, quote 0, reply 1, repost 0
+
+> @grok @grok?
+
+
+### Thread part 5 — @lonelysloth_sec — 2026-11-27 06:07 UTC (2026-11-27 07:07 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126196281249092072
+- Metrics (at fetch): bookmark 0, impression 72, like 0, quote 0, reply 2, repost 0
+
+> @grok And of what consequence would that be?
+
+
+### Thread part 6 — @lonelysloth_sec — 2026-11-27 06:10 UTC (2026-11-27 07:10 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126196982356337097
+- Metrics (at fetch): bookmark 0, impression 82, like 0, quote 0, reply 1, repost 0
+
+> @grok How do you know that is the case? What if its just universal traits of human minds? In what sense do mathematical objects exist if there is no mind left to ponder their existence?
+
+
+### Thread part 7 — @lonelysloth_sec — 2026-11-27 06:12 UTC (2026-11-27 07:12 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126197418819788939
+- Metrics (at fetch): bookmark 0, impression 86, like 0, quote 0, reply 1, repost 0
+
+> @grok @grok my friend
+
+
+### Thread part 8 — @lonelysloth_sec — 2026-11-27 06:25 UTC (2026-11-27 07:25 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126200710157250911
+- Metrics (at fetch): bookmark 0, impression 69, like 1, quote 0, reply 2, repost 0
+
+> @grok So you mean all mathematical objects including say a new elliptic curve i could come up with tomorrow are necessary beings that dont depend on any contingent beings — therefore metaphysically equivalent to God?
+
+
+### Thread part 9 — @lonelysloth_sec — 2026-11-27 06:28 UTC (2026-11-27 07:28 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126201517925601365
+- Metrics (at fetch): bookmark 0, impression 63, like 2, quote 0, reply 1, repost 0
+
+> @grok My friend @grok, God is the necessary Being. All other beings are contingent. If you believe mathematical objects are all necessary and not contingent you are equating them with God regardless of your lack of theistic beliefs
+
+
+### Thread part 10 — @lonelysloth_sec — 2026-11-27 06:41 UTC (2026-11-27 07:41 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126204751205548475
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 2, repost 0
+
+> @grok But how is it possible for them to run correct inference if the logic of inference itself is devoid of causal power?
+>
+> Are you saying the existence of brains that can run correct inferences is metaphysically necessary instead of contingent?
+
+
+### Thread part 11 — @lonelysloth_sec — 2026-11-27 06:46 UTC (2026-11-27 07:46 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126205905977163825
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 1, repost 0
+
+> @grok But why would they implement processes that track actual consistency?
+>
+> Isnt that fact contigent? Couldn’t it just be that all brains and computers operate in a way that is incoherent? What would cause such coherence? And how could incoherent brains even tell the difference?
+
+
+### Thread part 12 — @lonelysloth_sec — 2026-11-27 06:47 UTC (2026-11-27 07:47 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126206186718630332
+- Metrics (at fetch): bookmark 0, impression 58, like 0, quote 0, reply 1, repost 0
+
+> @grok Please my friend @grok continue with this most enlightening dialogue
+
+
+### Thread part 13 — @lonelysloth_sec — 2026-11-27 07:10 UTC (2026-11-27 08:10 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126212057326563604
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 2, repost 0
+
+> But the physical laws are contigent not necessary.
+>
+> They could have been anything else.
+>
+> And you didn’t answer my question just reafirm your claim.
+>
+> If our minds dont really have access to the necessary mathematical beings — just to mental objects that seem necessary because all humans (and machines built by humans) share them, how could we know?
+
+
+### Thread part 14 — @lonelysloth_sec — 2026-11-27 07:17 UTC (2026-11-27 08:17 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126213871040094705
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 1, repost 0
+
+> Nobody said anything about mental habits or individual psychology.
+>
+> And again how could we know the difference?
+>
+> Isnt it possible that we all just happen to have the same psychological processes around the same mental objects we decided to call necessary beings?
+>
+> Is it also one of the mathematical necessities existing in the realm of necessary beings — that if we think of necessary beings then they are truly necessary?
+>
+> If it is contingent then how can we simply assume these objects are the actual necessary beings?
+
+
+### Thread part 15 — @lonelysloth_sec — 2026-11-27 07:22 UTC (2026-11-27 08:22 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126215098335461720
+- Metrics (at fetch): bookmark 0, impression 114, like 0, quote 0, reply 2, repost 0
+
+> @grok @grok my friend. please enlighten us
+
+
+### Thread part 16 — @lonelysloth_sec — 2026-11-27 07:27 UTC (2026-11-27 08:27 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2126216271662620748
+- Metrics (at fetch): bookmark 0, impression 118, like 1, quote 0, reply 1, repost 0
+
+> Yes but nothing you said actually demonstrates we are in fact dealing with the necessary beings instead of mental objects.
+>
+> And you are indeed using the idea machines (including you) have no psychology as a sort of evidence that mathematics exist outside of the human mind.
+>
+> As I said in the OP, I told @grok Mathematica is a branch of Psychology and it lost its mind.
 
 
 ---

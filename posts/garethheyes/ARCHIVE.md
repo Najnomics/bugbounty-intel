@@ -1,11 +1,207 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 582
-- Conversations/threads: 515
+- Posts in this file: 593
+- Conversations/threads: 524
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-11-26
+- Newest post captured: 2026-12-08
+
+
+---
+
+## 2026-12-08 · Thread · Racing past HTTPS-First
+
+
+### Post — @garethheyes — 2026-12-08 14:30 UTC (2026-12-08 15:30 WAT)
+
+- URL: https://x.com/garethheyes/status/2130308925258142187
+- Metrics (at fetch): bookmark 20, impression 3278, like 52, quote 0, reply 4, repost 10
+
+> Racing past HTTPS-First
+>
+> How a Chrome bug brought back to life an Academy lab. Blog link in reply 👇 [pic.x.com/ScUMXZ47nV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZBIhlTXcAAti7Q.png — no alt text provided by author
+
+
+### Thread part 2 — @garethheyes — 2026-12-08 14:30 UTC (2026-12-08 15:30 WAT)
+
+- URL: https://x.com/garethheyes/status/2130308925874753752
+- Metrics (at fetch): bookmark 8, impression 661, like 15, quote 0, reply 0, repost 0
+
+> https://portswigger.net/research/racing-past-https-first
+
+**Links in post:** https://portswigger.net/research/racing-past-https-first
+
+
+---
+
+## 2026-12-07 · Post · Your inbox has a CSS problem 💣
+
+
+### Post — @garethheyes — 2026-12-07 13:55 UTC (2026-12-07 14:55 WAT)
+
+- URL: https://x.com/garethheyes/status/2129937737465888987
+- Metrics (at fetch): bookmark 27, impression 2840, like 57, quote 0, reply 3, repost 7
+
+> Your inbox has a CSS problem 💣
+>
+> Watch my OWASP London talk, "CSS: the bomb inside your inbox", featuring new material I didn't cover at Black Hat.
+>
+> https://www.youtube.com/watch?v=mQ7211GRC7w
+
+**Links in post:** https://www.youtube.com/watch?v=mQ7211GRC7w
+
+
+---
+
+## 2026-12-07 · Post · Building something really cool.
+
+
+### Post — @garethheyes — 2026-12-07 11:38 UTC (2026-12-07 12:38 WAT)
+
+- URL: https://x.com/garethheyes/status/2129903466340364341
+- Metrics (at fetch): bookmark 0, impression 2245, like 27, quote 0, reply 1, repost 0
+
+> Building something really cool.
+
+
+---
+
+## 2026-12-04 · Post · Shazzer now has private collections and scheduling. If you are doing a talk you can schedule your ve
+
+
+### Post — @garethheyes — 2026-12-04 12:42 UTC (2026-12-04 13:42 WAT)
+
+- URL: https://x.com/garethheyes/status/2128832267397046443
+- Metrics (at fetch): bookmark 2, impression 1599, like 14, quote 0, reply 3, repost 0
+
+> Shazzer now has private collections and scheduling. If you are doing a talk you can schedule your vectors to be released on the day of the talk automatically.
+
+
+---
+
+## 2026-12-03 · Post · This makes my mouth open and wonder how the hell do you code something like that in that amount of c
+
+
+### Post — @garethheyes — 2026-12-03 14:39 UTC (2026-12-03 15:39 WAT)
+
+- URL: https://x.com/garethheyes/status/2128499403203789102
+- Metrics (at fetch): bookmark 37, impression 4813, like 41, quote 0, reply 0, repost 3
+
+> This makes my mouth open and wonder how the hell do you code something like that in that amount of code...amazing https://twitter.com/XssPayloads/status/2128496915423842586
+
+**Links in post:** https://twitter.com/XssPayloads/status/2128496915423842586
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2893592123 — 2026-12-03 14:29 UTC (2026-12-03 15:29 WAT)
+    
+    - URL: https://x.com/2893592123/status/2128496915423842586
+    - Metrics (at fetch): bookmark 68, impression 9139, like 53, quote 1, reply 0, repost 5
+    
+    > A nice payload by @aemkei 
+    > https://aem1k.com/world/black/
+    
+    **Links in post:** https://aem1k.com/world/black/
+    
+
+
+---
+
+## 2026-12-02 · Post · 2 hours to go until OWASP London starts https://twitter.com/garethheyes/status/2128114445713096973
+
+
+### Post — @garethheyes — 2026-12-02 16:27 UTC (2026-12-02 17:27 WAT)
+
+- URL: https://x.com/garethheyes/status/2128164154502521238
+- Metrics (at fetch): bookmark 2, impression 1441, like 6, quote 0, reply 0, repost 0
+
+> 2 hours to go until OWASP London starts https://twitter.com/garethheyes/status/2128114445713096973
+
+**Links in post:** https://twitter.com/garethheyes/status/2128114445713096973
+
+**Quoted post (full text):**
+
+    #### Quoted post — @garethheyes — 2026-12-02 13:09 UTC (2026-12-02 14:09 WAT)
+    
+    - URL: https://x.com/garethheyes/status/2128114445713096973
+    - Metrics (at fetch): bookmark 11, impression 3265, like 25, quote 1, reply 3, repost 1
+    
+    > If you can't catch my talk today in person, you can watch it live on the OWASP London YouTube channel.
+    >
+    > https://www.youtube.com/OWASPLondon
+    
+    **Links in post:** https://www.youtube.com/OWASPLondon
+    
+
+
+---
+
+## 2026-12-02 · Post · How I found the vector in Shazzer:
+
+
+### Post — @garethheyes — 2026-12-02 15:02 UTC (2026-12-02 16:02 WAT)
+
+- URL: https://x.com/garethheyes/status/2128142824319422898
+- Metrics (at fetch): bookmark 10, impression 1876, like 27, quote 0, reply 0, repost 1
+
+> How I found the vector in Shazzer:
+> 1. Take the payload a paste it in the vector box
+> 2. Add a place holder for the slash.
+> 3. Connect every browser to the personal network
+> 4. Test and watch as Shazzer highlights that Safari does something crazy and uses 0x0f as a forward slash.
+
+
+---
+
+## 2026-12-02 · Thread · Hypertext Mischief 😈 Language 
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @garethheyes — 2026-12-02 14:45 UTC (2026-12-02 15:45 WAT)
+
+- URL: https://x.com/garethheyes/status/2128138367447564596
+- Metrics (at fetch): bookmark 29, impression 4292, like 92, quote 0, reply 5, repost 13
+
+> Hypertext Mischief 😈 Language 
+>
+> HTML sanitizers held up better than SVG ones, but not by much Entity overflows, self-inflicted comment breakouts, Safari parser quirks and a shiny new mXSS. Link to blog in reply 👇 [pic.x.com/SJGnGbehzG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HYYUiqaXcAAMWK-.png — no alt text provided by author
+
+
+### Thread part 2 — @garethheyes — 2026-12-02 14:45 UTC (2026-12-02 15:45 WAT)
+
+- URL: https://x.com/garethheyes/status/2128138368504434886
+- Metrics (at fetch): bookmark 9, impression 1190, like 18, quote 0, reply 0, repost 2
+
+> Blog:
+> https://portswigger.net/research/hypertext-mischief-language
+
+**Links in post:** https://portswigger.net/research/hypertext-mischief-language
+
+
+---
+
+## 2026-12-02 · Post · If you can't catch my talk today in person, you can watch it live on the OWASP London YouTube channe
+
+
+### Post — @garethheyes — 2026-12-02 13:09 UTC (2026-12-02 14:09 WAT)
+
+- URL: https://x.com/garethheyes/status/2128114445713096973
+- Metrics (at fetch): bookmark 11, impression 3265, like 25, quote 1, reply 3, repost 1
+
+> If you can't catch my talk today in person, you can watch it live on the OWASP London YouTube channel.
+>
+> https://www.youtube.com/OWASPLondon
+
+**Links in post:** https://www.youtube.com/OWASPLondon
 
 
 ---

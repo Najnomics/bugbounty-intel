@@ -1,6 +1,6 @@
 # @samczsun — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-11-27 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 499
 - Conversations/threads: 404
@@ -6815,9 +6815,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1044242451475632129 — 2022-09-11 01:52 UTC (2022-09-11 02:52 WAT)
+    #### Quoted post — @brockjelmore — 2022-09-11 01:52 UTC (2022-09-11 02:52 WAT)
     
-    - URL: https://x.com/1044242451475632129/status/1568779472975036416
+    - URL: https://x.com/brockjelmore/status/1568779472975036416
     - Metrics (at fetch): bookmark 2, impression 0, like 57, quote 2, reply 2, retweet 1
     
     > I got it down to 29 bytes, 1812 total score 🙃 currently winning https://t.co/umNKdDsobp

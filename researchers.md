@@ -75,6 +75,8 @@ Compiled 12 November 2026 (Africa/Lagos); last daily update applied 25 November 
 | [@0xiczc](https://x.com/0xiczc) | [profile](researchers/0xiczc.md) | Immunefi | Web3 / ZK / Cosmos | Polygon zkEVM bug; Evmos mint bug. | [researchers/0xiczc.md](researchers/0xiczc.md) |
 | [@Shanon40439853](https://x.com/Shanon40439853) | [profile](researchers/Shanon40439853.md) | Immunefi ($1m Balancer critical; leaderboard GothicShanon ~$4.18M) | Web3 | All 2023 reports paid. | [researchers/Shanon40439853.md](researchers/Shanon40439853.md) |
 | [@Neodyme](https://x.com/Neodyme) | [profile](researchers/Neodyme.md) | Security firm (already watched handle; index file created 16 Nov 2026) | Solana / embedded | Solana Breakpoint badge zero-click RCE over Wi-Fi (15 Nov 2026 post; details not yet published). | [researchers/Neodyme.md](researchers/Neodyme.md) |
+| [@hash_kitten](https://x.com/hash_kitten) | Searchlight / Assetnote researcher (handle) | Research disclosures (Searchlight Cyber / Assetnote) | IIS/ASP.NET, WordPress, web RCE | Co-credited on NemesIIS (CVE-2026-142748) pre-auth IIS/ASP.NET RCE and related Searchlight research (WP2Shell lineage); multiple public technical disclosures. | [slcyber.io](https://www.slcyber.io/) |
+| [@lj1nu](https://x.com/lj1nu) | lj1nu | Immunefi | Smart-contract / DeFi | Immunefi $69k payout; 5th on the 90-day Immunefi leaderboard (Dec 2026 public posts). Multiple valid Immunefi finds. | Immunefi profile via posts |
 
 ## Watch-only mentions (not given a full file)
 
