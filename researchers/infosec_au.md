@@ -85,3 +85,6 @@ _Auto-maintained from `harness/findings.jsonl`. 14 finding(s). Full verbatim pos
 - **frontier-class-vulnerabilities** (`auth-bypass`)
   - post: https://shubs.io/frontier-class-vulnerabilities-it-gets-worse-before-it-maybe-gets-better/
   - local: `writeups/infosec_au/frontier-class-vulnerabilities.md`
+
+## 2026-12-11 run additions
+- NemesIIS: WAF rules (Akamai, Imperva, Corelight, Cloudflare) deployed globally before patch release ([post](../posts/infosec_au/2026-12-11-2131242741292241112.md)) — test origin IPs directly for hot IIS bugs.

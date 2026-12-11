@@ -1,11 +1,34 @@
 # @NahamSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1218
-- Conversations/threads: 1031
+- Posts in this file: 1219
+- Conversations/threads: 1032
 - Oldest post captured: 2016-09-01
-- Newest post captured: 2026-12-07
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · Joined my friends at the @ctbbpodcast to talk about XSS, SSRF, and things I learned from feeding cla
+
+
+Tags (automatic): XSS, SSRF, AI-assisted hunting
+
+
+### Post — @NahamSec — 2026-12-10 22:27 UTC (2026-12-10 23:27 WAT)
+
+- URL: https://x.com/NahamSec/status/2131153949508198556
+- Metrics (at fetch): bookmark 22, impression 3507, like 58, quote 0, reply 5, repost 3
+
+> Joined my friends at the @ctbbpodcast to talk about XSS, SSRF, and things I learned from feeding claude all of my bug bounty reports. 
+>
+> https://www.youtube.com/watch?v=hLVZKCFgVxw [pic.x.com/GzHJ963erP]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZNNBzjbIAAeGR0.jpg — no alt text provided by author
+
+**Links in post:** https://www.youtube.com/watch?v=hLVZKCFgVxw
 
 
 ---

@@ -4,6 +4,11 @@ _102 advisories, captured 2026-11-11 (WAT), updated 2026-11-26 (WAT) from GitHub
 
 | Published | GHSA | CVE | Severity | Repo | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | [GHSA-pp38-3hgc-wcc3](advisories/ghsa-pp38-3hgc-wcc3.md) |  | medium | ZcashFoundation/zebra | A peer that floods messages needing no reply can delay a node's other work |
+| 2026-12-10 | [GHSA-65jc-h9m4-f844](advisories/ghsa-65jc-h9m4-f844.md) |  | medium | ZcashFoundation/zebra | A node syncing below a network upgrade bans its honest peers and stalls |
+| 2026-12-10 | [GHSA-65g4-c4v4-9rfq](advisories/ghsa-65g4-c4v4-9rfq.md) |  | high | ZcashFoundation/zebra | Two peers can stop a syncing node at a block they advertise by refusing it with an oversiz |
+| 2026-12-10 | [GHSA-64rh-c68m-hq57](advisories/ghsa-64rh-c68m-hq57.md) |  | high | ZcashFoundation/zebra | Many transactions with invalid Orchard or Ironwood proofs can overflow a verifier thread's |
+| 2026-12-10 | [GHSA-g9wm-xjq3-x3c2](advisories/ghsa-g9wm-xjq3-x3c2.md) |  | high | ZcashFoundation/zebra | Peers that advertise a block and withhold it can take every download of that block and sto |
 | 2026-11-25 | [GHSA-fhv5-hm8v-q7fw](advisories/ghsa-fhv5-hm8v-q7fw.md) | none | medium | zcash/lightwalletd | Tip hash returning to a previous value -> process exit (<= 0.6.1) or permanently blocked GetMempoolStream (0.6.2) in lightwalletd |
 | 2026-11-25 | [GHSA-jjjw-r66r-mjgf](advisories/ghsa-jjjw-r66r-mjgf.md) | none | low | zcash/lightwalletd | Nested poolTypes in TransparentAddressBlockFilter -> bypasses the pre-decode element limit in lightwalletd 0.6.2 |
 | 2026-11-18 | [GHSA-p4pq-3cf7-45rv](advisories/ghsa-p4pq-3cf7-45rv.md) |  | high | zcash/lightwalletd | Post-decode cardinality caps allow unauthenticated protobuf requests to OOM-kill lightwall |

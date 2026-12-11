@@ -1,11 +1,39 @@
 # @brutecat — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 33
-- Conversations/threads: 32
+- Posts in this file: 34
+- Conversations/threads: 33
 - Oldest post captured: 2024-10-30
-- Newest post captured: 2026-11-23
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · @wiz_io @sagitz_ @satoki00 @mmxsrup @Iwancof_ptr @iwashiira super cool :)
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @wiz_io — 2026-12-09 16:27 UTC (2026-12-09 17:27 WAT)
+
+- URL: https://x.com/wiz_io/status/2130700753501311249
+- Metrics (at fetch): bookmark 8, impression 23685, like 145, quote 5, reply 1, retweet 15
+
+> Our biggest one of the day &gt;&gt; 200,000$ WIN! 
+> EXPLOIT CONFIRMED 🔓
+> ZERO-DAY DROPPED by Ikotas Labs (@satoki00, @mmxsrup, @Iwancof_ptr, @iwashiira) just escaped gVisor (Arbitrary Image). [pic.x.com/IM8UQijPXN]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZHFCQLWIAEE06s.jpg — no alt text provided by author
+
+
+### Post — @brutecat — 2026-12-10 13:12 UTC (2026-12-10 14:12 WAT)
+
+- URL: https://x.com/brutecat/status/2131014130069045526
+- Metrics (at fetch): bookmark 0, impression 267, like 1, quote 0, reply 0, repost 0
+
+> @wiz_io @sagitz_ @satoki00 @mmxsrup @Iwancof_ptr @iwashiira super cool :)
 
 
 ---

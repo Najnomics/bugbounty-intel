@@ -35,3 +35,6 @@ No public PoC or root-cause writeup for a specific bug was found in this pass.
 - **How it was found:** N/A
 - **Takeaways / harness:** Encode specialist/niche knowledge into the harness; generic prompts converge on the same (duplicate) findings.
 
+
+## 2026-12-11 run additions
+- Immunefi #106062 "Duplicate of invalid report" dispute ([post](../posts/KeiZo_Zo/2026-12-10-2131070900921413978.md)).

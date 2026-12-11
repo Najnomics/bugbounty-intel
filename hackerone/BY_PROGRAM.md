@@ -3052,7 +3052,7 @@
 - [4084896](reports/2026/4084896.md) user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces — nextcloud — medium —  — Improper Access Control - Generic
 - [4084889](reports/2026/4084889.md) end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks — nextcloud — low —  — Insecure Direct Object Reference (IDOR)
 
-## security (615)
+## security (616)
 
 - [321](reports/2013/321.md) CSP not consistently applied — security — - —  — Cross-site Scripting (XSS) - Generic
 - [280](reports/2013/280.md) Real impersonation — security — - —  — 
@@ -3669,6 +3669,7 @@
 - [3862641](reports/2026/3862641.md) IDOR allows user to access report details via reference.json endpoint — security — critical — $15,000 — Insecure Direct Object Reference (IDOR)
 - [4071670](reports/2026/4071670.md) HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks — security — low — $200 — Insufficiently Protected Credentials
 - [4133874](reports/2026/4133874.md) SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check — security — low — $200 — Server-Side Request Forgery (SSRF)
+- [3989292](reports/2026/3989292.md) Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak — security — medium —  — Uncontrolled Resource Consumption
 
 ## shopify (470)
 
@@ -5209,7 +5210,7 @@
 - [1790444](reports/2023/1790444.md) HTML injection via insecure parameter [https://www.ubercarshare.com/] — uber — medium —  — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)
 - [1883806](reports/2023/1883806.md) Complete Admin account takeover due to PhpDebugBar turned on in Uber's production server — uber — medium —  — Misconfiguration
 
-## nodejs (174)
+## nodejs (175)
 
 - [340580](reports/2018/340580.md) registry.nodejs.org Subdomain Takeover — nodejs — - —  — Man-in-the-Middle
 - [365968](reports/2018/365968.md) Your page has 2 blocking CSS resources. This causes a delay in rendering your page. — nodejs — critical —  — Array Index Underflow
@@ -5385,6 +5386,7 @@
 - [4059814](reports/2026/4059814.md) crypto.randomUUID() and randomInt() entropy caches are saved into user-land startup snapshots and SEAs, so every process repeats the same values — nodejs — medium —  — Use of Insufficiently Random Values
 - [4004290](reports/2026/4004290.md) Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation — nodejs — low —  — Business Logic Errors
 - [3799145](reports/2026/3799145.md) JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate — nodejs — medium —  — Modification of Assumed-Immutable Data (MAID)
+- [3838598](reports/2026/3838598.md) Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
 
 ## vkcom (172)
 
@@ -7487,7 +7489,7 @@
 - [1534465](reports/2026/1534465.md) Ticket Trick Attack allows access to ████████' workspaces — rockstargames — high —  — Improper Access Control - Generic
 - [4172573](reports/2026/4172573.md) In-Game Overlay UI Displays Spoofed Names in Received Game Invites — rockstargames — medium —  — Insecure Direct Object Reference (IDOR)
 
-## wordpress (104)
+## wordpress (106)
 
 - [221734](reports/2017/221734.md) Administrator(s) Information disclosure via JSON on wordpress.org — wordpress — medium —  — Information Disclosure
 - [224214](reports/2017/224214.md) Lack of Password Confirmation when Changing Password and Email — wordpress — - —  — 
@@ -7593,6 +7595,8 @@
 - [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
 - [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
 - [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
+- [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
+- [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
 
 ## ui (98)
 

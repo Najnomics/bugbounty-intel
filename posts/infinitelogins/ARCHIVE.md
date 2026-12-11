@@ -1,11 +1,89 @@
 # @infinitelogins — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 133
-- Conversations/threads: 127
+- Posts in this file: 137
+- Conversations/threads: 129
 - Oldest post captured: 2020-01-17
-- Newest post captured: 2026-12-07
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · @mdp_sec how much did you make in bug bounty pre-AI era?
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @mdp_sec — 2026-12-09 17:40 UTC (2026-12-09 18:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2130719121998573767
+- Metrics (at fetch): bookmark 47, impression 2860, like 87, quote 0, reply 13, repost 2
+
+> my 5 jobs as a full time bug bounty hunter
+>
+> build the prompts
+> build the helpers
+> build the knowledge base it reads
+> read every report before it goes in
+> retest every 14 days and reply with proof
+>
+> ai does all the hunting
+
+
+### Post — @infinitelogins — 2026-12-11 01:34 UTC (2026-12-11 02:34 WAT)
+
+- URL: https://x.com/infinitelogins/status/2131200869488263304
+- Metrics (at fetch): bookmark 0, impression 455, like 1, quote 0, reply 2, repost 0
+
+> @mdp_sec how much did you make in bug bounty pre-AI era?
+
+
+### Thread part 2 — @infinitelogins — 2026-12-11 01:58 UTC (2026-12-11 02:58 WAT)
+
+- URL: https://x.com/infinitelogins/status/2131206920954658821
+- Metrics (at fetch): bookmark 0, impression 107, like 2, quote 0, reply 1, repost 0
+
+> @mdp_sec love it. crazy how the AI era has enabled new researchers
+
+
+---
+
+## 2026-12-10 · Thread · @H4cktus Agreed in the short term as long as we still have access to capable model APIs that are che
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @H4cktus — 2026-12-10 15:42 UTC (2026-12-10 16:42 WAT)
+
+- URL: https://x.com/H4cktus/status/2131051969812865311
+- Metrics (at fetch): bookmark 7, impression 1868, like 20, quote 0, reply 3, retweet 0
+
+> As for local hardware, I'm not sure now is the right time with my current setup. A $2k box runs a mid-size open model at decent speed, the open models that get close to frontier need something like a $40k rig. Right now $2k a month in AI subs gets me far more than $2k of hardware would tbh.
+
+
+### Post — @infinitelogins — 2026-12-10 16:26 UTC (2026-12-10 17:26 WAT)
+
+- URL: https://x.com/infinitelogins/status/2131062958734373343
+- Metrics (at fetch): bookmark 2, impression 516, like 13, quote 0, reply 2, repost 0
+
+> @H4cktus Agreed in the short term as long as we still have access to capable model APIs that are cheap and don't refuse. 
+>
+> But, I think everyone should invest in a $25k+ local setup if you want to still be in the game this time next year. I hope I'm wrong.
+
+
+### Thread part 2 — @infinitelogins — 2026-12-10 18:51 UTC (2026-12-10 19:51 WAT)
+
+- URL: https://x.com/infinitelogins/status/2131099589612839017
+- Metrics (at fetch): bookmark 0, impression 73, like 2, quote 0, reply 1, repost 0
+
+> @rez0__ @H4cktus Haha it's taking everything in me to not buy more
 
 
 ---

@@ -31,3 +31,32 @@ func main() {
     }
 }
 ```
+
+## 2. 🔐 Soundness Errors in ZK Schemes and Their Risks
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+pragma circom 2.1.6;
+include "circomlib/comparators.circom";
+template WithdrawFixed(n) {
+(...)
+  computedNew <== oldBal - amount;
+  // FIX: bind the public output the verifier/contract uses
+  newBal === computedNew;
+}
+```
+
+## 3. 🔐 Soundness Errors in ZK Schemes and Their Risks
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+function withdraw(address _l1Receiver) external payable override {
+  uint256 amount = _burnMsgValue();
+bytes memory message = _getL1WithdrawMessage(_l1Receiver, amount);
+  L1_MESSENGER_CONTRACT.sendToL1(message);
+  emit Withdrawal(msg.sender, _l1Receiver, amount);
+}
+function _getL1WithdrawMessage(address _to, uint256 _amount) internal pure returns (bytes memory) {
+  return abi.encodePacked(IMailbox.finalizeEthWithdrawal.selector, _to, _amount);
+}
+```

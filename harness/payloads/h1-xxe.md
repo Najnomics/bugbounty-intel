@@ -119,6 +119,20 @@ Source: `hackerone/reports/2018/312543.md` (https://hackerone.com/reports/312543
 </urlset>
 ```
 
+## #1095645 Authenticated XXE — wordpress — - — XML External Entities (XXE)
+Source: `hackerone/reports/2021/1095645.md` (https://hackerone.com/reports/1095645)
+
+```
+			if (PHP_VERSION_ID < 80000) {
+				// http://websec.io/2012/08/27/Preventing-XEE-in-PHP.html
+				// https://core.trac.wordpress.org/changeset/29378
+				// This function has been deprecated in PHP 8.0 because in libxml 2.9.0, external entity loading is
+				// disabled by default, so this function is no longer needed to protect against XXE attacks.
+				$loader = libxml_disable_entity_loader(true);
+			}
+			$XMLobject = simplexml_load_string($XMLstring, 'SimpleXMLElement', LIBXML_NOENT);
+```
+
 ## #2299069 xmlrpc.php &wp-cron.php files are enabled, and will used for (DDOS),(DOS) and broutforce users attack. — nextcloud — - — XML External Entities (XXE)
 Source: `hackerone/reports/2024/2299069.md` (https://hackerone.com/reports/2299069)
 
@@ -152,20 +166,6 @@ Content-Length: 139
 ```
               additional request from it to the wp-cron.php file. By generating a large number of requests to the website, it is therefore possible to make the 
               site perform a DoS attack on itself. I found this vulnerability at https://nextcloud.com/wp-cron.php endpoint
-```
-
-## #1095645 Authenticated XXE — wordpress — - — XML External Entities (XXE)
-Source: `hackerone/reports/2021/1095645.md` (https://hackerone.com/reports/1095645)
-
-```
-			if (PHP_VERSION_ID < 80000) {
-				// http://websec.io/2012/08/27/Preventing-XEE-in-PHP.html
-				// https://core.trac.wordpress.org/changeset/29378
-				// This function has been deprecated in PHP 8.0 because in libxml 2.9.0, external entity loading is
-				// disabled by default, so this function is no longer needed to protect against XXE attacks.
-				$loader = libxml_disable_entity_loader(true);
-			}
-			$XMLobject = simplexml_load_string($XMLstring, 'SimpleXMLElement', LIBXML_NOENT);
 ```
 
 ## #715949 [HTA2] XXE on https://███ via SpellCheck Endpoint. — deptofdefense — - — XML External Entities (XXE)

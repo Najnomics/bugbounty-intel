@@ -47,3 +47,6 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 ## 2026-11-23 — Wiz live-hacking targets (Nginx $300k, Firecracker $200k, Apache2 $150k)
 - Notes gVisor missing from the "no submissions yet" list → likely already claimed; Firecracker still open.
 - **Local:** [posts/farazsth98/2026-11-23-2124929216114500054.md](../posts/farazsth98/2026-11-23-2124929216114500054.md)
+
+## 2026-12-11 run additions
+- Immunefi "privately known issue" closures criticised ([post](../posts/farazsth98/2026-12-10-2130997265510838643.md)).

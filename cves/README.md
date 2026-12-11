@@ -15,7 +15,7 @@ Built 2026-11-12 (Africa/Lagos) for an agent that **cannot browse**. Everything 
 | `data/ghsa/<ecosystem>/<year>.jsonl` / `cves/ghsa/<ecosystem>/<year>.md` | GitHub Advisory Database, reviewed advisories, full OSV JSON; markdown for HIGH/CRITICAL | 37,715 |
 | `data/osv/<ecosystem>/<year>.jsonl` / `cves/osv/` | OSV.dev records that are not GHSA duplicates: Android Security Bulletins, Go vulndb, PYSEC, RustSec, OSS-Fuzz, FriendsOfPHP, Hex | 23,801 |
 | `data/exploitdb/<type>/<year>.jsonl` (+ `.md`) | Exploit-DB full catalog with the **exploit/PoC source code inlined** (`code`), CVE aliases, verified flag | 47,182 |
-| `cves/google-project-zero/` | `blog/` 259 Project Zero posts verbatim; `itw-sheet/` 0day "In the Wild" tracking sheet (15 tabs); `0day-RCAs/` root-cause analyses | |
+| `cves/google-project-zero/` | `blog/` 260 Project Zero posts verbatim; `itw-sheet/` 0day "In the Wild" tracking sheet (15 tabs); `0day-RCAs/` root-cause analyses | |
 | `data/repo-advisories/`, `cves/repo-advisories/` | Repository security advisories: php/php-src (66), electron/electron (70), WordPress/wordpress-develop (54) | 190 |
 | `data/zdi/<year>.jsonl`, `cves/zdi/<year>.md` | Zero Day Initiative published advisories: full index (vendor/product, CVE, CVSS, dates) and full advisory text where fetched | see `data/cve_state.json` → `zdi` |
 | `hackerone/`, `data/h1/` | All publicly disclosed HackerOne reports — see [hackerone/README.md](../hackerone/README.md) | 12,750 |

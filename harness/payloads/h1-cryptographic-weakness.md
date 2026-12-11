@@ -1083,6 +1083,25 @@ Source: `hackerone/reports/2025/3418776.md` (https://hackerone.com/reports/34187
        
 ```
 
+## #387250 OpenSSL::X509::Name Equality Check Does Not Work, Patch included — ruby — - — Improper Certificate Validation
+Source: `hackerone/reports/2018/387250.md` (https://hackerone.com/reports/387250)
+
+```
+     result = ossl_x509name_cmp0(self, other);
+     if (result < 0) return INT2FIX(-1);
+```
+
+```
+     name0 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
+     name1 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
+     name2 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "baz.ruby-lang.org"]])
+```
+
+```
+     assert_equal true, name0 == name1
+     assert_equal true, name0.eql?(name1)
+```
+
 ## #2410774 CVE-2024-2379: QUIC certificate check bypass with wolfSSL — curl — - — Improper Certificate Validation
 Source: `hackerone/reports/2024/2410774.md` (https://hackerone.com/reports/2410774)
 
@@ -1131,25 +1150,6 @@ Source: `hackerone/reports/2024/2410774.md` (https://hackerone.com/reports/24107
 * QUIC connect to 192.168.1.24 port 443 failed: SSL peer certificate or SSH remote key was not OK
 * Failed to connect to example.com port 443 after 12 ms: SSL peer certificate or SSH remote key was not OK
 * Closing connection
-```
-
-## #387250 OpenSSL::X509::Name Equality Check Does Not Work, Patch included — ruby — - — Improper Certificate Validation
-Source: `hackerone/reports/2018/387250.md` (https://hackerone.com/reports/387250)
-
-```
-     result = ossl_x509name_cmp0(self, other);
-     if (result < 0) return INT2FIX(-1);
-```
-
-```
-     name0 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
-     name1 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "bar.ruby-lang.org"]])
-     name2 = OpenSSL::X509::Name.new([["DC", "org"], ["DC", "ruby-lang"], ["CN", "baz.ruby-lang.org"]])
-```
-
-```
-     assert_equal true, name0 == name1
-     assert_equal true, name0.eql?(name1)
 ```
 
 ## #1699740 nextcloudcmd incorrectly trusts bad TLS certificates — nextcloud — - — Improper Certificate Validation

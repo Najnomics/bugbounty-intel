@@ -2,6 +2,14 @@
 
 Generated 11 Nov 2026 (WAT), Telegram sources added 12 Nov 2026 (Africa/Lagos). Every link points to a file inside this repo that holds **full verbatim text** — no X or Telegram access needed.
 
+## Daily update — 11 December 2026 (Africa/Lagos)
+
+- **X:** +209 new verbatim posts in 134 root files. Highlights: [orjson unpatched criticals (Trail of Bits)](writeups/trailofbits/unpatched-critical-vulnerabilities-in-orjson.md), [IIS CVE-2026-105519](writeups/irsdl/msrc-oob-iis-cve-2026-105519-guidance.md), [@0xvivekd git-history regression](posts/0xvivekd/2026-12-09-2130670317483995271.md), [Zebra P2P GHSAs](projects/zcash/README.md), [@mdp_sec](researchers/mdp_sec.md). Backfill pass 8: +485 posts; ARCHIVE total 23,911 ([status](data/backfill_status.md)). New researcher: [@ipwning](researchers/ipwning.md).
+- **Telegram:** defendor_eng +4 (2444–2447); dailybountywriteup +2 (15044–15045). Writeups: defendor 374 fetched / pending 0; dailybounty 3,733 fetched / 1,494 failed / 8,061 pending.
+- **HackerOne:** +4 → **12,834**.
+- **CVE:** cvelistV5 +810 / 2,048 updated → 445,061; NVD 445,065; KEV 2026.12.10 / 1,825; GHSA 38,549; OSV 24,354; kernel 21,391; Exploit-DB 47,182 (pull failed); ZDI 17,674; P0 260 ([ZForge zlib](cves/google-project-zero/blog/2026_12_ubiquitous-binary-zlib.md)).
+- **Harness:** [2026-12-11 bug classes](harness/bug-classes/2026-12-11-orjson-iis105519-zebra-p2p-vyper-frontend.md); techniques.md appended.
+
 ## Daily update — 10 December 2026 (Africa/Lagos)
 
 - **X:** +405 new security-relevant verbatim root files (551 ids hydrated since 2026-11-27). Highlights: [NemesIIS pre-auth IIS/ASP.NET RCE CVE-2026-142748](posts/SLCyberSec/2026-12-08-2130371844012122620.md) ([writeup](writeups/SLCyberSec/nemesiis-iis-aspnet-preauth-rce-cve-2026-142748-writeup.md)), [@0xacb Nginx `location =` exact-match bypass](posts/0xacb/2026-12-03-2128509374763082070.md), [@mdp_sec semicolon auth-bypass / orderBy SQLi / OAuth prefix / builder RCE / CSRF](researchers/mdp_sec.md), [BN254 security warning](posts/pcaversaccio/2026-12-06-2129580532292002217.md), [sBOLD leftover-approval $3.43M](posts/immunefi/2026-11-30-2127440777097970109.md), [AI crypto-vuln evals](posts/zksecurityXYZ/2026-12-02-2128226141727338631.md), [timer-UAF→Android LPE](posts/osec_io/2026-12-09-2130701614508019914.md), [prompt-injecting bounty target](posts/albinowax/2026-11-30-2127427949158670768.md), [HTTPS-First race](posts/garethheyes/2026-12-08-2130308925258142187.md). Backfill: mdpb DONE (oldest 2026-06-02); saxk DONE (819 posts, oldest 2020-05-28). ARCHIVE total 23,262. New researchers: [@hash_kitten](researchers/hash_kitten.md), [@lj1nu](researchers/lj1nu.md).
@@ -206,7 +214,7 @@ Public channels archived from `https://t.me/s/<channel>`. Full message text, lin
 | 0xPARC | — | [1](posts/0xPARC/) | 0 | see profile (original set) | see profile |
 | 0xriptide | [researchers/0xriptide.md](researchers/0xriptide.md) | [6](posts/0xriptide/) | [2](writeups/0xriptide/) | Web3 (also web via AI tooling) | Immunefi (bio: top-ranked whitehat); host of Bountyhunt3rz podcast |
 | 0xteddav | — | [1](posts/0xteddav/) | 0 | see profile (original set) | see profile |
-| 0xvivekd | [researchers/0xvivekd.md](researchers/0xvivekd.md) | [10](posts/0xvivekd/) | 0 | see profile (original set) | see profile |
+| 0xvivekd | [researchers/0xvivekd.md](researchers/0xvivekd.md) | [10](posts/0xvivekd/2026-12-09-2130670317483995271.md) | 0 | see profile (original set) | see profile |
 | _bagipro | [researchers/_bagipro.md](researchers/_bagipro.md) | [15](posts/_bagipro/) | [1](writeups/_bagipro/) | Mobile (Android/iOS) | Google Play Security Rewards #1 (bio); Oversecured |
 | _blockian | [researchers/_blockian.md](researchers/_blockian.md) | [6](posts/_blockian/) | 0 | Web3 | Immunefi (Elite All Star); HackenProof rank 8 |
 | ajxchapman | [researchers/ajxchapman.md](researchers/ajxchapman.md) | [6](posts/ajxchapman/) | 0 | Web | HackerOne / full-time bug bounty |
@@ -302,8 +310,8 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@RootxRavi — 2026-06-16 — Which MacBook configuration do you think is ideal for full-time bug bounty hunting in 2026](posts/RootxRavi/2026-06-16-2066959135414055188.md)
 - [@S1r1u5_ — 2026-11-06 — Two crazy things happened in my life:](posts/S1r1u5_/2026-11-06-2118778782677127663.md)
 - [@Swartz068 — 2026-10-15 — 11 reports triaged on the same target on @Bugcrowd.](posts/Swartz068/2026-10-15-2110728116180226209.md)
-- [@Swartz068 — 2026-10-15 — @EliotGeo @Bugcrowd $0 , in Era of Ai &amp; automation I focusing on manual testing &amp;](posts/Swartz068/2026-10-15-2110784539757015170.md)
-- [@Swartz068 — 2026-10-16 — @1111whiteGkep @Bugcrowd Target matter bro , I always choose wild card domain program](posts/Swartz068/2026-10-16-2110996965148266599.md)
+- [@Swartz068 — 2026-10-15 — @EliotGeo @Bugcrowd $0, in Era of Ai &amp; automation I focusing on manual testing &amp;](posts/Swartz068/2026-10-15-2110784539757015170.md)
+- [@Swartz068 — 2026-10-16 — @1111whiteGkep @Bugcrowd Target matter bro, I always choose wild card domain program](posts/Swartz068/2026-10-16-2110996965148266599.md)
 - [@WhiteHatMage — 2026-10-13 — The AI kids doing reverse engineering and game mashups actually capture the hacker curiosi](posts/WhiteHatMage/2026-10-13-2110098233624064497.md)
 - [@WhiteHatMage — 2026-10-13 — Quick thoughts on the events I missed over the past two months:](posts/WhiteHatMage/2026-10-13-2110119559600517319.md)
 - [@_bagipro — 2026-04-22 — We launched Android DAST. And the first problem we hit is that login flows block everything.](posts/_bagipro/2026-04-22-2046911820452216842.md)
@@ -441,7 +449,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-11-09 — BB Arena v2 is live. 100 new private black-box labs, and it's a lot harder](posts/mdp_sec/2026-11-09-2119670856075166075.md)
 - [@mdp_sec — 2026-11-09 — claude fable 5.1 refused all 100 of my black-box hacking labs](posts/mdp_sec/2026-11-09-2119885234887876972.md)
 - [@mdp_sec — 2026-11-09 — So... who is gotta sleep with for red access..](posts/mdp_sec/2026-11-09-2119895827091206184.md)
-- [@mdp_sec — 2026-11-12 — gemini 4 carbon dropped this morning and i can't bench it](posts/mdp_sec/2026-11-12-2120308020798488654.md)
+- [@mdp_sec — 2026-11-12 — gemini 4 carbon dropped this morning and i can't bench it](posts/mdp_sec/2026-11-11-2120308020798488654.md)
 - [@naresh_1337 — 2026-10-21 — Another finding, another milestone. The hunt continues......](posts/naresh_1337/2026-10-21-2112901217278214612.md)
 - [@orange_8361 — 2026-05-14 — That's my chain — a full chain w/ logic bugs only! No memory corruption, no AI, and of cou](posts/orange_8361/2026-05-14-2054906050143240399.md)
 - [@orange_8361 — 2026-05-15 — And this one is human insight w/ LLM-assisted research. Took about one week to finish ever](posts/orange_8361/2026-05-15-2055330289652539850.md)
@@ -936,8 +944,8 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@Swartz068 — 2026-09-29 — 3 reports Triaged today. Currently my 10 reports Successfully Triaged by Bugcrowd ASE Team](posts/Swartz068/2026-09-29-2104893407655305597.md)
 - [@Swartz068 — 2026-10-08 — 10 reports triaged on a single program on @Bugcrowd. Now targeting 25 valid reports on thi](posts/Swartz068/2026-10-08-2108307317322379620.md)
 - [@Swartz068 — 2026-10-15 — 11 reports triaged on the same target on @Bugcrowd.](posts/Swartz068/2026-10-15-2110728116180226209.md)
-- [@Swartz068 — 2026-10-15 — @EliotGeo @Bugcrowd $0 , in Era of Ai &amp; automation I focusing on manual testing &amp;](posts/Swartz068/2026-10-15-2110784539757015170.md)
-- [@Swartz068 — 2026-10-16 — @1111whiteGkep @Bugcrowd Target matter bro , I always choose wild card domain program](posts/Swartz068/2026-10-16-2110996965148266599.md)
+- [@Swartz068 — 2026-10-15 — @EliotGeo @Bugcrowd $0, in Era of Ai &amp; automation I focusing on manual testing &amp;](posts/Swartz068/2026-10-15-2110784539757015170.md)
+- [@Swartz068 — 2026-10-16 — @1111whiteGkep @Bugcrowd Target matter bro, I always choose wild card domain program](posts/Swartz068/2026-10-16-2110996965148266599.md)
 - [@Swartz068 — 2026-10-20 — Meta’s Bug Bounty Program has been one of the worst in my experience regarding response ti](posts/Swartz068/2026-10-20-2112591482884628659.md)
 - [@Swartz068 — 2026-10-31 — P3 to P2 on @Bugcrowd .](posts/Swartz068/2026-10-31-2116525685305139421.md)
 - [@Swartz068 — 2026-11-02 — Bug Bounty Tip: Easy P3/P2](posts/Swartz068/2026-11-02-2117202589918114241.md)
@@ -1047,8 +1055,8 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@Swartz068 — 2026-08-24 — 2 x Duplicate on @Bugcrowd](posts/Swartz068/2026-08-24-2091854507970081180.md)
 - [@Swartz068 — 2026-09-10 — One more Triaged on @Bugcrowd](posts/Swartz068/2026-09-10-2098076274497626251.md)
 - [@Swartz068 — 2026-10-15 — 11 reports triaged on the same target on @Bugcrowd.](posts/Swartz068/2026-10-15-2110728116180226209.md)
-- [@Swartz068 — 2026-10-15 — @EliotGeo @Bugcrowd $0 , in Era of Ai &amp; automation I focusing on manual testing &amp;](posts/Swartz068/2026-10-15-2110784539757015170.md)
-- [@Swartz068 — 2026-10-16 — @1111whiteGkep @Bugcrowd Target matter bro , I always choose wild card domain program](posts/Swartz068/2026-10-16-2110996965148266599.md)
+- [@Swartz068 — 2026-10-15 — @EliotGeo @Bugcrowd $0, in Era of Ai &amp; automation I focusing on manual testing &amp;](posts/Swartz068/2026-10-15-2110784539757015170.md)
+- [@Swartz068 — 2026-10-16 — @1111whiteGkep @Bugcrowd Target matter bro, I always choose wild card domain program](posts/Swartz068/2026-10-16-2110996965148266599.md)
 - [@Swartz068 — 2026-10-31 — P3 to P2 on @Bugcrowd .](posts/Swartz068/2026-10-31-2116525685305139421.md)
 - [@Swartz068 — 2026-11-02 — Bug Bounty Tip: Easy P3/P2](posts/Swartz068/2026-11-02-2117202589918114241.md)
 - [@al_f4lc0n — 2026-06-03 — 3 tips for Bug Bounty Hunters:](posts/al_f4lc0n/2026-06-03-2062082215962366225.md)

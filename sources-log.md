@@ -600,3 +600,12 @@ session-feed: apex-hunter/thegraph 2026-11-16 — 3 technique rows appended
 - CVE: cvelistV5 +11,191 new / +7,821 updated (max_dateUpdated 2026-12-10T04:57:45Z, records 444,251); NVD 444,252; KEV 2026.12.09 / 1,821; GHSA 38,511; OSV non-GHSA 24,268; kernel CNA 21,385; Exploit-DB unchanged 47,182 (upstream history rewrite, 0 new ids by CSV compare); ZDI 17,447 unchanged; P0 blog_posts 259.
 - Projects: EF BN254 security warning saved under `projects/ethereum/advisories/`.
 - New researchers added: @hash_kitten (Searchlight/Assetnote, NemesIIS, WP2Shell), @lj1nu (Immunefi $69k / 90-day leaderboard).
+
+## 2026-12-11 (Africa/Lagos) — Morning bug bounty intel
+
+- X: +209 new posts (134 roots; all re-hydrated via get_posts_by_ids for note_tweet/conversation_id); backfill pass 8 +485 (SLCyberSec 137, lj1nu 130, ipwning 105, mikio815 84, hash_kitten 11, chatterjisubham 10, depi_ 8); ARCHIVE 23,911. Open timeline cursors: lj1nu, SLCyberSec, ipwning, mikio815. New researcher @ipwning.
+- Writeups fetched: Trail of Bits orjson (blog, CERT VU#691395, infrastack CVE-2026-111182, python.org thread); IIS CVE-2026-105519 (MSRC, CERT-EU 2026-024, BleepingComputer, Talos, Azure WAF, NemesIIS detections); ethiack Ergo eval; ethereum lean SPHINCS; mdpsec.com + blackboxarena; Yearn info/scope; Searchlight Oracle IM pre-auth RCE / php2shell; Zebra GHSAs + Zellic poisoned-sync blog; AvalancheGo RPC DoS.
+- Failed fetches: Reddit r/Citrix thread (403); Citrix CTX697390 (JS-only, no text); NahamSec YouTube podcast (no text); several referenced X posts returned "not authorized / not found".
+- Telegram: defendor_eng +4 (2444–2447), dailybountywriteup +2 (15044–15045). dailybountywriteup writeups fetched 3,733 / failed 1,494 / pending 8,061 (two wayback batches); defendor 374 fetched / pending 0.
+- H1 +4 → 12,834 (last_disclosed_at 2026-12-11T05:22:25Z). CVE: cvelistV5 +810 new / 2,048 updated → 445,061 (max 2026-12-11T04:56:35Z); NVD +813/1,601 → 445,065; KEV 2026.12.10 / 1,825 (+4, incl. CVE-2026-105519); GHSA +38 → 38,549; OSV 24,354; kernel CNA +6 → 21,391; ZDI +227 → 17,674; P0 +1 → 260. Exploit-DB git pull failed (divergent branches) — unchanged 47,182.
+- Projects: Zcash +5 Zebra GHSAs (107); Ethereum +1 Vyper GHSA; mdpsec.com stats refreshed (677 reports), H1 mdpsec 0 public disclosures.

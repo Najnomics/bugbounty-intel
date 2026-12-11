@@ -1,11 +1,369 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 640
-- Conversations/threads: 556
+- Posts in this file: 654
+- Conversations/threads: 566
 - Oldest post captured: 2010-05-25
 - Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · @charliek65 I agree, tell them all 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1094602264172466177 — 2026-12-10 21:01 UTC (2026-12-10 22:01 WAT)
+
+- URL: https://x.com/1094602264172466177/status/2131132120131358860
+- Metrics (at fetch): bookmark 0, impression 2509, like 13, quote 0, reply 5, retweet 1
+
+> make it stop https://twitter.com/msftsecresponse/status/2131106968961991013
+
+**Links in post:** https://twitter.com/msftsecresponse/status/2131106968961991013
+
+**Quoted post (full text):**
+
+    #### Quoted post — @msftsecresponse — 2026-12-10 19:21 UTC (2026-12-10 20:21 WAT)
+    
+    - URL: https://x.com/msftsecresponse/status/2131106968961991013
+    - Metrics (at fetch): bookmark 702, impression 526106, like 1675, quote 142, reply 51, retweet 543
+    
+    > Microsoft has released an out-of-band security update for CVE-2026-105519, a Critical vulnerability affecting Internet Information Services (IIS).
+    >
+    > We’re aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts.
+    >
+    > Read our blog for more details: https://msft.it/6010xVZ16
+    
+    **Links in post:** https://msft.it/6010xVZ16
+    
+
+
+### Post — @irsdl — 2026-12-10 22:05 UTC (2026-12-10 23:05 WAT)
+
+- URL: https://x.com/irsdl/status/2131148245543837841
+- Metrics (at fetch): bookmark 4, impression 313, like 4, quote 0, reply 0, repost 0
+
+> @charliek65 I agree, tell them all 
+>
+> https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+>
+> https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/
+>
+> https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+>
+> https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+>
+> https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390&articleTitle=CTX697390_Citrix_NetScaler_ADC_Citrix_NetScaler_Gateway_and_Citrix_NetScaler_SVM_Security_Bulletin
+>
+> ...
+
+**Links in post:** https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html, https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/, https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html, https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html, https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390&articleTitle=CTX697390_Citrix_NetScaler_ADC_Citrix_NetScaler_Gateway_and_Citrix_NetScaler_SVM_Security_Bulletin
+
+
+---
+
+## 2026-12-10 · Post · @vysecurity @domchell is there any way people can still access them other than web archive?
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2915572024 — 2026-12-10 10:24 UTC (2026-12-10 11:24 WAT)
+
+- URL: https://x.com/2915572024/status/2130971839115767900
+- Metrics (at fetch): bookmark 6, impression 5131, like 29, quote 0, reply 4, retweet 5
+
+> Sad times MDSec's research all went offline?
+
+
+### Post — @irsdl — 2026-12-10 22:02 UTC (2026-12-10 23:02 WAT)
+
+- URL: https://x.com/irsdl/status/2131147549465604454
+- Metrics (at fetch): bookmark 0, impression 472, like 1, quote 0, reply 0, repost 0
+
+> @vysecurity @domchell is there any way people can still access them other than web archive?
+
+
+---
+
+## 2026-12-10 · Post · Where are all these vulns coming from?! I thought everyone is playing GTA! I guess AI isn't playing.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @irsdl — 2026-12-10 21:56 UTC (2026-12-10 22:56 WAT)
+
+- URL: https://x.com/irsdl/status/2131146184140156973
+- Metrics (at fetch): bookmark 2, impression 821, like 6, quote 0, reply 1, repost 0
+
+> Where are all these vulns coming from?! I thought everyone is playing GTA! I guess AI isn't playing... https://twitter.com/Dinosn/status/2131058315236929874
+
+**Links in post:** https://twitter.com/Dinosn/status/2131058315236929874
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Dinosn — 2026-12-10 16:07 UTC (2026-12-10 17:07 WAT)
+    
+    - URL: https://x.com/Dinosn/status/2131058315236929874
+    - Metrics (at fetch): bookmark 10, impression 3869, like 26, quote 1, reply 1, retweet 11
+    
+    > CVE-2026-141110: Citrix NetScaler SVM Improper Authentication (CVSS 9.8) https://www.reddit.com/r/Citrix/comments/1yhhnuj/netscaler_adc_firmware_121026/
+    
+    **Links in post:** https://www.reddit.com/r/Citrix/comments/1yhhnuj/netscaler_adc_firmware_121026/
+    
+
+
+---
+
+## 2026-12-10 · Thread · Aaaaaaaagh 😨 https://twitter.com/msftsecresponse/status/2131106968961991013
+
+
+### Post — @irsdl — 2026-12-10 19:40 UTC (2026-12-10 20:40 WAT)
+
+- URL: https://x.com/irsdl/status/2131111828361195855
+- Metrics (at fetch): bookmark 17, impression 34837, like 108, quote 0, reply 3, repost 1
+
+> Aaaaaaaagh 😨 https://twitter.com/msftsecresponse/status/2131106968961991013
+
+**Links in post:** https://twitter.com/msftsecresponse/status/2131106968961991013
+
+**Quoted post (full text):**
+
+    #### Quoted post — @msftsecresponse — 2026-12-10 19:21 UTC (2026-12-10 20:21 WAT)
+    
+    - URL: https://x.com/msftsecresponse/status/2131106968961991013
+    - Metrics (at fetch): bookmark 702, impression 526106, like 1675, quote 142, reply 51, retweet 543
+    
+    > Microsoft has released an out-of-band security update for CVE-2026-105519, a Critical vulnerability affecting Internet Information Services (IIS).
+    >
+    > We’re aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts.
+    >
+    > Read our blog for more details: https://msft.it/6010xVZ16
+    
+    **Links in post:** https://msft.it/6010xVZ16
+    
+
+
+### Thread part 2 — @irsdl — 2026-12-10 20:50 UTC (2026-12-10 21:50 WAT)
+
+- URL: https://x.com/irsdl/status/2131129499773550760
+- Metrics (at fetch): bookmark 0, impression 245, like 0, quote 0, reply 0, repost 0
+
+> @Myriachan The CVSS seems to be lower, also some say it works on non-standard setups. MS has raised this as critical. The patch for 142748 removed those utf-8 chars to go inside a vb .net file so this is different for sure.
+
+
+### Thread part 3 — @irsdl — 2026-12-10 21:48 UTC (2026-12-10 22:48 WAT)
+
+- URL: https://x.com/irsdl/status/2131143952942186602
+- Metrics (at fetch): bookmark 0, impression 310, like 0, quote 0, reply 0, repost 0
+
+> https://x.com/irsdl/status/2131141437727121718?s=20
+
+**Links in post:** https://x.com/irsdl/status/2131141437727121718?s=20
+
+**Quoted post (full text):**
+
+    #### Quoted post — @irsdl — 2026-12-10 21:38 UTC (2026-12-10 22:38 WAT)
+    
+    - URL: https://x.com/irsdl/status/2131141437727121718
+    - Metrics (at fetch): bookmark 0, impression 2025, like 16, quote 1, reply 1, repost 3
+    
+    > Who is betting on Cookiless again for this new Microsoft .NET Framework Patch? 🤣
+    >
+    > CVE-2026-105519
+    > #IIS #Security
+    
+
+
+---
+
+## 2026-12-10 · Thread · Who is betting on Cookiless again for this new Microsoft .NET Framework Patch? 🤣
+
+
+### Post — @irsdl — 2026-12-10 21:38 UTC (2026-12-10 22:38 WAT)
+
+- URL: https://x.com/irsdl/status/2131141437727121718
+- Metrics (at fetch): bookmark 0, impression 2025, like 16, quote 1, reply 1, repost 3
+
+> Who is betting on Cookiless again for this new Microsoft .NET Framework Patch? 🤣
+>
+> CVE-2026-105519
+> #IIS #Security
+
+
+### Thread part 2 — @irsdl — 2026-12-10 21:46 UTC (2026-12-10 22:46 WAT)
+
+- URL: https://x.com/irsdl/status/2131143559915167746
+- Metrics (at fetch): bookmark 0, impression 206, like 0, quote 0, reply 0, repost 0
+
+> In memory of..
+> https://x.com/irsdl/status/2130461582639657238?s=20
+
+**Links in post:** https://x.com/irsdl/status/2130461582639657238?s=20
+
+**Quoted post (full text):**
+
+    #### Quoted post — @irsdl — 2026-12-09 00:36 UTC (2026-12-09 01:36 WAT)
+    
+    - URL: https://x.com/irsdl/status/2130461582639657238
+    - Metrics (at fetch): bookmark 10, impression 4798, like 12, quote 1, reply 1, repost 1
+    
+    > Another useless thing is Cookieless! 
+    > Just remove that feature by default! 
+    >
+    > Dots and spaces after file names should also be something ineffective. Not sure why all these "features" should be enabled in a modern Windows. https://twitter.com/irsdl/status/2130458533615513915
+    
+    **Links in post:** https://twitter.com/irsdl/status/2130458533615513915
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @irsdl — 2026-12-09 00:24 UTC (2026-12-09 01:24 WAT)
+        
+        - URL: https://x.com/irsdl/status/2130458533615513915
+        - Metrics (at fetch): bookmark 29, impression 5443, like 82, quote 1, reply 1, repost 8
+        
+        > The tilde (~) and short names in IIS have been causing security issues for over 14 years. Microsoft has long treated IIS Short Name Enumeration as a feature.
+        >
+        > The gift that keeps on giving! When will it end? Time to disable 8.3 filename support?
+        >
+        > https://github.com/irsdl/iis-shortname-scanner
+        
+        **Links in post:** https://github.com/irsdl/iis-shortname-scanner
+        
+    
+
+
+---
+
+## 2026-12-10 · Post · @IceSolst This is why IIS Short Name Enumeration still works with "OPTIONS" HTTP method I guess. HTT
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @IceSolst — 2026-12-10 17:20 UTC (2026-12-10 18:20 WAT)
+
+- URL: https://x.com/IceSolst/status/2131076633142415494
+- Metrics (at fetch): bookmark 59, impression 20053, like 437, quote 4, reply 22, retweet 31
+
+> Worth noting: a Windows driver (HTTP.sys) sits in front of IIS and parses HTTP requests in the kernel, since 2003. Nginx, Apache, et al parse in user space. 
+>
+> NemesIIS is not a kernel bug, but the URL is checked once in the kernel, then changed later. Also, just yikes.
+
+
+### Post — @irsdl — 2026-12-10 21:01 UTC (2026-12-10 22:01 WAT)
+
+- URL: https://x.com/irsdl/status/2131132131346960492
+- Metrics (at fetch): bookmark 0, impression 266, like 1, quote 0, reply 0, repost 0
+
+> @IceSolst This is why IIS Short Name Enumeration still works with "OPTIONS" HTTP method I guess. HTTP.sys or HTTP.shush 🤫
+
+
+---
+
+## 2026-12-10 · Post · @Dinosn Thanks, now I have to update my local fork! BTW, those long paths there can be shortened if 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Dinosn — 2026-12-10 14:08 UTC (2026-12-10 15:08 WAT)
+
+- URL: https://x.com/Dinosn/status/2131028404741029893
+- Metrics (at fetch): bookmark 39, impression 6214, like 93, quote 0, reply 1, retweet 15
+
+> Pushed some more detections for the PoC for CVE-2026-142748 (NemesIIS) RCE. https://github.com/dinosn/CVE-2026-142748
+
+**Links in post:** https://github.com/dinosn/CVE-2026-142748
+
+
+### Post — @irsdl — 2026-12-10 20:52 UTC (2026-12-10 21:52 WAT)
+
+- URL: https://x.com/irsdl/status/2131130057817297324
+- Metrics (at fetch): bookmark 0, impression 467, like 4, quote 0, reply 0, repost 0
+
+> @Dinosn Thanks, now I have to update my local fork! BTW, those long paths there can be shortened if 8.3 is enabled on the box and then we can just play the numerical enumeration game.
+
+
+---
+
+## 2026-12-10 · Thread · In my lab, I am having a hard time exploiting IIS2bleed to read stuff, it doesn't win the race. I wo
+
+
+Tags (automatic): Race condition
+
+
+### Post — @irsdl — 2026-12-10 19:34 UTC (2026-12-10 20:34 WAT)
+
+- URL: https://x.com/irsdl/status/2131110301659533409
+- Metrics (at fetch): bookmark 7, impression 2830, like 16, quote 0, reply 3, repost 1
+
+> In my lab, I am having a hard time exploiting IIS2bleed to read stuff, it doesn't win the race. I wonder if there is more to it than just a normal IIS setup?
+
+
+### Thread part 2 — @irsdl — 2026-12-10 20:38 UTC (2026-12-10 21:38 WAT)
+
+- URL: https://x.com/irsdl/status/2131126521838408125
+- Metrics (at fetch): bookmark 0, impression 257, like 0, quote 0, reply 1, repost 0
+
+> @0daynightmare Thanks for sharing this. My lab is quite similar but perhaps my exploit is flawed. I will check with this one now.
+
+
+---
+
+## 2026-12-10 · Post · @watchtowrcyber Could you please share these pre-reqs if you know them? Is this a read for sensitive
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @watchtowrcyber — 2026-12-10 20:01 UTC (2026-12-10 21:01 WAT)
+
+- URL: https://x.com/watchtowrcyber/status/2131117032296857840
+- Metrics (at fetch): bookmark 17, impression 5047, like 39, quote 1, reply 4, retweet 13
+
+> watchTowr Intel is actively tracking the latest out-of-band Microsoft IIS Remote Code Execution vulnerability, CVE-2026-105519.
+>
+> Fortunately, exploitation requires non-standard prerequisites, but that won't stop attackers from trying. [pic.x.com/3RxdswJfl9]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZM_pdnWsAAtAgS.jpg — no alt text provided by author
+
+
+### Post — @irsdl — 2026-12-10 20:36 UTC (2026-12-10 21:36 WAT)
+
+- URL: https://x.com/irsdl/status/2131125916549972364
+- Metrics (at fetch): bookmark 0, impression 414, like 1, quote 0, reply 2, repost 0
+
+> @watchtowrcyber Could you please share these pre-reqs if you know them? Is this a read for sensitive files like DLLs/web .config or bypass for path authentication like we had before in IIS?
+
+
+---
+
+## 2026-12-10 · Post · @_JohnHammond @DanielMiessler This is good for IIS if we have an OR between the rules. Triple dot is
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @_JohnHammond — 2026-12-10 15:52 UTC (2026-12-10 16:52 WAT)
+
+- URL: https://x.com/_JohnHammond/status/2131054367167951298
+- Metrics (at fetch): bookmark 115, impression 36665, like 221, quote 1, reply 25, retweet 14
+
+> Could someone spot-check me here..
+> wouldn't some IIS Request Filtering pretty safely deny NemesIIS CVE-2026-142748 payloads with the required triple-dot path traversal and Unicode trickery?
+> No reboot or extra software and certainly not a replacement for patching, but a thought?🤔 [pic.x.com/L7NqRV5b8S]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZMF8JvWwAErTRb.jpg — no alt text provided by author
+
+
+### Post — @irsdl — 2026-12-10 17:36 UTC (2026-12-10 18:36 WAT)
+
+- URL: https://x.com/irsdl/status/2131080635347615829
+- Metrics (at fetch): bookmark 0, impression 901, like 2, quote 0, reply 0, repost 0
+
+> @_JohnHammond @DanielMiessler This is good for IIS if we have an OR between the rules. Triple dot is not always required but those utf8 chars are good detectors as we can't exploit it without them.
 
 
 ---

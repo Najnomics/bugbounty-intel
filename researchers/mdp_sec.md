@@ -416,9 +416,14 @@ _Auto-maintained from `harness/findings.jsonl`. 8 finding(s). Full verbatim post
 - Thread: [`posts/mdp_sec/2026-12-09-2130545478102061439.md`](../posts/mdp_sec/2026-12-09-2130545478102061439.md)
 
 ### Methodology / AI-hunting posts this window
-- Allow-list scope hosts: [`posts/mdp_sec/2026-11-30-2127721872682811643.md`](../posts/mdp_sec/2026-11-30-2127721872682811643.md)
-- HuntDeck payout economics: [`posts/mdp_sec/2026-11-30-2127703810864988224.md`](../posts/mdp_sec/2026-11-30-2127703810864988224.md)
+- Allow-list scope hosts: [`posts/mdp_sec/2026-12-01-2127721872682811643.md`](../posts/mdp_sec/2026-12-01-2127721872682811643.md)
+- HuntDeck payout economics: [`posts/mdp_sec/2026-12-01-2127703810864988224.md`](../posts/mdp_sec/2026-12-01-2127703810864988224.md)
 - Ergo vs DeepSeek head-to-head: [`posts/mdp_sec/2026-12-03-2128371150833279021.md`](../posts/mdp_sec/2026-12-03-2128371150833279021.md)
 - "What I'd run if I started today" X Article + CTF ramp + 5-jobs posts in `posts/mdp_sec/`
 - Prompts + HuntMail GitHub refreshed under `writeups/mdp_sec/`
 
+
+## 2026-12-11 run additions
+
+- **147 new posts** (mostly replies). Technical: race-condition checkout "buy 30 for the price of 1" ([post](../posts/mdp_sec/2026-12-10-2130983363729313795.md)); BB Arena 32→0 model board ([post](../posts/mdp_sec/2026-12-10-2130945614569484393.md)) and per-class solve rates (access control 26%, auth 18%, others <10%, AI-agent labs 2.5%) ([post](../posts/mdp_sec/2026-12-11-2131232504807846127.md)); cost split Claude vs DeepSeek ([post](../posts/mdp_sec/2026-12-10-2131119259015057919.md)); 672-day-old dupe of a high stored XSS ([post](../posts/mdp_sec/2026-12-10-2130907865812709826.md)); $1,000 report paid in <5h ([post](../posts/mdp_sec/2026-12-10-2130849019954188724.md)). Details of programs undisclosed.
+- **Site / disclosures check (2026-12-11):** mdpsec.com now states **677 reports, 153 critical, 324 high, 4 platforms** ("Last updated: December 2026"); saved [`writeups/mdp_sec/mdpsec-com-site-2026-12-11.md`](../writeups/mdp_sec/mdpsec-com-site-2026-12-11.md). HackerOne `mdpsec`: reputation 1130, rank 2270, resolved 32 (was 27 on 11-17); still **0 publicly disclosed** H1 reports (none of today's 4 new H1 disclosures are his). BB Arena home page saved: [`writeups/mdp_sec/blackboxarena-home-2026-12-11.md`](../writeups/mdp_sec/blackboxarena-home-2026-12-11.md).

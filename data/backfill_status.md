@@ -1,29 +1,25 @@
 # Backfill status (X full-archive search)
 
-Updated 2026-12-10 07:23 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
+Updated 2026-12-11 07:03 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
 
 | Handle | Before (d427256) | Now | Oldest captured |
 |---|---|---|---|
 | @Cyfrin | – | 0 | – |
 | @iguardz | – | 0 | – |
 | @spaceraccoon | – | 0 | – |
-| @ipwning | – | 1 | 2026-11-25 |
-| @lj1nu | – | 1 | 2025-01-03 |
-| @chatterjisubham | – | 2 | 2026-11-21 |
 | @cyfrin | – | 3 | 2025-12-23 |
-| @hash_kitten | – | 3 | 2026-12-08 |
-| @mikio815 | – | 5 | 2026-11-21 |
-| @SLCyberSec | – | 8 | 2026-11-16 |
 | @GuplerSaxanoid | 8 | 9 | 2026-11-01 |
 | @nullity00 | 1 | 10 | 2023-05-23 |
 | @trust__90 | 10 | 10 | 2026-04-05 |
+| @chatterjisubham | – | 12 | 2026-06-10 |
 | @al_f4lc0n | 13 | 13 | 2026-03-15 |
-| @depi_ | – | 14 | 2026-11-11 |
+| @hash_kitten | – | 14 | 2022-09-17 |
+| @depi_ | – | 15 | 2026-11-11 |
 | @Shanon40439853 | 24 | 24 | 2023-07-24 |
-| @KeiZo_Zo | 24 | 29 | 2022-09-26 |
+| @KeiZo_Zo | 24 | 31 | 2022-09-26 |
 | @bbarwik | 32 | 32 | 2018-09-22 |
-| @brutecat | – | 33 | 2024-10-30 |
-| @0xvivekd | 35 | 40 | 2025-11-11 |
+| @brutecat | – | 34 | 2024-10-30 |
+| @0xvivekd | 35 | 43 | 2025-11-11 |
 | @jovanbulck | 31 | 43 | 2018-04-16 |
 | @0xiczc | 45 | 45 | 2017-05-31 |
 | @0xteddav | 24 | 49 | 2022-06-24 |
@@ -37,63 +33,67 @@ Updated 2026-12-10 07:23 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @str4d | – | 76 | 2013-09-06 |
 | @kevin_mizu | 40 | 77 | 2021-09-11 |
 | @_bagipro | 84 | 85 | 2020-08-16 |
+| @mikio815 | – | 85 | 2026-07-21 |
 | @_blockian | 86 | 87 | 2023-03-03 |
 | @csanuragjain | 53 | 88 | 2018-11-14 |
 | @deadrosesxyz | 32 | 88 | 2023-03-14 |
 | @lavados | 25 | 93 | 2014-06-13 |
 | @Piki_eth | 49 | 98 | 2024-09-21 |
+| @ipwning | – | 99 | 2023-06-18 |
+| @lj1nu | – | 99 | 2023-10-22 |
 | @Kiki_developer | 44 | 105 | 2023-01-26 |
 | @naresh_1337 | 69 | 105 | 2026-05-22 |
 | @RootxRavi | 27 | 109 | 2022-10-11 |
 | @Suryesh_92 | 99 | 111 | 2024-05-10 |
 | @orange_8361 | 45 | 125 | 2016-04-21 |
-| @infinitelogins | 33 | 133 | 2020-01-17 |
-| @immunefi | – | 139 | 2021-09-16 |
+| @infinitelogins | 33 | 137 | 2020-01-17 |
 | @SuyashS91823422 | 82 | 140 | 2021-10-06 |
+| @SLCyberSec | – | 143 | 2025-09-01 |
 | @Assass1nmarcos | 45 | 144 | 2018-11-24 |
 | @asymmetric_re | 137 | 145 | 2024-01-29 |
+| @immunefi | – | 145 | 2021-09-16 |
 | @0xPARC | 25 | 146 | 2021-11-11 |
 | @bluethroat_labs | 146 | 149 | 2025-12-02 |
 | @kobigurk | 45 | 158 | 2014-01-16 |
 | @kankodu | 57 | 169 | 2022-07-26 |
-| @farazsth98 | 78 | 172 | 2019-09-30 |
 | @fransrosen | 57 | 174 | 2011-06-29 |
+| @farazsth98 | 78 | 175 | 2019-09-30 |
 | @ma1fan | 44 | 175 | 2018-07-19 |
 | @WhiteHatMage | 134 | 177 | 2025-11-29 |
-| @asanso | 67 | 200 | 2011-01-30 |
 | @ryotkak | 161 | 200 | 2019-05-29 |
+| @asanso | 67 | 205 | 2011-01-30 |
 | @Neodyme | 16 | 208 | 2021-08-21 |
-| @xssdoctor | 156 | 210 | 2018-11-20 |
-| @samwcyo | 31 | 215 | 2017-02-12 |
+| @xssdoctor | 156 | 211 | 2018-11-20 |
 | @PaulosYibelo | – | 216 | 2015-01-10 |
+| @samwcyo | 31 | 216 | 2017-02-12 |
 | @krishnsec | 26 | 219 | 2021-08-17 |
-| @0xacb | 109 | 233 | 2014-01-05 |
+| @0xacb | 109 | 234 | 2014-01-05 |
 | @0xriptide | 48 | 237 | 2014-07-21 |
 | @cmichelio | 181 | 245 | 2016-07-31 |
-| @infosec_au | 51 | 252 | 2015-07-16 |
+| @infosec_au | 51 | 253 | 2015-07-16 |
 | @ajxchapman | 26 | 297 | 2013-03-23 |
 | @galnagli | 68 | 319 | 2020-07-24 |
-| @lonelysloth_sec | 50 | 339 | 2023-12-17 |
+| @lonelysloth_sec | 50 | 349 | 2023-12-17 |
 | @albinowax | 59 | 352 | 2011-03-08 |
 | @osec_io | 22 | 393 | 2022-02-09 |
 | @zseano | 47 | 427 | 2015-08-11 |
-| @DevDacian | 32 | 438 | 2023-02-23 |
+| @DevDacian | 32 | 443 | 2023-02-23 |
 | @Rhynorater | 188 | 443 | 2017-06-13 |
 | @zksecurityXYZ | 121 | 485 | 2023-05-16 |
-| @anchabadze | 94 | 489 | 2025-02-05 |
+| @anchabadze | 94 | 490 | 2025-02-05 |
 | @samczsun | 53 | 499 | 2016-01-19 |
 | @zellic_io | 27 | 550 | 2022-01-27 |
-| @S1r1u5_ | 66 | 584 | 2017-02-26 |
+| @S1r1u5_ | 66 | 588 | 2017-02-26 |
 | @garethheyes | 59 | 593 | 2008-10-22 |
-| @irsdl | 35 | 640 | 2010-05-25 |
+| @irsdl | 35 | 654 | 2010-05-25 |
 | @ChainLight_io | 150 | 1081 | 2022-11-05 |
-| @NahamSec | 176 | 1218 | 2016-09-01 |
+| @NahamSec | 176 | 1219 | 2016-09-01 |
 | @saxenism | 651 | 1408 | 2020-03-15 |
-| @trailofbits | 65 | 1474 | 2012-02-13 |
+| @trailofbits | 65 | 1475 | 2012-02-13 |
 | @pcaversaccio | 37 | 2290 | 2022-06-13 |
-| @mdp_sec | 586 | 2400 | 2026-06-02 |
+| @mdp_sec | 586 | 2548 | 2026-06-02 |
 
-Total: 5581 → 23266
+Total: 5581 → 23911
 
 ## Search cursors (pass 5, until_id paging)
 
@@ -152,6 +152,14 @@ Each cursor pages backwards with `until_id` = oldest post id already fetched by 
 | n6e | 2640 | 2016-01-19 | 689442579633451008 | DONE (reached start: samczsun 2016-01-19, empty terminal page 2026-11-24) | `(from:samczsun OR from:pcaversaccio) -is:retweet -is:reply` |
 | n7a | 230 | 2015-01-10 | 554038256095227905 | DONE | `(from:brutecat OR from:PaulosYibelo OR from:spaceraccoon) -is:retweet -is:reply` |
 | mdpb | 13 | 2026-06-02 | 2061916755770089506 | DONE (mdp_sec pre-2026-07-22 backfill (2026-12-10)) | `from:mdp_sec -is:retweet` |
+| p8a | 33 | 2026-11-11 | – | DONE (search index exhausted 2026-12-11; continued via timeline cursors tl_*) | `(from:lj1nu OR from:hash_kitten OR from:SLCyberSec OR from:ipwning OR from:chatterjisubham OR from:mikio815 OR from:spaceraccoon OR from:depi_) -is:retweet -is:reply [end_time 2026-12-10T03:45:00Z]` |
+| p8b | 29 | 2026-10-12 | – | DONE (search index exhausted 2026-12-11; continued via timeline cursors) | `(from:hash_kitten OR from:lj1nu OR from:spaceraccoon OR from:SLCyberSec) -is:retweet [end_time 2026-11-11T05:12:00Z]` |
+| tl_hash_kitten | 11 | 2022-09-17 | – | DONE (timeline end reached) | `get_users_posts timeline id=778864815385157632 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-12-08T18:35Z]` |
+| tl_chatterjisubham | 10 | 2026-06-10 | – | DONE (timeline end reached) | `get_users_posts timeline id=102281140 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-21T12:54Z]` |
+| tl_lj1nu | 98 | 2023-10-22 | pagination_token 7140dibdnow9c7btw480iruplpiomk63dmt7yt2r2var8 | OPEN | `get_users_posts timeline id=775471354170580992 exclude=retweets max_results=25 (resume with pagination_token=next)` |
+| tl_SLCyberSec | 125 | 2025-09-01 | pagination_token 7140dibdnow9c7btw4e265j51vd2wp1d8yj5wrhx6aii9 | OPEN | `get_users_posts timeline id=1265567215916593153 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-10-12T13:00Z]` |
+| tl_ipwning | 99 | 2023-06-18 | pagination_token 7140dibdnow9c7btw4539is1ej7bdal2st69wruiyug53 | OPEN | `get_users_posts timeline id=1101876971758247944 exclude=retweets max_results=25 (resume with pagination_token=next)` |
+| tl_mikio815 | 75 | 2026-08-10 | pagination_token 7140dibdnow9c7btwoxjdhia2caajwxsr69ncsb4t2ecw | OPEN | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
 
 ## Older cursors (passes 1–4, next_token paging) — superseded by pass-5 cursors above
 
@@ -186,3 +194,4 @@ Each cursor pages backwards with `until_id` = oldest post id already fetched by 
 1. For each OPEN pass-5 cursor above, call X full-archive search with the exact `query` and `until_id`, `max_results` 25, and ALWAYS include `post.fields` created_at,author_id,conversation_id,attachments,entities,note_post plus `expansions` author_id,attachments.media_keys,referenced_posts (omitting created_at/author_id drops them from the response).
 2. Ingest with `/workspace/raw/auto.py <cursor labels…>` (maps each result file to its cursor by author, advances until_id), then `/workspace/raw/push.sh "<msg>"` (regenerates ARCHIVE.md files + this status, commits, pushes).
 3. A cursor is DONE when a call returns zero results. cmi3 (cmichelio) was closed manually at 2016-07 (pre-security-era posts); xss3, ryo3, rhy3, g5b, g6b, t2b, g7b, g8b, g9b returned zero / reached account start.
+4. **Pass 8 (2026-12-11):** full-archive search returned nothing older for the thin accounts (p8a/p8b exhausted at 2026-11-11 / 2026-10-12), so backfill switched to **user-timeline paging** (`get_users_posts`, exclude retweets, 25/page, resume with the `pagination_token` shown). OPEN timeline cursors: `tl_SLCyberSec` (→2025-09-01), `tl_lj1nu` (→2023-10-22), `tl_ipwning` (→2023-06-18), `tl_mikio815` (→2026-08-10). DONE: `tl_hash_kitten` (account start 2022-09-17), `tl_chatterjisubham` (→2026-06-10, end of timeline). Note: the timeline API is capped at the most recent ~3,200 posts per account.

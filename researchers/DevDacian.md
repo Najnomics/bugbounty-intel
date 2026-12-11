@@ -63,3 +63,7 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 ## 2026-11-27 run additions
 
 - AI audit cadence note: quarterly/monthly rescans; ≥6-month-old audits without further work = highest risk; immutable contracts need pause/migrate — [`posts/DevDacian/2026-11-26-2125901013748253105.md`](../posts/DevDacian/2026-11-26-2125901013748253105.md).
+
+## 2026-12-11 run additions
+- Multi-model review loops: GPT-6.2 over-reports and causes orchestrator over-architecture; use gpt-6.2-astra only for 3-way initial design consult, gpt-6.1-sol (fallback gpt-6-sol daybreak) in review loops, Neon orchestrating ([post](../posts/DevDacian/2026-12-10-2130912964387701161.md)).
+- "Private known issue" closures need evidence ([post](../posts/DevDacian/2026-12-10-2130941161212981314.md), [post](../posts/DevDacian/2026-12-10-2130947208925384893.md)).

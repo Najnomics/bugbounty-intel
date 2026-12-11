@@ -1,11 +1,37 @@
 # @infosec_au — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 252
-- Conversations/threads: 226
+- Posts in this file: 253
+- Conversations/threads: 227
 - Oldest post captured: 2015-07-16
-- Newest post captured: 2026-12-02
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Post · @jinmo123 Hi - we worked with Akamai, Imperva, Corelight, Cloudflare on WAF rules that were globally
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @jinmo123 — 2026-12-10 23:52 UTC (2026-12-11 00:52 WAT)
+
+- URL: https://x.com/jinmo123/status/2131175127366635987
+- Metrics (at fetch): bookmark 1, impression 1383, like 4, quote 0, reply 2, retweet 0
+
+> For NemesIIS, they could have:
+> - Issued the CVE months after the patch? &lt;- risky; AI can now diff every patch, and a bug this critical can't hide among non-security fixes
+> - Deployed a CF/Akamai WAF rule before patching? &lt;- might have worked but only covers those WAFs
+> 🤔well...
+
+
+### Post — @infosec_au — 2026-12-11 04:20 UTC (2026-12-11 05:20 WAT)
+
+- URL: https://x.com/infosec_au/status/2131242741292241112
+- Metrics (at fetch): bookmark 2, impression 810, like 16, quote 0, reply 2, repost 2
+
+> @jinmo123 Hi - we worked with Akamai, Imperva, Corelight, Cloudflare on WAF rules that were globally deployed before the patch was released.
 
 
 ---
@@ -586,7 +612,27 @@ Tags (automatic): XSS
 
 **Links in post:** https://slcyber.io/research-center/two-bypasses-for-chromes-sanitizer-api/, https://twitter.com/hash_kitten/status/2057713570201436490
 
-**Quoted post** 2057713570201436490: not readable via the API (deleted, private, or withheld).
+**Quoted post (full text):**
+
+    #### Quoted post — @hash_kitten — 2026-05-22 06:42 UTC (2026-05-22 07:42 WAT)
+    
+    - URL: https://x.com/hash_kitten/status/2057713570201436490
+    - Metrics (at fetch): bookmark 112, impression 42955, like 169, quote 3, reply 2, retweet 27
+    
+    > Thanks everyone for playing! I talk about the solution here, as well as how I discovered this behavior while looking into the Chrome Sanitizer API: https://t.co/sJFM83OOFG https://t.co/yOevct0Wn2
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @hash_kitten — 2026-05-19 07:16 UTC (2026-05-19 08:16 WAT)
+        
+        - URL: https://x.com/hash_kitten/status/2056635004688769237
+        - Metrics (at fetch): bookmark 145, impression 66196, like 211, quote 9, reply 19, retweet 21
+        
+        > Posting a mini XSS challenge! Goal is to pop an alert. I believe this trick is not well known. Intended solution is chrome only. Thanks to @kevin_mizu for beta testing! Don't post solutions in the thread; DM only!
+        >
+        > https://t.co/v5LXrs5ORk
+        
+    
 
 
 ---
@@ -621,7 +667,17 @@ Tags (automatic): SQL injection
 
 **Links in post:** https://twitter.com/hash_kitten/status/2056635004688769237
 
-**Quoted post** 2056635004688769237: not readable via the API (deleted, private, or withheld).
+**Quoted post (full text):**
+
+    #### Quoted post — @hash_kitten — 2026-05-19 07:16 UTC (2026-05-19 08:16 WAT)
+    
+    - URL: https://x.com/hash_kitten/status/2056635004688769237
+    - Metrics (at fetch): bookmark 145, impression 66196, like 211, quote 9, reply 19, retweet 21
+    
+    > Posting a mini XSS challenge! Goal is to pop an alert. I believe this trick is not well known. Intended solution is chrome only. Thanks to @kevin_mizu for beta testing! Don't post solutions in the thread; DM only!
+    >
+    > https://t.co/v5LXrs5ORk
+    
 
 
 ---

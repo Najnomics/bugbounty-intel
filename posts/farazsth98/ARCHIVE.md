@@ -1,11 +1,92 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 172
-- Conversations/threads: 137
+- Posts in this file: 175
+- Conversations/threads: 139
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-12-08
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Thread · @ge6a_bg I actually raised this in the Immunefi discord, and believe it or not, there was a research
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1237640877192904704 — 2026-12-10 09:52 UTC (2026-12-10 10:52 WAT)
+
+- URL: https://x.com/1237640877192904704/status/2130963856205680690
+- Metrics (at fetch): bookmark 8, impression 3993, like 49, quote 0, reply 5, retweet 6
+
+> From a security researcher's perspective, this kind of behavior comes dangerously close to fraud, and I'm deliberately avoiding stronger words here.
+>
+> Any valid finding can be rejected as a "privately known issue," whether it was actually known or not. Currently, security researchers have virtually no protection against this practice.
+>
+> This is where bug bounty platforms should step in. Their responsibility is not just to collect fees from projects but also to protect the interests of whitehats. Unfortunately, the latter doesn't seem to be a top priority.
+>
+> The solution is quite simple: an issue should only qualify as a known issue if it was reported to the platform before the researcher's submission.
+>
+> Projects should be required to submit all vulnerabilities identified internally or reported through external channels to the bug bounty platform. The platform should maintain a verifiable, timestamped record of each issue.
+>
+> If a project fails to do so, it should not be allowed to use the "privately known issue" argument to deny a bounty payout.
+>
+> Whether it was discovered internally, reported through a private channel, or submitted by another researcher doesn't matter. What matters is that the platform has a verifiable, timestamped record of it.
+>
+> Of course, known vulnerabilities cannot be publicly disclosed before they are fixed. But the platform can still provide verifiable evidence of a prior report without exposing its sensitive details. That report doesn't even need to have completed triage yet.
+>
+> If no such record exists at the time of submission, the finding should be treated as an original submission and rewarded accordingly.
+>
+> Why should whitehats bear the financial consequences of slow triage, poor internal processes, or fragmented reporting channels? These are operational problems that projects and platforms should solve, not researchers.
+>
+> Some projects think they're saving money by denying legitimate bounty payouts, without realizing how much more they stand to lose.
+>
+> Once skilled security researchers stop looking at their codebases, the next eight- or nine-figure exploit might make that unpaid bounty look like the cheapest security investment they could have made.
+
+**Links in post:** https://twitter.com/MartinMarchev/status/2130936074989973682
+
+**Quoted post (full text):**
+
+    #### Quoted post — @MartinMarchev — 2026-12-10 08:02 UTC (2026-12-10 09:02 WAT)
+    
+    - URL: https://x.com/MartinMarchev/status/2130936074989973682
+    - Metrics (at fetch): bookmark 23, impression 15664, like 134, quote 6, reply 27, retweet 7
+    
+    > ngl but this feels like a rug pull.
+    >
+    > a high profile project ($1b+ tvl) closed my high as a "private known issue".
+    >
+    > as a whitehat, i did everything i could - i checked their public/known issues and also ran an immunefi studio review which checks known issues the project shared privately with immunefi.
+    >
+    > it came back ready with no dupes & no known issue.
+    >
+    > all i got was this + a generic thank you note.
+    >
+    > not cool.
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZKPY9CWwAA539Z.jpg — no alt text provided by author
+    
+
+
+### Post — @farazsth98 — 2026-12-10 12:00 UTC (2026-12-10 13:00 WAT)
+
+- URL: https://x.com/farazsth98/status/2130996066866909185
+- Metrics (at fetch): bookmark 1, impression 566, like 5, quote 0, reply 3, repost 0
+
+> @ge6a_bg I actually raised this in the Immunefi discord, and believe it or not, there was a researcher who was saying "the projects are paying money to be on the platform, so they should have the final decision no matter what", and saying that no one should complain about it.. Crazy
+
+
+### Thread part 2 — @farazsth98 — 2026-12-10 12:05 UTC (2026-12-10 13:05 WAT)
+
+- URL: https://x.com/farazsth98/status/2130997265510838643
+- Metrics (at fetch): bookmark 0, impression 348, like 7, quote 0, reply 1, repost 0
+
+> @ge6a_bg I'm calling it now, if bug bounties die, it won't be because of AI. It will be because of terrible policies and mismanagement from bug bounty platforms like Immunefi. It's not that difficult to hold protocols to higher standards in order to host them on the platform.
 
 
 ---
@@ -60,14 +141,14 @@ _Generated 2026-12-10 from the X API (full-archive search + timeline). Every pos
     #### Quoted post — @hash_kitten — 2026-12-08 18:35 UTC (2026-12-08 19:35 WAT)
     
     - URL: https://x.com/hash_kitten/status/2130370721524351417
-    - Metrics (at fetch): bookmark 1376, impression 412430, like 2819, quote 84, reply 52, retweet 605
+    - Metrics (at fetch): bookmark 1623, impression 512439, like 3357, quote 95, reply 60, retweet 701
     
-    > I reported NemesIIS (CVE-2026-142748), an RCE in IIS + https://dotnet.microsoft.com/en-us/apps/aspnet. This affects the stock configuration and leads to pre-auth RCE by default in any app running .NET Framework. It’s a chain of logic bugs only - no memory corruption! [pic.x.com/TuhOnNDAJA]
+    > I reported NemesIIS (CVE-2026-142748), an RCE in IIS + https://ASP.NET. This affects the stock configuration and leads to pre-auth RCE by default in any app running .NET Framework. It’s a chain of logic bugs only - no memory corruption! [pic.x.com/TuhOnNDAJA]
     
     **Media:**
-    - video: https://video.twimg.com/amplify_video/2130370242111213568/vid/avc1/1226x720/3f9KeSty64RikoiB.mp4?tag=14 — no alt text provided by author
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130370242111213568/img/JwghxeFyA9un9EKq.jpg — no alt text provided by author
     
-    **Links in post:** https://dotnet.microsoft.com/en-us/apps/aspnet
+    **Links in post:** https://ASP.NET
     
 
 
@@ -1376,6 +1457,23 @@ Tags (automatic): Mobile / Android / iOS, Memory corruption / native
 - Metrics (at fetch): bookmark 2, impression 3076, like 16, quote 0, reply 1, retweet 1
 
 > I also want to thank @gf_256 and @ret2jazzy ❤️ I truly appreciate all the support from @zellic_io!
+
+
+---
+
+## 2025-12-09 · Post · Flew 22 hours for this, there better not be some ninja patch tonight / tomorrow 😤😤 https://twitter.c
+
+
+### Post — @farazsth98 — 2025-12-09 15:43 UTC (2025-12-09 16:43 WAT)
+
+- URL: https://x.com/farazsth98/status/1998418247444844974
+- Metrics (at fetch): bookmark 3, impression 5698, like 44, quote 0, reply 6, retweet 0
+
+> Flew 22 hours for this, there better not be some ninja patch tonight / tomorrow 😤😤 https://twitter.com/wiz_io/status/1998406284429640178
+
+**Links in post:** https://twitter.com/wiz_io/status/1998406284429640178
+
+**Quoted post** 1998406284429640178: not readable via the API (deleted, private, or withheld).
 
 
 ---

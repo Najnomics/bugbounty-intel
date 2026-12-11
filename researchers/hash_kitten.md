@@ -18,3 +18,6 @@ Searchlight Cyber / Assetnote researcher. Added 10 December 2026 after NemesIIS 
 ### Own X posts (verbatim)
 - [`posts/hash_kitten/2026-12-08-2130370721524351417.md`](../posts/hash_kitten/2026-12-08-2130370721524351417.md)
 - [`posts/hash_kitten/2026-12-09-2130558363931205719.md`](../posts/hash_kitten/2026-12-09-2130558363931205719.md)
+
+## 2026-12-11 backfill
+- Timeline completed: 11 earlier posts (back to 2022-09) captured verbatim under [`posts/hash_kitten/`](../posts/hash_kitten/); no further technical disclosures beyond NemesIIS.

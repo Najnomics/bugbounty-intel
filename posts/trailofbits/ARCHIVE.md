@@ -1,11 +1,31 @@
 # @trailofbits — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1474
-- Conversations/threads: 1402
+- Posts in this file: 1475
+- Conversations/threads: 1403
 - Oldest post captured: 2012-02-13
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · We’re disclosing critical vulnerabilities in orjson.
+
+
+### Post — @trailofbits — 2026-12-10 12:15 UTC (2026-12-10 13:15 WAT)
+
+- URL: https://x.com/trailofbits/status/2130999790867488824
+- Metrics (at fetch): bookmark 47, impression 35645, like 146, quote 13, reply 10, repost 29
+
+> We’re disclosing critical vulnerabilities in orjson.
+>
+> Depending on how your app uses it, attackers can run code on your servers or give themselves extra permissions.
+>
+> If you use orjson, migrate to Python's built-in json module, pydantic_core, or our temporary fork, meteorjson.
+> https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+
+**Links in post:** https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 
 
 ---

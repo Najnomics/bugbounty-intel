@@ -1,6 +1,6 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 443
 - Conversations/threads: 342
@@ -27,14 +27,14 @@ _Generated 2026-12-10 from the X API (full-archive search + timeline). Every pos
     #### Quoted post — @hash_kitten — 2026-12-08 18:35 UTC (2026-12-08 19:35 WAT)
     
     - URL: https://x.com/hash_kitten/status/2130370721524351417
-    - Metrics (at fetch): bookmark 1376, impression 412430, like 2819, quote 84, reply 52, retweet 605
+    - Metrics (at fetch): bookmark 1623, impression 512439, like 3357, quote 95, reply 60, retweet 701
     
-    > I reported NemesIIS (CVE-2026-142748), an RCE in IIS + https://dotnet.microsoft.com/en-us/apps/aspnet. This affects the stock configuration and leads to pre-auth RCE by default in any app running .NET Framework. It’s a chain of logic bugs only - no memory corruption! [pic.x.com/TuhOnNDAJA]
+    > I reported NemesIIS (CVE-2026-142748), an RCE in IIS + https://ASP.NET. This affects the stock configuration and leads to pre-auth RCE by default in any app running .NET Framework. It’s a chain of logic bugs only - no memory corruption! [pic.x.com/TuhOnNDAJA]
     
     **Media:**
-    - video: https://video.twimg.com/amplify_video/2130370242111213568/vid/avc1/1226x720/3f9KeSty64RikoiB.mp4?tag=14 — no alt text provided by author
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130370242111213568/img/JwghxeFyA9un9EKq.jpg — no alt text provided by author
     
-    **Links in post:** https://dotnet.microsoft.com/en-us/apps/aspnet
+    **Links in post:** https://ASP.NET
     
 
 
@@ -450,7 +450,7 @@ Tags (automatic): AI-assisted hunting
     #### Quoted post — @depi_ — 2026-11-11 15:20 UTC (2026-11-11 16:20 WAT)
     
     - URL: https://x.com/depi_/status/2120537098503553408
-    - Metrics (at fetch): bookmark 64, impression 17530, like 118, quote 15, reply 23, retweet 50
+    - Metrics (at fetch): bookmark 84, impression 215605, like 156, quote 17, reply 31, retweet 62
     
     > 🚨👾First post → Awesome research. 
     >

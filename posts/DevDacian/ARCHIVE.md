@@ -1,11 +1,119 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 438
-- Conversations/threads: 387
+- Posts in this file: 443
+- Conversations/threads: 391
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · Running 8 private audits in parallel engaging 18 top auditors!
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @DevDacian — 2026-12-10 11:50 UTC (2026-12-10 12:50 WAT)
+
+- URL: https://x.com/DevDacian/status/2130993575286685935
+- Metrics (at fetch): bookmark 1, impression 982, like 29, quote 0, reply 0, repost 1
+
+> Running 8 private audits in parallel engaging 18 top auditors!
+>
+> Great mix of Solana, EVM, off-chain @cyfrin auditors working very hard doing our best helping keep our clients safe.
+>
+> We'll still have auditors available throughout holiday period to service our clients 🫡
+
+
+---
+
+## 2026-12-10 · Thread · On the other side of the coin, I've been the person who discloses some of these to clients privately
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @MartinMarchev — 2026-12-10 08:02 UTC (2026-12-10 09:02 WAT)
+
+- URL: https://x.com/MartinMarchev/status/2130936074989973682
+- Metrics (at fetch): bookmark 23, impression 15664, like 134, quote 6, reply 27, retweet 7
+
+> ngl but this feels like a rug pull.
+>
+> a high profile project ($1b+ tvl) closed my high as a "private known issue".
+>
+> as a whitehat, i did everything i could - i checked their public/known issues and also ran an immunefi studio review which checks known issues the project shared privately with immunefi.
+>
+> it came back ready with no dupes & no known issue.
+>
+> all i got was this + a generic thank you note.
+>
+> not cool.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZKPY9CWwAA539Z.jpg — no alt text provided by author
+
+
+### Post — @DevDacian — 2026-12-10 08:22 UTC (2026-12-10 09:22 WAT)
+
+- URL: https://x.com/DevDacian/status/2130941161212981314
+- Metrics (at fetch): bookmark 0, impression 1279, like 13, quote 0, reply 3, repost 0
+
+> On the other side of the coin, I've been the person who discloses some of these to clients privately rather than reporting via bug bounty program.
+>
+> Clients can take time to go through their internal processes, investigating and thinking about the best fix, but while this is on-going they can't make it public as it isn't fixed yet since they are still working out the ideal fix.
+>
+> So the only solution at this point is to refund the submission fee if someone reports it is a bug bounty, and to a degree the bug bounty hunter has to trust the platform as having verified that it is actually true.
+
+
+### Thread part 2 — @DevDacian — 2026-12-10 08:46 UTC (2026-12-10 09:46 WAT)
+
+- URL: https://x.com/DevDacian/status/2130947208925384893
+- Metrics (at fetch): bookmark 0, impression 222, like 8, quote 0, reply 1, repost 0
+
+> @MartinMarchev yea ideally they would provide some sort of evidence, otherwise theoretically any report can be closed this way to avoid paying
+
+
+---
+
+## 2026-12-10 · Post · This was exactly my experience using GPT-6.2 models as part of multi-model review loops, they find t
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-10 06:30 UTC (2026-12-10 07:30 WAT)
+
+- URL: https://x.com/DevDacian/status/2130912964387701161
+- Metrics (at fetch): bookmark 4, impression 986, like 5, quote 0, reply 0, repost 0
+
+> This was exactly my experience using GPT-6.2 models as part of multi-model review loops, they find too much useless stuff that can cause the orchestrator to massively over-architect very similar behavior to opus-5. Solution was to:
+>
+> * only use gpt-6.2-astra as part of a 3-way initial design consult with fable-5.2 and neon
+> * during review loops if using a gpt model, use gpt-6.1-sol with fallback to gpt-6-sol daybreak
+>
+> This solution is working very well with Neon driving orchestrating the other models.
+
+**Links in post:** https://twitter.com/theo/status/2130614981322477823
+
+**Quoted post (full text):**
+
+    #### Quoted post — @theo — 2026-12-09 10:46 UTC (2026-12-09 11:46 WAT)
+    
+    - URL: https://x.com/theo/status/2130614981322477823
+    - Metrics (at fetch): bookmark 622, impression 379015, like 2252, quote 60, reply 270, retweet 60
+    
+    > The GPT-6.2 models aren't just "bad", they will actively ruin your code. Neon can't keep you safe. [pic.x.com/vboHfR90qV] https://twitter.com/i/status/2130066901783236650
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130613881647304704/img/mwMCMJQ2k0v5hF_d.jpg — no alt text provided by author
+    
+    **Links in post:** https://twitter.com/i/status/2130066901783236650
+    
+    **Quoted post** 2130066901783236650: not readable via the API (deleted, private, or withheld).
+    
 
 
 ---
@@ -1212,6 +1320,29 @@ Tags (automatic): AI-assisted hunting
 > https://github.com/devdacian/coldclone
 
 **Links in post:** https://github.com/devdacian/coldclone
+
+
+---
+
+## 2026-10-20 · Reply · @ipwning this may be possible but I don't really have much free time due to running the business the
+
+
+**Context — post being replied to:**
+
+#### Parent post — @ipwning — 2026-10-20 13:48 UTC (2026-10-20 14:48 WAT)
+
+- URL: https://x.com/ipwning/status/2112541494565654890
+- Metrics (at fetch): bookmark 0, impression 117, like 1, quote 0, reply 1, retweet 0
+
+> @DevDacian I’d love to meet you and chat over coffee sometime ☕️ I live in Daejeon 😃
+
+
+### Post — @DevDacian — 2026-10-20 13:54 UTC (2026-10-20 14:54 WAT)
+
+- URL: https://x.com/DevDacian/status/2112542995241382293
+- Metrics (at fetch): bookmark 0, impression 79, like 1, quote 0, reply 1, retweet 0
+
+> @ipwning this may be possible but I don't really have much free time due to running the business then family stuff on weekends. if you are ever in 대구 for a weekend &amp; let me know in advance it may be possible
 
 
 ---

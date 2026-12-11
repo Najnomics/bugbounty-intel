@@ -1,9 +1,9 @@
 # @depi_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 14
-- Conversations/threads: 10
+- Posts in this file: 15
+- Conversations/threads: 11
 - Oldest post captured: 2026-11-11
 - Newest post captured: 2026-12-04
 
@@ -16,7 +16,7 @@ _Generated 2026-12-10 from the X API (full-archive search + timeline). Every pos
 ### Post — @depi_ — 2026-12-04 16:12 UTC (2026-12-04 17:12 WAT)
 
 - URL: https://x.com/depi_/status/2128885187316478095
-- Metrics (at fetch): bookmark 0, impression 2634, like 12, quote 2, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 2657, like 12, quote 2, reply 0, retweet 0
 
 > Never thought Depi would grow enough to consider following the sun, but here we are. 🌍☀️
 >
@@ -41,7 +41,7 @@ Tags (automatic): Dependency confusion / supply chain
 ### Post — @depi_ — 2026-12-03 17:01 UTC (2026-12-03 18:01 WAT)
 
 - URL: https://x.com/depi_/status/2128534981010248030
-- Metrics (at fetch): bookmark 3, impression 693, like 12, quote 0, reply 1, repost 6
+- Metrics (at fetch): bookmark 3, impression 706, like 12, quote 0, reply 1, retweet 6
 
 > 👾 #ThrowbackThursday to 3 weeks ago when we casually compromised OpenAI Codex.
 >
@@ -74,7 +74,7 @@ Tags (automatic): Dependency confusion / supply chain
 ### Post — @depi_ — 2026-12-01 17:01 UTC (2026-12-01 18:01 WAT)
 
 - URL: https://x.com/depi_/status/2127810396224696685
-- Metrics (at fetch): bookmark 2, impression 719, like 19, quote 0, reply 1, repost 8
+- Metrics (at fetch): bookmark 2, impression 724, like 19, quote 0, reply 1, retweet 8
 
 > 👾 Last month, @_Worty  spoke at @GrehackConf  to talk about a nasty GitHub Actions vulnerability.
 >
@@ -109,7 +109,7 @@ Tags (automatic): Dependency confusion / supply chain
     #### Quoted post — @depi_ — 2026-11-25 15:40 UTC (2026-11-25 16:40 WAT)
     
     - URL: https://x.com/depi_/status/2125615727256457359
-    - Metrics (at fetch): bookmark 1, impression 1860, like 20, quote 1, reply 1, repost 5
+    - Metrics (at fetch): bookmark 1, impression 2169, like 20, quote 1, reply 1, retweet 5
     
     > Find someone who looks at you the way @_Worty  looks at an npm token with publish permissions 🩵 [pic.x.com/HHBma9UhYf]
     
@@ -134,7 +134,7 @@ Tags (automatic): Dependency confusion / supply chain
 ### Post — @depi_ — 2026-11-25 15:40 UTC (2026-11-25 16:40 WAT)
 
 - URL: https://x.com/depi_/status/2125615727256457359
-- Metrics (at fetch): bookmark 1, impression 1860, like 20, quote 1, reply 1, repost 5
+- Metrics (at fetch): bookmark 1, impression 2169, like 20, quote 1, reply 1, retweet 5
 
 > Find someone who looks at you the way @_Worty  looks at an npm token with publish permissions 🩵 [pic.x.com/HHBma9UhYf]
 
@@ -150,7 +150,7 @@ Tags (automatic): Dependency confusion / supply chain
 ### Post — @depi_ — 2026-11-19 17:00 UTC (2026-11-19 18:00 WAT)
 
 - URL: https://x.com/depi_/status/2123461310692401556
-- Metrics (at fetch): bookmark 0, impression 276, like 5, quote 0, reply 0, repost 1
+- Metrics (at fetch): bookmark 1, impression 434, like 6, quote 0, reply 0, retweet 2
 
 > Give hackers a paintbrush and they’ll try to plug it into a USB port.
 >
@@ -166,6 +166,28 @@ Tags (automatic): Dependency confusion / supply chain
 - photo: https://pbs.twimg.com/media/HXe2QrlXgAAHxMD.jpg — no alt text provided by author
 - photo: https://pbs.twimg.com/media/HXe2R7yWYAE28u7.jpg — no alt text provided by author
 - photo: https://pbs.twimg.com/media/HXe2TEqWwAAbhzf.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-17 · Post · The Depi team showed up at your party. 👀
+
+
+### Post — @depi_ — 2026-11-17 18:10 UTC (2026-11-17 19:10 WAT)
+
+- URL: https://x.com/depi_/status/2122754311901888926
+- Metrics (at fetch): bookmark 0, impression 3079, like 30, quote 1, reply 0, retweet 4
+
+> The Depi team showed up at your party. 👀
+>
+> Don't mind us. We just have a few questions about your CI/CD permissions and where you're keeping those secrets.
+>
+> Totally normal party conversation. 👾
+>
+> #Cybersecurity #GitHubActions #SupplyChainSecurity #TeamDepi https://t.co/Sxo3BMNP2R
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HXWJy2tWAAAF6Qo.jpg — no alt text provided by author
 
 
 ---
@@ -227,7 +249,7 @@ Tags (automatic): RCE, Dependency confusion / supply chain
 ### Post — @depi_ — 2026-11-11 15:20 UTC (2026-11-11 16:20 WAT)
 
 - URL: https://x.com/depi_/status/2120537098503553408
-- Metrics (at fetch): bookmark 64, impression 17530, like 118, quote 15, reply 23, retweet 50
+- Metrics (at fetch): bookmark 84, impression 215605, like 156, quote 17, reply 31, retweet 62
 
 > 🚨👾First post → Awesome research. 
 >

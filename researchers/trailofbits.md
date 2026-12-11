@@ -19,3 +19,12 @@ Org account, in the watch list for OSS-vulnerability and Web3/crypto research. N
 - Post: https://x.com/trailofbits/status/2125561387241857029 — [`posts/trailofbits/2026-11-25-2125561387241857029.md`](../posts/trailofbits/2026-11-25-2125561387241857029.md)
 - Release / README: [`writeups/trailofbits/trailmark-v0-9-0-release.md`](../writeups/trailofbits/trailmark-v0-9-0-release.md), [`writeups/trailofbits/trailmark-readme.md`](../writeups/trailofbits/trailmark-readme.md)
 - **Takeaway:** `uv tool install trailmark`; use `reachable_from` / `paths_between` (opt-in `edge_kinds`) to prioritise sinks fed by user input across Lean/Dafny/F*/Rocq/WhyML/TLA+/Tamarin/ProVerif + existing languages.
+
+## 2026-12-11 run additions
+
+### orjson unpatched criticals (heap OOB write RCE + key-cache poisoning priv-esc)
+- **Bug:** CVE-2026-120505 / CVE-2026-120506 (OOB writes in `dumps()`), CVE-2026-111182 (key cache collision in `loads()`); orjson ≤3.13.0, no upstream fix; temporary fork `meteorjson`.
+- **Root cause:** release-build-stripped `debug_assert!` bounds checks; 8-byte reservation for float64 JSON (≤24); weak-hash key cache without string compare persisting across calls.
+- **How found:** Trail of Bits + OpenAI independently, using GPT-5.6 / GPT-6 / GPT-6 Cyber.
+- **Takeaways:** audit native extensions for debug-only asserts; treat cross-request parser caches as poisoning surfaces.
+- **Files:** [post](../posts/trailofbits/2026-12-10-2130999790867488824.md), [ToB writeup](../writeups/trailofbits/unpatched-critical-vulnerabilities-in-orjson.md), [CERT VU#691395](../writeups/trailofbits/cert-vu-691395-orjson-heap-oob-write.md), [CVE-2026-111182 page](../writeups/trailofbits/infrastack-cve-2026-111182-orjson-key-cache-collision.md), [python.org thread](../writeups/trailofbits/python-discuss-critical-unpatched-orjson.md).

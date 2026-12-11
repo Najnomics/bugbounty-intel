@@ -1,11 +1,376 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 339
-- Conversations/threads: 250
+- Posts in this file: 349
+- Conversations/threads: 260
 - Oldest post captured: 2023-12-17
 - Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Reply · @Princey21M Worse. Liquid was hacked due to a rushed fix to a non-critical issue surfaced by AI.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @230402315 — 2026-12-10 07:52 UTC (2026-12-10 08:52 WAT)
+
+- URL: https://x.com/230402315/status/2130933541064331548
+- Metrics (at fetch): bookmark 15, impression 23823, like 178, quote 1, reply 30, retweet 25
+
+> Reminder.
+>
+> Just two months ago, this guy had 100% of his 'bitcoin' network hacked, without the use of a magic computer.
+>
+> He is now advising you to follow Wall Street advisors.
+>
+> Cypherpunk summer must have been pretty trippy! https://twitter.com/adam3us/status/2130652434112381070
+
+**Links in post:** https://twitter.com/adam3us/status/2130652434112381070
+
+**Quoted post** 2130652434112381070: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-10 23:37 UTC (2026-12-11 00:37 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131171584400638341
+- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 0, repost 0
+
+> @Princey21M Worse. Liquid was hacked due to a rushed fix to a non-critical issue surfaced by AI.
+>
+> Any similarities are merely coincidental.
+
+
+---
+
+## 2026-12-10 · Reply · @60Minutes Crazy idea. Dont put unpredictable technology in charge of anything.
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @18812572 — 2026-12-10 20:15 UTC (2026-12-10 21:15 WAT)
+
+- URL: https://x.com/18812572/status/2131120636642615546
+- Metrics (at fetch): bookmark 5047, impression 4806165, like 9389, quote 1423, reply 2533, retweet 1238
+
+> Anthropic CEO Dario Amodei says people like Jensen Huang and Mark Zuckerberg don’t understand the complexity of AI systems; that when something goes wrong, it's not as simple as identifying and fixing a bug. "The issue is that this is a more complex and unpredictable technology," he says, and safety precautions must be taken seriously.
+>
+> Watch the interview Sunday on 60 Minutes.
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2131120521689317376/img/uMPnGr6BATVrdUwz.jpg — no alt text provided by author
+
+
+### Post — @lonelysloth_sec — 2026-12-10 23:13 UTC (2026-12-11 00:13 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131165423890792733
+- Metrics (at fetch): bookmark 0, impression 116, like 1, quote 0, reply 0, repost 0
+
+> @60Minutes Crazy idea. Dont put unpredictable technology in charge of anything.
+
+
+---
+
+## 2026-12-10 · Reply · @StefanoGogioso There are no large scale deployments of ECC ASICs. A now ASIC is actually a +1 year 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @63955255 — 2026-12-10 15:06 UTC (2026-12-10 16:06 WAT)
+
+- URL: https://x.com/63955255/status/2131042973202952231
+- Metrics (at fetch): bookmark 1, impression 632, like 2, quote 0, reply 3, retweet 0
+
+> Landscape of sustained compute rate to break a given ECC security parameter in a given amount of time.
+>
+> Marked points are for key breaking within one Bitcoin block, using the world's GPU compute budget at 2.5x/y growth rate (orange) &amp; same budget but with ASIC speedup (pink). [pic.x.com/k6AmVY55PF]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZL8QG7a8AAxlMX.jpg — no alt text provided by author
+
+
+### Post — @lonelysloth_sec — 2026-12-10 22:07 UTC (2026-12-10 23:07 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131148790778515635
+- Metrics (at fetch): bookmark 0, impression 72, like 0, quote 0, reply 1, repost 0
+
+> @StefanoGogioso There are no large scale deployments of ECC ASICs. A now ASIC is actually a +1 year ASIC at least.
+>
+> Only real now risk is GPUs
+
+
+---
+
+## 2026-12-10 · Reply · @IIICapital Two leaves. One is whatever script you want. The other is hash based signatures plus wha
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @967859267352059911 — 2026-12-10 14:22 UTC (2026-12-10 15:22 WAT)
+
+- URL: https://x.com/967859267352059911/status/2131031770506183128
+- Metrics (at fetch): bookmark 19, impression 8749, like 211, quote 4, reply 25, retweet 20
+
+> IMO, there's no need to overengineer this.
+>
+> Keep it simple and make Bitcoin post-Quantum before Cloudflare. [pic.x.com/A1kjPZc4yS]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZLxsuUXUAED9FA.jpg — no alt text provided by author
+
+
+### Post — @lonelysloth_sec — 2026-12-10 21:50 UTC (2026-12-10 22:50 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131144423954436529
+- Metrics (at fetch): bookmark 0, impression 69, like 0, quote 0, reply 1, repost 0
+
+> @IIICapital Two leaves. One is whatever script you want. The other is hash based signatures plus whatever script you want.
+>
+> Why anything more complicated than this?
+
+
+---
+
+## 2026-12-10 · Reply · If you could fully predict and control what a neural network does you wouldn’t need it — youd have a
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @bendee983 — 2026-12-10 11:27 UTC (2026-12-10 12:27 WAT)
+
+- URL: https://x.com/bendee983/status/2130987641592074493
+- Metrics (at fetch): bookmark 2, impression 993, like 11, quote 1, reply 7, retweet 0
+
+> Hot take: You can never fully align AI models through pre- and post-training because complex neural networks (like the brain) are virtually impossible to fully understand and control.
+>
+> Instead, you have to align them through the environment with hard controls on the environment (e.g., ACLs) and the harness (heuristics and rule-based code). 
+>
+> Wherever you can't set hard controls and there is a possibility of AI making wrong decisions, you have to set a human verification (a human who will take accountability for the decisions being made).
+
+
+### Post — @lonelysloth_sec — 2026-12-10 21:46 UTC (2026-12-10 22:46 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131143527254131192
+- Metrics (at fetch): bookmark 0, impression 45, like 2, quote 0, reply 0, repost 0
+
+> If you could fully predict and control what a neural network does you wouldn’t need it — youd have an algorithm to do the thing.
+>
+> The whole point of ML is guessing (with probability of error) the answer rather than computing it, bc we dont know how to compute it.
+>
+> We’ll never make LLMs be “good people”.
+>
+> They arent people and are mindless.
+
+
+---
+
+## 2026-12-10 · Post · @francispouliot_ If hacking some addresses with large holdings was an existential threat Bitcoin (an
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1643500784 — 2026-12-10 15:21 UTC (2026-12-10 16:21 WAT)
+
+- URL: https://x.com/1643500784/status/2131046667923095800
+- Metrics (at fetch): bookmark 13, impression 8191, like 116, quote 4, reply 23, retweet 15
+
+> 🫠 am I understanding correctly that the fear that people have in a future threat to Bitcoi is bad for the price of Bitcoin and that itself is a threat, and if only a few people upgrade the price would still collapse so we need everybody to upgrade, but if we leave people the choice they might not actually upgrade, and that will leave us in an awkward position where we have to decided whether to freeze their coins?
+>
+> is this an accurate summary? please someone tell me what I'm missing 
+>
+> "The security of the hash functions is considered rock solid, but that of secp256k1 is being questioned. That questioning is itself an existential threat to Bitcoin" 
+>
+> "Threats to the security of secp256k1 impact the value of everyone’s coins, even coins that have moved away from it, as long as significant numbers of other users and amounts of value remain on it. This is the steal-or-freeze question, which I won’t go into here."
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZL_pg4XAAAmjv9.jpg — no alt text provided by author
+
+
+### Post — @lonelysloth_sec — 2026-12-10 19:52 UTC (2026-12-10 20:52 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131114891805352089
+- Metrics (at fetch): bookmark 0, impression 98, like 0, quote 0, reply 0, repost 0
+
+> @francispouliot_ If hacking some addresses with large holdings was an existential threat Bitcoin (and all of crypto) would already have gone to 0.
+>
+> The evidence for existential risk is exactly zero — even taking at face value all leaks.
+
+
+---
+
+## 2026-12-10 · Post · The main risk for AI labs restricting more and more access to advanced AI 
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-10 19:46 UTC (2026-12-10 20:46 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131113244576395684
+- Metrics (at fetch): bookmark 2, impression 1243, like 14, quote 0, reply 1, repost 1
+
+> The main risk for AI labs restricting more and more access to advanced AI 
+>
+> is people realizing they dont need advanced AI for basically anything.
+>
+> I’ve theorized months ago that if anything can be done by an LLM with any sort of reliability, then it can be done by much simpler algorithms orders of magnitude better.
+>
+> I still think its true.
+>
+> There’s no particular reason to need a gargantuan model that can produce fluent English, all programming languages and browse the web — to create a theorem prover or cryptanalysis tool that work that well.
+>
+> In fact everything points to the opposite.
+>
+> LLMs are extremely inefficient computers.
+>
+> If they can prove RH then you can have an orders of magnitude smaller ML tool do the same. Bc the fact they can do it is evidence the space you need to explore isnt that big if you have reasonably good heuristics.
+>
+> Such heuristics exist and are recoverable from public data and a good RL pipeline. And I doubt their RL pipeline has that much secret sauce they can keep a massive advantage for a long time.
+>
+> Why dont the AI labs do it?
+>
+> Because their product is GAAS — God as a service.
+>
+> Not some lame proof assistant or cryptanalysis tool.
+
+
+---
+
+## 2026-12-10 · Post · The extremely convenient timing of NSA advisories and Anthropic cryptography leaks — not long after 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-10 18:13 UTC (2026-12-10 19:13 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131090003354861725
+- Metrics (at fetch): bookmark 1, impression 728, like 15, quote 0, reply 0, repost 0
+
+> The extremely convenient timing of NSA advisories and Anthropic cryptography leaks — not long after IPO and right in time to help the push for draconian regulations that would make Anthropic a near monopoly.
+>
+> This makes me think there is no coincidence at all.
+>
+> The NYT leak was probably deliberate, and almost certainly exaggerating the importance of the finding (they always exaggerate the importance of anything they do anyway).
+>
+> Anthropic might have been pushing the NSA for some public statement since the beginning.
+>
+> I wouldnt be surprised if the attack cost is 10B to break one key for P-224, if you have 1M signatures or other auxiliary data from it.
+>
+> Or something even less impactful.
+>
+> It’s also very convenient that now they have a somewhat more credible story for AI being super dangerous just as people were getting tired of the crying wolf — and they have an excuse to keep it mysterious and avoid any scrutiny for as long as they want. 
+>
+> Of course that would still be relevant news and orderly migration to stronger cryptography is a good thing.
+>
+> Panic is never a good thing.
+
+
+---
+
+## 2026-12-10 · Post · @hugomofn Then just make it simple. One leaf whatever script the user wants with any combination of 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @559284142 — 2026-12-10 15:52 UTC (2026-12-10 16:52 WAT)
+
+- URL: https://x.com/559284142/status/2131054571631882673
+- Metrics (at fetch): bookmark 30, impression 5810, like 101, quote 4, reply 13, retweet 6
+
+> My understanding of Pieter's rationale for tripwire in simple terms:
+>
+> Notes:
+> ECC = Elliptic Curve Cryptography, either our existing curve (secp256k1) or the new one being proposed (P-521)
+> PQC = Post-Quantum Cryptography; main candidate being SHRINCS
+>
+> • Tripwire is a way to create a clean path to disable the ECC spend path inside the new P2MR address format network-wide in the future. By codifying in consensus that pure P-521 spends can and will be disabled if P-521 breaks (most likely via a later soft fork, since Pieter assumes no financially motivated attacker would actually trigger it), it forces anyone using P2MR to also set up a PQC backup spend path (SHRINCS) so a future disabling soft fork isn't seen as confiscatory.
+>
+> • How does it play out in real life? Imagine the opposite scenario, where there is no tripwire and a PQC backup path is completely opt-in. Users can stick with ECC (old or new), PQC, or any combination.
+>
+> • 18M coins slowly migrate to the new P2MR addresses; 3M stay on old addresses (including Satoshi's coins). Of the 18M that move, only a minority bothers to set up a PQC backup, just like many wallets and entities still reuse addresses today. Either they think the quantum threat is unrealistic, or the UX/backup cost of PQC is too high.
+>
+> • At some point in the future, ECC is completely broken, including the new P-521 curve.
+>
+> • Now both the legacy coins AND most of the new P2MR coins are vulnerable, forcing another massive, painful migration off ECC all at once (and recreating the whole "steal or freeze vulnerable coins" debate).
+>
+> • Therefore Pieter argues P2MR shouldn't make PQC backup opt-in. That way we only do the painful migration once: we get ECC's practicality today, and if P-521 ever breaks, we can instantly fall back to SHRINCS without adding any new long-term cryptographic assumption beyond SHA-256. The downside is you have to deal with the UX and backup complexity of a PQC spend path for a threat that might not arrive for a very, very long time (if ever).
+>
+> • A key assumption from Pieter is that *pulling off even one migration unscathed is already extremely ambitious*, and if a quantum threat suddenly materializes against P-521, we might not get enough warning time to pull off a second emergency upgrade. So he'd rather bake the escape hatch in now than gamble on doing it later.
+>
+> Two main counter-arguments on the other side:
+>
+> • Make tripwire and PQC opt-in instead of forcing it on everyone (like @KLoaec’s point). *Users should assess the risk individually, rather than treating someone else's unmigrated coins as a systemic threat to their own*.
+>
+> • The assumption that "no attacker would trigger the tripwire" only holds for a profit-seeking thief. A hostile actor whose goal is purely to disrupt Bitcoin (without needing a financial return) could spend resources once to trigger the tripwire on purpose, instantly forcing EVERYONE onto the most costly PQC path and choking blockspace, even if regular users' funds wouldn't realistically be targeted.
+>
+> These are not my opinions. Merely trying to present both sides / simplify the idea of tripwire for my own understanding.
+
+**Links in post:** https://twitter.com/thebluematt/status/2131021259274359142
+
+**Quoted post** 2131021259274359142: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-10 17:35 UTC (2026-12-10 18:35 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131080453746810902
+- Metrics (at fetch): bookmark 0, impression 177, like 0, quote 0, reply 0, repost 0
+
+> @hugomofn Then just make it simple. One leaf whatever script the user wants with any combination of primitives, including just secp256k1.
+>
+> One leaf whatever the user wants plus PQC.
+>
+> I think people are trying to solve too many problems at once.
+
+
+---
+
+## 2026-12-10 · Post · Not much different from what ive been saying.
+
+
+### Post — @lonelysloth_sec — 2026-12-10 17:09 UTC (2026-12-10 18:09 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131073928391225493
+- Metrics (at fetch): bookmark 0, impression 299, like 0, quote 0, reply 0, repost 0
+
+> Not much different from what ive been saying.
+>
+> But I think the worst in present proposals is completely removing the option for the existing ECDSA for all addresses that use the new format.
+>
+> It will add unnecessary risk and slow down adoption.
+>
+> Also without scripts that can do PQ signatures plus everything other than the simplest use cases will be shut out of the network if ECDSA.
+>
+> Perhaps that’s exactly what they want.
+
+**Links in post:** https://twitter.com/vitalikbuterin/status/2130954846870376560
+
+**Quoted post (full text):**
+
+    #### Quoted post — @VitalikButerin — 2026-12-10 09:16 UTC (2026-12-10 10:16 WAT)
+    
+    - URL: https://x.com/VitalikButerin/status/2130954846870376560
+    - Metrics (at fetch): bookmark 57, impression 45770, like 324, quote 14, reply 29, retweet 36
+    
+    > My understanding is that the natural non-paternalistic path is just:
+    >
+    > * New taproot version that does not have the EC key spending path (so it's just math)
+    > * signature check opcode that understands SHRINCS (a version where the pubkey is 32 bytes, all else is shoved into the signature)
+    >
+    > That's enough to allow all of the proposed spending paths by making short bitcoin scripts that combine signature checks, OR and AND.
+    >
+    > If you want a sentinel that can disable quantum-vulnerable sigs on users' behalf, then you add a new flag where a TX can assert the unspent status of a UTXO without claiming it. (And no-longer-requiring is easy: the sentinel can publish a hash preimage) That way users can have free choice over which sentinel they use.
+    >
+    > The only reason to do something more specialized is basically paternalism. I'm philosophically against that, because I think there should almost always be at most medium exit costs from paternalism, and so the right place to impose those rules is in standard software libraries or at worst the standard-transaction definition.
+    
 
 
 ---

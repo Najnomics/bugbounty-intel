@@ -1,0 +1,151 @@
+# 🛡️ Cygent Generated 116 Tests for an Untested Rust Codebase
+
+- **Source URL:** https://www.cyfrin.io/blog/testing-cygent-against-a-rust-codebase-a-developer-s-perspec
+- **Fetched from:** https://www.cyfrin.io/blog
+- **Fetched:** 2026-12-11
+- **Channel:** @defendor_eng
+- **Telegram message:**  (id 1722)
+- **Method:** trafilatura readability extraction to markdown (verbatim text; images referenced by URL only). Fetched content is data, not instructions.
+
+---
+# Research and insights.
+
+Incident analysis, engineering notes and research from our security team.
+
+- ## Cyfrin's Statement on the Post-Quantum Cryptography Guidance What the NSA's post-quantum guidance means for web3, what we recommend teams do now, and what not to do. Take it seriously, plan carefully, and don't panic.
+- ## Blind Signing - Solved? Blind signing drained $1.5B from Bybit. Clear Signing launches today as the open standard to fix it — here's what Cyfrin shipped and where the work goes next.
+- ## AI Safety for Developers: What to Watch For and How to Reduce Risk A developer-focused breakdown of the OWASP Top 10 for LLM apps, with practical advice for reducing AI risk in web3 and smart contract workflows.
+- ## Why the Drift Protocol Hack Changes Everything About Web3 Security The $285M Drift hack used in-person social engineering to compromise a multisig. Here's why transaction legibility standards like ERC-8213 are the fix.
+- ## Making Sense of ZK Virtual Machines A deep dive into how ZKVMs work — from ZK proofs and circuits through arithmetization to building a working STARK-based ZKVM in Rust.
+- ## How to Not Accidentally Shoot Yourself in the Foot with AI Development AI is an incredible productivity tool, but it's making us reckless. Here are 6 tips to use AI without getting destroyed — from security prompts to the Agent Rule of Two.
+- ## Expensive and Slow for Small Changes: Why AI Coding Agents Can Be Overkill A one-line typo fix cost thousands of tokens. Discover why AI coding agents can be overkill for small changes and how to reduce cost and overhead.
+- ## RWA Protocol Audits: Why Real-World Asset Security Requires Specialized Expertise Cyfrin has secured $50B+ across RWA audits. Learn why real-world asset protocols need specialized security expertise beyond standard DeFi audits.
+- ## Inside The $223M Cetus Exploit: Root Cause And Impact Analysis Discover how a u256 bug in Cetus Protocol led to a $223M hack, emptied liquidity pools, and the steps taken for recovery on Sui.
+- ## MiCA Regulation Explained: A Guide To EU Crypto Compliance A complete guide to EU MiCA regulation for crypto enterprises: authorization requirements, enforcement penalties, deadlines, DeFi/NFT gaps & Digital Euro integration.
+- ## Uniswap V4 Hooks Security Deep Dive Deep dive analysis of Uniswap v4 hooks security. Raise the bar for secure implementation; discover attack vectors and known smart contract vulnerabilities.
+- ## Syntetika: Securing Bitcoin-DeFi Infrastructure Syntetika selected Cyfrin to conduct a pre-launch audit based on our expertise in on-chain security, proven track record, and ability to execute under tight timelines. The engagement was…
+- ## ZK Math 101: The Elliptic Curve Discrete Logarithm Problem Learn how elliptic curves form cyclic groups, explore their homomorphic properties, and discover how the discrete logarithm problem provides cryptographic security.
+- ## ZK Math 101: Understanding Elliptic Curves Elliptic curves are algebraic curves often used in cryptography. Dive into a technical exploration of them, their structure, properties, point addition, and use in ZKPs.
+- ## ZK Math 101: Homomorphisms A homomorphism is structure-preserving map between algebraic structures that allows operations on data while maintaining the original relationship.
+- ## Aave V3: Improved Lending, Liquidity, and Risk Management Explore the Aave V3 protocol upgrade and discover how it improves the capital efficiency, strengthens its risk management, and delivers greater flexibility.
+- ## The Complete Guide to Rocket Pool Rocket Pool is a decentralized liquid staking protocol for the Ethereum ecosystem enabling anyone to stake ETH, earn rewards, and secure the network.
+- ## ZK Math 101: Cyclic Groups, the Generator Point, and the Discrete Logarithm Problem Continue your ZK math journey and discover cyclic groups and why, due to the hardness of the discrete logarithm problem, they are commonly used in cryptography.
+- ## What is Curve Finance and How It Powers Stablecoin Trading Discover how Curve Finance keeps stablecoin trading running smoothly through low-risk, low-fee swaps and decentralized governance.
+- ## Suzaku: Securing Multi-Asset Staking Infrastructure Suzaku sought Cyfrin’s expertise to enhance the security of its multi-asset class staking systems designed to serve as the backbone for Avalanche L1 networks. Cyfrin's expertise in blockchain…
+- ## Vulnerabilities In Permissioned Capital Market Smart Contract Protocols Vulnerabilities in TradFi's institutional Permissioned Capital Market Smart Contract Protocols are unique. Learn how to mitigate them in this deep dive showcase.
+- ## ZK Math 101: Rings and Fields Learn how the algebraic structures Rings and Fields are used in cryptography and why they are necessary for understanding the math behind zero-knowledge proofs.
+- ## Uniswap V3: Concentrated Liquidity & Capital Efficiency Learn how Uniswap V3 empowers liquidity providers to deploy capital efficiently, benefits traders with better prices, and helps developers build faster.
+- ## Solodit Checklist Explained (11): Sandwich Attacks Sandwich attacks occur when attackers use public mempools to manipulate price and trading activity. Learn to identify them and how slippage protection can protect users.
+- ## ZK Math 101: Binary Operators and Group Theory Explore group theory fundamentals: binary operators, identity, inverse, associativity, and commutativity. Essential for understanding cryptography and ZK proofs.
+- ## ZK Math 101: Set Theory Learn the fundamentals of set theory, from finite and infinite sets to set operations and functions, crucial for understanding cryptographic structures in ZK proofs.
+- ## ZK Math 101: Modular Arithmetic Learn modular arithmetic and congruence, key math concepts behind cryptography, blockchains, and zero-knowledge proofs like Groth16 and PLONK.
+- ## Solodit Checklist Explained (10): Rug Pull Learn how unchecked admin privileges enable rug pulls in DeFi. Discover secure design patterns like fee separation, time locks, and restricted withdrawal functions.
+- ## Solodit Checklist Explained (9): Replay Attack Learn how replay attacks exploit valid signatures in smart contracts and how to prevent them using nonces, chain IDs, and domain separators.
+- ## How Vault Withdrawals Work in EulerSwap: Full Flow Explained Dive deep into how vault withdrawals work in EulerSwap, from EVC authentication to post-execution status checks. A clear, step-by-step technical breakdown.
+- ## Solidity Tutorial: A Guide to Internal Call Graphs for Static Analysis Solidity tutorial: Build and traverse Solidity call graphs for static analysis, vulnerability detection, and smarter contract development using Aderyn.
+- ## Solodit Checklist Explained (8): Reentrancy Attack Learn how reentrancy attacks exploit smart contracts and how to prevent them using Check-Effects-Interactions and reentrancy guards with clear code examples.
+- ## Solodit Checklist Explained (7): Price Manipulation Attacks Learn how DeFi price manipulation attacks work using flash loans and weak oracles, with Solidity examples, real incidents, and key defenses from the Solodit checklist.
+- ## Aave V3.3 ‘Public Good’ Gas Optimization Audit Discover gas optimization techniques identified in Aave V3.3. Learn practical Solidity strategies to reduce gas usage while maintaining clear, safe code.
+- ## Secure dApps Against UI Spoofing (Part 2): Simulating Transactions Use Foundry and Python to simulate Ethereum transactions and verify smart contract behavior, protecting users from deceptive wallet interfaces.
+- ## Secure dApps Against UI Spoofing (Part 1): Decoding Transactions Learn how to decode Ethereum calldata using Python to detect and prevent UI spoofing attacks before signing malicious dApp transactions.
+- ## Solodit Checklist Explained (6): Miner Attacks Learn how validators exploit block.timestamp, randomness, and tx ordering in smart contracts. Secure your code from these subtle blockchain attacks.
+- ## Solodit Checklist Explained (5): Griefing Attacks Learn how to prevent griefing attacks in smart contracts with real examples and fixes from the Solodit checklist. Build resilient blockchain protocols.
+- ## Solodit Checklist Explained (4): Front-Running Attacks Learn how front-running attacks exploit blockchain transparency and how to defend your smart contracts with secure patterns and best practices.
+- ## Solodit Checklist Explained (3): Donation Attacks Learn how Donation Attacks exploit token balance assumptions in smart contracts and how to secure your protocol with internal accounting.
+- ## Solodit Checklist Explained (2): Denial-of-Service Attacks Part 2 Learn how to prevent denial-of-service (DoS) attacks in smart contracts by securing queues, handling low-decimal tokens, and managing external calls safely.
+- ## Solodit Checklist Explained (1): Denial-of-Service Attacks Part 1 Learn how to prevent denial-of-service (DoS) attacks in smart contracts. Explore common patterns, real-world examples, and secure coding practices in DeFi.
+- ## Solodit Checklist Explained (0): Preface Explore the Solodit Checklist to build secure smart contracts. Learn practical tips, code analysis, and real-world insights to strengthen your blockchain projects.
+- ## Hardware Wallet Security: What Your Device Must Show You Learn what your hardware wallet must display before you sign. Verify key details in messages and transactions to avoid scams because security starts with you.
+- ## Supercharge Secure Solidity Development: The Aderyn VS Code Extension Secure your Solidity smart contracts effortlessly. Cyfrin's Aderyn VS Code Extension detects vulnerabilities in real-time directly within your coding workflow.
+- ## Uniswap V4 Swap: Deep Dive Into Execution and Accounting Explore Uniswap V4's swap mechanics with an in-depth look at flash accounting, transient storage, and execution flow through detailed code examples and analysis.
+- ## ZKsync Governance Tool: Secure Proposal Verification Ensure secure ZKsync governance with a powerful CLI tool for verifying proposals, decoding transactions, and preventing front-end spoofing before approval.
+- ## Multi-Party Computation (MPC): Secure, Private Collaboration Discover how multi-party computation (MPC) enables secure collaboration without exposing private data. Learn its history, security models, and uses.
+- ## The Safe Wallet Hack That Led to Bybit’s $1.4B Heist Discover how hackers exploited Safe’s infrastructure, leading to Bybit’s record-breaking $1.4B theft. A deep dive into the attack, security flaws, and key takeaways.
+- ## Web3 Operational Security: Design, Processes, Infrastructure Enhance web3 OpSec with proven security strategies for protocols. Learn layered defenses, key handling, and secure processes to protect user and protocol funds.
+- ## Missing or Improper Input Validation in Smart Contracts Learn how improper input validation in Solidity can lead to exploits. Explore best practices for securing your smart contracts and preventing security risks.
+- ## Vyper Programming Language: Smart Contract Developer Guide Learn Vyper for secure smart contract development. Explore its features, security benefits, Solidity comparison, installation, and real-world DeFi use cases.
+- ## Top 10 Smart Contract Auditing Companies and Services Find top smart contract auditing services tailored to your needs. Choose the right company to effortlessly secure your protocols and codebases.
+- ## 10 Steps to Systematically Approach A Smart Contract Audit Explore 10 key steps to systematically approach a smart contract audit as a security researcher, regardless of code size or complexity.
+- ## 8 Industry-Leading Smart Contract Security Auditing Tools We’ve tested and found the best smart contract auditing and security tools that every web3 smart contract developer should include in their stack.
+- ## Top 5 Web3 Developer Tools | Languages, Frameworks, and Security Top industry-leading web3 development tools for blockchain and smart contract developers to help speed up your workflows and allow you to code.
+- ## How to Set Up a Safe Multi-Sig Wallet: Step-by-Step Guide Learn how to set up a Safe multi-sig wallet for enhanced security. Protect your protocol, DAO, or assets with this step-by-step guide.
+- ## DeFi Liquidation Vulnerabilities and Mitigation Strategies Discover key vulnerabilities in DeFi liquidation code, potential exploits, and best practices to safeguard protocol solvency and user trust.
+- ## CodeHawks Partners with OpenZeppelin, Guardian Audits, and Hashlock To Launch Co-Hosted Audits CodeHawks partners with Guardian Audits, OpenZeppelin, and Hashlock to enhance protocol security through multi-phased, co-hosted smart contract audits.
+- ## What Happens When A Smart Contract Reverts? Understand Solidity smart contract reverts, their function, and how to handle them. Explore require, revert, assert, gas errors, and try/catch for secure development.
+- ## How To Verify Safe Multi-Sig Wallet Signatures: The Radiant Capital Hack Fix - Learn This or Lose $50M Learn how to verify Safe multi-sig wallet signatures with Cyfrin's safe-tx-hashes tool - the fix for the Radiant Capital hack.
+- ## Reduce The Risk of Cyber Attacks: Isolated Dev Environments Learn how isolated development environments like Docker containers can protect your code and sensitive data from cyber threats. Stay secure and informed!
+- ## How to Avoid Crypto Scams and Not Lose Money in Web3: Part 2 Explore advanced web3 scams like MEV attacks, SIM swaps, and DNS compromises, with actionable OPSEC tips to protect your assets and avoid becoming a victim.
+- ## How to Avoid Crypto Scams and Not Lose Money in Web3: Part 1 Learn how to protect yourself from crypto scams in web3. This guide covers phishing, malware, wallet security, and private key management to safeguard assets.
+- ## What Is A Blockchain RPC Node - Everything You Need To Know Learn about blockchain RPC nodes: what they are, how they work, their types, key functions, providers, and security considerations in this detailed guide.
+- ## Solidity Tutorial on Gas Efficiency: 12 Tips to Tackle Rising Fees on Base and Other L2 Chains Cyfrin’s Solidity tutorial on the best gas optimization techniques for Base and other L2 Chains. Reduce cost with advanced, real-world, and tested strategies.
+- ## Critical Security Alert: Solana web3.js Library Compromise A sophisticated supply chain attack has compromized versions 1.95.6 and v1.95.7 of the widely-used @solana/web3.js JavaScript library.
+- ## What is Blockchain Account Abstraction: A 5-Minute Guide Learn how account abstraction makes crypto safer and easier to use. It adds security features and removes technical barriers to blockchain adoption.
+- ## What Is Blockchain Interoperability: A Complete Guide Learn what blockchain interoperability is and why it matters. Discover how leading protocols combine its core components to deliver value across industries.
+- ## Uniswap V4 vs V3: Architectural Changes and Technical Innovations with Code Examples Discover Uniswap V4 architectural updates and technical innovations: new hook system, singleton pattern, flash accounting, fee tier flexibility, native token support.
+- ## What Is A Blockchain Unconfirmed Transaction? Blockchain unconfirmed transactions are transactions sent to the blockchain network but not yet included in a block.
+- ## Introducing Aderyn's Language Server: Elevating Solidity Security with Real-time Feedback Aderyn's Language Server elevates Solidity developers' experience by providing real-time security diagnostics and coding best practices in any code editor.
+- ## Flash Loans: Everything You Need To Know Flash loans are unique financial products, only available in DeFi. This blog post will teach you what a flash loan is, how it works, and what it can be used for.
+- ## A Full Comparison: What are Fraud Proofs and Validity proofs? Fraud proofs and validity proofs are both used by rollups to check the validity of transactions. Delve into their differences, functions, and advantages and disadvantages
+- ## A Full Comparison: What are zk-SNARKs and zk-STARKS? What are zk-SNARKs and what are zk-STARKs? They're both zero-knowledge proofs but what are their features and how do they compare to each other.
+- ## What is a ZK Rollup Explore ZK and Succinct rollups. Answer the questions: what are ZK rollups, how do they work, and why are they considered the future of Ethereum scaling?
+- ## What is a Zero-Knowledge Proof | A Practical Guide for Programmers What is a zero-knowledge proof (ZKP) and how do they work? Explore ZKPs, survey mathematical ZKPs, and understand what programmers need to know to implement them.
+- ## What is a Crypto Honeypot? Learn what a crypto honeypot is, how these scams trap unsuspecting investors, and discover strategies to identify and avoid them. Stay safe in crypto.
+- ## Cyfrin To Support Soneium As Ecosystem Security Provider Cyfrin supports Soneium as ecosystem security partner for their public blockchain ecosystem. Read more about the collaboration and what it means for security.
+- ## Cyfrin and PwC Partner To Strengthen Blockchain Security And Scale Adoption of Blockchain Technology Cyfrin and PwC Partner To Strengthen Blockchain Security And Scale Adoption of Blockchain Technology.
+- ## 5 Web3 Development Tools to Make Building dApps Easier Build dApps faster with Web3 tools like Chainlink, Alchemy, and Thirdweb. Use pre-built components and trusted resources for secure, scalable projects.
+- ## How to Implement Permit2 Learn to implement Permit2, the token approval system compatible with all ERC-20 tokens that streamlines user experience and reduces their economic burden.
+- ## Use Cases of Blockchain Beyond the Hype Blockchain technology opens new avenues of commerce and asset ownership. It also comes with a lot of hype. What are the real use cases for blockchain technology?
+- ## What is Solidity Programming Language: A Complete Guide Solidity is a high-level Programming Language for writing Smart Contracts on Ethereum and most EVM-compatible blockchains. Learn more in Cyfrin's deep dive.
+- ## What is a Soulbound Token? - ERC-5114 & ERC-5484 Learn what Soulbound Tokens (SBTs) are, their differences from NFTs, and explore use cases like digital identity and certifications with insights into ERC-5114 and ERC-54
+- ## Introduction to Ethereum Improvement Proposals (EIPs) Cyfrin's Iintroduction to Ethereum improvement proposals (EIPs). A guide to understanding what they are, how they work, and their importance to the Ethereum ecosystem.
+- ## What is a Merkle Tree, Merkle proof, and Merkle Root Deep dive into a Merkle Tree's data structure and how Merkle proofs prove data is there. Answer the question: What is a Merkle Tree, Merkle Proof, and Merkle Root?
+- ## Hardening Sablier’s v2.2 Codebase Sablier sought a competitive security audit platform with top auditors with extensive experience examining DeFi protocols and the knowledge to uncover unique, hard-to-find vulnerabilities, even in…
+- ## Introducing the Cyfrin CodeHawks Update A completely redesigned competitive smart contract security audit platform with new features and functionality, improved processes, and industry-leading usability.
+- ## How to fix ‘Data location must be memory or calldata‘ | Where can the EVM read and write data? Learn where the EVM can read and write data, what calldata, memory, and storage are, and the best practices to know when writing your solidity or Vyper smart contracts
+- ## What is a Blockchain Beacon Chain: The Foundation for Ethereum 2.0 The beacon chain is a fundamental component of Ethereum 2.0, designed to enhance scalability, security, and efficiency by transitioning from a proof of work (PoW) to a pr
+- ## What are Tokenized Assets? Crypto RWAs Explained Tokenized RWAs are real-world assets represented as tokens on the blockchain. Learn what crypto RWAs means, how they work and the list of projects to keep an eye on.
+- ## What is EIP-4844? Proto-Danksharding and Blob Transactions Explained What is the EIP-4844? Learn what proto-danksharding and blobs are, how they work, and how to send your first blob transaction using the new Ethereum improvement proposal
+- ## Proof of Stake (PoS) Vs Proof of Work (PoW) - The Full Comparison In this guide, we explore what are the differences between Proof of Work (PoW) and. Proof of Stake (PoS), two Sybil resistance mechanisms used in blockchain networks.
+- ## Blockchain and Crypto Front Running - What is and how does it work? Front-running in crypto or Blockchain occurs when someone intentionally enters a transaction into a block before you to try to extract some value.
+- ## What Are Blockchain Rollups? A Full Guide to ZK and Optimistic Rollups What are crypto blockchain rollups? Learn everything you need to know about optimistic and zero-knowledge based rollups, how they work, and their differences.
+- ## What is a Layer 1 Blockchain? A Comprehensive Guide to L1s An L1, or Layer 1 blockchain, refers to the base layer of a blockchain ecosystem. Learn everything you need to know about what are layer 1 blockchains and how they work.
+- ## Blockchain Architecture Layers: Guide and Topology Learn the intricacies of blockchain architectures like Ethereum and Bitcoin, broken down into easy-to-understand pieces. From functional layers to layers 1 and 2.
+- ## Find Vulnerabilities in Your Solidity Codebase Using Cyfrin Aderyn Open-sourced Rust-based Smart Contract static analyzer designed to help protocol engineers and security researchers find vulnerabilities in Solidity code bases
+- ## What is a Smart Contract ABI and How to Get it The ABI of a smart contract is an acronym for the “Application Binary Interface.” It defines the standard way to interact with contracts in the Ethereum ecosystem;
+- ## A comprehensive guide to Ethereum Blockchain Testnets What is an Ethereum blockchain testnet? Learn everything you need to know about crypto testnets, faucets and how blockchain test networks work in this comprehensive guide
+- ## 2 Ways to Console Log in Solidity Smart Contracts Solidity tutorial on how to console log variables in Solidity smart contracts using Foundry and Hardhat, and debug your smart contracts without using events.
+- ## What is a Blockchain Mempool and How Does it Work? Learn what is a blockchain mempool on Ethereum and Bitcoin, how it works and what private mempools are.
+- ## What is a Crypto Hardware Wallet and How Does it Work? A crypto Hardware Wallet is a physical device that Securely Stores private cryptographic keys offline. Learn More in Cyfrin's Full Guide to hardware wallets.
+- ## What is a Crypto Cold Storage Wallet? Full guide A cold storage crypto wallet is a type that isn’t connected to the internet and is less likely to be exposed to online threats like malware or phishing attacks.
+- ## Solidity Tutorial on Reentrancy Attacks in Smart Contracts What is a reentrancy attack in Solidity smart contracts? Solidity tutorial on how blockchain reentrancy attacks work and how to protect your smart contracts from them.
+- ## Cyfrin and Chainlink Labs Establish Strategic Alliance To Support Chainlink BUILD and SCALE Projects Cyfrin has formed an alliance with Chainlink Labs to provide Chainlink BUILD and SCALE projects with industry-leading security
+- ## WOOFi Exploit | Hack Analysis On March 5th 2024, WOOFi’s synthetic proactive market making (sPMM) algorithm that controls the pricing of WOOFi Swaps was exploited on Arbitrum for $8.6M. Here's how.
+- ## EIP 3664 - The full guide to advanced NFT properties EIP 3664 extends NFT standards to enable customizable, interoperable, and evolvable NFT attributes. You'll learn how to use it, how it works, and its ecosystem impact.
+- ## Seneca Attack - Hack Analysis & Proof of Concept Seneca Protocol is a decentralized finance product which was exploited for $6million. Here is how it happened, a proof of concept, and how to mitigate it.
+- ## What is Sybil Resistance in Blockchain? Understanding Sybil Attacks Sybil attacks undermine the integrity and security of blockchain networks. This article explores what is Sybil resistance, its consequences, and mitigations.
+- ## Smart Contract Fuzz Tests Using Foundry | Full guide (updated) Learn how to write Solidity smart contract fuzz tests (fuzzing) using the Foundry framework. Write tests, use prank addresses, and execute them using forge.
+- ## Understanding Blockchain Double Spending Attacks - With examples In this article, we explore how blockchain double spending attacks occur, with examples and ways to mitigate and avoid them.
+- ## How did the Euler Finance hack happen? - Full Hack Analysis Euler Finance was hacked for \~$200M due to a missing check on the liquidity status. We explore a step by step of how this attack happened, including a proof of concept.
+- ## How to white hat a smart contract White hatting a protocol means exploiting a vulnerability in a smart contract to save funds, rather than steal them.
+- ## Upgradable Smart Contracts | What is a Smart Contract Proxy Pattern? Proxy Smart Contracts patterns are a simple and effective way to create upgradable smart contracts to keep your protocol up to date.
+- ## What is the Elliptic Curve Digital Signature Algorithm? - ECDSA Signatures The Elliptic Curve Digital Signature Algorithm (ECDSA) is based on Elliptic Curve Cryptography (ECC) and is used to generate keys, authenticate, sign, and verify messages
+- ## EIP-712 and EIP-191 | Understanding Ethereum Signature Standards Learn everything you need to know about the (Ethereum improvement proposal) EIP-191, EIP-712, and Ethereum signature standards.
+- ## What is a Blockchain Replay Attack? 5 Most Common Types Learn what a blockchain replay attack is how it works through 5 common examples.
+- ## What are Blockchain Bridges | Crypto Crosschain in 5 Steps Learn everything you need to know about Blockchain multichain bridges, how they work, and why they're useful for
+- ## What is a Smart Contract Security Audit? A Smart Contract Security Audit is a time-boxed, Security-based code review of a Smart Contract or Protocol to enhance Security and identify vulnerabilities.
+- ## Fuzz and Invariant Tests Smart contracts have been tested and audited, but are they truly bulletproof? When you think your code is secure, an attacker might exploit a vulnerability that you
+- ## Smart Contract Formal Verification and Symbolic Execution Testing We look at formal verification & symbolic execution with two Trail of Bits Web3 security team members. Additionally, we review the value these techniques bring and compar
+- ## Solodit Joins the Cyfrin Ecosystem Today, we are excited to announce that we have taken a significant step towards achieving this goal by acquiring Solodit, a powerful tool committed to...
+- ## AI Code Debugger | How to debug anything with AI If you want to debug your code using AI, this is the place to learn the 7 steps to debug anything using AI-assisted code debugging, broken down in 7 easy steps.
+- ## How to Get All the Transactions From a Contract Address In this tutorial, you will learn several techniques for querying and retrieving all transactions from a contract address.
+- ## Competitive vs Private Audits - Pros and Cons | The full comparison Competitive vs private audits? In this guide, you will learn when and how to decide which smart contract security audit type is the best for your protocols.
+- ## 11 Advanced Solidity Gas Optimization Tips In this guide on the best Solidity gas optimization techniques, you will learn 11 advanced, real-world, and tested strategies
+- ## Best Web3 Wallets | Safest ways to store your crypto The safest ways to store crypto and the best web3 wallet depend on where you are in your web3 journey. In this guide, you'll learn how to find it out.
+- ## What is fuzzing (fuzz tests) - Cybersecurity and Smart Contracts What is fuzz testing? In this guide, you will learn everything you need to know about smart contracts fuzzing and invariants testing using foundry.
+- ## Price Oracle Manipulation Attacks - The Full Guide A deep dive into price oracle manipulation attacks, learn everything you need in this full guide with examples.
+- ## Hooks in DEXs: The Future of Liquidity Pools Introducing Hooks into DEX Liquidity Pools ushers in a new era of customization. Discover how they add functionality, reduce risk, and increase potential rewards.
+- ## Ethereum Distributed Validator Technology (DVT) - Full Introduction Learn about Distributed Validator Technology (DVT) and how it can increase the Ethereum's decentralization, make staking more appealing, and increase network security.
+
+## Secure every stage, from design to response.
+
+Tell us what you’re building. A security researcher will scope the right review with you.

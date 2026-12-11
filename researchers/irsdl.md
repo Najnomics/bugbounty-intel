@@ -61,3 +61,11 @@ _Auto-maintained from `harness/findings.jsonl`. 3 finding(s). Full verbatim post
 - Threads: [`posts/irsdl/2026-12-09-2130458533615513915.md`](../posts/irsdl/2026-12-09-2130458533615513915.md), [`posts/irsdl/2026-12-09-2130605104302547389.md`](../posts/irsdl/2026-12-09-2130605104302547389.md), [`posts/irsdl/2026-12-09-2130591108094656856.md`](../posts/irsdl/2026-12-09-2130591108094656856.md)
 - Tools/writeups: iis-shortname-scanner, YSoNet v2026.12.1, machine-keys post, iis2bleed — under `writeups/irsdl/`
 
+
+## 2026-12-11 run additions
+
+### CVE-2026-105519 (IIS OOB, exploited, KEV) + NemesIIS detection/short-name notes
+- Second IIS bug found by Microsoft while investigating NemesIIS; requires Forms auth + config-based access restrictions (CVSS 8.1). irsdl bets on cookieless again; notes 142748 patch removed the UTF-8 chars reaching the VB file, so 105519 is different.
+- NemesIIS: long PoC paths can be shortened with 8.3 names; Request Filtering should OR triple-dot and the UTF-8 chars; short-name enum still works with `OPTIONS` (HTTP.sys). IIS2bleed race hard to win in a default lab.
+- Posts: [`2131111828361195855`](../posts/irsdl/2026-12-10-2131111828361195855.md), [`2131130057817297324`](../posts/irsdl/2026-12-10-2131130057817297324.md), [`2131080635347615829`](../posts/irsdl/2026-12-10-2131080635347615829.md), [`2131132131346960492`](../posts/irsdl/2026-12-10-2131132131346960492.md), [`2131110301659533409`](../posts/irsdl/2026-12-10-2131110301659533409.md), [`2131141437727121718`](../posts/irsdl/2026-12-10-2131141437727121718.md), [`2131146184140156973`](../posts/irsdl/2026-12-10-2131146184140156973.md).
+- Writeups: `writeups/irsdl/msrc-oob-iis-cve-2026-105519-guidance.md`, `cert-eu-2026-024-iis-dotnet-httpsys.md`, `bleepingcomputer-iis-oob-cve-2026-105519.md`, `talos-oob-cve-2026-105519.md`, `azure-waf-cve-2026-105519-mitigations.md`, `dinosn-cve-2026-142748-nemesiis-detections.md`, plus edge-device news (`thn-*`, `csn-apache-httpd-14-flaws.md`). Failed: Citrix CTX697390 KB (JS-only, no text), Reddit r/Citrix thread (HTTP 403).

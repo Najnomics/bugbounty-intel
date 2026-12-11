@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12830 reports)
+# HackerOne disclosed reports by weakness (12834 reports)
 
 
 ## Unspecified (1284)
@@ -3235,7 +3235,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (719)
+## Improper Access Control - Generic (720)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3956,6 +3956,7 @@
 - [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
 - [4084896](reports/2026/4084896.md) user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces — nextcloud — medium —  — Improper Access Control - Generic
 - [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
+- [3838598](reports/2026/3838598.md) Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -4677,7 +4678,7 @@
 - [3829030](reports/2026/3829030.md) Debug Deep Link Abuse Allows Repeated Forced Logout and Application Disruption — yelp — low —  — Violation of Secure Design Principles
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
 
-## Improper Authentication - Generic (676)
+## Improper Authentication - Generic (677)
 
 - [1328546](reports/2022/1328546.md) Incorrect authorization to the intelbot service leading to ticket information — tiktok — critical — $15,000 — Improper Authentication - Generic
 - [976603](reports/2021/976603.md) Ability to DOS any organization's SSO and open up the door to account takeovers — superhuman — high — $10,500 — Improper Authentication - Generic
@@ -5355,6 +5356,7 @@
 - [4180338](reports/2026/4180338.md) Unauthenticated API Writes  to Full IBM Software Access — ibm — critical —  — Improper Authentication - Generic
 - [3883702](reports/2026/3883702.md) DNS Rebinding Enables Unauthorized MCP Tool Access — ibm — critical —  — Improper Authentication - Generic
 - [3883762](reports/2026/3883762.md) DNS rebinding vulnerability allows browser-based control of database management tools — ibm — critical —  — Improper Authentication - Generic
+- [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
 
 ## Cross-site Scripting (XSS) - Reflected (525)
 
@@ -5884,7 +5886,7 @@
 - [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 
-## Uncontrolled Resource Consumption (512)
+## Uncontrolled Resource Consumption (513)
 
 - [183356](reports/2016/183356.md) Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
 - [181828](reports/2016/181828.md) Segfault in mruby, mruby_engine and the parent MRI Ruby due to null pointer dereference — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
@@ -6398,6 +6400,7 @@
 - [4059744](reports/2026/4059744.md) Anonymous API Rate Limit Bypass via X-Forwarded-For — weblate — medium —  — Uncontrolled Resource Consumption
 - [4105212](reports/2026/4105212.md) CPU Exhaustion via Crafted TOML Files in translation-finder — weblate — medium —  — Uncontrolled Resource Consumption
 - [4260611](reports/2026/4260611.md) Quadratic-time parsing of an FTP PASV reply can stall curl — curl — high —  — Uncontrolled Resource Consumption
+- [3989292](reports/2026/3989292.md) Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak — security — medium —  — Uncontrolled Resource Consumption
 
 ## Cross-site Scripting (XSS) - Stored (476)
 
@@ -7684,7 +7687,7 @@
 - [4081135](reports/2026/4081135.md) Privilege escalation via unfiltered role restoration in project backup import — weblate — critical —  — Privilege Escalation
 - [4004074](reports/2026/4004074.md) Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAccessible() classifies the admin target via IP-gated isAdmin() — nextcloud — medium —  — Privilege Escalation
 
-## Business Logic Errors (358)
+## Business Logic Errors (359)
 
 - [894569](reports/2020/894569.md) An attacker can run pipeline jobs as arbitrary user — gitlab — critical — $12,000 — Business Logic Errors
 - [307239](reports/2018/307239.md) Double Payout via PayPal — coinbase — critical — $10,000 — Business Logic Errors
@@ -8044,6 +8047,7 @@
 - [3943436](reports/2026/3943436.md) Unauthenticated attacker can book appointments at arbitrary times, including outside availability and in the past — nextcloud — low —  — Business Logic Errors
 - [4004290](reports/2026/4004290.md) Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation — nodejs — low —  — Business Logic Errors
 - [4179257](reports/2026/4179257.md)  Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart — solidus — medium —  — Business Logic Errors
+- [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
 
 ## Memory Corruption - Generic (308)
 

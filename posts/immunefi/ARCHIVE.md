@@ -1,11 +1,156 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 139
-- Conversations/threads: 107
+- Posts in this file: 145
+- Conversations/threads: 111
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Thread · AI is finding vulnerabilities everywhere, cryptography included. But @aszepieniec still hasn't seen 
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-10 16:18 UTC (2026-12-10 17:18 WAT)
+
+- URL: https://x.com/immunefi/status/2131060905442234785
+- Metrics (at fetch): bookmark 3, impression 2197, like 16, quote 1, reply 6, repost 5
+
+> AI is finding vulnerabilities everywhere, cryptography included. But @aszepieniec still hasn't seen a catastrophic break, and explains why.
+>
+> "A lot of that kind of result [...] that is an attack on paper, (is) interesting to theoreticians but for practitioners not so much."
+>
+> From Immunefi Roundtables Ep. 01.
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2131060866250608640/img/kUgE02isZl0WyrF-.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-10 16:18 UTC (2026-12-10 17:18 WAT)
+
+- URL: https://x.com/immunefi/status/2131060917354033364
+- Metrics (at fetch): bookmark 0, impression 367, like 2, quote 0, reply 0, repost 0
+
+> Full episode: https://x.com/immunefi/status/2130335097635197121
+
+**Links in post:** https://x.com/immunefi/status/2130335097635197121
+
+**Quoted post (full text):**
+
+    #### Quoted post — @immunefi — 2026-12-08 16:14 UTC (2026-12-08 17:14 WAT)
+    
+    - URL: https://x.com/immunefi/status/2130335097635197121
+    - Metrics (at fetch): bookmark 15, impression 6192, like 48, quote 10, reply 5, repost 6
+    
+    > Quantum rumors, AI labs reporting cryptography weaknesses to the US government, and a warning that BN254 is insecure. If the last two weeks left you unsure what's broken, you're not alone.
+    >
+    > In Immunefi Roundtables Ep. 01, three experts clear the air as we cover:
+    >
+    > ✦ Why the weaknesses reported so far came from AI cryptanalysis and not anything post-quantum-related
+    > ✦ Whether the labs should publish what they found
+    > ✦ Bitcoin's likely path: opt-in post-quantum addresses first, then switching off old signatures
+    > ✦ Whether immutable contracts still make sense, and how to keep the cryptography swappable
+    >
+    > With @aszepieniec and @ThorkilVaerge of @NeptuneCash, and @manel1874 of @QuantumFDN
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130333888949968896/img/MWVufC9efau3ywP6.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-10 · Thread · The @yearnfi team has 3 new web assets in its bug bounty scope:
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-10 14:14 UTC (2026-12-10 15:14 WAT)
+
+- URL: https://x.com/immunefi/status/2131029675782885602
+- Metrics (at fetch): bookmark 10, impression 2832, like 30, quote 0, reply 3, repost 2
+
+> The @yearnfi team has 3 new web assets in its bug bounty scope:
+>
+> ✦ The https://yearn.fi homepage
+> ✦ Vaults list and
+> ✦ Vault pages
+>
+> A frontend bug that risks user funds or changes the transaction shown to users is Critical, even if the contracts work.
+>
+> See the scope ↓ [pic.x.com/tnJ0INaLQo]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZLwMksagAARZnQ.jpg — no alt text provided by author
+
+**Links in post:** https://yearn.fi
+
+
+### Thread part 2 — @immunefi — 2026-12-10 14:14 UTC (2026-12-10 15:14 WAT)
+
+- URL: https://x.com/immunefi/status/2131029688365834408
+- Metrics (at fetch): bookmark 0, impression 475, like 4, quote 0, reply 0, repost 0
+
+> Yearn's program: https://immunefi.com/bug-bounty/yearnfinance?utm_source=x&utm_medium=social&utm_campaign=yearn-bounty-expansion&utm_content=bug-bounty-page
+
+**Links in post:** https://immunefi.com/bug-bounty/yearnfinance?utm_source=x&utm_medium=social&utm_campaign=yearn-bounty-expansion&utm_content=bug-bounty-page
+
+
+---
+
+## 2026-12-10 · Reply · @plether_fi @arbitrum @global_dollar @PythNetwork @privy_io Congrats!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @plether_fi — 2026-12-10 10:31 UTC (2026-12-10 11:31 WAT)
+
+- URL: https://x.com/plether_fi/status/2130973620683899360
+- Metrics (at fetch): bookmark 12, impression 18374, like 69, quote 12, reply 20, retweet 13
+
+> Plether is live on @arbitrum
+>
+> You can now trade and hedge dollar index perpetuals onchain, margined in @global_dollar USDG, priced by @PythNetwork, with onboarding by @privy_io
+>
+> A perp DEX with no ADL, no funding rate and MEV-resistant execution. [pic.x.com/iySau17Zfc]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2130971764591063040/img/XTdpASgLUQgscvsK.jpg — no alt text provided by author
+
+
+### Post — @immunefi — 2026-12-10 13:00 UTC (2026-12-10 14:00 WAT)
+
+- URL: https://x.com/immunefi/status/2131011263035769027
+- Metrics (at fetch): bookmark 0, impression 189, like 4, quote 0, reply 1, repost 0
+
+> @plether_fi @arbitrum @global_dollar @PythNetwork @privy_io Congrats!
+
+
+---
+
+## 2026-12-10 · Post · A real friend wouldn't let you hunt without Immunefi Studio.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-10 12:25 UTC (2026-12-10 13:25 WAT)
+
+- URL: https://x.com/immunefi/status/2131002307122958750
+- Metrics (at fetch): bookmark 3, impression 2605, like 30, quote 0, reply 3, repost 3
+
+> A real friend wouldn't let you hunt without Immunefi Studio.
+>
+> Already in Studio? Send an invite to a researcher you hunt with. [pic.x.com/7UmSksTLzI]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZLXTg4aAAA6Skg.jpg — no alt text provided by author
 
 
 ---
@@ -3167,6 +3312,9 @@ Tags (automatic): Platform: Immunefi
 > Congrats, @chatterjisubham.
 >
 > SRs participating in SR Summer are crushing it! [pic.x.com/GW7OlPC4sF]
+
+**Media:**
+- media `3_2069465685852409856` (details not returned by the API)
 
 
 ---

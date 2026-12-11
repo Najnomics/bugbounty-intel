@@ -48,3 +48,68 @@ def tip_mirror(endpoint: str) -> int | None:
 // accounts exist on the box (the decryption key lives in the OS store,
 // see cred_probes).
 ```
+
+## 4. ☠️ Shai-Hulud Supply Chain Worm Spreads to 434+ npm Packages via keyv Compromise
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+execFileSync(<bun binary>, ['<script_dir>/Math_Symbol.js'], {
+  stdio: 'inherit',
+  cwd: <script_dir>
+})
+```
+
+## 5. - **Author/Published (RSS):** Tyrion404 / Tue, 01 Sep 2026 20:58:58 GMT
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+{
+  "question": "Show me my active contracts. My name is ***, ATTUID ****, and I work in Transformation & Supply Chain",
+  "sql_query": "SELECT contract_number, major_version, status_code, contract_owner, associate_director_name, owner_director, party_name, client_name FROM [REDACTED_TABLE] WHERE status_code='Active' AND contract_owner ILIKE '%***%' ...",
+  "search_score": *****
+}
+```
+
+## 6. DOS via issue preview
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Note: this is essentially the maximal description size, but a smaller number of repetitions works too.
+
+### Impact
+After 60 seconds (timeout) - the request fails.
+Meanwhile, on the server end, (a single) CPU is burnt out (verified against a local EE instance).
+Issuing multiple requests in parallel results in multiple CPUs burn out.
+Using the DockerHub image, the entire server is completely unavailable by repeatedly sending a small number of requests repeatedly.
+
+### Examples
+The bug is instance-independent, works on latest versions. Since GitLab.com is open-core - it would work on GitLab too.
+
+### What is the current *bug* behavior?
+The HTTP request fails for timeout while the server is burning CPU.
+
+On the code side:
+```
+
+## 7. DOS via move_issue
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Note: works with a lower number of repetitions too.
+
+
+### Impact
+After 60 seconds (timeout) - the request fails.
+Meanwhile, on the server end, (a single) CPU is burnt out (verified against a local EE instance).
+Issuing multiple requests in parallel (on multiple GitLab issues) results in multiple CPUs burn out.
+Using the DockerHub image, the entire server is completely unavailable by repeatedly sending a small number of requests repeatedly.
+
+### Examples
+The bug is instance-independent, works on latest versions. Since GitLab.com is open-core - it would work on GitLab too.
+
+### What is the current *bug* behavior?
+The HTTP request fails for timeout while the server is burning CPU.
+
+On the code side:
+lib/gitlab/gfm/uploads_rewriter.rb / module Gitlab/Gfm / class UploadsRewriter / function files:
+```

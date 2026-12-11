@@ -1,11 +1,34 @@
 # @samwcyo — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 215
-- Conversations/threads: 199
+- Posts in this file: 216
+- Conversations/threads: 200
 - Oldest post captured: 2017-02-12
-- Newest post captured: 2026-11-24
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Reply · @hacker_ When the officer pulls up my GitHub and asks why I prefix my variables with zz_
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hacker_ — 2026-12-10 23:22 UTC (2026-12-11 00:22 WAT)
+
+- URL: https://x.com/hacker_/status/2131167581331460368
+- Metrics (at fetch): bookmark 2, impression 2274, like 20, quote 0, reply 2, retweet 2
+
+> Can’t wait for open-weight model bans to stop criminals from doing crime!
+
+
+### Post — @samwcyo — 2026-12-10 23:58 UTC (2026-12-11 00:58 WAT)
+
+- URL: https://x.com/samwcyo/status/2131176722574049507
+- Metrics (at fetch): bookmark 0, impression 542, like 6, quote 0, reply 1, repost 0
+
+> @hacker_ When the officer pulls up my GitHub and asks why I prefix my variables with zz_
 
 
 ---

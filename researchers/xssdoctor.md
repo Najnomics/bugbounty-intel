@@ -53,3 +53,6 @@ _Auto-maintained from `harness/findings.jsonl`. 3 finding(s). Full verbatim post
 
 - Post: https://x.com/xssdoctor/status/2125580320577827201 — verbatim (with the quoted post): [`posts/xssdoctor/2026-11-25-2125580320577827201.md`](../posts/xssdoctor/2026-11-25-2125580320577827201.md). "Probably my favorite research of 2026. Absolutely mind blowing."
 - **Takeaways:** full article saved at [`writeups/monkehack/human-model-differentials-and-language-hacking.md`](../writeups/monkehack/human-model-differentials-and-language-hacking.md); analysis in the 2026-11-26 harness digest.
+
+## 2026-12-11 run additions
+- "In the post AI world, recon is once again king" (quoting Jhaddix TBHM Recon 4.0) ([post](../posts/xssdoctor/2026-12-10-2131090965058494699.md)).

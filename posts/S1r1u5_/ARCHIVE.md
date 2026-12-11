@@ -1,11 +1,98 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 584
-- Conversations/threads: 447
+- Posts in this file: 588
+- Conversations/threads: 450
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Reply · @lqiao would like to benchmark
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @51670467 — 2026-12-10 23:51 UTC (2026-12-11 00:51 WAT)
+
+- URL: https://x.com/51670467/status/2131174998178177093
+- Metrics (at fetch): bookmark 245, impression 34496, like 446, quote 18, reply 50, retweet 55
+
+> Launching Forge-cyber-1 preview 🔥
+>
+> We post-trained DeepSeek V4.1 Flash into Forge-cyber-1, a model specialized for vulnerability repair.
+>
+> On CWE-bench v2's 100 public tasks:
+> - 70.1% pass@1 in our evaluation, up 11.9 points from the base model
+> - Comparable  (+2.8 points) to Claude Opus 5.5 (67.3%), and between Gemini 4 Hydrogen (69.5%) and Gemini 4 Carbon (70.5%). All three official scores fall within our 95% confidence interval, so we call them comparable.
+> - ~1/25th of Claude Opus 5.5's cost
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZNzRaVbYAAtaF2.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZNzV8tbsAAKnUN.jpg — no alt text provided by author
+
+
+### Post — @S1r1u5_ — 2026-12-11 05:39 UTC (2026-12-11 06:39 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131262471424164234
+- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, repost 0
+
+> @lqiao would like to benchmark
+
+
+---
+
+## 2026-12-11 · Thread · nope!
+
+
+### Post — @S1r1u5_ — 2026-12-11 04:40 UTC (2026-12-11 05:40 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131247687697932757
+- Metrics (at fetch): bookmark 1, impression 1694, like 43, quote 0, reply 5, repost 1
+
+> nope!
+>
+> if a model can reason through math and complex coding problems, it can reason through offensive cyber too.
+>
+> why do you think labs rely on classifiers rather than nerfing the model's underlying cyber capabilities? https://twitter.com/YODELAGARZA/status/2131084070499320050
+
+**Links in post:** https://twitter.com/YODELAGARZA/status/2131084070499320050
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1165053753059201025 — 2026-12-10 17:50 UTC (2026-12-10 18:50 WAT)
+    
+    - URL: https://x.com/1165053753059201025/status/2131084070499320050
+    - Metrics (at fetch): bookmark 11, impression 17025, like 73, quote 13, reply 24, retweet 5
+    
+    > These breaches are a result of the decision by labs to develops offensive cyber capabilities first
+    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-11 04:47 UTC (2026-12-11 05:47 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131249396138577964
+- Metrics (at fetch): bookmark 0, impression 259, like 4, quote 0, reply 0, repost 0
+
+> remember early mythos is not heavily cyber trained! [pic.x.com/kaLuVSMUyj]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZO3kfjbsAAWtQD.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-10 · Post · @wiz_io @idanavishai who is this guy! great stuff
+
+
+### Post — @S1r1u5_ — 2026-12-10 17:04 UTC (2026-12-10 18:04 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131072686730407970
+- Metrics (at fetch): bookmark 0, impression 123, like 2, quote 0, reply 0, repost 0
+
+> @wiz_io @idanavishai who is this guy! great stuff
 
 
 ---

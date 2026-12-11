@@ -658,6 +658,21 @@ Connection: close
 4. The response is Content-Type: text/plain (with a bogus ; x=html parameter) containing a <meta http-equiv="refresh"> redirect. Despite the non-renderable text/plain type, the Follow redirection button appears.
 ```
 
+## #158019 Host Header Injection/Redirection in: https://www.instacart.com/ — instacart — - — Open Redirect
+Source: `hackerone/reports/2016/158019.md` (https://hackerone.com/reports/158019)
+
+```
+GET / HTTP/1.1
+Host: google.com
+User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:47.0) Gecko/20100101 Firefox/47.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Connection: close
+
+HTTP/1.1 301 Moved Permanently
+```
+
 ## #1050193 [intensedebate.com] Open Redirect — automattic — - — Open Redirect
 Source: `hackerone/reports/2021/1050193.md` (https://hackerone.com/reports/1050193)
 
@@ -700,21 +715,6 @@ Upgrade-Insecure-Requests: 1
 '''
 ```
 
-## #158019 Host Header Injection/Redirection in: https://www.instacart.com/ — instacart — - — Open Redirect
-Source: `hackerone/reports/2016/158019.md` (https://hackerone.com/reports/158019)
-
-```
-GET / HTTP/1.1
-Host: google.com
-User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:47.0) Gecko/20100101 Firefox/47.0
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Language: en-US,en;q=0.5
-Accept-Encoding: gzip, deflate
-Connection: close
-
-HTTP/1.1 301 Moved Permanently
-```
-
 ## #459286 protocol & Ports are not shown in third-party site redirect warning page  — semrush — - — Open Redirect
 Source: `hackerone/reports/2019/459286.md` (https://hackerone.com/reports/459286)
 
@@ -750,6 +750,34 @@ Content-Type: text/html; charset=iso-8859-1
 
 ```
 Location: http://nl.wordpress.org@google.com
+```
+
+## #984947 Tab nabbing via window.opener.location (target "_blank") — automattic — - — Open Redirect
+Source: `hackerone/reports/2020/984947.md` (https://hackerone.com/reports/984947)
+
+```
+<script>
+window.opener.location = 'https://davidebove.com/blog/2016/05/05/target_blank-vulnerability-test-page/';
+</script>
+```
+
+## #842035 Open Redirect in  www.shopify.dev Environment  — shopify — - — Open Redirect
+Source: `hackerone/reports/2021/842035.md` (https://hackerone.com/reports/842035)
+
+```
+4) Right click on first result displayed as 
+```
+
+```
+6) Final link will look like this
+```
+
+```
+7) alternatively You can also directly  access below link for your convenience
+https://shopify.dev/search/result?query=poc&rank=1&result_gid=ae6c33f6-62d4-4ff2-966e-96c09267ee87&result_url=@www.facebook.com&search_uuid=34eeea9d-2b99-4f86-bf00-807efd4036ba&suggested=false
+
+
+Culprit for redirect is 
 ```
 
 ## #405697 Open redirection in OAuth — shopify — - — Open Redirect
@@ -795,33 +823,5 @@ X-Dc: gke
 Content-Length: 391
 
 <html><body>You are being <a href="https://$$.myshopify.com/admin/oauth/redirect_from_partners_dashboard?client_id=04d42319b01049853db0281e6e68b0ea&amp;signature=eyJleHBpcmVzX2F0IjoxNTM2MTA5NjExLCJwZXJtYW5lbnRfZG9tYWluIjoibWlkby0yLm15c2hvcGlmeS5jb20iLCJjbGllbnRfaWQiOiIwNGQ0MjMxOWIwMTA0OTg1M2RiMDI4MWU2ZTY4YjBlYSJ9--6b2892e6e4e0d4eea6ffad3ff5683f3aac2b61bb">redirected</a></body></html>
-```
-
-## #842035 Open Redirect in  www.shopify.dev Environment  — shopify — - — Open Redirect
-Source: `hackerone/reports/2021/842035.md` (https://hackerone.com/reports/842035)
-
-```
-4) Right click on first result displayed as 
-```
-
-```
-6) Final link will look like this
-```
-
-```
-7) alternatively You can also directly  access below link for your convenience
-https://shopify.dev/search/result?query=poc&rank=1&result_gid=ae6c33f6-62d4-4ff2-966e-96c09267ee87&result_url=@www.facebook.com&search_uuid=34eeea9d-2b99-4f86-bf00-807efd4036ba&suggested=false
-
-
-Culprit for redirect is 
-```
-
-## #984947 Tab nabbing via window.opener.location (target "_blank") — automattic — - — Open Redirect
-Source: `hackerone/reports/2020/984947.md` (https://hackerone.com/reports/984947)
-
-```
-<script>
-window.opener.location = 'https://davidebove.com/blog/2016/05/05/target_blank-vulnerability-test-page/';
-</script>
 ```
 

@@ -37,3 +37,7 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 
 ### @lj1nu $69k critical (2026-12-09)
 - [`posts/immunefi/2026-12-09-2130615459070595116.md`](../posts/immunefi/2026-12-09-2130615459070595116.md)
+
+## 2026-12-11 run additions
+- Yearn adds yearn.fi homepage + vault list/pages to scope; frontend bug changing the shown tx = Critical ([post](../posts/immunefi/2026-12-10-2131029675782885602.md); [info](../writeups/immunefi/yearn-bug-bounty-information-2026-12-10.md), [scope](../writeups/immunefi/yearn-bug-bounty-scope-2026-12-10.md)).
+- Roundtables Ep.01 clip (aszepieniec: AI crypto attacks mostly "on paper") ([post](../posts/immunefi/2026-12-10-2131060905442234785.md)).

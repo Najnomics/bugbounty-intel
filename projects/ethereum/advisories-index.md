@@ -5,6 +5,7 @@ _30 advisories, captured 2026-11-11 (WAT), updated 2026-11-18 (WAT) from GitHub 
 | Published | GHSA | CVE | Severity | Repo | Summary |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-06 | [BN254 security warning](advisories/bn254-security-warning-2026-12-06.md) | — | advisory | ethereum / ZK ecosystem | BN254 (alt_bn128) should be treated as insecure vs classical attackers; Tornado Cash users advised to withdraw |
+| 2026-12-01 | [GHSA-mjxq-g4r3-cvjf](advisories/ghsa-mjxq-g4r3-cvjf.md) |  | low | vyperlang/vyper | Bounded ABI memory decode loads dynamic offsets before bounds check, allowing a gas-capped |
 | 2026-11-18 | [GHSA-2vfg-f2fr-2jrv](advisories/ghsa-2vfg-f2fr-2jrv.md) |  | low | hyperledger/besu | IBFT/QBFT: a consensus message whose signature does not recover throws NullPointerExceptio |
 | 2026-11-18 | [GHSA-mp5j-q856-vvx7](advisories/ghsa-mp5j-q856-vvx7.md) |  | medium | hyperledger/besu | Malformed peer receipts poison Besu's synced receipt store and break historical transactio |
 | 2026-11-18 | [GHSA-4c5c-6mr5-vxrh](advisories/ghsa-4c5c-6mr5-vxrh.md) |  | low | hyperledger/besu | Uncaught NullPointerException in Clique header validation via crafted proposer seal |

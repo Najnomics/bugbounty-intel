@@ -1,6 +1,6 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 237
 - Conversations/threads: 230
@@ -3531,15 +3531,15 @@ Tags (automatic): Platform: Immunefi
     #### Quoted post — @lj1nu — 2025-01-03 03:27 UTC (2025-01-03 04:27 WAT)
     
     - URL: https://x.com/lj1nu/status/1875021257210736870
-    - Metrics (at fetch): bookmark 380, impression 320858, like 1046, quote 49, reply 64, retweet 97
+    - Metrics (at fetch): bookmark 380, impression 321010, like 1045, quote 49, reply 64, retweet 97
     
     > I took a quick look at the code and found the vulnerability in @virtuals_io 
     >
     > They seem to have been audited, but when I contacted them, the team replied that they were not running a bug bounty. And they closed the discord channel I created to report the vulnerability. [pic.x.com/W39eP6hLIX]
     
     **Media:**
-    - media `3_1875008606258753536` (details not returned by the API)
-    - media `3_1875009363175436288` (details not returned by the API)
+    - photo: https://pbs.twimg.com/media/GgVeZKbacAAFWNO.jpg — no alt text provided by author
+    - photo: https://pbs.twimg.com/media/GgVfFOKacAAU4uI.jpg — no alt text provided by author
     
 
 

@@ -1,11 +1,109 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 200
-- Conversations/threads: 186
+- Posts in this file: 205
+- Conversations/threads: 190
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-12-08
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Thread · Preparing slides for a seminar tomorrow. Little spoiler. [pic.x.com/BHWfsJMsG7]
+
+
+### Post — @asanso — 2026-12-10 13:33 UTC (2026-12-10 14:33 WAT)
+
+- URL: https://x.com/asanso/status/2131019571389727215
+- Metrics (at fetch): bookmark 1, impression 764, like 20, quote 0, reply 2, repost 1
+
+> Preparing slides for a seminar tomorrow. Little spoiler. [pic.x.com/BHWfsJMsG7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZLm-ceWcAAe6Ol.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZLm-bWWUAAdRNt.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZLm-bJWEAAax21.jpg — no alt text provided by author
+
+
+### Thread part 2 — @asanso — 2026-12-10 18:44 UTC (2026-12-10 19:44 WAT)
+
+- URL: https://x.com/asanso/status/2131097692684116187
+- Metrics (at fetch): bookmark 0, impression 22, like 1, quote 0, reply 0, repost 0
+
+> @Bobbybill417 not online , sorry :)
+
+
+---
+
+## 2026-12-10 · Post · @mjos_crypto @vxunderground I hope you did not block me :)
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2292709104 — 2026-12-09 20:33 UTC (2026-12-09 21:33 WAT)
+
+- URL: https://x.com/2292709104/status/2130762700854800460
+- Metrics (at fetch): bookmark 0, impression 480, like 5, quote 0, reply 1, retweet 0
+
+> thanks. i have blocked all crypto coin bros years ago, so i get my news from @vxunderground https://twitter.com/vxunderground/status/2130746679406035298
+
+**Links in post:** https://twitter.com/vxunderground/status/2130746679406035298
+
+**Quoted post** 2130746679406035298: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @asanso — 2026-12-10 14:48 UTC (2026-12-10 15:48 WAT)
+
+- URL: https://x.com/asanso/status/2131038322290049418
+- Metrics (at fetch): bookmark 0, impression 125, like 0, quote 0, reply 1, repost 0
+
+> @mjos_crypto @vxunderground I hope you did not block me :)
+
+
+---
+
+## 2026-12-10 · Post · [pic.x.com/6pqDCrxA0y]
+
+
+### Post — @asanso — 2026-12-10 09:06 UTC (2026-12-10 10:06 WAT)
+
+- URL: https://x.com/asanso/status/2130952167284507020
+- Metrics (at fetch): bookmark 0, impression 429, like 6, quote 0, reply 0, repost 0
+
+> [pic.x.com/6pqDCrxA0y]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZKpseHWUAAWoOC.png — no alt text provided by author
+
+
+---
+
+## 2026-12-10 · Post · What an incredible culmination of this journey! https://twitter.com/asn_d6/status/213076200533856692
+
+
+### Post — @asanso — 2026-12-10 08:25 UTC (2026-12-10 09:25 WAT)
+
+- URL: https://x.com/asanso/status/2130942035955708414
+- Metrics (at fetch): bookmark 1, impression 1021, like 27, quote 0, reply 2, repost 0
+
+> What an incredible culmination of this journey! https://twitter.com/asn_d6/status/2130762005338566925
+
+**Links in post:** https://twitter.com/asn_d6/status/2130762005338566925
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1372219090551586819 — 2026-12-09 20:30 UTC (2026-12-09 21:30 WAT)
+    
+    - URL: https://x.com/1372219090551586819/status/2130762005338566925
+    - Metrics (at fetch): bookmark 10, impression 9693, like 126, quote 2, reply 6, retweet 14
+    
+    > https://github.com/ethereum/lean-sphincs
+    >
+    > Still lots of work left. For now, huge respect to everyone who made this happen, inside and outside of the Ethereum ecosystem. List is too long for a tweet, but you know who you are! ❤️
+    
+    **Links in post:** https://github.com/ethereum/lean-sphincs
+    
 
 
 ---

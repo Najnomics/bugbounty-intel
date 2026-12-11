@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13198**
+Total distinct URLs: **13210**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13204,3 +13204,15 @@ Total distinct URLs: **13198**
 | [15043](https://t.me/dailybountywriteup/15043) | 2026-12-09 18:16:38 | Remote Code Execution via Web Shell Upload Explained | https://medium.com/@majid.404.pk/remote-code-execution-via-web-shell-upload-explained-portswigger-file-upload-lab-walkthrough-2181ecbfa848 |
 | [15043](https://t.me/dailybountywriteup/15043) | 2026-12-09 18:16:38 | Ma première faille en Bug Bounty | https://medium.com/@cha0by3/ma-premi%C3%A8re-faille-en-bug-bounty-comment-jai-contourn%C3%A9-une-restriction-d-acc%C3%A8s-sur-apache-c8efe0e9eebd |
 | [15043](https://t.me/dailybountywriteup/15043) | 2026-12-09 18:16:38 | I spent 12 hours hunting bugs in a live DeFi protocol. I submitted nothing, on purpose. | https://medium.com/@hanifzidanemuhammad/i-spent-12-hours-hunting-bugs-in-a-live-defi-protocol-i-submitted-nothing-on-purpose-f081f07ad273 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | How I Found My First Paid Bug ($250 IDOR) | https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | The 9.8 Zero-Day Attackers Exploited Before Fortinet Could Patch It | https://medium.com/@vedanthore/the-9-8-zero-day-attackers-exploited-before-fortinet-could-patch-it-338e2471b703 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | Two Hidden Parameters, One Critical Bypass | https://medium.com/@mahmoudmagdy45456/two-hidden-parameters-one-critical-bypass-breaking-the-admin-approval-workflow-5c1e3610a178 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | CVE-2025–29927 | https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | Web Shell Upload via Content-Type Restriction Bypass Explained | https://medium.com/@majid.404.pk/web-shell-upload-via-content-type-restriction-bypass-explained-portswigger-file-upload-lab-4e4a88b955ae |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | AutoPentestX | https://medium.com/@pentesterclubpvtltd/autopentestx-automate-your-penetration-testing-like-a-pro-97469d4ab541 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | When alert(document.cookie) on a First-Party Subdomain Still Gets Marked “Not Applicable” | https://medium.com/@atitofffff/when-alert-document-cookie-on-a-first-party-subdomain-still-gets-marked-not-applicable-ee76d7b7bb5d |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | Why I Gave Myself a 10-Day Systematic Sprint And Stopped Chasing Shiny Objects | https://medium.com/@rodeshubham51/why-i-gave-myself-a-10-day-systematic-sprint-and-stopped-chasing-shiny-objects-9ea17df11315 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | Brute Force for Real | https://medium.com/@raksharoot/brute-force-for-real-a-practical-field-guide-without-the-fluff-f40ac2e0d6b0 |
+| [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | How Firewalls See Nmap | https://medium.com/@dassagnik493/how-firewalls-see-nmap-testing-8-evasion-techniques-538e5ff51adf |
+| [15045](https://t.me/dailybountywriteup/15045) | 2026-12-10 19:50:18 | 📝 New blog on SecurityCipher | https://securitycipher.com/2026/12/10/correlating-sast-dast-sca-production-risk-cicd-2026?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=website_blogs_digest |
+| [15045](https://t.me/dailybountywriteup/15045) | 2026-12-10 19:50:18 | Correlating SAST, DAST & SCA with Production Risk in CI/CD (2026 Playbook) - SecurityCipher | https://securitycipher.com/2026/12/10/correlating-sast-dast-sca-production-risk-cicd-2026 |

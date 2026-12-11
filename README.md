@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **10 December 2026** (Africa/Lagos).
+Last updated: **11 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,13 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 11 December 2026 highlights
+
+- **X:** +209 new verbatim posts (134 root files): [Trail of Bits orjson unpatched criticals](writeups/trailofbits/unpatched-critical-vulnerabilities-in-orjson.md), [IIS CVE-2026-105519 (KEV)](writeups/irsdl/msrc-oob-iis-cve-2026-105519-guidance.md), [@0xvivekd git-history regression $1M bug](posts/0xvivekd/2026-12-09-2130670317483995271.md), [@mdp_sec](researchers/mdp_sec.md) (147 posts), Zebra P2P stalls via [@ipwning](researchers/ipwning.md). Backfill +485 (SLCyberSec, lj1nu, ipwning, mikio815, hash_kitten, chatterjisubham, depi_); ARCHIVE total 23,911. New researcher: [@ipwning](researchers/ipwning.md).
+- **Telegram:** +6 messages (defendor_eng 2444–2447, dailybountywriteup 15044–15045); dailybountywriteup writeups fetched 3,733 / failed 1,494 / pending 8,061; defendor fetched 374 / pending 0.
+- **HackerOne:** +4 → 12,834. **CVE:** cvelistV5 +810 new / 2,048 updated → 445,061; NVD 445,065; KEV 1,825; GHSA 38,549; OSV 24,354; kernel 21,391; ZDI 17,674; Project Zero 260 ([ZForge zlib](cves/google-project-zero/blog/2026_12_ubiquitous-binary-zlib.md)).
+- **Projects:** Zcash +5 Zebra GHSAs (107 total); Ethereum +1 Vyper GHSA. Harness: [2026-12-11 bug classes](harness/bug-classes/2026-12-11-orjson-iis105519-zebra-p2p-vyper-frontend.md).
 
 ## 10 December 2026 highlights
 
@@ -42,8 +49,8 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 | [posts/](posts/) | `posts/<handle>/<YYYY-MM-DD>-<postid>.md` — verbatim post + thread + quoted post + media, then an `## Analysis` section (tags, bug class, root cause, how found, takeaways pulled from the researcher file) |
 | [writeups/](writeups/) | `writeups/<researcher>/<slug>.md` — full text of linked blogs/reports, header with source URL and fetch date |
 | [telegram/](telegram/) | Verbatim public Telegram channel archives: [@defendor_eng](telegram/defendor_eng/) (DeFi / Web3 security feed) and [@dailybountywriteup](telegram/dailybountywriteup/) (daily bug-bounty writeup links). Machine-readable jsonl and daily-run cursors live under [`data/telegram_state.json`](data/telegram_state.json). |
-| [cves/](cves/) + `data/cve`, `data/nvd`, `data/ghsa`, `data/osv`, `data/exploitdb`, `data/zdi` | **CVE / advisory / exploit layer** (see [cves/README.md](cves/README.md)): every CVE 1999–2026 from cvelistV5 (444,251), NVD enrichment (444,252), CISA KEV (1,821), GHSA (38,511), OSV non-GHSA (24,268), Exploit-DB with PoC code (47,182), Linux kernel CNA (21,385), 37 vendor layers (Google/Chrome/Android, Linux, PHP, Apple, Microsoft, Mozilla, OpenSSL, Node.js, Apache, GitLab, …), Google Project Zero (259 posts + 0day ITW sheet + RCAs), ZDI (17,447 advisories, all with full text), php-src/electron/WordPress repo advisories |
-| [hackerone/](hackerone/) + `data/h1` | **All 12,830 publicly disclosed HackerOne reports** in full (original report text + summaries + weakness/severity/bounty/CVE), indexed by weakness, program and bounty (see [hackerone/README.md](hackerone/README.md)) |
+| [cves/](cves/) + `data/cve`, `data/nvd`, `data/ghsa`, `data/osv`, `data/exploitdb`, `data/zdi` | **CVE / advisory / exploit layer** (see [cves/README.md](cves/README.md)): every CVE 1999–2026 from cvelistV5 (445,061), NVD enrichment (445,065), CISA KEV (1,821), GHSA (38,511), OSV non-GHSA (24,268), Exploit-DB with PoC code (47,182), Linux kernel CNA (21,385), 37 vendor layers (Google/Chrome/Android, Linux, PHP, Apple, Microsoft, Mozilla, OpenSSL, Node.js, Apache, GitLab, …), Google Project Zero (259 posts + 0day ITW sheet + RCAs), ZDI (17,447 advisories, all with full text), php-src/electron/WordPress repo advisories |
+| [hackerone/](hackerone/) + `data/h1` | **All 12,834 publicly disclosed HackerOne reports** in full (original report text + summaries + weakness/severity/bounty/CVE), indexed by weakness, program and bounty (see [hackerone/README.md](hackerone/README.md)) |
 
 Post timestamps in these files are converted from UTC to **Africa/Lagos (WAT, UTC+1)**.
 
@@ -153,7 +160,7 @@ See [`harness/`](harness/) — **6,603** findings (incl. 4,801 HackerOne hacktiv
 
 ### 18 Nov 2026 daily highlights
 
-- X: 176 new watched-account posts. **Java4Shell (CVE-2026-114938)** OpenJDK AVX-512 Base64 heap overflow (full writeups: [`writeups/irsdl/`](writeups/irsdl/)); mdp_sec **ImageMagick SVG-as-JPG file read → public CDN**; Nagli **CVE-2026-21601** Jira SM DC; Piki_eth HackenProof signature/ownership-binding bugs; Lighter nonce-reuse analysis (saxenism).
+- X: 176 new watched-account posts. **Java4Shell (CVE-2026-114938)** OpenJDK AVX-512 Base64 heap overflow (full writeups: [`writeups/irsdl/`](writeups/irsdl/msrc-oob-iis-cve-2026-105519-guidance.md)); mdp_sec **ImageMagick SVG-as-JPG file read → public CDN**; Nagli **CVE-2026-21601** Jira SM DC; Piki_eth HackenProof signature/ownership-binding bugs; Lighter nonce-reuse analysis (saxenism).
 - Telegram: @defendor_eng +5, @dailybountywriteup +2; +29 writeups fetched; 10,842 dailybounty writeups still pending (Medium-family 403).
 - HackerOne +2 (Basecamp libvips TIFF/JPEG heap overflow #3938691; Weblate TOML CPU DoS #4105212). CVE: 1,245 new / 973 updated (cvelistV5), NVD +1,220; KEV +CVE-2026-115731. Zcash +24 / Besu +4 GHSA advisories.
 - Backfill: trailofbits and samczsun/pcaversaccio cursors advanced (+91 posts). Full details: [INDEX.md](INDEX.md).

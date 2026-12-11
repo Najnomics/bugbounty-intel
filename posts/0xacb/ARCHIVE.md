@@ -1,11 +1,45 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 233
-- Conversations/threads: 192
+- Posts in this file: 234
+- Conversations/threads: 193
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · Some interesting results we got on @amazon Ergo 👀 https://twitter.com/ethiack/status/213097329747946
+
+
+### Post — @0xacb — 2026-12-10 12:49 UTC (2026-12-10 13:49 WAT)
+
+- URL: https://x.com/0xacb/status/2131008385365541287
+- Metrics (at fetch): bookmark 0, impression 1523, like 6, quote 0, reply 1, repost 0
+
+> Some interesting results we got on @amazon Ergo 👀 https://twitter.com/ethiack/status/2130973297479467081
+
+**Links in post:** https://twitter.com/ethiack/status/2130973297479467081
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ethiack — 2026-12-10 10:30 UTC (2026-12-10 11:30 WAT)
+    
+    - URL: https://x.com/ethiack/status/2130973297479467081
+    - Metrics (at fetch): bookmark 8, impression 2040, like 9, quote 1, reply 0, retweet 1
+    
+    > 3× the cost for barely any F1 gain.
+    >
+    > On EthiBench, one run with Claude Opus 5 as Strategizer and Amazon Ergo as Executor matched our production setup’s three-run result at roughly half the cost.
+    >
+    > Testing Ergo for AI pentesting? Here’s what we found https://ethiack.com/info-hub/research/amazon-ergo-is-a-team-player-pair-it-accordingly [pic.x.com/C06m4oeAhc]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZHBzdyXUAAnsIP.jpg — no alt text provided by author
+    
+    **Links in post:** https://ethiack.com/info-hub/research/amazon-ergo-is-a-team-player-pair-it-accordingly
+    
 
 
 ---

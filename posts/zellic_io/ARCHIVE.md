@@ -1,6 +1,6 @@
 # @zellic_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 550
 - Conversations/threads: 130
@@ -2611,7 +2611,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 ### Post — @zellic_io — 2025-04-30 18:15 UTC (2025-04-30 19:15 WAT)
 
 - URL: https://x.com/zellic_io/status/1917643874937495843
-- Metrics (at fetch): not returned
+- Metrics (at fetch): bookmark 41, impression 16226, like 72, quote 2, reply 2, retweet 11
 
 > How many security considerations are there for non-EVM chains? There's a TON.
 >

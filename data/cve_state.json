@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-10 (Africa/Lagos)",
+ "generated": "2026-12-11 (Africa/Lagos)",
  "note": "Markers for the daily incremental CVE run. See cves/README.md \"Daily incremental procedure\".",
  "sources": {
   "cvelistV5": {
    "status": "complete",
-   "records": 444251,
+   "records": 445061,
    "years": "1999-2026",
-   "max_dateUpdated": "2026-12-10T04:57:45.240Z",
+   "max_dateUpdated": "2026-12-11T04:56:35.023Z",
    "source": "https://github.com/CVEProject/cvelistV5 (release zip)",
    "incremental": "download https://github.com/CVEProject/cvelistV5/releases latest *_delta_CVEs_at_*.zip or the daily cumulative delta since max_dateUpdated; re-run tools/intel-pipeline/cve_build.py"
   },
   "nvd": {
    "status": "complete",
-   "records": 444252,
-   "max_lastModified": "2026-12-10T05:20:13.563",
-   "api_timestamp": "2026-12-10T05:57:30.364",
+   "records": 445065,
+   "max_lastModified": "2026-12-11T05:18:16.607",
+   "api_timestamp": "2026-12-11T05:51:43.267",
    "incremental": "GET https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=<max_lastModified>&lastModEndDate=<now> (max 120-day window, 2000/page, sleep 6s), then tools/intel-pipeline/nvd_build.py"
   },
   "cisa_kev": {
    "status": "complete",
-   "catalogVersion": "2026.12.09",
-   "dateReleased": "2026-12-09T20:16:27.4496Z",
-   "count": 1821,
+   "catalogVersion": "2026.12.10",
+   "dateReleased": "2026-12-10T20:48:33.5411Z",
+   "count": 1825,
    "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
   },
   "ghsa": {
    "status": "complete",
-   "records": 38511,
-   "max_modified": "2026-12-10T01:48:31Z",
+   "records": 38549,
+   "max_modified": "2026-12-11T00:38:48Z",
    "source": "https://github.com/github/advisory-database (reviewed)",
    "incremental": "GitHub REST GET /advisories?type=reviewed&sort=updated&direction=desc until modified <= max_modified"
   },
   "osv_non_ghsa": {
    "status": "complete",
-   "records": 24268,
-   "max_modified": "2026-12-10T04:45:02.795125116Z",
+   "records": 24354,
+   "max_modified": "2026-12-10T22:26:15.265073639Z",
    "source": "https://osv-vulnerabilities.storage.googleapis.com/<eco>/all.zip; skipped: GHSA dups, MAL- malicious-package records, GIT and Linux ecosystems (covered by cvelist/kernel CNA)",
    "incremental": "per ecosystem modified_id.csv at https://osv-vulnerabilities.storage.googleapis.com/<eco>/modified_id.csv, entries newer than max_modified"
   },
@@ -48,22 +48,22 @@
   },
   "linux_kernel_cna": {
    "status": "complete",
-   "records": 21385,
-   "vulns_git_head": "6e60cdcdeecfee461481c9e9cff046ce63e2a420",
-   "vulns_git_date": "2026-12-08T09:09:23+09:00",
+   "records": 21391,
+   "vulns_git_head": "0aa7ab527131d1dafc591673fd6f6d8a6e190ea0",
+   "vulns_git_date": "2026-12-10T15:47:01+01:00",
    "source": "https://git.kernel.org/pub/scm/linux/security/vulns.git",
    "incremental": "git -C /workspace/raw/kvulns pull; re-run tools/intel-pipeline/kernel_cna_build.py"
   },
   "google_project_zero": {
    "status": "complete",
-   "blog_posts": 259,
-   "last_post_file": "2026_11_virtualbox-process-hardening.md",
+   "blog_posts": 260,
+   "last_post_file": "2026_12_ubiquitous-binary-zlib.md",
    "source": "https://projectzero.google/ blog + 0day ITW sheet + 0days-in-the-wild RCAs"
   },
   "zdi": {
    "status": "complete",
-   "advisories_indexed": 17447,
-   "full_text_pages": 17447,
+   "advisories_indexed": 17674,
+   "full_text_pages": 17674,
    "cursor": "fetch https://www.zerodayinitiative.com/advisories/<ZDI-ID>/ for every id in data/zdi/*.jsonl whose \"text\" is null (status \"page not yet fetched\"); raw pages cached in /workspace/raw/zdi/pages; then re-run tools/intel-pipeline/zdi_build.py",
    "incremental": "https://www.zerodayinitiative.com/advisories/published/<year>/ table"
   },

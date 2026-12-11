@@ -52,3 +52,6 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 - **How it was found:** Commentary; video https://youtu.be/cbJs1GPIU50 (not transcribed).
 - **Takeaways / harness:** Keep framework RCE checks current from the CVE layer and run them per fingerprinted stack.
 
+
+## 2026-12-11 run additions
+- CTBB podcast on XSS, SSRF and feeding Claude all his reports ([post](../posts/NahamSec/2026-12-10-2131153949508198556.md); YouTube transcript not fetched).

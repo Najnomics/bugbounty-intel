@@ -1,6 +1,6 @@
 # Researcher index
 
-Compiled 12 November 2026 (Africa/Lagos); last daily update applied 25 November 2026 (no new researchers added on 25 Nov; 24 Nov: 12 watched accounts newly added to the backfill table, pass-7 cursor n7a for brutecat/PaulosYibelo/spaceraccoon). Handles link to X. "Evidence of consistency" is only what was found in public posts or official profiles during this pass. Follower counts and ranks change; treat them as a snapshot. Daily update 2026-11-17: added @pcaversaccio.
+Compiled 12 November 2026 (Africa/Lagos); last daily update applied 11 December 2026 (11 Dec: added @ipwning, promoted from watch-only); earlier update 25 November 2026 (no new researchers added on 25 Nov; 24 Nov: 12 watched accounts newly added to the backfill table, pass-7 cursor n7a for brutecat/PaulosYibelo/spaceraccoon). Handles link to X. "Evidence of consistency" is only what was found in public posts or official profiles during this pass. Follower counts and ranks change; treat them as a snapshot. Daily update 2026-11-17: added @pcaversaccio.
 
 | Handle | Name (from profile) | Platforms | Focus | Evidence of consistency | Writeups / blogs |
 | --- | --- | --- | --- | --- | --- |
@@ -77,6 +77,7 @@ Compiled 12 November 2026 (Africa/Lagos); last daily update applied 25 November 
 | [@Neodyme](https://x.com/Neodyme) | [profile](researchers/Neodyme.md) | Security firm (already watched handle; index file created 16 Nov 2026) | Solana / embedded | Solana Breakpoint badge zero-click RCE over Wi-Fi (15 Nov 2026 post; details not yet published). | [researchers/Neodyme.md](researchers/Neodyme.md) |
 | [@hash_kitten](https://x.com/hash_kitten) | Searchlight / Assetnote researcher (handle) | Research disclosures (Searchlight Cyber / Assetnote) | IIS/ASP.NET, WordPress, web RCE | Co-credited on NemesIIS (CVE-2026-142748) pre-auth IIS/ASP.NET RCE and related Searchlight research (WP2Shell lineage); multiple public technical disclosures. | [slcyber.io](https://www.slcyber.io/) |
 | [@lj1nu](https://x.com/lj1nu) | lj1nu | Immunefi | Smart-contract / DeFi | Immunefi $69k payout; 5th on the 90-day Immunefi leaderboard (Dec 2026 public posts). Multiple valid Immunefi finds. | Immunefi profile via posts |
+| [@ipwning](researchers/ipwning.md) | ipwning | Immunefi / Zcash (Zellic) | Blockchain node P2P, smart contracts | Immunefi $150k first paid report plus another large Immunefi find; two confirmed Zebra P2P GHSAs (2026-12-10, $93,750 per Zellic). | [researchers/ipwning.md](researchers/ipwning.md) |
 
 ## Watch-only mentions (not given a full file)
 
@@ -87,4 +88,4 @@ These appeared in Disclosed or Immunefi shoutouts during this pass. They may be 
 - [@SLCyberSec](https://x.com/SLCyberSec) — AEM Cloud pre-auth RCE chain, cited in Disclosed
 - [@spaceraccoon](https://x.com/spaceraccoon) — patch-diff monitoring project, cited by infinitelogins
 - [@depi_](https://x.com/depi_) — OpenAI Codex prompt-injection → npm supply chain (writeup saved under writeups/Rhynorater/depi-backdooring-codex.md; quoted by Rhynorater 11 Nov 2026)
-- Immunefi shoutouts with thinner public X trails: `ily2` ($3M single payout, 3/3 paid reports), `@ipwning` ($150k first paid report), `@_blockian`, `@chatterjisubham`, `@mikio815`, `dgzlluny` ($100k critical)
+- Immunefi shoutouts with thinner public X trails: `ily2` ($3M single payout, 3/3 paid reports), `@_blockian`, `@chatterjisubham`, `@mikio815`, `dgzlluny` ($100k critical)

@@ -1,11 +1,45 @@
 # @xssdoctor — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 210
-- Conversations/threads: 144
+- Posts in this file: 211
+- Conversations/threads: 145
 - Oldest post captured: 2018-11-20
-- Newest post captured: 2026-12-02
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Post · In the post AI world, recon is once again king https://twitter.com/jhaddix/status/213108867910408198
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @xssdoctor — 2026-12-10 18:17 UTC (2026-12-10 19:17 WAT)
+
+- URL: https://x.com/xssdoctor/status/2131090965058494699
+- Metrics (at fetch): bookmark 14, impression 2841, like 45, quote 0, reply 1, repost 3
+
+> In the post AI world, recon is once again king https://twitter.com/jhaddix/status/2131088679104081982
+
+**Links in post:** https://twitter.com/jhaddix/status/2131088679104081982
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Jhaddix — 2026-12-10 18:08 UTC (2026-12-10 19:08 WAT)
+    
+    - URL: https://x.com/Jhaddix/status/2131088679104081982
+    - Metrics (at fetch): bookmark 44, impression 8498, like 185, quote 3, reply 7, retweet 10
+    
+    > TBHM Recon Edition 4.0 coming in 2027
+    >
+    > 13 BANGER new recon techniques and many updates to old ones. AI augmentation. 
+    >
+    > Both horizontal and vertical recon. 
+    >
+    > I'm so excited to share it all with you!@!!!
+    
 
 
 ---

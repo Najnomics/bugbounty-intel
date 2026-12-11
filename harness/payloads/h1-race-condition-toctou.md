@@ -932,6 +932,39 @@ Cache-Control: no-transform
 hacker_username=kijkijkoijkijkijkijkijki&report_id=1132085&positive=false&behavior=rude&private_feedback=Testing
 ```
 
+## #3356088 Race condition on global `gss_context` during SOCKS5 GSS-API negotiation in libcurl — curl — - — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
+Source: `hackerone/reports/2025/3356088.md` (https://hackerone.com/reports/3356088)
+
+```
+static gss_ctx_id_t gss_context = GSS_C_NO_CONTEXT;
+```
+
+```
+gss_major_status = Curl_gss_init_sec_context(data,
+                                             &gss_minor_status,
+                                             &gss_context,
+                                             server,
+                                             &Curl_krb5_mech_oid,
+                                             NULL,
+                                             gss_token,
+                                             &gss_send_token,
+                                             TRUE,
+                                             &gss_ret_flags);
+```
+
+```
+==XXXX== Possible data race during read of size 8 at ...
+==XXXX==    at 0x1CEFC0: stub_gss_init_sec_context (curl_gssapi.c:126)
+==XXXX==    by 0x1CEE43: Curl_gss_init_sec_context (curl_gssapi.c:329)
+==XXXX==    by 0x1BCB3B: Curl_SOCKS5_gssapi_negotiate (socks_gssapi.c:184)
+...
+==XXXX== This conflicts with a previous write of size 8 by thread #Y
+==XXXX==    at 0x1CF4A4: stub_gss_init_sec_context (curl_gssapi.c:264)
+==XXXX==    by 0x1CEE43: Curl_gss_init_sec_context (curl_gssapi.c:329)
+==XXXX==    by 0x1BCB3B: Curl_SOCKS5_gssapi_negotiate (socks_gssapi.c:184)
+==XXXX==  Address ... is 0 bytes inside data symbol "gss_context"
+```
+
 ## #1293377 The endpoint /api/internal/graphql/requestAuthEmail on Khanacademy.or is vulnerable to Race Condition Attack. — khanacademy — - — Business Logic Errors
 Source: `hackerone/reports/2022/1293377.md` (https://hackerone.com/reports/1293377)
 
@@ -971,39 +1004,6 @@ def handleResponse(req, interesting):
     # the 'gate' argument blocks the final byte of each request until openGate is invoked
     for i in range(30):
         engine.queue(target.req, target.baseInput, gate='race1')
-```
-
-## #3356088 Race condition on global `gss_context` during SOCKS5 GSS-API negotiation in libcurl — curl — - — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
-Source: `hackerone/reports/2025/3356088.md` (https://hackerone.com/reports/3356088)
-
-```
-static gss_ctx_id_t gss_context = GSS_C_NO_CONTEXT;
-```
-
-```
-gss_major_status = Curl_gss_init_sec_context(data,
-                                             &gss_minor_status,
-                                             &gss_context,
-                                             server,
-                                             &Curl_krb5_mech_oid,
-                                             NULL,
-                                             gss_token,
-                                             &gss_send_token,
-                                             TRUE,
-                                             &gss_ret_flags);
-```
-
-```
-==XXXX== Possible data race during read of size 8 at ...
-==XXXX==    at 0x1CEFC0: stub_gss_init_sec_context (curl_gssapi.c:126)
-==XXXX==    by 0x1CEE43: Curl_gss_init_sec_context (curl_gssapi.c:329)
-==XXXX==    by 0x1BCB3B: Curl_SOCKS5_gssapi_negotiate (socks_gssapi.c:184)
-...
-==XXXX== This conflicts with a previous write of size 8 by thread #Y
-==XXXX==    at 0x1CF4A4: stub_gss_init_sec_context (curl_gssapi.c:264)
-==XXXX==    by 0x1CEE43: Curl_gss_init_sec_context (curl_gssapi.c:329)
-==XXXX==    by 0x1BCB3B: Curl_SOCKS5_gssapi_negotiate (socks_gssapi.c:184)
-==XXXX==  Address ... is 0 bytes inside data symbol "gss_context"
 ```
 
 ## #1251464 Acronis True Image Local Privilege Escalation Due To Race Condition In Application Verification  — acronis — - — Privilege Escalation

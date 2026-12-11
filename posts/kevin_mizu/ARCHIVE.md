@@ -1,6 +1,6 @@
 # @kevin_mizu — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 77
 - Conversations/threads: 60
@@ -302,7 +302,17 @@ Tags (automatic): XSS
 
 **Links in post:** https://twitter.com/hash_kitten/status/2078253959018648050
 
-**Quoted post** 2078253959018648050: not readable via the API (deleted, private, or withheld).
+**Quoted post (full text):**
+
+    #### Quoted post — @hash_kitten — 2026-07-17 23:02 UTC (2026-07-18 00:02 WAT)
+    
+    - URL: https://x.com/hash_kitten/status/2078253959018648050
+    - Metrics (at fetch): bookmark 352, impression 207115, like 1032, quote 30, reply 31, retweet 227
+    
+    > I reported a pre auth RCE in Wordpress - it can be exploited with no preconditions, patch your instances!
+    >
+    > https://t.co/fTbNVNMd90
+    
 
 
 ---
@@ -414,7 +424,17 @@ Tags (automatic): CSP / CSPT
 
 **Links in post:** https://twitter.com/hash_kitten/status/2056635004688769237
 
-**Quoted post** 2056635004688769237: not readable via the API (deleted, private, or withheld).
+**Quoted post (full text):**
+
+    #### Quoted post — @hash_kitten — 2026-05-19 07:16 UTC (2026-05-19 08:16 WAT)
+    
+    - URL: https://x.com/hash_kitten/status/2056635004688769237
+    - Metrics (at fetch): bookmark 145, impression 66196, like 211, quote 9, reply 19, retweet 21
+    
+    > Posting a mini XSS challenge! Goal is to pop an alert. I believe this trick is not well known. Intended solution is chrome only. Thanks to @kevin_mizu for beta testing! Don't post solutions in the thread; DM only!
+    >
+    > https://t.co/v5LXrs5ORk
+    
 
 
 ---

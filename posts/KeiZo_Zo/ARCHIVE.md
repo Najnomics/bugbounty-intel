@@ -1,11 +1,40 @@
 # @KeiZo_Zo — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-10 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 29
-- Conversations/threads: 21
+- Posts in this file: 31
+- Conversations/threads: 22
 - Oldest post captured: 2022-09-26
-- Newest post captured: 2026-11-18
+- Newest post captured: 2026-12-10
+
+
+---
+
+## 2026-12-10 · Thread · @immunefi Question: How is this "Duplicate of invalid report" when the original report was closed be
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @KeiZo_Zo — 2026-12-10 16:57 UTC (2026-12-10 17:57 WAT)
+
+- URL: https://x.com/KeiZo_Zo/status/2131070900921413978
+- Metrics (at fetch): bookmark 0, impression 77, like 0, quote 0, reply 1, repost 0
+
+> @immunefi Question: How is this "Duplicate of invalid report" when the original report was closed because the project was already aware of the issue it describes? Shouldn't this be duplicate of duplicate so "Duplicate of valid report"?
+>
+> #106062 [pic.x.com/DGjKqMFTXI]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZMVa-MW8AAtTFp.png — no alt text provided by author
+
+
+### Thread part 2 — @KeiZo_Zo — 2026-12-10 17:03 UTC (2026-12-10 18:03 WAT)
+
+- URL: https://x.com/KeiZo_Zo/status/2131072430433054930
+- Metrics (at fetch): bookmark 0, impression 25, like 1, quote 0, reply 0, repost 0
+
+> @v4rvl @immunefi But it’s not 😄
 
 
 ---

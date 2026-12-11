@@ -81,3 +81,6 @@ _Auto-maintained from `harness/findings.jsonl`. 4 finding(s). Full verbatim post
 ### Cloudflare WAF CJK bypass → XSS on Perplexity (via @S1r1u5_)
 - Thread: [`posts/0xacb/2026-12-09-2130611781445792247.md`](../posts/0xacb/2026-12-09-2130611781445792247.md)
 
+
+## 2026-12-11 run additions
+- Ethiack EthiBench: Opus 5 strategist + Amazon Ergo executor ≈ 3-run production quality at ~half cost ([post](../posts/0xacb/2026-12-10-2131008385365541287.md), [writeup](../writeups/0xacb/ethiack-amazon-ergo-team-player.md)).
