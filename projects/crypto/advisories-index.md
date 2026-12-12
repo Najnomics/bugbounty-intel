@@ -105,6 +105,8 @@ _83 RustSec advisories (7 added 2026-11-12: Intel TDX guest/attestation, vodozem
 
 | [snark-verifier-ghsa-x26x-7f4v-cqx7](advisories/snark-verifier-ghsa-x26x-7f4v-cqx7.md) | `snark-verifier` | Halo 2 aggregation circuit mishandles point-at-infinity proof elements (CVE-2026-62337, <0.2.6) |
 | [falcon-rust-ghsa-25rm-9wvm-m38v](advisories/falcon-rust-ghsa-25rm-9wvm-m38v.md) | `falcon-rust` | Discrete-Gaussian sampler runs at 2^-33 precision, weakening Falcon signatures |
+| [frontier-ghsa-2w4h-mjq7-6gw7](advisories/frontier-ghsa-2w4h-mjq7-6gw7.md) | `polkadot-evm/frontier` (`pallet-evm`) | ed25519 small-order key + truncated address check → `address(0)` impersonation; exploited on Hydration ($2.23M) |
+| [ledger-app-bitcoin-taproot-nonce-2026-12](../../writeups/pcaversaccio/ledger-app-bitcoin-commit-e2efbae-bip340-synthetic-nonces.md) | `LedgerHQ/app-bitcoin` < 2.6.0 | Taproot Schnorr nonces TRNG-only (no BIP-340 synthetic nonce); keys of addresses with ~55+ signed inputs drained (Dec 2026) |
 
 ## Also
 

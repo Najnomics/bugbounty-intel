@@ -1,6 +1,6 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 319
 - Conversations/threads: 222
@@ -1646,7 +1646,17 @@ Tags (automatic): AI-assisted hunting
 
 > Export controlling Fable 5 over "national security" - when (a) it was never usable for the advertised risks and (b) every other frontier model can autonomously hack with the right harness - seems to mostly harm Anthropic, who insisted on painting it as a "super cyber-weapon". https://t.co/wq2zi60Lez
 
-**Quoted post** 2065597531644743999: not readable via the API (deleted, private, or withheld).
+**Quoted post (full text):**
+
+    #### Quoted post — @AnthropicAI — 2026-06-13 00:50 UTC (2026-06-13 01:50 WAT)
+    
+    - URL: https://x.com/AnthropicAI/status/2065597531644743999
+    - Metrics (at fetch): bookmark 22847, impression 93582949, like 86334, quote 28876, reply 12036, retweet 24899
+    
+    > The US government, citing national security authorities, has issued an export control directive to suspend all access to Fable 5 and Mythos 5 by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees.
+    >
+    > The net effect of
+    
 
 
 ---

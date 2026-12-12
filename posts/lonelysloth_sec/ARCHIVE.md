@@ -1,11 +1,75 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 349
-- Conversations/threads: 260
+- Posts in this file: 353
+- Conversations/threads: 262
 - Oldest post captured: 2023-12-17
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · @geezer787 @unusual_whales I highly doubt Bill understands how Bitcoin works.
+
+
+### Post — @lonelysloth_sec — 2026-12-12 00:09 UTC (2026-12-12 01:09 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131541941133447620
+- Metrics (at fetch): bookmark 0, impression 39, like 1, quote 0, reply 0, retweet 0
+
+> @geezer787 @unusual_whales I highly doubt Bill understands how Bitcoin works.
+
+
+---
+
+## 2026-12-11 · Thread · @davidzmorris Actually it’s the opposite.
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @31701010 — 2026-12-11 14:29 UTC (2026-12-11 15:29 WAT)
+
+- URL: https://x.com/31701010/status/2131395890917388705
+- Metrics (at fetch): bookmark 32, impression 4492, like 124, quote 1, reply 10, retweet 6
+
+> The people promoting AI as "superintelligence" genuinely do not understand epistemology. 
+>
+> At all. https://twitter.com/bayeslord/status/2127263216032174560
+
+**Links in post:** https://twitter.com/bayeslord/status/2127263216032174560
+
+**Quoted post** 2127263216032174560: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-11 15:55 UTC (2026-12-11 16:55 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131417639444693232
+- Metrics (at fetch): bookmark 1, impression 432, like 10, quote 0, reply 4, repost 1
+
+> @davidzmorris Actually it’s the opposite.
+>
+> There aren’t any verifiable tasks in the real world.
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-11 16:00 UTC (2026-12-11 17:00 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131418801023697068
+- Metrics (at fetch): bookmark 1, impression 130, like 6, quote 0, reply 0, repost 1
+
+> @davidzmorris Not even math is fully verifiable outside of a sub domain.
+>
+> Coding is almost entirely non verifiable outside of toy problems.
+>
+> Because ultimately even math is about the real world not purely abstract entities.
+
+
+### Thread part 3 — @lonelysloth_sec — 2026-12-11 21:25 UTC (2026-12-11 22:25 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131500622436516047
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, repost 0
+
+> @sugarbets_ @davidzmorris Yes. But the thing has to be alive before it dies
 
 
 ---

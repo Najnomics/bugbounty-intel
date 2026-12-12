@@ -2,6 +2,14 @@
 
 Generated 11 Nov 2026 (WAT), Telegram sources added 12 Nov 2026 (Africa/Lagos). Every link points to a file inside this repo that holds **full verbatim text** — no X or Telegram access needed.
 
+## Daily update — 12 December 2026 (Africa/Lagos)
+
+- **X:** +233 new verbatim posts in 175 root files ([osec_io Caplin](posts/osec_io/2026-12-11-2131408835508351378.md), [0xacb CSS exfil](posts/0xacb/2026-12-11-2131338526872531267.md), [garethheyes DOM Invader 3](posts/garethheyes/2026-12-11-2131344307328287090.md), [kobigurk BN254](posts/kobigurk/2026-12-11-2131392388278992907.md), [pcaversaccio/Ledger](posts/pcaversaccio/2026-12-11-2131332348746858933.md)); backfill +483.
+- **Telegram:** defendor_eng +4 (2448–2451); dailybountywriteup +1 (15046).
+- **HackerOne:** 0 new (12,834). **CVE:** cvelistV5 445,451; NVD 445,469; KEV 1,826; GHSA 38,603; ZDI 17,675; P0 260.
+- **Projects/crypto:** [Frontier GHSA-2w4h-mjq7-6gw7](projects/crypto/advisories/frontier-ghsa-2w4h-mjq7-6gw7.md); Ledger Taproot nonce entry in [crypto index](projects/crypto/advisories-index.md).
+- **Harness:** [2026-12-12 bug classes](harness/bug-classes/2026-12-12-css-token-graph-exfil-domsinks-caplin-smallorder-nonce.md); techniques.md appended.
+
 ## Daily update — 11 December 2026 (Africa/Lagos)
 
 - **X:** +209 new verbatim posts in 134 root files. Highlights: [orjson unpatched criticals (Trail of Bits)](writeups/trailofbits/unpatched-critical-vulnerabilities-in-orjson.md), [IIS CVE-2026-105519](writeups/irsdl/msrc-oob-iis-cve-2026-105519-guidance.md), [@0xvivekd git-history regression](posts/0xvivekd/2026-12-09-2130670317483995271.md), [Zebra P2P GHSAs](projects/zcash/README.md), [@mdp_sec](researchers/mdp_sec.md). Backfill pass 8: +485 posts; ARCHIVE total 23,911 ([status](data/backfill_status.md)). New researcher: [@ipwning](researchers/ipwning.md).

@@ -26,3 +26,8 @@ Immunefi whitehat. Added 10 December 2026 after a public $69k Immunefi payout an
 - **Harness:** any factory `createPair` without existence check = front-run DoS.
 
 ### CTF A&D: hide exploit from Tulip by padding >16MB (maxFlowItemSize) — [`posts/lj1nu/2025-11-17-1990405550257889342.md`](../posts/lj1nu/2025-11-17-1990405550257889342.md)
+
+
+## 2026-12-12 run additions
+
+- Backfill (timeline) 2026-12-12: +39 posts; timeline end reached (oldest 2022-10-17). DONE. Opera XSS→RCE writeup (Renwa) saved: `writeups/lj1nu/opera-8000-bug-bounty-xss-to-rce-opera-browser.md`.

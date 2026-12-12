@@ -78,6 +78,7 @@ Compiled 12 November 2026 (Africa/Lagos); last daily update applied 11 December 
 | [@hash_kitten](https://x.com/hash_kitten) | Searchlight / Assetnote researcher (handle) | Research disclosures (Searchlight Cyber / Assetnote) | IIS/ASP.NET, WordPress, web RCE | Co-credited on NemesIIS (CVE-2026-142748) pre-auth IIS/ASP.NET RCE and related Searchlight research (WP2Shell lineage); multiple public technical disclosures. | [slcyber.io](https://www.slcyber.io/) |
 | [@lj1nu](https://x.com/lj1nu) | lj1nu | Immunefi | Smart-contract / DeFi | Immunefi $69k payout; 5th on the 90-day Immunefi leaderboard (Dec 2026 public posts). Multiple valid Immunefi finds. | Immunefi profile via posts |
 | [@ipwning](researchers/ipwning.md) | ipwning | Immunefi / Zcash (Zellic) | Blockchain node P2P, smart contracts | Immunefi $150k first paid report plus another large Immunefi find; two confirmed Zebra P2P GHSAs (2026-12-10, $93,750 per Zellic). | [researchers/ipwning.md](researchers/ipwning.md) |
+| [@osec_io](https://x.com/osec_io) | [profile](researchers/osec_io.md) | Audit firm (OtterSec); EF bounty submission (marked OOS) + direct client disclosure | L1 consensus/execution clients, Solana/Move/EVM | Erigon Caplin withdrawals-not-verified mint bug (~295B ETH/block on Caplin nodes), fixed v3.8.0 (2026-12-11 writeup). Profile file created 2026-12-12. | [researchers/osec_io.md](researchers/osec_io.md) |
 
 ## Watch-only mentions (not given a full file)
 
@@ -88,4 +89,4 @@ These appeared in Disclosed or Immunefi shoutouts during this pass. They may be 
 - [@SLCyberSec](https://x.com/SLCyberSec) — AEM Cloud pre-auth RCE chain, cited in Disclosed
 - [@spaceraccoon](https://x.com/spaceraccoon) — patch-diff monitoring project, cited by infinitelogins
 - [@depi_](https://x.com/depi_) — OpenAI Codex prompt-injection → npm supply chain (writeup saved under writeups/Rhynorater/depi-backdooring-codex.md; quoted by Rhynorater 11 Nov 2026)
-- Immunefi shoutouts with thinner public X trails: `ily2` ($3M single payout, 3/3 paid reports), `@_blockian`, `@chatterjisubham`, `@mikio815`, `dgzlluny` ($100k critical)
+- Immunefi shoutouts with thinner public X trails: `ily2` ($3M single payout, 3/3 paid reports), `@_blockian`, `@chatterjisubham`, `@mikio815`, `dgzlluny` ($100k critical), `@skydev0h` ($175k Immunefi blockchain critical 2026-12-11; #2 on 90-day board since starting May 2026 — candidate, needs public technical posts before a full file)

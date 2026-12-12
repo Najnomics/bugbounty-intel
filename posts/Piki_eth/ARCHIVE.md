@@ -1,11 +1,55 @@
 # @Piki_eth — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 98
-- Conversations/threads: 72
+- Posts in this file: 100
+- Conversations/threads: 74
 - Oldest post captured: 2024-09-21
-- Newest post captured: 2026-11-25
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Reply · @isTsNameAlright always use  vps for that kind of use
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @isTsNameAlright — 2026-12-11 10:59 UTC (2026-12-11 11:59 WAT)
+
+- URL: https://x.com/isTsNameAlright/status/2131343080750288921
+- Metrics (at fetch): bookmark 4, impression 1143, like 17, quote 0, reply 9, retweet 0
+
+> Well that was close 😭. 
+>
+> Don't download random sht on the internet, even if it's just a zip 🤐🥀. Especially ARTEX copies 🤖 [pic.x.com/xhWd4gW9yZ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQNOsKa4AASib8.jpg — no alt text provided by author
+
+
+### Post — @Piki_eth — 2026-12-11 13:55 UTC (2026-12-11 14:55 WAT)
+
+- URL: https://x.com/Piki_eth/status/2131387504058315039
+- Metrics (at fetch): bookmark 0, impression 81, like 1, quote 0, reply 1, repost 0
+
+> @isTsNameAlright always use  vps for that kind of use
+
+
+---
+
+## 2026-12-11 · Post · Didn't Expect this from Opencode 🙄 [pic.x.com/T9N6PuyRr9]
+
+
+### Post — @Piki_eth — 2026-12-11 13:33 UTC (2026-12-11 14:33 WAT)
+
+- URL: https://x.com/Piki_eth/status/2131381782293655982
+- Metrics (at fetch): bookmark 0, impression 95, like 0, quote 0, reply 0, repost 0
+
+> Didn't Expect this from Opencode 🙄 [pic.x.com/T9N6PuyRr9]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQwS7RXUAE_xDG.jpg — no alt text provided by author
 
 
 ---

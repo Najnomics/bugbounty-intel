@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13210**
+Total distinct URLs: **13219**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13216,3 +13216,12 @@ Total distinct URLs: **13210**
 | [15044](https://t.me/dailybountywriteup/15044) | 2026-12-10 19:50:18 | How Firewalls See Nmap | https://medium.com/@dassagnik493/how-firewalls-see-nmap-testing-8-evasion-techniques-538e5ff51adf |
 | [15045](https://t.me/dailybountywriteup/15045) | 2026-12-10 19:50:18 | 📝 New blog on SecurityCipher | https://securitycipher.com/2026/12/10/correlating-sast-dast-sca-production-risk-cicd-2026?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=website_blogs_digest |
 | [15045](https://t.me/dailybountywriteup/15045) | 2026-12-10 19:50:18 | Correlating SAST, DAST & SCA with Production Risk in CI/CD (2026 Playbook) - SecurityCipher | https://securitycipher.com/2026/12/10/correlating-sast-dast-sca-production-risk-cicd-2026 |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | Citrix Just Dropped 14 More NetScaler Flaws — And There Is No Workaround ️ | https://medium.com/@vedanthore/citrix-just-dropped-14-more-netscaler-flaws-and-there-is-no-workaround-%EF%B8%8F-87ccb41dcafc |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How a Hacker Found a $75,000 RCE on Google | https://meetcyber.net/how-a-hacker-found-a-75-000-rce-on-google-and-how-you-can-learn-from-it-6c83816a2be8 |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How I Found an Open Redirect in a Public Signup Form | https://medium.com/@nhlimon37/how-i-found-an-open-redirect-in-a-public-signup-form-8711c98254dd |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | $100 A Day in Cybersecurity | https://meetcyber.net/100-a-day-in-cybersecurity-7-places-that-actually-pay-you-for-your-skills-02d6798a0aa3 |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How a CV Upload Let Me Read Files From the Server (Unauthenticated XXE) | https://medium.com/@abdulluuuu/how-a-cv-upload-let-me-read-files-from-the-server-unauthenticated-xxe-5329a15695da |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | Cybermes Explained | https://medium.com/@pentesterclubpvtltd/cybermes-explained-an-autonomous-ai-agent-for-ethical-hacking-249ea6d9073c |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How I Discovered a CSRF Vulnerability That Allows Account Deletion Without Email Verification | https://medium.com/@Abood_XHacker/how-i-discovered-a-csrf-vulnerability-that-allows-account-deletion-without-email-verification-ba6d539f9bca |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | Two P2 Stored XSS Bugs in the Same App — One Hiding in a Form, One Hiding in a Dependency | https://yahya-hcini.medium.com/two-p2-stored-xss-bugs-in-the-same-app-one-hiding-in-a-form-one-hiding-in-a-dependency-be7b62ebbeeb |
+| [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How a missing server check exposed every answer on a Competitive Pokémon Assistant (Wisp Coach) | https://medium.com/@zackchurch2/how-a-missing-server-check-exposed-every-answer-on-a-competitive-pok%C3%A9mon-assistant-wisp-coach-60ee95117126 |

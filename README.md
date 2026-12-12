@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **11 December 2026** (Africa/Lagos).
+Last updated: **12 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,13 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 12 December 2026 highlights
+
+- **X:** +233 new verbatim posts (175 root files; 180 from @mdp_sec, mostly replies): [Erigon Caplin withdrawals-not-verified mint (OtterSec)](writeups/osec_io/printing-eth-erigon-caplin.md), [CSS chunk-graph token exfil](writeups/0xacb/portswigger-smashing-the-token-limit-css-exfil.md), [DOM Invader 3](writeups/garethheyes/portswigger-dom-invader-v3.md), [BN254 migration (zkSecurity)](writeups/kobigurk/zksecurity-migrating-from-bn254.md), [Ledger Taproot nonce flaw](writeups/pcaversaccio/ledger-app-bitcoin-commit-e2efbae-bip340-synthetic-nonces.md). Backfill +483 (SLCyberSec 198, mikio815 199, ipwning 47 DONE, lj1nu 39 DONE).
+- **Telegram:** +5 messages (defendor_eng 2448–2451, dailybountywriteup 15046); [Hydration / Frontier address(0) impersonation](projects/crypto/advisories/frontier-ghsa-2w4h-mjq7-6gw7.md); dailybountywriteup Wayback batch running at commit (see sources-log).
+- **HackerOne:** 0 new disclosures (12,834). **CVE:** cvelistV5 +390 new / 3,069 updated → 445,451; NVD +404 → 445,469; KEV 1,826; GHSA 38,603; OSV 24,359; ZDI 17,675; P0 260.
+- **Harness:** [2026-12-12 bug classes](harness/bug-classes/2026-12-12-css-token-graph-exfil-domsinks-caplin-smallorder-nonce.md). New profile: [@osec_io](researchers/osec_io.md).
 
 ## 11 December 2026 highlights
 

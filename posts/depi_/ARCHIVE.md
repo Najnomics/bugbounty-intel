@@ -1,11 +1,39 @@
 # @depi_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 15
-- Conversations/threads: 11
+- Posts in this file: 17
+- Conversations/threads: 12
 - Oldest post captured: 2026-11-11
-- Newest post captured: 2026-12-04
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · Just another totally peaceful, completely normal week in security.
+
+
+### Post — @depi_ — 2026-12-11 16:17 UTC (2026-12-11 17:17 WAT)
+
+- URL: https://x.com/depi_/status/2131423197463544242
+- Metrics (at fetch): bookmark 1, impression 1611, like 15, quote 1, reply 2, repost 3
+
+> Just another totally peaceful, completely normal week in security.
+>
+> We forked @AikidoSecurity's cat meme and swapped in our office bunny (yes, he's real, he's fluffy, and no, he won't approve your PR even if you give him carrots).
+>
+> @madelinelawren isn't he a CVSS 9.0-level floof? [pic.x.com/D5vaBWwL9f]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZRTRw-XIAEgjqY.jpg — no alt text provided by author
+
+
+### Thread part 2 — @depi_ — 2026-12-11 16:29 UTC (2026-12-11 17:29 WAT)
+
+- URL: https://x.com/depi_/status/2131426146902323616
+- Metrics (at fetch): bookmark 0, impression 64, like 3, quote 0, reply 0, repost 0
+
+> @madelinelawren @AikidoSecurity We have strict RBAC (rabbit-based access control) in place! 🩵
 
 
 ---

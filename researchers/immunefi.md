@@ -41,3 +41,10 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 ## 2026-12-11 run additions
 - Yearn adds yearn.fi homepage + vault list/pages to scope; frontend bug changing the shown tx = Critical ([post](../posts/immunefi/2026-12-10-2131029675782885602.md); [info](../writeups/immunefi/yearn-bug-bounty-information-2026-12-10.md), [scope](../writeups/immunefi/yearn-bug-bounty-scope-2026-12-10.md)).
 - Roundtables Ep.01 clip (aszepieniec: AI crypto attacks mostly "on paper") ([post](../posts/immunefi/2026-12-10-2131060905442234785.md)).
+
+## 2026-12-12 run additions
+
+- $175,000 critical blockchain-code bug paid to @skydev0h (details undisclosed; #2 on 90-day board) — [`post`](../posts/immunefi/2026-12-11-2131329147532353828.md). Stats: $14.1M for 460 criticals in 2026, $4.5M blockchain.
+- Intmax V3 competition: 21 unique criticals in 5 days, 639 reports — [`post`](../posts/immunefi/2026-12-11-2131432378530934920.md).
+- Plether case study (2-week comp after AI reviews found no criticals) — [`post`](../posts/immunefi/2026-12-11-2131470744869879991.md), [`writeups/immunefi/plether-case-study.md`](../writeups/immunefi/plether-case-study.md).
+- $7.3B of $8.84B 2026 losses from compromised keys/infra — [`post`](../posts/immunefi/2026-12-11-2131410735603601870.md), [`article`](../writeups/immunefi/cointelegraph-crypto-hacks-keys-infra-2026-12-11.md).

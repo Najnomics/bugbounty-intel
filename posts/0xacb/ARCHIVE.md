@@ -1,11 +1,37 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 234
-- Conversations/threads: 193
+- Posts in this file: 236
+- Conversations/threads: 194
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · Got a CSS injection but the token is too long to leak?
+
+
+### Post — @0xacb — 2026-12-11 10:41 UTC (2026-12-11 11:41 WAT)
+
+- URL: https://x.com/0xacb/status/2131338526872531267
+- Metrics (at fetch): bookmark 28, impression 1654, like 41, quote 0, reply 4, retweet 0
+
+> Got a CSS injection but the token is too long to leak?
+>
+> @garethheyes's "CSS: the bomb inside your inbox" tells you which short chunks are in the token, not where. @Alex_______C chains overlapping chunks into a graph and rebuilds the full token with up to 1000x less CSS. Super cool stuff.
+
+
+### Thread part 2 — @0xacb — 2026-12-11 10:41 UTC (2026-12-11 11:41 WAT)
+
+- URL: https://x.com/0xacb/status/2131338528390779376
+- Metrics (at fetch): bookmark 3, impression 294, like 3, quote 0, reply 0, retweet 1
+
+> @garethheyes @Alex_______C Read the research 👇
+> https://portswigger.net/research/smashing-the-token-limit
+
+**Links in post:** https://portswigger.net/research/smashing-the-token-limit
 
 
 ---

@@ -23,3 +23,8 @@ Index of captured posts and analysis (already-watched handle; index file created
 - Thread: [`posts/pcaversaccio/2026-12-06-2129580532292002217.md`](../posts/pcaversaccio/2026-12-06-2129580532292002217.md)
 - Advisory: [`projects/ethereum/advisories/bn254-security-warning-2026-12-06.md`](../projects/ethereum/advisories/bn254-security-warning-2026-12-06.md)
 
+## 2026-12-12 run additions
+
+### Ledger Bitcoin app < 2.6.0 Taproot nonce flaw (reply context)
+- **Bug/class:** weak Schnorr nonce generation (TRNG-only, no BIP-340 synthetic nonce) → private keys of Taproot addresses with many signed inputs (~55+) recovered; drained in the wild Dec 1–10 2026. Fix commit e2efbae (silent in changelog). pcaversaccio criticises Ledger's security posture.
+- Verbatim: [`posts/pcaversaccio/2026-12-11-2131332348746858933.md`](../posts/pcaversaccio/2026-12-11-2131332348746858933.md) · Sources: [`writeups/pcaversaccio/`](../writeups/pcaversaccio/) (Ledger advisory, full patch, Bitcoin Magazine, Cointelegraph, Crypto Briefing)

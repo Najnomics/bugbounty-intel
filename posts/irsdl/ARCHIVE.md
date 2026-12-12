@@ -1,11 +1,228 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 654
-- Conversations/threads: 566
+- Posts in this file: 662
+- Conversations/threads: 571
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · Maybe patching a web server and its underlying tech shouldn't require a full server reboot. Just an 
+
+
+### Post — @irsdl — 2026-12-12 00:26 UTC (2026-12-12 01:26 WAT)
+
+- URL: https://x.com/irsdl/status/2131546187434262983
+- Metrics (at fetch): bookmark 0, impression 325, like 0, quote 0, reply 0, repost 0
+
+> Maybe patching a web server and its underlying tech shouldn't require a full server reboot. Just an idea, not new, not crazy, and many web servers work like that already. 😶‍🌫️ #iis
+
+
+---
+
+## 2026-12-11 · Thread · Finally a proper write-up from Microsoft to handle different cases and rotate the keys. That said, i
+
+
+### Post — @irsdl — 2026-12-11 22:44 UTC (2026-12-11 23:44 WAT)
+
+- URL: https://x.com/irsdl/status/2131520591517913104
+- Metrics (at fetch): bookmark 21, impression 6258, like 46, quote 1, reply 1, repost 2
+
+> Finally a proper write-up from Microsoft to handle different cases and rotate the keys. That said, it would have helped if they had linked the proper ways rather than sending people to search for themselves. https://twitter.com/msftsecresponse/status/2131515659377136039
+
+**Links in post:** https://twitter.com/msftsecresponse/status/2131515659377136039
+
+**Quoted post (full text):**
+
+    #### Quoted post — @msftsecresponse — 2026-12-11 22:25 UTC (2026-12-11 23:25 WAT)
+    
+    - URL: https://x.com/msftsecresponse/status/2131515659377136039
+    - Metrics (at fetch): bookmark 240, impression 65697, like 635, quote 19, reply 17, retweet 158
+    
+    > We're aware of active exploitation of CVE-2026-142748 (ASP. NET on .NET Framework) and CVE-2026-105519 (IIS).
+    >
+    > We recommend that customers: 
+    > • Make sure the security fixes for both CVEs are installed. For CVE-2026-105519, start with internet-facing servers and servers hosting sensitive or business-critical applications 
+    > • Reboot affected servers. Restarting IIS or recycling application pools isn't enough 
+    > • Verify that the updates were installed 
+    > • Investigate unpatched, internet-facing servers for web shells and signs of machine-key exposure 
+    > • Replace machine keys if compromise is suspected. Patching alone doesn't remove access gained with stolen keys
+    >
+    > Read the blog for Microsoft Defender detections and hunting queries: http://msft.it/6017xn3MD
+    
+    **Links in post:** https://twitter.com/MsftSecIntel/status/2131506264731459902, http://msft.it/6017xn3MD
+    
+    **Quoted post** 2131506264731459902: not readable via the API (deleted, private, or withheld).
+    
+
+
+### Thread part 2 — @irsdl — 2026-12-11 23:19 UTC (2026-12-12 00:19 WAT)
+
+- URL: https://x.com/irsdl/status/2131529304961888628
+- Metrics (at fetch): bookmark 0, impression 159, like 2, quote 0, reply 1, repost 0
+
+> The problem is some servers may break after update or reboot for any reason and then they will sue Microsoft. Also public servers are probably compromised already. Companies need to perform forensic investigations on them. 
+> That said, I don't get why automatically generated keys cannot be rotated automatically too with an update.
+
+
+### Thread part 3 — @irsdl — 2026-12-11 23:59 UTC (2026-12-12 00:59 WAT)
+
+- URL: https://x.com/irsdl/status/2131539454279946383
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 1, repost 0
+
+> @Deep_Star_Six Vigilantes could do it too, but it is illegal. I think the legal side of it was important and the fact that it needed a restart so it could break some internal servers too. Maybe MS should come up with an idea that the web server and .net update wouldn't need a restart.
+
+
+---
+
+## 2026-12-11 · Post · One of the worst case scenario: attackers hack the IIS server, get the machine keys out or backdoor 
+
+
+### Post — @irsdl — 2026-12-11 23:22 UTC (2026-12-12 00:22 WAT)
+
+- URL: https://x.com/irsdl/status/2131530007734551033
+- Metrics (at fetch): bookmark 4, impression 572, like 4, quote 0, reply 0, repost 0
+
+> One of the worst case scenario: attackers hack the IIS server, get the machine keys out or backdoor it somehow, then they update the servers! It will not be detected by the org as an outdated box while it has already been compromised. https://twitter.com/irsdl/status/2131520591517913104
+
+**Links in post:** https://twitter.com/irsdl/status/2131520591517913104
+
+**Quoted post (full text):**
+
+    #### Quoted post — @irsdl — 2026-12-11 22:44 UTC (2026-12-11 23:44 WAT)
+    
+    - URL: https://x.com/irsdl/status/2131520591517913104
+    - Metrics (at fetch): bookmark 21, impression 6258, like 46, quote 1, reply 1, repost 2
+    
+    > Finally a proper write-up from Microsoft to handle different cases and rotate the keys. That said, it would have helped if they had linked the proper ways rather than sending people to search for themselves. https://twitter.com/msftsecresponse/status/2131515659377136039
+    
+    **Links in post:** https://twitter.com/msftsecresponse/status/2131515659377136039
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @msftsecresponse — 2026-12-11 22:25 UTC (2026-12-11 23:25 WAT)
+        
+        - URL: https://x.com/msftsecresponse/status/2131515659377136039
+        - Metrics (at fetch): bookmark 240, impression 65697, like 635, quote 19, reply 17, retweet 158
+        
+        > We're aware of active exploitation of CVE-2026-142748 (ASP. NET on .NET Framework) and CVE-2026-105519 (IIS).
+        >
+        > We recommend that customers: 
+        > • Make sure the security fixes for both CVEs are installed. For CVE-2026-105519, start with internet-facing servers and servers hosting sensitive or business-critical applications 
+        > • Reboot affected servers. Restarting IIS or recycling application pools isn't enough 
+        > • Verify that the updates were installed 
+        > • Investigate unpatched, internet-facing servers for web shells and signs of machine-key exposure 
+        > • Replace machine keys if compromise is suspected. Patching alone doesn't remove access gained with stolen keys
+        >
+        > Read the blog for Microsoft Defender detections and hunting queries: http://msft.it/6017xn3MD
+        
+        **Links in post:** https://twitter.com/MsftSecIntel/status/2131506264731459902, http://msft.it/6017xn3MD
+        
+        **Quoted post** 2131506264731459902: not readable via the API (deleted, private, or withheld).
+        
+    
+
+
+---
+
+## 2026-12-11 · Reply · @caseyjohnellis Do you think Microsoft with all resources shouldn't do this as soon as an issue is c
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @caseyjohnellis — 2026-12-11 08:35 UTC (2026-12-11 09:35 WAT)
+
+- URL: https://x.com/caseyjohnellis/status/2131306888209830000
+- Metrics (at fetch): bookmark 1, impression 1651, like 31, quote 0, reply 5, retweet 5
+
+> reminder: research clustering is a thing.
+>
+> remember, when a big vuln drops, it signals “thar be dragons” to anyone inclined to go spelunking (au-natural or clanker-assisted) in similar areas of the codebase. tldr: adjacent vulns almost always follow. 
+>
+> sometimes it’s a bad patch - more often, it’s just “where there’s smoke there’s probably fire” and the vulns were already there as an unknown unknown
+
+**Links in post:** https://twitter.com/deciphersec/status/2131113998338634075
+
+**Quoted post** 2131113998338634075: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @irsdl — 2026-12-11 19:23 UTC (2026-12-11 20:23 WAT)
+
+- URL: https://x.com/irsdl/status/2131470063622656369
+- Metrics (at fetch): bookmark 0, impression 142, like 0, quote 0, reply 1, repost 0
+
+> @caseyjohnellis Do you think Microsoft with all resources shouldn't do this as soon as an issue is confirmed using the latest best frontier AIs that they have access to or are they just incompetent? I agree that mistakes can happen but this keeps happening.
+
+
+---
+
+## 2026-12-11 · Reply · @albinowax Congratulations to you both 👶❤️
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @albinowax — 2026-12-11 14:45 UTC (2026-12-11 15:45 WAT)
+
+- URL: https://x.com/albinowax/status/2131399858376368292
+- Metrics (at fetch): bookmark 10, impression 12226, like 689, quote 0, reply 78, retweet 3
+
+> Missed Black Hat Europe this year for the best reason: our second child just arrived!
+>
+> Her big sister turned up just before Black Hat USA, so it's starting to look like a family tradition. 
+>
+> Everyone is well and it feels good to step back from the vulnpocalypse and have a breather, even if it doesn't involve much sleep. Any talks I should keep an eye out for?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQzQ5pXMAASbhM.jpg — no alt text provided by author
+
+
+### Post — @irsdl — 2026-12-11 16:10 UTC (2026-12-11 17:10 WAT)
+
+- URL: https://x.com/irsdl/status/2131421317727662347
+- Metrics (at fetch): bookmark 0, impression 140, like 1, quote 0, reply 0, repost 0
+
+> @albinowax Congratulations to you both 👶❤️
+
+
+---
+
+## 2026-12-10 · Thread · Where are all these vulns coming from?! I thought everyone is playing GTA! I guess AI isn't playing.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @irsdl — 2026-12-10 21:56 UTC (2026-12-10 22:56 WAT)
+
+- URL: https://x.com/irsdl/status/2131146184140156973
+- Metrics (at fetch): bookmark 2, impression 821, like 6, quote 0, reply 1, repost 0
+
+> Where are all these vulns coming from?! I thought everyone is playing GTA! I guess AI isn't playing... https://twitter.com/Dinosn/status/2131058315236929874
+
+**Links in post:** https://twitter.com/Dinosn/status/2131058315236929874
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Dinosn — 2026-12-10 16:07 UTC (2026-12-10 17:07 WAT)
+    
+    - URL: https://x.com/Dinosn/status/2131058315236929874
+    - Metrics (at fetch): bookmark 10, impression 3869, like 26, quote 1, reply 1, retweet 11
+    
+    > CVE-2026-141110: Citrix NetScaler SVM Improper Authentication (CVSS 9.8) https://www.reddit.com/r/Citrix/comments/1yhhnuj/netscaler_adc_firmware_121026/
+    
+    **Links in post:** https://www.reddit.com/r/Citrix/comments/1yhhnuj/netscaler_adc_firmware_121026/
+    
+
+
+### Thread part 2 — @irsdl — 2026-12-11 07:16 UTC (2026-12-11 08:16 WAT)
+
+- URL: https://x.com/irsdl/status/2131286974451655083
+- Metrics (at fetch): bookmark 0, impression 106, like 1, quote 0, reply 0, retweet 0
+
+> @Dinosn I was told until it has not been released for the PC, we are going to face this vuln apocalypses!
 
 
 ---
@@ -84,36 +301,6 @@ _Generated 2026-12-11 from the X API (full-archive search + timeline). Every pos
 - Metrics (at fetch): bookmark 0, impression 472, like 1, quote 0, reply 0, repost 0
 
 > @vysecurity @domchell is there any way people can still access them other than web archive?
-
-
----
-
-## 2026-12-10 · Post · Where are all these vulns coming from?! I thought everyone is playing GTA! I guess AI isn't playing.
-
-
-Tags (automatic): AI-assisted hunting
-
-
-### Post — @irsdl — 2026-12-10 21:56 UTC (2026-12-10 22:56 WAT)
-
-- URL: https://x.com/irsdl/status/2131146184140156973
-- Metrics (at fetch): bookmark 2, impression 821, like 6, quote 0, reply 1, repost 0
-
-> Where are all these vulns coming from?! I thought everyone is playing GTA! I guess AI isn't playing... https://twitter.com/Dinosn/status/2131058315236929874
-
-**Links in post:** https://twitter.com/Dinosn/status/2131058315236929874
-
-**Quoted post (full text):**
-
-    #### Quoted post — @Dinosn — 2026-12-10 16:07 UTC (2026-12-10 17:07 WAT)
-    
-    - URL: https://x.com/Dinosn/status/2131058315236929874
-    - Metrics (at fetch): bookmark 10, impression 3869, like 26, quote 1, reply 1, retweet 11
-    
-    > CVE-2026-141110: Citrix NetScaler SVM Improper Authentication (CVSS 9.8) https://www.reddit.com/r/Citrix/comments/1yhhnuj/netscaler_adc_firmware_121026/
-    
-    **Links in post:** https://www.reddit.com/r/Citrix/comments/1yhhnuj/netscaler_adc_firmware_121026/
-    
 
 
 ---

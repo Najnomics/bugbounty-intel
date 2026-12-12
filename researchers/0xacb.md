@@ -84,3 +84,10 @@ _Auto-maintained from `harness/findings.jsonl`. 4 finding(s). Full verbatim post
 
 ## 2026-12-11 run additions
 - Ethiack EthiBench: Opus 5 strategist + Amazon Ergo executor ≈ 3-run production quality at ~half cost ([post](../posts/0xacb/2026-12-10-2131008385365541287.md), [writeup](../writeups/0xacb/ethiack-amazon-ergo-team-player.md)).
+
+## 2026-12-12 run additions
+
+### CSS injection → long-token exfiltration without recursive imports (amplified PortSwigger research)
+- **Bug/class:** CSS injection data exfiltration. **Root cause:** attribute-substring selectors leak which n-gram chunks occur in a token; ordering is rebuilt from chunk overlaps (graph path enumeration). **How found:** research by Alex C. extending Gareth Heyes' "CSS: the bomb inside your inbox".
+- **Takeaways:** a CSS-only injection can steal 12-char tokens with ~223 KB of CSS and up to 210–640 hex chars with ~257 MB; don't discard CSS injection because imports are blocked.
+- Verbatim: [`posts/0xacb/2026-12-11-2131338526872531267.md`](../posts/0xacb/2026-12-11-2131338526872531267.md) · Writeup: [`writeups/0xacb/portswigger-smashing-the-token-limit-css-exfil.md`](../writeups/0xacb/portswigger-smashing-the-token-limit-css-exfil.md) · Harness: [`harness/bug-classes/2026-12-12-css-token-graph-exfil-domsinks-caplin-smallorder-nonce.md`](../harness/bug-classes/2026-12-12-css-token-graph-exfil-domsinks-caplin-smallorder-nonce.md)

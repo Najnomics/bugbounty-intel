@@ -1,10 +1,10 @@
 # @ipwning — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 99
-- Conversations/threads: 77
-- Oldest post captured: 2023-06-18
+- Posts in this file: 146
+- Conversations/threads: 124
+- Oldest post captured: 2019-04-04
 - Newest post captured: 2026-11-25
 
 
@@ -2239,3 +2239,758 @@ Tags (automatic): XSS
 
 **Media:**
 - photo: https://pbs.twimg.com/media/Fy6sAQ3akAErV5L.png — no alt text provided by author
+
+
+---
+
+## 2023-06-18 · Reply · @c2w2m2_amumal 운동하자니까 진짜 체질이란게 바뀜
+
+
+### Post — @ipwning — 2023-06-18 15:58 UTC (2023-06-18 16:58 WAT)
+
+- URL: https://x.com/ipwning/status/1670460887852019712
+- Metrics (at fetch): bookmark 0, impression 100, like 0, quote 0, reply 2, retweet 0
+
+> @c2w2m2_amumal 운동하자니까 진짜 체질이란게 바뀜
+
+
+---
+
+## 2023-06-05 · Post · @c2w2m2_amumal ~를 하기위한 ~를 하기위한 ~를 하기위한…
+
+
+### Post — @ipwning — 2023-06-05 10:03 UTC (2023-06-05 11:03 WAT)
+
+- URL: https://x.com/ipwning/status/1665660600712675328
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> @c2w2m2_amumal ~를 하기위한 ~를 하기위한 ~를 하기위한…
+
+
+---
+
+## 2023-05-23 · Post · @c2w2m2_amumal 나빠요 ㅠㅠ
+
+
+### Post — @ipwning — 2023-05-23 06:37 UTC (2023-05-23 07:37 WAT)
+
+- URL: https://x.com/ipwning/status/1660897680720285697
+- Metrics (at fetch): bookmark 0, impression 14, like 0, quote 0, reply 0, retweet 0
+
+> @c2w2m2_amumal 나빠요 ㅠㅠ
+
+
+---
+
+## 2023-05-05 · Post · easier than my think..  copy &amp; paste😅 (Actually, I didn't participate this ctf. I just solved fo
+
+
+### Post — @ipwning — 2023-05-05 18:13 UTC (2023-05-05 19:13 WAT)
+
+- URL: https://x.com/ipwning/status/1654549981930602496
+- Metrics (at fetch): bookmark 0, impression 938, like 5, quote 0, reply 0, retweet 0
+
+> easier than my think..  copy &amp; paste😅 (Actually, I didn't participate this ctf. I just solved for fun in short time.) https://t.co/ovs0M92X8Z
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FvYj1DGaAAAojgj.jpg — no alt text provided by author
+
+
+---
+
+## 2023-04-11 · Post · @c2w2m2_amumal 어떤 고난과 역경에도 해결하는 당신이 멋있어요 😊
+
+
+### Post — @ipwning — 2023-04-11 02:03 UTC (2023-04-11 03:03 WAT)
+
+- URL: https://x.com/ipwning/status/1645608505578262528
+- Metrics (at fetch): bookmark 0, impression 49, like 1, quote 0, reply 1, retweet 0
+
+> @c2w2m2_amumal 어떤 고난과 역경에도 해결하는 당신이 멋있어요 😊
+
+
+---
+
+## 2023-04-10 · Post · I got a 6th place in midnightsun CTF with my CyKor teammates!! (Actually we got this achievement yes
+
+
+### Post — @ipwning — 2023-04-10 08:15 UTC (2023-04-10 09:15 WAT)
+
+- URL: https://x.com/ipwning/status/1645339763992571905
+- Metrics (at fetch): bookmark 0, impression 3178, like 23, quote 0, reply 0, retweet 1
+
+> I got a 6th place in midnightsun CTF with my CyKor teammates!! (Actually we got this achievement yesterday 😅)
+>
+> Thanks to HackingForSuju (Yeah! suju is Korean drink LoL)
+>
+> Write-up will be published probably.
+>
+> Let’s go the Sweden ~ 🇸🇪 https://t.co/Qs1NDbUqh7
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FtVryukaUAATv5P.jpg — no alt text provided by author
+
+
+---
+
+## 2023-03-13 · Post · link: https://t.co/QwVigV8HeJ
+
+
+### Post — @ipwning — 2023-03-13 08:37 UTC (2023-03-13 09:37 WAT)
+
+- URL: https://x.com/ipwning/status/1635198428472020992
+- Metrics (at fetch): bookmark 0, impression 408, like 0, quote 0, reply 0, retweet 0
+
+> link: https://t.co/QwVigV8HeJ
+
+
+---
+
+## 2023-03-13 · Post · Actually, I also want to participate with any CTFers who can work hard with me :)
+
+
+### Post — @ipwning — 2023-03-13 08:32 UTC (2023-03-13 09:32 WAT)
+
+- URL: https://x.com/ipwning/status/1635197175654395905
+- Metrics (at fetch): bookmark 0, impression 430, like 0, quote 0, reply 0, retweet 0
+
+> Actually, I also want to participate with any CTFers who can work hard with me :)
+>
+> plz DM me. 😊😊
+>
+> (홍보 부탁 받고 홍보합니당.)
+
+
+---
+
+## 2023-03-13 · Post · Hacktheon CTF will be held on March 25th hosted by many organizations such as KISA, Korea University
+
+
+### Post — @ipwning — 2023-03-13 08:29 UTC (2023-03-13 09:29 WAT)
+
+- URL: https://x.com/ipwning/status/1635196288336822272
+- Metrics (at fetch): bookmark 0, impression 1792, like 10, quote 0, reply 2, retweet 1
+
+> Hacktheon CTF will be held on March 25th hosted by many organizations such as KISA, Korea University Sejong, and others.
+> Many overseas CTFers can also compete in a 4-man system.
+>
+> 1st(1 team). 30M KRW (about $23,000)
+> 2nd(2 teams) 10M KRW
+> 3rd(3 teams) 3M KRW
+> 4th(4 teams) 1M KRW https://t.co/9n5QAMll3F
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FrFgUkqaYAE4Veg.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FrFgaZ2aMAAYDyY.png — no alt text provided by author
+
+
+---
+
+## 2023-03-13 · Reply · @real_as3617 네 승주형
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1269964766472073217 — 2023-03-13 04:21 UTC (2023-03-13 05:21 WAT)
+
+- URL: https://x.com/1269964766472073217/status/1635133934265827329
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 1, retweet 0
+
+> @ipwning 건희형
+
+
+### Post — @ipwning — 2023-03-13 04:25 UTC (2023-03-13 05:25 WAT)
+
+- URL: https://x.com/ipwning/status/1635134894530764801
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 1, retweet 0
+
+> @real_as3617 네 승주형
+
+
+---
+
+## 2023-03-13 · Reply · @c2w2m2_amumal ㄹㅇㄹㅇ
+
+
+### Post — @ipwning — 2023-03-13 01:05 UTC (2023-03-13 02:05 WAT)
+
+- URL: https://x.com/ipwning/status/1635084647897116673
+- Metrics (at fetch): bookmark 0, impression 42, like 0, quote 0, reply 1, retweet 0
+
+> @c2w2m2_amumal ㄹㅇㄹㅇ
+
+
+---
+
+## 2023-03-12 · Post · @c2w2m2_amumal 힘드러 ㅠ
+
+
+### Post — @ipwning — 2023-03-12 02:49 UTC (2023-03-12 03:49 WAT)
+
+- URL: https://x.com/ipwning/status/1634748382576267264
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 1, retweet 0
+
+> @c2w2m2_amumal 힘드러 ㅠ
+
+
+---
+
+## 2022-12-19 · Reply · @real_as3617 안녕하세요 리인씨.
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1269964766472073217 — 2022-12-19 13:54 UTC (2022-12-19 14:54 WAT)
+
+- URL: https://x.com/1269964766472073217/status/1604837491038572545
+- Metrics (at fetch): bookmark 0, impression 94, like 0, quote 0, reply 1, retweet 0
+
+> @ipwning 대리인입니다.
+
+
+### Post — @ipwning — 2022-12-19 14:03 UTC (2022-12-19 15:03 WAT)
+
+- URL: https://x.com/ipwning/status/1604839782999547905
+- Metrics (at fetch): bookmark 0, impression 102, like 1, quote 0, reply 1, retweet 0
+
+> @real_as3617 안녕하세요 리인씨.
+
+
+---
+
+## 2022-12-19 · Reply · @real_as3617 이주창씨 되시는지요?
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1269964766472073217 — 2022-12-19 13:53 UTC (2022-12-19 14:53 WAT)
+
+- URL: https://x.com/1269964766472073217/status/1604837336423968772
+- Metrics (at fetch): bookmark 0, impression 87, like 0, quote 0, reply 1, retweet 0
+
+> @ipwning 해드렸습니다.
+
+
+### Post — @ipwning — 2022-12-19 13:53 UTC (2022-12-19 14:53 WAT)
+
+- URL: https://x.com/ipwning/status/1604837412169191425
+- Metrics (at fetch): bookmark 0, impression 99, like 0, quote 0, reply 1, retweet 0
+
+> @real_as3617 이주창씨 되시는지요?
+
+
+---
+
+## 2022-11-08 · Post · @sqrtrev ㅋㅋㅋㅋㅋㅋㅋㅋ
+
+
+### Post — @ipwning — 2022-11-08 12:08 UTC (2022-11-08 13:08 WAT)
+
+- URL: https://x.com/ipwning/status/1589953050495848448
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @sqrtrev ㅋㅋㅋㅋㅋㅋㅋㅋ
+
+
+---
+
+## 2022-11-08 · Post · @sqrtrev Congratz!
+
+
+### Post — @ipwning — 2022-11-08 09:01 UTC (2022-11-08 10:01 WAT)
+
+- URL: https://x.com/ipwning/status/1589905904681746433
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> @sqrtrev Congratz!
+
+
+---
+
+## 2022-10-13 · Post · @y0ny0ns0n @hexacon_fr Unfortunately no, but I want to hear your PT.
+
+
+### Post — @ipwning — 2022-10-13 00:54 UTC (2022-10-13 01:54 WAT)
+
+- URL: https://x.com/ipwning/status/1580361405743927296
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @y0ny0ns0n @hexacon_fr Unfortunately no, but I want to hear your PT.
+
+
+---
+
+## 2022-10-13 · Post · @y0ny0ns0n @hexacon_fr I’m interested in wtf :)
+
+
+### Post — @ipwning — 2022-10-13 00:50 UTC (2022-10-13 01:50 WAT)
+
+- URL: https://x.com/ipwning/status/1580360342722744320
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @y0ny0ns0n @hexacon_fr I’m interested in wtf :)
+
+
+---
+
+## 2022-08-16 · Post · @NeptunianHacks Thank you guys ☺️
+
+
+### Post — @ipwning — 2022-08-16 20:14 UTC (2022-08-16 21:14 WAT)
+
+- URL: https://x.com/ipwning/status/1559634812356669440
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @NeptunianHacks Thank you guys ☺️
+
+
+---
+
+## 2022-08-16 · Post · @ItsAhmed29 Thanks :)
+
+
+### Post — @ipwning — 2022-08-16 20:14 UTC (2022-08-16 21:14 WAT)
+
+- URL: https://x.com/ipwning/status/1559634750822055936
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> @ItsAhmed29 Thanks :)
+
+
+---
+
+## 2022-08-16 · Post · @runasand @perribus Thank you ma’am 😁
+
+
+### Post — @ipwning — 2022-08-16 20:14 UTC (2022-08-16 21:14 WAT)
+
+- URL: https://x.com/ipwning/status/1559634715157876736
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @runasand @perribus Thank you ma’am 😁
+
+
+---
+
+## 2022-08-16 · Post · @esTseRip Thx 😎. I think maybe our team consisted of about 20 people, and I’m just member of CyKor :
+
+
+### Post — @ipwning — 2022-08-16 20:12 UTC (2022-08-16 21:12 WAT)
+
+- URL: https://x.com/ipwning/status/1559634294070718464
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @esTseRip Thx 😎. I think maybe our team consisted of about 20 people, and I’m just member of CyKor :)
+
+
+---
+
+## 2022-08-16 · Post · @p1nkjelly nice nice :)
+
+
+### Post — @ipwning — 2022-08-16 20:09 UTC (2022-08-16 21:09 WAT)
+
+- URL: https://x.com/ipwning/status/1559633476462473216
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @p1nkjelly nice nice :)
+
+
+---
+
+## 2022-08-16 · Post · @raspy1108 You always do your best, so don't blame yourself. You are best :)
+
+
+### Post — @ipwning — 2022-08-16 00:18 UTC (2022-08-16 01:18 WAT)
+
+- URL: https://x.com/ipwning/status/1559333752387485697
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @raspy1108 You always do your best, so don't blame yourself. You are best :)
+
+
+---
+
+## 2022-08-15 · Post · @pr0cf51 고생하셨습니다 !
+
+
+### Post — @ipwning — 2022-08-15 07:21 UTC (2022-08-15 08:21 WAT)
+
+- URL: https://x.com/ipwning/status/1559077818952077314
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @pr0cf51 고생하셨습니다 !
+
+
+---
+
+## 2022-08-15 · Reply · @real_as3617 I love you too
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1269964766472073217 — 2022-08-15 04:18 UTC (2022-08-15 05:18 WAT)
+
+- URL: https://x.com/1269964766472073217/status/1559031835564290049
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> @ipwning 사랑해요
+
+
+### Post — @ipwning — 2022-08-15 07:21 UTC (2022-08-15 08:21 WAT)
+
+- URL: https://x.com/ipwning/status/1559077767022448642
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @real_as3617 I love you too
+
+
+---
+
+## 2022-08-15 · Post · I got 3rd place in DEFCON CTF 30 !!! 
+
+
+### Post — @ipwning — 2022-08-15 02:04 UTC (2022-08-15 03:04 WAT)
+
+- URL: https://x.com/ipwning/status/1558998064093769729
+- Metrics (at fetch): bookmark 1, impression 0, like 118, quote 1, reply 7, retweet 4
+
+> I got 3rd place in DEFCON CTF 30 !!! 
+>
+> I’m member of “Starbugs” and our team consists only Korean :)
+>
+> I’m so happy today haha. https://t.co/TJwjh1MvWN
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FaKseTjUEAAUDyE.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FaKseTkUIAA58ZZ.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FaKseTiVQAAcS4t.jpg — no alt text provided by author
+
+
+---
+
+## 2022-08-03 · Reply · @raspy1108 Nice tool :)
+
+
+### Post — @ipwning — 2022-08-03 19:29 UTC (2022-08-03 20:29 WAT)
+
+- URL: https://x.com/ipwning/status/1554912349827395584
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @raspy1108 Nice tool :)
+
+
+---
+
+## 2022-07-27 · Post · 0xF426bc44BaE1b1d9912561Bf2F137b3e5Ed32962
+
+
+### Post — @ipwning — 2022-07-27 12:22 UTC (2022-07-27 13:22 WAT)
+
+- URL: https://x.com/ipwning/status/1552268223969923072
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 0, retweet 0
+
+> 0xF426bc44BaE1b1d9912561Bf2F137b3e5Ed32962
+
+
+---
+
+## 2022-06-07 · Reply · @howdays1 Good challenge :)
+
+
+### Post — @ipwning — 2022-06-07 09:50 UTC (2022-06-07 10:50 WAT)
+
+- URL: https://x.com/ipwning/status/1534110563189792770
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @howdays1 Good challenge :)
+
+
+---
+
+## 2022-06-02 · Post · Actually, I will go to Las Vegas for DEFCON 30 too with StarBugs members. 🥳 https://t.co/xvG6qKzf0h
+
+
+### Post — @ipwning — 2022-06-02 14:35 UTC (2022-06-02 15:35 WAT)
+
+- URL: https://x.com/ipwning/status/1532370265321390081
+- Metrics (at fetch): bookmark 0, impression 0, like 17, quote 0, reply 0, retweet 1
+
+> Actually, I will go to Las Vegas for DEFCON 30 too with StarBugs members. 🥳 https://t.co/xvG6qKzf0h
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FUQSoPVaMAA_Q5v.jpg — no alt text provided by author
+
+
+---
+
+## 2022-03-28 · Reply · @c2w2m2 샤샷
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1035183308198502400 — 2022-03-27 09:19 UTC (2022-03-27 10:19 WAT)
+
+- URL: https://x.com/1035183308198502400/status/1508010808826990592
+- Metrics (at fetch): bookmark 4, impression 0, like 30, quote 0, reply 2, retweet 4
+
+> 3rd in linectf with donkey :)
+> i solved trust-code, simbox, song 
+>
+> Here is my writeup simbox, song
+> https://t.co/LXj8FzGCIU https://t.co/5jAYz0RVYj
+
+**Media:**
+- media `3_1508010254482636801` (details not returned by the API)
+
+
+### Post — @ipwning — 2022-03-28 12:48 UTC (2022-03-28 13:48 WAT)
+
+- URL: https://x.com/ipwning/status/1508425861959405572
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @c2w2m2 샤샷
+
+
+---
+
+## 2022-03-21 · Post · I participated in zer0pts CTF 2022 as CyKor :)
+
+
+### Post — @ipwning — 2022-03-21 00:10 UTC (2022-03-21 01:10 WAT)
+
+- URL: https://x.com/ipwning/status/1505698262237708288
+- Metrics (at fetch): bookmark 2, impression 0, like 37, quote 1, reply 0, retweet 3
+
+> I participated in zer0pts CTF 2022 as CyKor :)
+> We got 3rd place XD.
+>
+> (I will upload writeup in my github) https://t.co/M49bho55HE
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FOVQljUaIAEuQiF.jpg — no alt text provided by author
+
+
+---
+
+## 2022-03-01 · Post · 2022 Codegate CTF Prequal (Univ).
+
+
+### Post — @ipwning — 2022-03-01 03:39 UTC (2022-03-01 04:39 WAT)
+
+- URL: https://x.com/ipwning/status/1498503266174631938
+- Metrics (at fetch): bookmark 0, impression 0, like 6, quote 0, reply 0, retweet 1
+
+> 2022 Codegate CTF Prequal (Univ).
+>
+> I got 1st place XD https://t.co/wG4W07Jqsr
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FMvAxsuagAAcnHH.jpg — no alt text provided by author
+
+
+---
+
+## 2022-02-07 · Reply · @raspy1108 oh
+
+
+### Post — @ipwning — 2022-02-07 06:31 UTC (2022-02-07 07:31 WAT)
+
+- URL: https://x.com/ipwning/status/1490573933581860867
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @raspy1108 oh
+
+
+---
+
+## 2021-11-29 · Post · I will study always :)
+
+
+### Post — @ipwning — 2021-11-29 08:17 UTC (2021-11-29 09:17 WAT)
+
+- URL: https://x.com/ipwning/status/1465233530275786753
+- Metrics (at fetch): bookmark 0, impression 0, like 8, quote 0, reply 0, retweet 0
+
+> I will study always :)
+
+
+---
+
+## 2020-03-21 · Reply · @raspy1108 빚 갚고 노동하고 싶다.
+
+
+### Post — @ipwning — 2020-03-21 14:38 UTC (2020-03-21 15:38 WAT)
+
+- URL: https://x.com/ipwning/status/1241373611203543040
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> @raspy1108 빚 갚고 노동하고 싶다.
+
+
+---
+
+## 2020-02-20 · Post · @howzinuns @GHSecurityLab No I have slim body.
+
+
+### Post — @ipwning — 2020-02-20 16:47 UTC (2020-02-20 17:47 WAT)
+
+- URL: https://x.com/ipwning/status/1230534413739409409
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> @howzinuns @GHSecurityLab No I have slim body.
+
+
+---
+
+## 2020-02-20 · Post · @GHSecurityLab The routine executes functions following order.
+
+
+### Post — @ipwning — 2020-02-20 16:10 UTC (2020-02-20 17:10 WAT)
+
+- URL: https://x.com/ipwning/status/1230525100669059073
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @GHSecurityLab The routine executes functions following order.
+>
+> 1. getval(cp, &amp;val, isargsep, FALSE)
+> 2. argnumcpy(val, arg_ptr, max_len); or argstrcpy2(++cp, (char *)arg_ptr, max_len - 1);
+>
+> (cp == "zelems", max_len == sizeof(zelems_count), arg_ptr == &amp;zelems_count)
+
+
+---
+
+## 2020-02-20 · Reply · @GHSecurityLab https://t.co/SMDAPpH7Ae
+
+
+**Context — post being replied to:**
+
+#### Parent post — @GHSecurityLab — 2020-02-20 15:00 UTC (2020-02-20 16:00 WAT)
+
+- URL: https://x.com/GHSecurityLab/status/1230507400341229569
+- Metrics (at fetch): bookmark 1, impression 0, like 21, quote 0, reply 15, retweet 0
+
+> #spotthebug What can go wrong with this code? The first answer will get nice swag! https://t.co/PrPkdrQUFT
+
+**Media:**
+- media `3_1230265060812935168` (details not returned by the API)
+
+
+### Post — @ipwning — 2020-02-20 16:10 UTC (2020-02-20 17:10 WAT)
+
+- URL: https://x.com/ipwning/status/1230525039281238018
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> @GHSecurityLab https://t.co/SMDAPpH7Ae
+>
+> This line executes PE_parse_boot_argn_initernal("zelems", &amp;zelems_count, sizeof(zelems_count), FALSE)
+>
+> The flow then heads to https://t.co/nv5phOo16j.
+
+
+---
+
+## 2020-02-10 · Post · I got 2nd place at codegate ctf XD (USACykor) https://t.co/ol6yxOkjem
+
+
+### Post — @ipwning — 2020-02-10 09:35 UTC (2020-02-10 10:35 WAT)
+
+- URL: https://x.com/ipwning/status/1226801920435601408
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 0, retweet 0
+
+> I got 2nd place at codegate ctf XD (USACykor) https://t.co/ol6yxOkjem
+
+**Media:**
+- photo: https://pbs.twimg.com/media/EQZ51tFVAAAdALs.jpg — no alt text provided by author
+
+
+---
+
+## 2020-01-24 · Post · Who will take first blood? :D https://t.co/ZrWFQmHnwK
+
+
+### Post — @ipwning — 2020-01-24 17:42 UTC (2020-01-24 18:42 WAT)
+
+- URL: https://x.com/ipwning/status/1220763876305731584
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Who will take first blood? :D https://t.co/ZrWFQmHnwK
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1146081037979533318 — 2020-01-24 14:54 UTC (2020-01-24 15:54 WAT)
+    
+    - URL: https://x.com/1146081037979533318/status/1220721445678067712
+    - Metrics (at fetch): bookmark 4, impression 0, like 59, quote 4, reply 2, retweet 14
+    
+    > 🎉 it's Chinese New Year's Eve!
+    > so we're going to release some new challenges!
+    >
+    > 8 new challenges will be unlocked on UTC 2019-01-26 04:00
+    
+
+
+---
+
+## 2019-10-22 · Post · @y0ny0ns0n 언어가 형 같아요
+
+
+### Post — @ipwning — 2019-10-22 12:00 UTC (2019-10-22 13:00 WAT)
+
+- URL: https://x.com/ipwning/status/1186613348185464833
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @y0ny0ns0n 언어가 형 같아요
+
+
+---
+
+## 2019-10-07 · Post · @ptrYudai thank you for play :p
+
+
+### Post — @ipwning — 2019-10-07 14:41 UTC (2019-10-07 15:41 WAT)
+
+- URL: https://x.com/ipwning/status/1181217884422340614
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> @ptrYudai thank you for play :p
+
+
+---
+
+## 2019-07-31 · Reply · @pang5ri Maybe you will exploit VBox when 3 hours later
+
+
+### Post — @ipwning — 2019-07-31 16:01 UTC (2019-07-31 17:01 WAT)
+
+- URL: https://x.com/ipwning/status/1156595652651974656
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @pang5ri Maybe you will exploit VBox when 3 hours later
+
+
+---
+
+## 2019-07-31 · Reply · @pang5ri Did you exploit VirtualBox 6.0.0?
+
+
+### Post — @ipwning — 2019-07-31 15:56 UTC (2019-07-31 16:56 WAT)
+
+- URL: https://x.com/ipwning/status/1156594531766165505
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @pang5ri Did you exploit VirtualBox 6.0.0?
+
+
+---
+
+## 2019-04-04 · Post · @raspy1108 마우스로만 코딩
+
+
+### Post — @ipwning — 2019-04-04 23:03 UTC (2019-04-05 00:03 WAT)
+
+- URL: https://x.com/ipwning/status/1113940175615221760
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> @raspy1108 마우스로만 코딩

@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **524**
+Total distinct URLs: **525**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -530,3 +530,4 @@ Total distinct URLs: **524**
 | [2427](https://t.me/defendor_eng/2427) | 2026-12-05 20:23:59 | 💀 Rekt: How Chainflip's 100-of-150 Key Was Beaten | https://rekt.news/chainflip-rekt |
 | [2442](https://t.me/defendor_eng/2442) | 2026-12-09 17:37:03 | 🔍 MSTFinance Analysis: $1.37M Pulled From MST/USDT Pool | https://www.certik.com/blog/mobius-mst-incident-analysis |
 | [2445](https://t.me/defendor_eng/2445) | 2026-12-10 12:36:00 | 🔍 Rekt on ApeChain: How 1 APE Became 268 Million | https://rekt.news/apecoin-rekt |
+| [2451](https://t.me/defendor_eng/2451) | 2026-12-11 20:30:14 | 🔍 Rekt on Hydration: A Bug Let an Attacker Sign as Nobody | https://rekt.news/hydration-rekt |

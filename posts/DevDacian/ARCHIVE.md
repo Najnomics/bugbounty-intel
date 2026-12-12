@@ -1,11 +1,73 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 443
-- Conversations/threads: 391
+- Posts in this file: 446
+- Conversations/threads: 393
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · Blessed to be working hard every day helping protect @cyfrin clients such rewarding work, love getti
+
+
+### Post — @DevDacian — 2026-12-11 13:43 UTC (2026-12-11 14:43 WAT)
+
+- URL: https://x.com/DevDacian/status/2131384390043537547
+- Metrics (at fetch): bookmark 0, impression 1163, like 24, quote 1, reply 1, repost 1
+
+> Blessed to be working hard every day helping protect @cyfrin clients such rewarding work, love getting great feedback like this!
+>
+> Top security at scale is our mission this year we achieved huge growth, looking to help even more protocols &amp; institutions stay safe next year 🙏 [pic.x.com/gtm3jOBPs7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQvoJYasAA6MJL.png — no alt text provided by author
+
+
+### Thread part 2 — @DevDacian — 2026-12-11 14:29 UTC (2026-12-11 15:29 WAT)
+
+- URL: https://x.com/DevDacian/status/2131396029438374330
+- Metrics (at fetch): bookmark 0, impression 46, like 1, quote 0, reply 0, repost 0
+
+> @QuantvmH @cyfrin thank you for reaching out but it's impossible to work with us if you aren't already, wishing you all the best though!
+
+
+---
+
+## 2026-12-11 · Post · @KarlAhrend interestingly this is also very important in bug hunting, in that if everyone thinks the
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1503477262372507659 — 2026-12-10 10:13 UTC (2026-12-10 11:13 WAT)
+
+- URL: https://x.com/1503477262372507659/status/2130969141578240465
+- Metrics (at fetch): bookmark 0, impression 468, like 16, quote 0, reply 3, retweet 0
+
+> One of the biggest mistakes when building a team is hiring people who think like you. 
+>
+> You want the opposite: people who make you think better.
+>
+> As a founder, I think one of the most valuable things you can do is surround yourself with people who disagree with you. I value colleagues who challenge my assumptions, question how we do things and throw in bold takes.
+>
+> It's not always easy though - as a company grows, people often become more reluctant to push back on leadership decisions, and that can be especially limiting in industries that move as fast and unpredictably as ours.
+>
+> So it really comes down to company culture and building a place where people feel comfortable voicing an opposing view without it getting personal.
+
+**Media:**
+- media `3_2130968116465213441` (details not returned by the API)
+
+
+### Post — @DevDacian — 2026-12-11 10:05 UTC (2026-12-11 11:05 WAT)
+
+- URL: https://x.com/DevDacian/status/2131329568598544736
+- Metrics (at fetch): bookmark 0, impression 114, like 0, quote 0, reply 0, retweet 0
+
+> @KarlAhrend interestingly this is also very important in bug hunting, in that if everyone thinks the same way then they find the same bugs.
+>
+> maximizing security output requires a mix of different ways of thinking, both for humans and AIs.
 
 
 ---

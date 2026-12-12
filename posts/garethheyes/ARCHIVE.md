@@ -1,11 +1,94 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 593
-- Conversations/threads: 524
+- Posts in this file: 599
+- Conversations/threads: 526
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-08
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · 🎄🎅 Happy SwigMas
+
+
+### Post — @garethheyes — 2026-12-11 11:04 UTC (2026-12-11 12:04 WAT)
+
+- URL: https://x.com/garethheyes/status/2131344307328287090
+- Metrics (at fetch): bookmark 17, impression 1787, like 37, quote 0, reply 4, retweet 11
+
+> 🎄🎅 Happy SwigMas
+>
+> We got you an early present as you've been so good.
+>
+> DOM Invader 3 is out. We rewrote it from scratch: it now scans every URL parameter, finds script gadgets in HTML attributes, instruments JSON and much more! Blog link in reply 👇 [pic.x.com/8GIk6lXXiq]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2131327028162965504/img/08puPsf_yb92y6f4.jpg — no alt text provided by author
+
+
+### Thread part 2 — @garethheyes — 2026-12-11 11:04 UTC (2026-12-11 12:04 WAT)
+
+- URL: https://x.com/garethheyes/status/2131344310620786904
+- Metrics (at fetch): bookmark 2, impression 454, like 3, quote 0, reply 0, retweet 0
+
+> https://portswigger.net/research/dom-invader-v3
+
+**Links in post:** https://portswigger.net/research/dom-invader-v3
+
+
+### Thread part 3 — @garethheyes — 2026-12-11 13:22 UTC (2026-12-11 14:22 WAT)
+
+- URL: https://x.com/garethheyes/status/2131379148916424863
+- Metrics (at fetch): bookmark 0, impression 39, like 0, quote 0, reply 0, repost 0
+
+> @atomicbyte_ It instruments before any JavaScript is executed on the page
+
+
+### Thread part 4 — @garethheyes — 2026-12-11 14:25 UTC (2026-12-11 15:25 WAT)
+
+- URL: https://x.com/garethheyes/status/2131394983177433373
+- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 1, repost 0
+
+> @user826924 Thank you we're looking into a fix right now. Pro is not affected
+
+
+### Thread part 5 — @garethheyes — 2026-12-11 16:25 UTC (2026-12-11 17:25 WAT)
+
+- URL: https://x.com/garethheyes/status/2131425161844764865
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, repost 0
+
+> @user826924 Should be fixed now. Sorry about that.
+>
+> https://portswigger.net/burp/releases/professional-community-2026-12-2
+
+**Links in post:** https://portswigger.net/burp/releases/professional-community-2026-12-2
+
+
+---
+
+## 2026-12-11 · Post · @atomicbyte_ @0xacb @Alex_______C It can get the order from chunk overlaps alone. Often there's enou
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @0xacb — 2026-12-11 10:41 UTC (2026-12-11 11:41 WAT)
+
+- URL: https://x.com/0xacb/status/2131338526872531267
+- Metrics (at fetch): bookmark 28, impression 1654, like 41, quote 0, reply 4, retweet 0
+
+> Got a CSS injection but the token is too long to leak?
+>
+> @garethheyes's "CSS: the bomb inside your inbox" tells you which short chunks are in the token, not where. @Alex_______C chains overlapping chunks into a graph and rebuilds the full token with up to 1000x less CSS. Super cool stuff.
+
+
+### Post — @garethheyes — 2026-12-11 11:07 UTC (2026-12-11 12:07 WAT)
+
+- URL: https://x.com/garethheyes/status/2131345127075373077
+- Metrics (at fetch): bookmark 0, impression 48, like 1, quote 0, reply 0, retweet 0
+
+> @atomicbyte_ @0xacb @Alex_______C It can get the order from chunk overlaps alone. Often there's enough entropy to make the path walk unique. For alphanumeric tokens it's even more reliable although more CSS.
 
 
 ---

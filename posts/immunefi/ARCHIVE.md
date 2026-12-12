@@ -1,11 +1,133 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 145
-- Conversations/threads: 111
+- Posts in this file: 152
+- Conversations/threads: 115
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · Yesterday @plether_fi went live on mainnet. Their perps code had grown 2.5x since its last human pre
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-11 19:26 UTC (2026-12-11 20:26 WAT)
+
+- URL: https://x.com/immunefi/status/2131470744869879991
+- Metrics (at fetch): bookmark 3, impression 2612, like 24, quote 2, reply 4, repost 5
+
+> Yesterday @plether_fi went live on mainnet. Their perps code had grown 2.5x since its last human pre-audit, and two AI-assisted reviews of the near-final code reported no Critical bugs.
+>
+> A 2-week audit competition on Immunefi gave them real confidence heading into mainnet.
+>
+> Researchers found 63 unique bugs:
+> ✦ 18 critical
+> ✦ 10 high
+> ✦ 11 medium
+> ✦ 24 low
+>
+> Plether fixed every bug from the competition, and two Immunefi auditors reviewed every fix before launch.
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZSBV5gbkAATgxy.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-11 19:26 UTC (2026-12-11 20:26 WAT)
+
+- URL: https://x.com/immunefi/status/2131470757012418975
+- Metrics (at fetch): bookmark 1, impression 319, like 4, quote 0, reply 0, repost 0
+
+> How 310 researchers got there, in the Plether case study: https://immunefi.com/case-studies/plether
+
+**Links in post:** https://immunefi.com/case-studies/plether
+
+
+---
+
+## 2026-12-11 · Thread · Researchers found 21 unique Criticals in the first 5 days of the @intmaxIO audit competition. They s
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-11 16:54 UTC (2026-12-11 17:54 WAT)
+
+- URL: https://x.com/immunefi/status/2131432378530934920
+- Metrics (at fetch): bookmark 3, impression 4600, like 35, quote 3, reply 4, repost 5
+
+> Researchers found 21 unique Criticals in the first 5 days of the @intmaxIO audit competition. They sent 639 reports, and 416 are already confirmed.
+>
+> Recent competitions on Immunefi saw half the Critical bugs come in the last 6 days. There are still 10 days left to submit reports. [pic.x.com/Tc2oN0emOV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZRec7qbQAABFYY.jpg — alt text: "INTMAX V3 audit competition, Dec 7 to Dec 20: 21 Criticals in 5 days, 639 reports, 416 confirmed. Chart titled 10 days left to submit: a 14-day strip with days 1 to 4 filled and day 5 half filled. A bracket over the last 6 days reads: half the criticals in recent competitions were found here."
+
+
+### Thread part 2 — @immunefi — 2026-12-11 16:54 UTC (2026-12-11 17:54 WAT)
+
+- URL: https://x.com/immunefi/status/2131432390786744357
+- Metrics (at fetch): bookmark 0, impression 456, like 2, quote 0, reply 0, repost 0
+
+> Join the Intmax V3 Audit Competition: https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/?utm_source=x&utm_medium=social&utm_campaign=intmax-v3-ac&utm_content=first-week-roundup
+
+**Links in post:** https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/?utm_source=x&utm_medium=social&utm_campaign=intmax-v3-ac&utm_content=first-week-roundup
+
+
+---
+
+## 2026-12-11 · Thread · Of $8.84B lost to crypto hacks from Jan to Nov, about $7.3B came from compromised keys and infrastru
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-11 15:28 UTC (2026-12-11 16:28 WAT)
+
+- URL: https://x.com/immunefi/status/2131410735603601870
+- Metrics (at fetch): bookmark 0, impression 2337, like 28, quote 1, reply 3, repost 2
+
+> Of $8.84B lost to crypto hacks from Jan to Nov, about $7.3B came from compromised keys and infrastructure.
+>
+> @realgmhacker, our Head of Security, to Cointelegraph: "Once software with signing permissions is compromised, it doesn't really matter if the key itself is secure."
+
+
+### Thread part 2 — @immunefi — 2026-12-11 15:28 UTC (2026-12-11 16:28 WAT)
+
+- URL: https://x.com/immunefi/status/2131410747540554071
+- Metrics (at fetch): bookmark 1, impression 353, like 1, quote 0, reply 0, repost 0
+
+> The full piece ↓
+> https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi
+
+**Links in post:** https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi
+
+
+---
+
+## 2026-12-11 · Post · A critical bug in blockchain code could have caused a direct loss of funds. @skydev0h reported it an
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-11 10:04 UTC (2026-12-11 11:04 WAT)
+
+- URL: https://x.com/immunefi/status/2131329147532353828
+- Metrics (at fetch): bookmark 36, impression 15487, like 266, quote 6, reply 25, retweet 16
+
+> A critical bug in blockchain code could have caused a direct loss of funds. @skydev0h reported it and was paid $175,000.
+>
+> Of $14.1M paid for 460 criticals on Immunefi this year, $4.5M was for blockchain bugs.
+>
+> skydev started in May and now ranks 2nd on the 90-day leaderboard. Congrats!
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQAkKCawAEfbIB.jpg — alt text: "Immunefi Whitehat Win banner: skydev scored $175,000 for a critical in blockchain code."
 
 
 ---

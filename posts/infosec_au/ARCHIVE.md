@@ -1,9 +1,9 @@
 # @infosec_au — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 253
-- Conversations/threads: 227
+- Posts in this file: 255
+- Conversations/threads: 229
 - Oldest post captured: 2015-07-16
 - Newest post captured: 2026-12-11
 
@@ -29,7 +29,7 @@ _Generated 2026-12-11 from the X API (full-archive search + timeline). Every pos
 ### Post — @infosec_au — 2026-12-11 04:20 UTC (2026-12-11 05:20 WAT)
 
 - URL: https://x.com/infosec_au/status/2131242741292241112
-- Metrics (at fetch): bookmark 2, impression 810, like 16, quote 0, reply 2, repost 2
+- Metrics (at fetch): bookmark 6, impression 3351, like 51, quote 1, reply 2, retweet 2
 
 > @jinmo123 Hi - we worked with Akamai, Imperva, Corelight, Cloudflare on WAF rules that were globally deployed before the patch was released.
 
@@ -1158,6 +1158,24 @@ Tags (automatic): XSS
 
 ---
 
+## 2025-06-30 · Post · We’re celebrating Christmas in July this year, starting July 1st. We’ll release a security research 
+
+
+### Post — @infosec_au — 2025-06-30 04:48 UTC (2025-06-30 05:48 WAT)
+
+- URL: https://x.com/infosec_au/status/1939546672834679086
+- Metrics (at fetch): bookmark 17, impression 6065, like 93, quote 1, reply 4, retweet 13
+
+> We’re celebrating Christmas in July this year, starting July 1st. We’ll release a security research post on Searchlight Cyber’s blog each week over the month. To be the first to know, subscribe to our RSS feed here: https://slcyber.io/assetnote-security-research-center/feed/ [pic.x.com/KpAv0NlcGP]
+
+**Media:**
+- media `3_1939546614948917248` (details not returned by the API)
+
+**Links in post:** https://slcyber.io/assetnote-security-research-center/feed/
+
+
+---
+
 ## 2025-06-23 · Post · How do we turn bad SSRF (blind) into good SSRF (full response)? The @assetnote Security Research tea
 
 
@@ -1175,6 +1193,21 @@ Tags (automatic): SSRF
 - photo: https://pbs.twimg.com/media/GuH5p7iWcAAaYrs.jpg — no alt text provided by author
 
 **Links in post:** https://slcyber.io/assetnote-security-research-center/novel-ssrf-technique-involving-http-redirect-loops/
+
+
+---
+
+## 2025-06-05 · Post · IP whitelisting is fundamentally broken. At @assetnote, we've successfully bypassed network controls
+
+
+### Post — @infosec_au — 2025-06-05 02:19 UTC (2025-06-05 03:19 WAT)
+
+- URL: https://x.com/infosec_au/status/1930449312892498008
+- Metrics (at fetch): bookmark 734, impression 59187, like 987, quote 7, reply 15, retweet 262
+
+> IP whitelisting is fundamentally broken. At @assetnote, we've successfully bypassed network controls by routing traffic through a specific location (cloud provider, geo-location). Today, we're releasing Newtowner, to help test for this issue: https://github.com/assetnote/newtowner
+
+**Links in post:** https://github.com/assetnote/newtowner
 
 
 ---

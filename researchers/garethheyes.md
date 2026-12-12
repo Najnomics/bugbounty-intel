@@ -111,3 +111,9 @@ _Auto-maintained from `harness/findings.jsonl`. 6 finding(s). Full verbatim post
 ### Racing past HTTPS-First (CORS lab revived)
 - Thread: [`posts/garethheyes/2026-12-08-2130308925258142187.md`](../posts/garethheyes/2026-12-08-2130308925258142187.md)
 
+## 2026-12-12 run additions
+
+### DOM Invader 3 (Burp 2026.12.2)
+- **Class:** DOM XSS / DOM clobbering / prototype pollution / client-side request hijack tooling. New: scans every URL param, script-gadget attributes, JSON/XML instrumentation, request sinks (`fetch`, XHR, WebSocket, EventSource, sendBeacon, `new URL` base), per-sink CSP/Trusted Types verdict, nonce-based auto-confirm; instruments before page JS.
+- Verbatim: [`posts/garethheyes/2026-12-11-2131344307328287090.md`](../posts/garethheyes/2026-12-11-2131344307328287090.md) (author replies incl. instrumentation timing and Community-edition fix are inside that file and in [`…2131345127075373077`](../posts/garethheyes/2026-12-11-2131345127075373077.md)) · Writeups: [`writeups/garethheyes/portswigger-dom-invader-v3.md`](../writeups/garethheyes/portswigger-dom-invader-v3.md), [`writeups/garethheyes/burp-release-2026-12-2.md`](../writeups/garethheyes/burp-release-2026-12-2.md)
+- Also: confirms CSS chunk-graph exfil recovers order from overlaps alone (see @0xacb entry).

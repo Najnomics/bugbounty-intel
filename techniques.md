@@ -444,3 +444,15 @@ Drawn from the verbatim advisories under `projects/`.
 - **Race-condition checkout ("buy 30 for the price of 1")** — two requests pass the same check before either writes; single-packet attack. Source: [`posts/mdp_sec/2026-12-10-2130983363729313795.md`](posts/mdp_sec/2026-12-10-2130983363729313795.md).
 - **Project Zero ZForge** — LLM-swarm-built DEFLATE synthesizer + IL fuzzer for zlib; graders reject "cheating" tests; CVE-2026-28920. Source: [`cves/google-project-zero/blog/2026_12_ubiquitous-binary-zlib.md`](cves/google-project-zero/blog/2026_12_ubiquitous-binary-zlib.md).
 - **Harness file:** [`harness/bug-classes/2026-12-11-orjson-iis105519-zebra-p2p-vyper-frontend.md`](harness/bug-classes/2026-12-11-orjson-iis105519-zebra-p2p-vyper-frontend.md).
+
+## 2026-12-12 run additions
+
+- **CSS injection → long-token exfil with one stylesheet** — n-gram attribute selectors + graph path reconstruction (12-hex token in 223 KB; up to 640-hex with 257 MB). Source: [`writeups/0xacb/portswigger-smashing-the-token-limit-css-exfil.md`](writeups/0xacb/portswigger-smashing-the-token-limit-css-exfil.md).
+- **DOM Invader 3 sink list** — scan every param, request sinks (`fetch`/XHR/WebSocket/EventSource/sendBeacon/`new URL` base), `setHTMLUnsafe`, shadow-root `innerHTML`, `srcdoc`, CSP/Trusted Types verdicts, nonce auto-confirm. Source: [`writeups/garethheyes/portswigger-dom-invader-v3.md`](writeups/garethheyes/portswigger-dom-invader-v3.md).
+- **Erigon Caplin: expected-vs-expected withdrawals check** → mint ~295B ETH/block on Caplin nodes; regression from merging blinded-block path. Source: [`writeups/osec_io/printing-eth-erigon-caplin.md`](writeups/osec_io/printing-eth-erigon-caplin.md).
+- **Frontier small-order ed25519 key → `address(0)` impersonation** (GHSA-2w4h-mjq7-6gw7) → Hydration renounced-owner oracle takeover, $2.23M. Source: [`projects/crypto/advisories/frontier-ghsa-2w4h-mjq7-6gw7.md`](projects/crypto/advisories/frontier-ghsa-2w4h-mjq7-6gw7.md).
+- **Ledger Taproot TRNG-only Schnorr nonces** (app < 2.6.0) → keys of heavily reused bc1p addresses drained; fix = BIP-340 synthetic nonces. Source: [`writeups/pcaversaccio/ledger-app-bitcoin-commit-e2efbae-bip340-synthetic-nonces.md`](writeups/pcaversaccio/ledger-app-bitcoin-commit-e2efbae-bip340-synthetic-nonces.md).
+- **BN254 migration pitfalls** — circomlib `Sign`/`CompConstant`/`AliasCheck`/`Num2Bits_strict` assume p<2^254. Source: [`writeups/kobigurk/zksecurity-migrating-from-bn254.md`](writeups/kobigurk/zksecurity-migrating-from-bn254.md).
+- **GitLab "AI Context" vendor prompt injection** — diff human vs agent-fetched content; mutable remote instruction links. Source: [`writeups/mdp_sec/dera-gitlab-pushes-a-prompt-injection-to-every-instance.md`](writeups/mdp_sec/dera-gitlab-pushes-a-prompt-injection-to-every-instance.md).
+- **Harness file:** [`harness/bug-classes/2026-12-12-css-token-graph-exfil-domsinks-caplin-smallorder-nonce.md`](harness/bug-classes/2026-12-12-css-token-graph-exfil-domsinks-caplin-smallorder-nonce.md).
+

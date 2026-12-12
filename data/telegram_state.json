@@ -1,27 +1,27 @@
 {
   "defendor_eng": {
-    "newest_id": 2447,
+    "newest_id": 2451,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 2208,
+    "count": 2212,
     "url": "https://t.me/defendor_eng",
     "preview_url": "https://t.me/s/defendor_eng",
     "title": "Defendor — DeFi Security",
     "first_date_wat": "2025-04-22T08:42:27+01:00",
-    "last_date_wat": "2026-12-10T20:39:52+01:00",
+    "last_date_wat": "2026-12-11T20:30:14+01:00",
     "years": {
       "2025": 833,
-      "2026": 1375
+      "2026": 1379
     },
-    "distinct_writeup_urls": 524,
+    "distinct_writeup_urls": 525,
     "writeup_queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-    "updated": "2026-12-11T06:47:54+01:00",
-    "writeups_fetched": 374,
+    "updated": "2026-12-12T06:43:27+01:00",
+    "writeups_fetched": 375,
     "writeups_failed": 222,
     "writeups_pending": 0,
     "writeups": {
-      "fetched": 374,
+      "fetched": 375,
       "failed": 222,
       "pending": 0,
       "target_this_run": null,
@@ -29,45 +29,45 @@
       "failed_file": "data/telegram_defendor_eng_writeups_failed.jsonl",
       "pending_file": "data/telegram_defendor_eng_writeups_pending.jsonl",
       "queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-      "updated": "2026-12-11T06:50:46+01:00",
-      "note": "374 writeups stored under writeups/telegram-defendor_eng/; 222 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-12T06:46:06+01:00",
+      "note": "375 writeups stored under writeups/telegram-defendor_eng/; 222 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   },
   "dailybountywriteup": {
-    "newest_id": 15045,
+    "newest_id": 15046,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 15033,
+    "count": 15034,
     "url": "https://t.me/dailybountywriteup",
     "preview_url": "https://t.me/s/dailybountywriteup",
     "title": "Daily Bounty Writeups",
     "first_date_wat": "2022-08-22T20:46:34+01:00",
-    "last_date_wat": "2026-12-10T19:50:18+01:00",
+    "last_date_wat": "2026-12-11T21:02:03+01:00",
     "years": {
       "2022": 1225,
       "2023": 3627,
       "2024": 3476,
       "2025": 4011,
-      "2026": 2694
+      "2026": 2695
     },
-    "distinct_writeup_urls": 13210,
+    "distinct_writeup_urls": 13219,
     "writeup_queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-    "updated": "2026-12-11T06:47:54+01:00",
-    "writeups_fetched": 3733,
-    "writeups_failed": 1494,
+    "updated": "2026-12-12T06:43:27+01:00",
+    "writeups_fetched": 3744,
+    "writeups_failed": 1492,
     "writeups_pending": 8061,
     "writeups": {
-      "fetched": 3733,
-      "failed": 1494,
+      "fetched": 3744,
+      "failed": 1492,
       "pending": 8061,
-      "target_this_run": 200,
+      "target_this_run": null,
       "fetched_file": "data/telegram_dailybountywriteup_writeups_fetched.jsonl",
       "failed_file": "data/telegram_dailybountywriteup_writeups_failed.jsonl",
       "pending_file": "data/telegram_dailybountywriteup_writeups_pending.jsonl",
       "queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-      "updated": "2026-12-11T07:05:36+01:00",
-      "note": "3733 writeups stored under writeups/telegram-dailybountywriteup/; 1494 fetch failures recorded; 8061 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-12T06:50:39+01:00",
+      "note": "3744 writeups stored under writeups/telegram-dailybountywriteup/; 1492 fetch failures recorded; 8061 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   }
 }

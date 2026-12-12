@@ -1,11 +1,94 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 158
-- Conversations/threads: 140
+- Posts in this file: 163
+- Conversations/threads: 142
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · One thing to be aware of: this is a stop gap. Longer term solutions are also possible https://twitte
+
+
+### Post — @kobigurk — 2026-12-12 00:14 UTC (2026-12-12 01:14 WAT)
+
+- URL: https://x.com/kobigurk/status/2131543169242460595
+- Metrics (at fetch): bookmark 0, impression 332, like 4, quote 0, reply 0, repost 0
+
+> One thing to be aware of: this is a stop gap. Longer term solutions are also possible https://twitter.com/kobigurk/status/2131392388278992907
+
+**Links in post:** https://twitter.com/kobigurk/status/2131392388278992907
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kobigurk — 2026-12-11 14:15 UTC (2026-12-11 15:15 WAT)
+    
+    - URL: https://x.com/kobigurk/status/2131392388278992907
+    - Metrics (at fetch): bookmark 5, impression 2144, like 34, quote 2, reply 5, repost 9
+    
+    > The Ethereum Foundation declared BN254 insecure. Lots of protocols still use it.
+    >
+    > If it breaks, proofs can be forged, and some primitives are tightly coupled to it.
+    >
+    > My thoughts on migrating + zkGolf challenges for non-native Poseidon and Baby Jubjub on BLS12-381 and Flock. [pic.x.com/Lhl6ZVhF4M]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZQ6FImXwAAnW5d.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-11 · Thread · The Ethereum Foundation declared BN254 insecure. Lots of protocols still use it.
+
+
+Tags (automatic): ZK
+
+
+### Post — @kobigurk — 2026-12-11 14:15 UTC (2026-12-11 15:15 WAT)
+
+- URL: https://x.com/kobigurk/status/2131392388278992907
+- Metrics (at fetch): bookmark 5, impression 2144, like 34, quote 2, reply 5, repost 9
+
+> The Ethereum Foundation declared BN254 insecure. Lots of protocols still use it.
+>
+> If it breaks, proofs can be forged, and some primitives are tightly coupled to it.
+>
+> My thoughts on migrating + zkGolf challenges for non-native Poseidon and Baby Jubjub on BLS12-381 and Flock. [pic.x.com/Lhl6ZVhF4M]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQ6FImXwAAnW5d.jpg — no alt text provided by author
+
+
+### Thread part 2 — @kobigurk — 2026-12-11 14:15 UTC (2026-12-11 15:15 WAT)
+
+- URL: https://x.com/kobigurk/status/2131392391399506051
+- Metrics (at fetch): bookmark 4, impression 603, like 7, quote 0, reply 1, repost 2
+
+> https://blog.zksecurity.xyz/posts/migrating-from-bn254/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/migrating-from-bn254/
+
+
+### Thread part 3 — @kobigurk — 2026-12-11 14:15 UTC (2026-12-11 15:15 WAT)
+
+- URL: https://x.com/kobigurk/status/2131392393362424238
+- Metrics (at fetch): bookmark 0, impression 205, like 2, quote 0, reply 0, repost 0
+
+> https://zk.golf
+
+**Links in post:** https://zk.golf
+
+
+### Thread part 4 — @kobigurk — 2026-12-11 17:40 UTC (2026-12-11 18:40 WAT)
+
+- URL: https://x.com/kobigurk/status/2131443942134845451
+- Metrics (at fetch): bookmark 0, impression 41, like 1, quote 0, reply 0, repost 0
+
+> @kassandraETH Yeah unclear
 
 
 ---

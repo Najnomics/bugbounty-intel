@@ -1,11 +1,128 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 588
-- Conversations/threads: 450
+- Posts in this file: 593
+- Conversations/threads: 452
 - Oldest post captured: 2017-02-26
 - Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Post · it's incredible how the most capable models paired with top researchers are still the frontier.
+
+
+### Post — @S1r1u5_ — 2026-12-11 19:51 UTC (2026-12-11 20:51 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131476983007846660
+- Metrics (at fetch): bookmark 3, impression 3629, like 60, quote 0, reply 5, repost 1
+
+> it's incredible how the most capable models paired with top researchers are still the frontier.
+
+
+---
+
+## 2026-12-11 · Thread · ngl, hyperattack is a cringe acronym, sorry
+
+
+### Post — @S1r1u5_ — 2026-12-11 17:23 UTC (2026-12-11 18:23 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131439780164731329
+- Metrics (at fetch): bookmark 0, impression 2805, like 36, quote 0, reply 3, retweet 0
+
+> ngl, hyperattack is a cringe acronym, sorry
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-11 17:36 UTC (2026-12-11 18:36 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131443130952257645
+- Metrics (at fetch): bookmark 0, impression 551, like 1, quote 0, reply 2, repost 0
+
+> sure not a acronym whatever that is
+
+
+### Thread part 3 — @S1r1u5_ — 2026-12-11 17:56 UTC (2026-12-11 18:56 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131447936689250508
+- Metrics (at fetch): bookmark 0, impression 150, like 1, quote 0, reply 0, repost 0
+
+> @madelinelawren 😅
+
+
+---
+
+## 2026-12-11 · Thread · nope!
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-11 04:40 UTC (2026-12-11 05:40 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131247687697932757
+- Metrics (at fetch): bookmark 16, impression 8851, like 125, quote 0, reply 11, retweet 3
+
+> nope!
+>
+> if a model can reason through math and complex coding problems, it can reason through offensive cyber too.
+>
+> why do you think labs rely on classifiers rather than nerfing the model's underlying cyber capabilities? https://twitter.com/YODELAGARZA/status/2131084070499320050
+
+**Links in post:** https://twitter.com/YODELAGARZA/status/2131084070499320050
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1165053753059201025 — 2026-12-10 17:50 UTC (2026-12-10 18:50 WAT)
+    
+    - URL: https://x.com/1165053753059201025/status/2131084070499320050
+    - Metrics (at fetch): bookmark 11, impression 17025, like 73, quote 13, reply 24, retweet 5
+    
+    > These breaches are a result of the decision by labs to develops offensive cyber capabilities first
+    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-11 04:47 UTC (2026-12-11 05:47 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131249396138577964
+- Metrics (at fetch): bookmark 0, impression 1461, like 11, quote 1, reply 0, retweet 0
+
+> remember early mythos is not heavily cyber trained! [pic.x.com/kaLuVSMUyj]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZO3kfjbsAAWtQD.jpg — no alt text provided by author
+
+
+### Thread part 3 — @S1r1u5_ — 2026-12-11 11:32 UTC (2026-12-11 12:32 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131351391595802680
+- Metrics (at fetch): bookmark 1, impression 682, like 9, quote 0, reply 1, retweet 0
+
+> recent models are definitely post trained for cyber, like gpt-5.6 sol, but early mythos doesn't seem so.
+>
+> https://x.com/S1r1u5_/status/2131249396138577964?a=XzuTydTuuGaOmrAJ_SA&s=20
+>
+> >There is next to zero overlap between being good at math/coding and being good at exploit dev.
+>
+> hmm, i think otherwise, i feel like there's a pretty strong correlation between general reasoning capabilities and performance across all three, i wrote something similar along these lines in 2025 which i think still holds true 🤔https://s1r1us.ninja/posts/reinforcement-learning-for-hacking/
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQUjUmasAETlGG.jpg — no alt text provided by author
+
+**Links in post:** https://x.com/S1r1u5_/status/2131249396138577964?a=XzuTydTuuGaOmrAJ_SA&s=20, https://s1r1us.ninja/posts/reinforcement-learning-for-hacking/
+
+**Quoted post (full text):**
+
+    #### Quoted post — @S1r1u5_ — 2026-12-11 04:47 UTC (2026-12-11 05:47 WAT)
+    
+    - URL: https://x.com/S1r1u5_/status/2131249396138577964
+    - Metrics (at fetch): bookmark 0, impression 1461, like 11, quote 1, reply 0, retweet 0
+    
+    > remember early mythos is not heavily cyber trained! [pic.x.com/kaLuVSMUyj]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZO3kfjbsAAWtQD.jpg — no alt text provided by author
+    
 
 
 ---
@@ -37,49 +154,9 @@ _Generated 2026-12-11 from the X API (full-archive search + timeline). Every pos
 ### Post — @S1r1u5_ — 2026-12-11 05:39 UTC (2026-12-11 06:39 WAT)
 
 - URL: https://x.com/S1r1u5_/status/2131262471424164234
-- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 377, like 3, quote 0, reply 1, retweet 0
 
 > @lqiao would like to benchmark
-
-
----
-
-## 2026-12-11 · Thread · nope!
-
-
-### Post — @S1r1u5_ — 2026-12-11 04:40 UTC (2026-12-11 05:40 WAT)
-
-- URL: https://x.com/S1r1u5_/status/2131247687697932757
-- Metrics (at fetch): bookmark 1, impression 1694, like 43, quote 0, reply 5, repost 1
-
-> nope!
->
-> if a model can reason through math and complex coding problems, it can reason through offensive cyber too.
->
-> why do you think labs rely on classifiers rather than nerfing the model's underlying cyber capabilities? https://twitter.com/YODELAGARZA/status/2131084070499320050
-
-**Links in post:** https://twitter.com/YODELAGARZA/status/2131084070499320050
-
-**Quoted post (full text):**
-
-    #### Quoted post — @1165053753059201025 — 2026-12-10 17:50 UTC (2026-12-10 18:50 WAT)
-    
-    - URL: https://x.com/1165053753059201025/status/2131084070499320050
-    - Metrics (at fetch): bookmark 11, impression 17025, like 73, quote 13, reply 24, retweet 5
-    
-    > These breaches are a result of the decision by labs to develops offensive cyber capabilities first
-    
-
-
-### Thread part 2 — @S1r1u5_ — 2026-12-11 04:47 UTC (2026-12-11 05:47 WAT)
-
-- URL: https://x.com/S1r1u5_/status/2131249396138577964
-- Metrics (at fetch): bookmark 0, impression 259, like 4, quote 0, reply 0, repost 0
-
-> remember early mythos is not heavily cyber trained! [pic.x.com/kaLuVSMUyj]
-
-**Media:**
-- photo: https://pbs.twimg.com/media/HZO3kfjbsAAWtQD.jpg — no alt text provided by author
 
 
 ---

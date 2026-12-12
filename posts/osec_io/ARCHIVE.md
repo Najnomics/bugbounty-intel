@@ -1,11 +1,42 @@
 # @osec_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 393
-- Conversations/threads: 348
+- Posts in this file: 395
+- Conversations/threads: 349
 - Oldest post captured: 2022-02-09
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · Client diversity is the only reason we aren't billionaires.
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @osec_io — 2026-12-11 15:20 UTC (2026-12-11 16:20 WAT)
+
+- URL: https://x.com/osec_io/status/2131408835508351378
+- Metrics (at fetch): bookmark 6, impression 2593, like 43, quote 2, reply 2, repost 6
+
+> Client diversity is the only reason we aren't billionaires.
+>
+> For two years, a consensus bug in Erigon's Caplin skipped verifying payload withdrawals, letting a block proposer mint up to 295 billion ETH in a single block on Caplin nodes. [pic.x.com/yDpLb6hXWP]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZRJCnwbUAAF1z5.jpg — no alt text provided by author
+
+
+### Thread part 2 — @osec_io — 2026-12-11 15:20 UTC (2026-12-11 16:20 WAT)
+
+- URL: https://x.com/osec_io/status/2131408847726350452
+- Metrics (at fetch): bookmark 2, impression 453, like 7, quote 0, reply 1, repost 0
+
+> @Chovid99 Read more: https://osec.io/blog/printing-eth-erigon-caplin/
+
+**Links in post:** https://osec.io/blog/printing-eth-erigon-caplin/
 
 
 ---
@@ -3513,10 +3544,12 @@ Tags (automatic): Blockchain / L1-L2 / bridge
     >
     > See you at the games.👋
     >
-    > 🖊️Link to challenges: https://t.co/BZnYXQOTld https://t.co/9rkjJx3fiu
+    > 🖊️Link to challenges: https://academy.quillaudits.com/challenges [pic.x.com/9rkjJx3fiu]
     
     **Media:**
     - media `3_1715428652685414400` (details not returned by the API)
+    
+    **Links in post:** https://academy.quillaudits.com/challenges
     
 
 

@@ -1,11 +1,54 @@
 # @zellic_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 550
-- Conversations/threads: 130
+- Posts in this file: 552
+- Conversations/threads: 131
 - Oldest post captured: 2022-01-27
-- Newest post captured: 2026-11-19
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Thread · Huge shoutout to Zellic security researcher @farazsth98 for his BSidesCanberra talk, "Doppelganger -
+
+
+### Post — @zellic_io — 2026-12-11 18:37 UTC (2026-12-11 19:37 WAT)
+
+- URL: https://x.com/zellic_io/status/2131458476685861142
+- Metrics (at fetch): bookmark 6, impression 1292, like 22, quote 0, reply 1, retweet 3
+
+> Huge shoutout to Zellic security researcher @farazsth98 for his BSidesCanberra talk, "Doppelganger - Weaponizing CVE-2026-23066 at ZeroDay[.]Cloud"! 
+>
+> Watch the full presentation below ⬇️ https://twitter.com/BSidesCbr/status/2114462003288998086
+
+**Links in post:** https://twitter.com/BSidesCbr/status/2114462003288998086
+
+**Quoted post (full text):**
+
+    #### Quoted post — @BSidesCbr — 2026-10-25 21:00 UTC (2026-10-25 22:00 WAT)
+    
+    - URL: https://x.com/BSidesCbr/status/2114462003288998086
+    - Metrics (at fetch): bookmark 1, impression 1353, like 1, quote 1, reply 0, retweet 0
+    
+    > BSides Canberra 2026 talks are starting to land on YouTube!
+    >
+    > First up: Faraz presents “Doppelganger – Weaponizing CVE-2026-23066 at https://ZeroDay.Cloud”.
+    >
+    > Watch now: https://youtu.be/rQaxbBXquGU
+    
+    **Links in post:** https://ZeroDay.Cloud, https://youtu.be/rQaxbBXquGU
+    
+
+
+### Thread part 2 — @zellic_io — 2026-12-11 18:37 UTC (2026-12-11 19:37 WAT)
+
+- URL: https://x.com/zellic_io/status/2131458478162211176
+- Metrics (at fetch): bookmark 3, impression 377, like 5, quote 0, reply 0, retweet 0
+
+> Doppelganger - Weaponizing CVE-2026-23066 at ZeroDay[.]Cloud: https://www.youtube.com/watch?v=rQaxbBXquGU
+
+**Links in post:** https://www.youtube.com/watch?v=rQaxbBXquGU
 
 
 ---

@@ -1,11 +1,41 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 427
-- Conversations/threads: 375
+- Posts in this file: 428
+- Conversations/threads: 376
 - Oldest post captured: 2015-08-11
-- Newest post captured: 2026-11-30
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Post · @albinowax Huge congratulations to you all mate!!! :)
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @albinowax — 2026-12-11 14:45 UTC (2026-12-11 15:45 WAT)
+
+- URL: https://x.com/albinowax/status/2131399858376368292
+- Metrics (at fetch): bookmark 10, impression 12226, like 689, quote 0, reply 78, retweet 3
+
+> Missed Black Hat Europe this year for the best reason: our second child just arrived!
+>
+> Her big sister turned up just before Black Hat USA, so it's starting to look like a family tradition. 
+>
+> Everyone is well and it feels good to step back from the vulnpocalypse and have a breather, even if it doesn't involve much sleep. Any talks I should keep an eye out for?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQzQ5pXMAASbhM.jpg — no alt text provided by author
+
+
+### Post — @zseano — 2026-12-11 15:09 UTC (2026-12-11 16:09 WAT)
+
+- URL: https://x.com/zseano/status/2131405942658879811
+- Metrics (at fetch): bookmark 0, impression 360, like 2, quote 0, reply 0, retweet 0
+
+> @albinowax Huge congratulations to you all mate!!! :)
 
 
 ---

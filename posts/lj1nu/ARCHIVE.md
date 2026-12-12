@@ -1,10 +1,10 @@
 # @lj1nu — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 99
-- Conversations/threads: 99
-- Oldest post captured: 2023-10-22
+- Posts in this file: 139
+- Conversations/threads: 127
+- Oldest post captured: 2022-10-17
 - Newest post captured: 2026-11-07
 
 
@@ -2326,7 +2326,7 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge
 ### Post — @lj1nu — 2023-10-22 04:52 UTC (2023-10-22 05:52 WAT)
 
 - URL: https://x.com/lj1nu/status/1715954243533000808
-- Metrics (at fetch): bookmark 6, impression 7241, like 30, quote 1, reply 1, retweet 2
+- Metrics (at fetch): bookmark 6, impression 7243, like 30, quote 1, reply 1, retweet 2
 
 > 🎉QuillCTF Dubai has ended🎉
 >
@@ -2334,7 +2334,914 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge
 >
 > The chall requires an understanding of EVM. With Access List TX, you can do magic.
 >
-> Try the challenge and have fun. https://t.co/1TLmzEo8g8
+> Try the challenge and have fun. [pic.x.com/1TLmzEo8g8]
 
 **Media:**
-- media `3_1715952441353723904` (details not returned by the API)
+- photo: https://pbs.twimg.com/media/F9BJp2ZaYAA-RqH.jpg — no alt text provided by author
+
+
+---
+
+## 2023-10-21 · Post · @Quill_Academy @BlockSecTeam @0xPolygonDevs @code4rena @immunefi @calyptus_web3 @RareSkills_io @Real
+
+
+Tags (automatic): Platform: Immunefi, Platform: Code4rena / Sherlock / Cantina
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1627678640036249600 — 2023-10-20 18:03 UTC (2023-10-20 19:03 WAT)
+
+- URL: https://x.com/1627678640036249600/status/1715428663611867295
+- Metrics (at fetch): bookmark 1, impression 7874, like 23, quote 2, reply 4, retweet 8
+
+> 🕥 Less than 12hours to go for the QuillCTF Dubai at 10AM IST.
+>
+> 📕 This will comprise of 7 challenges in 24 hours that you can solve in teams or solo!
+>
+> See you at the games.👋
+>
+> 🖊️Link to challenges: https://academy.quillaudits.com/challenges [pic.x.com/9rkjJx3fiu]
+
+**Media:**
+- media `3_1715428652685414400` (details not returned by the API)
+
+**Links in post:** https://academy.quillaudits.com/challenges
+
+
+### Post — @lj1nu — 2023-10-21 04:41 UTC (2023-10-21 05:41 WAT)
+
+- URL: https://x.com/lj1nu/status/1715589079344291954
+- Metrics (at fetch): bookmark 0, impression 458, like 6, quote 0, reply 1, retweet 0
+
+> @Quill_Academy @BlockSecTeam @0xPolygonDevs @code4rena @immunefi @calyptus_web3 @RareSkills_io @RealJohnnyTime @0xOwenThurm @osec_io Who is the First Blood of my challenge? 🙂 [pic.x.com/4v6rIQi7bO]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F87-xOibEAAlgqO.jpg — no alt text provided by author
+
+
+---
+
+## 2023-10-19 · Post · Four months ago I did a web3 wallet bounty on @immunefi .
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @lj1nu — 2023-10-19 05:27 UTC (2023-10-19 06:27 WAT)
+
+- URL: https://x.com/lj1nu/status/1714875824313356305
+- Metrics (at fetch): bookmark 3, impression 3154, like 18, quote 1, reply 0, retweet 0
+
+> Four months ago I did a web3 wallet bounty on @immunefi .
+> I reported a high severity vuln. The @GetBlockWallet  team communicated quickly and patched also quickly. I heard that they liked my report and requested an audit from KALOS. I'll share the details on later. https://twitter.com/kalos_security/status/1714536889762640036
+
+**Links in post:** https://twitter.com/kalos_security/status/1714536889762640036
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kalos_security — 2023-10-18 07:00 UTC (2023-10-18 08:00 WAT)
+    
+    - URL: https://x.com/kalos_security/status/1714536889762640036
+    - Metrics (at fetch): bookmark 0, impression 7175, like 17, quote 4, reply 1, retweet 3
+    
+    > 📢Exciting news! @GetBlockWallet has successfully completed its first audit with KALOS.
+    >
+    > Full report is live on our website.
+    >
+    > Dive deeper with KALOS Researcher Andy's detailed blog review on our audit findings.
+    >
+    > Prioritize your Smart Contract Audit with KALOS.
+    >
+    > https://www.kalos.xyz/blog/kalos-audits-blockwallets-extension-wallet
+    
+    **Media:**
+    - media `3_1714536234364891136` (details not returned by the API)
+    
+    **Links in post:** https://www.kalos.xyz/blog/kalos-audits-blockwallets-extension-wallet
+    
+
+
+---
+
+## 2023-10-18 · Thread · I created a challenge for QuillCTF - Dubai. This is my first time creating a web3 challenge. 😀
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @lj1nu — 2023-10-18 06:10 UTC (2023-10-18 07:10 WAT)
+
+- URL: https://x.com/lj1nu/status/1714524432814002355
+- Metrics (at fetch): bookmark 2, impression 2777, like 25, quote 0, reply 2, retweet 0
+
+> I created a challenge for QuillCTF - Dubai. This is my first time creating a web3 challenge. 😀
+>
+> I hope anyone can join the CTF and have fun solving it.
+> [October 21st] https://build.bewater.xyz/en/campaigns/zUwf-QuillCTF-Dubai-Blockchain-Month
+>
+> Thanks to @gmsanketagarwal, @Quill_Academy for the great opportunity. https://twitter.com/DevsOnChain/status/1714519483736584325
+
+**Links in post:** https://build.bewater.xyz/en/campaigns/zUwf-QuillCTF-Dubai-Blockchain-Month, https://twitter.com/DevsOnChain/status/1714519483736584325
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1627678640036249600 — 2023-10-18 05:51 UTC (2023-10-18 06:51 WAT)
+    
+    - URL: https://x.com/1627678640036249600/status/1714519483736584325
+    - Metrics (at fetch): bookmark 0, impression 3639, like 4, quote 2, reply 1, retweet 0
+    
+    > 1/ We would like to thank @chiachih_wu at @ambergroup_io for helping us create 2 of the toughest challenges.
+    >
+    > 2/ We would also like to thank the CTF legend @lj1nu for coming up with another really cool challenge
+    
+
+
+### Thread part 2 — @lj1nu — 2023-10-18 09:10 UTC (2023-10-18 10:10 WAT)
+
+- URL: https://x.com/lj1nu/status/1714569699831541997
+- Metrics (at fetch): bookmark 0, impression 129, like 1, quote 0, reply 0, retweet 0
+
+> @junorouse @gmsanketagarwal @Quill_Academy please solve slowly 🙏 😀🥲 @junorouse
+
+
+---
+
+## 2023-10-09 · Post · @junorouse Is it a race between (sendMessage-&gt;query) and executeScript? How likely is this on a g
+
+
+Tags (automatic): Race condition
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @junorouse — 2023-10-09 12:54 UTC (2023-10-09 13:54 WAT)
+
+- URL: https://x.com/junorouse/status/1711364603618496853
+- Metrics (at fetch): bookmark 2, impression 4132, like 10, quote 0, reply 1, retweet 0
+
+> Our approach to solve this was that we could win the race between chrome's executeScript (background/serviceworker) vs. sendMessage(normal frame) which can trigger the UXSS through the extension's tab permission.
+> We succeeded on our machine, but failed on the authors' machines due to the performance issue. They were using i5 6th gen 2023....🤯🤔
+
+**Quoted post (full text):**
+
+    #### Quoted post — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+    
+    - URL: https://x.com/lj1nu/status/1711086779699462618
+    - Metrics (at fetch): bookmark 11, impression 19423, like 89, quote 3, reply 2, retweet 7
+    
+    > I had a fun experience at the http://wacon.world CTF two weeks ago. I found opera browser 0-day during CTF to solve the challenge(operaaa, by @RenwaX23). 
+    >
+    > After the competition, I collaborated with the author  to report the 0-day
+    >
+    > Below is the fun story. How did it happen? [pic.x.com/pITJzwgjD6]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/F762BKDaIAAzSHi.jpg — no alt text provided by author
+    - photo: https://pbs.twimg.com/media/F767PX0aIAARLu_.jpg — no alt text provided by author
+    
+    **Links in post:** http://wacon.world
+    
+
+
+### Post — @lj1nu — 2023-10-09 14:54 UTC (2023-10-09 15:54 WAT)
+
+- URL: https://x.com/lj1nu/status/1711394773293281637
+- Metrics (at fetch): bookmark 0, impression 271, like 2, quote 0, reply 1, retweet 0
+
+> @junorouse Is it a race between (sendMessage-&gt;query) and executeScript? How likely is this on a good performance pc? I had failed.
+
+
+---
+
+## 2023-10-09 · Post · @JonathanHoHAX 😀
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @876183549585399809 — 2023-10-09 07:22 UTC (2023-10-09 08:22 WAT)
+
+- URL: https://x.com/876183549585399809/status/1711280875185557918
+- Metrics (at fetch): bookmark 1, impression 5781, like 50, quote 0, reply 2, retweet 6
+
+> [pic.x.com/RUvpubhZCe] https://twitter.com/lj1nu/status/1711086779699462618
+
+**Media:**
+- media `3_1711280835394174976` (details not returned by the API)
+
+**Links in post:** https://twitter.com/lj1nu/status/1711086779699462618
+
+**Quoted post (full text):**
+
+    #### Quoted post — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+    
+    - URL: https://x.com/lj1nu/status/1711086779699462618
+    - Metrics (at fetch): bookmark 11, impression 19423, like 89, quote 3, reply 2, retweet 7
+    
+    > I had a fun experience at the http://wacon.world CTF two weeks ago. I found opera browser 0-day during CTF to solve the challenge(operaaa, by @RenwaX23). 
+    >
+    > After the competition, I collaborated with the author  to report the 0-day
+    >
+    > Below is the fun story. How did it happen? [pic.x.com/pITJzwgjD6]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/F762BKDaIAAzSHi.jpg — no alt text provided by author
+    - photo: https://pbs.twimg.com/media/F767PX0aIAARLu_.jpg — no alt text provided by author
+    
+    **Links in post:** http://wacon.world
+    
+
+
+### Post — @lj1nu — 2023-10-09 07:48 UTC (2023-10-09 08:48 WAT)
+
+- URL: https://x.com/lj1nu/status/1711287456765723001
+- Metrics (at fetch): bookmark 0, impression 184, like 2, quote 0, reply 0, retweet 0
+
+> @JonathanHoHAX 😀
+
+
+---
+
+## 2023-10-08 · Thread · I had a fun experience at the http://wacon.world CTF two weeks ago. I found opera browser 0-day duri
+
+
+Tags (automatic): XSS, RCE
+
+
+### Post — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1711086779699462618
+- Metrics (at fetch): bookmark 11, impression 19423, like 89, quote 3, reply 2, retweet 7
+
+> I had a fun experience at the http://wacon.world CTF two weeks ago. I found opera browser 0-day during CTF to solve the challenge(operaaa, by @RenwaX23). 
+>
+> After the competition, I collaborated with the author  to report the 0-day
+>
+> Below is the fun story. How did it happen? [pic.x.com/pITJzwgjD6]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F762BKDaIAAzSHi.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/F767PX0aIAARLu_.jpg — no alt text provided by author
+
+**Links in post:** http://wacon.world
+
+
+### Thread part 2 — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1711086782480265637
+- Metrics (at fetch): bookmark 0, impression 921, like 4, quote 0, reply 1, retweet 0
+
+> Q) how to solve challenge in ctf?
+> A) try hard to solve the challenge as the author intended
+> Hacker) exploit ctf platform or find a 0-day to solve challenge
+>
+> I misunderstood the authors intent, and I don't think I can solve the chall the normal way, so I decide to become a hacker. [pic.x.com/RJ39LQUK8l]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F778FwWbQAA-Uw_.jpg — alt text: "ai-comic-factory"
+
+
+### Thread part 3 — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1711086785848344890
+- Metrics (at fetch): bookmark 0, impression 675, like 2, quote 0, reply 1, retweet 0
+
+> The chall was to exploit a Renwa-created extension for the Opera browser to get information about other tabs in the browser.
+>
+> Any url could be used as input, finding and exploiting a 0-day in the opera browser could have led to a different solution than the author intended.
+
+
+### Thread part 4 — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1711086787614154824
+- Metrics (at fetch): bookmark 1, impression 714, like 4, quote 0, reply 1, retweet 0
+
+> I was looking for exploits related to opera browser and came across a couple of bugbounty writeups by Renwa. https://blogs.opera.com/security/2021/09/8000-bug-bounty-highlight-xss-to-rce-in-the-opera-browser/ (Great article)
+>
+> I've learned a pattern of vulnerabilities in opera and decide to look into it.
+
+**Links in post:** https://blogs.opera.com/security/2021/09/8000-bug-bounty-highlight-xss-to-rce-in-the-opera-browser/
+
+
+### Thread part 5 — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1711086789367415274
+- Metrics (at fetch): bookmark 0, impression 989, like 2, quote 0, reply 1, retweet 0
+
+> With a webhacker's hunch and a luck, I found the 0-day and was able to solve the chall. 
+>
+> It was a fun experience, similar to solving a challenge by blowing up a door instead of unlocking the intended lock.
+
+
+### Thread part 6 — @lj1nu — 2023-10-08 18:30 UTC (2023-10-08 19:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1711086791078658249
+- Metrics (at fetch): bookmark 0, impression 949, like 4, quote 0, reply 0, retweet 0
+
+> The vulnerability that Renwa and I collaborated on hasn't been patched yet, so I can't disclose more details yet😢
+>
+> Thanks to @SuperGuesser for organizing a fun and highquality WACON, and to @RenwaX23 for making good challenges and collaborating on vulnerability reports.
+
+
+---
+
+## 2023-09-28 · Post · @junorouse [pic.x.com/WhgdT1Bfn1]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @junorouse — 2023-09-28 12:05 UTC (2023-09-28 13:05 WAT)
+
+- URL: https://x.com/junorouse/status/1707365852922937779
+- Metrics (at fetch): bookmark 1, impression 1256, like 1, quote 0, reply 5, retweet 0
+
+> What monitors are yall using?
+
+
+### Post — @lj1nu — 2023-09-28 16:31 UTC (2023-09-28 17:31 WAT)
+
+- URL: https://x.com/lj1nu/status/1707432859575910553
+- Metrics (at fetch): bookmark 0, impression 233, like 2, quote 0, reply 1, retweet 0
+
+> @junorouse [pic.x.com/WhgdT1Bfn1]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F7IFG1cagAAq5fQ.png — no alt text provided by author
+
+
+---
+
+## 2023-09-22 · Post · @eth_call @curta_ctf Thank you for a very interesting puzzle👍
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @eth_call — 2023-09-22 16:17 UTC (2023-09-22 17:17 WAT)
+
+- URL: https://x.com/eth_call/status/1705254887250862491
+- Metrics (at fetch): bookmark 3, impression 17542, like 30, quote 1, reply 3, retweet 4
+
+> Puzzle #18  is live on @curta_ctf.
+>
+> For centuries, fools and madmen have been searching for the Philosopher's Stone. You'll need arcane tools, esoteric knowledge and hidden secrets, but perhaps you'll be the first to turn 0x001ead into 0x00901d… [pic.x.com/tti1QCamui] https://twitter.com/curta_ctf/status/1705251582516875333
+
+**Media:**
+- media `3_1705254523231522819` (details not returned by the API)
+
+**Links in post:** https://twitter.com/curta_ctf/status/1705251582516875333
+
+**Quoted post** 1705251582516875333: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lj1nu — 2023-09-22 19:40 UTC (2023-09-22 20:40 WAT)
+
+- URL: https://x.com/lj1nu/status/1705306215625240764
+- Metrics (at fetch): bookmark 0, impression 409, like 9, quote 0, reply 1, retweet 0
+
+> @eth_call @curta_ctf Thank you for a very interesting puzzle👍
+>
+> If I didn't have the flashbots - MEVShare CTF experience, I wouldn't have been able to solve it.
+
+
+---
+
+## 2023-09-15 · Thread · I placed 7th in the @MetaTrustLabs CTF. I participated in this CTF solo.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lj1nu — 2023-09-15 06:11 UTC (2023-09-15 07:11 WAT)
+
+- URL: https://x.com/lj1nu/status/1702565724651466858
+- Metrics (at fetch): bookmark 13, impression 5710, like 44, quote 0, reply 3, retweet 3
+
+> I placed 7th in the @MetaTrustLabs CTF. I participated in this CTF solo.
+>
+> The ctf lasted for 48h, and going through such a lengthy ctf alone made me truly appreciate the value of teammates. 
+>
+> In this CTF, I read the @SuiNetwork  move bytecode in a fun way. Continue in thread 🙃 [pic.x.com/4mJFamrmg7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F6Czw3xbcAAJhS5.jpg — no alt text provided by author
+
+
+### Thread part 2 — @lj1nu — 2023-09-15 06:11 UTC (2023-09-15 07:11 WAT)
+
+- URL: https://x.com/lj1nu/status/1702565727658742223
+- Metrics (at fetch): bookmark 0, impression 385, like 1, quote 0, reply 1, retweet 0
+
+> How to reverse MOVE binarie (easily)
+>
+> A mv file compiled using sui move can be disassembled with the command "sui move disassemble ~~.mv". But assembly is hard to read.
+>
+> Now it's time to work some magic with GPT. [pic.x.com/2n1tTV8SMR]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F6C2zspa8AAzY3w.png — no alt text provided by author
+
+
+### Thread part 3 — @lj1nu — 2023-09-15 06:11 UTC (2023-09-15 07:11 WAT)
+
+- URL: https://x.com/lj1nu/status/1702565729537822782
+- Metrics (at fetch): bookmark 0, impression 313, like 0, quote 0, reply 1, retweet 0
+
+> 1. In the sui source code, send the descriptive part of the bytecode into GPT.
+>
+> read the bytecode below and answer yes
+> (give GPT the source code, not the url) https://github.com/MystenLabs/sui/blob/main/external-crates/move/move-binary-format/src/file_format.rs#L1165-L1654
+>
+> 2. send the assembly
+>
+> read the bytecode below and answer yes
+> [disassemble result]
+
+**Links in post:** https://github.com/MystenLabs/sui/blob/main/external-crates/move/move-binary-format/src/file_format.rs#L1165-L1654
+
+
+### Thread part 4 — @lj1nu — 2023-09-15 06:11 UTC (2023-09-15 07:11 WAT)
+
+- URL: https://x.com/lj1nu/status/1702565731672703246
+- Metrics (at fetch): bookmark 0, impression 835, like 3, quote 0, reply 2, retweet 0
+
+> 3. Now ask GPT to express the function you want in C.
+> decompile the "compute" function from bytecode into C language with detailed comments.
+>
+> (Don't trust GPT too much 😀) [pic.x.com/CQ26cUXxyu]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F6C6MymbUAAeVNp.jpg — no alt text provided by author
+
+
+### Thread part 5 — @lj1nu — 2023-09-15 06:16 UTC (2023-09-15 07:16 WAT)
+
+- URL: https://x.com/lj1nu/status/1702566935312097580
+- Metrics (at fetch): bookmark 0, impression 596, like 0, quote 0, reply 0, retweet 0
+
+> example: https://gist.github.com/jinukalos/872408375c389260ef3527ee24e9d2bb
+
+**Links in post:** https://gist.github.com/jinukalos/872408375c389260ef3527ee24e9d2bb
+
+
+---
+
+## 2023-09-07 · Post · @devtooligan stack editable version of http://evm.codes (useful in CTF 🙂)
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @devtooligan — 2023-09-06 02:47 UTC (2023-09-06 03:47 WAT)
+
+- URL: https://x.com/devtooligan/status/1699252936239632726
+- Metrics (at fetch): bookmark 5, impression 7119, like 38, quote 1, reply 7, retweet 3
+
+> any foundry chads working on the debugger? dreaming about http://evm.codes playground style interactivity. 
+>
+> i want to try changing things in memory/storage/calldata and quickly iterate
+
+**Links in post:** http://evm.codes
+
+
+### Post — @lj1nu — 2023-09-07 12:30 UTC (2023-09-07 13:30 WAT)
+
+- URL: https://x.com/lj1nu/status/1699761952795594762
+- Metrics (at fetch): bookmark 0, impression 119, like 1, quote 0, reply 0, retweet 0
+
+> @devtooligan stack editable version of http://evm.codes (useful in CTF 🙂)
+>
+> https://github.com/smlxl/evm.codes/pull/244
+
+**Links in post:** http://evm.codes, https://github.com/smlxl/evm.codes/pull/244
+
+
+---
+
+## 2023-08-23 · Post · @pilvar222 @push0ebp is good reverser (he lives in seoul)
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @pilvar222 — 2023-08-23 09:15 UTC (2023-08-23 10:15 WAT)
+
+- URL: https://x.com/pilvar222/status/1694277227087835598
+- Metrics (at fetch): bookmark 0, impression 3505, like 16, quote 0, reply 6, retweet 3
+
+> So, codegate finals start in 16 hours, but our reverser got sick 😅
+> Anyone in Seoul or close by wanna join us? (0rganizers) :p
+
+
+### Post — @lj1nu — 2023-08-23 11:20 UTC (2023-08-23 12:20 WAT)
+
+- URL: https://x.com/lj1nu/status/1694308571855622594
+- Metrics (at fetch): bookmark 0, impression 379, like 1, quote 0, reply 1, retweet 0
+
+> @pilvar222 @push0ebp is good reverser (he lives in seoul)
+
+
+---
+
+## 2023-08-05 · Post · @SheaKetsdever My first time MEV 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1334327566845394946 — 2023-07-27 14:15 UTC (2023-07-27 15:15 WAT)
+
+- URL: https://x.com/1334327566845394946/status/1684568260078104578
+- Metrics (at fetch): bookmark 53, impression 81083, like 207, quote 10, reply 6, retweet 43
+
+> Mark your calendars for the first Flashbots CTF.
+>
+> 2023-08-05T00:00:00.00Z
+>
+> http://ctf.flashbots.net [pic.x.com/g8BrqUJO8n]
+
+**Media:**
+- media `3_1684568255221080070` (details not returned by the API)
+
+**Links in post:** http://ctf.flashbots.net
+
+
+### Post — @lj1nu — 2023-08-05 18:16 UTC (2023-08-05 19:16 WAT)
+
+- URL: https://x.com/lj1nu/status/1687890390026956800
+- Metrics (at fetch): bookmark 0, impression 779, like 5, quote 1, reply 0, retweet 0
+
+> @SheaKetsdever My first time MEV 
+> Thanks for running a great contest, it was fun to participate.
+>
+> with @windowhan [pic.x.com/rxOa9vd8ID]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/F2yXVWIa0AA3fwS.png — no alt text provided by author
+
+
+---
+
+## 2023-08-04 · Post · @zachobront Thanks for the fun problem😀
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @zachobront — 2023-08-04 16:12 UTC (2023-08-04 17:12 WAT)
+
+- URL: https://x.com/zachobront/status/1687496789081952256
+- Metrics (at fetch): bookmark 0, impression 3141, like 20, quote 0, reply 1, retweet 0
+
+> first blood earns my lifelong respect https://twitter.com/shanefanx/status/1687495435781390337
+
+**Links in post:** https://twitter.com/shanefanx/status/1687495435781390337
+
+**Quoted post** 1687495435781390337: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lj1nu — 2023-08-04 18:11 UTC (2023-08-04 19:11 WAT)
+
+- URL: https://x.com/lj1nu/status/1687526591658946562
+- Metrics (at fetch): bookmark 0, impression 95, like 1, quote 0, reply 1, retweet 0
+
+> @zachobront Thanks for the fun problem😀
+
+
+---
+
+## 2023-05-14 · Thread · I've written a writeup for the Dragonfly CTF. It includes my problem-solving process and the final s
+
+
+### Post — @lj1nu — 2023-05-14 15:18 UTC (2023-05-14 16:18 WAT)
+
+- URL: https://x.com/lj1nu/status/1657767295958265856
+- Metrics (at fetch): bookmark 16, impression 12872, like 60, quote 3, reply 4, retweet 10
+
+> I've written a writeup for the Dragonfly CTF. It includes my problem-solving process and the final solution code I submitted during the ctf. You'll find details about my attempts and ideas for gas optimization. @dragonflyvc 
+> https://t.co/tUIqABsweZ
+
+
+### Thread part 2 — @lj1nu — 2023-05-14 15:18 UTC (2023-05-14 16:18 WAT)
+
+- URL: https://x.com/lj1nu/status/1657767297677934595
+- Metrics (at fetch): bookmark 0, impression 1092, like 4, quote 0, reply 1, retweet 0
+
+> Although the CTF has ended, submissions are still open. Read the post from the PuzzleBox 1st place winner and try to snatch the top spot 😀
+
+
+### Thread part 3 — @lj1nu — 2023-05-14 15:35 UTC (2023-05-14 16:35 WAT)
+
+- URL: https://x.com/lj1nu/status/1657771553566900230
+- Metrics (at fetch): bookmark 0, impression 1200, like 13, quote 0, reply 0, retweet 2
+
+> http://curta.wtf (@curta_ctf) and http://quillctf.super.site (@Quill_Academy) have been a help in expanding my web3 knowledge. Especially when writing assembly code, the experience I gained from solving their CTF problems was invaluable.
+
+**Links in post:** http://curta.wtf, http://quillctf.super.site
+
+
+---
+
+## 2023-05-14 · Post · @dragonflyvc @merklejerk I've written a writeup. Check out the new post! 
+
+
+### Post — @lj1nu — 2023-05-14 15:19 UTC (2023-05-14 16:19 WAT)
+
+- URL: https://x.com/lj1nu/status/1657767595469320192
+- Metrics (at fetch): bookmark 0, impression 533, like 3, quote 0, reply 0, retweet 0
+
+> @dragonflyvc @merklejerk I've written a writeup. Check out the new post! 
+>
+> https://t.co/6VFG7T8cId
+
+**Quoted post (full text):**
+
+    #### Quoted post — @lj1nu — 2023-05-14 15:18 UTC (2023-05-14 16:18 WAT)
+    
+    - URL: https://x.com/lj1nu/status/1657767295958265856
+    - Metrics (at fetch): bookmark 16, impression 12872, like 60, quote 3, reply 4, retweet 10
+    
+    > I've written a writeup for the Dragonfly CTF. It includes my problem-solving process and the final solution code I submitted during the ctf. You'll find details about my attempts and ideas for gas optimization. @dragonflyvc 
+    > https://t.co/tUIqABsweZ
+    
+
+
+---
+
+## 2023-05-10 · Post · @RareSkills_io without inline assembly: 215354 🤯 https://t.co/TIfJYyqEZr
+
+
+### Post — @lj1nu — 2023-05-10 04:33 UTC (2023-05-10 05:33 WAT)
+
+- URL: https://x.com/lj1nu/status/1656155400478285825
+- Metrics (at fetch): bookmark 0, impression 347, like 3, quote 0, reply 0, retweet 0
+
+> @RareSkills_io without inline assembly: 215354 🤯 https://t.co/TIfJYyqEZr
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FvvYddcaYAAJwaw.jpg — no alt text provided by author
+
+
+---
+
+## 2023-05-09 · Post · @RareSkills_io without inline assembly: 246563 https://t.co/YYViUjWJHY
+
+
+### Post — @lj1nu — 2023-05-09 18:17 UTC (2023-05-09 19:17 WAT)
+
+- URL: https://x.com/lj1nu/status/1656000464759160833
+- Metrics (at fetch): bookmark 0, impression 509, like 2, quote 0, reply 1, retweet 0
+
+> @RareSkills_io without inline assembly: 246563 https://t.co/YYViUjWJHY
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FvtLpIJagAM2Sio.jpg — no alt text provided by author
+
+
+---
+
+## 2023-05-09 · Reply · @RareSkills_io 225395
+
+
+**Context — post being replied to:**
+
+#### Parent post — @RareSkills_io — 2023-05-09 12:00 UTC (2023-05-09 13:00 WAT)
+
+- URL: https://x.com/RareSkills_io/status/1655905533403238401
+- Metrics (at fetch): bookmark 0, impression 2372, like 4, quote 0, reply 20, retweet 0
+
+> To submit, you must both post a screenshot of your test results in reply to this tweet and share a private repo with us before the deadline. You may not modify the test file. Solidity only. Please see full list of rules here. https://t.co/SjqIDEQf1U
+
+**Quoted post** 1655226010936446976: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lj1nu — 2023-05-09 17:11 UTC (2023-05-09 18:11 WAT)
+
+- URL: https://x.com/lj1nu/status/1655983900345384961
+- Metrics (at fetch): bookmark 0, impression 344, like 4, quote 0, reply 2, retweet 0
+
+> @RareSkills_io 225395
+>
+> https://t.co/5zvqxi3KZB https://t.co/x6nAmAZRsF
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fvs8i3BaMAApJUm.jpg — no alt text provided by author
+
+
+---
+
+## 2023-05-08 · Post · @dragonflyvc @merklejerk @eth_call @rage_pit add gas optimizations, more points https://t.co/DpvoVl9
+
+
+### Post — @lj1nu — 2023-05-08 07:51 UTC (2023-05-08 08:51 WAT)
+
+- URL: https://x.com/lj1nu/status/1655480489925574657
+- Metrics (at fetch): bookmark 0, impression 672, like 6, quote 0, reply 1, retweet 0
+
+> @dragonflyvc @merklejerk @eth_call @rage_pit add gas optimizations, more points https://t.co/DpvoVl9zC6
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fvlx_t9aQAAim4W.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/Fvlyd9QaQAAdgPo.jpg — no alt text provided by author
+
+
+---
+
+## 2023-05-08 · Reply · @eugenioclrc @juancito @eth_call @merklejerk @rage_pit https://t.co/anFMjdvvVE
+
+
+**Context — post being replied to:**
+
+#### Parent post — @21033904 — 2023-05-08 00:41 UTC (2023-05-08 01:41 WAT)
+
+- URL: https://x.com/21033904/status/1655372257907167233
+- Metrics (at fetch): bookmark 0, impression 79, like 1, quote 0, reply 3, retweet 0
+
+> @juancito @eth_call @merklejerk @rage_pit @lj1nu +1 Would love to see that submission
+
+
+### Post — @lj1nu — 2023-05-08 00:42 UTC (2023-05-08 01:42 WAT)
+
+- URL: https://x.com/lj1nu/status/1655372564313833472
+- Metrics (at fetch): bookmark 0, impression 52, like 3, quote 0, reply 0, retweet 0
+
+> @eugenioclrc @juancito @eth_call @merklejerk @rage_pit https://t.co/anFMjdvvVE
+
+
+---
+
+## 2023-05-08 · Post · @dragonflyvc @merklejerk Here's my solution code. I'll be uploading a detailed explanation of the pr
+
+
+### Post — @lj1nu — 2023-05-08 00:31 UTC (2023-05-08 01:31 WAT)
+
+- URL: https://x.com/lj1nu/status/1655369914272866304
+- Metrics (at fetch): bookmark 1, impression 1392, like 18, quote 1, reply 9, retweet 0
+
+> @dragonflyvc @merklejerk Here's my solution code. I'll be uploading a detailed explanation of the process soon.
+>
+> @eth_call @rage_pit https://t.co/XCcoQSoeNw
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FvkNkBXagAEfS0z.jpg — no alt text provided by author
+
+
+---
+
+## 2023-05-08 · Post · I took 1st place in the Dragonfly CTF this weekend. Big thanks to @dragonflyvc @merklejerk  for orga
+
+
+### Post — @lj1nu — 2023-05-08 00:28 UTC (2023-05-08 01:28 WAT)
+
+- URL: https://x.com/lj1nu/status/1655369130361651201
+- Metrics (at fetch): bookmark 10, impression 11409, like 72, quote 1, reply 8, retweet 8
+
+> I took 1st place in the Dragonfly CTF this weekend. Big thanks to @dragonflyvc @merklejerk  for organizing a fun CTF.
+>
+> I used some dark magic to reduce gas costs, and I'll be sharing my solution process within this week. Stay tuned! https://t.co/b85IyMGtvM
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FvkNN7KaAAEIEgJ.png — no alt text provided by author
+
+
+---
+
+## 2023-05-06 · Reply · @merklejerk I see 👀 https://t.co/MWe2MM0QY3
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1032355609268690944 — 2023-05-06 05:26 UTC (2023-05-06 06:26 WAT)
+
+- URL: https://x.com/1032355609268690944/status/1654719298693152772
+- Metrics (at fetch): bookmark 0, impression 805, like 5, quote 0, reply 1, retweet 0
+
+> Btw, there's an animation for each challenge you overcome. If you wanna see them all and see its final form, solve all the challenges (or just hack the website's js, cheater 😤). https://t.co/AC7DqdXehZ
+
+**Quoted post** 1654142739045335044: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lj1nu — 2023-05-06 14:22 UTC (2023-05-06 15:22 WAT)
+
+- URL: https://x.com/lj1nu/status/1654854200625618945
+- Metrics (at fetch): bookmark 0, impression 65, like 1, quote 0, reply 1, retweet 0
+
+> @merklejerk I see 👀 https://t.co/MWe2MM0QY3
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fvc4mvsaUAAKQOz.png — no alt text provided by author
+
+
+---
+
+## 2023-03-18 · Reply · @curta_ctf I bought an ENS domain to participate in the Curta CTF." https://t.co/4hnaG7wAIr
+
+
+**Context — post being replied to:**
+
+#### Parent post — @curta_ctf — 2023-03-18 20:05 UTC (2023-03-18 21:05 WAT)
+
+- URL: https://x.com/curta_ctf/status/1637183548686835714
+- Metrics (at fetch): bookmark 0, impression 5834, like 31, quote 1, reply 1, retweet 2
+
+> First Blood! 
+>
+> Congrats 🎉🎉🎉 0x4a69B81A2cBEb3581C61d5087484fBda2Ed39605 https://t.co/wqtpIAsUNI
+
+**Media:**
+- media `3_1637183544131813379` (details not returned by the API)
+
+
+### Post — @lj1nu — 2023-03-18 20:08 UTC (2023-03-18 21:08 WAT)
+
+- URL: https://x.com/lj1nu/status/1637184315686789120
+- Metrics (at fetch): bookmark 0, impression 165, like 8, quote 0, reply 0, retweet 0
+
+> @curta_ctf I bought an ENS domain to participate in the Curta CTF." https://t.co/4hnaG7wAIr
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FrhyLj0aUAAfmSH.jpg — no alt text provided by author
+
+
+---
+
+## 2023-03-18 · Reply · @curta_ctf 
+
+
+### Post — @lj1nu — 2023-03-18 20:01 UTC (2023-03-18 21:01 WAT)
+
+- URL: https://x.com/lj1nu/status/1637182380904685570
+- Metrics (at fetch): bookmark 1, impression 1081, like 13, quote 0, reply 0, retweet 2
+
+> @curta_ctf 
+> Puzzle 3 - First blood 😀 https://t.co/ejwDIrLevS
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Frhwoc6aAAEMn6h.jpg — no alt text provided by author
+
+
+---
+
+## 2023-03-14 · Reply · @shanefanx @curta_ctf @chainlight_io @0xkarmacoma @eth_call @FrankResearcher @ngndev @SilasYayoi 3rd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1257120740547063808 — 2023-03-13 16:56 UTC (2023-03-13 17:56 WAT)
+
+- URL: https://x.com/1257120740547063808/status/1635324076687495172
+- Metrics (at fetch): bookmark 0, impression 248, like 4, quote 0, reply 2, retweet 0
+
+> @curta_ctf @chainlight_io @0xkarmacoma @eth_call @FrankResearcher @ngndev @SilasYayoi Was not able to find everyone’s Twitter handles - please comment if you also made the leaderboards 🫡
+
+
+### Post — @lj1nu — 2023-03-14 16:15 UTC (2023-03-14 17:15 WAT)
+
+- URL: https://x.com/lj1nu/status/1635676002604171264
+- Metrics (at fetch): bookmark 0, impression 58, like 3, quote 0, reply 0, retweet 0
+
+> @shanefanx @curta_ctf @chainlight_io @0xkarmacoma @eth_call @FrankResearcher @ngndev @SilasYayoi 3rd place: 0x4a69B81A2cBEb3581C61d5087484fBda2Ed39605
+>
+> I need to buy ens soon 🫡
+
+
+---
+
+## 2023-03-04 · Reply · @curta_ctf https://t.co/dDQsCNqMGr
+
+
+### Post — @lj1nu — 2023-03-04 07:35 UTC (2023-03-04 08:35 WAT)
+
+- URL: https://x.com/lj1nu/status/1631921388801097729
+- Metrics (at fetch): bookmark 0, impression 196, like 2, quote 0, reply 0, retweet 1
+
+> @curta_ctf https://t.co/dDQsCNqMGr
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FqW_2IJaIAEuA2C.png — no alt text provided by author
+
+
+---
+
+## 2022-10-17 · Reply · @BhishmPitahma @haechi_audit @rkm0959 @THORChain @immunefi 😭
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1465991261098328069 — 2022-10-16 07:48 UTC (2022-10-16 08:48 WAT)
+
+- URL: https://x.com/1465991261098328069/status/1581552558099025920
+- Metrics (at fetch): bookmark 0, impression 0, like 5, quote 0, reply 1, retweet 0
+
+> @haechi_audit @lj1nu @rkm0959 @THORChain @immunefi Are you guys (the researchers) happy with the amount of effort you put and the award you got?
+>
+> Doesn’t sound sufficient to me.
+
+
+### Post — @lj1nu — 2022-10-17 04:43 UTC (2022-10-17 05:43 WAT)
+
+- URL: https://x.com/lj1nu/status/1581868426485956611
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @BhishmPitahma @haechi_audit @rkm0959 @THORChain @immunefi 😭

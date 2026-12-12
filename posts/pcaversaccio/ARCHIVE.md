@@ -1,11 +1,73 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2290
-- Conversations/threads: 2209
+- Posts in this file: 2291
+- Conversations/threads: 2210
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-11
+
+
+---
+
+## 2026-12-11 · Post · @Ledger "Unfortunately, people only start caring about security when they get hacked." -&gt; when do
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Ledger — 2026-12-11 09:40 UTC (2026-12-11 10:40 WAT)
+
+- URL: https://x.com/Ledger/status/2131323321278943706
+- Metrics (at fetch): bookmark 4943, impression 1913924, like 5106, quote 704, reply 842, retweet 1270
+
+> Ledger security update: Bitcoin Taproot
+>
+> If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today.
+>
+> Your secret recovery phrase is not affected.
+>
+> Native SegWit (bc1q), nested SegWit, legacy, and Taproot accounts that have only received bitcoin are not at risk.
+>
+> What to do:
+>
+> For Ledger Nano S Plus, Ledger Nano X, Ledger Nano Gen5, Ledger Flex and Ledger Stax users, follow these steps in order:
+>
+> - Update the Ledger Bitcoin app to the 2.6.0 version (and Ledger OS first if required to reach that Bitcoin app) in Ledger Wallet.
+>
+> - Only then, move your Taproot funds:
+> Recommended: Move your funds to a new seed generated on your device running Bitcoin app 2.6.0.
+>
+> At minimum: Move your funds to a different account or a bc1q address. The next address in the same Taproot account is not enough.
+>
+> Always verify the destination address on your device screen.
+>
+> Ledger Nano S users:
+>
+> - Move your Taproot funds now to a Native SegWit (bc1q) account, with a fee high enough for quick confirmation, and verify the address on your device screen. Do not use Taproot on the previous account again.
+>
+> Here is a Ledger Support article on how to install, uninstall and update apps: https://support.ledger.com/article/4404382258961-zd
+>
+> For privacy and security, avoid reusing Bitcoin addresses. Address reuse links your transactions and piles signatures onto one key. Ledger Wallet generates new Bitcoin addresses automatically, and one recovery phrase covers them all.
+>
+> Ledger will provide any further updates through official channels.
+>
+> Only update through Ledger Wallet.
+> Ledger will never call, DM, or ask for your 24-word recovery phrase. If someone does, it's a scam.
+
+**Links in post:** https://support.ledger.com/article/4404382258961-zd
+
+
+### Post — @pcaversaccio — 2026-12-11 10:16 UTC (2026-12-11 11:16 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2131332348746858933
+- Metrics (at fetch): bookmark 3, impression 3547, like 53, quote 0, reply 5, retweet 2
+
+> @Ledger "Unfortunately, people only start caring about security when they get hacked." -&gt; when does Ledger start caring about security? [pic.x.com/XzjA2Eem2N]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZQCmUtb0AAFv8x.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZQCnepbAAEIWCf.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZQCzsfaAAE4G8N.png — no alt text provided by author
 
 
 ---

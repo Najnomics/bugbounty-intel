@@ -17,3 +17,8 @@ Timeline backfilled 2026-12-11: 105 posts (2023-06 → 2026-11) in [`posts/ipwni
 
 ### Zellic blog announcement / second finding
 - [post](../posts/ipwning/2026-09-24-2103177927307534583.md), [post](../posts/ipwning/2026-10-05-2107124694050857216.md).
+
+
+## 2026-12-12 run additions
+
+- Backfill (timeline) 2026-12-12: +47 posts; timeline end reached (oldest 2019-04-04). DONE.

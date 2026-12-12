@@ -1,10 +1,10 @@
 # @SLCyberSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-11 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 143
-- Conversations/threads: 136
-- Oldest post captured: 2025-09-01
+- Posts in this file: 343
+- Conversations/threads: 305
+- Oldest post captured: 2025-01-17
 - Newest post captured: 2026-12-09
 
 
@@ -2434,3 +2434,3065 @@ Tags (automatic): RCE
 
 **Media:**
 - photo: https://pbs.twimg.com/media/GzwppiTXMAANh-O.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-29 · Post · In this week's Beacon Spotlight learn more about Warlock ransomware group targeting Orange and Colt:
+
+
+### Post — @SLCyberSec — 2025-08-29 14:58 UTC (2025-08-29 15:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1961443405491294649
+- Metrics (at fetch): bookmark 0, impression 312, like 1, quote 0, reply 0, retweet 0
+
+> In this week's Beacon Spotlight learn more about Warlock ransomware group targeting Orange and Colt: https://slcyber.io/blog/warlock-ransomware-gang-targets-orange-and-colt/ #cybersecuritynewsletter [pic.x.com/ClTxnt8Kad]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GzhyOkcWwAAj1FZ.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/warlock-ransomware-gang-targets-orange-and-colt/
+
+
+---
+
+## 2025-08-27 · Post · On August 26, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion grou
+
+
+### Post — @SLCyberSec — 2025-08-27 15:23 UTC (2025-08-27 16:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1960724945194946609
+- Metrics (at fetch): bookmark 0, impression 328, like 2, quote 0, reply 0, retweet 0
+
+> On August 26, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named Cephalus. It was unclear whether the group leverages ransomware against their victims or just steals data and attempts to extort them. [pic.x.com/ElmExv9BF1]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GzXk1VCW4AA4Zv6.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-27 · Post · Join us for our biannual ransomware webinar to get the latest intel on how ransomware groups, tools,
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2025-08-27 15:20 UTC (2025-08-27 16:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1960724089997316455
+- Metrics (at fetch): bookmark 1, impression 141, like 2, quote 0, reply 0, retweet 0
+
+> Join us for our biannual ransomware webinar to get the latest intel on how ransomware groups, tools, and tactics are evolving in 2025 – and hear from our experts on how to identify and mitigate future risks. https://slcyber.io/webinars/ransomware-report-h1-2025-trends-groups-insights/ #Ransomware #Cybersecurity
+
+**Links in post:** https://slcyber.io/webinars/ransomware-report-h1-2025-trends-groups-insights/
+
+
+---
+
+## 2025-08-20 · Post · Know what’s worse than being vulnerable to cyberattacks? Not knowing you’re vulnerable. Read our lat
+
+
+### Post — @SLCyberSec — 2025-08-20 09:59 UTC (2025-08-20 10:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1958106506756227167
+- Metrics (at fetch): bookmark 0, impression 133, like 0, quote 0, reply 1, retweet 0
+
+> Know what’s worse than being vulnerable to cyberattacks? Not knowing you’re vulnerable. Read our latest blog to learn why the time-to-exploit is beating the time-to-remediate and how you can close the vulnerability intelligence gap: https://slcyber.io/blog/how-to-outpace-vulnerability-exploits/
+
+**Links in post:** https://slcyber.io/blog/how-to-outpace-vulnerability-exploits/
+
+
+---
+
+## 2025-08-18 · Post · On August 18, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion grou
+
+
+### Post — @SLCyberSec — 2025-08-18 15:33 UTC (2025-08-18 16:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1957465984534499545
+- Metrics (at fetch): bookmark 1, impression 603, like 2, quote 0, reply 1, retweet 0
+
+> On August 18, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named Leaknet. It is unclear whether the group leverages ransomware against their victims but they do operate a victim shaming blog [pic.x.com/q1fKUU0JbE]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GypQ3q-WsAAGosl.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-14 · Post · The average cost of a data breach in the financial services sector stands at $6.08m. So what should 
+
+
+### Post — @SLCyberSec — 2025-08-14 15:22 UTC (2025-08-14 16:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1956013452570271794
+- Metrics (at fetch): bookmark 0, impression 130, like 1, quote 0, reply 0, retweet 0
+
+> The average cost of a data breach in the financial services sector stands at $6.08m. So what should organizations in this industry look for in a threat intelligence tool? Read our latest blog to find out. https://slcyber.io/blog/what-banks-fintechs-investment-firms-need-from-threat-intelligence-tools/ #ThreatIntelligence #Cybersecurity
+
+**Links in post:** https://slcyber.io/blog/what-banks-fintechs-investment-firms-need-from-threat-intelligence-tools/
+
+
+---
+
+## 2025-08-12 · Post · If a vulnerability lets threat actors deface or use your brands content management system for phishi
+
+
+### Post — @SLCyberSec — 2025-08-12 15:50 UTC (2025-08-12 16:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1955295904589570546
+- Metrics (at fetch): bookmark 0, impression 182, like 1, quote 0, reply 1, retweet 0
+
+> If a vulnerability lets threat actors deface or use your brands content management system for phishing campaigns, the impact affects your reputation, customer confidence, and trust. Hear how a vulnerability in Adobe Experience Manager can give threat actors the keys to your CMS [pic.x.com/GG62GMQRYN]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/1955295656634875905/img/chlct0WDnLF2d35w.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-11 · Thread · We are proud to share the launch of the Searchlight Cyber Tools Site: a new resource where security 
+
+
+### Post — @SLCyberSec — 2025-08-11 13:13 UTC (2025-08-11 14:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1954893896636613027
+- Metrics (at fetch): bookmark 0, impression 254, like 3, quote 0, reply 1, retweet 1
+
+> We are proud to share the launch of the Searchlight Cyber Tools Site: a new resource where security practitioners can access all of our free open source security tools in one place. 4 of our most popular tools updated - including Wordlists - plus 3 more! http://tools.slcyber.io [pic.x.com/1tstwR8tRi]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GyEtndbWQAA3NEH.jpg — no alt text provided by author
+
+**Links in post:** http://tools.slcyber.io
+
+
+### Thread part 2 — @SLCyberSec — 2025-08-11 13:17 UTC (2025-08-11 14:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1954894930633273522
+- Metrics (at fetch): bookmark 0, impression 132, like 0, quote 0, reply 0, retweet 0
+
+> Read the press release for more information on each of the tools developed by our @assetnote team! https://slcyber.io/press/searchlight-cyber-launches-free-open-source-tools-site-for-the-cybersecurity-community/
+
+**Links in post:** https://slcyber.io/press/searchlight-cyber-launches-free-open-source-tools-site-for-the-cybersecurity-community/
+
+
+---
+
+## 2025-08-08 · Post · Are you attending @defcon in Las Vegas today? Don't miss Michael Gianarakis, SVP of ASM at Searchlig
+
+
+### Post — @SLCyberSec — 2025-08-08 14:49 UTC (2025-08-08 15:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1953830884072657070
+- Metrics (at fetch): bookmark 0, impression 196, like 1, quote 0, reply 0, retweet 0
+
+> Are you attending @defcon in Las Vegas today? Don't miss Michael Gianarakis, SVP of ASM at Searchlight Cyber talking at 14:30 about “Testing Trust Relationships: Breaking Network Boundaries,” and at 15:00 “Introducing: Searchlight Cyber Tools Site”.  #DEFCON [pic.x.com/SFhNooJ0Bw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gx1mwzfXMAEcqdN.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-07 · Post · On August 7, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group
+
+
+### Post — @SLCyberSec — 2025-08-07 16:03 UTC (2025-08-07 17:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1953487255240142979
+- Metrics (at fetch): bookmark 0, impression 215, like 1, quote 0, reply 0, retweet 0
+
+> On August 7, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named Clist aka Black Nevas. It's unclear whether the group leverages ransomware against their victims or it just steals data and attempts to extort them. [pic.x.com/Z2EaxFg48c]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gxwt1RcWIAEg1oE.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-06 · Post · On August 6, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Pur
+
+
+### Post — @SLCyberSec — 2025-08-06 14:00 UTC (2025-08-06 15:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1953093935917576252
+- Metrics (at fetch): bookmark 0, impression 277, like 1, quote 0, reply 0, retweet 0
+
+> On August 6, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Pure Extraction And Ransom (PEAR) cybercrime group. PEAR appears to exfiltrate data and attempt to blackmail victims into paying a ransom instead of deploying ransomware. [pic.x.com/VGuBr6DRCG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GxrIc1tWcAAzTK-.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-06 · Post · Simulations don’t save you. If your CTEM program starts with assumptions, not assets, you're already
+
+
+### Post — @SLCyberSec — 2025-08-06 10:59 UTC (2025-08-06 11:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1953048158629503225
+- Metrics (at fetch): bookmark 1, impression 134, like 0, quote 0, reply 0, retweet 0
+
+> Simulations don’t save you. If your CTEM program starts with assumptions, not assets, you're already exposed. Start with truth. Start with ASM. Read our latest blog to find out more: https://slcyber.io/blog/ctem-starts-with-the-map-asset-visibility-first/ #CTEM #ASM [pic.x.com/VE8V1fpavi]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gxqe5eUW4AEHv54.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/ctem-starts-with-the-map-asset-visibility-first/
+
+
+---
+
+## 2025-08-01 · Post · On July 31, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the BQT 
+
+
+### Post — @SLCyberSec — 2025-08-01 10:41 UTC (2025-08-01 11:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1951231739008852277
+- Metrics (at fetch): bookmark 1, impression 298, like 3, quote 0, reply 0, retweet 0
+
+> On July 31, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the BQT Lock ransomware group. The group openly advertised their ransomware-as-a-service (RaaS) affiliate program via their blog with joining fees starting at 9 XMR (about US $2,800). [pic.x.com/sDo0CBRDjo]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GxQqwyNWUAEkg3v.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GxQq4gbW8AEoLYb.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GxQq5RfXAAAMVxE.jpg — no alt text provided by author
+
+
+---
+
+## 2025-08-01 · Post · On July 30, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Beas
+
+
+### Post — @SLCyberSec — 2025-08-01 10:39 UTC (2025-08-01 11:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1951231278981775420
+- Metrics (at fetch): bookmark 0, impression 128, like 0, quote 0, reply 0, retweet 0
+
+> On July 30, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Beast ransomware group. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog [pic.x.com/Af69t8Si5B]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GxQqfhSX0AQf_Xl.png — no alt text provided by author
+
+
+---
+
+## 2025-07-31 · Post · What is Continuous Threat Exposure Management and why do organizations need it now? Find out in our 
+
+
+### Post — @SLCyberSec — 2025-07-31 15:23 UTC (2025-07-31 16:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1950940307123564765
+- Metrics (at fetch): bookmark 0, impression 106, like 1, quote 0, reply 0, retweet 0
+
+> What is Continuous Threat Exposure Management and why do organizations need it now? Find out in our latest blog: https://slcyber.io/blog/complete-guide-to-continuous-threat-exposure-management/ [pic.x.com/2GgGfjRvNd]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GxMh2-bWoAA-fm5.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/complete-guide-to-continuous-threat-exposure-management/
+
+
+---
+
+## 2025-07-29 · Post · We're excited to announce a new integration with  @trmlabs, bringing their powerful blockchain analy
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @SLCyberSec — 2025-07-29 13:08 UTC (2025-07-29 14:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1950181513410105589
+- Metrics (at fetch): bookmark 0, impression 169, like 2, quote 0, reply 0, retweet 0
+
+> We're excited to announce a new integration with  @trmlabs, bringing their powerful blockchain analytics directly into our dark web investigation platform, Cerberus. Learn more https://eu1.hubs.ly/H0m2Scn0
+> #Cybersecurity #Blockchain #CryptoCrime #DarkWeb #FinancialCrime
+
+**Links in post:** https://eu1.hubs.ly/H0m2Scn0
+
+
+---
+
+## 2025-07-24 · Post · CTEM without ASM is like patching a server you don’t know exists. Guess who does know it exists? Att
+
+
+### Post — @SLCyberSec — 2025-07-24 15:40 UTC (2025-07-24 16:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1948408066572955864
+- Metrics (at fetch): bookmark 0, impression 112, like 1, quote 0, reply 0, retweet 0
+
+> CTEM without ASM is like patching a server you don’t know exists. Guess who does know it exists? Attackers. In our latest blog learn how a lack of visibility, verification, and ownership causes CTEM to fail and what to do about it. https://slcyber.io/blog/what-are-the-four-ways-ctem-fails-without-asm/ #CTEM #ASM
+
+**Links in post:** https://slcyber.io/blog/what-are-the-four-ways-ctem-fails-without-asm/
+
+
+---
+
+## 2025-07-23 · Post · In July we have disclosed a number of vulnerabilities and flaws. In this webinar you can hear from S
+
+
+### Post — @SLCyberSec — 2025-07-23 10:11 UTC (2025-07-23 11:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1947962665331990657
+- Metrics (at fetch): bookmark 1, impression 164, like 2, quote 0, reply 0, retweet 0
+
+> In July we have disclosed a number of vulnerabilities and flaws. In this webinar you can hear from Shubham Shah, Searchlight Cyber's SVP of Engineering &amp; Research to learn how these bugs were identified, responsibly disclosed, and can be remediated.  https://slcyber.io/webinars/christmas-in-july-critical-vulnerabilities-unwrapped/#learn_more [pic.x.com/R0qBXT5AAG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GwiNYjCXUAAKIDL.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/webinars/christmas-in-july-critical-vulnerabilities-unwrapped/#learn_more
+
+
+---
+
+## 2025-07-21 · Thread · In this month's episode of TheDarkDive podcast our threat intelligence team shares their analysis o
+
+
+### Post — @SLCyberSec — 2025-07-21 09:56 UTC (2025-07-21 10:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1947234188677021971
+- Metrics (at fetch): bookmark 0, impression 160, like 1, quote 0, reply 1, retweet 0
+
+> In this month's episode of #TheDarkDive podcast our threat intelligence team shares their analysis of the data gathered from the LockBit leaks, following the hack of the ransomware group in May:  https://slcyber.io/podcasts/a-deep-dive-into-the-lockbit-data-leaks/
+
+**Links in post:** https://slcyber.io/podcasts/a-deep-dive-into-the-lockbit-data-leaks/
+
+
+### Thread part 2 — @SLCyberSec — 2025-07-21 09:58 UTC (2025-07-21 10:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1947234635512983576
+- Metrics (at fetch): bookmark 0, impression 138, like 0, quote 0, reply 0, retweet 0
+
+> #TheDarkDive is available anywhere you listen to podcasts! Including:
+>
+> - YouTube: https://youtu.be/KoydCgHB1n8
+>
+> - Apple Podcasts: https://podcasts.apple.com/us/podcast/19-a-deep-dive-into-the-lockbit-data-leaks/id1725998593?i=1000718212335
+>
+> - Spotify: https://open.spotify.com/episode/5A592dqfd2kJe3fbYUSbe1?si=p0I5uuP8TgSrZQIqOnvPpg
+
+**Links in post:** https://youtu.be/KoydCgHB1n8, https://podcasts.apple.com/us/podcast/19-a-deep-dive-into-the-lockbit-data-leaks/id1725998593?i=1000718212335, https://open.spotify.com/episode/5A592dqfd2kJe3fbYUSbe1?si=p0I5uuP8TgSrZQIqOnvPpg
+
+
+---
+
+## 2025-07-18 · Post · This week's Beacon Spotlight discusses the resurgence of the Pay2Key ransomware group and their rene
+
+
+### Post — @SLCyberSec — 2025-07-18 15:52 UTC (2025-07-18 16:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1946236529031909760
+- Metrics (at fetch): bookmark 0, impression 130, like 1, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight discusses the resurgence of the Pay2Key ransomware group and their renewed geopolitical focus: https://slcyber.io/blog/pay2key-ransomware-gang-resurfaces-with-geopolitical-focus/ [pic.x.com/A3ZffbahgD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GwJrvvmWcAEnp6I.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/pay2key-ransomware-gang-resurfaces-with-geopolitical-focus/
+
+
+---
+
+## 2025-07-14 · Post · Too many organizations treat threat exposure management as a tick box. But real security means think
+
+
+### Post — @SLCyberSec — 2025-07-14 15:11 UTC (2025-07-14 16:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1944776807468659029
+- Metrics (at fetch): bookmark 0, impression 111, like 2, quote 0, reply 0, retweet 0
+
+> Too many organizations treat threat exposure management as a tick box. But real security means thinking like an adversary and identifying what they see, how they think, and what they are likely to exploit. Download your copy of our eBook now: https://slcyber.io/ebooks/asm-in-the-age-of-ctem/ #CTEM #ASM [pic.x.com/OkjB4bkkX0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gv08KTbW4AABPiw.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+---
+
+## 2025-07-11 · Post · This week's Beacon Spotlight discusses the news of Hunters International shutting down and their off
+
+
+### Post — @SLCyberSec — 2025-07-11 15:31 UTC (2025-07-11 16:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1943694628311507126
+- Metrics (at fetch): bookmark 0, impression 87, like 1, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight discusses the news of Hunters International shutting down and their offer of free decryptors to their previous victims: https://slcyber.io/blog/hunters-international-shuts-down-and-offers-free-decryptors/
+
+**Links in post:** https://slcyber.io/blog/hunters-international-shuts-down-and-offers-free-decryptors/
+
+
+---
+
+## 2025-07-10 · Post · Context is what turns noise into actionable insight. Without context, CTEM workflows often collapse 
+
+
+### Post — @SLCyberSec — 2025-07-10 15:53 UTC (2025-07-10 16:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1943337890525720889
+- Metrics (at fetch): bookmark 0, impression 113, like 0, quote 0, reply 0, retweet 0
+
+> Context is what turns noise into actionable insight. Without context, CTEM workflows often collapse under the weight of triage and alert fatigue. Download our eBook where we explore how ASM and CTEM can make vulnerability data meaningful and actionable: https://slcyber.io/ebooks/asm-in-the-age-of-ctem/ [pic.x.com/IVpyZh1nsv]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GvgfgExXQAAVW4Y.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+---
+
+## 2025-07-09 · Post · You don’t need more alerts. You need to know which ones can actually be exploited. Read our latest b
+
+
+### Post — @SLCyberSec — 2025-07-09 14:23 UTC (2025-07-09 15:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942952700880040188
+- Metrics (at fetch): bookmark 0, impression 94, like 1, quote 0, reply 0, retweet 0
+
+> You don’t need more alerts. You need to know which ones can actually be exploited. Read our latest blog to understand why reducing risk meaningfully requires ASM to evolve. https://slcyber.io/blog/three-reasons-why-traditional-attack-surface-management-now-isnt-enough/ #ASM #AttackSurfaceManagement #CTEM #Cybersecurity
+
+**Links in post:** https://slcyber.io/blog/three-reasons-why-traditional-attack-surface-management-now-isnt-enough/
+
+
+---
+
+## 2025-07-08 · Post · On July 8, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Payou
+
+
+### Post — @SLCyberSec — 2025-07-08 10:06 UTC (2025-07-08 11:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942525783114723399
+- Metrics (at fetch): bookmark 0, impression 120, like 1, quote 0, reply 0, retweet 0
+
+> On July 8, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Payouts King hacking group. It claims that it is not operating a RaaS model but did not specify if it was using ransomware at all or just exfiltrated data to extort victims. [pic.x.com/m3f6B4fxHX]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GvU8inPWIAAGvcr.jpg — no alt text provided by author
+
+
+---
+
+## 2025-07-08 · Thread · On July 8, 2025, Searchlight Cyber analysts discovered the leak site of the data exfiltration and ex
+
+
+### Post — @SLCyberSec — 2025-07-08 10:03 UTC (2025-07-08 11:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942524974071439441
+- Metrics (at fetch): bookmark 0, impression 1495, like 1, quote 0, reply 1, retweet 0
+
+> On July 8, 2025, Searchlight Cyber analysts discovered the leak site of the data exfiltration and extortion group named D4RK4RMY. It is unclear if it uses ransomware (1/2) [pic.x.com/uduS25MWeK]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GvU2iSrWwAAIAgF.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-07-08 10:04 UTC (2025-07-08 11:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942525130812395685
+- Metrics (at fetch): bookmark 0, impression 94, like 0, quote 0, reply 0, retweet 0
+
+> The group is actively recruiting new members who can provide initial access or have experience in exploiting vulnerabilities. Recruits are required to speak either Chinese, Russian or English.
+
+
+---
+
+## 2025-07-08 · Post · The second of our “Christmas in July” research posts is live: a high-severity vulnerability (CVSS 8.
+
+
+### Post — @SLCyberSec — 2025-07-08 08:01 UTC (2025-07-08 09:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942494270621114865
+- Metrics (at fetch): bookmark 0, impression 77, like 1, quote 0, reply 0, retweet 0
+
+> The second of our “Christmas in July” research posts is live: a high-severity vulnerability (CVSS 8.6) that our Security Research team discovered in DNN (formerly known as DotNetNuke). Read the full overview in our security research blog: https://slcyber.io/assetnote-security-research-center/abusing-windows-net-quirks-and-unicode-normalization-to-exploit-dnn-dotnetnuke/
+
+**Links in post:** https://slcyber.io/assetnote-security-research-center/abusing-windows-net-quirks-and-unicode-normalization-to-exploit-dnn-dotnetnuke/
+
+
+---
+
+## 2025-07-07 · Post · On July 7, 2025, Searchlight Cyber analysts observed that - after a period of inactivity - the ranso
+
+
+### Post — @SLCyberSec — 2025-07-07 12:37 UTC (2025-07-07 13:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942201248096096763
+- Metrics (at fetch): bookmark 0, impression 331, like 1, quote 0, reply 0, retweet 0
+
+> On July 7, 2025, Searchlight Cyber analysts observed that - after a period of inactivity - the ransomware group using the Devman alias has rebranded, started using the Devman 2.0 moniker, and launched a new shaming blog. The group teased a new RaaS program to be launched soon. [pic.x.com/a5TzZEfuB4]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GvQVcJXWEAAzNN4.jpg — no alt text provided by author
+
+
+---
+
+## 2025-07-07 · Post · On July 7, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Sinob
+
+
+### Post — @SLCyberSec — 2025-07-07 12:05 UTC (2025-07-07 13:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942193323785007279
+- Metrics (at fetch): bookmark 0, impression 196, like 0, quote 0, reply 0, retweet 0
+
+> On July 7, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Sinobi ransomware group. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog [pic.x.com/zfSDYLKNzw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GvQOgK0W8AATDDl.png — no alt text provided by author
+
+
+---
+
+## 2025-07-07 · Thread · "Don't do something just because its what Gartner is saying."
+
+
+### Post — @SLCyberSec — 2025-07-07 08:27 UTC (2025-07-07 09:27 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942138289248489476
+- Metrics (at fetch): bookmark 0, impression 98, like 1, quote 0, reply 1, retweet 0
+
+> "Don't do something just because its what Gartner is saying."
+>
+> In this clip from The Dark Dive @mgianarakis explains that it doesn't matter if you call it #CTEM, #ASM, or something else  - security teams just need to find a way to manage their external exposure effectively. [pic.x.com/NasghW3JkR]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/1942138048558288896/img/T4VbzpoVMf_Dgi2q.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-07-07 08:29 UTC (2025-07-07 09:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1942138792686620853
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 0, retweet 0
+
+> You can find the full episode of #TheDarkDive "ASM in the Age of CTEM" wherever you listen to podcasts:
+>
+> Spotify link: https://open.spotify.com/episode/1EoYPnczc7Swy92cg9pPXP?si=bd88657d1ad44b96&nd=1&dlsi=1964edd7c49f4a9b
+>
+> YouTube link: https://www.youtube.com/watch?v=HlRyLQ4MtXc
+>
+> Apple Podcasts link: https://podcasts.apple.com/us/podcast/18-asm-in-the-age-of-ctem/id1725998593?i=1000714359528
+
+**Links in post:** https://open.spotify.com/episode/1EoYPnczc7Swy92cg9pPXP?si=bd88657d1ad44b96&nd=1&dlsi=1964edd7c49f4a9b, https://www.youtube.com/watch?v=HlRyLQ4MtXc, https://podcasts.apple.com/us/podcast/18-asm-in-the-age-of-ctem/id1725998593?i=1000714359528
+
+
+---
+
+## 2025-07-03 · Thread · On July 3, 2025, Searchlight Cyber analysts observed the notorious ransomware group Hunters Internat
+
+
+### Post — @SLCyberSec — 2025-07-03 13:01 UTC (2025-07-03 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1940757815418888652
+- Metrics (at fetch): bookmark 0, impression 103, like 0, quote 0, reply 1, retweet 0
+
+> On July 3, 2025, Searchlight Cyber analysts observed the notorious ransomware group Hunters International making an announcement via their data leak blog claiming that the project was being shut down 🧵 #HuntersInternational [pic.x.com/ubh4HC3M3b]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gu70179XoAELfa5.png — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-07-03 13:02 UTC (2025-07-03 14:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1940757940753125458
+- Metrics (at fetch): bookmark 0, impression 11, like 0, quote 0, reply 1, retweet 0
+
+> The group’s representative stated that ‘in a gesture of goodwill’, free decryption software would be provided to all victims impacted by their ransomware. The reasons behind this decision remain unclear. However...
+
+
+### Thread part 3 — @SLCyberSec — 2025-07-03 13:03 UTC (2025-07-03 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1940758241472139661
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 1, retweet 0
+
+> ...it is noteworthy that the hacking group known as World Leaks is believed to be associated with Hunters International. However, their modus operandi is different as this group only engages in data exfiltration and attempts to extort the victim without encrypting anything.
+
+
+### Thread part 4 — @SLCyberSec — 2025-07-03 13:03 UTC (2025-07-03 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1940758365166358566
+- Metrics (at fetch): bookmark 0, impression 62, like 0, quote 0, reply 0, retweet 0
+
+> At the time of writing, World Leaks remains active and continues to publish victim data on its leak site
+
+
+---
+
+## 2025-07-03 · Post · On June 27, 2025,Searchlight Cyber analysts discovered the victim shaming blog operated by the Kawa4
+
+
+### Post — @SLCyberSec — 2025-07-03 13:00 UTC (2025-07-03 14:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1940757597982020065
+- Metrics (at fetch): bookmark 0, impression 644, like 0, quote 0, reply 0, retweet 0
+
+> On June 27, 2025,Searchlight Cyber analysts discovered the victim shaming blog operated by the Kawa4096 hacking group. It was unclear whether it leverages ransomware against its victims but the group does operate a victim shaming blog [pic.x.com/Xlu8mWJLYr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gu70jr1W8AAKJa9.png — no alt text provided by author
+
+
+---
+
+## 2025-07-02 · Post · Your perimeter didn’t shift...it vanished. Cloud, SaaS, and APIs have rewritten the rules and you're
+
+
+### Post — @SLCyberSec — 2025-07-02 16:22 UTC (2025-07-02 17:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1940445866583904595
+- Metrics (at fetch): bookmark 0, impression 45, like 0, quote 0, reply 0, retweet 0
+
+> Your perimeter didn’t shift...it vanished. Cloud, SaaS, and APIs have rewritten the rules and you're probably not watching the right things. Learn how modern ASM uncovers hidden risks in real time: https://slcyber.io/blog/how-modern-asm-uncovers-hidden-risks-in-real-time/ #AttackSurfaceManagement #ASM #Cybersecurity
+
+**Links in post:** https://slcyber.io/blog/how-modern-asm-uncovers-hidden-risks-in-real-time/
+
+
+---
+
+## 2025-07-01 · Post · Our “Christmas in July” research series kicks off with three XSS vulnerabilities our researchers unc
+
+
+Tags (automatic): XSS
+
+
+### Post — @SLCyberSec — 2025-07-01 08:19 UTC (2025-07-01 09:19 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1939962016405365149
+- Metrics (at fetch): bookmark 0, impression 80, like 0, quote 0, reply 0, retweet 0
+
+> Our “Christmas in July” research series kicks off with three XSS vulnerabilities our researchers uncovered in Adobe Experience Manager (AEM). Each of these flaws could have been used against any of the 45k users of the cloud version of AEM. https://slcyber.io/assetnote-security-research-center/how-we-got-persistent-xss-on-every-aem-cloud-site-thrice/
+
+**Links in post:** https://slcyber.io/assetnote-security-research-center/how-we-got-persistent-xss-on-every-aem-cloud-site-thrice/
+
+
+---
+
+## 2025-06-30 · Post · Keep a close eye on our research page this July, as we publish a series of enterprise vulnerabilitie
+
+
+### Post — @SLCyberSec — 2025-06-30 08:47 UTC (2025-06-30 09:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1939606692460700076
+- Metrics (at fetch): bookmark 0, impression 107, like 0, quote 0, reply 0, retweet 0
+
+> Keep a close eye on our research page this July, as we publish a series of enterprise vulnerabilities discovered by our security research team! https://slcyber.io/assetnote-security-research-center/ https://twitter.com/infosec_au/status/1939546672834679086
+
+**Links in post:** https://slcyber.io/assetnote-security-research-center/, https://twitter.com/infosec_au/status/1939546672834679086
+
+**Quoted post (full text):**
+
+    #### Quoted post — @infosec_au — 2025-06-30 04:48 UTC (2025-06-30 05:48 WAT)
+    
+    - URL: https://x.com/infosec_au/status/1939546672834679086
+    - Metrics (at fetch): bookmark 17, impression 6065, like 93, quote 1, reply 4, retweet 13
+    
+    > We’re celebrating Christmas in July this year, starting July 1st. We’ll release a security research post on Searchlight Cyber’s blog each week over the month. To be the first to know, subscribe to our RSS feed here: https://slcyber.io/assetnote-security-research-center/feed/ [pic.x.com/KpAv0NlcGP]
+    
+    **Media:**
+    - media `3_1939546614948917248` (details not returned by the API)
+    
+    **Links in post:** https://slcyber.io/assetnote-security-research-center/feed/
+    
+
+
+---
+
+## 2025-06-27 · Thread · Vulnerabilities are being weaponized before they are disclosed, so by the time they are in the CVE d
+
+
+### Post — @SLCyberSec — 2025-06-27 14:22 UTC (2025-06-27 15:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1938603857061253444
+- Metrics (at fetch): bookmark 0, impression 101, like 1, quote 0, reply 1, retweet 0
+
+> Vulnerabilities are being weaponized before they are disclosed, so by the time they are in the CVE database it might already be too late. Security teams need to shift to proactive exposure management. Our new eBook breaks down how to change your approach: https://slcyber.io/ebooks/asm-in-the-age-of-ctem/ [pic.x.com/Zir202GAbu]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GudNzf1W8AAnQhk.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+### Thread part 2 — @SLCyberSec — 2025-06-27 14:22 UTC (2025-06-27 15:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1938603953027158020
+- Metrics (at fetch): bookmark 0, impression 42, like 1, quote 0, reply 0, retweet 0
+
+> #CTEM #ASM #eBook #AttackSurfaceManagement #ContinuousThreatExposureManagement #Cybersecurity
+
+
+---
+
+## 2025-06-26 · Thread · The cybersecurity perimeter isn’t what it used to be. Your attack surface is expanding faster than m
+
+
+### Post — @SLCyberSec — 2025-06-26 13:25 UTC (2025-06-26 14:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1938227025879105857
+- Metrics (at fetch): bookmark 0, impression 64, like 1, quote 0, reply 1, retweet 0
+
+> The cybersecurity perimeter isn’t what it used to be. Your attack surface is expanding faster than most teams can keep up. Taken from our brand new eBook “ASM in the Age of CTEM”, this graphic highlights a challenge: you can’t secure what you can’t see. https://slcyber.io/ebooks/asm-in-the-age-of-ctem/ [pic.x.com/BOijJgtFkN]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GuX3KgKXsAAELQx.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+### Thread part 2 — @SLCyberSec — 2025-06-26 13:27 UTC (2025-06-26 14:27 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1938227649878294557
+- Metrics (at fetch): bookmark 0, impression 49, like 1, quote 0, reply 0, retweet 0
+
+> It’s time to re-think perimeter-based security &amp; move outside of the boundary towards continuous visibility and a more threat-informed ASM. Download our eBook: https://slcyber.io/ebooks/asm-in-the-age-of-ctem/ #CTEM #ASM #eBook #AttackSurfaceManagement #ContinuousThreatExposureManagement #Cybersecurity
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+---
+
+## 2025-06-25 · Post · On June 11, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Team
+
+
+### Post — @SLCyberSec — 2025-06-25 14:49 UTC (2025-06-25 15:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937885910542238172
+- Metrics (at fetch): bookmark 0, impression 186, like 0, quote 0, reply 0, retweet 0
+
+> On June 11, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Team XXX hacking group. It was unclear whether the group uses ransomware or just steals data however, like a ransomware group, they operate a victim shaming blog [pic.x.com/Bm6PYA3JLh]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GuTAxD2WgAAdyEn.jpg — no alt text provided by author
+
+
+---
+
+## 2025-06-25 · Post · On June 11, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the W.A.
+
+
+### Post — @SLCyberSec — 2025-06-25 14:48 UTC (2025-06-25 15:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937885515405033820
+- Metrics (at fetch): bookmark 0, impression 83, like 2, quote 0, reply 0, retweet 0
+
+> On June 11, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the W.A. ransomware group. [pic.x.com/uKSD2xSRtQ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GuTAkrlX0AAaR4i.jpg — no alt text provided by author
+
+
+---
+
+## 2025-06-25 · Thread · In this month's episode of The Dark Dive podcast we revisit the topic of AttackSurfaceManagement wi
+
+
+### Post — @SLCyberSec — 2025-06-25 08:00 UTC (2025-06-25 09:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937782879188295764
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 1, retweet 0
+
+> In this month's episode of The Dark Dive podcast we revisit the topic of #AttackSurfaceManagement with a lively discussion between Ben Jones and @mgianarakis that ties into our latest eBook release: ASM in the Age of CTEM. Listen to the full episode: https://slcyber.io/podcasts/asm-in-the-age-of-ctem/
+
+**Links in post:** https://slcyber.io/podcasts/asm-in-the-age-of-ctem/
+
+
+### Thread part 2 — @SLCyberSec — 2025-06-25 08:02 UTC (2025-06-25 09:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937783472132882551
+- Metrics (at fetch): bookmark 0, impression 39, like 0, quote 0, reply 1, retweet 0
+
+> Remember you can find all episodes of #TheDarkDive by searching for it wherever you listen to podcasts. Including on: 
+>
+> - Apple Podcasts: https://podcasts.apple.com/us/podcast/18-asm-in-the-age-of-ctem/id1725998593?i=1000714359528
+>
+> - YouTube: https://www.youtube.com/watch?v=HlRyLQ4MtXc
+>
+> - And Spotify: https://open.spotify.com/episode/1EoYPnczc7Swy92cg9pPXP?si=bd88657d1ad44b96
+
+**Links in post:** https://podcasts.apple.com/us/podcast/18-asm-in-the-age-of-ctem/id1725998593?i=1000714359528, https://www.youtube.com/watch?v=HlRyLQ4MtXc, https://open.spotify.com/episode/1EoYPnczc7Swy92cg9pPXP?si=bd88657d1ad44b96
+
+
+### Thread part 3 — @SLCyberSec — 2025-06-25 08:03 UTC (2025-06-25 09:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937783696507175047
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 0, retweet 0
+
+> And, if you'd like to download the eBook discussed in this episode, you can do so for free here: https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+---
+
+## 2025-06-24 · Thread · Introducing our new eBook: "ASM in the Age of CTEM". Follow this link to download your free copy now
+
+
+### Post — @SLCyberSec — 2025-06-24 13:09 UTC (2025-06-24 14:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937498219686379999
+- Metrics (at fetch): bookmark 4, impression 3292, like 7, quote 0, reply 3, retweet 0
+
+> Introducing our new eBook: "ASM in the Age of CTEM". Follow this link to download your free copy now: https://slcyber.io/ebooks/asm-in-the-age-of-ctem/ [pic.x.com/gEVfR7NwbZ]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/1937498144364810240/img/7VgkNLne2Vxpd8Rk.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/ebooks/asm-in-the-age-of-ctem/
+
+
+### Thread part 2 — @SLCyberSec — 2025-06-24 13:09 UTC (2025-06-24 14:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937498333049991323
+- Metrics (at fetch): bookmark 0, impression 62, like 1, quote 0, reply 0, retweet 0
+
+> Co-authored by Attack Surface Management (ASM) experts Michael Gianarakis and MJ Kauffmann, this eBook brings the concept of ASM up-to-date by placing it in the context of Continuous Threat Exposure Management (CTEM) and modern security requirements.
+
+
+### Thread part 3 — @SLCyberSec — 2025-06-24 13:11 UTC (2025-06-24 14:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1937498822105546784
+- Metrics (at fetch): bookmark 0, impression 51, like 1, quote 0, reply 0, retweet 0
+
+> Download the eBook for practical guidance on:
+> 🔸Implementing a CTEM program within your organization.
+> 🔸The role of ASM within CTEM.
+> 🔸Enhancing CTEM with threat intelligence.
+> 🔸Assessing your CTEM maturity level.
+> #CTEM #AttackSurfaceManagement #ContinuousThreatExposureManagement
+
+
+---
+
+## 2025-06-20 · Post · This week's Beacon Spotlight discusses the coordinated law enforcement activity that resulted in the
+
+
+### Post — @SLCyberSec — 2025-06-20 16:17 UTC (2025-06-20 17:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1936096173510869484
+- Metrics (at fetch): bookmark 0, impression 81, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight discusses the coordinated law enforcement activity that resulted in the take down of Archetyp Marketplace: https://slcyber.io/blog/dark-web-drug-market-archetyp-taken-down-in-europe-wide-action/ [pic.x.com/iLqqwyLeaW]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gt5lHLyXgAMkq7A.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/dark-web-drug-market-archetyp-taken-down-in-europe-wide-action/
+
+
+---
+
+## 2025-06-18 · Post · Our latest blog discusses why it's not enough to just monitor what is happening when it comes to ext
+
+
+### Post — @SLCyberSec — 2025-06-18 15:49 UTC (2025-06-18 16:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1935364322194080106
+- Metrics (at fetch): bookmark 0, impression 81, like 0, quote 0, reply 0, retweet 0
+
+> Our latest blog discusses why it's not enough to just monitor what is happening when it comes to external cyber risk, and why organizations need to understand how and why threat actors operate. https://slcyber.io/blog/the-power-of-ttp-mapping-for-external-cyber-risk #Cybersecurity #ThreatIntelligence #CTEM #DarkWeb [pic.x.com/VqrrrPwzM2]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GtvLf6wW0AAPPHk.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/the-power-of-ttp-mapping-for-external-cyber-risk
+
+
+---
+
+## 2025-06-11 · Post · Read our latest blog to learn why Attack Surface Management is not only worth the investment, but wh
+
+
+### Post — @SLCyberSec — 2025-06-11 15:25 UTC (2025-06-11 16:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1932821535724572787
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> Read our latest blog to learn why Attack Surface Management is not only worth the investment, but what's at stake if you ignore it. https://slcyber.io/blog/why-is-attack-surface-management-now-worth-the-cost/ #ASM #CTEM #Cybersecurity
+
+**Links in post:** https://slcyber.io/blog/why-is-attack-surface-management-now-worth-the-cost/
+
+
+---
+
+## 2025-06-10 · Post · Following Searchlight's involvement in the seizure of the notorious dark web marketplace BidenCash b
+
+
+### Post — @SLCyberSec — 2025-06-10 14:31 UTC (2025-06-10 15:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1932445600374546818
+- Metrics (at fetch): bookmark 0, impression 98, like 1, quote 0, reply 0, retweet 0
+
+> Following Searchlight's involvement in the seizure of the notorious dark web marketplace BidenCash by U.S. law enforcement, delve further into the law enforcement operation in our latest blog. https://slcyber.io/blog/bidencash-marketplace-seized-by-u-s-law-enforcement/ #BidenCash #DarkWeb #Cybersecurity
+
+**Links in post:** https://slcyber.io/blog/bidencash-marketplace-seized-by-u-s-law-enforcement/
+
+
+---
+
+## 2025-06-09 · Thread · In this clip from the latest episode of TheDarkDive podcast our experts discuss how one of the key 
+
+
+### Post — @SLCyberSec — 2025-06-09 13:22 UTC (2025-06-09 14:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1932065787558195370
+- Metrics (at fetch): bookmark 1, impression 71, like 1, quote 0, reply 1, retweet 1
+
+> In this clip from the latest episode of #TheDarkDive podcast our experts discuss how one of the key differences between #hacktivism and other types of cybercrime is that #hacktivists are very public about who they are targeting and why. [pic.x.com/Jq2g6T2jZf]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/1932065602820059136/img/9gQHPQL324SVqZee.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-06-09 13:23 UTC (2025-06-09 14:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1932065948791423141
+- Metrics (at fetch): bookmark 0, impression 48, like 1, quote 0, reply 0, retweet 0
+
+> Follow the link for the full Hacktivism episode of The Dark Dive. Or search for "The Dark Dive" on Apple Podcasts, Spotify, YouTube, or wherever you listen to podcasts! https://slcyber.io/podcasts/hacktivism/
+
+**Links in post:** https://slcyber.io/podcasts/hacktivism/
+
+
+---
+
+## 2025-06-06 · Post · This week's Beacon Spotlight discusses the takedown of AVCheck, one of the world’s most prolific Cou
+
+
+### Post — @SLCyberSec — 2025-06-06 15:36 UTC (2025-06-06 16:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1931012425735688341
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight discusses the takedown of AVCheck, one of the world’s most prolific Counter Antivirus (CAV) services by European and American authorities: https://slcyber.io/blog/global-law-enforcement-takedown-disrupts-prolific-cybercrime-tool-avcheck/ #CybersecurityNewsletter [pic.x.com/qCL2LU6P0H]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GsxVhCBWgAAcUkc.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/global-law-enforcement-takedown-disrupts-prolific-cybercrime-tool-avcheck/
+
+
+---
+
+## 2025-06-06 · Post · Another great achievement for the @assetnote security research team! Find out more about the Newtown
+
+
+### Post — @SLCyberSec — 2025-06-06 07:22 UTC (2025-06-06 08:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930888110176383248
+- Metrics (at fetch): bookmark 0, impression 86, like 1, quote 0, reply 0, retweet 0
+
+> Another great achievement for the @assetnote security research team! Find out more about the Newtowner tool and how it can help prevent the potential abuse of whitelisted IPs: https://slcyber.io/press/assetnote-launches-new-tool-to-check-for-security-weaknesses-and-potential-abuse-of-ip-whitelisting/ https://twitter.com/infosec_au/status/1930449312892498008
+
+**Links in post:** https://slcyber.io/press/assetnote-launches-new-tool-to-check-for-security-weaknesses-and-potential-abuse-of-ip-whitelisting/, https://twitter.com/infosec_au/status/1930449312892498008
+
+**Quoted post (full text):**
+
+    #### Quoted post — @infosec_au — 2025-06-05 02:19 UTC (2025-06-05 03:19 WAT)
+    
+    - URL: https://x.com/infosec_au/status/1930449312892498008
+    - Metrics (at fetch): bookmark 734, impression 59187, like 987, quote 7, reply 15, retweet 262
+    
+    > IP whitelisting is fundamentally broken. At @assetnote, we've successfully bypassed network controls by routing traffic through a specific location (cloud provider, geo-location). Today, we're releasing Newtowner, to help test for this issue: https://github.com/assetnote/newtowner
+    
+    **Links in post:** https://github.com/assetnote/newtowner
+    
+
+
+---
+
+## 2025-06-05 · Post · We are at the Dallas Technology Summit today. Make sure to pop by our stand and speak with Jon who i
+
+
+### Post — @SLCyberSec — 2025-06-05 15:07 UTC (2025-06-05 16:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930642636500602896
+- Metrics (at fetch): bookmark 0, impression 69, like 1, quote 0, reply 0, retweet 0
+
+> We are at the Dallas Technology Summit today. Make sure to pop by our stand and speak with Jon who is on hand to show how you can outpace attackers with real-time attack surface visibility and enriched cyber threat intelligence. #Dallas #DallasTechnologySummit [pic.x.com/GMm63rvxPa]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GssFK-pWcAARY7G.jpg — no alt text provided by author
+
+
+---
+
+## 2025-06-04 · Post · We are proud to share that Searchlight Cyber provided technical capabilities to support the law enfo
+
+
+### Post — @SLCyberSec — 2025-06-04 19:16 UTC (2025-06-04 20:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930342807518228837
+- Metrics (at fetch): bookmark 1, impression 101, like 1, quote 0, reply 0, retweet 1
+
+> We are proud to share that Searchlight Cyber provided technical capabilities to support the law enforcement takedown of the dark web marketplace #BidenCash, announced this week by the U.S. Department of Justice. More information in our press release: https://slcyber.io/press/searchlight-cyber-supports-the-u-s-government-takedown-of-the-bidencash-dark-web-marketplace/
+
+**Links in post:** https://slcyber.io/press/searchlight-cyber-supports-the-u-s-government-takedown-of-the-bidencash-dark-web-marketplace/
+
+
+---
+
+## 2025-06-04 · Post · Where does cyber risk come from within an organization? Our latest blog answers that question, plus 
+
+
+### Post — @SLCyberSec — 2025-06-04 14:49 UTC (2025-06-04 15:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930275773341921350
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> Where does cyber risk come from within an organization? Our latest blog answers that question, plus dives into how potential vulnerabilities can be identified before cybercriminals spot them.  https://slcyber.io/blog/where-does-cyber-risk-come-from-within-an-organization/ #CyberRisk #Cyberattack #Vulnerabilities [pic.x.com/NJoQNSaaWA]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gsm3jMaWEAEttNn.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/where-does-cyber-risk-come-from-within-an-organization/
+
+
+---
+
+## 2025-06-04 · Post · It's day two of ISS World. At 16:30 you can catch Felipe talking about "Unmasking Criminals Operatin
+
+
+### Post — @SLCyberSec — 2025-06-04 11:13 UTC (2025-06-04 12:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930221405590659128
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 0, retweet 0
+
+> It's day two of ISS World. At 16:30 you can catch Felipe talking about "Unmasking Criminals Operating on the Dark Web" and providing guidance on how law enforcement agencies can investigate criminals on the dark web with recaptured data. #ISSWorld [pic.x.com/trONTvOuHo]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GsmGEG-W0AAVP6e.jpg — no alt text provided by author
+
+
+---
+
+## 2025-06-04 · Thread · On June 4, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Globa
+
+
+### Post — @SLCyberSec — 2025-06-04 10:36 UTC (2025-06-04 11:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930212018461552855
+- Metrics (at fetch): bookmark 0, impression 118, like 0, quote 0, reply 1, retweet 0
+
+> On June 4, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Global hacking group. The gang claims that they are leveraging #ransomware against their victims, however, a ransomware-as-a-service (#RaaS) affiliate program is not available "yet". [pic.x.com/8xtOj2HGq7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gsl9dDJW4AAEO3-.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-06-04 10:37 UTC (2025-06-04 11:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1930212182190358686
+- Metrics (at fetch): bookmark 0, impression 42, like 0, quote 0, reply 0, retweet 0
+
+> The group claims that their ransomware strain can encrypt network attached storage (NAS) and devices running on Windows or ESXi.
+
+
+---
+
+## 2025-06-03 · Post · Are you attending ISS World today? Our CTO, Gareth Owenson will be speaking at 14:15 about "Defeatin
+
+
+### Post — @SLCyberSec — 2025-06-03 11:12 UTC (2025-06-03 12:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1929858741022629897
+- Metrics (at fetch): bookmark 0, impression 70, like 0, quote 0, reply 0, retweet 0
+
+> Are you attending ISS World today? Our CTO, Gareth Owenson will be speaking at 14:15 about "Defeating the Tor Dark Web: The Latest Updates, Evidence Collection, Countermeasures, and Investigation Techniques" - it's not to be missed. #ISSWorld #DarkWeb #LawEnforcement [pic.x.com/ZeJitDRC63]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gsg8ScvXkAAgGUK.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-31 · Post · Next month the Searchlight Cyber team are back out on the road. We’ll be showcasing how our solution
+
+
+### Post — @SLCyberSec — 2025-05-31 10:08 UTC (2025-05-31 11:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1928755331011596351
+- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+
+> Next month the Searchlight Cyber team are back out on the road. We’ll be showcasing how our solutions are helping organizations to reduce risk and gain early insight into malicious activity. You can also hear from the team in the talks and sessions at some of the events. #Events [pic.x.com/OKodkOtDK4]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GsRQwLxXwAAfUg0.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-30 · Post · The Everest hacking group are back in the news after claiming a string of attacks against organizati
+
+
+### Post — @SLCyberSec — 2025-05-30 08:12 UTC (2025-05-30 09:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1928363962145341544
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> The Everest hacking group are back in the news after claiming a string of attacks against organizations including Coca-Cola. Our #threatintelligence team spoke to @DarkReading about the group's many iterations over the years: https://www.darkreading.com/cyberattacks-data-breaches/everest-group-extorts-global-orgs-hr-tool
+
+**Links in post:** https://www.darkreading.com/cyberattacks-data-breaches/everest-group-extorts-global-orgs-hr-tool
+
+
+---
+
+## 2025-05-29 · Post · By the time a vulnerability is detected, attackers have already moved. This is why Proactive ASM is 
+
+
+### Post — @SLCyberSec — 2025-05-29 15:09 UTC (2025-05-29 16:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1928106502004351323
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> By the time a vulnerability is detected, attackers have already moved. This is why Proactive ASM is no longer optional. Read our latest blog to learn how proactive ASM can help you move at attacker speed. See the risks before they become breaches. https://slcyber.io/blog/why-proactive-attack-surface-management-is-now-essential/ #ASM
+
+**Links in post:** https://slcyber.io/blog/why-proactive-attack-surface-management-is-now-essential/
+
+
+---
+
+## 2025-05-27 · Post · On May 27, 2025, Searchlight analysts discovered the victim shaming blog operated by the Data Carry 
+
+
+### Post — @SLCyberSec — 2025-05-27 09:56 UTC (2025-05-27 10:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1927302926197739537
+- Metrics (at fetch): bookmark 0, impression 64, like 0, quote 0, reply 0, retweet 0
+
+> On May 27, 2025, Searchlight analysts discovered the victim shaming blog operated by the Data Carry hacking group. It's unclear whether the group uses ransomware or just steals data and attempts to extort, but, similarly to a ransomware group, they operate a victim shaming blog [pic.x.com/4CNYACSvde]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gr8nwsPWcAALqA1.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-23 · Post · LockBit in its own words. Our threat intelligence team shares further observations from its analysis
+
+
+### Post — @SLCyberSec — 2025-05-23 12:23 UTC (2025-05-23 13:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1925890428202602937
+- Metrics (at fetch): bookmark 0, impression 77, like 0, quote 0, reply 0, retweet 0
+
+> LockBit in its own words. Our threat intelligence team shares further observations from its analysis of the LockBit data leak, based on affiliate conversations: https://slcyber.io/blog/lockbit-in-its-own-words/
+
+**Links in post:** https://slcyber.io/blog/lockbit-in-its-own-words/
+
+
+---
+
+## 2025-05-22 · Post · On May 22, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Dire 
+
+
+### Post — @SLCyberSec — 2025-05-22 13:25 UTC (2025-05-22 14:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1925543620423057726
+- Metrics (at fetch): bookmark 0, impression 262, like 1, quote 0, reply 0, retweet 0
+
+> On May 22, 2025, Searchlight Cyber analysts discovered the victim shaming blog operated by the Dire Wolf ransomware group. At the time of posting, no victims were disclosed. [pic.x.com/0nsMlHfuqM]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GrjnnwcXkAAAc0L.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-21 · Post · Why is Attack Surface Management a critical aspect of good cybersecurity posture in modern day busin
+
+
+### Post — @SLCyberSec — 2025-05-21 14:38 UTC (2025-05-21 15:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1925199649880539537
+- Metrics (at fetch): bookmark 0, impression 48, like 0, quote 0, reply 0, retweet 0
+
+> Why is Attack Surface Management a critical aspect of good cybersecurity posture in modern day businesses? Our latest blog answers this question and tells you everything you need to know about why ASM is important at keeping ahead of cyberattacks. https://t.co/HBy7X50xxl #ASM
+
+
+---
+
+## 2025-05-20 · Post · Register to watch our session, "Beyond ASM: What CTEM means for your external risk strategy." In thi
+
+
+### Post — @SLCyberSec — 2025-05-20 12:45 UTC (2025-05-20 13:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1924808710280327638
+- Metrics (at fetch): bookmark 0, impression 72, like 0, quote 0, reply 0, retweet 0
+
+> Register to watch our session, "Beyond ASM: What CTEM means for your external risk strategy." In this webinar, we'll go beyond the buzzwords and explain what CTEM really is and how it aligns with ‘true ASM”. Register today: https://t.co/8hbrDGDr8b #ASM #CTEM
+
+
+---
+
+## 2025-05-19 · Post · You can find TheDarkDive on all major podcast platforms:
+
+
+### Post — @SLCyberSec — 2025-05-19 07:47 UTC (2025-05-19 08:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1924371213142327554
+- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
+
+> You can find #TheDarkDive on all major podcast platforms:
+>
+> - YouTube: https://t.co/wscwa0N5d0
+>
+> - Apple Podcasts: https://t.co/yFpmyScOX8
+>
+> - Spotify: https://t.co/GBZLFxel0y
+
+
+---
+
+## 2025-05-19 · Post · In this month's episode of TheDarkDive podcast, two members of our threat intelligence team tackle 
+
+
+### Post — @SLCyberSec — 2025-05-19 07:45 UTC (2025-05-19 08:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1924370778964775261
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 1, retweet 0
+
+> In this month's episode of #TheDarkDive podcast, two members of our threat intelligence team tackle the thorny issue of #hacktivism: hackers that are driven by ideological - rather than financial - motivations: https://t.co/Sh76ckV8F0
+
+
+---
+
+## 2025-05-15 · Post · Today the team are at SecureWorld in Houston. They'll be on hand to answer your dark web monitoring 
+
+
+### Post — @SLCyberSec — 2025-05-15 15:52 UTC (2025-05-15 16:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1923043800802333076
+- Metrics (at fetch): bookmark 0, impression 58, like 1, quote 0, reply 0, retweet 0
+
+> Today the team are at SecureWorld in Houston. They'll be on hand to answer your dark web monitoring and ASM questions. And make sure you catch Jon at 11:10 talking about "Hacking My Way to a Lamborghini: How to Stop Cybercriminals Making Millions." #SecureWorld https://t.co/aKWtaQ7502
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GrAGDddWwAATICs.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-14 · Post · The clock starts when an asset is exposed. Instead of relying on scheduled scans and reactive defens
+
+
+### Post — @SLCyberSec — 2025-05-14 14:11 UTC (2025-05-14 15:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1922655988370350541
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> The clock starts when an asset is exposed. Instead of relying on scheduled scans and reactive defenses continuously monitor your attack surface for unknown, misclassified, or abandoned assets. Read on: https://t.co/rvJRQGwCyJ #CyberSecurity #AttackSurfaceManagement
+
+
+---
+
+## 2025-05-13 · Post · Updated analysis: our threat intelligence team has published further insight from the LockBit data l
+
+
+### Post — @SLCyberSec — 2025-05-13 10:55 UTC (2025-05-13 11:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1922244415621419411
+- Metrics (at fetch): bookmark 0, impression 78, like 0, quote 0, reply 0, retweet 0
+
+> Updated analysis: our threat intelligence team has published further insight from the LockBit data leak, including on ransom payment demands, negotiations, and affiliate behavior: https://t.co/CXawNMbHhq
+
+
+---
+
+## 2025-05-13 · Post · In a public announcement, Hunters International explained that their change in tactics was based on 
+
+
+### Post — @SLCyberSec — 2025-05-13 09:46 UTC (2025-05-13 10:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1922226819882705109
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> In a public announcement, Hunters International explained that their change in tactics was based on the ever increasing risks and diminishing financial return they face carrying out ransomware attacks. (2/2)
+
+
+---
+
+## 2025-05-13 · Post · On May 13, 2025, Searchlight Cyber analysts discovered the data exfiltration and extortion group Wor
+
+
+### Post — @SLCyberSec — 2025-05-13 09:45 UTC (2025-05-13 10:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1922226707395723429
+- Metrics (at fetch): bookmark 0, impression 342, like 0, quote 0, reply 1, retweet 0
+
+> On May 13, 2025, Searchlight Cyber analysts discovered the data exfiltration and extortion group World Leaks, which appears to be a rebrand of the former ransomware group Hunters International. (1/2) https://t.co/OOaysme5f0
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gq0e5DSXAAAYYxE.png — no alt text provided by author
+
+
+---
+
+## 2025-05-12 · Post · What is your organization's dark web exposure? Download our report and in as little as five minutes 
+
+
+### Post — @SLCyberSec — 2025-05-12 14:57 UTC (2025-05-12 15:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1921942704755265992
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, retweet 0
+
+> What is your organization's dark web exposure? Download our report and in as little as five minutes you can see if your company's sensitive data has been exposed on the dark web. https://t.co/nSzTFHv8dg #DarkWeb #DarkWebRisks #DarkWebExposure
+
+
+---
+
+## 2025-05-09 · Post · This week's Beacon Spotlight focuses on the ongoing cyberattacks on UK retailers and the involvement
+
+
+### Post — @SLCyberSec — 2025-05-09 15:09 UTC (2025-05-09 16:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1920858634579333169
+- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight focuses on the ongoing cyberattacks on UK retailers and the involvement of DragonForce. https://t.co/iDSHtKIA9j #cybersecuritynewsletter https://t.co/b3BdCHCpGB
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqhB3qXXQAA5SWM.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-08 · Post · Dive into our latest blog to understand the emerging threats from AI on the dark web and also learn 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2025-05-08 16:05 UTC (2025-05-08 17:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1920510413273227710
+- Metrics (at fetch): bookmark 1, impression 70, like 0, quote 0, reply 0, retweet 0
+
+> Dive into our latest blog to understand the emerging threats from AI on the dark web and also learn how businesses can use cybersecurity tools with AI capabilities to prevent cyberattacks. https://t.co/xLFu4307t7 #AI #DarkWeb #Cyberattacks #Vulnerabilities
+
+
+---
+
+## 2025-05-08 · Post · Download our latest case study to learn how a Cyber Investigation Unit are uncovering criminality on
+
+
+### Post — @SLCyberSec — 2025-05-08 14:41 UTC (2025-05-08 15:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1920489169190551918
+- Metrics (at fetch): bookmark 1, impression 40, like 0, quote 0, reply 0, retweet 0
+
+> Download our latest case study to learn how a Cyber Investigation Unit are uncovering criminality on the dark web and safely bringing dark web criminals to justice. https://t.co/puzQhtDyZp #DarkWebInvestigations #LawEnforcement #CyberCrime
+
+
+---
+
+## 2025-05-08 · Post · Read this blog for the initial observations of the Searchlight Cyber threat intelligence team follow
+
+
+### Post — @SLCyberSec — 2025-05-08 13:34 UTC (2025-05-08 14:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1920472423398351027
+- Metrics (at fetch): bookmark 0, impression 106, like 0, quote 0, reply 1, retweet 0
+
+> Read this blog for the initial observations of the Searchlight Cyber threat intelligence team following early analysis of the LockBit data leak. This incident potentially opens up a treasure trove of data for security researchers and law enforcement. https://t.co/CXawNMbHhq
+
+
+---
+
+## 2025-05-07 · Post · On May 6, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group na
+
+
+### Post — @SLCyberSec — 2025-05-07 13:10 UTC (2025-05-07 14:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1920103879623966925
+- Metrics (at fetch): bookmark 0, impression 95, like 0, quote 0, reply 0, retweet 0
+
+> On May 6, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named IMN Crew. It is unclear whether the group leverages ransomware or just steals data but they do operate a victim shaming blog. https://t.co/I87wnvSFWM
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqWUQM2WEAAC-8j.png — no alt text provided by author
+
+
+---
+
+## 2025-05-06 · Post · On May 5, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group na
+
+
+### Post — @SLCyberSec — 2025-05-06 16:13 UTC (2025-05-06 17:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1919787590045086095
+- Metrics (at fetch): bookmark 0, impression 108, like 0, quote 0, reply 0, retweet 0
+
+> On May 5, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named J Group. It was unclear whether the group leverages ransomware against their victims or just steals data but like a ransomware group they operate a victim shaming blog https://t.co/HT8CDNLjaD
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqR0lf1XkAAkyO-.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-06 · Post · We're on the move this May. Our team are hitting the road and this is where you can stop by and say 
+
+
+### Post — @SLCyberSec — 2025-05-06 13:34 UTC (2025-05-06 14:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1919747557921587659
+- Metrics (at fetch): bookmark 0, impression 59, like 0, quote 0, reply 0, retweet 0
+
+> We're on the move this May. Our team are hitting the road and this is where you can stop by and say hi. #DarkWeb #Vulnerability #ASM https://t.co/u5TyDPHq46
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqRQEV7WAAAIyX8.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-02 · Post · What's the latest with the M&amp;S cyber incident? Read more about the attack and the potential invo
+
+
+### Post — @SLCyberSec — 2025-05-02 15:39 UTC (2025-05-02 16:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1918329572187099637
+- Metrics (at fetch): bookmark 0, impression 173, like 0, quote 0, reply 0, retweet 0
+
+> What's the latest with the M&amp;S cyber incident? Read more about the attack and the potential involvement of Scattered Spider: https://t.co/bMQJtFmjbc https://t.co/fyNJE5KkTy
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gp9GjCoWkAAOhdw.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-01 · Post · In our latest blog learn about the most prolific ransomware groups we've seen on the dark web and le
+
+
+### Post — @SLCyberSec — 2025-05-01 14:09 UTC (2025-05-01 15:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1917944382919254192
+- Metrics (at fetch): bookmark 0, impression 73, like 0, quote 0, reply 0, retweet 0
+
+> In our latest blog learn about the most prolific ransomware groups we've seen on the dark web and learn how you can monitor them to create a proactive cybersecurity strategy. https://t.co/S59KAqO3hm #Ransomware #RansomwareGroups #DarkWebMonitoring https://t.co/VcKhMlLsra
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gp3oMmVXcAAed-C.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-01 · Post · On April 29, 2025, Searchlight Cyber analysts discovered a new ransomware data leak blog named Nova.
+
+
+### Post — @SLCyberSec — 2025-05-01 08:24 UTC (2025-05-01 09:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1917857532497850370
+- Metrics (at fetch): bookmark 0, impression 201, like 2, quote 0, reply 0, retweet 0
+
+> On April 29, 2025, Searchlight Cyber analysts discovered a new ransomware data leak blog named Nova. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog: https://t.co/ACkhL2Hp1d
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gp2ZKNsWoAAibld.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-28 · Reply · @NCCGroupInfosec became Searchlight's first partner back in 2021 - with their ThreatIntelligence te
+
+
+### Post — @SLCyberSec — 2025-04-28 12:56 UTC (2025-04-28 13:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1916838816540746040
+- Metrics (at fetch): bookmark 0, impression 71, like 0, quote 0, reply 0, retweet 0
+
+> @NCCGroupInfosec became Searchlight's first partner back in 2021 - with their #ThreatIntelligence team utilizing our #DarkWebIntelligence in their work and then building a bespoke service powered by our #DarkWebMonitoring platform. Read the case study: https://t.co/giWmFF5TAE
+
+
+---
+
+## 2025-04-24 · Post · On April 23, 2025 we discovered a new data exfiltration and extortion group named Silent. Although t
+
+
+### Post — @SLCyberSec — 2025-04-24 13:50 UTC (2025-04-24 14:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1915403089542004868
+- Metrics (at fetch): bookmark 0, impression 82, like 0, quote 0, reply 0, retweet 0
+
+> On April 23, 2025 we discovered a new data exfiltration and extortion group named Silent. Although the website has an “Affiliate program” tab, the group claims they “rarely encrypt systems” and focus on the “theft of confidential data”. Sample victim data was shared on the blog. https://t.co/9ROTEmS9J1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpTgwPMXcAAkE_B.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-24 · Post · On April 23, 2025, Searchlight analysts discovered a new data leak blog named Gunra. It is unclear w
+
+
+### Post — @SLCyberSec — 2025-04-24 13:47 UTC (2025-04-24 14:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1915402296554307832
+- Metrics (at fetch): bookmark 0, impression 97, like 0, quote 0, reply 0, retweet 0
+
+> On April 23, 2025, Searchlight analysts discovered a new data leak blog named Gunra. It is unclear whether the group leverages encryption against compromised systems or just stole data and attempted to extort victims. The group reveals victim identities via their shaming blog. https://t.co/5SZIKdO4JV
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpTgINVWkAEQt5t.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-23 · Post · The global ASM market is projected to grow at a CAGR of 31.3% from 2024 to 2030. Companies are embed
+
+
+### Post — @SLCyberSec — 2025-04-23 15:52 UTC (2025-04-23 16:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1915071277607383255
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> The global ASM market is projected to grow at a CAGR of 31.3% from 2024 to 2030. Companies are embedding ASM as a core function, and they need talent to fill these roles. Read more to learn about how these new ASM roles help to eliminate exposures. https://t.co/hDxyRbgVSj #ASM
+
+
+---
+
+## 2025-04-22 · Post · Hosted by security researchers and Assetnote co-founders Michael Gianarakis and Shubham Shah, "Surfa
+
+
+### Post — @SLCyberSec — 2025-04-22 13:15 UTC (2025-04-22 14:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1914669404026966488
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 0, retweet 0
+
+> Hosted by security researchers and Assetnote co-founders Michael Gianarakis and Shubham Shah, "Surfacing Security" digs deeper into why traditional network perimeter security is no longer enough to defend against today’s threats. https://t.co/J4jlCfSJ5G #ASM #CyberSecurity
+
+
+---
+
+## 2025-04-18 · Post · This week's edition of Beacon Spotlight explores a potential supply chain cybercrime tactic involvin
+
+
+Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2025-04-18 11:30 UTC (2025-04-18 12:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1913193394626519349
+- Metrics (at fetch): bookmark 0, impression 59, like 1, quote 0, reply 0, retweet 0
+
+> This week's edition of Beacon Spotlight explores a potential supply chain cybercrime tactic involving Generative AI, called “Slopsquatting.”: https://eu1.hubs.ly/H0jpqWN0 [pic.x.com/sVE85NvBIN]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Go0HQJsXgAAJIkd.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0jpqWN0
+
+
+---
+
+## 2025-04-16 · Post · In our latest blog discover the three core principles that are at the heart of proactive ASM, and le
+
+
+### Post — @SLCyberSec — 2025-04-16 14:53 UTC (2025-04-16 15:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1912519745263325559
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 0, retweet 0
+
+> In our latest blog discover the three core principles that are at the heart of proactive ASM, and learn how these principles can supercharge your cybersecurity efforts. https://slcyber.io/blog/how-can-organizations-secure-their-digital-attack-surface/ #ProactiveASM [pic.x.com/3K46ZN2wsp]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GoqifcUXcAArMV4.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/how-can-organizations-secure-their-digital-attack-surface/
+
+
+---
+
+## 2025-04-15 · Post · Modern architectures rely heavily on cloud infrastructure and CDNs, and without visibility into thes
+
+
+### Post — @SLCyberSec — 2025-04-15 15:26 UTC (2025-04-15 16:26 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1912165642805125602
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> Modern architectures rely heavily on cloud infrastructure and CDNs, and without visibility into these, you're leaving critical blind spots. Hear from our team on why if you're only scanning via IP addresses, you're overlooking a massive portion of your attack surface. #ASM [pic.x.com/Ezl0dQLpCp]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/1912165478979571712/img/KdmDikoWKMj8iiXy.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-14 · Post · We are starting the week with the news that we have been shortlisted for "Cyber Technology Provider 
+
+
+### Post — @SLCyberSec — 2025-04-14 13:11 UTC (2025-04-14 14:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1911769246687805631
+- Metrics (at fetch): bookmark 0, impression 79, like 0, quote 0, reply 0, retweet 0
+
+> We are starting the week with the news that we have been shortlisted for "Cyber Technology Provider of the Year" at the Zywave 2025 Cyber Risk Awards. To vote for us in this category, please use the following link: https://zywave.cventevents.com/CyberRiskAwards2025 Voting closes on May 23rd 2025. [pic.x.com/CIyPsjCbvj]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gof3sexWYAEJj-W.jpg — no alt text provided by author
+
+**Links in post:** https://zywave.cventevents.com/CyberRiskAwards2025
+
+
+---
+
+## 2025-04-10 · Post · Moving from reactive to proactive security is essential for today's organizations. Our latest blog e
+
+
+### Post — @SLCyberSec — 2025-04-10 12:36 UTC (2025-04-10 13:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1910310993369968749
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 0, retweet 0
+
+> Moving from reactive to proactive security is essential for today's organizations. Our latest blog explains why traditional daily vulnerability scanning falls short and leaves businesses open to attack. https://slcyber.io/blog/close-the-24-hour-security-gap-with-continuous-vulnerability-scanning/ #VulnerabilityScanning #ASM #AttackSurfaceManagement [pic.x.com/u7lVmIzgoU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GoLJs9nWQAAygJD.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/close-the-24-hour-security-gap-with-continuous-vulnerability-scanning/
+
+
+---
+
+## 2025-04-09 · Post · The team are in Stockholm today at the Digital Experience Nordics conference. If you have any questi
+
+
+### Post — @SLCyberSec — 2025-04-09 10:22 UTC (2025-04-09 11:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1909914918326874611
+- Metrics (at fetch): bookmark 0, impression 62, like 0, quote 0, reply 0, retweet 0
+
+> The team are in Stockholm today at the Digital Experience Nordics conference. If you have any questions relating to threat intelligence or attack surface management, make sure to speak with Felipe and Sarah.  #DigitalExperienceNordics [pic.x.com/SRLMoOFGyY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GoFhYBbXwAAeCm-.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-09 · Post · On April 9, 2025, Searchlight Cyber analysts discovered a new ransomware data leak blog named Crypto
+
+
+### Post — @SLCyberSec — 2025-04-09 07:24 UTC (2025-04-09 08:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1909869955513721278
+- Metrics (at fetch): bookmark 0, impression 250, like 1, quote 0, reply 0, retweet 0
+
+> On April 9, 2025, Searchlight Cyber analysts discovered a new ransomware data leak blog named Crypto24. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog. [pic.x.com/qbxjWflAR0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GoE4khoW4AAO2tp.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-08 · Post · Attack Surface Management isn’t just about finding vulnerabilities - it’s about reducing your exposu
+
+
+### Post — @SLCyberSec — 2025-04-08 14:25 UTC (2025-04-08 15:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1909613582750220727
+- Metrics (at fetch): bookmark 0, impression 58, like 0, quote 0, reply 0, retweet 0
+
+> Attack Surface Management isn’t just about finding vulnerabilities - it’s about reducing your exposure over time. Is your ASM program improving or just maintaining the status quo. Discover how to strengthen your security posture. https://slcyber.io/blog/how-do-you-measure-an-attack-surface-management-program/ #Cybersecurity #ASM [pic.x.com/Cu8rrt8P0y]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GoBPYpzWsAEuaO0.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/how-do-you-measure-an-attack-surface-management-program/
+
+
+---
+
+## 2025-04-07 · Post · How can attack surface management improve incident response plans in the preparation and remediation
+
+
+### Post — @SLCyberSec — 2025-04-07 13:33 UTC (2025-04-07 14:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1909238210237985012
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, retweet 0
+
+> How can attack surface management improve incident response plans in the preparation and remediation of a cyberattack? Read our latest blog to find out. https://slcyber.io/blog/how-to-improve-incident-response-with-attack-surface-management/ #AttackSurfaceManagement #ASM #Cybersecurity [pic.x.com/Dp2IBdDHqi]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gn75noSWIAAOi5t.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/how-to-improve-incident-response-with-attack-surface-management/
+
+
+---
+
+## 2025-04-07 · Post · On April 7, 2025, Searchlight Cyber analysts discovered a new ransomware data leak blog named Devman
+
+
+### Post — @SLCyberSec — 2025-04-07 12:18 UTC (2025-04-07 13:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1909219216177176928
+- Metrics (at fetch): bookmark 0, impression 283, like 0, quote 0, reply 1, retweet 0
+
+> On April 7, 2025, Searchlight Cyber analysts discovered a new ransomware data leak blog named Devman’s Place. Some of the shown victims were previously claimed by other ransomware groups but it is unclear is the admin has a relationship with these groups. [pic.x.com/aTKDmw5zKD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gn7oWzTWkAMO8vO.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-07 · Post · On April 7, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group 
+
+
+### Post — @SLCyberSec — 2025-04-07 12:13 UTC (2025-04-07 13:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1909217926948741476
+- Metrics (at fetch): bookmark 0, impression 173, like 0, quote 0, reply 0, retweet 0
+
+> On April 7, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named BERT. It was unclear whether the group leverages ransomware against their victims but they do operate a victim shaming blog where sample data was posted [pic.x.com/qTt4xjDZwV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gn7nhNiXMAAZ1Gf.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-04 · Thread · Ransomwarenews On April 2, 2025, a representative of the DragonForce ransomware-as-a-service (RaaS)
+
+
+### Post — @SLCyberSec — 2025-04-04 12:05 UTC (2025-04-04 13:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1908128878150778961
+- Metrics (at fetch): bookmark 0, impression 412, like 2, quote 0, reply 1, retweet 0
+
+> #Ransomwarenews On April 2, 2025, a representative of the DragonForce ransomware-as-a-service (RaaS) affiliate program made an announcement on the RAMP cybercrime forum stating that RansomHub and DragonForce would become partners and merge their infrastructure (1/3) [pic.x.com/m3mZu092hI]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GnsJDQhW0AA5Gsk.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-04-04 12:07 UTC (2025-04-04 13:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1908129171567747276
+- Metrics (at fetch): bookmark 0, impression 116, like 0, quote 0, reply 1, retweet 0
+
+> This announcement came after a brief period of uncertainty and speculation in the cybercriminal underground in regards to the reason that RansomHub’s data leak blog was inaccessible. At the time of writing, the blog is still offline. (2/3)
+
+
+### Thread part 3 — @SLCyberSec — 2025-04-04 12:07 UTC (2025-04-04 13:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1908129375440015691
+- Metrics (at fetch): bookmark 0, impression 107, like 0, quote 0, reply 0, retweet 0
+
+> The announcement was met with various reactions from multiple threat actors, some expressing concern or asking why the administrator of RansomHub, known as "koley", failed to disclose anything about the situation. (3/3)
+
+
+---
+
+## 2025-04-03 · Post · We're delighted to share that Searchlight has been shortlisted in the SC Awards Europe! After our wi
+
+
+### Post — @SLCyberSec — 2025-04-03 14:48 UTC (2025-04-03 15:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1907807397009121401
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> We're delighted to share that Searchlight has been shortlisted in the SC Awards Europe! After our win for "Best Emerging Technology" in 2024, this year we're competing for "Best Threat Intelligence Technology" in a formidable shortlist #SCAwardsEurope  https://www.scawardseurope.com/shortlist-2025
+
+**Links in post:** https://www.scawardseurope.com/shortlist-2025
+
+
+---
+
+## 2025-04-03 · Thread · In this month's episode of The Dark Dive podcast Searchlight's co-founders (Ben Jones and Gareth Owe
+
+
+### Post — @SLCyberSec — 2025-04-03 12:48 UTC (2025-04-03 13:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1907777154319790136
+- Metrics (at fetch): bookmark 0, impression 39, like 0, quote 0, reply 1, retweet 0
+
+> In this month's episode of The Dark Dive podcast Searchlight's co-founders (Ben Jones and Gareth Owenson) are joined by their counterparts from @assetnote (@mgianarakis and @infosec_au) to discuss the fundamentals of Attack Surface Management: https://slcyber.io/podcasts/attack-surface-management-101/
+
+**Links in post:** https://slcyber.io/podcasts/attack-surface-management-101/
+
+
+### Thread part 2 — @SLCyberSec — 2025-04-03 12:49 UTC (2025-04-03 13:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1907777556641698187
+- Metrics (at fetch): bookmark 0, impression 45, like 0, quote 0, reply 0, retweet 0
+
+> The Dark Dive is available on all major podcast platforms. Links below
+>
+> - Apple Podcasts: https://podcasts.apple.com/us/podcast/16-attack-surface-management-101/id1725998593?i=1000702049032
+>
+> - Spotify: https://podcasts.apple.com/us/podcast/16-attack-surface-management-101/id1725998593?i=1000702049032
+>
+> - YouTube: https://youtu.be/DaUjVmfxUEY
+
+**Links in post:** https://podcasts.apple.com/us/podcast/16-attack-surface-management-101/id1725998593?i=1000702049032, https://youtu.be/DaUjVmfxUEY
+
+
+---
+
+## 2025-04-02 · Post · On April 2, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group 
+
+
+### Post — @SLCyberSec — 2025-04-02 13:12 UTC (2025-04-02 14:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1907420794264695150
+- Metrics (at fetch): bookmark 0, impression 166, like 1, quote 0, reply 0, retweet 0
+
+> On April 2, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named Chaos. The group does not specifically mention that they employ ransomware, however, they operate a victim shaming blog where sample data has been published. [pic.x.com/IV78VOFeHV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GniE3rwWUAApg5z.png — no alt text provided by author
+
+
+---
+
+## 2025-04-02 · Post · The @assetnote security research team (now part of Searchlight Cyber) has uncovered a critical pre-a
+
+
+Tags (automatic): SQL injection
+
+
+### Post — @SLCyberSec — 2025-04-02 12:00 UTC (2025-04-02 13:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1907402663878131941
+- Metrics (at fetch): bookmark 1, impression 187, like 4, quote 0, reply 0, retweet 0
+
+> The @assetnote security research team (now part of Searchlight Cyber) has uncovered a critical pre-authentication SQL injection vulnerability in the IT Support Management (ITSM) provider Halo. Read the full research: https://slcyber.io/assetnote-security-research-center/loose-types-sink-ships-pre-authentication-sql-injection-in-halo-itsm/
+
+**Links in post:** https://slcyber.io/assetnote-security-research-center/loose-types-sink-ships-pre-authentication-sql-injection-in-halo-itsm/
+
+
+---
+
+## 2025-04-01 · Post · This week we are at InCyber Forum in Lille, France! Come by the stand to meet the Searchlight Cyber 
+
+
+### Post — @SLCyberSec — 2025-04-01 09:42 UTC (2025-04-01 10:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1907005554859368686
+- Metrics (at fetch): bookmark 0, impression 181, like 1, quote 0, reply 0, retweet 0
+
+> This week we are at InCyber Forum in Lille, France! Come by the stand to meet the Searchlight Cyber team and learn more about our dark web investigation and attack surface management products. #ForumINCYBER #incyberforum [pic.x.com/FYY1eWDrt7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GncLb_eXgAAViXd.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-31 · Post · It's almost April and the Searchlight team are on the road! Next month you can find us at... [pic.x.
+
+
+### Post — @SLCyberSec — 2025-03-31 10:30 UTC (2025-03-31 11:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1906655396984504499
+- Metrics (at fetch): bookmark 0, impression 45, like 0, quote 0, reply 0, retweet 0
+
+> It's almost April and the Searchlight team are on the road! Next month you can find us at... [pic.x.com/Lqo9v1xdsc]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GnXM8KyWMAALgz1.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-28 · Post · This week's Beacon Spotlight blog looks at a Russian Zero-Day seller that is offering up to $4m for 
+
+
+### Post — @SLCyberSec — 2025-03-28 11:02 UTC (2025-03-28 12:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1905576101973205414
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight blog looks at a Russian Zero-Day seller that is offering up to $4m for vulnerabilities in Telegram. Read more: https://slcyber.io/blog/russian-zero-day-seller-offers-4m-for-exploits-in-telegram/
+
+**Links in post:** https://slcyber.io/blog/russian-zero-day-seller-offers-4m-for-exploits-in-telegram/
+
+
+---
+
+## 2025-03-27 · Thread · 🎙️ “It only takes one asset to get you done. You might have thousands of assets in your attack surfa
+
+
+### Post — @SLCyberSec — 2025-03-27 16:54 UTC (2025-03-27 17:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1905302339155587280
+- Metrics (at fetch): bookmark 0, impression 43, like 1, quote 0, reply 1, retweet 0
+
+> 🎙️ “It only takes one asset to get you done. You might have thousands of assets in your attack surface, the one that you don’t know about, or aren’t monitoring – that can be the one that leads to serious implications.” - Watch the full webinar https://tinyurl.com/what-is-true-ASM [pic.x.com/87r5ZEmPog]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1905302292816883713/pu/img/g9sywHWiZ5EgWqlq.jpg — no alt text provided by author
+
+**Links in post:** https://tinyurl.com/what-is-true-ASM
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-27 16:54 UTC (2025-03-27 17:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1905302341248585872
+- Metrics (at fetch): bookmark 0, impression 35, like 1, quote 0, reply 0, retweet 0
+
+> Watch the webinar on-demand at: https://tinyurl.com/what-is-true-ASM
+> Learn more about Assetnote: https://slcyber.io/asm
+
+**Links in post:** https://tinyurl.com/what-is-true-ASM, https://slcyber.io/asm
+
+
+---
+
+## 2025-03-27 · Post · On March 26, 2025, Searchlight Cyber analysts discovered a new ransomware-as-a-service (RaaS) affili
+
+
+### Post — @SLCyberSec — 2025-03-27 10:48 UTC (2025-03-27 11:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1905210248706613583
+- Metrics (at fetch): bookmark 0, impression 370, like 0, quote 0, reply 0, retweet 0
+
+> On March 26, 2025, Searchlight Cyber analysts discovered a new ransomware-as-a-service (RaaS) affiliate program dubbed RALord. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog [pic.x.com/8i9gyt78De]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GnCqlVLWgAAY-OB.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-27 · Post · On March 25, 2025, Searchlight analysts discovered a new data exfiltration and extortion group named
+
+
+### Post — @SLCyberSec — 2025-03-27 10:47 UTC (2025-03-27 11:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1905209949472317623
+- Metrics (at fetch): bookmark 0, impression 189, like 0, quote 0, reply 0, retweet 0
+
+> On March 25, 2025, Searchlight analysts discovered a new data exfiltration and extortion group named Arkana Security. The group does not specifically mention that they employ ransomware, however they operate a shaming blog where sample data has been published [pic.x.com/g40upNc0eR]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GnCqUMTWEAAj3KH.png — no alt text provided by author
+
+
+---
+
+## 2025-03-27 · Post · Our latest blog explores digital asset protection with ASM and how organizations can make sure they 
+
+
+### Post — @SLCyberSec — 2025-03-27 10:35 UTC (2025-03-27 11:35 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1905206922367615149
+- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
+
+> Our latest blog explores digital asset protection with ASM and how organizations can make sure they are choosing the right ASM solution for them. #ASM #AttackSurfaceManagement #Cybersecurity https://slcyber.io/blog/attack-surface-management-tools-choosing-the-right-solution/
+
+**Links in post:** https://slcyber.io/blog/attack-surface-management-tools-choosing-the-right-solution/
+
+
+---
+
+## 2025-03-26 · Post · Only 24 hours until this month's webinar, which will explore how the expanded attack surface has ope
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2025-03-26 11:36 UTC (2025-03-26 12:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1904860117721284928
+- Metrics (at fetch): bookmark 0, impression 89, like 2, quote 0, reply 0, retweet 0
+
+> Only 24 hours until this month's webinar, which will explore how the expanded attack surface has opened the door to threats from threat actors on the dark web and supply chain partners. Register for the webinar: https://slcyber.io/webinars/what-is-true-attack-surface-management-asm/ #ASM #AttackSurfaceManagement #DarkWeb [pic.x.com/1eJF5vt9aA]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gm9sEPTXQAAfYi8.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/webinars/what-is-true-attack-surface-management-asm/
+
+
+---
+
+## 2025-03-25 · Post · On March 24, 2025, Searchlight Cyber analysts discovered a new ransomware group named Frag. The grou
+
+
+### Post — @SLCyberSec — 2025-03-25 08:51 UTC (2025-03-25 09:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1904456075719385374
+- Metrics (at fetch): bookmark 0, impression 141, like 0, quote 0, reply 0, retweet 0
+
+> On March 24, 2025, Searchlight Cyber analysts discovered a new ransomware group named Frag. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog [pic.x.com/yom6udWYpA]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gm38qkHXcAAxNbl.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-24 · Post · The @assetnote security research team has uncovered critical flaws in the publicly disclosed checks 
+
+
+Tags (automatic): Auth bypass
+
+
+### Post — @SLCyberSec — 2025-03-24 10:42 UTC (2025-03-24 11:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1904121723970109761
+- Metrics (at fetch): bookmark 0, impression 198, like 4, quote 0, reply 0, retweet 0
+
+> The @assetnote security research team has uncovered critical flaws in the publicly disclosed checks for CVE-2025-29927, an authentication bypass vulnerability in Next.js released last week. Read the full analysis on our security research blog https://slcyber.io/assetnote-security-research-center/doing-the-due-diligence-analysing-the-next-js-middleware-bypass-cve-2025-29927/
+
+**Links in post:** https://slcyber.io/assetnote-security-research-center/doing-the-due-diligence-analysing-the-next-js-middleware-bypass-cve-2025-29927/
+
+
+---
+
+## 2025-03-20 · Post · Not registered for next week's webinar? Join the Assetnote founders to discover the flaws in traditi
+
+
+### Post — @SLCyberSec — 2025-03-20 15:46 UTC (2025-03-20 16:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1902748570232459422
+- Metrics (at fetch): bookmark 0, impression 43, like 1, quote 0, reply 0, retweet 0
+
+> Not registered for next week's webinar? Join the Assetnote founders to discover the flaws in traditional ASM and learn how teams can take a more proactive approach that helps security teams reduce risk. https://slcyber.io/webinars/what-is-true-attack-surface-management-asm/#register_now #AttackSurfaceManagement #ASM #Cybersecurity [pic.x.com/4CpRupBZDz]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GmfrsNIW0AAe4XL.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/webinars/what-is-true-attack-surface-management-asm/#register_now
+
+
+---
+
+## 2025-03-19 · Post · What are the most effective ransomware prevention strategies that businesses can introduce? Read our
+
+
+### Post — @SLCyberSec — 2025-03-19 14:18 UTC (2025-03-19 15:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1902364073754308829
+- Metrics (at fetch): bookmark 0, impression 89, like 0, quote 0, reply 0, retweet 0
+
+> What are the most effective ransomware prevention strategies that businesses can introduce? Read our latest blog to find out. https://slcyber.io/blog/effective-ransomware-prevention-strategies/ #Ransomware #DarkWebMonitoring #ThreatIntelligence [pic.x.com/P6mLDCoUi0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GmaN9yQa8AIHQBy.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/effective-ransomware-prevention-strategies/
+
+
+---
+
+## 2025-03-19 · Post · How did ransomware in 2024 compare with 2023? Who are the ransomware groups dominating the dark web?
+
+
+### Post — @SLCyberSec — 2025-03-19 09:31 UTC (2025-03-19 10:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1902291874041262240
+- Metrics (at fetch): bookmark 0, impression 185, like 0, quote 0, reply 0, retweet 1
+
+> How did ransomware in 2024 compare with 2023? Who are the ransomware groups dominating the dark web? And just how many ransomware groups have we observed over the past 12 months? #Ransomware #RansomwareGroups #DarkWeb [pic.x.com/hFKTc6dOUn]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GmZMFGoXwAAYwa1.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-18 · Post · Register for our webinar where we will explore how MSSPs and VARs can stay ahead in dark web intelli
+
+
+### Post — @SLCyberSec — 2025-03-18 14:29 UTC (2025-03-18 15:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1902004518637687124
+- Metrics (at fetch): bookmark 0, impression 82, like 2, quote 0, reply 0, retweet 0
+
+> Register for our webinar where we will explore how MSSPs and VARs can stay ahead in dark web intelligence and Continuous Threat Exposure Management. Plus get the chance to see how we can help to meet your growing customer demands and drive business growth. https://slcyber.io/webinars/discover-the-benefits-of-searchlight-cybers-partner-program/ [pic.x.com/3avmyQvi82]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GmVG5VlXEAA59FT.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/webinars/discover-the-benefits-of-searchlight-cybers-partner-program/
+
+
+---
+
+## 2025-03-17 · Post · In this clip from our latest podcast, Matt Hull from @NCCGroupplc explains the threat of Business Em
+
+
+### Post — @SLCyberSec — 2025-03-17 09:21 UTC (2025-03-17 10:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1901564624681468410
+- Metrics (at fetch): bookmark 0, impression 99, like 1, quote 0, reply 0, retweet 0
+
+> In this clip from our latest podcast, Matt Hull from @NCCGroupplc explains the threat of Business Email Compromise and our CEO Ben Jones shares his own experiences of being targeted is by extremely common #cyberattack technique. Listen to the full episode: https://slcyber.io/podcasts/dark-web-threats-against-individuals/ [pic.x.com/EkIefS8jaW]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1901559879388585984/pu/img/2AfFK4Z4kEjFCd7d.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/podcasts/dark-web-threats-against-individuals/
+
+
+---
+
+## 2025-03-14 · Post · Want to know more about the sanctions placed on the administrator of the Nemesis marketplace? Take a
+
+
+### Post — @SLCyberSec — 2025-03-14 13:55 UTC (2025-03-14 14:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1900546299885224159
+- Metrics (at fetch): bookmark 0, impression 67, like 1, quote 0, reply 0, retweet 0
+
+> Want to know more about the sanctions placed on the administrator of the Nemesis marketplace? Take a look at this week's Beacon Spotlight. https://slcyber.io/blog/sanctions-on-nemesis-marketplace-admin-announced/ #CybersecurityNewsletter #DarkWeb [pic.x.com/Xvad3ntu4A]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GmAYssBX0AA6E8O.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/sanctions-on-nemesis-marketplace-admin-announced/
+
+
+---
+
+## 2025-03-13 · Post · Ever wondered if your data is on the dark web? Our blog explores the methods attackers use to exfilt
+
+
+### Post — @SLCyberSec — 2025-03-13 15:29 UTC (2025-03-13 16:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1900207564408635570
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 0, retweet 0
+
+> Ever wondered if your data is on the dark web? Our blog explores the methods attackers use to exfiltrate data, where the data may end up on the dark web, and how to check and monitor for information exposure. https://slcyber.io/blog/how-to-check-if-your-data-is-on-the-dark-web/ #DarkWeb #DarkWebMonitoring #Cyberattacks [pic.x.com/0tzLnCMT8C]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gl7ksrWXwAA2lh5.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/how-to-check-if-your-data-is-on-the-dark-web/
+
+
+---
+
+## 2025-03-13 · Thread · On March 11, 2025, Searchlight Cyber analysts observed the actor $$$, a member of the Ramp cybercrim
+
+
+### Post — @SLCyberSec — 2025-03-13 09:45 UTC (2025-03-13 10:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1900121127055143334
+- Metrics (at fetch): bookmark 1, impression 262, like 0, quote 0, reply 1, retweet 0
+
+> On March 11, 2025, Searchlight Cyber analysts observed the actor $$$, a member of the Ramp cybercrime forum, looking to recruit affiliates for a new ransomware-as-a-service (RaaS) program dubbed Mamona RIP​. The actor claimed that 85% of profits would be kept by affiliates (1/2) [pic.x.com/P5QZuAHNfV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gl6WFVBXQAA1_50.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-13 09:46 UTC (2025-03-13 10:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1900121377446805756
+- Metrics (at fetch): bookmark 0, impression 92, like 0, quote 0, reply 0, retweet 0
+
+> $$$ also stated that the ransomware strain was developed using C++ and supported various encryption modes. The actor also offered a builder which could be used to configure the ransomware. The ransomware strain runs on multiple operating systems, including Windows and Linux. [pic.x.com/Zltnmaq2Hz]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gl6WTY9XsAAfYPI.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-13 · Post · On March 13, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group
+
+
+### Post — @SLCyberSec — 2025-03-13 08:55 UTC (2025-03-13 09:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1900108478963662967
+- Metrics (at fetch): bookmark 0, impression 152, like 0, quote 0, reply 0, retweet 0
+
+> On March 13, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named NightSpire. The group does not specifically mention that they deploy ransomware but - like a ransomware group - they operate a shaming blog where victim data has been shared [pic.x.com/VbsIt9Lzl5]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gl6KkBRWsAAH-Tn.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-12 · Thread · On this month's episode of TheDarkDive podcast, Searchlight CEO Ben Jones is joined by @NCCGroupplc
+
+
+### Post — @SLCyberSec — 2025-03-12 08:43 UTC (2025-03-12 09:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899742952248811663
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 1, retweet 0
+
+> On this month's episode of #TheDarkDive podcast, Searchlight CEO Ben Jones is joined by @NCCGroupplc's Matt Hull to discuss dark web threats against individuals and mitigation through a combination of digital footprint review and dark web monitoring http://www.slcyber.io/podcasts/dark-web-threats-against-individuals/
+
+**Links in post:** http://www.slcyber.io/podcasts/dark-web-threats-against-individuals/
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-12 10:34 UTC (2025-03-12 11:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899770959587950929
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, retweet 0
+
+> The Dark Dive is available on all podcast platforms:
+>
+> YouTube: https://youtu.be/69Ochs701NU
+>
+> Apple Podcasts: https://podcasts.apple.com/us/podcast/15-dark-web-threats-against-individuals/id1725998593?i=1000698826322
+>
+> Spotify: https://open.spotify.com/episode/4zslevxyTPbvcSuzqY1n89?si=b73969d6f1514979
+
+**Links in post:** https://youtu.be/69Ochs701NU, https://podcasts.apple.com/us/podcast/15-dark-web-threats-against-individuals/id1725998593?i=1000698826322, https://open.spotify.com/episode/4zslevxyTPbvcSuzqY1n89?si=b73969d6f1514979
+
+
+---
+
+## 2025-03-11 · Post · Today our new Marketplace Search and Insights module has gone live in our darkwebinvestigation plat
+
+
+### Post — @SLCyberSec — 2025-03-11 12:56 UTC (2025-03-11 13:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899444329912893486
+- Metrics (at fetch): bookmark 0, impression 56, like 1, quote 0, reply 0, retweet 0
+
+> Today our new Marketplace Search and Insights module has gone live in our #darkwebinvestigation platform, Cerberus. Launching with data on 140 dark web markets, the dashboard simplifies investigations for law enforcement and security professionals. http://www.slcyber.io/press/searchlight-cyber-launches-new-dark-web-marketplace-dashboard/ [pic.x.com/33whbRV33G]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlwtFdZW4AAUlYA.jpg — no alt text provided by author
+
+**Links in post:** http://www.slcyber.io/press/searchlight-cyber-launches-new-dark-web-marketplace-dashboard/
+
+
+---
+
+## 2025-03-11 · Post · Visit stand (A136) at the Security &amp; Policing event to speak with members of the Searchlight tea
+
+
+### Post — @SLCyberSec — 2025-03-11 09:38 UTC (2025-03-11 10:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899394570661573036
+- Metrics (at fetch): bookmark 0, impression 65, like 1, quote 0, reply 0, retweet 0
+
+> Visit stand (A136) at the Security &amp; Policing event to speak with members of the Searchlight team who can answer all of your threat intelligence and dark web monitoring questions. #ThreatIntelligence #DarkWeb #SecurityAndPolicing [pic.x.com/mtsup0SuYh]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlwBL-BXoAApN32.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-10 · Post · Will the "Human firewall" be gone in 12 months? In this short clip Caleb Barlow, CEO of @CYBERBITHQ,
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2025-03-10 12:17 UTC (2025-03-10 13:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899072188545712497
+- Metrics (at fetch): bookmark 0, impression 77, like 1, quote 0, reply 0, retweet 0
+
+> Will the "Human firewall" be gone in 12 months? In this short clip Caleb Barlow, CEO of @CYBERBITHQ, talks about how phishing emails have evolved from being poorly written and obvious to highly sophisticated and sent by AI bots. #Phishing #DarkWeb #Webinar [pic.x.com/KFbVgORVLU]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1899071963772981248/pu/img/lk5owldx0l2zXZmC.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-10 · Thread · On March 10, 2025, Searchlight Cyber analysts discovered a new ransomware gang named Crazyhunter Tea
+
+
+### Post — @SLCyberSec — 2025-03-10 11:15 UTC (2025-03-10 12:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899056558442430727
+- Metrics (at fetch): bookmark 1, impression 178, like 0, quote 0, reply 1, retweet 0
+
+> On March 10, 2025, Searchlight Cyber analysts discovered a new ransomware gang named Crazyhunter Team. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog - see screenshot (1/2) [pic.x.com/L9FwRoQJHe]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlrNvdHWYAAxfAo.png — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-10 11:16 UTC (2025-03-10 12:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899056783202681106
+- Metrics (at fetch): bookmark 0, impression 64, like 0, quote 0, reply 0, retweet 0
+
+> The group claims to have achieved a 100% bypass rate of enterprise endpoint detection and response (EDR) systems (2/2) [pic.x.com/UVIHuV24yr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlrN-BoWQAAvEdE.png — no alt text provided by author
+
+
+---
+
+## 2025-03-10 · Thread · On March 7, 2025, Searchlight Cyber analysts observed the actor VanHelsingRAAS, a member of the Ramp
+
+
+### Post — @SLCyberSec — 2025-03-10 11:09 UTC (2025-03-10 12:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899055101748113474
+- Metrics (at fetch): bookmark 0, impression 212, like 0, quote 0, reply 1, retweet 0
+
+> On March 7, 2025, Searchlight Cyber analysts observed the actor VanHelsingRAAS, a member of the Ramp cybercrime forum, looking to recruit affiliates for a new ransomware-as-a-service program dubbed VanHelsing (1/4) [pic.x.com/PDXUBeUleH]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlrMcJMWsAA_x6I.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-10 11:10 UTC (2025-03-10 12:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899055295847911901
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 1, retweet 0
+
+> The actor claimed that reputable affiliates would be recruited for free while newcomers would need to make a US $5,000 deposit to prove that they are serious. Affiliates can keep 80% of profits. (2/4)
+
+
+### Thread part 3 — @SLCyberSec — 2025-03-10 11:11 UTC (2025-03-10 12:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899055546780532882
+- Metrics (at fetch): bookmark 0, impression 89, like 0, quote 0, reply 1, retweet 0
+
+> The actor promised access to a dedicated control panel, chat, web blog, file upload system and ransomware. A presentation video revealing the panel’s user interface as proof. (3/4)
+
+
+### Thread part 4 — @SLCyberSec — 2025-03-10 11:12 UTC (2025-03-10 12:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1899055757959532621
+- Metrics (at fetch): bookmark 0, impression 77, like 0, quote 0, reply 0, retweet 0
+
+> The actor also claimed that the ransomware worked on multiple operating systems including Windows and Linux and featured self-propagation, meaning that it could spread automatically across networks. Unique cryptographic keys were allegedly used. (4/4)
+
+
+---
+
+## 2025-03-07 · Post · This week's Beacon Spotlight looks at how hacktivism has evolved during the Russia-Ukraine war so fa
+
+
+### Post — @SLCyberSec — 2025-03-07 15:53 UTC (2025-03-07 16:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1898039373657981297
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight looks at how hacktivism has evolved during the Russia-Ukraine war so far.  https://slcyber.io/blog/hacktivist-activity-in-russian-ukraine-war-persists/ #CybersecurityNewsletter #DarkWeb [pic.x.com/LCUdKD3CTH]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Glcwt69W0AAoT-I.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/hacktivist-activity-in-russian-ukraine-war-persists/
+
+
+---
+
+## 2025-03-06 · Thread · On March 6, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group 
+
+
+### Post — @SLCyberSec — 2025-03-06 16:24 UTC (2025-03-06 17:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897684675381850395
+- Metrics (at fetch): bookmark 0, impression 102, like 0, quote 0, reply 1, retweet 0
+
+> On March 6, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named Skira Team. The group does not specifically mention that they employ ransomware, however, similarly to a ransomware group, they operate a victim shaming blog (1/2)
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-06 16:25 UTC (2025-03-06 17:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897684954378564052
+- Metrics (at fetch): bookmark 0, impression 166, like 0, quote 0, reply 0, retweet 0
+
+> The group appears to employ double extortion tactics and shared sample data via their blog. According to our data, the Session ID shared by the group for victims to get in contact belongs to champura1212, a member of the Breach Forums cybercrime forum (2/2)
+
+
+---
+
+## 2025-03-06 · Thread · On March 6, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group 
+
+
+### Post — @SLCyberSec — 2025-03-06 09:45 UTC (2025-03-06 10:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897584395038396520
+- Metrics (at fetch): bookmark 0, impression 174, like 1, quote 0, reply 1, retweet 0
+
+> On March 6, 2025, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named secp0. The group does not specifically mention that they employ ransomware, however, similarly to a ransomware group, they operate a dark web blog (see screenshot) [pic.x.com/RF6ZSWsHSU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlWS5c6WcAAD8j7.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-03-06 09:46 UTC (2025-03-06 10:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897584552232583187
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> The group is yet to announce any victims, however, they published a blog post conducting security research on a password manager, possibly hinting at their tactics, techniques, and procedures (TTPs)
+
+
+---
+
+## 2025-03-06 · Post · The @assetnote security research team has discovered a pre-auth RCE (CVE-2025-27218) in Sitecore XP 
+
+
+Tags (automatic): RCE
+
+
+### Post — @SLCyberSec — 2025-03-06 09:24 UTC (2025-03-06 10:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897579026794918240
+- Metrics (at fetch): bookmark 1, impression 113, like 1, quote 0, reply 0, retweet 0
+
+> The @assetnote security research team has discovered a pre-auth RCE (CVE-2025-27218) in Sitecore XP 10.4. Read the full research: https://slcyber.io/blog/sitecore-unsafe-deserialization-again-cve-2025-27218/
+
+**Links in post:** https://slcyber.io/blog/sitecore-unsafe-deserialization-again-cve-2025-27218/
+
+
+---
+
+## 2025-03-05 · Post · In this blog we discuss the growing threat of hacktivism from the dark web, and how businesses need 
+
+
+### Post — @SLCyberSec — 2025-03-05 16:17 UTC (2025-03-05 17:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897320463082381319
+- Metrics (at fetch): bookmark 0, impression 53, like 0, quote 0, reply 0, retweet 0
+
+> In this blog we discuss the growing threat of hacktivism from the dark web, and how businesses need to add new tools to their security toolkit to identify hacktivism threats earlier. https://slcyber.io/blog/the-growing-threat-posed-by-hacktivist-groups/ #Hacktivist #Hacktivism #DarkWeb [pic.x.com/khcG9vXT1q]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlSi06gWAAEFsqO.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/the-growing-threat-posed-by-hacktivist-groups/
+
+
+---
+
+## 2025-03-05 · Post · It's the final day of @eCrime_Congress in London. Be sure to visit the Searchlight Cyber stand and s
+
+
+### Post — @SLCyberSec — 2025-03-05 11:20 UTC (2025-03-05 12:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1897245731989434864
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 0, retweet 0
+
+> It's the final day of @eCrime_Congress in London. Be sure to visit the Searchlight Cyber stand and speak with our team about all things threat intelligence and ASM. Also catch our Founder and CEO, Ben Jones keynote at 12pm #ecrimecongress [pic.x.com/eVTYyI3ktz]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlRe6mQWUAAkkvc.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-04 · Post · It's @eCrime_Congress  day 1. If you're attending and want to know more about threat intelligence, d
+
+
+### Post — @SLCyberSec — 2025-03-04 10:50 UTC (2025-03-04 11:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1896875929366155518
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, retweet 0
+
+> It's @eCrime_Congress  day 1. If you're attending and want to know more about threat intelligence, dark web monitoring, or ASM make sure to visit our stand. Also, don't miss our education seminar "Gathering Intelligence from the Dark Web" at 11am. #ecrimecongress [pic.x.com/zCtcz4wX3k]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlMOl-5WYAAIgEz.jpg — no alt text provided by author
+
+
+---
+
+## 2025-03-03 · Post · It's March and Searchlight are on tour (or Tor!) again this month. Where can you find our team of ex
+
+
+### Post — @SLCyberSec — 2025-03-03 16:00 UTC (2025-03-03 17:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1896591601994285099
+- Metrics (at fetch): bookmark 0, impression 44, like 0, quote 0, reply 0, retweet 0
+
+> It's March and Searchlight are on tour (or Tor!) again this month. Where can you find our team of experts? If you're attending any of these events over the course of the month, make sure you visit our stand and say hello to our team. #eCrimeCongress #MSPSummit [pic.x.com/5hz1fWgKde]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GlIL_r-XYAAQkf-.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-28 · Post · This week's Beacon Spotlight delves into BlackBasta and the leak of archived internal chat logs by a
+
+
+### Post — @SLCyberSec — 2025-02-28 16:33 UTC (2025-02-28 17:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1895512691898458265
+- Metrics (at fetch): bookmark 0, impression 73, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight delves into BlackBasta and the leak of archived internal chat logs by an anonymous source. https://slcyber.io/blog/blackbasta-chat-logs-leaked/ #CybersecurityNewsletter #DarkWeb [pic.x.com/IfK5H0RUGC]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gk42psbWcAIJhim.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/blackbasta-chat-logs-leaked/
+
+
+---
+
+## 2025-02-26 · Post · Ransomware is on the rise...In this week's blog we delve deeper into the current state of the ransom
+
+
+### Post — @SLCyberSec — 2025-02-26 15:10 UTC (2025-02-26 16:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1894767046442770941
+- Metrics (at fetch): bookmark 0, impression 86, like 1, quote 0, reply 0, retweet 1
+
+> Ransomware is on the rise...In this week's blog we delve deeper into the current state of the ransomware landscape and discuss how organizations can mitigate the threat of attack. https://slcyber.io/blog/how-does-the-ransomware-landscape-look-in-2025/ #Ransomware #DarkWeb #Cybersecurity [pic.x.com/cBH6azlC6D]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GkuQjAAXYAAGOTu.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/how-does-the-ransomware-landscape-look-in-2025/
+
+
+---
+
+## 2025-02-26 · Post · It's day one of DIC25 in Zurich. If you're attending the conference over the next couple of days, b
+
+
+### Post — @SLCyberSec — 2025-02-26 09:36 UTC (2025-02-26 10:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1894683037868142858
+- Metrics (at fetch): bookmark 0, impression 99, like 1, quote 0, reply 0, retweet 0
+
+> It's day one of #DIC25 in Zurich. If you're attending the conference over the next couple of days, be sure to say hello to Rob and Sarah. Don't miss Rob's seminar at 16:15 - 17:00 in the Marie Curie room on "Gathering Intelligence from the Dark Web." [pic.x.com/Tm2WBW2aC6]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GktECjVXQAAKGR8.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-25 · Post · Head of Threat Intelligence Luke Donovan spoke to @ITPro to give his take on the ransomware landscap
+
+
+### Post — @SLCyberSec — 2025-02-25 15:50 UTC (2025-02-25 16:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1894414766057177570
+- Metrics (at fetch): bookmark 0, impression 49, like 0, quote 0, reply 0, retweet 0
+
+> Head of Threat Intelligence Luke Donovan spoke to @ITPro to give his take on the ransomware landscape, the ransomware groups that organizations should be keeping an eye on, and the key to protecting your business. https://www.itpro.com/security/ransomware/new-ransomware-groups-worrying-security-researchers #Ransomware #Cybersecurity #DarkWeb
+
+**Links in post:** https://www.itpro.com/security/ransomware/new-ransomware-groups-worrying-security-researchers
+
+
+---
+
+## 2025-02-24 · Post · In this month's webinar, Caleb Barlow, CEO of @CYBERBITHQ , dives into cybercrime and draws insights
+
+
+### Post — @SLCyberSec — 2025-02-24 14:31 UTC (2025-02-24 15:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1894032370510045510
+- Metrics (at fetch): bookmark 0, impression 63, like 1, quote 0, reply 0, retweet 0
+
+> In this month's webinar, Caleb Barlow, CEO of @CYBERBITHQ , dives into cybercrime and draws insights from his 2016 TED talk, to explain what has changed in the past decade (and what hasn’t). https://slcyber.io/webinars/where-is-cybercrime-coming-from-in-2025/ #CyberCrime #CyberAttack #DarkWeb [pic.x.com/73WQdEqROk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gkj0IyLXYAAWnHn.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/webinars/where-is-cybercrime-coming-from-in-2025/
+
+
+---
+
+## 2025-02-24 · Thread · On February 23, 2025, Searchlight Cyber analysts observed the actor superSonic, a member of the Ramp
+
+
+### Post — @SLCyberSec — 2025-02-24 10:50 UTC (2025-02-24 11:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1893976882523013594
+- Metrics (at fetch): bookmark 1, impression 133, like 0, quote 0, reply 1, retweet 0
+
+> On February 23, 2025, Searchlight Cyber analysts observed the actor superSonic, a member of the Ramp cybercrime forum, looking to recruit affiliates for a new ransomware-as-a-service program dubbed Anubis. (1/4) [pic.x.com/NBEC4aXnOB]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GkjB122WoAABOWN.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2025-02-24 10:51 UTC (2025-02-24 11:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1893976985375854812
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 1, retweet 0
+
+> Besides seeking ransomware operators, the actor also expressed interest in cooperation based on data exfiltration and extortion or simply sought initial access brokers. (2/4)
+
+
+### Thread part 3 — @SLCyberSec — 2025-02-24 10:51 UTC (2025-02-24 11:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1893977095203656106
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 1, retweet 0
+
+> Regardless of their mode of participation, recruits would receive a percentage of profits based on the complexity of their work. (3/4)
+
+
+### Thread part 4 — @SLCyberSec — 2025-02-24 10:52 UTC (2025-02-24 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1893977209511006636
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 0, retweet 0
+
+> The advertised ransomware strain allegedly worked on Windows, Linux, ESXi and network attached storage (NAS) and had numerous features, including a wiper module which could delete backups. (4/4)
+
+
+---
+
+## 2025-02-22 · Post · Co-Founder and CTO Gareth Owenson spoke to @Raconteur about the challenges law enforcement face in c
+
+
+### Post — @SLCyberSec — 2025-02-22 10:00 UTC (2025-02-22 11:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1893239359307911630
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, retweet 0
+
+> Co-Founder and CTO Gareth Owenson spoke to @Raconteur about the challenges law enforcement face in cracking down on ransomware groups, in spite of major successes in ransomware takedowns, and how a payment ban could change the economics for the bad guys. https://eu1.hubs.ly/H0gZWMQ0
+
+**Links in post:** https://eu1.hubs.ly/H0gZWMQ0
+
+
+---
+
+## 2025-02-20 · Post · Our latest blog discusses the increasing trend of supply chain attacks, the affect they have on orga
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2025-02-20 15:30 UTC (2025-02-20 16:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1892597729882206348
+- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+
+> Our latest blog discusses the increasing trend of supply chain attacks, the affect they have on organizations, and why dark web monitoring can help leave them less exposed. https://slcyber.io/blog/what-are-supply-chain-attacks/ #SupplyChainAttacks #DarkWeb #ThreatIntelligence [pic.x.com/m9bWwZUyk9]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GkPakfuXEAA-lDH.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blog/what-are-supply-chain-attacks/
+
+
+---
+
+## 2025-02-19 · Post · We're delighted to share that we've been shortlisted in the category of "Security Innovation of the 
+
+
+### Post — @SLCyberSec — 2025-02-19 11:43 UTC (2025-02-19 12:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1892178121241100344
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 1, retweet 0
+
+> We're delighted to share that we've been shortlisted in the category of "Security Innovation of the Year" at the 2025 Computing Security Excellence Awards. Also great to see our partners @NCCGroupplc and @DigitalXRAID in the shortlist! https://event.computing.co.uk/securityexcellenceawards/en/page/2025-shortlist
+
+**Links in post:** https://event.computing.co.uk/securityexcellenceawards/en/page/2025-shortlist
+
+
+---
+
+## 2025-02-18 · Thread · TheDarkDive Podcast is back! In our first episode of 2025, our threatintelligence experts Luke Don
+
+
+### Post — @SLCyberSec — 2025-02-18 10:33 UTC (2025-02-18 11:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1891798131047608578
+- Metrics (at fetch): bookmark 0, impression 86, like 1, quote 0, reply 1, retweet 1
+
+> #TheDarkDive Podcast is back! In our first episode of 2025, our #threatintelligence experts Luke Donovan and Louise Ferrett reflect on what changed on the #darkweb in 2024 and look to the year ahead. https://slcyber.io/podcasts/the-dark-web-in-2025/
+
+**Links in post:** https://slcyber.io/podcasts/the-dark-web-in-2025/
+
+
+### Thread part 2 — @SLCyberSec — 2025-02-18 10:34 UTC (2025-02-18 11:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1891798397180400061
+- Metrics (at fetch): bookmark 0, impression 42, like 0, quote 0, reply 0, retweet 0
+
+> You can find #TheDarkDive on all major podcast platforms:
+>
+> - YouTube: https://youtu.be/AVKBtmfDPMM 
+>
+> - Apple Podcasts: https://podcasts.apple.com/us/podcast/14-the-dark-web-in-2025/id1725998593?i=1000693390521 
+>
+> - Spotify: https://open.spotify.com/episode/0DhFutzyjtJCUQqLKoGuG2?si=1IcJ8xJmR5aC3AMG3rm0LA
+
+**Links in post:** https://youtu.be/AVKBtmfDPMM, https://podcasts.apple.com/us/podcast/14-the-dark-web-in-2025/id1725998593?i=1000693390521, https://open.spotify.com/episode/0DhFutzyjtJCUQqLKoGuG2?si=1IcJ8xJmR5aC3AMG3rm0LA
+
+
+---
+
+## 2025-02-14 · Post · Dive into this week's Beacon Spotlight to learn more about law enforcement's seizure of ransomware g
+
+
+### Post — @SLCyberSec — 2025-02-14 15:56 UTC (2025-02-14 16:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1890429862399050219
+- Metrics (at fetch): bookmark 0, impression 63, like 0, quote 0, reply 0, retweet 0
+
+> Dive into this week's Beacon Spotlight to learn more about law enforcement's seizure of ransomware group 8Base. Read more here: https://t.co/DToDObcvoP #CybersecurityNewsletter #DarkWeb https://t.co/aLZ4MlmNNJ
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gjwn4n9XQAAl-2Z.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-13 · Post · Our latest blog explores brand impersonation and how this growing cybercriminal tactic can lead to f
+
+
+### Post — @SLCyberSec — 2025-02-13 15:47 UTC (2025-02-13 16:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1890065265771311174
+- Metrics (at fetch): bookmark 0, impression 49, like 0, quote 0, reply 0, retweet 0
+
+> Our latest blog explores brand impersonation and how this growing cybercriminal tactic can lead to financial loss and a damaged brand reputation. https://t.co/TJUM4UWL4V #BrandImpersonation #Cybersecurity #DarkWeb https://t.co/Y6BnbV9fsO
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GjrcSvHWMAAvVDI.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-12 · Post · .@assetnote, now a Searchlight Cyber company, has published the discovery of a new critical vulnerab
+
+
+### Post — @SLCyberSec — 2025-02-12 17:37 UTC (2025-02-12 18:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1889730624585363645
+- Metrics (at fetch): bookmark 10, impression 2755, like 18, quote 0, reply 0, retweet 4
+
+> .@assetnote, now a Searchlight Cyber company, has published the discovery of a new critical vulnerability in the Palo Alto Networks management interface, PAN-OS. https://t.co/e2ZKDZ6AaD
+
+
+---
+
+## 2025-02-11 · Post · RansomHub became the no1 group, followed by LockBit, Play, Akira, and HuntersInternational - ma
+
+
+### Post — @SLCyberSec — 2025-02-11 13:58 UTC (2025-02-11 14:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1889313087078924571
+- Metrics (at fetch): bookmark 0, impression 425, like 0, quote 0, reply 0, retweet 0
+
+> #RansomHub became the no1 group, followed by #LockBit, #Play, #Akira, and #HuntersInternational - marking a major change in the ransomware hierarchy, with groups such as #BlackCat and #Cl0p dropping out of the rankings. (4/4) 
+>
+> Download the report: https://t.co/V79Xg355oV https://t.co/Cqv6jv1rID
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GjgwKhmWkAABHuu.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-11 · Post · There was also an 11 percent increase in the number of total victims posted on ransomware leak sites
+
+
+### Post — @SLCyberSec — 2025-02-11 13:57 UTC (2025-02-11 14:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1889312855159132190
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 1, retweet 0
+
+> There was also an 11 percent increase in the number of total victims posted on ransomware leak sites in 2024 - demonstrating that ransomware remains a persistent threat, in spite of major law enforcement successes last year. (3/4)
+
+
+---
+
+## 2025-02-11 · Post · 94 ransomware groups listed victims in 2024, a 38 percent increase on 2023. 49 new groups were obser
+
+
+### Post — @SLCyberSec — 2025-02-11 13:57 UTC (2025-02-11 14:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1889312750397977010
+- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 1, retweet 0
+
+> 94 ransomware groups listed victims in 2024, a 38 percent increase on 2023. 49 new groups were observed posting ransomware victims in 2024, creating a busier and more complex ransomware landscape for security professionals (2/4)
+
+
+---
+
+## 2025-02-11 · Post · Today we have released our third annual RansomwareReport based on darkwebintelligence on ransomwar
+
+
+### Post — @SLCyberSec — 2025-02-11 13:56 UTC (2025-02-11 14:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1889312602662015322
+- Metrics (at fetch): bookmark 0, impression 70, like 0, quote 0, reply 1, retweet 0
+
+> Today we have released our third annual #RansomwareReport based on #darkwebintelligence on ransomware groups. This report stands out because of major disruption to "key players" in the #ransomware landscape. (1/4) https://t.co/oZzlYilZBy https://t.co/ox9e8FMGsY
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GjgvobGXMAA6CpF.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-10 · Post · Missed our "The Ransomware Report 2025: Dark Web Trends, Groups &amp; Insights" webinar in January? 
+
+
+### Post — @SLCyberSec — 2025-02-10 16:19 UTC (2025-02-10 17:19 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1888986144139854140
+- Metrics (at fetch): bookmark 1, impression 175, like 2, quote 0, reply 0, retweet 1
+
+> Missed our "The Ransomware Report 2025: Dark Web Trends, Groups &amp; Insights" webinar in January? Discover the top three takeaways discussed by our experts. #Ransomware #DarkWeb #Webinar https://t.co/tH7u9yKXNE
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GjcGgLtXUAAGtK5.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GjcGkZnXkAA5gut.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GjcGl-VWkAArmt1.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GjcGnUrWEAA9PKW.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-07 · Post · This week's Beacon Spotlight focuses on the seizure of Cracked and Nulled by the FBI. Read more here
+
+
+### Post — @SLCyberSec — 2025-02-07 15:05 UTC (2025-02-07 16:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1887880267718611219
+- Metrics (at fetch): bookmark 0, impression 333, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight focuses on the seizure of Cracked and Nulled by the FBI. Read more here: https://t.co/O0ZJiZqwsn #CybersecurityNewsletter #DarkWeb https://t.co/vzuyuY1dyd
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GjMZEmxXIAEMSlc.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-05 · Post · With multiple accounts of executive threats including online and physical extortion, our latest blog
+
+
+### Post — @SLCyberSec — 2025-02-05 15:20 UTC (2025-02-05 16:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1887159395873669402
+- Metrics (at fetch): bookmark 0, impression 83, like 1, quote 1, reply 0, retweet 0
+
+> With multiple accounts of executive threats including online and physical extortion, our latest blog explores the increasing need for security for business executives and how mentions of them can be monitored on the dark web. https://t.co/j9u5OCE5Aq #ExecutiveThreat #DarkWeb https://t.co/6oH5yWRrVH
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GjCJOjPXUAAV4lg.jpg — no alt text provided by author
+
+
+---
+
+## 2025-02-04 · Post · Australian attack surface management organization @assetnote is now part of the Searchlight Cyber fa
+
+
+### Post — @SLCyberSec — 2025-02-04 11:43 UTC (2025-02-04 12:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1886742257765670913
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 0, retweet 0
+
+> Australian attack surface management organization @assetnote is now part of the Searchlight Cyber family. If you'd like to learn more about Assetnote and the acquisition, we recommend reading this great article: https://t.co/Kw5NLb3U2U #Acquisition #AttackSurfaceManagement
+
+
+---
+
+## 2025-02-03 · Post · Cybercriminals thrive on publicity and media attention to put pressure on victims to pay ransom dema
+
+
+### Post — @SLCyberSec — 2025-02-03 13:55 UTC (2025-02-03 14:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1886413163353997455
+- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+
+> Cybercriminals thrive on publicity and media attention to put pressure on victims to pay ransom demands and get more dark web users to their site. How did Hellcat make sure they had maximum press coverage? #Hellcat #DarkWeb #Extortion https://t.co/gMDEMKGgVc
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1886412997054144512/pu/img/gnbZA8gDgS8VEdYV.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-30 · Post · In this week's blog we dive into the threats businesses face from cybercriminals on the dark web and
+
+
+### Post — @SLCyberSec — 2025-01-30 15:16 UTC (2025-01-30 16:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884983923756687601
+- Metrics (at fetch): bookmark 0, impression 108, like 2, quote 0, reply 0, retweet 0
+
+> In this week's blog we dive into the threats businesses face from cybercriminals on the dark web and discuss how threat intelligence and dark web monitoring can keep organizations safe. https://t.co/i7RPREnb2s #DarkWeb #Cybersecurity #ThreatIntelligence #DarkWebMonitoring https://t.co/nSj1INTHul
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GijO0hMXIAATPBL.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-30 · Post · The actor is seeking a fee of 20% of winnings and encouraged affiliates with penetration testing exp
+
+
+### Post — @SLCyberSec — 2025-01-30 11:03 UTC (2025-01-30 12:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884920474804646369
+- Metrics (at fetch): bookmark 0, impression 74, like 1, quote 0, reply 0, retweet 0
+
+> The actor is seeking a fee of 20% of winnings and encouraged affiliates with penetration testing experience to apply by sending a private message. (5/5)
+>
+> #darkwebintelligence #ransomware #RaaS
+
+
+---
+
+## 2025-01-30 · Post · The actor claims that a control panel is also provided and affiliates would be allowed to publish da
+
+
+### Post — @SLCyberSec — 2025-01-30 11:03 UTC (2025-01-30 12:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884920264367951969
+- Metrics (at fetch): bookmark 0, impression 71, like 1, quote 0, reply 1, retweet 0
+
+> The actor claims that a control panel is also provided and affiliates would be allowed to publish data via a dedicated blog, however an onion link was not revealed. Conversations with victims are carried out via a secret chat function. (4/5)
+
+
+---
+
+## 2025-01-30 · Post · The post also promotes the ransomware as having multiple capabilities, two encryption modes, the abi
+
+
+### Post — @SLCyberSec — 2025-01-30 11:02 UTC (2025-01-30 12:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884920059853697410
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 1, retweet 0
+
+> The post also promotes the ransomware as having multiple capabilities, two encryption modes, the ability to terminate virtual machines and services/processes, delete backups and more. (3/5)
+
+
+---
+
+## 2025-01-30 · Post · In the post the actors claims that the ransomware strain was developed using C, C++ and Assembly and
+
+
+### Post — @SLCyberSec — 2025-01-30 11:01 UTC (2025-01-30 12:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884919927447912921
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 1, retweet 0
+
+> In the post the actors claims that the ransomware strain was developed using C, C++ and Assembly and features two different variants, one for Windows and one for ESXi. (2/5)
+
+
+---
+
+## 2025-01-30 · Post · On January 29, 2025, the actor "ambassador", a member of the Ramp cybercrime forum, announced a new 
+
+
+### Post — @SLCyberSec — 2025-01-30 11:01 UTC (2025-01-30 12:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884919823924068470
+- Metrics (at fetch): bookmark 0, impression 230, like 1, quote 0, reply 1, retweet 1
+
+> On January 29, 2025, the actor "ambassador", a member of the Ramp cybercrime forum, announced a new ransomware-as-a-service (RaaS) affiliate program dubbed "A1project". The image below shows a screenshot of the post, which was made in Russian (1/5) https://t.co/Gi2GbMLqRO
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GiiUWlJWQAAyZD6.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-29 · Post · @mgianarakis @infosec_au The acquisition will integrate Assetnote’s ASM with our dark web intelligen
+
+
+### Post — @SLCyberSec — 2025-01-29 07:12 UTC (2025-01-29 08:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884499917411934414
+- Metrics (at fetch): bookmark 0, impression 61, like 2, quote 0, reply 0, retweet 0
+
+> @mgianarakis @infosec_au The acquisition will integrate Assetnote’s ASM with our dark web intelligence capabilities, creating a holistic Continuous Threat Exposure Management (CTEM) platform that enables customers to zero in on the highest-priority threats and take action to prevent cyberattacks. (3/3)
+
+
+---
+
+## 2025-01-29 · Post · Brisbane-based Assetnote was founded in 2018 by @mgianarakis and @infosec_au, two of the leading min
+
+
+### Post — @SLCyberSec — 2025-01-29 07:11 UTC (2025-01-29 08:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884499620014829808
+- Metrics (at fetch): bookmark 0, impression 63, like 2, quote 0, reply 1, retweet 0
+
+> Brisbane-based Assetnote was founded in 2018 by @mgianarakis and @infosec_au, two of the leading minds in offensive security. Since then, the company has been a pioneer in the ASM space, providing businesses with essential insight and control over their threat exposure. (2/3)
+
+
+---
+
+## 2025-01-29 · Post · We are delighted to share the news that Searchlight has acquired @assetnote, a leading Attack Surfac
+
+
+### Post — @SLCyberSec — 2025-01-29 07:09 UTC (2025-01-29 08:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1884499197556105298
+- Metrics (at fetch): bookmark 0, impression 62, like 1, quote 0, reply 1, retweet 0
+
+> We are delighted to share the news that Searchlight has acquired @assetnote, a leading Attack Surface Management (ASM) company. Read the full press release for all the details. (1/3) https://t.co/2mUhYbJeAM
+
+
+---
+
+## 2025-01-27 · Post · On Thursday join our team of experts for analysis and a discussion of what to expect from the dark w
+
+
+### Post — @SLCyberSec — 2025-01-27 15:46 UTC (2025-01-27 16:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1883904485774467085
+- Metrics (at fetch): bookmark 0, impression 92, like 2, quote 0, reply 0, retweet 0
+
+> On Thursday join our team of experts for analysis and a discussion of what to expect from the dark web ransomware landscape in 2025. Register: https://t.co/hKlr0eMZpC #DarkWebTrends #Ransomware https://t.co/ZGmspkWy8j
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GiT5EaxXgAAdolX.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-27 · Post · On January 24, 2025, Searchlight Cyber analysts discovered a new ransomware-as-a-service (RaaS) affi
+
+
+### Post — @SLCyberSec — 2025-01-27 09:23 UTC (2025-01-27 10:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1883808083392307656
+- Metrics (at fetch): bookmark 0, impression 216, like 0, quote 0, reply 1, retweet 0
+
+> On January 24, 2025, Searchlight Cyber analysts discovered a new ransomware-as-a-service (RaaS) affiliate program dubbed GD LockerSec. The group appears to employ double extortion tactics and shares sample data via their victim shaming blog (image below) https://t.co/o8x2cq3bjA
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GiShUEwXUAAG4dq.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-24 · Post · This week's edition of Beacon Spotlight looks at the return of Cl0p ransomware with Cleo mass hack. 
+
+
+### Post — @SLCyberSec — 2025-01-24 15:38 UTC (2025-01-24 16:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1882815311180963840
+- Metrics (at fetch): bookmark 0, impression 223, like 0, quote 0, reply 0, retweet 0
+
+> This week's edition of Beacon Spotlight looks at the return of Cl0p ransomware with Cleo mass hack. Read more here: https://t.co/1lX2RxhxPF #CybersecurityNewsletter #DarkWeb https://t.co/96f8pG3W2A
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GiEahrwW4AAL_Pr.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-17 · Post · In our latest blog we discuss some of the reasons why not keeping an eye on threats from the dark we
+
+
+### Post — @SLCyberSec — 2025-01-17 13:58 UTC (2025-01-17 14:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1880253464703562138
+- Metrics (at fetch): bookmark 0, impression 48, like 0, quote 0, reply 0, retweet 0
+
+> In our latest blog we discuss some of the reasons why not keeping an eye on threats from the dark web can lead to cybercriminals launching campaigns and attacks against your organization. #DarkWeb #Cybersecurity #DarkWebThreats  https://t.co/ayhJ272Hnc https://t.co/owNYXCJRHi
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GhgAgxhacAUVx_d.jpg — no alt text provided by author
