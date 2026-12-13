@@ -5210,7 +5210,7 @@
 - [1790444](reports/2023/1790444.md) HTML injection via insecure parameter [https://www.ubercarshare.com/] — uber — medium —  — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)
 - [1883806](reports/2023/1883806.md) Complete Admin account takeover due to PhpDebugBar turned on in Uber's production server — uber — medium —  — Misconfiguration
 
-## nodejs (175)
+## nodejs (187)
 
 - [340580](reports/2018/340580.md) registry.nodejs.org Subdomain Takeover — nodejs — - —  — Man-in-the-Middle
 - [365968](reports/2018/365968.md) Your page has 2 blocking CSS resources. This causes a delay in rendering your page. — nodejs — critical —  — Array Index Underflow
@@ -5387,6 +5387,18 @@
 - [4004290](reports/2026/4004290.md) Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation — nodejs — low —  — Business Logic Errors
 - [3799145](reports/2026/3799145.md) JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate — nodejs — medium —  — Modification of Assumed-Immutable Data (MAID)
 - [3838598](reports/2026/3838598.md) Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
+- [4164362](reports/2026/4164362.md) Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node — nodejs — medium —  — Heap Overflow
+- [4161226](reports/2026/4161226.md) Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants — nodejs — low —  — Information Disclosure
+- [4150898](reports/2026/4150898.md) zlib: a pending `params()` plus `destroy()` throws an uncatchable `ERR_INTERNAL_ASSERTION` — nodejs — low —  — Uncaught Exception
+- [4150893](reports/2026/4150893.md) HTTP/2: remote abort, `CHECK_EQ(current_nghttp2_memory_, 0)` in `~Http2Session()` — nodejs — high —  — Reachable Assertion
+- [4150886](reports/2026/4150886.md) HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body — nodejs — high —  — Use After Free
+- [4131267](reports/2026/4131267.md) HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown — nodejs — high —  — Uncontrolled Resource Consumption
+- [4103553](reports/2026/4103553.md) CA-only SNI client-CA overrides fail open to the default CA, bypassing per-host mTLS authorization — nodejs — medium —  — Improper Certificate Validation
+- [4089663](reports/2026/4089663.md) HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams — nodejs — medium —  — Uncontrolled Resource Consumption
+- [3966924](reports/2026/3966924.md) Proxy credentials disclosed in ERR_PROXY_INVALID_CONFIG error messages (incomplete fix for CVE-2026-48615) — nodejs — medium —  — Information Exposure Through an Error Message
+- [3896425](reports/2026/3896425.md) TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication — nodejs — high —  — Improper Authentication - Generic
+- [4150891](reports/2026/4150891.md) HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write — nodejs — high —  — Use After Free
+- [4150894](reports/2026/4150894.md) HTTP/2: cancelling one `respondWithFile()` download crashes the server (NULL dereference in `StreamPipe`) — nodejs — medium —  — NULL Pointer Dereference
 
 ## vkcom (172)
 

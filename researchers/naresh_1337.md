@@ -52,3 +52,7 @@ Profile earnings ($35,538 on 11 Nov 2026) and the "12 reports / 8 criticals" sna
 ## 2026-11-26 run additions
 
 - [Confirmed bug on Immunefi](../posts/naresh_1337/2026-11-26-2125756766755471410.md): share link shows severity=low, programType=audit-competition; program/bug undisclosed (bounty-only evidence).
+
+## 2026-12-13 run additions
+
+- **Bounty evidence:** confirmed High in an Immunefi audit competition (details undisclosed). [post](../posts/naresh_1337/2026-12-12-2131834676998508601.md).

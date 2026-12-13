@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13219**
+Total distinct URLs: **13229**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13225,3 +13225,13 @@ Total distinct URLs: **13219**
 | [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How I Discovered a CSRF Vulnerability That Allows Account Deletion Without Email Verification | https://medium.com/@Abood_XHacker/how-i-discovered-a-csrf-vulnerability-that-allows-account-deletion-without-email-verification-ba6d539f9bca |
 | [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | Two P2 Stored XSS Bugs in the Same App — One Hiding in a Form, One Hiding in a Dependency | https://yahya-hcini.medium.com/two-p2-stored-xss-bugs-in-the-same-app-one-hiding-in-a-form-one-hiding-in-a-dependency-be7b62ebbeeb |
 | [15046](https://t.me/dailybountywriteup/15046) | 2026-12-11 21:02:03 | How a missing server check exposed every answer on a Competitive Pokémon Assistant (Wisp Coach) | https://medium.com/@zackchurch2/how-a-missing-server-check-exposed-every-answer-on-a-competitive-pok%C3%A9mon-assistant-wisp-coach-60ee95117126 |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | 🐛 Bug Bounty Writeup | https://medium.com/@bugfynd/http-methods-headers-and-status-codes-what-every-web-pentester-should-know-6fd7d74b2e8a |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | Solving Intigriti Challenge 1126, “Super Fast Server” — a type-confusion bug hiding behind a… | https://medium.com/@neupanedipendra/solving-intigriti-challenge-1126-super-fast-server-a-type-confusion-bug-hiding-behind-a-7af8d76ba90c |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | Hacking ético em aplicações web | https://medium.com/@mateuscostarust/hacking-%C3%A9tico-em-aplica%C3%A7%C3%B5es-web-testar-manualmente-ou-s%C3%B3-automatizar-com-ferramentas-06838f625135 |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | Easy Rate Limit Bypass approach that you might overlook | https://medium.com/@victim0x09/easy-rate-limit-bypass-approach-that-you-might-overlook-b0bb5946f7d9 |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | RSA Isn’t Broken — But Its Expiry Date Just Got Real | https://medium.com/@vedanthore/rsa-isnt-broken-but-its-expiry-date-just-got-real-a6a65f73f4dc |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty | https://medium.com/@r3dd404/how-a-storefront-theme-editor-turned-into-ssti-and-a-xxxx-bounty-d0bd31fb95d5 |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | Shodan Beyond Dorks | https://hiddendomy.medium.com/shodan-beyond-dorks-finding-exposures-before-everyone-else-does-12f740bc833f |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | REDCELL AI | https://medium.com/@pentesterclubpvtltd/redcell-ai-let-ai-agents-run-your-penetration-testing-workflow-1b5cb09ec890 |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | From Self-XSS to Mass Account Takeover | https://medium.com/@harshawasthi919/from-self-xss-to-mass-account-takeover-2babbd97a82b |
+| [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | Red-Teaming Your Own AI Agent | https://medium.com/@jackbug/red-teaming-your-own-ai-agent-where-do-you-draw-the-line-23fab2f39759 |

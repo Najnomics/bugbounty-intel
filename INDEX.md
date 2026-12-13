@@ -2,6 +2,13 @@
 
 Generated 11 Nov 2026 (WAT), Telegram sources added 12 Nov 2026 (Africa/Lagos). Every link points to a file inside this repo that holds **full verbatim text** — no X or Telegram access needed.
 
+## Daily update — 13 December 2026 (Africa/Lagos)
+
+- **X:** +163 new verbatim posts in 127 root files (mostly @mdp_sec replies). Highlights: [mdp_sec per-browser mitmproxy scope allowlist](posts/mdp_sec/2026-12-12-2131845292828086695.md), [Bugcrowd VRT downgrade stats](posts/mdp_sec/2026-12-12-2131670391068516409.md), [$4k unauth RCE](posts/mdp_sec/2026-12-12-2131632641481027957.md) / [$2.5k SSRF→creds](posts/mdp_sec/2026-12-12-2131883041710592219.md), [kobigurk zkGolf BN254-migration circuits](posts/kobigurk/2026-12-12-2131744906943021513.md), [naresh_1337 Immunefi High](posts/naresh_1337/2026-12-12-2131834676998508601.md). Backfill +498 (SLCyberSec, mikio815 timeline cursors).
+- **Telegram:** defendor_eng +4 (2452–2455: [Hylo hyloSOL rate divergence](writeups/telegram-defendor_eng/hylo-so-preliminary-incident-report-hylosol-rate-divergence.md), [Hyperliquid API-key BACKKK](writeups/telegram-defendor_eng/panewscn-hyperliquid-api-key-abuse-backkk-4-92m.md), [Guardian SEC admin powers](writeups/telegram-defendor_eng/guardianaudits-sec-faq-1-5-admin-powers-thread.md), [310B Huntoor interview](writeups/telegram-defendor_eng/310bsec-huntoor-interview-article.md)); dailybountywriteup +1 (15047; 10 links fetched incl. [Intigriti 1126 signed-interpreter TOCTOU](writeups/telegram-dailybountywriteup/neupanedipendra-solving-intigriti-challenge-1126-super-fast-server-a-type-confusion-bug-hi-8207756f.md)).
+- **HackerOne:** +12 (Node.js Dec security release) → **12,846**. **CVE:** cvelistV5 +222 new / 53 updated → 445,673; NVD +222/75 → 445,691; KEV 1,826 (2026.12.11, unchanged); GHSA 38,603; OSV 24,365; ZDI 17,675; P0 260.
+- **Harness:** [2026-12-13 bug classes](harness/bug-classes/2026-12-13-scope-proxy-sigcheck-toctou-lst-rate-divergence-node-h2.md); techniques.md appended.
+
 ## Daily update — 12 December 2026 (Africa/Lagos)
 
 - **X:** +233 new verbatim posts in 175 root files ([osec_io Caplin](posts/osec_io/2026-12-11-2131408835508351378.md), [0xacb CSS exfil](posts/0xacb/2026-12-11-2131338526872531267.md), [garethheyes DOM Invader 3](posts/garethheyes/2026-12-11-2131344307328287090.md), [kobigurk BN254](posts/kobigurk/2026-12-11-2131392388278992907.md), [pcaversaccio/Ledger](posts/pcaversaccio/2026-12-11-2131332348746858933.md)); backfill +483.

@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **12 December 2026** (Africa/Lagos).
+Last updated: **13 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,13 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 13 December 2026 highlights
+
+- **X:** +163 new verbatim posts (127 root files; 135 from @mdp_sec, mostly replies): [per-browser mitmproxy scope allowlist for AI agents](posts/mdp_sec/2026-12-12-2131845292828086695.md), [Bugcrowd VRT downgrade stats](posts/mdp_sec/2026-12-12-2131670391068516409.md), [kobigurk zkGolf BN254-migration circuits](posts/kobigurk/2026-12-12-2131744906943021513.md); bounty evidence from @mdp_sec ($4k unauth RCE, $2.5k SSRF→credential read) and @naresh_1337 (Immunefi High). Backfill +498.
+- **Telegram:** +5 messages (defendor_eng 2452–2455, dailybountywriteup 15047): [Hylo hyloSOL live-vs-stored rate exploit](writeups/telegram-defendor_eng/hylo-so-preliminary-incident-report-hylosol-rate-divergence.md), [Intigriti 1126 verify-range vs exec-pointer bypass](writeups/telegram-dailybountywriteup/neupanedipendra-solving-intigriti-challenge-1126-super-fast-server-a-type-confusion-bug-hi-8207756f.md).
+- **HackerOne:** +12 Node.js disclosures (12,846) — [SNI CA-only override fail-open](hackerone/reports/2026/4103553.md), [TLS renegotiation servername swap](hackerone/reports/2026/3896425.md), [HTTP/2 ALTSVC heap overflow](hackerone/reports/2026/4164362.md). **CVE:** cvelistV5 +222 new / 53 updated → 445,673; NVD +222 → 445,691; KEV 1,826; GHSA 38,603; OSV 24,365; ZDI 17,675; P0 260.
+- **Harness:** [2026-12-13 bug classes](harness/bug-classes/2026-12-13-scope-proxy-sigcheck-toctou-lst-rate-divergence-node-h2.md).
 
 ## 12 December 2026 highlights
 

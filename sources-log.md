@@ -619,3 +619,13 @@ session-feed: apex-hunter/thegraph 2026-11-16 — 3 technique rows appended
 - H1: 0 new disclosures in window (12,834). CVE: cvelistV5 +390 new / 3,069 updated → 445,451 (max 2026-12-12T04:55:16Z); NVD +404/963 → 445,469; KEV 2026.12.11 / 1,826; GHSA 38,603; OSV 24,359; kernel CNA 21,391; ZDI +1 → 17,675; P0 260 (no new). Exploit-DB mirror re-synced to upstream (history rewritten upstream); no new exploits (47,182).
 - Projects: no new Zcash/Ethereum/Solana repo GHSAs since 2026-10-01 beyond those indexed; crypto layer +Frontier GHSA, +Ledger Taproot nonce. mdpsec.com unchanged; H1 mdpsec resolved 38, 0 public.
 
+
+## 2026-12-13 (Africa/Lagos) — Morning bug bounty intel
+
+- X: +163 new posts (127 roots; 4 group searches via search_posts_all since 2026-12-12T03:00Z, 25/page; first 4 calls re-run because conversation_id needs `referenced_tweets` in post.fields). Backfill (timeline cursors) +498: SLCyberSec +249 (→2024-04-26, open; pre-2025 content mostly dark-web marketing), mikio815 +249 (→2025-11-05, open). ~40 X reads used today.
+- Writeups fetched: Strix README (usestrix/strix, mdp_sec roadmap), Business Insider Calif year-in-review (S1r1u5_), Guardian blog SEC central-party admin powers; TG-linked X posts saved verbatim via X API (Hylo incident report + 3 thread replies, PANews Hyperliquid, Guardian 7-post thread, 310B Huntoor X Article).
+- Failed/skipped: archive.is/vtSPE (curl 000 — original BI page fetched instead); mdpsec.com unchanged vs 2026-12-11 (not re-saved); Zak Fedotkin BSides talk (no public slides/recording); Immunefi Studio share link (image card only).
+- Telegram: defendor_eng +4 (2452–2455), dailybountywriteup +1 (15047, 10 links, all fetched via Medium RSS). Daily retries 0/67 OK. Wayback batch for pending Medium writeups: +220 OK / 194 no-snapshot → dailybountywriteup fetched 3,974 / failed 1,686 / pending 7,441.
+- H1: +12 disclosed (all Node.js, 2026-12-12) → 12,846 (last_disclosed_at 2026-12-12T11:26:20Z). CVE: cvelistV5 +222 new / 53 updated → 445,673 (max 2026-12-13T04:59:26Z); NVD +222/75 → 445,691; KEV 2026.12.11 / 1,826 (no change); GHSA 38,603; OSV 24,365; kernel CNA 21,391; ZDI 17,675 (no new); P0 260 (no new).
+- Projects: no new Zcash/Ethereum/Solana repo GHSAs since last run (solana-program-library advisories endpoint 404); global Rust GHSA noted: fastCRW SSRF via CDP rendering tier (GHSA-5jp3-339h-vxqw). H1 mdpsec: resolved 38, rep 1165, 0 public.
+- New researchers: none (candidate @skydev0h re-checked, single public Critical only).

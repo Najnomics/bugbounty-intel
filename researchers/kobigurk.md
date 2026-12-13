@@ -12,3 +12,7 @@ Compiled 23 Nov 2026 (WAT). Watched for the ZK / cryptography layer; full verbat
 ### BN254 declared insecure — migration guidance + zkGolf
 - **Class:** ZK / pairing-curve security (proof forgery if DLog falls; toxic-waste recovery). **Takeaways:** BN254-only-in-proof-system → swap prover/verifier + new setup (Groth16 phase-2 per circuit); scalar-field-coupled primitives (Poseidon, Baby Jubjub, Grumpkin) need non-native migration; circomlib `Sign`/`CompConstant`/`AliasCheck`/`Num2Bits_strict` assume p<2^254 and `Sign` silently misbehaves on BLS12-381. BLS12-381 is a stop-gap.
 - Verbatim: [`posts/kobigurk/2026-12-11-2131392388278992907.md`](../posts/kobigurk/2026-12-11-2131392388278992907.md), [`…2131543169242460595`](../posts/kobigurk/2026-12-12-2131543169242460595.md) · Writeup: [`writeups/kobigurk/zksecurity-migrating-from-bn254.md`](../writeups/kobigurk/zksecurity-migrating-from-bn254.md)
+
+## 2026-12-13 run additions
+
+- First optimized zkGolf circuit results for non-native Poseidon and Baby Jubjub on BLS12-381/Flock ("practical though heavy" — migration-only), plus follow-up progress image. Bug class: ZK curve migration (BN254 deprecation). [post](../posts/kobigurk/2026-12-12-2131744906943021513.md), [repost](../posts/kobigurk/2026-12-12-2131745477246984512.md), [progress](../posts/kobigurk/2026-12-13-2131926127040168162.md). Takeaway: flag BN254-pinned verifiers; audit non-native field gadgets (limb range checks/carries) in migrated circuits.

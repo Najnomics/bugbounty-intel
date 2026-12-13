@@ -60,3 +60,7 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 
 ## 2026-11-24 — GPT-5.6 Sol deprecation: "We need this for Cyber"
 - **Local:** [posts/Rhynorater/2026-11-24-2125041911744414065.md](../posts/Rhynorater/2026-11-24-2125041911744414065.md)
+
+## 2026-12-13 run additions
+
+- Program-quality signal: amplifies @iangcarroll on files.com bug bounty (CEO dismissive on a fixed critical). [post](../posts/Rhynorater/2026-12-12-2131766854637031829.md).

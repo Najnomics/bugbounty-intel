@@ -1,6 +1,6 @@
 # Backfill status (X full-archive search)
 
-Updated 2026-12-12 07:11 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
+Updated 2026-12-13 07:10 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
 
 | Handle | Before (d427256) | Now | Oldest captured |
 |---|---|---|---|
@@ -69,10 +69,10 @@ Updated 2026-12-12 07:11 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @0xriptide | 48 | 237 | 2014-07-21 |
 | @cmichelio | 181 | 245 | 2016-07-31 |
 | @infosec_au | 51 | 255 | 2015-07-16 |
-| @mikio815 | – | 284 | 2026-04-06 |
+| @mikio815 | – | 533 | 2025-11-05 |
 | @ajxchapman | 26 | 297 | 2013-03-23 |
 | @galnagli | 68 | 319 | 2020-07-24 |
-| @SLCyberSec | – | 343 | 2025-01-17 |
+| @SLCyberSec | – | 592 | 2024-04-26 |
 | @albinowax | 59 | 353 | 2011-03-08 |
 | @lonelysloth_sec | 50 | 353 | 2023-12-17 |
 | @osec_io | 22 | 395 | 2022-02-09 |
@@ -93,7 +93,7 @@ Updated 2026-12-12 07:11 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @pcaversaccio | 37 | 2291 | 2022-06-13 |
 | @mdp_sec | 586 | 2728 | 2026-06-02 |
 
-Total: 5581 → 24633
+Total: 5581 → 25131
 
 ## Search cursors (pass 5, until_id paging)
 
@@ -157,9 +157,9 @@ Each cursor pages backwards with `until_id` = oldest post id already fetched by 
 | tl_hash_kitten | 11 | 2022-09-17 | – | DONE (timeline end reached) | `get_users_posts timeline id=778864815385157632 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-12-08T18:35Z]` |
 | tl_chatterjisubham | 10 | 2026-06-10 | – | DONE (timeline end reached) | `get_users_posts timeline id=102281140 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-21T12:54Z]` |
 | tl_lj1nu | 139 | 2022-10-17 | DONE (timeline end reached 2026-12-12) | DONE | `get_users_posts timeline id=775471354170580992 exclude=retweets max_results=25 (resume with pagination_token=next)` |
-| tl_SLCyberSec | 325 | 2025-01-17 | pagination_token 7140dibdnow9c7btw4b38gfrtnphj1t0ryqadou3d7cc8 | OPEN | `get_users_posts timeline id=1265567215916593153 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-10-12T13:00Z]` |
+| tl_SLCyberSec | 575 | 2024-04-26 | pagination_token 7140dibdnow9c7btw483gquk2jnrt3qb25v9cnifmi439 | OPEN (2026-12-13: +250; pre-2025 content is mostly Searchlight dark-web marketing — low technical yield; close soon) | `get_users_posts timeline id=1265567215916593153 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-10-12T13:00Z]` |
 | tl_ipwning | 146 | 2019-04-04 | DONE (timeline end reached 2026-12-12) | DONE | `get_users_posts timeline id=1101876971758247944 exclude=retweets max_results=25 (resume with pagination_token=next)` |
-| tl_mikio815 | 275 | 2026-04-06 | pagination_token 7140dibdnow9c7btwoxhokcrttffbhgknwuxc1o3kclrk | OPEN | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
+| tl_mikio815 | 525 | 2025-11-05 | pagination_token 7140dibdnow9c7btw4e30p8q71ubcp043s8xldevcounq | OPEN (2026-12-13: +250) | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
 
 ## Older cursors (passes 1–4, next_token paging) — superseded by pass-5 cursors above
 

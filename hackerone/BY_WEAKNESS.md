@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12834 reports)
+# HackerOne disclosed reports by weakness (12846 reports)
 
 
 ## Unspecified (1284)
@@ -1288,7 +1288,7 @@
 - [4089063](reports/2026/4089063.md) Dot-segment request canonicalization crosses cache route identity — django — medium —  — 
 - [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
 
-## Information Disclosure (1197)
+## Information Disclosure (1198)
 
 - [231460](reports/2017/231460.md) Open prod Jenkins instance — snapchat — high — $15,000 — Information Disclosure
 - [911606](reports/2021/911606.md) Leaked JFrog Artifactory  username and password exposed on GitHub - https://snapchat.jfrog.io — snapchat — high — $15,000 — Information Disclosure
@@ -2487,6 +2487,7 @@
 - [4172841](reports/2026/4172841.md) Sensitive Access Tokens Logged in Server Log Files — ibm — high —  — Information Disclosure
 - [4206093](reports/2026/4206093.md) Cross-agency advertiser and website name disclosure in XLS reports — revive_adserver — medium —  — Information Disclosure
 - [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
+- [4161226](reports/2026/4161226.md) Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants — nodejs — low —  — Information Disclosure
 
 ## Cross-site Scripting (XSS) - Generic (744)
 
@@ -4678,7 +4679,7 @@
 - [3829030](reports/2026/3829030.md) Debug Deep Link Abuse Allows Repeated Forced Logout and Application Disruption — yelp — low —  — Violation of Secure Design Principles
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
 
-## Improper Authentication - Generic (677)
+## Improper Authentication - Generic (678)
 
 - [1328546](reports/2022/1328546.md) Incorrect authorization to the intelbot service leading to ticket information — tiktok — critical — $15,000 — Improper Authentication - Generic
 - [976603](reports/2021/976603.md) Ability to DOS any organization's SSO and open up the door to account takeovers — superhuman — high — $10,500 — Improper Authentication - Generic
@@ -5357,6 +5358,7 @@
 - [3883702](reports/2026/3883702.md) DNS Rebinding Enables Unauthorized MCP Tool Access — ibm — critical —  — Improper Authentication - Generic
 - [3883762](reports/2026/3883762.md) DNS rebinding vulnerability allows browser-based control of database management tools — ibm — critical —  — Improper Authentication - Generic
 - [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
+- [3896425](reports/2026/3896425.md) TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication — nodejs — high —  — Improper Authentication - Generic
 
 ## Cross-site Scripting (XSS) - Reflected (525)
 
@@ -5886,7 +5888,7 @@
 - [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 
-## Uncontrolled Resource Consumption (513)
+## Uncontrolled Resource Consumption (515)
 
 - [183356](reports/2016/183356.md) Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
 - [181828](reports/2016/181828.md) Segfault in mruby, mruby_engine and the parent MRI Ruby due to null pointer dereference — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
@@ -6401,6 +6403,8 @@
 - [4105212](reports/2026/4105212.md) CPU Exhaustion via Crafted TOML Files in translation-finder — weblate — medium —  — Uncontrolled Resource Consumption
 - [4260611](reports/2026/4260611.md) Quadratic-time parsing of an FTP PASV reply can stall curl — curl — high —  — Uncontrolled Resource Consumption
 - [3989292](reports/2026/3989292.md) Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak — security — medium —  — Uncontrolled Resource Consumption
+- [4131267](reports/2026/4131267.md) HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown — nodejs — high —  — Uncontrolled Resource Consumption
+- [4089663](reports/2026/4089663.md) HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams — nodejs — medium —  — Uncontrolled Resource Consumption
 
 ## Cross-site Scripting (XSS) - Stored (476)
 
@@ -10566,7 +10570,7 @@
 - [1584034](reports/2023/1584034.md) Clickjacking at open.rocket.chat — rocket_chat — medium —  — UI Redressing (Clickjacking)
 - [1031525](reports/2024/1031525.md) User Impersonation through sendMessage options — rocket_chat — medium —  — UI Redressing (Clickjacking)
 
-## Use After Free (91)
+## Use After Free (93)
 
 - [826026](reports/2020/826026.md) Use-After-Free In IPV6_2292PKTOPTIONS leading To Arbitrary Kernel R/W Primitives — playstation — high — $10,000 — Use After Free
 - [1441103](reports/2022/1441103.md) Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457) — playstation — high — $10,000 — Use After Free
@@ -10659,6 +10663,8 @@
 - [4224454](reports/2026/4224454.md) Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset() — curl — high —  — Use After Free
 - [4237284](reports/2026/4237284.md) CVE-2026-125702: failed redirect another protocol upload UAF — curl — medium —  — Use After Free
 - [4265852](reports/2026/4265852.md) heap-use-after-free in HSTS cache save via reentrant HSTS write callback — curl — low —  — Use After Free
+- [4150886](reports/2026/4150886.md) HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body — nodejs — high —  — Use After Free
+- [4150891](reports/2026/4150891.md) HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write — nodejs — high —  — Use After Free
 
 ## Improper Restriction of Authentication Attempts (89)
 
@@ -11062,7 +11068,7 @@
 - [4112912](reports/2026/4112912.md) CVE-2026-111481: server-set cookie still aborts cookie jar — curl — low —  — Improper Input Validation
 - [4127231](reports/2026/4127231.md) Derived cookie Path aborts cookie jar loading in curl 8.23.0 — curl — low —  — Improper Input Validation
 
-## Improper Certificate Validation (68)
+## Improper Certificate Validation (69)
 
 - [2435482](reports/2024/2435482.md) CVE-2024-2466: TLS certificate check bypass with mbedTLS (reward request) — ibb — medium — $2,580 — Improper Certificate Validation
 - [1455411](reports/2022/1455411.md) Invalid handling of X509_verify_cert() internal errors in libssl (CVE-2021-4044) — ibb — medium — $1,200 — Improper Certificate Validation
@@ -11132,6 +11138,7 @@
 - [4122227](reports/2026/4122227.md) wolfSSL TLS sessions retain native-CA trust after the application narrows trust — curl — low —  — Improper Certificate Validation
 - [3896617](reports/2026/3896617.md) Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure — mariadb — - —  — Improper Certificate Validation
 - [3908163](reports/2026/3908163.md) HTTPS Agent reuses TLS authentication state across distinct secureContext policies — nodejs — medium —  — Improper Certificate Validation
+- [4103553](reports/2026/4103553.md) CA-only SNI client-CA overrides fail open to the default CA, bypassing per-host mTLS authorization — nodejs — medium —  — Improper Certificate Validation
 
 ## HTTP Request Smuggling (66)
 
@@ -11454,7 +11461,7 @@
 - [3771147](reports/2026/3771147.md) Stack Buffer Overflow via Crafted keyseg->start/ keyseg->length in .MYI File (MariaDB MyISAM) — mariadb — - —  — Classic Buffer Overflow
 - [4107681](reports/2026/4107681.md) Node.js Brotli decoder out-of-bounds write permits remote code execution — nodejs — high —  — Classic Buffer Overflow
 
-## Heap Overflow (55)
+## Heap Overflow (56)
 
 - [630462](reports/2019/630462.md) Heap overflow happen when receiving short length key from ssh server using ssh protocol 1 — putty_h1c — high — $3,645.90 — Heap Overflow
 - [237915](reports/2019/237915.md) PHP mbstring / Oniguruma multiple remote heap/stack corruptions — ibb — critical — $1,500 — Heap Overflow
@@ -11511,6 +11518,7 @@
 - [3466896](reports/2025/3466896.md) Heap Overflow in cURL AmigaOS Socket Implementation — curl — medium —  — Heap Overflow
 - [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
 - [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
+- [4164362](reports/2026/4164362.md) Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node — nodejs — medium —  — Heap Overflow
 
 ## Deserialization of Untrusted Data (49)
 
@@ -11803,6 +11811,46 @@
 - [4105790](reports/2026/4105790.md) FTP authentication options leak to a cross-origin FTP redirect with unrestricted auth disabled — curl — low —  — Insufficiently Protected Credentials
 - [4125043](reports/2026/4125043.md) netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections) — curl — medium —  — Insufficiently Protected Credentials
 
+## NULL Pointer Dereference (37)
+
+- [2585375](reports/2024/2585375.md) important: Apache HTTP Server: Crash resulting in Denial of Service in mod_proxy via a malicious request (CVE-2024-38477) — ibb — high — $4,920 — NULL Pointer Dereference
+- [2526041](reports/2024/2526041.md) CVE-2024-35200 in nginx — ibb — medium — $2,600 — NULL Pointer Dereference
+- [621308](reports/2019/621308.md) NULL pointer dereference in `mrb_check_frozen` — shopify-scripts — - — $1,000 — NULL Pointer Dereference
+- [214681](reports/2017/214681.md) Null pointer dereference in ary_concat  — shopify-scripts — low — $800 — NULL Pointer Dereference
+- [215891](reports/2017/215891.md) Null pointer dereference in mrb_class — shopify-scripts — low — $800 — NULL Pointer Dereference
+- [218233](reports/2017/218233.md) Null pointer dereference in OP_ENTER — shopify-scripts — low — $800 — NULL Pointer Dereference
+- [242354](reports/2017/242354.md) Null pointer dereference with send/method_missing — shopify-scripts — - — $800 — NULL Pointer Dereference
+- [420115](reports/2019/420115.md) Crash in mrb_ary_push — shopify-scripts — - — $800 — NULL Pointer Dereference
+- [305973](reports/2019/305973.md) Inappropriately parsing HTTP response leads to PHP segment fault! — ibb — low — $500 — NULL Pointer Dereference
+- [1032086](reports/2020/1032086.md) csi-snapshot-controller crashes when processing VolumeSnapshot with non-existing PVC — kubernetes — medium — $500 — NULL Pointer Dereference
+- [217097](reports/2017/217097.md) SIGSEGV in mrb_vm_exec — shopify-scripts — - —  — NULL Pointer Dereference
+- [217083](reports/2017/217083.md) SIGSEGV in mrb_str_inum — shopify-scripts — - —  — NULL Pointer Dereference
+- [215447](reports/2017/215447.md) SIGSEGV in mrb_class — shopify-scripts — - —  — NULL Pointer Dereference
+- [214845](reports/2017/214845.md) SIGSEGV in mrb_vm_exec — shopify-scripts — - —  — NULL Pointer Dereference
+- [221287](reports/2017/221287.md) null pointer dereference in Sass::Eval::operator()(Sass::Map*) — libsass — high —  — NULL Pointer Dereference
+- [217747](reports/2017/217747.md) Information disclosure vulnerability on a DoD website — deptofdefense — low —  — NULL Pointer Dereference
+- [245221](reports/2017/245221.md) null pointer dereference and segfault in tile-count-merge — mapbox — high —  — NULL Pointer Dereference
+- [262665](reports/2019/262665.md) CVE-2017-5969: libxml2 when used in recover mode, allows remote attackers to cause a denial of service (NULL pointer dereference) — ibb — medium —  — NULL Pointer Dereference
+- [247027](reports/2019/247027.md) CVE-2017-10965: Null pointer dereference in Irssi <1.0.4  — ibb — high —  — NULL Pointer Dereference
+- [195688](reports/2019/195688.md) NULL Pointer Dereference while unserialize php object — ibb — medium —  — NULL Pointer Dereference
+- [335608](reports/2020/335608.md) Denial of Service: nghttp2 use of uninitialized pointer — nodejs — critical —  — NULL Pointer Dereference
+- [584757](reports/2020/584757.md) Null Pointer Dereference in phar_create_or_parse_filename — ibb — low —  — NULL Pointer Dereference
+- [798744](reports/2020/798744.md) Null Pointer Dereference in PHP Session Upload Progress — ibb — medium —  — NULL Pointer Dereference
+- [995699](reports/2021/995699.md) csi-snapshot-controller crashes when processing VolumeSnapshot with non-existing PVC — kubernetes — medium —  — NULL Pointer Dereference
+- [1340650](reports/2022/1340650.md) No Rate Limiting for Password Reset Email Leads to Email Flooding — upchieve — medium —  — NULL Pointer Dereference
+- [1688309](reports/2023/1688309.md) [MK8DX] Improper metadata parsing — nintendo — critical —  — NULL Pointer Dereference
+- [1540907](reports/2023/1540907.md) [WiiU/Switch] nullptr dereference in the ENL framework — nintendo — high —  — NULL Pointer Dereference
+- [2070810](reports/2023/2070810.md) Potential NULL dereference in libssh's sftp server — ibb — low —  — NULL Pointer Dereference
+- [2171309](reports/2023/2171309.md) NULL Pointer dereference in idn.c — curl — critical —  — NULL Pointer Dereference
+- [2559558](reports/2024/2559558.md) NULL dereference when encoding DN of x509 certificate — curl — low —  — NULL Pointer Dereference
+- [2958097](reports/2025/2958097.md) Null Pointer Dereference by Crafted Response from AI Model — brave — low —  — NULL Pointer Dereference
+- [3597359](reports/2026/3597359.md) NULL Pointer Dereference (DoS) in libcurl SFTP QUOTE command parsing due to missing return statement — curl — medium —  — NULL Pointer Dereference
+- [3736234](reports/2026/3736234.md) NULL pointer dereference in libcurl URL API redirect_url() with CURLU_DEFAULT_SCHEME — curl — none —  — NULL Pointer Dereference
+- [3736889](reports/2026/3736889.md) NULL pointer dereference in node:sqlite DatabaseSync#applyChangeset() via malformed SQLite changeset — nodejs — high —  — NULL Pointer Dereference
+- [3693636](reports/2026/3693636.md) wallet-rpc crash via malformed /gettransactions response (empty txs → vector::front() in check_tx_key / check_tx_proof) — monero — high —  — NULL Pointer Dereference
+- [3824331](reports/2026/3824331.md) Null Dereference in X509ToObject — nodejs — medium —  — NULL Pointer Dereference
+- [4150894](reports/2026/4150894.md) HTTP/2: cancelling one `respondWithFile()` download crashes the server (NULL dereference in `StreamPipe`) — nodejs — medium —  — NULL Pointer Dereference
+
 ## Insufficient Session Expiration (37)
 
 - [2123094](reports/2023/2123094.md) Argocd's web terminal session doesn't expire — ibb — medium — $2,540 — Insufficient Session Expiration
@@ -11842,45 +11890,6 @@
 - [3269777](reports/2025/3269777.md) Replayable Password Change Request Across Sessions. — malwarebytes — none —  — Insufficient Session Expiration
 - [4207136](reports/2026/4207136.md) Entity deletion can leave agency, advertiser, and publisher accounts active — revive_adserver — low —  — Insufficient Session Expiration
 - [4246282](reports/2026/4246282.md) Removed lemlist team member retains API read/write access via JWTs issued before removal — lemlist — medium —  — Insufficient Session Expiration
-
-## NULL Pointer Dereference (36)
-
-- [2585375](reports/2024/2585375.md) important: Apache HTTP Server: Crash resulting in Denial of Service in mod_proxy via a malicious request (CVE-2024-38477) — ibb — high — $4,920 — NULL Pointer Dereference
-- [2526041](reports/2024/2526041.md) CVE-2024-35200 in nginx — ibb — medium — $2,600 — NULL Pointer Dereference
-- [621308](reports/2019/621308.md) NULL pointer dereference in `mrb_check_frozen` — shopify-scripts — - — $1,000 — NULL Pointer Dereference
-- [214681](reports/2017/214681.md) Null pointer dereference in ary_concat  — shopify-scripts — low — $800 — NULL Pointer Dereference
-- [215891](reports/2017/215891.md) Null pointer dereference in mrb_class — shopify-scripts — low — $800 — NULL Pointer Dereference
-- [218233](reports/2017/218233.md) Null pointer dereference in OP_ENTER — shopify-scripts — low — $800 — NULL Pointer Dereference
-- [242354](reports/2017/242354.md) Null pointer dereference with send/method_missing — shopify-scripts — - — $800 — NULL Pointer Dereference
-- [420115](reports/2019/420115.md) Crash in mrb_ary_push — shopify-scripts — - — $800 — NULL Pointer Dereference
-- [305973](reports/2019/305973.md) Inappropriately parsing HTTP response leads to PHP segment fault! — ibb — low — $500 — NULL Pointer Dereference
-- [1032086](reports/2020/1032086.md) csi-snapshot-controller crashes when processing VolumeSnapshot with non-existing PVC — kubernetes — medium — $500 — NULL Pointer Dereference
-- [217097](reports/2017/217097.md) SIGSEGV in mrb_vm_exec — shopify-scripts — - —  — NULL Pointer Dereference
-- [217083](reports/2017/217083.md) SIGSEGV in mrb_str_inum — shopify-scripts — - —  — NULL Pointer Dereference
-- [215447](reports/2017/215447.md) SIGSEGV in mrb_class — shopify-scripts — - —  — NULL Pointer Dereference
-- [214845](reports/2017/214845.md) SIGSEGV in mrb_vm_exec — shopify-scripts — - —  — NULL Pointer Dereference
-- [221287](reports/2017/221287.md) null pointer dereference in Sass::Eval::operator()(Sass::Map*) — libsass — high —  — NULL Pointer Dereference
-- [217747](reports/2017/217747.md) Information disclosure vulnerability on a DoD website — deptofdefense — low —  — NULL Pointer Dereference
-- [245221](reports/2017/245221.md) null pointer dereference and segfault in tile-count-merge — mapbox — high —  — NULL Pointer Dereference
-- [262665](reports/2019/262665.md) CVE-2017-5969: libxml2 when used in recover mode, allows remote attackers to cause a denial of service (NULL pointer dereference) — ibb — medium —  — NULL Pointer Dereference
-- [247027](reports/2019/247027.md) CVE-2017-10965: Null pointer dereference in Irssi <1.0.4  — ibb — high —  — NULL Pointer Dereference
-- [195688](reports/2019/195688.md) NULL Pointer Dereference while unserialize php object — ibb — medium —  — NULL Pointer Dereference
-- [335608](reports/2020/335608.md) Denial of Service: nghttp2 use of uninitialized pointer — nodejs — critical —  — NULL Pointer Dereference
-- [584757](reports/2020/584757.md) Null Pointer Dereference in phar_create_or_parse_filename — ibb — low —  — NULL Pointer Dereference
-- [798744](reports/2020/798744.md) Null Pointer Dereference in PHP Session Upload Progress — ibb — medium —  — NULL Pointer Dereference
-- [995699](reports/2021/995699.md) csi-snapshot-controller crashes when processing VolumeSnapshot with non-existing PVC — kubernetes — medium —  — NULL Pointer Dereference
-- [1340650](reports/2022/1340650.md) No Rate Limiting for Password Reset Email Leads to Email Flooding — upchieve — medium —  — NULL Pointer Dereference
-- [1688309](reports/2023/1688309.md) [MK8DX] Improper metadata parsing — nintendo — critical —  — NULL Pointer Dereference
-- [1540907](reports/2023/1540907.md) [WiiU/Switch] nullptr dereference in the ENL framework — nintendo — high —  — NULL Pointer Dereference
-- [2070810](reports/2023/2070810.md) Potential NULL dereference in libssh's sftp server — ibb — low —  — NULL Pointer Dereference
-- [2171309](reports/2023/2171309.md) NULL Pointer dereference in idn.c — curl — critical —  — NULL Pointer Dereference
-- [2559558](reports/2024/2559558.md) NULL dereference when encoding DN of x509 certificate — curl — low —  — NULL Pointer Dereference
-- [2958097](reports/2025/2958097.md) Null Pointer Dereference by Crafted Response from AI Model — brave — low —  — NULL Pointer Dereference
-- [3597359](reports/2026/3597359.md) NULL Pointer Dereference (DoS) in libcurl SFTP QUOTE command parsing due to missing return statement — curl — medium —  — NULL Pointer Dereference
-- [3736234](reports/2026/3736234.md) NULL pointer dereference in libcurl URL API redirect_url() with CURLU_DEFAULT_SCHEME — curl — none —  — NULL Pointer Dereference
-- [3736889](reports/2026/3736889.md) NULL pointer dereference in node:sqlite DatabaseSync#applyChangeset() via malformed SQLite changeset — nodejs — high —  — NULL Pointer Dereference
-- [3693636](reports/2026/3693636.md) wallet-rpc crash via malformed /gettransactions response (empty txs → vector::front() in check_tx_key / check_tx_proof) — monero — high —  — NULL Pointer Dereference
-- [3824331](reports/2026/3824331.md) Null Dereference in X509ToObject — nodejs — medium —  — NULL Pointer Dereference
 
 ## Information Exposure Through Directory Listing (36)
 
@@ -11959,7 +11968,7 @@
 - [3770768](reports/2026/3770768.md) [Switch] Remote stack buffer overflow in the LDN/LP2P DHCP server leads to control-flow hijack — nintendo — high —  — Stack Overflow
 - [3891319](reports/2026/3891319.md) Stack buffer overflow in 9 of 10 Connector/ODBC catalog functions via unbounded name — mariadb — medium —  — Stack Overflow
 
-## Information Exposure Through an Error Message (33)
+## Information Exposure Through an Error Message (34)
 
 - [460545](reports/2019/460545.md) information disclosure of secret_key_base via encoding charcters — gitlab — high — $3,500 — Information Exposure Through an Error Message
 - [1916583](reports/2023/1916583.md) Authenticated but unauthorized users may enumerate Application names via the API — ibb — medium — $2,400 — Information Exposure Through an Error Message
@@ -11994,6 +12003,7 @@
 - [2748003](reports/2024/2748003.md) Lack of rate limiting in https://███/PKI/PassReset.aspx leads to PII disclosure and potential account takeover — deptofdefense — critical —  — Information Exposure Through an Error Message
 - [3403450](reports/2025/3403450.md) Information Disclosure via Verbose Error Messages — revive_adserver — medium —  — Information Exposure Through an Error Message
 - [4040149](reports/2026/4040149.md) wlc: Project-wide download fails part-way and leaves stale archives on disk; filesystem errors surface as raw Python tracebacks. — weblate — low —  — Information Exposure Through an Error Message
+- [3966924](reports/2026/3966924.md) Proxy credentials disclosed in ERR_PROXY_INVALID_CONFIG error messages (incomplete fix for CVE-2026-48615) — nodejs — medium —  — Information Exposure Through an Error Message
 
 ## Resource Injection (33)
 
@@ -13206,6 +13216,11 @@
 - [3584865](reports/2026/3584865.md) In curl's SASL OAUTHBEARER authentication, including the SOH character (0x01) in the username corrupts the message structure. — curl — medium —  — Improper Neutralization of Value Delimiters
 - [3708482](reports/2026/3708482.md) wcurl treats some URL operands after -- as curl options — curl — medium —  — Improper Neutralization of Value Delimiters
 
+## Reachable Assertion (2)
+
+- [3546390](reports/2026/3546390.md) Assertion error in node_url.cc via malformed URL format leads to Node.js crash — nodejs — medium —  — Reachable Assertion
+- [4150893](reports/2026/4150893.md) HTTP/2: remote abort, `CHECK_EQ(current_nghttp2_memory_, 0)` in `~Http2Session()` — nodejs — high —  — Reachable Assertion
+
 ## Incorrect Comparison (2)
 
 - [3646914](reports/2026/3646914.md) ignoring 'options' when doing connection reuse — curl — - —  — Incorrect Comparison
@@ -13406,10 +13421,6 @@
 
 - [3584491](reports/2026/3584491.md) LM Challenge-Response Hash Always Sent in SMB Authentication — curl — medium —  — Reversible One-Way Hash
 
-## Reachable Assertion (1)
-
-- [3546390](reports/2026/3546390.md) Assertion error in node_url.cc via malformed URL format leads to Node.js crash — nodejs — medium —  — Reachable Assertion
-
 ## Missing Release of Memory after Effective Lifetime (1)
 
 - [3531737](reports/2026/3531737.md) Memory leak in Node.js HTTP/2 server via WINDOW_UPDATE on stream 0 leads to resource exhaustion — nodejs — medium —  — Missing Release of Memory after Effective Lifetime
@@ -13485,3 +13496,7 @@
 ## ASI04: Agentic Supply Chain Vulnerabilities (1)
 
 - [3949474](reports/2026/3949474.md) Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (build-branch.yml) — duckduckgo — low —  — ASI04: Agentic Supply Chain Vulnerabilities
+
+## Uncaught Exception (1)
+
+- [4150898](reports/2026/4150898.md) zlib: a pending `params()` plus `destroy()` throws an uncatchable `ERR_INTERNAL_ASSERTION` — nodejs — low —  — Uncaught Exception

@@ -67,3 +67,7 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 ## 2026-12-11 run additions
 - Multi-model review loops: GPT-6.2 over-reports and causes orchestrator over-architecture; use gpt-6.2-astra only for 3-way initial design consult, gpt-6.1-sol (fallback gpt-6-sol daybreak) in review loops, Neon orchestrating ([post](../posts/DevDacian/2026-12-10-2130912964387701161.md)).
 - "Private known issue" closures need evidence ([post](../posts/DevDacian/2026-12-10-2130941161212981314.md), [post](../posts/DevDacian/2026-12-10-2130947208925384893.md)).
+
+## 2026-12-13 run additions
+
+- Model-choice note for smart-contract auditing: OpenAI models have highest cyber refusal rates; gpt-6-sol outperformed by deepseek-v4.1-flash; recommends Opus-5.5 (CVP), Google Neon, or top open models. [post](../posts/DevDacian/2026-12-13-2131956802061574641.md). Takeaway: measure refusal rate per model on your own audit corpus before routing work.
