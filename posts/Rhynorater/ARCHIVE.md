@@ -1,11 +1,42 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 443
-- Conversations/threads: 342
+- Posts in this file: 444
+- Conversations/threads: 343
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · Lol, imagine doing this to Ian freaking Carroll. Holy crap. https://files.com is cooked. https://twi
+
+
+### Post — @Rhynorater — 2026-12-12 15:03 UTC (2026-12-12 16:03 WAT)
+
+- URL: https://x.com/Rhynorater/status/2131766854637031829
+- Metrics (at fetch): not returned
+
+> Lol, imagine doing this to Ian freaking Carroll. Holy crap. https://files.com is cooked. https://twitter.com/iangcarroll/status/2131584037429059629
+
+**Links in post:** https://files.com, https://twitter.com/iangcarroll/status/2131584037429059629
+
+**Quoted post (full text):**
+
+    #### Quoted post — @iangcarroll — 2026-12-12 02:56 UTC (2026-12-12 03:56 WAT)
+    
+    - URL: https://x.com/iangcarroll/status/2131584037429059629
+    - Metrics (at fetch): not returned
+    
+    > The https://files.com bug bounty program is laughably bad. The CEO ”Kevin" personally replies to all of the reports and is not qualified.
+    >
+    > We sent them a critical issue and after fixing it he just replied with AI slop that we should be thankful he does not N/A us. 🫠 https://twitter.com/moamenmahmodd/status/2131515421505277978
+    
+    **Links in post:** https://files.com, https://twitter.com/moamenmahmodd/status/2131515421505277978
+    
+    **Quoted post** 2131515421505277978: not readable via the API (deleted, private, or withheld).
+    
 
 
 ---

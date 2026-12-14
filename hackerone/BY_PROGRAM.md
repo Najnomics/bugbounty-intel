@@ -9770,7 +9770,7 @@
 - [30787](reports/2015/30787.md) PHP reveals potentially sensitive information via certain HTTP requests that contain specific QUERY strings. — localize — - —  — 
 - [31255](reports/2015/31255.md) files likes of README.md is public — localize — - —  — Information Disclosure
 
-## basecamp (60)
+## basecamp (61)
 
 - [982291](reports/2020/982291.md) HEY.com email stored XSS — basecamp — critical — $5,000 — Cross-site Scripting (XSS) - Stored
 - [1010132](reports/2020/1010132.md) Possible DOM XSS on app.hey.com — basecamp — high —  — Cross-site Scripting (XSS) - DOM
@@ -9832,6 +9832,7 @@
 - [4151790](reports/2026/4151790.md) Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev — basecamp — low —  — Information Disclosure
 - [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
 - [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
+- [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
 
 ## ibm (58)
 
@@ -12346,6 +12347,21 @@
 - [158757](reports/2016/158757.md) Cross site scripting  — deriv — - — $75 — Cross-site Scripting (XSS) - Generic
 - [297198](reports/2018/297198.md) Leaking Referrer in Reset Password Link — deriv — low — $50 — Violation of Secure Design Principles
 
+## impresscms (12)
+
+- [1035976](reports/2020/1035976.md) Slack server disclose h1 private issue report — impresscms — low —  — Authentication Bypass Using an Alternate Path or Channel
+- [1049040](reports/2020/1049040.md) Download full backup and Cross site scripting  — impresscms — high —  — Cross-site Scripting (XSS) - Reflected
+- [1039325](reports/2021/1039325.md) Other misconfiguration on Slack Server — impresscms — critical —  — Authentication Bypass Using an Alternate Path or Channel
+- [983710](reports/2021/983710.md) SQL injection when configuring a database  — impresscms — low —  — SQL Injection
+- [1331281](reports/2021/1331281.md) Stored XSS on 1.4.0 — impresscms — medium —  — Cross-site Scripting (XSS) - Stored
+- [1081986](reports/2022/1081986.md) Potential Authentication Bypass through "autologin" feature — impresscms — low —  — 
+- [1081878](reports/2022/1081878.md) Arbitrary File Deletion via Path Traversal in image-edit.php — impresscms — medium —  — Path Traversal
+- [1081137](reports/2022/1081137.md) Incorrect Authorization Checks in /include/findusers.php — impresscms — medium —  — Incorrect Authorization
+- [1081145](reports/2022/1081145.md) SQL Injection through /include/findusers.php — impresscms — critical —  — SQL Injection
+- [1506129](reports/2023/1506129.md) SQL Injection in version 1.4.3 and below — impresscms — high —  — SQL Injection
+- [1096123](reports/2023/1096123.md) CSRF to XSS in /htdocs/modules/system/admin.php — impresscms — medium —  — Cross-Site Request Forgery (CSRF)
+- [1051395](reports/2026/1051395.md) Reflected XSS in ImpressCMS 1.4.1 — impresscms — medium —  — Cross-site Scripting (XSS) - Reflected
+
 ## metamask (12)
 
 - [1523651](reports/2022/1523651.md) Public Postman Api Collection Leaks Internal access to https://assets-paris-dev.codefi.network/  — metamask — medium — $500 — Insecure Storage of Sensitive Information
@@ -12472,20 +12488,6 @@
 - [843421](reports/2020/843421.md) Hyperlink Injection on Email Invitation — helium — low — $50 — Open Redirect
 - [974892](reports/2020/974892.md) Race Condition of Transfer data Credits to Organization Leads to Add Extra free Data Credits to the Organization — helium — medium — $250 — Business Logic Errors
 - [1055823](reports/2021/1055823.md) SSRF By adding a custom integration on console.helium.com — helium — high —  — Server-Side Request Forgery (SSRF)
-
-## impresscms (11)
-
-- [1035976](reports/2020/1035976.md) Slack server disclose h1 private issue report — impresscms — low —  — Authentication Bypass Using an Alternate Path or Channel
-- [1049040](reports/2020/1049040.md) Download full backup and Cross site scripting  — impresscms — high —  — Cross-site Scripting (XSS) - Reflected
-- [1039325](reports/2021/1039325.md) Other misconfiguration on Slack Server — impresscms — critical —  — Authentication Bypass Using an Alternate Path or Channel
-- [983710](reports/2021/983710.md) SQL injection when configuring a database  — impresscms — low —  — SQL Injection
-- [1331281](reports/2021/1331281.md) Stored XSS on 1.4.0 — impresscms — medium —  — Cross-site Scripting (XSS) - Stored
-- [1081986](reports/2022/1081986.md) Potential Authentication Bypass through "autologin" feature — impresscms — low —  — 
-- [1081878](reports/2022/1081878.md) Arbitrary File Deletion via Path Traversal in image-edit.php — impresscms — medium —  — Path Traversal
-- [1081137](reports/2022/1081137.md) Incorrect Authorization Checks in /include/findusers.php — impresscms — medium —  — Incorrect Authorization
-- [1081145](reports/2022/1081145.md) SQL Injection through /include/findusers.php — impresscms — critical —  — SQL Injection
-- [1506129](reports/2023/1506129.md) SQL Injection in version 1.4.3 and below — impresscms — high —  — SQL Injection
-- [1096123](reports/2023/1096123.md) CSRF to XSS in /htdocs/modules/system/admin.php — impresscms — medium —  — Cross-Site Request Forgery (CSRF)
 
 ## krisp (11)
 

@@ -1,11 +1,43 @@
 # @Swartz068 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 70
-- Conversations/threads: 51
+- Posts in this file: 71
+- Conversations/threads: 52
 - Oldest post captured: 2024-12-30
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · @ZarxhNebula [pic.x.com/I2TLArdzXI]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1464269739052650496 — 2026-12-12 13:39 UTC (2026-12-12 14:39 WAT)
+
+- URL: https://x.com/1464269739052650496/status/2131745861554393265
+- Metrics (at fetch): not returned
+
+> i badly want to find a bug❌️
+>
+>  i want to know their entire digital footprint ✅️
+>
+> Finding a bug is cool but understanding an entire company's digital footprint?
+>
+> Thts obsession mate
+
+
+### Post — @Swartz068 — 2026-12-12 15:04 UTC (2026-12-12 16:04 WAT)
+
+- URL: https://x.com/Swartz068/status/2131767167926571060
+- Metrics (at fetch): not returned
+
+> @ZarxhNebula [pic.x.com/I2TLArdzXI]
+
+**Media:**
+- animated_gif:  — no alt text provided by author
 
 
 ---

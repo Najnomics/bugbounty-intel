@@ -1,11 +1,58 @@
 # @Assass1nmarcos — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 144
-- Conversations/threads: 110
+- Posts in this file: 146
+- Conversations/threads: 111
 - Oldest post captured: 2018-11-24
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Thread · The product whose entire job is finding bugs like this shipped a pre-auth CVSS 10.0 in its own API, 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @Assass1nmarcos — 2026-12-14 00:22 UTC (2026-12-14 01:22 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2132270041064497220
+- Metrics (at fetch): bookmark 22, impression 1494, like 36, quote 0, reply 1, retweet 2
+
+> The product whose entire job is finding bugs like this shipped a pre-auth CVSS 10.0 in its own API, and our in-development tool found it from a single domain with no one pointing the way.
+>
+> Blog Link: https://breachquill.com/blog/ai-assisted-guid-to-root/
+>
+> CC: @ThisIsDK999 https://twitter.com/i/status/2132269423855837266
+
+**Links in post:** https://breachquill.com/blog/ai-assisted-guid-to-root/, https://twitter.com/i/status/2132269423855837266
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2103515880810479616 — 2026-12-14 00:20 UTC (2026-12-14 01:20 WAT)
+    
+    - URL: https://x.com/2103515880810479616/status/2132269423855837266
+    - Metrics (at fetch): bookmark 70, impression 4485, like 48, quote 4, reply 0, retweet 4
+    
+    > We scanned the scanner.
+    >
+    > One domain, no hints. Our in-dev AI offensive tool found an unauth CVSS 10.0 in a vuln scanner's own hidden API, root in under 4h, then a 2nd cloud account. $10k bounty.
+    >
+    > Blog:
+    > https://breachquill.com/blog/ai-assisted-guid-to-root/
+    
+    **Links in post:** https://breachquill.com/blog/ai-assisted-guid-to-root/
+    
+
+
+### Thread part 2 — @Assass1nmarcos — 2026-12-14 00:24 UTC (2026-12-14 01:24 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2132270529835155771
+- Metrics (at fetch): bookmark 1, impression 209, like 0, quote 0, reply 0, retweet 0
+
+> @ThisIsDK999 Feedback and queries are welcome. Wrote this blog after two years, I think, so there's probably a lot of room for improvement.
 
 
 ---

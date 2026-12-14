@@ -1,11 +1,48 @@
 # @brandon_shi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 71
-- Conversations/threads: 71
+- Posts in this file: 74
+- Conversations/threads: 73
 - Oldest post captured: 2021-06-04
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Post · had some pretty bad performances in recent contests, but oh well i guess it's time to wrap up the ye
+
+
+### Post — @brandon_shi — 2026-12-13 14:16 UTC (2026-12-13 15:16 WAT)
+
+- URL: https://x.com/brandon_shi/status/2132117476213497958
+- Metrics (at fetch): not returned
+
+> had some pretty bad performances in recent contests, but oh well i guess it's time to wrap up the year anyway. will dedicate the rest of year to private works and side projects. this year has been pretty good, had many good results anyway.
+
+
+---
+
+## 2026-12-12 · Thread · 😂 [pic.x.com/VtI06mF2TD]
+
+
+### Post — @brandon_shi — 2026-12-12 13:01 UTC (2026-12-12 14:01 WAT)
+
+- URL: https://x.com/brandon_shi/status/2131736210645406160
+- Metrics (at fetch): not returned
+
+> 😂 [pic.x.com/VtI06mF2TD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZVyxZAbIAApdYp.jpg — no alt text provided by author
+
+
+### Thread part 2 — @brandon_shi — 2026-12-13 03:54 UTC (2026-12-13 04:54 WAT)
+
+- URL: https://x.com/brandon_shi/status/2131960905160384759
+- Metrics (at fetch): not returned
+
+> @4gontuk fine tuning a model😂
 
 
 ---

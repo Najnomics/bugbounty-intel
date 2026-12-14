@@ -4,6 +4,13 @@ _30 advisories, captured 2026-11-11 (WAT), updated 2026-11-18 (WAT) from GitHub 
 
 | Published | GHSA | CVE | Severity | Repo | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | [GHSA-fg6x-vrrf-7qff](advisories/ghsa-fg6x-vrrf-7qff.md) |  | medium | hyperledger/besu | Peers can crash Besu with OutOfMemoryError by sending EIP-7702 transactions with oversized |
+| 2026-12-14 | [GHSA-wjfv-gwxv-g7m5](advisories/ghsa-wjfv-gwxv-g7m5.md) |  | medium | hyperledger/besu | Denial of service via decimal rendering of a multi-megabyte typed-transaction chainId |
+| 2026-12-14 | [GHSA-qxg3-c2vr-hr22](advisories/ghsa-qxg3-c2vr-hr22.md) |  | high | hyperledger/besu | Unrecoverable IBFT Commit Seals Can Stall Consensus Rounds |
+| 2026-12-14 | [GHSA-p4r9-732h-pw8w](advisories/ghsa-p4r9-732h-pw8w.md) |  | medium | hyperledger/besu | Pre-frame EIP-2930 access-list processing builds attacker-influenced Java hash collections |
+| 2026-12-14 | [GHSA-jqf5-9p33-vgxw](advisories/ghsa-jqf5-9p33-vgxw.md) |  | medium | hyperledger/besu | Zero-length MODEXP call copies its full input buffer, letting one transaction stall block  |
+| 2026-12-14 | [GHSA-fvwf-7qx3-fwrj](advisories/ghsa-fvwf-7qx3-fwrj.md) |  | low | hyperledger/besu | trace_filter has no cap on fromAddress/toAddress, allowing unauthenticated CPU exhaustion |
+| 2026-12-14 | [GHSA-xgjc-g2f5-r2pq](advisories/ghsa-xgjc-g2f5-r2pq.md) |  | medium | hyperledger/besu | Offline-computable hash collisions in EIP-1153 transient storage keys allow CPU-amplificat |
 | 2026-12-06 | [BN254 security warning](advisories/bn254-security-warning-2026-12-06.md) | — | advisory | ethereum / ZK ecosystem | BN254 (alt_bn128) should be treated as insecure vs classical attackers; Tornado Cash users advised to withdraw |
 | 2026-12-01 | [GHSA-mjxq-g4r3-cvjf](advisories/ghsa-mjxq-g4r3-cvjf.md) |  | low | vyperlang/vyper | Bounded ABI memory decode loads dynamic offsets before bounds check, allowing a gas-capped |
 | 2026-11-18 | [GHSA-2vfg-f2fr-2jrv](advisories/ghsa-2vfg-f2fr-2jrv.md) |  | low | hyperledger/besu | IBFT/QBFT: a consensus message whose signature does not recover throws NullPointerExceptio |

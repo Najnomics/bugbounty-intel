@@ -1,11 +1,34 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 175
-- Conversations/threads: 139
+- Posts in this file: 176
+- Conversations/threads: 140
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · @h0mbre_ Bruh the hugging face openai incident happened 5 months ago and it feels like 5 years ago 😭
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @h0mbre_ — 2026-12-12 17:38 UTC (2026-12-12 18:38 WAT)
+
+- URL: https://x.com/h0mbre_/status/2131805960259989876
+- Metrics (at fetch): not returned
+
+> opus 4.6 was released 10 months ago, it feels like 5 years ago.
+
+
+### Post — @farazsth98 — 2026-12-12 18:14 UTC (2026-12-12 19:14 WAT)
+
+- URL: https://x.com/farazsth98/status/2131815034250723535
+- Metrics (at fetch): not returned
+
+> @h0mbre_ Bruh the hugging face openai incident happened 5 months ago and it feels like 5 years ago 😭
 
 
 ---

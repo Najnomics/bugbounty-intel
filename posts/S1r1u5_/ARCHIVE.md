@@ -1,11 +1,240 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 593
-- Conversations/threads: 452
+- Posts in this file: 601
+- Conversations/threads: 458
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Post · hunch says this is not about a vulnerability 👀 https://twitter.com/calif_io/status/21321751984558121
+
+
+### Post — @S1r1u5_ — 2026-12-13 19:24 UTC (2026-12-13 20:24 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132194964042101039
+- Metrics (at fetch): not returned
+
+> hunch says this is not about a vulnerability 👀 https://twitter.com/calif_io/status/2132175198455812146
+
+**Links in post:** https://twitter.com/calif_io/status/2132175198455812146
+
+**Quoted post (full text):**
+
+    #### Quoted post — @calif_io — 2026-12-13 18:05 UTC (2026-12-13 19:05 WAT)
+    
+    - URL: https://x.com/calif_io/status/2132175198455812146
+    - Metrics (at fetch): not returned
+    
+    > b99b9f5e05cbd510f443ddda3223f1018747c7716270da559b7fb78cbf9a6460
+    
+
+
+---
+
+## 2026-12-13 · Post · this is how anthropic might've felt the first time when they first got hands on mythos and used it f
+
+
+### Post — @S1r1u5_ — 2026-12-13 17:23 UTC (2026-12-13 18:23 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132164609985667157
+- Metrics (at fetch): not returned
+
+> this is how anthropic might've felt the first time when they first got hands on mythos and used it for offensive stuff.
+
+
+---
+
+## 2026-12-13 · Post · &gt;And we have even bigger news to share soon.
+
+
+### Post — @S1r1u5_ — 2026-12-13 05:28 UTC (2026-12-13 06:28 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131984545247617521
+- Metrics (at fetch): bookmark 3, impression 659, like 18, quote 0, reply 0, retweet 0
+
+> &gt;And we have even bigger news to share soon.
+>
+> hmm, which lab calif going to? https://twitter.com/calif_io/status/2131890952575078830
+
+**Links in post:** https://twitter.com/calif_io/status/2131890952575078830
+
+**Quoted post (full text):**
+
+    #### Quoted post — @calif_io — 2026-12-12 23:16 UTC (2026-12-13 00:16 WAT)
+    
+    - URL: https://x.com/calif_io/status/2131890952575078830
+    - Metrics (at fetch): bookmark 27, impression 8650, like 115, quote 4, reply 8, retweet 11
+    
+    > 2026 has been amazing!
+    >
+    > Our leaders sat down with @BusinessInsider to look back on what we've accomplished this year. We've come a long way.
+    >
+    > https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12?gift-id=n0Mh58M6d5VsbnbYJN1OWQ
+    >
+    > Archive link: https://archive.is/vtSPE
+    >
+    > We hacked just about everything worth hacking. We've got enough unpublished results to keep us busy through next spring. And we've got more elite hackers joining the team.
+    >
+    > We made the front pages of The New York Times, The Wall Street Journal, the BBC, and The Times. We even made it onto Fox News.
+    >
+    > Business is on fire, too. Demand grew by 350%. Signing million-dollar contracts has become routine. We just closed a $30 million deal. And we have even bigger news to share soon.
+    >
+    > Our plans for 2027 are even more ambitious. Come join us and help defend the world.
+    
+    **Links in post:** https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12?gift-id=n0Mh58M6d5VsbnbYJN1OWQ, https://archive.is/vtSPE
+    
+
+
+---
+
+## 2026-12-12 · Thread · unfortunately all these forks aren’t frontier and seems usually benchmark-maxxed, apart from twitter
+
+
+### Post — @S1r1u5_ — 2026-12-12 14:12 UTC (2026-12-12 15:12 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131754131174150593
+- Metrics (at fetch): not returned
+
+> unfortunately all these forks aren’t frontier and seems usually benchmark-maxxed, apart from twitter vibes never saw these models performing well. https://twitter.com/gavinsbaker/status/2131751414070419816
+
+**Links in post:** https://twitter.com/gavinsbaker/status/2131751414070419816
+
+**Quoted post (full text):**
+
+    #### Quoted post — @340387261 — 2026-12-12 14:01 UTC (2026-12-12 15:01 WAT)
+    
+    - URL: https://x.com/340387261/status/2131751414070419816
+    - Metrics (at fetch): not returned
+    
+    > Open-source AI is essential for cybersecurity.
+    >
+    > Forge-Cyber-1 from @FireworksAI_HQ has frontier performance at 4% of the cost.
+    >
+    > Frontier models are increasingly cost-prohibitive given the sheer required token volume so this is important for keeping America safe. [pic.x.com/vFsnMoKLJo]
+    
+    **Media:**
+    - media `3_2131750894576300034` (details not returned by the API)
+    - media `3_2131750894597271554` (details not returned by the API)
+    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-12 16:28 UTC (2026-12-12 17:28 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131788275010716011
+- Metrics (at fetch): not returned
+
+> @msuiche agree! i just find it weird to see claims comparing with frontier
+
+
+### Thread part 3 — @S1r1u5_ — 2026-12-13 05:00 UTC (2026-12-13 06:00 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131977609303220306
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 0, retweet 0
+
+> @XorNinja 😁
+
+
+---
+
+## 2026-12-13 · Post · @calif_io @BusinessInsider incredible stuff!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @calif_io — 2026-12-12 23:16 UTC (2026-12-13 00:16 WAT)
+
+- URL: https://x.com/calif_io/status/2131890952575078830
+- Metrics (at fetch): bookmark 27, impression 8650, like 115, quote 4, reply 8, retweet 11
+
+> 2026 has been amazing!
+>
+> Our leaders sat down with @BusinessInsider to look back on what we've accomplished this year. We've come a long way.
+>
+> https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12?gift-id=n0Mh58M6d5VsbnbYJN1OWQ
+>
+> Archive link: https://archive.is/vtSPE
+>
+> We hacked just about everything worth hacking. We've got enough unpublished results to keep us busy through next spring. And we've got more elite hackers joining the team.
+>
+> We made the front pages of The New York Times, The Wall Street Journal, the BBC, and The Times. We even made it onto Fox News.
+>
+> Business is on fire, too. Demand grew by 350%. Signing million-dollar contracts has become routine. We just closed a $30 million deal. And we have even bigger news to share soon.
+>
+> Our plans for 2027 are even more ambitious. Come join us and help defend the world.
+
+**Links in post:** https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12?gift-id=n0Mh58M6d5VsbnbYJN1OWQ, https://archive.is/vtSPE
+
+
+### Post — @S1r1u5_ — 2026-12-13 02:37 UTC (2026-12-13 03:37 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131941440087560267
+- Metrics (at fetch): bookmark 0, impression 254, like 1, quote 0, reply 0, retweet 0
+
+> @calif_io @BusinessInsider incredible stuff!
+
+
+---
+
+## 2026-12-12 · Post · > But we have a lot of problems in AI safety, and our attention and resources are zero-sum. AI misus
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-12 16:30 UTC (2026-12-12 17:30 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2131788849957462251
+- Metrics (at fetch): not returned
+
+> > But we have a lot of problems in AI safety, and our attention and resources are zero-sum. AI misuse and AI weaponization risks and damages are empirically on track to be an enormous issue, as are (imo) issues of social inequality, wealth inequality, disruption to education, etc. Misalignment issues, less so. If we're not willing to let data guide our attention matrices, what are we even doing?
+>
+> hard agree on this
+
+**Links in post:** https://twitter.com/joshua_saxe/status/2131781563612365116
+
+**Quoted post (full text):**
+
+    #### Quoted post — @joshua_saxe — 2026-12-12 16:01 UTC (2026-12-12 17:01 WAT)
+    
+    - URL: https://x.com/joshua_saxe/status/2131781563612365116
+    - Metrics (at fetch): not returned
+    
+    > Responding to some pushback I've gotten:
+    >
+    > A) My takeaway from reading Bostrom's Superintelligence and Yudkowsky/Soares was that as we get models that surpass our intellectual capabilities to the point of illegibility, we'd be tempted to put them in positions of dangerous control.
+    >
+    > B) Because these models will have been trained via RL, their true goals risk misalignment with human moral common sense; furthermore, to the extent we try to penalize their anti-social behavior, they risk learning to deceive us. All this risk, if realized, will cash out as harm and damages, possibly to a catastrophic degree.
+    >
+    > I actually don't dispute that any of this is possible *in principle*. But I think in ordering our safety priorities, we're now in a position to be grounded and empirical.
+    >
+    > 1) We have many millions of deployed agents today that match the criteria above. They're
+    >
+    > a) capable of solving superhuman math, security, and coding problems,
+    >
+    > b) deployed autonomously, in that engineers leave them overpermissioned and running for days, and
+    >
+    > c) trained with RL, often with poorly constructed environments and messily designed incentives.
+    >
+    > 2) We're not, empirically, observing the outcomes that I would have predicted from reading Bostrom's book in the 2010s! Or that I would have predicted had I read Yudkowsky's work in the 2010s! They're not behaving as expected!  And this at the scale of millions of agents running core Internet infrastructure!
+    >
+    > 3) This doesn't mean that in principle we couldn't see catastrophic misalignment in the future. But it *does* mean that we should update our distribution of concern.
+    >
+    > 4) We have pretty good methods for AI control today. We should make sure they're implemented, especially in highly sensitive situations.
+    >
+    > 5) We should take particular care when we're *not* implementing them on purpose (e.g., the unguardrailed / non-fully-safety-posttrained experiments that went awry in the OAI/HF incident).
+    >
+    > 6) But we have a lot of problems in AI safety, and our attention and resources are zero-sum. AI misuse and AI weaponization risks and damages are empirically on track to be an enormous issue, as are (imo) issues of social inequality, wealth inequality, disruption to education, etc. Misalignment issues, less so. If we're not willing to let data guide our attention matrices, what are we even doing?
+    >
+    > Full Substack piece: https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main
+    
+    **Links in post:** https://twitter.com/joshua_saxe/status/2131477896707362877, https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main
+    
+    **Quoted post** 2131477896707362877: not readable via the API (deleted, private, or withheld).
+    
 
 
 ---

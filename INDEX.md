@@ -2,6 +2,14 @@
 
 Generated 11 Nov 2026 (WAT), Telegram sources added 12 Nov 2026 (Africa/Lagos). Every link points to a file inside this repo that holds **full verbatim text** — no X or Telegram access needed.
 
+## Daily update — 14 December 2026 (Africa/Lagos)
+
+- **X:** +120 new verbatim posts in 84 root files (mostly @mdp_sec replies). Highlights: [BreachQuill $10k unauth SOAP command-injection → cross-account cloud (@Assass1nmarcos)](posts/Assass1nmarcos/2026-12-14-2132270041064497220.md), [$5k unauth MCP-server auth bypass](posts/mdp_sec/2026-12-13-2132207680638857497.md), [BBHunt "rebuilt my AI bug hunter" scale writeup](posts/mdp_sec/2026-12-14-2132319707479093665.md), [dup-age / scope-diff data](posts/mdp_sec/2026-12-13-2132245429475766507.md). Backfill +124 (mikio815 75, SLCyberSec 49 timeline cursors).
+- **Telegram:** defendor_eng +4 (2456–2459: [Guardian 59% update-review Crit/High](writeups/telegram-defendor_eng/guardianaudits-59pct-contract-update-reviews-critical-or-high-thread.md), [Certora Lusterna Lean proofs](writeups/telegram-defendor_eng/lusterna-solana-formal-verification-lean-2fce68b6.md), [Anthropic LLM logic bugs](writeups/telegram-defendor_eng/research-finding-logic-bugs-55ebc65a.md), [osec.io Solana CPI verification](writeups/telegram-defendor_eng/formally-verifying-solana-cpi-d3c41753.md)); dailybountywriteup +1 (15048).
+- **HackerOne:** +2 → **12,848** (incl. [Basecamp Launchpad identity-sig in redirect_uri fragment → ATO/2FA bypass](hackerone/reports/2026/4211547.md)). **CVE:** cvelistV5 +169 new / 36 updated → 445,842; NVD +170 → 445,861; KEV 1,826; GHSA 38,603; OSV 24,397; kernel CNA 21,391; ZDI 17,675; P0 260.
+- **Projects:** +7 Ethereum (Besu) advisories ([index](projects/ethereum/advisories-index.md)).
+- **Harness:** [2026-12-14 bug classes](harness/bug-classes/2026-12-14-soap-decompile-cmdinjection-mcp-auth-launchpad-sig-fragment-lean-llm-logic.md); techniques.md appended.
+
 ## Daily update — 13 December 2026 (Africa/Lagos)
 
 - **X:** +163 new verbatim posts in 127 root files (mostly @mdp_sec replies). Highlights: [mdp_sec per-browser mitmproxy scope allowlist](posts/mdp_sec/2026-12-12-2131845292828086695.md), [Bugcrowd VRT downgrade stats](posts/mdp_sec/2026-12-12-2131670391068516409.md), [$4k unauth RCE](posts/mdp_sec/2026-12-12-2131632641481027957.md) / [$2.5k SSRF→creds](posts/mdp_sec/2026-12-12-2131883041710592219.md), [kobigurk zkGolf BN254-migration circuits](posts/kobigurk/2026-12-12-2131744906943021513.md), [naresh_1337 Immunefi High](posts/naresh_1337/2026-12-12-2131834676998508601.md). Backfill +498 (SLCyberSec, mikio815 timeline cursors).

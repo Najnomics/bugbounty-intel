@@ -1,6 +1,6 @@
 # Backfill status (X full-archive search)
 
-Updated 2026-12-13 07:10 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
+Updated 2026-12-14 07:17 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
 
 | Handle | Before (d427256) | Now | Oldest captured |
 |---|---|---|---|
@@ -26,8 +26,8 @@ Updated 2026-12-13 07:10 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @PwningEth | 53 | 53 | 2022-06-18 |
 | @keterka | 59 | 62 | 2025-10-25 |
 | @usmannk | 48 | 65 | 2023-08-16 |
-| @Swartz068 | 44 | 70 | 2024-12-30 |
-| @brandon_shi | 68 | 71 | 2021-06-04 |
+| @Swartz068 | 44 | 71 | 2024-12-30 |
+| @brandon_shi | 68 | 74 | 2021-06-04 |
 | @Guhu95 | 30 | 75 | 2023-08-19 |
 | @j00ru | 38 | 75 | 2011-07-12 |
 | @str4d | – | 76 | 2013-09-06 |
@@ -39,24 +39,24 @@ Updated 2026-12-13 07:10 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @lavados | 25 | 93 | 2014-06-13 |
 | @Piki_eth | 49 | 100 | 2024-09-21 |
 | @Kiki_developer | 44 | 105 | 2023-01-26 |
-| @naresh_1337 | 69 | 105 | 2026-05-22 |
+| @naresh_1337 | 69 | 107 | 2026-05-22 |
 | @RootxRavi | 27 | 109 | 2022-10-11 |
 | @Suryesh_92 | 99 | 111 | 2024-05-10 |
 | @orange_8361 | 45 | 125 | 2016-04-21 |
 | @infinitelogins | 33 | 137 | 2020-01-17 |
 | @lj1nu | – | 139 | 2022-10-17 |
-| @SuyashS91823422 | 82 | 140 | 2021-10-06 |
-| @Assass1nmarcos | 45 | 144 | 2018-11-24 |
+| @SuyashS91823422 | 82 | 141 | 2021-10-06 |
 | @asymmetric_re | 137 | 145 | 2024-01-29 |
 | @0xPARC | 25 | 146 | 2021-11-11 |
+| @Assass1nmarcos | 45 | 146 | 2018-11-24 |
 | @ipwning | – | 146 | 2019-04-04 |
 | @bluethroat_labs | 146 | 149 | 2025-12-02 |
 | @immunefi | – | 152 | 2021-09-16 |
-| @kobigurk | 45 | 163 | 2014-01-16 |
+| @kobigurk | 45 | 167 | 2014-01-16 |
 | @kankodu | 57 | 169 | 2022-07-26 |
 | @fransrosen | 57 | 174 | 2011-06-29 |
-| @farazsth98 | 78 | 175 | 2019-09-30 |
 | @ma1fan | 44 | 175 | 2018-07-19 |
+| @farazsth98 | 78 | 176 | 2019-09-30 |
 | @WhiteHatMage | 134 | 177 | 2025-11-29 |
 | @ryotkak | 161 | 200 | 2019-05-29 |
 | @asanso | 67 | 206 | 2011-01-30 |
@@ -69,31 +69,31 @@ Updated 2026-12-13 07:10 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @0xriptide | 48 | 237 | 2014-07-21 |
 | @cmichelio | 181 | 245 | 2016-07-31 |
 | @infosec_au | 51 | 255 | 2015-07-16 |
-| @mikio815 | – | 533 | 2025-11-05 |
 | @ajxchapman | 26 | 297 | 2013-03-23 |
 | @galnagli | 68 | 319 | 2020-07-24 |
-| @SLCyberSec | – | 592 | 2024-04-26 |
 | @albinowax | 59 | 353 | 2011-03-08 |
-| @lonelysloth_sec | 50 | 353 | 2023-12-17 |
+| @lonelysloth_sec | 50 | 358 | 2023-12-17 |
 | @osec_io | 22 | 395 | 2022-02-09 |
 | @zseano | 47 | 428 | 2015-08-11 |
-| @Rhynorater | 188 | 443 | 2017-06-13 |
-| @DevDacian | 32 | 446 | 2023-02-23 |
+| @Rhynorater | 188 | 444 | 2017-06-13 |
+| @DevDacian | 32 | 453 | 2023-02-23 |
 | @zksecurityXYZ | 121 | 485 | 2023-05-16 |
-| @anchabadze | 94 | 491 | 2025-02-05 |
+| @anchabadze | 94 | 494 | 2025-02-05 |
 | @samczsun | 53 | 499 | 2016-01-19 |
 | @zellic_io | 27 | 552 | 2022-01-27 |
-| @S1r1u5_ | 66 | 593 | 2017-02-26 |
-| @garethheyes | 59 | 599 | 2008-10-22 |
-| @irsdl | 35 | 662 | 2010-05-25 |
+| @garethheyes | 59 | 601 | 2008-10-22 |
+| @S1r1u5_ | 66 | 601 | 2017-02-26 |
+| @mikio815 | – | 609 | 2025-10-10 |
+| @SLCyberSec | – | 643 | 2024-03-12 |
+| @irsdl | 35 | 664 | 2010-05-25 |
 | @ChainLight_io | 150 | 1081 | 2022-11-05 |
 | @NahamSec | 176 | 1219 | 2016-09-01 |
 | @saxenism | 651 | 1408 | 2020-03-15 |
 | @trailofbits | 65 | 1475 | 2012-02-13 |
-| @pcaversaccio | 37 | 2291 | 2022-06-13 |
-| @mdp_sec | 586 | 2728 | 2026-06-02 |
+| @pcaversaccio | 37 | 2293 | 2022-06-13 |
+| @mdp_sec | 586 | 2967 | 2026-06-02 |
 
-Total: 5581 → 25131
+Total: 5581 → 25541
 
 ## Search cursors (pass 5, until_id paging)
 
@@ -157,9 +157,9 @@ Each cursor pages backwards with `until_id` = oldest post id already fetched by 
 | tl_hash_kitten | 11 | 2022-09-17 | – | DONE (timeline end reached) | `get_users_posts timeline id=778864815385157632 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-12-08T18:35Z]` |
 | tl_chatterjisubham | 10 | 2026-06-10 | – | DONE (timeline end reached) | `get_users_posts timeline id=102281140 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-21T12:54Z]` |
 | tl_lj1nu | 139 | 2022-10-17 | DONE (timeline end reached 2026-12-12) | DONE | `get_users_posts timeline id=775471354170580992 exclude=retweets max_results=25 (resume with pagination_token=next)` |
-| tl_SLCyberSec | 575 | 2024-04-26 | pagination_token 7140dibdnow9c7btw483gquk2jnrt3qb25v9cnifmi439 | OPEN (2026-12-13: +250; pre-2025 content is mostly Searchlight dark-web marketing — low technical yield; close soon) | `get_users_posts timeline id=1265567215916593153 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-10-12T13:00Z]` |
+| tl_SLCyberSec | 624 | 2024-03-12 | pagination_token 7140dibdnow9c7btw482mo4o5w38cr8vcduhxrgwg5h6a | OPEN | `get_users_posts timeline id=1265567215916593153 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-10-12T13:00Z]` |
 | tl_ipwning | 146 | 2019-04-04 | DONE (timeline end reached 2026-12-12) | DONE | `get_users_posts timeline id=1101876971758247944 exclude=retweets max_results=25 (resume with pagination_token=next)` |
-| tl_mikio815 | 525 | 2025-11-05 | pagination_token 7140dibdnow9c7btw4e30p8q71ubcp043s8xldevcounq | OPEN (2026-12-13: +250) | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
+| tl_mikio815 | 600 | 2025-10-10 | pagination_token 7140dibdnow9c7btw4e2ljoa84povooklr8aiqx2zmzhv | OPEN | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
 
 ## Older cursors (passes 1–4, next_token paging) — superseded by pass-5 cursors above
 

@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **13 December 2026** (Africa/Lagos).
+Last updated: **14 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,14 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 14 December 2026 highlights
+
+- **X:** +120 new verbatim posts (84 root files; 104 from @mdp_sec, mostly replies): [BreachQuill $10k unauth SOAP command-injection → cross-account cloud takeover (@Assass1nmarcos)](posts/Assass1nmarcos/2026-12-14-2132270041064497220.md), [@mdp_sec $5k unauth MCP-server auth bypass](posts/mdp_sec/2026-12-13-2132207680638857497.md), [@mdp_sec "I rebuilt my AI bug hunter" BBHunt scale writeup](posts/mdp_sec/2026-12-14-2132319707479093665.md). Backfill +124 (mikio815 75, SLCyberSec 49).
+- **Telegram:** +5 messages (defendor_eng 2456–2459, dailybountywriteup 15048): [Guardian 59% of contract-update reviews found a Critical/High](writeups/telegram-defendor_eng/guardianaudits-59pct-contract-update-reviews-critical-or-high-thread.md), [Anthropic: LLMs find logic bugs without oracles (11/21)](writeups/telegram-defendor_eng/research-finding-logic-bugs-55ebc65a.md), [Certora Lusterna Lean-checked Solana proofs](writeups/telegram-defendor_eng/lusterna-solana-formal-verification-lean-2fce68b6.md).
+- **HackerOne:** +2 disclosed (12,848) — [Basecamp/37signals Launchpad identity-sig leaked via redirect_uri fragment → ATO, 2FA bypass](hackerone/reports/2026/4211547.md). **CVE:** cvelistV5 +169 new / 36 updated → 445,842; NVD +170 → 445,861; KEV 1,826; GHSA 38,603; OSV 24,397; kernel CNA 21,391; ZDI 17,675; P0 260.
+- **Projects:** +7 Ethereum (Besu) consensus/DoS advisories (EIP-7702 OOM, IBFT commit-seal stall, EIP-2930/MODEXP/EIP-1153 CPU/hash abuse).
+- **Harness:** [2026-12-14 bug classes](harness/bug-classes/2026-12-14-soap-decompile-cmdinjection-mcp-auth-launchpad-sig-fragment-lean-llm-logic.md).
 
 ## 13 December 2026 highlights
 

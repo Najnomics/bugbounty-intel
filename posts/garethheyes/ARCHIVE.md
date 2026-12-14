@@ -1,11 +1,71 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 599
-- Conversations/threads: 526
+- Posts in this file: 601
+- Conversations/threads: 528
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-12
+
+
+---
+
+## 2026-12-12 · Post · It's a great talk so much carnage! https://twitter.com/zakfedotkin/status/2131713842799620279
+
+
+### Post — @garethheyes — 2026-12-12 11:33 UTC (2026-12-12 12:33 WAT)
+
+- URL: https://x.com/garethheyes/status/2131714101588209858
+- Metrics (at fetch): not returned
+
+> It's a great talk so much carnage! https://twitter.com/zakfedotkin/status/2131713842799620279
+
+**Links in post:** https://twitter.com/zakfedotkin/status/2131713842799620279
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1151719984910995457 — 2026-12-12 11:32 UTC (2026-12-12 12:32 WAT)
+    
+    - URL: https://x.com/1151719984910995457/status/2131713842799620279
+    - Metrics (at fetch): not returned
+    
+    > Happy to be at BSides London today! Great people, great talks.
+    > Grab a seat and join me for my talk: "Pwned as Intended: Weaponising Documentation at Scale" Track 3 16:40 [pic.x.com/im7vFDgGWr]
+    
+    **Media:**
+    - media `3_2131713832296853504` (details not returned by the API)
+    
+
+
+---
+
+## 2026-12-12 · Post · I'm a big Liverpool fan and I thought I'd explain the problems we're having. https://twitter.com/fal
+
+
+### Post — @garethheyes — 2026-12-12 11:00 UTC (2026-12-12 12:00 WAT)
+
+- URL: https://x.com/garethheyes/status/2131705737600446641
+- Metrics (at fetch): not returned
+
+> I'm a big Liverpool fan and I thought I'd explain the problems we're having. https://twitter.com/false9UK/status/2131704162639581249
+
+**Links in post:** https://twitter.com/false9UK/status/2131704162639581249
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1183020150238392320 — 2026-12-12 10:54 UTC (2026-12-12 11:54 WAT)
+    
+    - URL: https://x.com/1183020150238392320/status/2131704162639581249
+    - Metrics (at fetch): not returned
+    
+    > Wirtz or Szoboszlai at 10? Why not both.
+    >
+    > A 3-4-2-1 gives Liverpool two number 10 spots behind Isak. The catch is that Jacquet and Araújo have to cover the flanks while Barcola and Ngumoha bomb on.
+    >
+    > Full breakdown: https://false9.uk/blog/how-liverpool-can-fit-wirtz-and-szoboszlai-into-the-same-team
+    
+    **Links in post:** https://false9.uk/blog/how-liverpool-can-fit-wirtz-and-szoboszlai-into-the-same-team
+    
 
 
 ---

@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12846 reports)
+# HackerOne disclosed reports by weakness (12848 reports)
 
 
 ## Unspecified (1284)
@@ -3236,7 +3236,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (720)
+## Improper Access Control - Generic (721)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3958,6 +3958,7 @@
 - [4084896](reports/2026/4084896.md) user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces — nextcloud — medium —  — Improper Access Control - Generic
 - [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
 - [3838598](reports/2026/3838598.md) Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
+- [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -5360,7 +5361,7 @@
 - [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
 - [3896425](reports/2026/3896425.md) TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication — nodejs — high —  — Improper Authentication - Generic
 
-## Cross-site Scripting (XSS) - Reflected (525)
+## Cross-site Scripting (XSS) - Reflected (526)
 
 - [1549206](reports/2022/1549206.md) Reflected xss in https://sh.reddit.com — reddit — high — $5,000 — Cross-site Scripting (XSS) - Reflected
 - [2352968](reports/2024/2352968.md) Reflected XSS on Pangle Endpoint  — tiktok — high — $5,000 — Cross-site Scripting (XSS) - Reflected
@@ -5887,6 +5888,7 @@
 - [3942028](reports/2026/3942028.md) Reflected XSS via invocation banner ID field in admin-generate.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1051395](reports/2026/1051395.md) Reflected XSS in ImpressCMS 1.4.1 — impresscms — medium —  — Cross-site Scripting (XSS) - Reflected
 
 ## Uncontrolled Resource Consumption (515)
 

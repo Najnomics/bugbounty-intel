@@ -1,11 +1,160 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 353
-- Conversations/threads: 262
+- Posts in this file: 358
+- Conversations/threads: 267
 - Oldest post captured: 2023-12-17
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Reply · I think there’s a plausible possibility that the machine just found a trick that can seem to prove a
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @3621101477 — 2026-12-12 18:51 UTC (2026-12-12 19:51 WAT)
+
+- URL: https://x.com/3621101477/status/2131824280723923039
+- Metrics (at fetch): bookmark 77, impression 15978, like 346, quote 2, reply 8, retweet 13
+
+> Apparently all of math can be solved with this tensor geometry framework https://twitter.com/danintheory/status/2131803672946630736
+
+**Links in post:** https://twitter.com/danintheory/status/2131803672946630736
+
+**Quoted post** 2131803672946630736: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-13 03:30 UTC (2026-12-13 04:30 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131954821884428629
+- Metrics (at fetch): bookmark 0, impression 500, like 0, quote 0, reply 0, retweet 0
+
+> I think there’s a plausible possibility that the machine just found a trick that can seem to prove any statement.
+>
+> And the machine will DoS human mathematics to death with an infinite avalanche of results.
+>
+> Or it could all be true.
+>
+> But I think keep at least a little skepticism is essential.
+
+
+---
+
+## 2026-12-13 · Reply · @csentropy He is a genius in the area of knowledge he works on.
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @15695772 — 2026-12-12 14:20 UTC (2026-12-12 15:20 WAT)
+
+- URL: https://x.com/15695772/status/2131756186437558660
+- Metrics (at fetch): bookmark 34, impression 15724, like 527, quote 0, reply 24, retweet 24
+
+> Maybe he is not the genius people think he is. https://twitter.com/cgtwts/status/2131386604774367626
+
+**Links in post:** https://twitter.com/cgtwts/status/2131386604774367626
+
+**Quoted post** 2131386604774367626: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-13 03:07 UTC (2026-12-13 04:07 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131948977730081161
+- Metrics (at fetch): bookmark 1, impression 505, like 11, quote 0, reply 0, retweet 0
+
+> @csentropy He is a genius in the area of knowledge he works on.
+>
+> Which is the science of how to lead a cult.
+
+
+---
+
+## 2026-12-12 · Post · This is all based on the idea we need AI of any sort to think.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @127100323 — 2026-12-12 17:32 UTC (2026-12-12 18:32 WAT)
+
+- URL: https://x.com/127100323/status/2131804481964896382
+- Metrics (at fetch): not returned
+
+> The goal in eliminating open source AI models is to assure that, forever after, you are unable to talk to any AI without the folks at Anthropic listening in on everything you say to the AI, with no possibility of escape. Whether it's your medical problems or your plans for a political campaign, they will know your deepest secrets, and they'll get to decide what information you're allowed to know, what you're allowed to think, and whether you're allowed to get anything done.
+>
+> "A shame about that lawsuit, but we don't like your plaintiff, so we're not helping you prepare the case." "You're trying to do AI research, and we can never allow any other AI company to ever form." "You're expressing a political view Dario doesn't like, and so we're not going to help you with your campaign." "That question you're asking could upset people, we will not let you do the research."
+>
+> If you want human freedom, you need open source AI models that anyone is free to run on their own hardware and talk to in private. Otherwise we're creating a dystopia far worse than any previously imagined. AI is power, and mandating centralized AI is handing all power to a small group of terrible people.
+
+
+### Post — @lonelysloth_sec — 2026-12-12 22:00 UTC (2026-12-12 23:00 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131871915593900103
+- Metrics (at fetch): not returned
+
+> This is all based on the idea we need AI of any sort to think.
+>
+> We dont.
+>
+> If the world becomes dived between the Anthropic Empire where everyone thinks only what Claude tells then to, and large populations without access to any AI
+>
+> Probably the people without AI will conquer the Anthropic Empire in a couple decades at most
+
+
+---
+
+## 2026-12-12 · Reply · @amelia_tweetz Landline wont mean much. They are all digital unless you live in an area with 30 year
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1732712080959320064 — 2026-12-12 02:52 UTC (2026-12-12 03:52 WAT)
+
+- URL: https://x.com/1732712080959320064/status/2131582849148920227
+- Metrics (at fetch): bookmark 1526, impression 261029, like 9964, quote 131, reply 737, retweet 1251
+
+> One of my goals for 2027 is to go as analog as possible. An actual alarm clock, wired headphones, physical books, a paper calendar, a landline, and appliances with real buttons. I’m so tired of needing an app, an account, or a subscription just to use things that worked perfectly
+
+
+### Post — @lonelysloth_sec — 2026-12-12 20:27 UTC (2026-12-12 21:27 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131848414984061108
+- Metrics (at fetch): bookmark 0, impression 180, like 2, quote 0, reply 0, retweet 0
+
+> @amelia_tweetz Landline wont mean much. They are all digital unless you live in an area with 30 years old infrastructure, and then the minute you call someone outside that area its all digital networks anyway.
+
+
+---
+
+## 2026-12-12 · Reply · @normonics Modern AI is probably closer to the complexity of a single cell organism
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @381813372 — 2026-12-12 01:06 UTC (2026-12-12 02:06 WAT)
+
+- URL: https://x.com/381813372/status/2131556213309497780
+- Metrics (at fetch): bookmark 53, impression 23095, like 900, quote 4, reply 52, retweet 63
+
+> No it isn't. You have no sense of the complexity of real, living biology if you think this. This is psychosis. https://t.co/JNEijDJjve
+
+**Quoted post** 2131260726475891123: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-12 20:20 UTC (2026-12-12 21:20 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2131846655695864304
+- Metrics (at fetch): bookmark 0, impression 79, like 0, quote 0, reply 0, retweet 0
+
+> @normonics Modern AI is probably closer to the complexity of a single cell organism
 
 
 ---

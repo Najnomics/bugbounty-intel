@@ -1,11 +1,135 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 163
-- Conversations/threads: 142
+- Posts in this file: 167
+- Conversations/threads: 146
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Reply · @Yourcryptopal88 @zkpodai It’s a scam, not me
+
+
+Tags (automatic): ZK
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1823581375758524418 — 2026-12-13 06:38 UTC (2026-12-13 07:38 WAT)
+
+- URL: https://x.com/1823581375758524418/status/2132002148464636383
+- Metrics (at fetch): bookmark 0, impression 791, like 1, quote 0, reply 3, retweet 0
+
+> @zkpodai @kobigurk  did your account get hacked or something? this account haven't been active for a long time, and now it's suddenly active again.
+
+
+### Post — @kobigurk — 2026-12-13 09:29 UTC (2026-12-13 10:29 WAT)
+
+- URL: https://x.com/kobigurk/status/2132045267021201418
+- Metrics (at fetch): bookmark 0, impression 904, like 8, quote 2, reply 2, retweet 1
+
+> @Yourcryptopal88 @zkpodai It’s a scam, not me
+
+
+---
+
+## 2026-12-13 · Post · More!
+
+
+### Post — @kobigurk — 2026-12-13 01:36 UTC (2026-12-13 02:36 WAT)
+
+- URL: https://x.com/kobigurk/status/2131926127040168162
+- Metrics (at fetch): not returned
+
+> More!
+>
+> 99% [pic.x.com/SB1aviFf70]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZYfg4lWsAAKuej.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-12 · Post · First optimized circuit results for Poseidon and Baby Jubjub are in! 
+
+
+Tags (automatic): ZK
+
+
+### Post — @kobigurk — 2026-12-12 13:38 UTC (2026-12-12 14:38 WAT)
+
+- URL: https://x.com/kobigurk/status/2131745477246984512
+- Metrics (at fetch): not returned
+
+> First optimized circuit results for Poseidon and Baby Jubjub are in! 
+>
+> It’s already practical though heavy - so think about it only for migration use [pic.x.com/8gFkkfYEZw] https://twitter.com/kobigurk/status/2131392388278992907
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZV6shWWQAAGtYy.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/kobigurk/status/2131392388278992907
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kobigurk — 2026-12-11 14:15 UTC (2026-12-11 15:15 WAT)
+    
+    - URL: https://x.com/kobigurk/status/2131392388278992907
+    - Metrics (at fetch): bookmark 5, impression 2144, like 34, quote 2, reply 5, repost 9
+    
+    > The Ethereum Foundation declared BN254 insecure. Lots of protocols still use it.
+    >
+    > If it breaks, proofs can be forged, and some primitives are tightly coupled to it.
+    >
+    > My thoughts on migrating + zkGolf challenges for non-native Poseidon and Baby Jubjub on BLS12-381 and Flock. [pic.x.com/Lhl6ZVhF4M]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZQ6FImXwAAnW5d.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-12 · Post · First optimized circuit results for Poseidon and Baby Jubjub are in! 
+
+
+Tags (automatic): ZK
+
+
+### Post — @kobigurk — 2026-12-12 13:36 UTC (2026-12-12 14:36 WAT)
+
+- URL: https://x.com/kobigurk/status/2131744906943021513
+- Metrics (at fetch): not returned
+
+> First optimized circuit results for Poseidon and Baby Jubjub are in! 
+>
+> It’s already practical though have - so think about it only for migration use [pic.x.com/QpbYS5kTNv] https://twitter.com/kobigurk/status/2131392388278992907
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZV6shWWQAAGtYy.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/kobigurk/status/2131392388278992907
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kobigurk — 2026-12-11 14:15 UTC (2026-12-11 15:15 WAT)
+    
+    - URL: https://x.com/kobigurk/status/2131392388278992907
+    - Metrics (at fetch): bookmark 5, impression 2144, like 34, quote 2, reply 5, repost 9
+    
+    > The Ethereum Foundation declared BN254 insecure. Lots of protocols still use it.
+    >
+    > If it breaks, proofs can be forged, and some primitives are tightly coupled to it.
+    >
+    > My thoughts on migrating + zkGolf challenges for non-native Poseidon and Baby Jubjub on BLS12-381 and Flock. [pic.x.com/Lhl6ZVhF4M]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZQ6FImXwAAnW5d.jpg — no alt text provided by author
+    
 
 
 ---

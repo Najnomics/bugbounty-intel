@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-13 (Africa/Lagos)",
+ "generated": "2026-12-14 (Africa/Lagos)",
  "note": "Markers for the daily incremental CVE run. See cves/README.md \"Daily incremental procedure\".",
  "sources": {
   "cvelistV5": {
    "status": "complete",
-   "records": 445673,
+   "records": 445842,
    "years": "1999-2026",
-   "max_dateUpdated": "2026-12-13T04:59:26.458Z",
+   "max_dateUpdated": "2026-12-14T04:45:13.625Z",
    "source": "https://github.com/CVEProject/cvelistV5 (release zip)",
    "incremental": "download https://github.com/CVEProject/cvelistV5/releases latest *_delta_CVEs_at_*.zip or the daily cumulative delta since max_dateUpdated; re-run tools/intel-pipeline/cve_build.py"
   },
   "nvd": {
    "status": "complete",
-   "records": 445691,
-   "max_lastModified": "2026-12-13T05:19:13.520",
-   "api_timestamp": "2026-12-13T05:52:41.244",
+   "records": 445861,
+   "max_lastModified": "2026-12-14T05:19:40.813",
+   "api_timestamp": "2026-12-14T05:53:35.114",
    "incremental": "GET https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=<max_lastModified>&lastModEndDate=<now> (max 120-day window, 2000/page, sleep 6s), then tools/intel-pipeline/nvd_build.py"
   },
   "cisa_kev": {
@@ -33,8 +33,8 @@
   },
   "osv_non_ghsa": {
    "status": "complete",
-   "records": 24365,
-   "max_modified": "2026-12-12T18:11:13.787921084Z",
+   "records": 24397,
+   "max_modified": "2026-12-13T22:26:17.406452742Z",
    "source": "https://osv-vulnerabilities.storage.googleapis.com/<eco>/all.zip; skipped: GHSA dups, MAL- malicious-package records, GIT and Linux ecosystems (covered by cvelist/kernel CNA)",
    "incremental": "per ecosystem modified_id.csv at https://osv-vulnerabilities.storage.googleapis.com/<eco>/modified_id.csv, entries newer than max_modified"
   },

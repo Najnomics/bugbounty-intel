@@ -1,11 +1,44 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 662
-- Conversations/threads: 571
+- Posts in this file: 664
+- Conversations/threads: 573
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Post · Last year, I wanted to share some interesting .NET machine key exploitation techniques, including mo
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @irsdl — 2026-12-13 11:10 UTC (2026-12-13 12:10 WAT)
+
+- URL: https://x.com/irsdl/status/2132070660453077344
+- Metrics (at fetch): bookmark 7, impression 2933, like 35, quote 1, reply 0, retweet 4
+
+> Last year, I wanted to share some interesting .NET machine key exploitation techniques, including more effective ways to extract auto-generated machine keys from compromised IIS servers. My workshop proposal wasn’t accepted at #BSidesLondon 2025. Looking back, perhaps that was a good thing?
+>
+> Stay safe and keep patching. Rapid patching and timely WAF mitigations can make the world a safer place.
+>
+> AI has dramatically shortened the time from vulnerability disclosure to exploitation. Traditional, slow patch management processes are no longer fit for purpose. Defenders must adapt.
+
+
+---
+
+## 2026-12-12 · Post · Bsides London was fun, thanks to everyone who made it happen @BSidesLondon
+
+
+### Post — @irsdl — 2026-12-12 18:42 UTC (2026-12-12 19:42 WAT)
+
+- URL: https://x.com/irsdl/status/2131821997080400127
+- Metrics (at fetch): not returned
+
+> Bsides London was fun, thanks to everyone who made it happen @BSidesLondon
 
 
 ---

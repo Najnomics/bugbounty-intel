@@ -1,10 +1,10 @@
 # @SLCyberSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 343
-- Conversations/threads: 305
-- Oldest post captured: 2025-01-17
+- Posts in this file: 643
+- Conversations/threads: 546
+- Oldest post captured: 2024-03-12
 - Newest post captured: 2026-12-09
 
 
@@ -5496,3 +5496,4553 @@ Tags (automatic): Dependency confusion / supply chain
 
 **Media:**
 - photo: https://pbs.twimg.com/media/GhgAgxhacAUVx_d.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-16 · Post · How has the ransomware landscape changed in one year? In brief - it’s worse - with more victims and 
+
+
+### Post — @SLCyberSec — 2025-01-16 13:30 UTC (2025-01-16 14:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1879883808742293670
+- Metrics (at fetch): bookmark 0, impression 42, like 1, quote 0, reply 0, retweet 0
+
+> How has the ransomware landscape changed in one year? In brief - it’s worse - with more victims and active (and fragmented) groups in 2024 compared to the year before. Join our webinar at the end of this month for more insights 
+> Register now 👉 https://t.co/ngYhRlWtvy https://t.co/h4e1sJ4HL8
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GhawXLxXgAAIa5Z.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-15 · Post · We are proud to announce our partnership with Cloud Digital , a leading MSP. Read the full press rel
+
+
+### Post — @SLCyberSec — 2025-01-15 09:01 UTC (2025-01-15 10:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1879453749791559700
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 0, retweet 0
+
+> We are proud to announce our partnership with Cloud Digital , a leading MSP. Read the full press release to find out how Cloud Digital is using our #darkwebintelligence tools to conduct proactive threat investigations on behalf of its customers: https://t.co/A0c0smh33s
+
+
+---
+
+## 2025-01-13 · Post · What dark web threats does your organization need to be aware of this year? Find out in our 2025 dar
+
+
+### Post — @SLCyberSec — 2025-01-13 13:44 UTC (2025-01-13 14:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1878800178339275254
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
+
+> What dark web threats does your organization need to be aware of this year? Find out in our 2025 dark web and cybersecurity predictions blog.  #DarkWeb #DarkWebThreats #Cybersecurity https://t.co/KiV5XNq6rI https://t.co/7mpjBNI2T8
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GhLWu4GXMAACS17.jpg — no alt text provided by author
+
+
+---
+
+## 2025-01-09 · Post · Thank you to the 1,000+ cyber professionals who followed us on BrightTALK - making Searchlight the t
+
+
+### Post — @SLCyberSec — 2025-01-09 11:04 UTC (2025-01-09 12:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1877310384534618429
+- Metrics (at fetch): bookmark 0, impression 273, like 1, quote 0, reply 1, retweet 1
+
+> Thank you to the 1,000+ cyber professionals who followed us on BrightTALK - making Searchlight the top-ranking cybersecurity channel for #darkweb insights.Visit our channel to follow and start watching today: https://t.co/evnp13BUYs #webinars #cybersecurity #cyberskills https://t.co/3ygGJgVlTq
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2025-01-08 · Post · On January 8, 2025, Searchlight analysts discovered a new data exfiltration and extortion group name
+
+
+### Post — @SLCyberSec — 2025-01-08 10:44 UTC (2025-01-08 11:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1876943062485594353
+- Metrics (at fetch): bookmark 0, impression 67, like 1, quote 0, reply 0, retweet 0
+
+> On January 8, 2025, Searchlight analysts discovered a new data exfiltration and extortion group named Morpheus. The group does not specifically mention use of ransomware but it operates a victim shaming blog where it appears to use double extortion tactics and share sample data. https://t.co/KZauzQPV05
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Ggw9rMTXcAAQXc7.png — no alt text provided by author
+
+
+---
+
+## 2025-01-07 · Post · We are delighted to announce that Todd Crick, an initial investor in Searchlight Cyber, has rejoined
+
+
+### Post — @SLCyberSec — 2025-01-07 14:01 UTC (2025-01-07 15:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1876630269991748076
+- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 0, retweet 0
+
+> We are delighted to announce that Todd Crick, an initial investor in Searchlight Cyber, has rejoined the company as Chief Operating Officer. Read the full press release to find out more: https://t.co/lMxAJ6Iydl
+
+
+---
+
+## 2025-01-06 · Post · Want to be more informed about the dark web and its risks this year? Sign up for our cybersecurity n
+
+
+### Post — @SLCyberSec — 2025-01-06 15:24 UTC (2025-01-06 16:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1876288853717533088
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> Want to be more informed about the dark web and its risks this year? Sign up for our cybersecurity newsletter to get weekly updates on the latest news from the dark web, straight from our intelligence team into your inbox. https://t.co/RmBYqdGKbx #CybersecurityNewsletter #DarkWeb
+
+
+---
+
+## 2024-12-30 · Post · Check out the Dark Web Hub to find updated content that provides in-depth insights into marketplaces
+
+
+### Post — @SLCyberSec — 2024-12-30 11:02 UTC (2024-12-30 12:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1873686031804809306
+- Metrics (at fetch): bookmark 0, impression 61, like 1, quote 0, reply 0, retweet 0
+
+> Check out the Dark Web Hub to find updated content that provides in-depth insights into marketplaces, ransomware actors, and hacking forums, helping you stay informed and proactively address challenges to safeguard your organization or community. https://t.co/FHnqGlyyMT #DarkWeb
+
+
+---
+
+## 2024-12-27 · Post · This week's edition of Beacon Spotlight: an alleged LockBit developer is charged as the ransomware g
+
+
+### Post — @SLCyberSec — 2024-12-27 14:07 UTC (2024-12-27 15:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1872645361178759342
+- Metrics (at fetch): bookmark 0, impression 104, like 0, quote 0, reply 0, retweet 0
+
+> This week's edition of Beacon Spotlight: an alleged LockBit developer is charged as the ransomware group teases LockBit 4.0 #LockBit #BeaconSpotlight #Ransomware https://t.co/Uhof3WerkK https://t.co/zpWYVAzqH9
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gfz5CELXQAAbJNI.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-26 · Post · Looking for a podcast recommendation over the holiday period? Check out this episode of TheDarkDive
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2024-12-26 11:01 UTC (2024-12-26 12:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1872236161445310752
+- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
+
+> Looking for a podcast recommendation over the holiday period? Check out this episode of #TheDarkDive on one of the biggest cyberattacks of the year - featuring a supply chain attack, zero days, a massive data leak, politically motivated hackers, and more. https://t.co/5Wpsllb0Av
+
+
+---
+
+## 2024-12-24 · Post · You can find TheDarkDive on all major podcast platforms:
+
+
+### Post — @SLCyberSec — 2024-12-24 09:39 UTC (2024-12-24 10:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1871490770404077615
+- Metrics (at fetch): bookmark 0, impression 19, like 0, quote 0, reply 0, retweet 0
+
+> You can find #TheDarkDive on all major podcast platforms:
+>
+> - YouTube: https://t.co/Skw7vKIbWg   
+>
+> - Apple Podcasts: https://t.co/OzSI65nekx
+>
+> - Spotify: https://t.co/lhfUHEUY80
+
+
+---
+
+## 2024-12-24 · Post · What is driving the popularity of infostealer malware? This clip from TheDarkDive podcast explains
+
+
+### Post — @SLCyberSec — 2024-12-24 09:38 UTC (2024-12-24 10:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1871490550500819371
+- Metrics (at fetch): bookmark 0, impression 107, like 0, quote 0, reply 1, retweet 1
+
+> What is driving the popularity of #infostealer malware? This clip from #TheDarkDive podcast explains how the "ease of use" of the infostealers, and the economics of deployment, has made this particular type of #malware especially popular in the cybercriminal underworld. https://t.co/RtzWzSfOTD
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-12-23 · Post · In January join our team of experts for statistical analysis and a discussion of what happened on th
+
+
+### Post — @SLCyberSec — 2024-12-23 11:05 UTC (2024-12-23 12:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1871150039457763687
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 0, retweet 0
+
+> In January join our team of experts for statistical analysis and a discussion of what happened on the dark web in 2024, and what to expect from the dark web in 2025. Register: https://t.co/AsK2q9Low0 #DarkWeb #Webinars https://t.co/7R5Zv684sU
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GfepC5vX0AAsU6b.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-20 · Post · This week's edition of Beacon Spotlight looks at seizure of the Rydox marketplace and the arrest of 
+
+
+### Post — @SLCyberSec — 2024-12-20 15:53 UTC (2024-12-20 16:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1870135567171891221
+- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 0, retweet 0
+
+> This week's edition of Beacon Spotlight looks at seizure of the Rydox marketplace and the arrest of three people connected to its operation. https://t.co/TlCF7re7GM #CybersecurityNewsletter #DarkWeb https://t.co/jXCwlEzu6X
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GfQOWyNWIAAHV_Z.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-19 · Post · Our latest blog dives into four dark web and cybersecurity predictions for 2025, from the increased 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2024-12-19 16:45 UTC (2024-12-19 17:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1869786071388827785
+- Metrics (at fetch): bookmark 1, impression 43, like 0, quote 0, reply 0, retweet 0
+
+> Our latest blog dives into four dark web and cybersecurity predictions for 2025, from the increased use of AI from cybercriminals to more dark web disruption from law enforcement. #DarkWeb #DarkWebThreats #2025Trends https://t.co/KiV5XNq6rI https://t.co/N1IUBTqUNX
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GfLQVk4WYAAM1n2.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-18 · Post · December 18, 2024, Searchlight Cyber analysts observed a new data exfiltration and extortion group n
+
+
+### Post — @SLCyberSec — 2024-12-18 10:54 UTC (2024-12-18 11:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1869335475951218980
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 0, retweet 0
+
+> December 18, 2024, Searchlight Cyber analysts observed a new data exfiltration and extortion group named BlueBox. The group does not specifically mention that they employ ransomware but, like ransomware groups, they operate a victim shaming blog #threatintelligence https://t.co/CxQ3bTfEc2
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GfE2ZSuXAAAJXlF.png — no alt text provided by author
+
+
+---
+
+## 2024-12-18 · Post · You can find TheDarkDive on all major podcast platforms:
+
+
+### Post — @SLCyberSec — 2024-12-18 09:06 UTC (2024-12-18 10:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1869308262467936377
+- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 0, retweet 0
+
+> You can find #TheDarkDive on all major podcast platforms:
+>
+> - Apple Podcasts: https://t.co/OzSI65nekx
+>
+> - Spotify: https://t.co/lhfUHEUY80 
+>
+> - YouTube: https://t.co/Skw7vKIbWg
+
+
+---
+
+## 2024-12-18 · Post · In this episode we discuss how infostealers work, why this malware has become so prolific, and whe
+
+
+### Post — @SLCyberSec — 2024-12-18 09:06 UTC (2024-12-18 10:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1869308161662111798
+- Metrics (at fetch): bookmark 0, impression 39, like 0, quote 0, reply 1, retweet 0
+
+> In this episode we discuss how #infostealers work, why this #malware has become so prolific, and where it can be spotted on the #darkweb. Plus: a comparison of different strains, discussion of recent law enforcement action vs infostealers, and how orgs should protect themselves.
+
+
+---
+
+## 2024-12-18 · Post · The last Dark Dive podcast episode of the year is here and it focuses on the gift you don't want und
+
+
+### Post — @SLCyberSec — 2024-12-18 09:03 UTC (2024-12-18 10:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1869307569443115026
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 1, retweet 0
+
+> The last Dark Dive podcast episode of the year is here and it focuses on the gift you don't want under your virtual Christmas tree: #Infostealers. #TheDarkDive https://t.co/Z1F2RyPIgQ
+
+
+---
+
+## 2024-12-17 · Post · Our latest use case report takes a dive into a real example of an infostealer infection to demonstra
+
+
+### Post — @SLCyberSec — 2024-12-17 10:17 UTC (2024-12-17 11:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1868963631695905198
+- Metrics (at fetch): bookmark 0, impression 131, like 0, quote 0, reply 0, retweet 0
+
+> Our latest use case report takes a dive into a real example of an infostealer infection to demonstrate the challenges this malware creates for businesses and how they can be overcome through dark web monitoring. #Infostealers #DarkWebMonitoring #DataBreach https://t.co/GOl7XIXJ7r https://t.co/dEmJOH3c5H
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Ge_kdDwW0AAdBtB.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-13 · Post · This week's edition of Beacon Spotlight looks at the life sentence handed down to Hydra marketplace 
+
+
+### Post — @SLCyberSec — 2024-12-13 16:24 UTC (2024-12-13 17:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1867606421396746356
+- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 0, retweet 0
+
+> This week's edition of Beacon Spotlight looks at the life sentence handed down to Hydra marketplace leader by Russian courts. Read more here: https://t.co/raCp9xvHpQ #CybersecurityNewsletter #DarkWeb https://t.co/1VEqywUfY4
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GesSICPXcAMzmHT.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-12 · Post · While many will know the difference between the clear and dark web, the deep web acts as a different
+
+
+### Post — @SLCyberSec — 2024-12-12 15:21 UTC (2024-12-12 16:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1867228214072090899
+- Metrics (at fetch): bookmark 0, impression 43, like 0, quote 0, reply 0, retweet 0
+
+> While many will know the difference between the clear and dark web, the deep web acts as a different part of the internet. In our blog we look at how the deep and dark web differ, and discuss their risks, and how they can be monitored for threats. #DarkWeb https://t.co/4yRZkfoYst https://t.co/RZZj2hgcQI
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gem5gF_XIAAQ_nz.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-09 · Post · Furthermore, the Funksec group offers a free distributed denial-of-service (DDoS) tool via their blo
+
+
+### Post — @SLCyberSec — 2024-12-09 09:45 UTC (2024-12-09 10:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1866056444333752696
+- Metrics (at fetch): bookmark 0, impression 98, like 1, quote 0, reply 0, retweet 0
+
+> Furthermore, the Funksec group offers a free distributed denial-of-service (DDoS) tool via their blog. (3/3) #threatintelligence #ransomwareintelligence #darkwebintelligence https://t.co/jhTI9TsGle
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GeWQVTpXgAA8ZKG.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-09 · Post · The Funksec cybergroup also behaves like a hacktivist group, claiming to target only US-based entiti
+
+
+### Post — @SLCyberSec — 2024-12-09 09:43 UTC (2024-12-09 10:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1866056066020073751
+- Metrics (at fetch): bookmark 0, impression 65, like 1, quote 0, reply 1, retweet 0
+
+> The Funksec cybergroup also behaves like a hacktivist group, claiming to target only US-based entities and openly adopting an anti-Israel stance. (2/3) https://t.co/6AtcBPfYia
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GeWP8jKXgAAHB_k.jpg — no alt text provided by author
+
+
+---
+
+## 2024-12-09 · Post · On December 9, 2024,  Searchlight Cyber analysts discovered a new hacking group named Funksec. The g
+
+
+### Post — @SLCyberSec — 2024-12-09 09:42 UTC (2024-12-09 10:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1866055740076499213
+- Metrics (at fetch): bookmark 0, impression 309, like 2, quote 0, reply 1, retweet 1
+
+> On December 9, 2024,  Searchlight Cyber analysts discovered a new hacking group named Funksec. The gang appears to use #ransomware to target their victims. The group employs double extortion tactics and shares sample data via their victim shaming blog (1/3) https://t.co/gPFutLoujy
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GeWPuLFWoAA2JaS.png — no alt text provided by author
+
+
+---
+
+## 2024-12-06 · Post · Learn more about the top cybersecurity news story in Beacon this week. This week's blog discusses th
+
+
+### Post — @SLCyberSec — 2024-12-06 14:07 UTC (2024-12-06 15:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1865035424890065352
+- Metrics (at fetch): not returned
+
+> Learn more about the top cybersecurity news story in Beacon this week. This week's blog discusses the ransomware attack that has affected grocery stores across the U.S. and the U.K. Read more here: https://slcyber.io/blue-yonder-ransomware-attack-disrupts-grocery-store-supply-chain/ #CybersecurityNewsletter #DarkWeb [pic.x.com/qQNy8cl34V]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GeHvofAW4AAzNnq.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/blue-yonder-ransomware-attack-disrupts-grocery-store-supply-chain/
+
+
+---
+
+## 2024-12-04 · Post · In our blog we discuss why an organization's greatest vulnerabilities aren't always the ones they kn
+
+
+### Post — @SLCyberSec — 2024-12-04 15:04 UTC (2024-12-04 16:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1864324848085815439
+- Metrics (at fetch): not returned
+
+> In our blog we discuss why an organization's greatest vulnerabilities aren't always the ones they know about, and how using EASM and dark web monitoring can uncover the blind spots attackers are quick to exploit. #EASM #DarkWebMonitoring #Cyberattack https://slcyber.io/see-your-digital-footprint-from-a-criminals-point-of-view-with-easm-and-dark-web-monitoring/ [pic.x.com/tcRCOVwrNc]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gd9pba7WMAErtoy.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/see-your-digital-footprint-from-a-criminals-point-of-view-with-easm-and-dark-web-monitoring/
+
+
+---
+
+## 2024-12-03 · Thread · The arrest of Telegram's CEO and the subsequent changes to its privacy policy caused a stir in the 
+
+
+### Post — @SLCyberSec — 2024-12-03 09:30 UTC (2024-12-03 10:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1863878470989725805
+- Metrics (at fetch): not returned
+
+> The arrest of #Telegram's CEO and the subsequent changes to its privacy policy caused a stir in the cybercriminal underworld. In this clip from our latest episode of The Dark Dive podcast we discuss whether it will remain the "go-to" communication app for illicit activity. [pic.x.com/a8dmMRjyx2]
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-12-03 09:32 UTC (2024-12-03 10:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1863878885361729943
+- Metrics (at fetch): not returned
+
+> Click the link for the full episode "Encrypted Communication Apps: From Telegram to EncroChat". Or just search for "The Dark Dive" in your podcast app of choice. #TheDarkDive #cyberpodcasts #infosecpodcasts https://slcyber.io/podcasts/encrypted-communication-apps-from-telegram-to-encrochat/
+
+**Links in post:** https://slcyber.io/podcasts/encrypted-communication-apps-from-telegram-to-encrochat/
+
+
+### Thread part 3 — @SLCyberSec — 2024-12-04 13:01 UTC (2024-12-04 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1864293878733373767
+- Metrics (at fetch): not returned
+
+> Another update relevant to this podcast episode: Telegram has agreed to work with the Internet Watch Foundation (IWF) to stop the spread of child abuse material, marking another major u-turn for the app: https://www.bbc.com/news/articles/c5yd35l0r91o
+
+**Links in post:** https://www.bbc.com/news/articles/c5yd35l0r91o
+
+
+---
+
+## 2024-11-29 · Post · Our blog discusses the call from Microsoft President to Donald Trump, urging him to do more about th
+
+
+### Post — @SLCyberSec — 2024-11-29 15:30 UTC (2024-11-29 16:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1862519579643130114
+- Metrics (at fetch): not returned
+
+> Our blog discusses the call from Microsoft President to Donald Trump, urging him to do more about the nation-state cyberattacks facing U.S. organizations. Read more: https://slcyber.io/microsoft-president-urges-stronger-u-s-action-against-nation-state-cyberattacks/ #CybersecurityNewsletter #DarkWeb [pic.x.com/74n2IaqD87]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gdj_lToWUAAZIyv.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/microsoft-president-urges-stronger-u-s-action-against-nation-state-cyberattacks/
+
+
+---
+
+## 2024-11-28 · Thread · The latest episode of TheDarkDivePodcast explores the criminal underworld of encrypted communicatio
+
+
+### Post — @SLCyberSec — 2024-11-28 09:45 UTC (2024-11-28 10:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1862070349845704839
+- Metrics (at fetch): not returned
+
+> The latest episode of #TheDarkDivePodcast explores the criminal underworld of encrypted communications apps like Telegram, Tox, Signal, Session, and Jabber. Plus, a look at more-extreme encrypted communication devices like EncroChat. https://slcyber.io/podcasts/encrypted-communication-apps-from-telegram-to-encrochat/
+
+**Links in post:** https://slcyber.io/podcasts/encrypted-communication-apps-from-telegram-to-encrochat/
+
+
+### Thread part 2 — @SLCyberSec — 2024-11-28 09:47 UTC (2024-11-28 10:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1862070838226231428
+- Metrics (at fetch): not returned
+
+> The Dark Dive is available wherever you listen to podcasts. #Infosecpodcasts #techpodcasts #cyberpodcasts
+>
+> 🔸 Apple Podcasts: https://podcasts.apple.com/gb/podcast/12-encrypted-communication-apps-from-telegram-to-encrochat/id1725998593?i=1000678510366   
+>
+> 🔸 YouTube: https://youtu.be/OnFxff7c7mA
+>
+> 🔸 Spotify: https://open.spotify.com/episode/76WywGQlP5BiXgBXvwnotv
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/12-encrypted-communication-apps-from-telegram-to-encrochat/id1725998593?i=1000678510366, https://youtu.be/OnFxff7c7mA, https://open.spotify.com/episode/76WywGQlP5BiXgBXvwnotv
+
+
+---
+
+## 2024-11-27 · Post · Dive into our latest blog where we explore why dark web monitoring is worth the cost, and how it cou
+
+
+### Post — @SLCyberSec — 2024-11-27 15:47 UTC (2024-11-27 16:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1861798964959347199
+- Metrics (at fetch): not returned
+
+> Dive into our latest blog where we explore why dark web monitoring is worth the cost, and how it could actually save your organization money in the long run. #DarkWeb #DarkWebMonitoring #Cybersecurity https://slcyber.io/why-dark-web-monitoring-is-worth-the-cost/ [pic.x.com/X9eP0NlM7e]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GdZvzkFWAAAb_UA.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/why-dark-web-monitoring-is-worth-the-cost/
+
+
+---
+
+## 2024-11-27 · Post · On November 27, 2024, Searchlight Cyber analysts discovered a new ransomware gang called "Argonauts 
+
+
+### Post — @SLCyberSec — 2024-11-27 10:53 UTC (2024-11-27 11:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1861725123578937781
+- Metrics (at fetch): not returned
+
+> On November 27, 2024, Searchlight Cyber analysts discovered a new ransomware gang called "Argonauts Group". The group appears to employ double extortion tactics and shares sample data via their victim shaming blog [pic.x.com/GkovSYsblS]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GdYs28nWgAAyyEQ.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-22 · Post · Our latest blog discusses the Ohio man who has been sentenced to three years in prison for operating
+
+
+### Post — @SLCyberSec — 2024-11-22 15:28 UTC (2024-11-22 16:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1859982397477138515
+- Metrics (at fetch): not returned
+
+> Our latest blog discusses the Ohio man who has been sentenced to three years in prison for operating a dark web Bitcoin laundering service. Read more here: https://slcyber.io/ohio-man-sentenced-to-three-years-in-prison-for-dark-web-bitcoin-laundering-service/ #CybersecurityNewsletter #DarkWeb [pic.x.com/TxTnowFOhW]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gc_7ocBXkAA8RDj.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/ohio-man-sentenced-to-three-years-in-prison-for-dark-web-bitcoin-laundering-service/
+
+
+---
+
+## 2024-11-20 · Post · Our latest blog explores the five things you need to look for when it comes to implementing a fully 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2024-11-20 16:42 UTC (2024-11-20 17:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1859276045242748932
+- Metrics (at fetch): not returned
+
+> Our latest blog explores the five things you need to look for when it comes to implementing a fully rounded dark web protection tool, including AI language translation, mapping and guidance, and
+> live and historical data. https://slcyber.io/five-things-to-look-for-in-dark-web-protection-tools/ #DarkWebProtection #DarkWeb [pic.x.com/56m6zq437B]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gc15m0aXEAAIW4q.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/five-things-to-look-for-in-dark-web-protection-tools/
+
+
+---
+
+## 2024-11-20 · Post · On Nov 20, 2024, Searchlight analysts observe a new data exfiltration and extortion group: Safepay. 
+
+
+### Post — @SLCyberSec — 2024-11-20 14:04 UTC (2024-11-20 15:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1859236355508732096
+- Metrics (at fetch): not returned
+
+> On Nov 20, 2024, Searchlight analysts observe a new data exfiltration and extortion group: Safepay. They don't specifically mention ransomware but they operate a victim shaming blog, where they appear to employ double extortion and share sample data and file tree lists [pic.x.com/PwpQj0jOCk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gc1VH6DWQAAkNuo.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-19 · Post · Resolve risks faster – from day one. Searchlight’s darkweb monitoring and investigation tools are r
+
+
+### Post — @SLCyberSec — 2024-11-19 16:02 UTC (2024-11-19 17:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858903600652595487
+- Metrics (at fetch): not returned
+
+> Resolve risks faster – from day one. Searchlight’s #darkweb monitoring and investigation tools are ready to use in minutes – no software installation required. Defend your business and manpower: https://eu1.hubs.ly/H0dRzW10 [pic.x.com/4wFmeJgES4]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0dRzW10
+
+
+---
+
+## 2024-11-19 · Post · What can you learn about a cybercriminal when all you have is an alias? Our latest report takes the 
+
+
+### Post — @SLCyberSec — 2024-11-19 14:13 UTC (2024-11-19 15:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858876323197804551
+- Metrics (at fetch): not returned
+
+> What can you learn about a cybercriminal when all you have is an alias? Our latest report takes the username of a real-life cybercriminal to demonstrate all the intelligence you can gather from the dark web. #darkwebintelligence  https://slcyber.io/whitepapers-reports/profiling-a-dark-web-criminal/
+
+**Links in post:** https://slcyber.io/whitepapers-reports/profiling-a-dark-web-criminal/
+
+
+---
+
+## 2024-11-18 · Post · On November 18 2024, Searchlight analysts discovered a new data exfiltration and extortion group nam
+
+
+### Post — @SLCyberSec — 2024-11-18 16:31 UTC (2024-11-18 17:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858548471478788407
+- Metrics (at fetch): not returned
+
+> On November 18 2024, Searchlight analysts discovered a new data exfiltration and extortion group named Termite. The group does not specifically mention ransomware but they do operate a shaming blog where they reveal victims. The "support" form of the blog is shown in the image. [pic.x.com/jYJYOijuL9]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcraLmxXwAAO2dh.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-18 · Thread · On November 18, 2024, Searchlight Cyber analysts discovered a new ransomware group named Chort (Thre
+
+
+### Post — @SLCyberSec — 2024-11-18 15:44 UTC (2024-11-18 16:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858536840015351965
+- Metrics (at fetch): not returned
+
+> On November 18, 2024, Searchlight Cyber analysts discovered a new ransomware group named Chort (Thread 1/3) #ransomware #threatintelligence #ransomwareintel
+
+
+### Thread part 2 — @SLCyberSec — 2024-11-18 15:45 UTC (2024-11-18 16:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858537015450468494
+- Metrics (at fetch): not returned
+
+> A representative of the group using the ChortRS handle advertised the gang on the BreachForums cybercrime forum, however the post was quickly removed, likely due to the forum’s strict anti-ransomware policy. (2/3)
+
+
+### Thread part 3 — @SLCyberSec — 2024-11-18 15:47 UTC (2024-11-18 16:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858537464635224326
+- Metrics (at fetch): not returned
+
+> The group appears to employ double extortion and share sample data via their victim shaming blog (see image below). They also reveal victims on their Telegram channel (3/3) [pic.x.com/2tH7t88wCs]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcrZ7EmXgAATcLx.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-18 · Post · Want to be kept up to date with the latest dark web news, and insights from our Threat Intelligence 
+
+
+### Post — @SLCyberSec — 2024-11-18 14:08 UTC (2024-11-18 15:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1858512548170977610
+- Metrics (at fetch): not returned
+
+> Want to be kept up to date with the latest dark web news, and insights from our Threat Intelligence team? Sign up to receive our cybersecurity newsletter, Beacon, delivered to your inbox every Thursday at 10am. #CybersecurityNewsletter #DarkWeb https://slcyber.io/beacon/
+
+**Links in post:** https://slcyber.io/beacon/
+
+
+---
+
+## 2024-11-15 · Post · Dive into our latest blog to read all about Operation Synergia II and the takedown of 22,000 "malici
+
+
+### Post — @SLCyberSec — 2024-11-15 14:09 UTC (2024-11-15 15:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1857425740309897368
+- Metrics (at fetch): not returned
+
+> Dive into our latest blog to read all about Operation Synergia II and the takedown of 22,000 "malicious" IP addresses by the FBI. https://slcyber.io/operation-synergia-ii-takes-down-22000-malicious-ip-addresses/ #CybersecurityNewsletter #DarkWeb [pic.x.com/WNZk6hivMf]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcbmycAX0AE1sNs.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/operation-synergia-ii-takes-down-22000-malicious-ip-addresses/
+
+
+---
+
+## 2024-11-14 · Post · Earlier this week the BreachForums user  “Nam3L3ss” leaked employee data belonging to a number of co
+
+
+### Post — @SLCyberSec — 2024-11-14 16:32 UTC (2024-11-14 17:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1857099371185152231
+- Metrics (at fetch): not returned
+
+> Earlier this week the BreachForums user  “Nam3L3ss” leaked employee data belonging to a number of corporations – including Amazon, 3M, HSBC and HP. In this article for @helpnetsecurity, our threat intelligence team shares what we know of Nam3L3ss: https://www.helpnetsecurity.com/2024/11/12/amazon-employee-data-leaked/
+
+**Links in post:** https://www.helpnetsecurity.com/2024/11/12/amazon-employee-data-leaked/
+
+
+---
+
+## 2024-11-14 · Post · Searchlight Cyber is now on @BrightTALK. To celebrate, here’s a run down of our most-watched webinar
+
+
+### Post — @SLCyberSec — 2024-11-14 12:33 UTC (2024-11-14 13:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1857039172625723768
+- Metrics (at fetch): not returned
+
+> Searchlight Cyber is now on @BrightTALK. To celebrate, here’s a run down of our most-watched webinars this year. Check out our channel for the latest #cybersecurity insights on topics like #CTI, #initialAccessBrokers, dark web fraud, and Ransomware trends.
+> https://eu1.hubs.ly/H0dKQJ20 [pic.x.com/nSTmobDKC9]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0dKQJ20
+
+
+---
+
+## 2024-11-13 · Post · Are you aware of the risks the dark web poses to your organization? Read our latest blog to understa
+
+
+### Post — @SLCyberSec — 2024-11-13 13:56 UTC (2024-11-13 14:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856697560968081511
+- Metrics (at fetch): not returned
+
+> Are you aware of the risks the dark web poses to your organization? Read our latest blog to understand why being aware of dark web risks is the first step in protecting your organization from data breaches and ransomware attacks. https://slcyber.io/why-awareness-is-key-to-preventing-dark-web-attacks/ #DarkWeb #DarkWebRisks [pic.x.com/pkZcV1xfXk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcRQksyXcAEyWAP.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/why-awareness-is-key-to-preventing-dark-web-attacks/
+
+
+---
+
+## 2024-11-13 · Thread · On November 13, 2024, Searchlight Cyber analysts discovered a new data exfiltration and extortion gr
+
+
+### Post — @SLCyberSec — 2024-11-13 11:50 UTC (2024-11-13 12:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856665936381481463
+- Metrics (at fetch): bookmark 0, impression 207, like 3, quote 0, reply 1, retweet 1
+
+> On November 13, 2024, Searchlight Cyber analysts discovered a new data exfiltration and extortion group named Kairos (1/3) #threatintelligence https://t.co/U0LCut7eX6
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcQzxH4W4AAI3bc.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-11-13 11:51 UTC (2024-11-13 12:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856666310119186703
+- Metrics (at fetch): bookmark 0, impression 49, like 0, quote 0, reply 1, retweet 0
+
+> Although the group does not specifically mention that they employ ransomware, it is possible that they do based on information found in the “Rules” section of their victim shaming blog (2/3) [pic.x.com/CTlqVkKAf7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcQ0IqtXAAAPcIq.jpg — no alt text provided by author
+
+
+### Thread part 3 — @SLCyberSec — 2024-11-13 11:52 UTC (2024-11-13 12:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856666434664907084
+- Metrics (at fetch): not returned
+
+> The group does not share any contact information, but it appears that each victim receives a token that allows them to communicate with the perpetrators via their dark web blog (3/3)
+
+
+---
+
+## 2024-11-12 · Post · What can we learn about the cybersecurity threats facing the United States from the dark web? In thi
+
+
+### Post — @SLCyberSec — 2024-11-12 13:27 UTC (2024-11-12 14:27 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856327987911659880
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, retweet 0
+
+> What can we learn about the cybersecurity threats facing the United States from the dark web? In this article for @TechSpective our Head of Threat Intelligence Luke Donovan explains the trends we have observed. #threatintelligence #darkwebintelligence
+> https://t.co/C94MBayWHQ
+
+
+---
+
+## 2024-11-12 · Post · Register for November's webinar to learn how you can identify criminals on the dark web. In partners
+
+
+### Post — @SLCyberSec — 2024-11-12 10:44 UTC (2024-11-12 11:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856287018176618732
+- Metrics (at fetch): bookmark 0, impression 44, like 2, quote 0, reply 0, retweet 0
+
+> Register for November's webinar to learn how you can identify criminals on the dark web. In partnership with Talanos we'll be sharing insights and examples on identifying historical and real-time threats. https://t.co/TnbnbFq2TD #DarkWeb #DarkWebThreats https://t.co/wGA8wlso7p
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcLbKrKWEAAb0Yy.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-11 · Post · What were the key takeaways from our recent webinar? In October's webinar we discussed the findings 
+
+
+### Post — @SLCyberSec — 2024-11-11 15:45 UTC (2024-11-11 16:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1856000276345266527
+- Metrics (at fetch): bookmark 0, impression 46, like 2, quote 0, reply 0, retweet 0
+
+> What were the key takeaways from our recent webinar? In October's webinar we discussed the findings from our report "Correlating Cybersecurity Risk and Dark Web Exposure". #DarkWeb #Cybersecurity #DarkWebRisk #Webinar https://t.co/5NFFr3rn2T
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GcHV0ckWgAANfFJ.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GcHV8P1XwAAOO39.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GcHV9iFXAAAzZ-t.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GcHWCSMWEAAbGGN.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-08 · Post · This week's Beacon Spotlight discusses the Free Mobile cyberattack that has exposed the personal dat
+
+
+### Post — @SLCyberSec — 2024-11-08 11:38 UTC (2024-11-08 12:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1854851050307457123
+- Metrics (at fetch): bookmark 0, impression 63, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight discusses the Free Mobile cyberattack that has exposed the personal data of 20 million customers. Learn more about the cyberattack here: https://t.co/XfvBM7JB5s #CybersecurityNewsletter #DarkWeb #CyberAttack https://t.co/2YsrHjhyn3
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gb3BIeEWoAAMHKh.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-07 · Post · A recent IBM report revealed that identity theft enabled by infostealers has become the leading att
+
+
+### Post — @SLCyberSec — 2024-11-07 13:13 UTC (2024-11-07 14:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1854512408389185907
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 0, retweet 0
+
+> A recent IBM report revealed that identity theft enabled by #infostealers has become the leading attack vector driving cybercrime globally. Strike back against the stealers with Searchlight today - see what threats you can uncover: https://t.co/iKNA4Ght7B https://t.co/fKPJHqSIB2
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-11-06 · Post · Dive into our blog to understand the challenges law enforcement face when it comes to CSAM on the da
+
+
+### Post — @SLCyberSec — 2024-11-06 16:32 UTC (2024-11-06 17:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1854200082326769791
+- Metrics (at fetch): bookmark 1, impression 99, like 1, quote 0, reply 0, retweet 0
+
+> Dive into our blog to understand the challenges law enforcement face when it comes to CSAM on the dark web, and understand exactly why dark web monitoring should be added to their armory to help bring offenders to justice. #CSAM #DarkWeb #DarkWebMonitoring https://t.co/7RQiam4F3R https://t.co/4jHJMAr4ky
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GbtxITrW4BUofUv.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-05 · Post · We're at Zywave Cyber Risk New York tomorrow. Don't miss our talk at 3:45 PM on "The Correlation Bet
+
+
+### Post — @SLCyberSec — 2024-11-05 16:28 UTC (2024-11-05 17:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853836902471725127
+- Metrics (at fetch): bookmark 0, impression 42, like 1, quote 0, reply 0, retweet 0
+
+> We're at Zywave Cyber Risk New York tomorrow. Don't miss our talk at 3:45 PM on "The Correlation Between Dark Web Exposure and Cybersecurity Risk," with Marsh McLennan Cyber Risk Intelligence Center. #CyberRiskNYC2024 #Zywave #InsuringGrowth https://t.co/AgAhzeiOsY
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GbomtJzXEAEaXQC.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-04 · Post · We're recruiting for a Data Team Lead. Do you have what it takes to head up a team of talented Pyth
+
+
+### Post — @SLCyberSec — 2024-11-04 15:00 UTC (2024-11-04 16:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853452146362204278
+- Metrics (at fetch): bookmark 0, impression 21, like 0, quote 0, reply 0, retweet 0
+
+> We're #recruiting for a Data Team Lead. Do you have what it takes to head up a team of talented Python developers? Check out the job description and apply here: https://t.co/pPajQrqpaQ https://t.co/crbG3tReXU
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GbiXKfEboAASxy6.jpg — no alt text provided by author
+
+
+---
+
+## 2024-11-04 · Post · TheDarkDivePodcast is available on Apple Podcasts, Spotify, YouTube, and all major podcast platform
+
+
+### Post — @SLCyberSec — 2024-11-04 11:00 UTC (2024-11-04 12:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853391962910409050
+- Metrics (at fetch): bookmark 0, impression 20, like 0, quote 0, reply 0, retweet 0
+
+> #TheDarkDivePodcast is available on Apple Podcasts, Spotify, YouTube, and all major podcast platforms. Just search "The Dark Dive". https://t.co/GBZLFxel0y
+
+
+---
+
+## 2024-11-04 · Post · 3. How the Dark Web Works. The first ever episode of the podcast remains a popular starting point fo
+
+
+### Post — @SLCyberSec — 2024-11-04 10:59 UTC (2024-11-04 11:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853391552128631053
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 1, retweet 0
+
+> 3. How the Dark Web Works. The first ever episode of the podcast remains a popular starting point for those looking to understand the dark web. https://t.co/0Z1cXNEvn3
+
+
+---
+
+## 2024-11-04 · Post · 2. Dark Web Hacking Forums. Delve into the realm of dark web hacking forums such as Dread, Exploit, 
+
+
+Tags (automatic): XSS
+
+
+### Post — @SLCyberSec — 2024-11-04 10:58 UTC (2024-11-04 11:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853391256447074607
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 1, retweet 0
+
+> 2. Dark Web Hacking Forums. Delve into the realm of dark web hacking forums such as Dread, Exploit, and XSS. https://t.co/yOqKuK2xdy
+
+
+---
+
+## 2024-11-04 · Post · 1. Dark Web Marketplaces. This episode of The Dark Dive podcast starts with the obvious question: wh
+
+
+### Post — @SLCyberSec — 2024-11-04 10:56 UTC (2024-11-04 11:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853390744087666848
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 1, retweet 0
+
+> 1. Dark Web Marketplaces. This episode of The Dark Dive podcast starts with the obvious question: what products are sold on dark web markets?  #darkweb #darkwebmarkets #cybercrime https://t.co/3qkB5R2C7M
+
+
+---
+
+## 2024-11-04 · Post · Our podcast The Dark Dive has passed 10 thousand listeners! Haven't listened to the podcast yet? Why
+
+
+### Post — @SLCyberSec — 2024-11-04 10:54 UTC (2024-11-04 11:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1853390369750134861
+- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 1, retweet 0
+
+> Our podcast The Dark Dive has passed 10 thousand listeners! Haven't listened to the podcast yet? Why not check out one of the three most popular episodes to get started 👇 https://t.co/YFCk6DY6h5
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-10-31 · Post · Have you requested your Dark Web Risk Report yet? https://t.co/JLCyyRo3CT 
+
+
+### Post — @SLCyberSec — 2024-10-31 12:43 UTC (2024-10-31 13:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1851968114725920920
+- Metrics (at fetch): bookmark 0, impression 21, like 0, quote 0, reply 0, retweet 0
+
+> Have you requested your Dark Web Risk Report yet? https://t.co/JLCyyRo3CT 
+>
+> It only takes a minute to find out if your organization is being targeted on the dark web. Request your free report today, available throughout #Cybersecuritymonth and beyond. https://t.co/VL3QSIe7mv
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GbODLxxX0AAsETF.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-31 · Post · Our threat intelligence team comments on the potential impact of law enforcement's OperationMagnus 
+
+
+### Post — @SLCyberSec — 2024-10-31 10:14 UTC (2024-10-31 11:14 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1851930663701688336
+- Metrics (at fetch): bookmark 0, impression 114, like 0, quote 0, reply 0, retweet 0
+
+> Our threat intelligence team comments on the potential impact of law enforcement's #OperationMagnus against the RedLine and META malware strains in @ComputerWeekly #infostealers #redline #malware #darkwebintelligence https://t.co/Y645ORAnmE
+
+
+---
+
+## 2024-10-30 · Post · There is only one week until the @ZywavePRC Cyber Risk Conference in New York! Don't miss our talk a
+
+
+### Post — @SLCyberSec — 2024-10-30 16:51 UTC (2024-10-30 17:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1851668275568030073
+- Metrics (at fetch): bookmark 0, impression 44, like 1, quote 0, reply 0, retweet 0
+
+> There is only one week until the @ZywavePRC Cyber Risk Conference in New York! Don't miss our talk at 3:45 PM on "The Correlation Between Dark Web Exposure and Cybersecurity Risk" with the Marsh McLennan Cyber Risk Intelligence Center. #CyberRiskNYC2024 #Zywave #InsuringGrowth https://t.co/3qFFxcMFeH
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GbJyLSEXoAAF21S.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-30 · Post · In this week's blog we discuss how the combination of EASM and dark web monitoring can uncover digit
+
+
+### Post — @SLCyberSec — 2024-10-30 13:43 UTC (2024-10-30 14:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1851621073231773891
+- Metrics (at fetch): bookmark 0, impression 62, like 0, quote 0, reply 0, retweet 0
+
+> In this week's blog we discuss how the combination of EASM and dark web monitoring can uncover digital assets that may be leaving your organization's door open to cybercriminals and cyberattacks. https://t.co/mMRWMbVouU #EASM #DarkWebMonitoring #DarkWebThreats #Cybersecurity https://t.co/XnWulwz52n
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GbJHcAfW0AAber7.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-29 · Post · Check out the full episode on the Searchlight Cyber website (https://t.co/xjxE6gDcER) and all major 
+
+
+### Post — @SLCyberSec — 2024-10-29 14:11 UTC (2024-10-29 15:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1851265688599486863
+- Metrics (at fetch): bookmark 0, impression 18, like 0, quote 0, reply 0, retweet 0
+
+> Check out the full episode on the Searchlight Cyber website (https://t.co/xjxE6gDcER) and all major podcast platforms:  
+>
+> - Spotify: https://t.co/CRnw1FMbnW  
+>
+> - Apple Podcasts: https://t.co/f9zk3B6azn   
+>
+> - YouTube: https://t.co/v2COIo7V3h
+
+
+---
+
+## 2024-10-29 · Post · "Can you assemble the team at 3am on Christmas Eve? That's the team you're working with." In the lat
+
+
+### Post — @SLCyberSec — 2024-10-29 14:10 UTC (2024-10-29 15:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1851265231231545588
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 1, retweet 0
+
+> "Can you assemble the team at 3am on Christmas Eve? That's the team you're working with." In the latest episode of #TheDarkDive podcast, Caleb Barlow shares what "they didn't teach you at Harvard Business School" about responding to a cyberattack: https://t.co/xjxE6gDcER https://t.co/a7dYYUt2He
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-10-28 · Post · This week's webinar on the correlation between cybersecurity risk and dark web exposure was voted "M
+
+
+### Post — @SLCyberSec — 2024-10-28 14:02 UTC (2024-10-28 15:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1850901059067142610
+- Metrics (at fetch): bookmark 0, impression 31, like 2, quote 0, reply 0, retweet 0
+
+> This week's webinar on the correlation between cybersecurity risk and dark web exposure was voted "Most Valuable Theater Session" by delegates at the Gartner Security and Risk Management Summit so don't miss it! There's still time to get your spot: https://t.co/Zannjo5idX
+
+
+---
+
+## 2024-10-25 · Post · This week's Beacon Spotlight discusses the potential arrest of notorious hacker, USDoD by Brazil's F
+
+
+### Post — @SLCyberSec — 2024-10-25 12:33 UTC (2024-10-25 13:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1849791268357869637
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 0, retweet 0
+
+> This week's Beacon Spotlight discusses the potential arrest of notorious hacker, USDoD by Brazil's Federal Police. https://t.co/d6lPx5Z3eu #DarkWeb #Hacker #USDoD
+
+
+---
+
+## 2024-10-24 · Post · Struggling to access images on Telegram? Now, with Cerberus, you can search, view, and securely dow
+
+
+### Post — @SLCyberSec — 2024-10-24 10:28 UTC (2024-10-24 11:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1849397428111188009
+- Metrics (at fetch): bookmark 0, impression 272, like 1, quote 1, reply 0, retweet 0
+
+> Struggling to access images on #Telegram? Now, with Cerberus, you can search, view, and securely download Telegram images: https://t.co/fpvjynLwRe https://t.co/oLE3hjmY1y
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GaphJ5DXQAAnV9f.png — no alt text provided by author
+
+
+---
+
+## 2024-10-24 · Post · The Hacktivist threat landscape has become far more active and complex since the outbreak of confli
+
+
+### Post — @SLCyberSec — 2024-10-24 07:46 UTC (2024-10-24 08:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1849356805400416480
+- Metrics (at fetch): bookmark 0, impression 65, like 1, quote 0, reply 0, retweet 1
+
+> The #Hacktivist threat landscape has become far more active and complex since the outbreak of conflicts in Ukraine and the Middle-East. Our threat intelligence team shared its observations of hacktivist groups teaming up in an interview with @TechInformed. https://t.co/3Tg64aWH70
+
+
+---
+
+## 2024-10-23 · Post · In our latest blog, we discuss the challenges law enforcement have when tracing cryptocurrency, as w
+
+
+### Post — @SLCyberSec — 2024-10-23 13:13 UTC (2024-10-23 14:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1849076756205941069
+- Metrics (at fetch): not returned
+
+> In our latest blog, we discuss the challenges law enforcement have when tracing cryptocurrency, as well as uncover the tools used to takedown the likes of Hydra Marketplace and Silk Road. #DarkWeb #LawEnforcement #Crypto https://slcyber.io/how-dark-web-monitoring-is-overcoming-the-challenge-of-tracing-illicit-cryptocurrency-transactions/ [pic.x.com/Sf2EiFoCtm]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gak9ZKnXsAA_C6d.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/how-dark-web-monitoring-is-overcoming-the-challenge-of-tracing-illicit-cryptocurrency-transactions/
+
+
+---
+
+## 2024-10-22 · Thread · In this month's episode of TheDarkDive Podcast, incidentresponse heavyweight Caleb Barlow (former 
+
+
+### Post — @SLCyberSec — 2024-10-22 11:43 UTC (2024-10-22 12:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1848691646856147357
+- Metrics (at fetch): not returned
+
+> In this month's episode of #TheDarkDive Podcast, #incidentresponse heavyweight Caleb Barlow (former head of IBM X-Force and now CEO of Cyberbit) and our Head of Threat Intelligence Luke Donovan discuss the best ways to respond to a #cyberattack: https://slcyber.io/podcasts/responding-to-a-cyberattack/
+
+**Links in post:** https://slcyber.io/podcasts/responding-to-a-cyberattack/
+
+
+### Thread part 2 — @SLCyberSec — 2024-10-22 11:44 UTC (2024-10-22 12:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1848692007008432630
+- Metrics (at fetch): not returned
+
+> The Dark Dive is available on all major podcast platforms #cybersecuritypodcasts #infosecpodcasts #infosec #cybersecurity:  
+>
+> 🔸 Spotify: https://open.spotify.com/episode/5OCjU9Z8URFK4sKZscQoMO?si=bRTZL0fxQqiu4QHbqITU7w   
+>
+> 🔸 Apple Podcast: https://podcasts.apple.com/gb/podcast/11-responding-to-a-cyberattack/id1725998593?i=1000673988085   
+>
+> 🔸 YouTube: https://youtu.be/AmWJ7LJoZEk
+
+**Links in post:** https://open.spotify.com/episode/5OCjU9Z8URFK4sKZscQoMO?si=bRTZL0fxQqiu4QHbqITU7w, https://podcasts.apple.com/gb/podcast/11-responding-to-a-cyberattack/id1725998593?i=1000673988085, https://youtu.be/AmWJ7LJoZEk
+
+
+---
+
+## 2024-10-21 · Post · October is cybersecurity month, so as well as taking time to review your current cybersecurity infra
+
+
+### Post — @SLCyberSec — 2024-10-21 13:58 UTC (2024-10-21 14:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1848363129119363507
+- Metrics (at fetch): not returned
+
+> October is cybersecurity month, so as well as taking time to review your current cybersecurity infrastructure and employee cyber awareness, have you thought about where the dark web fits within your cybersecurity landscape? #DarkWeb #DarkWebMonitoring #ThreatIntelligence [pic.x.com/1WDbWTCib8]
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-10-21 · Post · We're hiring for a Browser Vulnerability Researcher. Follow this link if you have what it takes to 
+
+
+### Post — @SLCyberSec — 2024-10-21 12:21 UTC (2024-10-21 13:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1848338797680865664
+- Metrics (at fetch): not returned
+
+> We're #hiring for a Browser Vulnerability Researcher. Follow this link if you have what it takes to join our research and innovation team, focusing on identifying and mitigating vulnerabilities in Mozilla Firefox: https://searchlight.bamboohr.com/careers/168 [pic.x.com/nLcEiCNgvv]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GaaeTLYWwAATXzO.jpg — no alt text provided by author
+
+**Links in post:** https://searchlight.bamboohr.com/careers/168
+
+
+---
+
+## 2024-10-17 · Post · Are you visiting the E-Crime &amp; Cybersecurity Mid-Year Summit today? Don't miss our talk at 15:10
+
+
+### Post — @SLCyberSec — 2024-10-17 08:20 UTC (2024-10-17 09:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1846828613825331533
+- Metrics (at fetch): not returned
+
+> Are you visiting the E-Crime &amp; Cybersecurity Mid-Year Summit today? Don't miss our talk at 15:10 about our new report with the Marsh McLennan Cyber Risk Intelligence Center, "The Correlation Between Dark Web Exposure and Cybersecurity Risk". #DarkWeb #Cybersecurity #eCrimeSummit [pic.x.com/uePAIH34AQ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GaFAyfLWwAAO2BQ.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-16 · Post · In our latest blog you can learn how organizations across the globe can have greater visibility of p
+
+
+### Post — @SLCyberSec — 2024-10-16 13:14 UTC (2024-10-16 14:14 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1846540223271883049
+- Metrics (at fetch): not returned
+
+> In our latest blog you can learn how organizations across the globe can have greater visibility of potential ransomware threats by using dark web monitoring and threat intelligence. https://slcyber.io/how-organizations-can-combat-ransomware-groups-with-dark-web-monitoring/ #Ransomware #Cybersecurity #DarkWebMonitoring #DarkWeb #ThreatIntelligence [pic.x.com/FWDb0K7Vuh]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GaA6iOEXgAAZU_b.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/how-organizations-can-combat-ransomware-groups-with-dark-web-monitoring/
+
+
+---
+
+## 2024-10-16 · Post · It's over and out from Hamburg and the EACA Cyber Crime Analysis Conference. Learn more about how la
+
+
+### Post — @SLCyberSec — 2024-10-16 12:28 UTC (2024-10-16 13:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1846528582291464661
+- Metrics (at fetch): not returned
+
+> It's over and out from Hamburg and the EACA Cyber Crime Analysis Conference. Learn more about how law enforcement agencies can gather evidence from the dark web for suspect identification: https://slcyber.io/whitepapers-reports/suspect-identification-gathering-evidence-from-the-dark-web/ #DarkWeb #Cybersecurity #CybersecurityEvents
+
+**Links in post:** https://slcyber.io/whitepapers-reports/suspect-identification-gathering-evidence-from-the-dark-web/
+
+
+---
+
+## 2024-10-15 · Post · Attending MSSP Alert Live today? Don't miss the talk from Andy Scutt on "Unlocking the Value of Dark
+
+
+### Post — @SLCyberSec — 2024-10-15 14:15 UTC (2024-10-15 15:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1846193171832725746
+- Metrics (at fetch): not returned
+
+> Attending MSSP Alert Live today? Don't miss the talk from Andy Scutt on "Unlocking the Value of Dark Web Intelligence" at 16:20 - 17:05. You can also visit the team at kiosk 7 #DarkWeb #Cybersecurity #CybersecurityEvents #MSSPAlertLive [pic.x.com/ObYjzxqerv]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZ7-omMW0AAsUrQ.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-14 · Post · Are you attending MSSP Alert Live or the the EACA Cyber Crime Analysis Conference over the next coup
+
+
+### Post — @SLCyberSec — 2024-10-14 14:30 UTC (2024-10-14 15:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1845834613601526223
+- Metrics (at fetch): not returned
+
+> Are you attending MSSP Alert Live or the the EACA Cyber Crime Analysis Conference over the next couple of days? Come and see our team of experts and learn how the power of dark web monitoring can help your organization. #DarkWeb #Cybersecurity #CybersecurityEvents #MSSPAlertLive [pic.x.com/Z268JYmxkk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZ24swgWIAcHTR-.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-11 · Post · This week's Beacon Spotlight blog focuses on the link found between Russian hacker group Evil Corp a
+
+
+### Post — @SLCyberSec — 2024-10-11 14:54 UTC (2024-10-11 15:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1844753386576531496
+- Metrics (at fetch): not returned
+
+> This week's Beacon Spotlight blog focuses on the link found between Russian hacker group Evil Corp and ransomware gang LockBit, in the latest phase of Operation Cronos. https://slcyber.io/evil-corp-and-lockbit-ties-uncovered-in-operation-cronos/ #DarkWebNews #LockBit #EvilCorp [pic.x.com/I105gXtSus]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZnhTKaWoAcaZVD.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/evil-corp-and-lockbit-ties-uncovered-in-operation-cronos/
+
+
+---
+
+## 2024-10-10 · Post · In the second part of this ransomware blog series, we discuss how law enforcement's using dark web m
+
+
+### Post — @SLCyberSec — 2024-10-10 15:41 UTC (2024-10-10 16:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1844402877319827955
+- Metrics (at fetch): not returned
+
+> In the second part of this ransomware blog series, we discuss how law enforcement's using dark web monitoring to disrupt ransomware gangs, detailing three notable cases where law enforcement has infiltrated ransomware groups. https://slcyber.io/how-law-enforcement-is-disrupting-ransomware-gangs/ #Ransomware #LawEnforcement [pic.x.com/YX3RMe3N6v]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZiilScWsAEMok1.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/how-law-enforcement-is-disrupting-ransomware-gangs/
+
+
+---
+
+## 2024-10-10 · Post · Is your company’s data for sale on the dark web? Get your free Dark Web Risk Report in minutes to di
+
+
+### Post — @SLCyberSec — 2024-10-10 10:46 UTC (2024-10-10 11:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1844328526465364100
+- Metrics (at fetch): not returned
+
+> Is your company’s data for sale on the dark web? Get your free Dark Web Risk Report in minutes to discover if your company’s sensitive data has been exposed on dark web forums, marketplaces, or messaging platforms like Telegram. https://eu1.hubs.ly/H0cYCW-0 #cybersecuritymonth [pic.x.com/Ro7uWW5Dnd]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZhfBN7WEA0JETM.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0cYCW-0
+
+
+---
+
+## 2024-10-09 · Thread · A 20 year old British national has been accused in Dutch court of being behind the Bohemia dark web 
+
+
+### Post — @SLCyberSec — 2024-10-09 13:05 UTC (2024-10-09 14:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1844001226662478279
+- Metrics (at fetch): not returned
+
+> A 20 year old British national has been accused in Dutch court of being behind the Bohemia dark web market. This article in the Mail quotes threat intelligence we published in December 2023, when the Bohemia marketplace was first undergoing "disruption" https://www.dailymail.co.uk/news/article-13940919/Brit-millions-dark-web-marketplace-selling-drugs-ransomware-crooks.html
+
+**Links in post:** https://www.dailymail.co.uk/news/article-13940919/Brit-millions-dark-web-marketplace-selling-drugs-ransomware-crooks.html
+
+
+### Thread part 2 — @SLCyberSec — 2024-10-09 13:08 UTC (2024-10-09 14:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1844002093411225863
+- Metrics (at fetch): not returned
+
+> Read our original blog about Bohemia here: https://slcyber.io/bohemia-administrators-blame-rogue-developer-for-dark-web-market-disruption/
+
+**Links in post:** https://slcyber.io/bohemia-administrators-blame-rogue-developer-for-dark-web-market-disruption/
+
+
+---
+
+## 2024-10-09 · Thread · You won't want to miss our next webinar on "Correlating Cybersecurity Risk and Dark Web Exposure" on
+
+
+### Post — @SLCyberSec — 2024-10-09 10:44 UTC (2024-10-09 11:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1843965711791833295
+- Metrics (at fetch): not returned
+
+> You won't want to miss our next webinar on "Correlating Cybersecurity Risk and Dark Web Exposure" on October 30 with Searchlight Cyber CEO and co-founder, Ben Jones, and  Scott Stranskey, Managing Director and Head of the Cyber Risk Intelligence Center for @MarshMcLennan #DarkWeb [pic.x.com/Lt1XlWLkWO]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZcU6SUXgAAdZ7f.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-10-09 10:44 UTC (2024-10-09 11:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1843965875105436134
+- Metrics (at fetch): not returned
+
+> The webinar will dive into how dark web findings correlate with the increased likelihood of a breach, the value of combining insurance, and what organizations should do to lower their risk of cyber incidents. Register today: https://slcyber.io/webinars/correlating-cybersecurity-risk-and-dark-web-exposure-with-marsh-mclennan/
+
+**Links in post:** https://slcyber.io/webinars/correlating-cybersecurity-risk-and-dark-web-exposure-with-marsh-mclennan/
+
+
+---
+
+## 2024-10-07 · Thread · It's a big week next week, with the Searchlight Cyber team attending events in the US and across Eur
+
+
+### Post — @SLCyberSec — 2024-10-07 13:08 UTC (2024-10-07 14:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1843277109382533519
+- Metrics (at fetch): not returned
+
+> It's a big week next week, with the Searchlight Cyber team attending events in the US and across Europe. So, where can you find us? #DarkWeb #Cybersecurity #CybersecurityEvents #MSSPAlertLive #eCrimeSummit
+
+
+### Thread part 2 — @SLCyberSec — 2024-10-07 13:08 UTC (2024-10-07 14:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1843277292145164363
+- Metrics (at fetch): not returned
+
+> MSSP Alert Live: https://msspalertlive.com/2024
+> Join us at MSSP Alert Live October 14-16 in Austin and don't miss our talk "Unlocking the Value of Dark Web Intelligence" (Tuesday, 15 October 2024, 16:20 - 17:05) @msspalert
+
+**Links in post:** https://msspalertlive.com/2024
+
+
+### Thread part 3 — @SLCyberSec — 2024-10-07 13:10 UTC (2024-10-07 14:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1843277630394728954
+- Metrics (at fetch): not returned
+
+> EACA Cyber Crime Analysis Conference 2024: https://www.crime-analysts.eu/conferences/conference-2024
+> Book a meeting with us at EACA Cyber Crime Analysis Conference in Hamburg, October 14-15: https://meetings-eu1.hubspot.com/sarah-al-jamal/eacahamburg?__hstc=267137489.150777d4e7442322d2e4e4f47a2946de.1716453461187.1728052251073.1728290213997.228&__hssc=267137489.2.1728290213997&__hsfp=1532923660
+
+**Links in post:** https://www.crime-analysts.eu/conferences/conference-2024, https://meetings-eu1.hubspot.com/sarah-al-jamal/eacahamburg?__hstc=267137489.150777d4e7442322d2e4e4f47a2946de.1716453461187.1728052251073.1728290213997.228&__hssc=267137489.2.1728290213997&__hsfp=1532923660
+
+
+### Thread part 4 — @SLCyberSec — 2024-10-07 13:13 UTC (2024-10-07 14:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1843278504210948339
+- Metrics (at fetch): not returned
+
+> E-Crime &amp; Cybersecurity Mid-Year Summit: https://akjassociates.com/event/midyear
+> Visit our stand on October 17 for your copy of our research report "The Correlation Between Dark Web Exposure and Cybersecurity Risk" - and don't miss our talk about the study at 15.10. @eCrime_Congress
+
+**Links in post:** https://akjassociates.com/event/midyear
+
+
+---
+
+## 2024-10-06 · Post · In this clip from our latest episode of TheDarkDive podcast, Scott Stransky from the Marsh McLennan
+
+
+### Post — @SLCyberSec — 2024-10-06 12:38 UTC (2024-10-06 13:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1842907156623855891
+- Metrics (at fetch): not returned
+
+> In this clip from our latest episode of #TheDarkDive podcast, Scott Stransky from the Marsh McLennan Cyber Risk Intelligence Center explains how they can say with confidence that dark web exposure correlates with increased cybersecurity risk. Spotify: https://open.spotify.com/episode/01TocHR3f0UsBbyPTo7rRw?si=8a57aaf62a9d4a5b [pic.x.com/ZIbokrwVkr]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://open.spotify.com/episode/01TocHR3f0UsBbyPTo7rRw?si=8a57aaf62a9d4a5b
+
+
+---
+
+## 2024-10-04 · Post · In H1 of 2024, the number of ransomware groups increased by 56% compared to the same period in 2023.
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-10-04 14:02 UTC (2024-10-04 15:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1842203732152316222
+- Metrics (at fetch): not returned
+
+> In H1 of 2024, the number of ransomware groups increased by 56% compared to the same period in 2023. Our latest blog explores why ransomware is still so successful for cybercriminals. https://slcyber.io/why-is-ransomware-still-a-popular-attack-technique/ #Ransomware #DarkWeb #DarkWebMonitoring #Cyberattack [pic.x.com/EflNxox1BF]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZDSUn3WIAApalo.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/why-is-ransomware-still-a-popular-attack-technique/
+
+
+---
+
+## 2024-10-04 · Post · What are the reactions from the dark web following the changes to Telegram's privacy rules? In this 
+
+
+### Post — @SLCyberSec — 2024-10-04 12:41 UTC (2024-10-04 13:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1842183290947522862
+- Metrics (at fetch): not returned
+
+> What are the reactions from the dark web following the changes to Telegram's privacy rules? In this edition of Beacon Spotlight, Threat Intelligence Analyst, Vlad, has uncovered the fall out and the response straight from dark web users. https://slcyber.io/telegram-privacy-changes-the-beginning-of-a-criminal-exodus/ #Telegram [pic.x.com/Hs7cAn08Dx]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GZC_34xX0AENhcX.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/telegram-privacy-changes-the-beginning-of-a-criminal-exodus/
+
+
+---
+
+## 2024-10-03 · Post · New to DarkIQ: Boolean Attribute Monitoring. Security professionals can now use boolean operators to
+
+
+### Post — @SLCyberSec — 2024-10-03 13:04 UTC (2024-10-03 14:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1841826564473851985
+- Metrics (at fetch): not returned
+
+> New to DarkIQ: Boolean Attribute Monitoring. Security professionals can now use boolean operators to easily fine-tune queries to filter out false positives and automatically track previously hard-to-monitor terms across the deep and dark web. Learn more https://eu1.hubs.ly/H0cL85v0 [pic.x.com/7X8PXvu8AK]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0cL85v0
+
+
+---
+
+## 2024-10-02 · Post · The on-demand version of our "Criminality on the Dark Web in 2024” webinar is available to watch. Se
+
+
+### Post — @SLCyberSec — 2024-10-02 08:23 UTC (2024-10-02 09:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1841393610433912981
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 0
+
+> The on-demand version of our "Criminality on the Dark Web in 2024” webinar is available to watch. See examples of illegal goods being trafficked on the dark web and how law enforcement can build a case using our dark web investigation platform. https://t.co/huvcprvnyn #DarkWeb https://t.co/njDwgdART3
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GY3xhINWkAA2lkL.jpg — no alt text provided by author
+
+
+---
+
+## 2024-10-01 · Post · Download our report in partnership with the Marsh McLennan Cyber Risk Intelligence Center for data o
+
+
+### Post — @SLCyberSec — 2024-10-01 14:10 UTC (2024-10-01 15:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1841118602323284297
+- Metrics (at fetch): bookmark 0, impression 42, like 0, quote 0, reply 0, retweet 0
+
+> Download our report in partnership with the Marsh McLennan Cyber Risk Intelligence Center for data on how individual dark web intelligence sources relate to the risk of a cyberattack. https://t.co/iNdLb4ZQmL #DarkWeb #Cybersecurity #Cyberattack #CyberRisk https://t.co/bpE2EXV3Lb
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GYz3aKAW8AIIAYa.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-30 · Post · And we can't not recommend our very own podcast "The Dark Dive" hosted by Aidan Murphy, who talks to
+
+
+### Post — @SLCyberSec — 2024-09-30 13:12 UTC (2024-09-30 14:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1840741614701969725
+- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, retweet 0
+
+> And we can't not recommend our very own podcast "The Dark Dive" hosted by Aidan Murphy, who talks to guests about real life stories that feature criminals buying and selling stolen data, trading exploits, and planning cyberattacks from the dark web. https://t.co/ZF3lAG3Fp7
+
+
+---
+
+## 2024-09-30 · Post · 🔸Risky Biz
+
+
+### Post — @SLCyberSec — 2024-09-30 13:10 UTC (2024-09-30 14:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1840740955642540211
+- Metrics (at fetch): bookmark 0, impression 20, like 0, quote 0, reply 0, retweet 0
+
+> 🔸Risky Biz
+> 🔸Darknet Diaries
+> 🔸Smashing Security
+> 🔸The Security Detail
+
+
+---
+
+## 2024-09-30 · Post · It’s International Podcast Day! To celebrate, we asked some of the team what their favorite cybersec
+
+
+### Post — @SLCyberSec — 2024-09-30 13:09 UTC (2024-09-30 14:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1840740829213729013
+- Metrics (at fetch): bookmark 0, impression 26, like 0, quote 0, reply 2, retweet 0
+
+> It’s International Podcast Day! To celebrate, we asked some of the team what their favorite cybersecurity podcasts are. #InternationalPodcastDay #Cybersecurity
+
+
+---
+
+## 2024-09-27 · Post · This week's Beacon Spotlight discusses the coordinated law enforcement efforts that resulted in the 
+
+
+### Post — @SLCyberSec — 2024-09-27 14:47 UTC (2024-09-27 15:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1839678236143271945
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 0, retweet 1
+
+> This week's Beacon Spotlight discusses the coordinated law enforcement efforts that resulted in the infiltration of the encrypted messaging app Ghost, and the arrest of 51 suspects. https://t.co/sHIdlUwjVE #DarkWebNews #CyberSecurityNews https://t.co/kkSTt3jQbb
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GYfZjMKWQAALeuE.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-26 · Post · How can dark web monitoring help law enforcement agencies trace more terrorism networks? Our latest 
+
+
+### Post — @SLCyberSec — 2024-09-26 11:25 UTC (2024-09-26 12:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1839264966135763437
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 0, retweet 0
+
+> How can dark web monitoring help law enforcement agencies trace more terrorism networks? Our latest blog discusses the rise of terrorists using the dark web and the use of dark web monitoring in the fight against terrorism. #DarkWeb #CounterTerrorism https://t.co/mTRH3LytRS https://t.co/lDSa87ALix
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GYZhfhJWoAAR6Ru.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-25 · Post · You can find TheDarkDive on all major podcast platforms:  
+
+
+### Post — @SLCyberSec — 2024-09-25 09:37 UTC (2024-09-25 10:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1838875588590788780
+- Metrics (at fetch): bookmark 0, impression 15, like 0, quote 0, reply 0, retweet 0
+
+> You can find #TheDarkDive on all major podcast platforms:  
+>
+> 🔸 Spotify: https://t.co/V0gGP88q70 
+>
+> 🔸 Apple Podcast: https://t.co/Q8AFbghqcO   
+>
+> 🔸 YouTube: https://t.co/xdOcIZ9FCR
+
+
+---
+
+## 2024-09-25 · Post · Can you quantify the risk the dark web poses to organizations? In the latest episode of TheDarkDive
+
+
+### Post — @SLCyberSec — 2024-09-25 09:37 UTC (2024-09-25 10:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1838875370835050664
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 1, retweet 0
+
+> Can you quantify the risk the dark web poses to organizations? In the latest episode of #TheDarkDive Podcast we're joined by Scott Stransky from the @MarshMcLennan Cyber Risk Intelligence Center to discuss a study that has tried to do just that! https://t.co/gC70Ahytwf
+
+
+---
+
+## 2024-09-24 · Post · Find out your company’s cybersecurity risk from dark web exposure in less than 5 minutes 👉 https://t
+
+
+### Post — @SLCyberSec — 2024-09-24 10:46 UTC (2024-09-24 11:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1838530353851449395
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 0, retweet 0
+
+> Find out your company’s cybersecurity risk from dark web exposure in less than 5 minutes 👉 https://t.co/XLvYeCaWGn Your cyber risk score is based on correlations independently verified by the Marsh McLennan Cyber Risk Intelligence Center. https://t.co/GNYJ8aHRt4
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-09-23 · Post · Download the report to find out exactly how different types of darkwebexposure - including dark web
+
+
+### Post — @SLCyberSec — 2024-09-23 08:06 UTC (2024-09-23 09:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1838127699014889875
+- Metrics (at fetch): bookmark 0, impression 29, like 1, quote 0, reply 0, retweet 0
+
+> Download the report to find out exactly how different types of #darkwebexposure - including dark web market listings, forum posts, and dark web traffic - quantifiably impact the risk of a #cyberattack. https://t.co/iNdLb4ZQmL
+
+
+---
+
+## 2024-09-23 · Post · Marsh McLennan analyzed Searchlight’s darkwebdataset against a sample of 9,410 organizations and th
+
+
+### Post — @SLCyberSec — 2024-09-23 08:05 UTC (2024-09-23 09:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1838127442747072619
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 1, retweet 0
+
+> Marsh McLennan analyzed Searchlight’s #darkwebdataset against a sample of 9,410 organizations and the resulting study found that all nine of Searchlight’s #darkwebintelligence sources are correlated to increased #cybersecurityrisk. https://t.co/yxHluEAXyB
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GYJXIS7W4AATk24.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-23 · Post · The presence of any data relating to an organization on the dark web demonstrably increases its risk
+
+
+### Post — @SLCyberSec — 2024-09-23 08:02 UTC (2024-09-23 09:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1838126822204035497
+- Metrics (at fetch): bookmark 0, impression 29, like 1, quote 0, reply 1, retweet 1
+
+> The presence of any data relating to an organization on the dark web demonstrably increases its risk of a cyberattack. That is the headline finding of our landmark report with the @MarshMcLennan Cyber Risk Intelligence Center: https://t.co/GLb2Ib1n3J
+
+
+---
+
+## 2024-09-20 · Post · This week Searchlight hosted experts from the world of law enforcement &amp; government for a cruise
+
+
+### Post — @SLCyberSec — 2024-09-20 14:24 UTC (2024-09-20 15:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1837135628380545253
+- Metrics (at fetch): bookmark 0, impression 66, like 2, quote 0, reply 0, retweet 1
+
+> This week Searchlight hosted experts from the world of law enforcement &amp; government for a cruise along the Seine for an evening of food, networking, &amp; dark web investigation conversations. Merci to all who joined - including our co-hosts &amp; partners @afsinorg &amp; @Semkel_SA 🇫🇷 https://t.co/x8j1LWp2Ut
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GX7RHfGXMAAyeiF.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-20 · Post · In this week's Beacon Spotlight blog, we discuss the Slim CD breach where 1.7 million individuals ha
+
+
+### Post — @SLCyberSec — 2024-09-20 12:58 UTC (2024-09-20 13:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1837114039509434631
+- Metrics (at fetch): bookmark 0, impression 237, like 0, quote 0, reply 0, retweet 0
+
+> In this week's Beacon Spotlight blog, we discuss the Slim CD breach where 1.7 million individuals had their personal and credit card information stolen following a 10-month long breach. https://t.co/tZIdoTY1VY #CybersecurityNewsletter #DarkWebMonitoring #ThreatIntelligence https://t.co/m1bBlfAYeD
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GX69c_GWIAAtpD1.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-19 · Post · How can dark web monitoring help organization's manage insider threats? Read our latest blog to disc
+
+
+### Post — @SLCyberSec — 2024-09-19 13:03 UTC (2024-09-19 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1836753085256851580
+- Metrics (at fetch): bookmark 0, impression 23, like 1, quote 0, reply 0, retweet 0
+
+> How can dark web monitoring help organization's manage insider threats? Read our latest blog to discover the types of insider threats organizations should be aware of, and how dark web monitoring and threat intelligence can help mitigate the risk.  https://t.co/zT6BmQqWEg https://t.co/eyIhmlXQTA
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GX1ztfsXIAA1OAv.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-17 · Post · Today our co-founder and CTO Dr Gareth Owenson is the subject of the "What I learnt" profile in @the
+
+
+### Post — @SLCyberSec — 2024-09-17 10:40 UTC (2024-09-17 11:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1835992108198482078
+- Metrics (at fetch): bookmark 0, impression 76, like 1, quote 1, reply 0, retweet 0
+
+> Today our co-founder and CTO Dr Gareth Owenson is the subject of the "What I learnt" profile in @thetimes. Find out why Searchlight was established, how crime on the dark web has changed over the past two decades, and what organizations can do about it. https://t.co/emYH63RbOG
+
+
+---
+
+## 2024-09-17 · Post · Lack of EASM leaving you in the dark? Choose the EASM tool that gives you full coverage of your exte
+
+
+### Post — @SLCyberSec — 2024-09-17 09:11 UTC (2024-09-17 10:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1835969697637945478
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
+
+> Lack of EASM leaving you in the dark? Choose the EASM tool that gives you full coverage of your external attack surface, combined with access to leading deep and dark web intelligence: https://t.co/MonLAuj8YG https://t.co/nxuyT5dhTK
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GXqstblWsAA5HfM.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-16 · Post · Visit Searchlight Cyber on stand 511, or book a meeting with one of our experts. GartnerSEC https:/
+
+
+### Post — @SLCyberSec — 2024-09-16 13:58 UTC (2024-09-16 14:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1835679713978638665
+- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
+
+> Visit Searchlight Cyber on stand 511, or book a meeting with one of our experts. #GartnerSEC https://t.co/RoFjqzCPzR https://t.co/49PpSSAr6S
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GXmk2IWWQAAq8OC.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-16 · Post · Join CEO, Ben Jones at the @Gartner_inc Security and Risk Management Summit on September 25, 13:00 i
+
+
+### Post — @SLCyberSec — 2024-09-16 13:57 UTC (2024-09-16 14:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1835679425007866109
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 1, retweet 0
+
+> Join CEO, Ben Jones at the @Gartner_inc Security and Risk Management Summit on September 25, 13:00 in Theater 2 Exhibit Showcase-11484 for his talk on "The Link Between Dark Web Exposure and Cybersecurity Risk". #Cybersecurity #DarkWeb #GartnerSEC
+
+
+---
+
+## 2024-09-13 · Post · In an article with @DarkReading , Gareth Owenson, CTO and Co-founder of Searchlight Cyber discusses 
+
+
+### Post — @SLCyberSec — 2024-09-13 10:39 UTC (2024-09-13 11:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1834542307959312795
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 1
+
+> In an article with @DarkReading , Gareth Owenson, CTO and Co-founder of Searchlight Cyber discusses how law enforcement's ransomware strategies are evolving in line with the sophisticated tactics used by cybercriminals on the dark web. https://t.co/2NhyzP703b
+
+
+---
+
+## 2024-09-12 · Post · Dive into our next blog where we explore how the use of dark web investigation tools can help law en
+
+
+### Post — @SLCyberSec — 2024-09-12 14:46 UTC (2024-09-12 15:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1834242119319314916
+- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 0, retweet 0
+
+> Dive into our next blog where we explore how the use of dark web investigation tools can help law enforcement and border control put more cybercriminals behind bars. #LawEnforcement #DarkWeb #DarkWebInvestigation https://t.co/ETXQgHErKq https://t.co/FENaQcp2jz
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GXSJbqZXUAAc2cy.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-11 · Post · How can EASM and dark web monitoring be used in unison? Our latest blog discusses how businesses ca
+
+
+### Post — @SLCyberSec — 2024-09-11 13:32 UTC (2024-09-11 14:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1833861173436985642
+- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 0, retweet 0
+
+> How can #EASM and dark web monitoring be used in unison? Our latest blog discusses how businesses can get a holistic view of all the internet connected assets and identify points of exposure when combining EASM and dark web monitoring. https://t.co/8DoMPT0Et1 https://t.co/K7Tx4Nnj8L
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GXMu99_XEAA1JTx.jpg — no alt text provided by author
+
+
+---
+
+## 2024-09-10 · Post · Did you know DarkIQ can monitor your dark web exposure &amp; external attack surface from a single e
+
+
+### Post — @SLCyberSec — 2024-09-10 14:11 UTC (2024-09-10 15:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1833508505921220852
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, retweet 0
+
+> Did you know DarkIQ can monitor your dark web exposure &amp; external attack surface from a single easy-to-use tool? This means less noise &amp; fewer tools to manage – helping your team stay ahead of threats to your business across the clear, deep, &amp; dark web.
+> https://t.co/i8VI2rFEYs https://t.co/Pn9BlVlEnv
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-09-09 · Post · Searchlight Cyber's law-enforcement-grade dark web data has played a critical role in some of the wo
+
+
+### Post — @SLCyberSec — 2024-09-09 10:05 UTC (2024-09-09 11:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1833084212695466459
+- Metrics (at fetch): bookmark 0, impression 39, like 0, quote 0, reply 0, retweet 0
+
+> Searchlight Cyber's law-enforcement-grade dark web data has played a critical role in some of the world’s largest dark web investigations.
+>
+> Want to learn more?
+> 🛡️ For dark web investigations: https://t.co/iey6yn7Jn3 
+> 🛡️ For dark web monitoring: https://t.co/iZF3SzoTk4 https://t.co/JL1omnqbgv
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-09-06 · Post · Our latest blog breaks down the three key webinar takeaways, plus dives into three live demonstratio
+
+
+### Post — @SLCyberSec — 2024-09-06 10:45 UTC (2024-09-06 11:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1832007100672737307
+- Metrics (at fetch): not returned
+
+> Our latest blog breaks down the three key webinar takeaways, plus dives into three live demonstrations showing how SOC, incident response, and threat-hunting teams can use dark web monitoring to enhance the services you offer your clients. https://slcyber.io/webinar-recap-dark-web-intelligence-for-mssps-from-soc-to-incident-response/ #DarkWeb #MSSP [pic.x.com/1gyRND2TcR]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GWyYeECWEAAwAO-.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/webinar-recap-dark-web-intelligence-for-mssps-from-soc-to-incident-response/
+
+
+---
+
+## 2024-09-05 · Thread · Our next webinar dives into law enforcement vs criminality on the dark web. Our experts will show ho
+
+
+### Post — @SLCyberSec — 2024-09-05 14:38 UTC (2024-09-05 15:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1831703334027186344
+- Metrics (at fetch): not returned
+
+> Our next webinar dives into law enforcement vs criminality on the dark web. Our experts will show how law enforcement agencies can investigate these criminals on the dark web with first-hand access to recaptured criminal data.
+
+
+### Thread part 2 — @SLCyberSec — 2024-09-05 14:39 UTC (2024-09-05 15:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1831703692451447293
+- Metrics (at fetch): not returned
+
+> Register for the North America session on Wednesday 25th September, 10-11 EDT (15-16 PM BST): https://slcyber.io/webinars/upcoming-criminality-on-the-dark-web-in-2024-drugs-fraud-and-trafficking-north-america/
+
+**Links in post:** https://slcyber.io/webinars/upcoming-criminality-on-the-dark-web-in-2024-drugs-fraud-and-trafficking-north-america/
+
+
+### Thread part 3 — @SLCyberSec — 2024-09-05 14:40 UTC (2024-09-05 15:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1831703909724729515
+- Metrics (at fetch): not returned
+
+> Register for the UK and Europe session on Wednesday 25th September, 11-12 PM BST: https://slcyber.io/webinars/criminality-on-the-dark-web-in-2024-drugs-fraud-and-trafficking/
+
+**Links in post:** https://slcyber.io/webinars/criminality-on-the-dark-web-in-2024-drugs-fraud-and-trafficking/
+
+
+---
+
+## 2024-09-04 · Post · We are pleased to announce that we've been recognized as a 2024 SCAwards finalist in the "Best Thre
+
+
+### Post — @SLCyberSec — 2024-09-04 08:50 UTC (2024-09-04 09:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1831253530214060099
+- Metrics (at fetch): not returned
+
+> We are pleased to announce that we've been recognized as a 2024 #SCAwards finalist in the "Best Threat Intelligence Technology" category. Read the full press release below. @SCMagazine @cyberriskall  https://slcyber.io/press/searchlight-cyber-selected-as-2024-sc-awards-finalist/
+
+**Links in post:** https://slcyber.io/press/searchlight-cyber-selected-as-2024-sc-awards-finalist/
+
+
+---
+
+## 2024-09-03 · Post · Download our mid-year ransomware report to get the latest update on the evolving landscape, details
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-09-03 13:02 UTC (2024-09-03 14:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1830954490574577922
+- Metrics (at fetch): not returned
+
+> Download our mid-year #ransomware report to get the latest update on the evolving landscape, details of the most active and dangerous ransomware groups on the #darkweb, and trends that emerged in H1 2024.  #threatintelligence #darkwebintelligence https://slcyber.io/press/searchlight-cyber-report-reveals-rapid-changes-in-the-ransomware-landscape-over-six-months/
+
+**Links in post:** https://slcyber.io/press/searchlight-cyber-report-reveals-rapid-changes-in-the-ransomware-landscape-over-six-months/
+
+
+---
+
+## 2024-09-02 · Post · We are delighted to announce our partnership with @e2eassure. Read the full press release to find ou
+
+
+### Post — @SLCyberSec — 2024-09-02 14:17 UTC (2024-09-02 15:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1830610896907080032
+- Metrics (at fetch): not returned
+
+> We are delighted to announce our partnership with @e2eassure. Read the full press release to find out how this Managed Threat Detection &amp; Response provider is using #darkwebintelligence to monitor for emerging threats against its customer base: https://slcyber.io/press/e2e-assure-partners-with-searchlight-cyber-to-bolster-customers-security-posture-with-dark-web-intelligence/
+
+**Links in post:** https://slcyber.io/press/e2e-assure-partners-with-searchlight-cyber-to-bolster-customers-security-posture-with-dark-web-intelligence/
+
+
+---
+
+## 2024-08-30 · Post · Our latest blog explores the challenges government and law enforcement agencies have when policing d
+
+
+### Post — @SLCyberSec — 2024-08-30 13:58 UTC (2024-08-30 14:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1829518989426352538
+- Metrics (at fetch): not returned
+
+> Our latest blog explores the challenges government and law enforcement agencies have when policing drug trafficking on the dark web, and how these challenges can be overcome with dark web investigation tools. https://slcyber.io/overcoming-the-challenges-of-policing-drug-trafficking-on-the-dark-web/ #Government #LawEnforcement #DarkWeb [pic.x.com/ULrxKbpLOu]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GWPBw-lWgAAnLFM.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/overcoming-the-challenges-of-policing-drug-trafficking-on-the-dark-web/
+
+
+---
+
+## 2024-08-29 · Post · Before a ransomware attack, cybersecurity teams can take proactive steps by using darkweb investig
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-08-29 15:49 UTC (2024-08-29 16:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1829184528587382945
+- Metrics (at fetch): not returned
+
+> Before a #ransomware attack, cybersecurity teams can take proactive steps by using #darkweb investigation tools. 
+>
+> Watch the full "Ransomware in H1 2024" webinar:
+> https://eu1.hubs.ly/H0b_D3S0
+>
+> Learn how you can fight back against ransomware groups:
+> https://eu1.hubs.ly/H0b_Cwv0 [pic.x.com/MTuHbrU19Y]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0b_D3S0, https://eu1.hubs.ly/H0b_Cwv0
+
+
+---
+
+## 2024-08-28 · Post · How did Searchlight Cyber help a large European accountancy firm identify leaked credentials on the 
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2024-08-28 14:19 UTC (2024-08-28 15:19 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1828799470999417341
+- Metrics (at fetch): not returned
+
+> How did Searchlight Cyber help a large European accountancy firm identify leaked credentials on the dark web and monitor their supply chain? Download the full case study: https://slcyber.io/case-studies/european-accountancy-firm-proactively-responds-to-cybersecurity-risk/ [pic.x.com/h3kzIql4uG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GWEzVv3XUAA9klv.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/case-studies/european-accountancy-firm-proactively-responds-to-cybersecurity-risk/
+
+
+---
+
+## 2024-08-27 · Post · Missed our "Dark web intelligence for MSSPs" webinar last week? The on-demand version is now availab
+
+
+### Post — @SLCyberSec — 2024-08-27 10:24 UTC (2024-08-27 11:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1828378131012391311
+- Metrics (at fetch): not returned
+
+> Missed our "Dark web intelligence for MSSPs" webinar last week? The on-demand version is now available to watch on our website: https://slcyber.io/webinars/dark-web-intelligence-for-mssps-from-soc-to-incident-response/ #MSSP #ThreatIntelligence
+
+**Links in post:** https://slcyber.io/webinars/dark-web-intelligence-for-mssps-from-soc-to-incident-response/
+
+
+---
+
+## 2024-08-23 · Post · Keep up-to-date with the latest cybersecurity and dark web news. Subscribe to our weekly cybersecuri
+
+
+### Post — @SLCyberSec — 2024-08-23 14:16 UTC (2024-08-23 15:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1826986953570660372
+- Metrics (at fetch): not returned
+
+> Keep up-to-date with the latest cybersecurity and dark web news. Subscribe to our weekly cybersecurity newsletter, Beacon, to get dark web intel straight from the Searchlight team, as well as access to the latest cybersecurity resources, reports and blogs. https://slcyber.io/beacon/ [pic.x.com/l1eisRhoEg]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GVrC7IEXIAEBeyu.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/beacon/
+
+
+---
+
+## 2024-08-22 · Post · Sadly, criminals don't send courtesy emails before they breach your network. but if you know where t
+
+
+### Post — @SLCyberSec — 2024-08-22 11:16 UTC (2024-08-22 12:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1826579067853824446
+- Metrics (at fetch): not returned
+
+> Sadly, criminals don't send courtesy emails before they breach your network. but if you know where to look, you can identify threat actors on the #darkweb before they strike. Join the organizations that rely on Searchlight to stop dark web threats: https://eu1.hubs.ly/H0bTzML0 [pic.x.com/5ZIfxW60qH]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GVlP-2bWQAEpw7j.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0bTzML0
+
+
+---
+
+## 2024-08-21 · Post · In the second part of our Initial Access Brokers blog series, you'll learn how to identify if your o
+
+
+### Post — @SLCyberSec — 2024-08-21 15:38 UTC (2024-08-21 16:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1826282849219273162
+- Metrics (at fetch): not returned
+
+> In the second part of our Initial Access Brokers blog series, you'll learn how to identify if your organization is being targeted, and how threat intelligence gives you the opportunity to catch Initial Access Brokers in the act. https://slcyber.io/mitigating-the-risk-of-initial-access-brokers/ [pic.x.com/k3G3Jj4i3q]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GVhCjV5WsAAI6Kn.jpg — no alt text provided by author
+
+**Links in post:** https://slcyber.io/mitigating-the-risk-of-initial-access-brokers/
+
+
+---
+
+## 2024-08-20 · Thread · The FBI has launched a probe into both presidential campaigns after they experienced phishing scams.
+
+
+### Post — @SLCyberSec — 2024-08-20 15:36 UTC (2024-08-20 16:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1825919916513309100
+- Metrics (at fetch): not returned
+
+> The FBI has launched a probe into both presidential campaigns after they experienced phishing scams. https://www.cbsnews.com/news/harris-campaign-trump-fbi-investigating-hacking-attempts/
+
+**Links in post:** https://www.cbsnews.com/news/harris-campaign-trump-fbi-investigating-hacking-attempts/
+
+
+### Thread part 2 — @SLCyberSec — 2024-08-20 15:37 UTC (2024-08-20 16:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1825920114367053953
+- Metrics (at fetch): not returned
+
+> Read our blog exploring how activity on the dark web can disrupt elections and democracy around the world this year: https://slcyber.io/how-can-activity-on-the-dark-web-affect-elections/
+
+**Links in post:** https://slcyber.io/how-can-activity-on-the-dark-web-affect-elections/
+
+
+---
+
+## 2024-08-19 · Post · Looking to add new services to your MSSP? Don't miss our webinar to discover how dark web intellige
+
+
+### Post — @SLCyberSec — 2024-08-19 15:01 UTC (2024-08-19 16:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1825548612509863985
+- Metrics (at fetch): not returned
+
+> Looking to add new services to your #MSSP? Don't miss our webinar to discover how dark web intelligence can help you counter emerging threats for clients while supplementing your services and revenues. There's still time to sign up: https://www.slcyber.io/webinars/dark-web-intelligence-for-mssps-from-soc-to-incident-response/
+
+**Links in post:** https://www.slcyber.io/webinars/dark-web-intelligence-for-mssps-from-soc-to-incident-response/
+
+
+---
+
+## 2024-08-16 · Post · In the first of our two blog series about Initial Access Brokers, you can learn more about what Init
+
+
+### Post — @SLCyberSec — 2024-08-16 12:58 UTC (2024-08-16 13:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1824430475475026106
+- Metrics (at fetch): not returned
+
+> In the first of our two blog series about Initial Access Brokers, you can learn more about what Initial Access Brokers are, how they obtain access, and sell it. https://www.slcyber.io/what-are-initial-access-brokers/ #InitialAccessBrokers #DarkWeb #ThreatIntelligence [pic.x.com/uKG8PEC1tK]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GVGtrnqWcAA9Zar.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/what-are-initial-access-brokers/
+
+
+---
+
+## 2024-08-15 · Post · Leading MSSPs @NCCGroupplc, @DigitalXRAID, and Talanos trust Searchlight Cyber to provide their cus
+
+
+### Post — @SLCyberSec — 2024-08-15 10:48 UTC (2024-08-15 11:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1824035346759209164
+- Metrics (at fetch): not returned
+
+> Leading #MSSPs @NCCGroupplc, @DigitalXRAID, and Talanos trust Searchlight Cyber to provide their customers with dark web intelligence. Book your free demo now to learn more about our multi-tenant monitoring, no-install platform, and partner discounts. https://eu1.hubs.ly/H0bJT8v0 [pic.x.com/k3Ysph7L3n]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0bJT8v0
+
+
+---
+
+## 2024-08-13 · Thread · Forbes reports that the Trump 2024 campaign has been hacked. Internal communications including a dos
+
+
+### Post — @SLCyberSec — 2024-08-13 10:09 UTC (2024-08-13 11:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1823300763348586686
+- Metrics (at fetch): not returned
+
+> Forbes reports that the Trump 2024 campaign has been hacked. Internal communications including a dossier about JD Vance stolen. https://www.forbes.com/sites/daveywinder/2024/08/11/trump-2024-campaign-hack-explainer-what-how-who-and-why/
+
+**Links in post:** https://www.forbes.com/sites/daveywinder/2024/08/11/trump-2024-campaign-hack-explainer-what-how-who-and-why/
+
+
+### Thread part 2 — @SLCyberSec — 2024-08-13 10:10 UTC (2024-08-13 11:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1823301209106612343
+- Metrics (at fetch): not returned
+
+> Discover the reasons why the dark web is a potential threat for elections happening around the world this year. https://www.slcyber.io/how-can-activity-on-the-dark-web-affect-elections/ #PresedentialElection #Hacking #DarkWeb
+
+**Links in post:** https://www.slcyber.io/how-can-activity-on-the-dark-web-affect-elections/
+
+
+---
+
+## 2024-08-12 · Post · Are you an MSSP that wants to counter emerging threats for clients, while supplementing your servic
+
+
+### Post — @SLCyberSec — 2024-08-12 12:46 UTC (2024-08-12 13:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1822977951316509147
+- Metrics (at fetch): not returned
+
+> Are you an #MSSP that wants to counter emerging threats for clients, while supplementing your services and revenues. Join our webinar on Wednesday August 21 to discover how #darkwebmonitoring can enhance your client services. https://www.slcyber.io/webinars/dark-web-intelligence-for-mssps-from-soc-to-incident-response/ #MSSP #DarkWebMonitoring
+
+**Links in post:** https://www.slcyber.io/webinars/dark-web-intelligence-for-mssps-from-soc-to-incident-response/
+
+
+---
+
+## 2024-08-09 · Post · Didn't catch our "Ransomware in H1 2024" webinar? Our latest blog covers the three key takeaways, in
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-08-09 08:10 UTC (2024-08-09 09:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1821821423037317226
+- Metrics (at fetch): not returned
+
+> Didn't catch our "Ransomware in H1 2024" webinar? Our latest blog covers the three key takeaways, including how you can learn from past attacks and the benefits you get from pre-attack intelligence. #Ransomware https://www.slcyber.io/webinar-recap-ransomware-in-h1-2024/ [pic.x.com/tPtJQSu8H4]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GUhozk3WYAIYDKN.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/webinar-recap-ransomware-in-h1-2024/
+
+
+---
+
+## 2024-08-07 · Thread · Have you ever wondered how the USA looks from the point of view of a cybercriminal? In our latest r
+
+
+### Post — @SLCyberSec — 2024-08-07 13:02 UTC (2024-08-07 14:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1821170068908036193
+- Metrics (at fetch): not returned
+
+> Have you ever wondered how the USA looks from the point of view of a #cybercriminal? In our latest report our #threatintelligence team looks at the United States through the lens of #thedarkweb https://www.slcyber.io/whitepapers-reports/the-usa-from-a-cybercriminals-perspective/
+
+**Links in post:** https://www.slcyber.io/whitepapers-reports/the-usa-from-a-cybercriminals-perspective/
+
+
+### Thread part 2 — @SLCyberSec — 2024-08-07 13:03 UTC (2024-08-07 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1821170239490441503
+- Metrics (at fetch): not returned
+
+> Download the report to find out how orgs and individuals in the USA are targeted by:
+> - Initial Access Brokers.
+> - #Ransomware gangs.
+> - #Hacktivists.
+> - State-backed groups.
+> - Fraudsters.
+> - and more!
+>
+> #darkwebintelligence #darkwebmonitoring
+
+
+---
+
+## 2024-08-06 · Thread · How do organizations benefit from cyber threat intelligence? Our infographic explains the EIGHT ways
+
+
+### Post — @SLCyberSec — 2024-08-06 10:31 UTC (2024-08-06 11:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1820769679272497433
+- Metrics (at fetch): not returned
+
+> How do organizations benefit from cyber threat intelligence? Our infographic explains the EIGHT ways organizations can enhance their cybersecurity posture and overall risk management with cyber threat intelligence. #CyberThreatIntelligence #DarkWeb [pic.x.com/HrmGnzu2rW]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GUSsSldWQAAhOKc.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-08-06 10:38 UTC (2024-08-06 11:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1820771331907981333
+- Metrics (at fetch): not returned
+
+> To learn more about choosing a cyber threat intelligence collection source, download the full report: https://www.slcyber.io/whitepapers-reports/the-essential-buyers-guide-to-cyber-threat-intelligence-cti/
+
+**Links in post:** https://www.slcyber.io/whitepapers-reports/the-essential-buyers-guide-to-cyber-threat-intelligence-cti/
+
+
+---
+
+## 2024-08-05 · Post · With the vast majority of organizations not monitoring traffic originating from the dark web, Rob Fi
+
+
+### Post — @SLCyberSec — 2024-08-05 14:52 UTC (2024-08-05 15:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1820472921997086833
+- Metrics (at fetch): not returned
+
+> With the vast majority of organizations not monitoring traffic originating from the dark web, Rob Fitzsimons discusses the missed opportunity to catch a threat or attack in progress. #DarkWebMonitoring #DarkWeb https://www.techradar.com/pro/why-monitoring-dark-web-traffic-is-crucial-for-cybersecurity-teams
+
+**Links in post:** https://www.techradar.com/pro/why-monitoring-dark-web-traffic-is-crucial-for-cybersecurity-teams
+
+
+---
+
+## 2024-08-02 · Thread · TheDarkDive podcast looks at Qilin's ransomware attack on the UK's NHS, via the pathology company S
+
+
+### Post — @SLCyberSec — 2024-08-02 08:23 UTC (2024-08-02 09:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1819287972438499399
+- Metrics (at fetch): not returned
+
+> #TheDarkDive podcast looks at Qilin's ransomware attack on the UK's NHS, via the pathology company Synnovis. We discuss where #Qilin came from, whether the attack was politically motivated, and the reasoning behind leaking 400GB of stolen patient data https://youtu.be/IcXWqv7IE3g
+
+**Links in post:** https://youtu.be/IcXWqv7IE3g
+
+
+### Thread part 2 — @SLCyberSec — 2024-08-02 08:25 UTC (2024-08-02 09:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1819288336537706893
+- Metrics (at fetch): not returned
+
+> #TheDarkDive is available on all major podcast platforms!
+>
+> 🔸 Spotify: https://open.spotify.com/episode/0wlcFj7EiR7ccXpipZuOtw?si=epv5IHFPSdG4pDjqj-stdg
+>
+> 🔸 YouTube: https://youtu.be/IcXWqv7IE3g
+>
+> 🔸 Apple Podcast: https://podcasts.apple.com/gb/podcast/the-qilin-ransomware-group-vs-the-national-health-service/id1725998593?i=1000664110979
+
+**Links in post:** https://open.spotify.com/episode/0wlcFj7EiR7ccXpipZuOtw?si=epv5IHFPSdG4pDjqj-stdg, https://youtu.be/IcXWqv7IE3g, https://podcasts.apple.com/gb/podcast/the-qilin-ransomware-group-vs-the-national-health-service/id1725998593?i=1000664110979
+
+
+---
+
+## 2024-08-01 · Post · The dark web is full of hidden threats – but if you know where to look, you can proactively identify
+
+
+### Post — @SLCyberSec — 2024-08-01 13:05 UTC (2024-08-01 14:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1818996381073264675
+- Metrics (at fetch): not returned
+
+> The dark web is full of hidden threats – but if you know where to look, you can proactively identify criminals in the pre-attack phase. That’s the power of dark web monitoring and investigation. Learn more at https://eu1.hubs.ly/H0bvLLN0 [pic.x.com/59vyChVv3y]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0bvLLN0
+
+
+---
+
+## 2024-07-31 · Post · What value does dark web data add to your cybersecurity stack? Our latest blog discusses the valuabl
+
+
+### Post — @SLCyberSec — 2024-07-31 14:54 UTC (2024-07-31 15:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1818661618856726605
+- Metrics (at fetch): not returned
+
+> What value does dark web data add to your cybersecurity stack? Our latest blog discusses the valuable insights you can get from dark web data collections, and how you can identify gaps in your current data collections. https://www.slcyber.io/the-value-of-dark-web-data-to-cyber-threat-intelligence-teams/ #DarkWebData
+
+**Links in post:** https://www.slcyber.io/the-value-of-dark-web-data-to-cyber-threat-intelligence-teams/
+
+
+---
+
+## 2024-07-30 · Post · From ransomware group disruption, to darkwebmarket seizures, to botnet busts - in this article ou
+
+
+### Post — @SLCyberSec — 2024-07-30 08:38 UTC (2024-07-30 09:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1818204548852265226
+- Metrics (at fetch): not returned
+
+> From #ransomware group disruption, to #darkwebmarket seizures, to #botnet busts - in this article our co-founder and CTO Dr. Gareth Owenson discusses how law enforcement has disrupted dark web criminality this year through a number of notable #takedowns. https://insight.scmagazineuk.com/dark-web-under-siege
+
+**Links in post:** https://insight.scmagazineuk.com/dark-web-under-siege
+
+
+---
+
+## 2024-07-29 · Post · Are you worried about how much time is spent monitoring the dark web? Hear how Oakwood Bank has save
+
+
+### Post — @SLCyberSec — 2024-07-29 10:24 UTC (2024-07-29 11:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1817868717683769628
+- Metrics (at fetch): not returned
+
+> Are you worried about how much time is spent monitoring the dark web? Hear how Oakwood Bank has saved approximately 40 hours a week with Searchlight Cyber. https://www.slcyber.io/case-studies/oakwood-bank-prioritizes-proactive-security-with-dark-web-monitoring-and-investigations/ #DarkWebInvestigations #DarkWebIntelligence
+
+**Links in post:** https://www.slcyber.io/case-studies/oakwood-bank-prioritizes-proactive-security-with-dark-web-monitoring-and-investigations/
+
+
+---
+
+## 2024-07-26 · Post · Our latest threatintelligence blog is a fascinating insight into the techniques used in the crimina
+
+
+### Post — @SLCyberSec — 2024-07-26 09:33 UTC (2024-07-26 10:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1816768682099400878
+- Metrics (at fetch): not returned
+
+> Our latest #threatintelligence blog is a fascinating insight into the techniques used in the criminal underground to target ATMs - based on posts we observe on #darkwebforums and an interview with a criminal who specializes in card skimming devices. https://www.slcyber.io/attacks-against-atms-intelligence-from-the-dark-web/ [pic.x.com/WR8clRaNat]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GTZ1d7ZWMAAE2WD.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/attacks-against-atms-intelligence-from-the-dark-web/
+
+
+---
+
+## 2024-07-26 · Post · Get the latest cybersecurity news straight to your inbox every Thursday at 10AM. You'll also receive
+
+
+### Post — @SLCyberSec — 2024-07-26 09:00 UTC (2024-07-26 10:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1816760367399256072
+- Metrics (at fetch): not returned
+
+> Get the latest cybersecurity news straight to your inbox every Thursday at 10AM. You'll also receive dark web intel straight from the Searchlight team, as well as access to the latest cybersecurity resources, reports, blogs and much more. https://eu1.hubs.ly/H0bp1Np0
+
+**Links in post:** https://eu1.hubs.ly/H0bp1Np0
+
+
+---
+
+## 2024-07-25 · Post · In today's webinar, we revealed the top 4 emerging ransomware groups on the dark web in 2024, seekin
+
+
+### Post — @SLCyberSec — 2024-07-25 15:55 UTC (2024-07-25 16:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1816502454416019479
+- Metrics (at fetch): not returned
+
+> In today's webinar, we revealed the top 4 emerging ransomware groups on the dark web in 2024, seeking to fill the vacuum left following the disruption of ransomware group Lockbit. Watch the full webinar exclusively on our website through the link below: https://eu1.hubs.ly/H0bqsJq0 [pic.x.com/P61HPfP2ra]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0bqsJq0
+
+
+---
+
+## 2024-07-24 · Post · How much can you save moving from manual dark web monitoring to working with a cyber threat intellig
+
+
+### Post — @SLCyberSec — 2024-07-24 15:06 UTC (2024-07-24 16:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1816127908198375803
+- Metrics (at fetch): not returned
+
+> How much can you save moving from manual dark web monitoring to working with a cyber threat intelligence partner? Garreth L. Cada, Senior IT Manager at City Credit Union explains. #DarkWebMonitoring #DarkWebThreats #CyberThreatIntelligence https://www.slcyber.io/case-studies/city-credit-union-actively-protects-members-from-data-breaches/ [pic.x.com/ZthvQEIgRl]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GTQuqu6XoAAVk4z.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/case-studies/city-credit-union-actively-protects-members-from-data-breaches/
+
+
+---
+
+## 2024-07-23 · Post · Currently choosing a cyber threat intelligence product for your organization? Read our latest blog t
+
+
+### Post — @SLCyberSec — 2024-07-23 14:44 UTC (2024-07-23 15:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1815759812086378776
+- Metrics (at fetch): not returned
+
+> Currently choosing a cyber threat intelligence product for your organization? Read our latest blog to discover the 10 must-ask questions before making the final decision on a solution. https://www.slcyber.io/10-questions-you-should-ask-a-vendor-before-buying-a-cyber-threat-intelligence-solution/ #CyberThreatIntelligence #ThreatIntelligence #CTI
+
+**Links in post:** https://www.slcyber.io/10-questions-you-should-ask-a-vendor-before-buying-a-cyber-threat-intelligence-solution/
+
+
+---
+
+## 2024-07-22 · Thread · In our webinar on July 25, 2024 we will be answering your ransomware questions and discussing how th
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-07-22 13:55 UTC (2024-07-22 14:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1815385210969542760
+- Metrics (at fetch): not returned
+
+> In our webinar on July 25, 2024 we will be answering your ransomware questions and discussing how the ransomware landscape has developed over the past six months. There's still time to submit your questions here: https://docs.google.com/forms/d/e/1FAIpQLSfAcerbGG_ap2QLNA0G06zgu83Kmf0RaCiSNMfBUlY1ed6pAA/viewform. [pic.x.com/y9PNfnYpci]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GTGK-0sWAAAU52I.jpg — no alt text provided by author
+
+**Links in post:** https://docs.google.com/forms/d/e/1FAIpQLSfAcerbGG_ap2QLNA0G06zgu83Kmf0RaCiSNMfBUlY1ed6pAA/viewform
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-22 13:56 UTC (2024-07-22 14:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1815385361377305027
+- Metrics (at fetch): not returned
+
+> Use the link below to sign up to join the US session at 12pm ET on Thursday 25 July #ransomwarewebinar #darkwebintelligence https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+
+### Thread part 3 — @SLCyberSec — 2024-07-22 13:56 UTC (2024-07-22 14:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1815385484064895098
+- Metrics (at fetch): not returned
+
+> Use the link below to sign up to join the UK session at 11am BST on Thursday 25 July #ransomwarewebinar #darkwebintelligence  https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+
+---
+
+## 2024-07-17 · Post · In the market for a cyber threat intelligence (CTI) solution? Our latest report will give you every
+
+
+### Post — @SLCyberSec — 2024-07-17 14:47 UTC (2024-07-17 15:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1813586362920284586
+- Metrics (at fetch): not returned
+
+> In the market for a cyber threat intelligence (#CTI) solution? Our latest report will give you everything you need to make an informed decision in a time where CTI has never been more important. https://www.slcyber.io/whitepapers-reports/the-essential-buyers-guide-to-cyber-threat-intelligence-cti/
+
+**Links in post:** https://www.slcyber.io/whitepapers-reports/the-essential-buyers-guide-to-cyber-threat-intelligence-cti/
+
+
+---
+
+## 2024-07-16 · Thread · On July 25, our next webinar looks at how the ransomware landscape has developed since the start of 
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-07-16 15:02 UTC (2024-07-16 16:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1813227594986185035
+- Metrics (at fetch): not returned
+
+> On July 25, our next webinar looks at how the ransomware landscape has developed since the start of the year, and we will also be addressing some of your ransomware questions. [pic.x.com/2afQ4MJim4]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GSng0ZEW4AEMGIk.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-16 15:03 UTC (2024-07-16 16:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1813228088475418627
+- Metrics (at fetch): not returned
+
+> Use the link below to sign up to join the UK session at 11am BST on Thursday 25 July #ransomwarewebinar #darkwebintelligence  https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+
+### Thread part 3 — @SLCyberSec — 2024-07-16 15:04 UTC (2024-07-16 16:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1813228216833683901
+- Metrics (at fetch): not returned
+
+> Use the link below to sign up to join the US session at 12pm ET on Thursday 25 July #ransomwarewebinar #darkwebintelligence https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+
+### Thread part 4 — @SLCyberSec — 2024-07-16 15:05 UTC (2024-07-16 16:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1813228544241160232
+- Metrics (at fetch): not returned
+
+> If you have any burning questions about ransomware, the dark web, or cybersecurity that you'd like our experts to answer during the webinar, you can submit your questions here: https://docs.google.com/forms/d/e/1FAIpQLSfAcerbGG_ap2QLNA0G06zgu83Kmf0RaCiSNMfBUlY1ed6pAA/viewform
+
+**Links in post:** https://docs.google.com/forms/d/e/1FAIpQLSfAcerbGG_ap2QLNA0G06zgu83Kmf0RaCiSNMfBUlY1ed6pAA/viewform
+
+
+---
+
+## 2024-07-12 · Post · Our latest blog dives into dark web monitoring and explores why and how your organization should be 
+
+
+### Post — @SLCyberSec — 2024-07-12 13:29 UTC (2024-07-12 14:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1811754884267434129
+- Metrics (at fetch): not returned
+
+> Our latest blog dives into dark web monitoring and explores why and how your organization should be adding it to their traditional cybersecurity posture. Read our blog now to answer any of your dark web monitoring questions. https://eu1.hubs.ly/H0b8Cvw0
+
+**Links in post:** https://eu1.hubs.ly/H0b8Cvw0
+
+
+---
+
+## 2024-07-11 · Post · In his article for @helpnetsecurity  our CTO Dr Gareth Owenson explains why darkwebmonitoring is a 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2024-07-11 14:45 UTC (2024-07-11 15:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1811411619047411802
+- Metrics (at fetch): not returned
+
+> In his article for @helpnetsecurity  our CTO Dr Gareth Owenson explains why #darkwebmonitoring is a good use case for #AI that solves a real problem: helping to security teams to make sense of "unstructured, disparate, and difficult-to-analyze data." https://www.helpnetsecurity.com/2024/07/11/ai-dark-web/
+
+**Links in post:** https://www.helpnetsecurity.com/2024/07/11/ai-dark-web/
+
+
+---
+
+## 2024-07-11 · Post · Why do ransomware groups use the dark web (and what can cybersecurity professionals do about it)?
+
+
+### Post — @SLCyberSec — 2024-07-11 12:06 UTC (2024-07-11 13:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1811371408800313405
+- Metrics (at fetch): not returned
+
+> Why do ransomware groups use the dark web (and what can cybersecurity professionals do about it)?
+>
+> Discover how you can effortlessly track ransomware groups and actors on the dark web with our ransomware intelligence tool. https://eu1.hubs.ly/H0b6XcT0 [pic.x.com/BmVH0gAqyp]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0b6XcT0
+
+
+---
+
+## 2024-07-10 · Thread · What does the threat actor ShinyHunters have to do with Pokémon? This clip from the most recent epis
+
+
+### Post — @SLCyberSec — 2024-07-10 15:53 UTC (2024-07-10 16:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1811066247963959802
+- Metrics (at fetch): not returned
+
+> What does the threat actor ShinyHunters have to do with Pokémon? This clip from the most recent episode of #TheDarkDivePodcast goes into the origin story of the hacking collective behind #BreachForums and some of the most notorious #dataleaks of the past couple of months. [pic.x.com/kJk1UJ51c3]
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-10 15:54 UTC (2024-07-10 16:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1811066445796626916
+- Metrics (at fetch): not returned
+
+> The Dark Dive is available on Spotify, YouTube, Apple Podcasts, or wherever you listen to podcasts!
+>
+> 🔸 Spotify: https://open.spotify.com/episode/2Sy8yy3T0SnIb0iBZcSVgm?si=CvNjchiMR56ZS_QXKrI9jw
+>
+> 🔸 Apple Podcast: https://podcasts.apple.com/gb/podcast/8-dark-web-data-leaks/id1725998593?i=1000660189585
+>
+> 🔸 YouTube: https://youtu.be/xh-nSe-QrVg
+
+**Links in post:** https://open.spotify.com/episode/2Sy8yy3T0SnIb0iBZcSVgm?si=CvNjchiMR56ZS_QXKrI9jw, https://podcasts.apple.com/gb/podcast/8-dark-web-data-leaks/id1725998593?i=1000660189585, https://youtu.be/xh-nSe-QrVg
+
+
+---
+
+## 2024-07-09 · Thread · Don't miss Andy Scutt, Channel Sales Manager at Searchlight Cyber talking about dark web intelligenc
+
+
+### Post — @SLCyberSec — 2024-07-09 13:21 UTC (2024-07-09 14:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1810665704741278018
+- Metrics (at fetch): not returned
+
+> Don't miss Andy Scutt, Channel Sales Manager at Searchlight Cyber talking about dark web intelligence and cyberattacks at this Thursday's @DataConnectors MSSP Cybersecurity Summit.
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-09 13:23 UTC (2024-07-09 14:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1810666133005176992
+- Metrics (at fetch): not returned
+
+> If you have yet to register for the event and would like to attend, you can get a free pass using the promocode: SEARCHLIGHTCYBER. Register here: https://dataconnectors.com/events/2024/mssp-virtual-vip [pic.x.com/xnosgXLWlY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GSDHOXGbsAEAbdX.jpg — no alt text provided by author
+
+**Links in post:** https://dataconnectors.com/events/2024/mssp-virtual-vip
+
+
+### Thread part 3 — @SLCyberSec — 2024-07-09 13:24 UTC (2024-07-09 14:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1810666274491449603
+- Metrics (at fetch): not returned
+
+> Andy will be running a session on how to "Unlock the value of dark web intelligence". This will take place at 10:30AM CT | 15:30 BST.
+
+
+### Thread part 4 — @SLCyberSec — 2024-07-09 13:25 UTC (2024-07-09 14:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1810666487247778013
+- Metrics (at fetch): not returned
+
+> You can then find Andy on a panel at 11:30AM CT | 16:30 BST talking about "Protecting Against Cyber Attacks".
+
+
+---
+
+## 2024-07-08 · Post · We are happy to share that we have been named as a finalist for @CRN_UK 's MSP Innovation Awards for
+
+
+### Post — @SLCyberSec — 2024-07-08 13:03 UTC (2024-07-08 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1810298679170855383
+- Metrics (at fetch): not returned
+
+> We are happy to share that we have been named as a finalist for @CRN_UK 's MSP Innovation Awards for "Best Cybersecurity Offering of the Year". View the full shortlist at below and wish us luck for the award ceremony on October 1st! #MSPAwards2024 https://event.channelweb.co.uk/mspinnovationawards2024/en/page/2024-shortlist
+
+**Links in post:** https://event.channelweb.co.uk/mspinnovationawards2024/en/page/2024-shortlist
+
+
+---
+
+## 2024-07-05 · Post · How do reputation scores on hackingforums work? In our latest blog we look at the methods hacking f
+
+
+### Post — @SLCyberSec — 2024-07-05 10:43 UTC (2024-07-05 11:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1809176244585398629
+- Metrics (at fetch): not returned
+
+> How do reputation scores on #hackingforums work? In our latest blog we look at the methods hacking forums use to try and establish trust in an inherently un-trustworthy cybercriminal environment #darkwebintelligence https://www.slcyber.io/dynamics-on-hacking-forums-how-do-threat-actors-trust-each-other/
+
+**Links in post:** https://www.slcyber.io/dynamics-on-hacking-forums-how-do-threat-actors-trust-each-other/
+
+
+---
+
+## 2024-07-04 · Post · Can investigators browse the dark web in incognito mode? With our on-demand dark web virtual machine
+
+
+### Post — @SLCyberSec — 2024-07-04 15:54 UTC (2024-07-04 16:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808892091423973428
+- Metrics (at fetch): not returned
+
+> Can investigators browse the dark web in incognito mode? With our on-demand dark web virtual machine, Stealth Browser, both junior &amp; senior investigators can securely access Tor and I2P directly from their browsers (no installation required). Learn more at https://eu1.hubs.ly/H09SlvG0 [pic.x.com/sCjSgO6aI1]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H09SlvG0
+
+
+---
+
+## 2024-07-04 · Thread · Join Andy Scutt, Channel Sales Manager at Searchlight Cyber at @DataConnectors  MSSP Virtual Cybers
+
+
+### Post — @SLCyberSec — 2024-07-04 15:21 UTC (2024-07-04 16:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808883748332552578
+- Metrics (at fetch): not returned
+
+> Join Andy Scutt, Channel Sales Manager at Searchlight Cyber at @DataConnectors  MSSP Virtual #Cybersecurity  Summit on July 11, 2024, where he will be running a session discussing how to "Unlock the value of dark web intelligence". This will take place from 08:30AM to 08:50AM
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-04 15:21 UTC (2024-07-04 16:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808883836375167460
+- Metrics (at fetch): not returned
+
+> You can then find Andy on a panel from 09:10AM to 09:35AM talking about "Protecting Against Cyber Attacks".
+
+
+### Thread part 3 — @SLCyberSec — 2024-07-04 15:23 UTC (2024-07-04 16:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808884249136636239
+- Metrics (at fetch): not returned
+
+> If you have yet to register for the event and would like to attend, you can get a free pass using the promocode: SEARCHLIGHTCYBER. Register here: https://dataconnectors.com/events/2024/mssp-virtual-vip
+
+**Links in post:** https://dataconnectors.com/events/2024/mssp-virtual-vip
+
+
+---
+
+## 2024-07-03 · Post · Our latest blog delves into the threat of cyberattacks during major elections this year. Discover h
+
+
+### Post — @SLCyberSec — 2024-07-03 13:37 UTC (2024-07-03 14:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808495179055133062
+- Metrics (at fetch): not returned
+
+> Our latest blog delves into the threat of #cyberattacks during major elections this year. Discover how the growing concern of the #darkweb, #deepfakes, spread of misinformation, and technological interference could potentially cause electoral challenges. https://www.slcyber.io/how-can-activity-on-the-dark-web-affect-elections/
+
+**Links in post:** https://www.slcyber.io/how-can-activity-on-the-dark-web-affect-elections/
+
+
+---
+
+## 2024-03-14 · Thread · We are pleased to announce the launch of The Dark Web Hub - a free, online resource for cybersecurit
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-03-14 13:00 UTC (2024-03-14 14:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768260832922591232
+- Metrics (at fetch): not returned
+
+> We are pleased to announce the launch of The Dark Web Hub - a free, online resource for cybersecurity professionals, law enforcement, and researchers to learn more about the dark web. #TheDarkWebHub #darkwebintelligence #cybersecurity (1/4) https://www.slcyber.io/dark-web-hub/
+
+**Links in post:** https://www.slcyber.io/dark-web-hub/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-14 13:03 UTC (2024-03-14 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768261578594435327
+- Metrics (at fetch): not returned
+
+> The Dark Web Hub launches with a knowledge base on dozens of #darkweb sites - including marketplaces, hacking forums, and #ransomware group leak sites -and explanatory videos, offering digestible information on some of the biggest dark web threats. (2/4) https://www.slcyber.io/dark-web-categories/autoshop-marketplaces/
+
+**Links in post:** https://www.slcyber.io/dark-web-categories/autoshop-marketplaces/
+
+
+### Thread part 3 — @SLCyberSec — 2024-03-14 13:03 UTC (2024-03-14 14:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768261747763265843
+- Metrics (at fetch): not returned
+
+> It also includes The Dark Dive Podcast - a six-part limited series launched today. Listen to real life stories that feature criminals buying and selling stolen data, trading exploits, and planning #cyberattacks from the dark web. (3/4) #TheDarkDivePodcast https://www.slcyber.io/dark-web/?format=Podcasts
+
+**Links in post:** https://www.slcyber.io/dark-web/?format=Podcasts
+
+
+### Thread part 4 — @SLCyberSec — 2024-03-14 13:04 UTC (2024-03-14 14:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768261851173810269
+- Metrics (at fetch): not returned
+
+> The Dark Web Hub will be updated to reflect the latest threats, intelligence, and new sites that we surface. So stay tuned for regular updates from the Hub on an ongoing basis! Find out more about the #TheDarkWebHub in the press release below. (4/4) https://www.slcyber.io/press/searchlight-cyber-launches-the-dark-web-hub-to-demystify-the-dark-web-and-upskill-cybersecurity-and-law-enforcement-professionals/
+
+**Links in post:** https://www.slcyber.io/press/searchlight-cyber-launches-the-dark-web-hub-to-demystify-the-dark-web-and-upskill-cybersecurity-and-law-enforcement-professionals/
+
+
+### Thread part 5 — @SLCyberSec — 2024-07-02 16:18 UTC (2024-07-02 17:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808173308589842555
+- Metrics (at fetch): not returned
+
+> Use the link below to sign up to join the UK session at 11am BST on Thursday 25 July #ransomwarewebinar #darkwebintelligence  https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+
+---
+
+## 2024-07-02 · Thread · On July 25, our next webinar will delve into the ransomware landscape and how that has developed ove
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-07-02 16:17 UTC (2024-07-02 17:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808173098367164723
+- Metrics (at fetch): not returned
+
+> On July 25, our next webinar will delve into the ransomware landscape and how that has developed over the past six months. Learn about ongoing threats, law enforcement actions that are changing the face of ransomware, and how dark web intelligence can help you to reduce threats.
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-02 16:17 UTC (2024-07-02 17:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1808173189060600261
+- Metrics (at fetch): not returned
+
+> Use the link below to sign up to join the US session at 12pm ET on Thursday 25 July #ransomwarewebinar #darkwebintelligence https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+
+---
+
+## 2024-07-01 · Thread · Have you seen our latest report? Download your copy to discover how UK organizations are being targe
+
+
+### Post — @SLCyberSec — 2024-07-01 14:23 UTC (2024-07-01 15:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1807782080840950125
+- Metrics (at fetch): not returned
+
+> Have you seen our latest report? Download your copy to discover how UK organizations are being targeted on #DarkWeb forums, marketplaces, and channels such as Telegram. https://www.slcyber.io/whitepapers-reports/the-uk-from-a-cybercriminals-perspective/
+
+**Links in post:** https://www.slcyber.io/whitepapers-reports/the-uk-from-a-cybercriminals-perspective/
+
+
+### Thread part 2 — @SLCyberSec — 2024-07-01 14:24 UTC (2024-07-01 15:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1807782378837770382
+- Metrics (at fetch): not returned
+
+> Learn about: 
+> 🔸 Initial Access Brokers selling access to UK companies on dark web forums. 
+> 🔸The top UK industry targeted by ransomware groups. 
+> 🔸 Hacktivists targeting UK government institutions. 
+> 🔸 Criminals selling everything from fake British IDs to stolen cars in the UK.
+
+
+---
+
+## 2024-06-28 · Thread · Our next webinar dives into the ransomware threat landscape from the last six months. Join us on Th
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @SLCyberSec — 2024-06-28 08:48 UTC (2024-06-28 09:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1806610716423553311
+- Metrics (at fetch): not returned
+
+> Our next webinar dives into the #ransomware threat landscape from the last six months. Join us on Thursday 25 July to find out who the most prevalent ransomware groups were in H1 2024, what we can learn from groups like Qilin, and how law enforcement is impacting ransomware. [pic.x.com/d5iUvXgHPq]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GRJeaN3W4AEs-ts.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-06-28 08:48 UTC (2024-06-28 09:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1806610719678296571
+- Metrics (at fetch): not returned
+
+> 🇺🇸 Use the link below to sign up to join the US session at 12 pm ET on Thursday 25 July #ransomwarewebinar #darkwebintelligence https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights-north-america/
+
+
+### Thread part 3 — @SLCyberSec — 2024-06-28 08:48 UTC (2024-06-28 09:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1806610721414734024
+- Metrics (at fetch): not returned
+
+> 🇬🇧 Use the link below to sign up to join the UK session at 11 am BST on Thursday 25 July #ransomwarewebinar #darkwebintelligence  https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+**Links in post:** https://www.slcyber.io/webinars/ransomware-in-h1-2024-dark-web-trends-groups-insights/
+
+
+---
+
+## 2024-06-27 · Post · What categories do the most common cybercriminal activities on the dark web fall into? Watch our qui
+
+
+### Post — @SLCyberSec — 2024-06-27 12:51 UTC (2024-06-27 13:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1806309293148254590
+- Metrics (at fetch): not returned
+
+> What categories do the most common cybercriminal activities on the dark web fall into? Watch our quick video to learn about the top threats to your business and how you can stay ahead of threat actors on the dark web.
+>
+> Learn more at https://eu1.hubs.ly/H09SpGV0 [pic.x.com/jK2hrt2GNS]
+
+**Media:**
+- video:  — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H09SpGV0
+
+
+---
+
+## 2024-06-26 · Thread · New podcast episode! This month's installment of TheDarkDivePodcast takes a listener question as th
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2024-06-26 08:45 UTC (2024-06-26 09:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1805885051470532926
+- Metrics (at fetch): not returned
+
+> New podcast episode! This month's installment of #TheDarkDivePodcast takes a listener question as the starting point to tackle a huge topic - #dataleaks on #thedarkweb. #podcast #cybersecuritypodcast #infosecpodcast https://www.slcyber.io/dark-web/dark-web-data-leaks/
+
+**Links in post:** https://www.slcyber.io/dark-web/dark-web-data-leaks/
+
+
+### Thread part 2 — @SLCyberSec — 2024-06-26 08:45 UTC (2024-06-26 09:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1805885053139812436
+- Metrics (at fetch): not returned
+
+> We look at how data such as credit card information, addresses, passwords, usernames, and even biometric information is stolen in the first place, how it is packaged and sold on the dark web, and the implications of highly sensitive data being leaked.
+
+
+### Thread part 3 — @SLCyberSec — 2024-06-26 08:45 UTC (2024-06-26 09:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1805885054930866528
+- Metrics (at fetch): not returned
+
+> You can find The Dark Dive Podcast on all major podcast platforms:
+>
+> 🔸 Spotify: https://open.spotify.com/episode/2Sy8yy3T0SnIb0iBZcSVgm?si=CvNjchiMR56ZS_QXKrI9jw 
+>
+> 🔸 Apple Podcast: https://podcasts.apple.com/gb/podcast/8-dark-web-data-leaks/id1725998593?i=1000660189585 
+>
+> 🔸 YouTube: https://youtu.be/xh-nSe-QrVg
+
+**Links in post:** https://open.spotify.com/episode/2Sy8yy3T0SnIb0iBZcSVgm?si=CvNjchiMR56ZS_QXKrI9jw, https://podcasts.apple.com/gb/podcast/8-dark-web-data-leaks/id1725998593?i=1000660189585, https://youtu.be/xh-nSe-QrVg
+
+
+---
+
+## 2024-06-25 · Post · Today we are at Digital Investigations Conference in Munich! If you're at the show make sure you cat
+
+
+### Post — @SLCyberSec — 2024-06-25 10:44 UTC (2024-06-25 11:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1805552757207625798
+- Metrics (at fetch): bookmark 0, impression 43, like 1, quote 0, reply 0, retweet 0
+
+> Today we are at Digital Investigations Conference in Munich! If you're at the show make sure you catch Felipe Portero de Oliveira's talk on gathering evidence from the dark web at 14.15 and come by the stand to get a copy of our book, The Practitioner's Guide to the Dark Web. https://t.co/ujtdBPVi84
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GQ6cgwgXUAAp6xf.jpg — no alt text provided by author
+
+
+---
+
+## 2024-06-24 · Post · Did you miss the "Gaining Visibility of the Entire Ransomware Kill Chain" @DarkReading webinar? This
+
+
+### Post — @SLCyberSec — 2024-06-24 09:20 UTC (2024-06-24 10:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1805169081919717735
+- Metrics (at fetch): bookmark 0, impression 36, like 2, quote 0, reply 0, retweet 0
+
+> Did you miss the "Gaining Visibility of the Entire Ransomware Kill Chain" @DarkReading webinar? This blog summarizes some of the key discussion points and best clips from the webinar that covered each stage of a #ransomware attack. #cyberkillchain  https://t.co/4T7vT1o28f
+
+
+---
+
+## 2024-06-22 · Post · Our Head of Threat Intelligence Luke Donovan spoke on 
+
+
+### Post — @SLCyberSec — 2024-06-22 08:07 UTC (2024-06-22 09:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1804425898894000353
+- Metrics (at fetch): bookmark 0, impression 114, like 1, quote 0, reply 0, retweet 1
+
+> Our Head of Threat Intelligence Luke Donovan spoke on 
+> @Channel4News last night about the implications of the #Qilin ransomware attack, as the group leaked 400GB of data on its Telegram channel, including what appears to be patient data from hospitals.
+> https://t.co/VGmwDQf0La
+
+
+---
+
+## 2024-06-21 · Post · If you missed our @DarkReading  "Cyber Kill Chain" webinar, you can now watch it on demand. Our two 
+
+
+### Post — @SLCyberSec — 2024-06-21 14:29 UTC (2024-06-21 15:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1804159753326580125
+- Metrics (at fetch): bookmark 0, impression 43, like 1, quote 0, reply 0, retweet 0
+
+> If you missed our @DarkReading  "Cyber Kill Chain" webinar, you can now watch it on demand. Our two experts explain the entire process of a #Ransomware attack, and how #ThreatIntelligence helps security teams be more prepared following an attack. https://t.co/zqcpwdaKWQ
+
+
+---
+
+## 2024-06-21 · Post · The best part about working at Searchlight Cyber? Helping companies and law enforcement agencies wor
+
+
+### Post — @SLCyberSec — 2024-06-21 11:37 UTC (2024-06-21 12:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1804116335984509430
+- Metrics (at fetch): bookmark 0, impression 115, like 0, quote 1, reply 0, retweet 0
+
+> The best part about working at Searchlight Cyber? Helping companies and law enforcement agencies worldwide combat dark web threats.
+>
+> Visit our website to learn how you can join the companies that rely on us to stop dark web threats. https://t.co/druU1OLaRR https://t.co/x65m078Np1
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-06-20 · Post · Louise Ferrett - Senior Threat Intelligence Analyst from Searchlight Cyber - shares her take on some
+
+
+### Post — @SLCyberSec — 2024-06-20 14:32 UTC (2024-06-20 15:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1803798052588634534
+- Metrics (at fetch): bookmark 0, impression 165, like 0, quote 0, reply 0, retweet 0
+
+> Louise Ferrett - Senior Threat Intelligence Analyst from Searchlight Cyber - shares her take on some of the claims made by #Qilin, as the ransomware group says to @TheRegister that it deliberately targeted #Synnovis to impact London hospitals. https://t.co/7qxHbki8jq
+
+
+---
+
+## 2024-06-20 · Post · Learn about:
+
+
+### Post — @SLCyberSec — 2024-06-20 08:15 UTC (2024-06-20 09:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1803703186148008114
+- Metrics (at fetch): bookmark 0, impression 103, like 0, quote 0, reply 0, retweet 0
+
+> Learn about:
+>
+> - #InitialAccessBrokers selling access to UK companies on dark web forums.
+>
+> - The top UK industry targeted by #ransomware groups.
+>
+> - #Hacktivists targeting UK govt. institutions.
+>
+> - Criminals selling everything from fake British IDs and stolen cars on #Telegram.
+
+
+---
+
+## 2024-06-20 · Post · In our latest report our threat intelligence team looks at the UK through a "cybercriminal perspecti
+
+
+### Post — @SLCyberSec — 2024-06-20 08:14 UTC (2024-06-20 09:14 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1803702987014996190
+- Metrics (at fetch): bookmark 0, impression 58, like 0, quote 0, reply 1, retweet 0
+
+> In our latest report our threat intelligence team looks at the UK through a "cybercriminal perspective", sharing their observations on how UK orgs are targeted on dark web forums, marketplaces, and Telegram #darkwebintelligence #threatintelligence https://t.co/snswdYzJIn
+
+
+---
+
+## 2024-06-18 · Post · Catch Felipe Portero, Global Government Business Executive at Searchlight Cyber at DIC Munich 2024 o
+
+
+### Post — @SLCyberSec — 2024-06-18 15:26 UTC (2024-06-18 16:26 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1803086827508629672
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 0, retweet 0
+
+> Catch Felipe Portero, Global Government Business Executive at Searchlight Cyber at DIC Munich 2024 on June 25, where he will be talking about "Gathering evidence from the dark web". Felipe will be speaking in Room 2 from 14:15 - 15:00. https://t.co/POUF7gzZIu
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GQW2sjHXcAAVFCA.jpg — no alt text provided by author
+
+
+---
+
+## 2024-06-17 · Post · The second part of our infostealer blog series is here. Learn how a global professional services fir
+
+
+### Post — @SLCyberSec — 2024-06-17 14:55 UTC (2024-06-17 15:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1802716625033966010
+- Metrics (at fetch): bookmark 0, impression 174, like 0, quote 0, reply 0, retweet 0
+
+> The second part of our infostealer blog series is here. Learn how a global professional services firm identified an infostealer through #DarkWebMonitoring and get tips for infostealer prevention #darkwebintelligence https://t.co/ojqYcDA7HC
+
+
+---
+
+## 2024-06-14 · Post · Want to know the must-ask questions when choosing a new cyber Threat intelligence (CTI) partner? Ou
+
+
+### Post — @SLCyberSec — 2024-06-14 14:48 UTC (2024-06-14 15:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1801627764136497225
+- Metrics (at fetch): bookmark 0, impression 49, like 0, quote 0, reply 0, retweet 0
+
+> Want to know the must-ask questions when choosing a new cyber Threat intelligence (#CTI) partner? Our buyers guide has the information you need to make the right decision for your organization. Read our buyers guide today: https://t.co/pIdHv0PSi1 #CyberThreatIntelligence #DarkWeb
+
+
+---
+
+## 2024-06-13 · Post · 💡 Did you know that Searchlight Cyber is the only company in the world that can give you visibility 
+
+
+### Post — @SLCyberSec — 2024-06-13 11:51 UTC (2024-06-13 12:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1801220768505676051
+- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
+
+> 💡 Did you know that Searchlight Cyber is the only company in the world that can give you visibility into all incoming and outgoing dark web traffic to any IP address? Learn how our tools can help you too at https://t.co/mvw9lCuqN7 https://t.co/sPR9W0gslr
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-06-12 · Post · In the first half of our two blog series, Rob Fitzsimons, Lead Threat Intelligence Engineer at Searc
+
+
+### Post — @SLCyberSec — 2024-06-12 12:26 UTC (2024-06-12 13:26 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1800867226024878247
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> In the first half of our two blog series, Rob Fitzsimons, Lead Threat Intelligence Engineer at Searchlight Cyber explains the growing #Infostealer threat, and why data theft now accounts for 32% of #CyberCrime. Read our blog here: https://t.co/vwnz8rjae0
+
+
+---
+
+## 2024-06-11 · Post · If you weren't able to see our Digital Forensics and Incident Response (DFIR) webinar last week, yo
+
+
+### Post — @SLCyberSec — 2024-06-11 14:33 UTC (2024-06-11 15:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1800536829948760365
+- Metrics (at fetch): bookmark 0, impression 133, like 1, quote 0, reply 0, retweet 0
+
+> If you weren't able to see our Digital Forensics and Incident Response (#DFIR) webinar last week, you can now watch it on-demand. Hear from our two experts to understand the biggest challenges when it comes to DFIR, and why #DarkWebMonitoring is important. https://t.co/rmFuZmJYrT
+
+
+---
+
+## 2024-06-10 · Post · Need help preparing for the ISO 27001:2022 October 2025 deadline? Dr Nick Savage, Searchlight Cyber 
+
+
+### Post — @SLCyberSec — 2024-06-10 13:49 UTC (2024-06-10 14:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1800163361658912850
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 0
+
+> Need help preparing for the ISO 27001:2022 October 2025 deadline? Dr Nick Savage, Searchlight Cyber shares important information on being ISO compliant in this months @cyberdefensemag: https://t.co/8mwyN76qd8
+
+
+---
+
+## 2024-06-07 · Post · Missed our IncidentResponse and DigitalForensics webinar last week? Dive in to our round-up of the
+
+
+### Post — @SLCyberSec — 2024-06-07 14:15 UTC (2024-06-07 15:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1799082656640159881
+- Metrics (at fetch): bookmark 0, impression 174, like 1, quote 0, reply 0, retweet 1
+
+> Missed our #IncidentResponse and #DigitalForensics webinar last week? Dive in to our round-up of the key takeaways to hear what our experts had to say about the role of DFIR in a global organization, and learn where #DarkWebMonitoring fits in. https://t.co/XagYwwslaw
+
+
+---
+
+## 2024-06-06 · Post · Our Ransomware Search and Insights module gives cybersecurity teams the tactical advantage by offe
+
+
+### Post — @SLCyberSec — 2024-06-06 12:46 UTC (2024-06-06 13:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1798697879810592846
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> Our #Ransomware Search and Insights module gives #cybersecurity teams the tactical advantage by offering access to pre-attack intelligence on ransomware groups at a fraction of the cost of static intelligence reports. Learn more at https://t.co/t1tl2E4gkE #darkwebinvestigation https://t.co/Se1ck1lW6E
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-06-06 · Post · Who is Qilin, the ransomware group that has disrupted a number of London hospitals? Louise Ferrett
+
+
+### Post — @SLCyberSec — 2024-06-06 09:15 UTC (2024-06-06 10:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1798644983836340504
+- Metrics (at fetch): bookmark 0, impression 60, like 0, quote 0, reply 0, retweet 0
+
+> Who is #Qilin, the #ransomware group that has disrupted a number of London hospitals? Louise Ferrett, Senior Threat Intelligence Analyst at Searchlight Cyber provides an overview of the #RaaS group that is reportedly behind the cyberattack in @SCMagazine https://t.co/TsrwKeu1Ro
+
+
+---
+
+## 2024-06-05 · Post · Last night we won Best Emerging Technology at the SCAwardsEurope2024 for our dark web intelligence 
+
+
+### Post — @SLCyberSec — 2024-06-05 15:57 UTC (2024-06-05 16:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1798383664172278165
+- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 0, retweet 0
+
+> Last night we won Best Emerging Technology at the #SCAwardsEurope2024 for our dark web intelligence platform, Cerberus. Read the full press release to find out why we were chosen by the SC Awards' judging panel. #darkwebintelligence #darkwebinvestigation https://t.co/VWOyFFETyH
+
+
+---
+
+## 2024-06-05 · Post · Download our Cyber Threat Intelligence (CTI) buyers guide to understand the importance of data coll
+
+
+### Post — @SLCyberSec — 2024-06-05 14:02 UTC (2024-06-05 15:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1798354748887974156
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 0, retweet 0
+
+> Download our Cyber Threat Intelligence (#CTI) buyers guide to understand the importance of data collection in #threatintelligence and for tips on choosing the right partner. Read our buyers guide today: https://t.co/pIdHv0Qq7z
+
+
+---
+
+## 2024-06-04 · Post · This month we're teaming up with @DarkReading to talk about the ransomware kill chain. Learn from a 
+
+
+### Post — @SLCyberSec — 2024-06-04 14:14 UTC (2024-06-04 15:14 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1797995234804269249
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 0, retweet 0
+
+> This month we're teaming up with @DarkReading to talk about the ransomware kill chain. Learn from a real-life ransomware attack, get intelligence on how ransomware groups operate, and find out how the dark web can aid ransomware prevention. Register: https://t.co/E1KfNioWp1
+
+
+---
+
+## 2024-06-03 · Post · Take a deep dive into three of the biggest darkweb law enforcement takedowns of 2024, so far. Learn
+
+
+### Post — @SLCyberSec — 2024-06-03 14:51 UTC (2024-06-03 15:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1797642222122479907
+- Metrics (at fetch): bookmark 0, impression 88, like 0, quote 0, reply 0, retweet 0
+
+> Take a deep dive into three of the biggest #darkweb law enforcement takedowns of 2024, so far. Learn how the collaboration of agencies resulted in the seizure of #Nemesis, #Incognito, and #BreachForums https://t.co/pYIdU1v57L
+
+
+---
+
+## 2024-05-31 · Post · The Dark Dive podcast is available on all major streaming platforms, including:
+
+
+### Post — @SLCyberSec — 2024-05-31 09:57 UTC (2024-05-31 10:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1796481164104077340
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> The Dark Dive podcast is available on all major streaming platforms, including:
+>
+> - Apple Podcasts: https://t.co/HDEMh5maYT
+>
+> - Spotify: https://t.co/OxoSVY3DD3
+>
+> - YouTube: https://t.co/uLS4MHEICM
+>
+> #podcast #cyberpodcast #infosecpodcast
+
+
+---
+
+## 2024-05-31 · Post · How did OperationCronos deviate from the standard template of law enforcement takedowns? In this cl
+
+
+### Post — @SLCyberSec — 2024-05-31 09:57 UTC (2024-05-31 10:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1796481007652401262
+- Metrics (at fetch): bookmark 0, impression 85, like 0, quote 0, reply 1, retweet 0
+
+> How did #OperationCronos deviate from the standard template of law enforcement takedowns? In this clip from the most recent episode of #TheDarkDivePodcast, Dr Gareth Owenson explains why law enforcement tried a new approach to discredit the #LockBit ransomware group. https://t.co/HJEtKhu5Xw
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-05-30 · Post · “Law enforcement’s net is widening and the ‘safe zones’ for cybercriminal activity are becoming hard
+
+
+### Post — @SLCyberSec — 2024-05-30 15:56 UTC (2024-05-30 16:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1796209147559465295
+- Metrics (at fetch): bookmark 0, impression 60, like 1, quote 0, reply 0, retweet 0
+
+> “Law enforcement’s net is widening and the ‘safe zones’ for cybercriminal activity are becoming harder and harder to come by” - our CEO Ben Jones comments on the impact of the international law enforcement #OperationEndgame vs #botnets in @AP https://t.co/yVvJ0YvBH8
+
+
+---
+
+## 2024-05-30 · Post · Phishing and malware attacks are more likely to happen during the summer months as many staff on v
+
+
+### Post — @SLCyberSec — 2024-05-30 10:52 UTC (2024-05-30 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1796132448851345539
+- Metrics (at fetch): bookmark 0, impression 120, like 0, quote 0, reply 0, retweet 1
+
+> #Phishing and #malware attacks are more likely to happen during the summer months as many staff on vacation, according to @DarkReading. With automated #darkwebmonitoring from Searchlight Cyber, you can automatically spot these threats earlier. Learn how: https://t.co/oW3ptGI3cW https://t.co/eLEAlZp5RU
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GO0k8YiXgAAa6ac.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-29 · Post · In association with @DarkReading , our next webinar will talk about the important role Digital Foren
+
+
+### Post — @SLCyberSec — 2024-05-29 15:04 UTC (2024-05-29 16:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1795833566611562953
+- Metrics (at fetch): bookmark 0, impression 40, like 1, quote 0, reply 0, retweet 0
+
+> In association with @DarkReading , our next webinar will talk about the important role Digital Forensics and Incident Response plays in protecting digital assets and boosting cybersecurity defences. Register for the webinar: https://t.co/E1KfNioWp1
+
+
+---
+
+## 2024-05-29 · Post · Just a week to go until the SC Awards Europe ceremony! We are proud to be shortlisted in two categor
+
+
+### Post — @SLCyberSec — 2024-05-29 07:56 UTC (2024-05-29 08:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1795725881698390165
+- Metrics (at fetch): bookmark 0, impression 66, like 1, quote 0, reply 0, retweet 0
+
+> Just a week to go until the SC Awards Europe ceremony! We are proud to be shortlisted in two categories this year. See you at the #SCAwardsEurope2024! https://t.co/aKU1PdZh7Y
+
+**Quoted post (full text):**
+
+    #### Quoted post — @15071408 — 2024-05-28 11:18 UTC (2024-05-28 12:18 WAT)
+    
+    - URL: https://x.com/15071408/status/1795414283146191174
+    - Metrics (at fetch): bookmark 0, impression 290, like 3, quote 1, reply 0, retweet 0
+    
+    > Congratulations to:
+    >
+    > @Centripetal_AI
+    > @CrowdStrike 
+    > @SLCyberSec 
+    > @ESET 
+    > @LevelBlueCyber 
+    > @rapid7
+    >
+    > on being shortlisted in the Best Threat Intelligence Technology category at the #SCAwardsEurope2024 🥳
+    >
+    > Buy your ceremony tickets now 👉 https://t.co/FtViUXS9ZY https://t.co/etHhBBQ88U
+    
+    **Media:**
+    - media `3_1795413839896313856` (details not returned by the API)
+    
+
+
+---
+
+## 2024-05-23 · Post · Remember, The Dark Dive is available on all major podcast platforms. Enjoy and let us know what you 
+
+
+### Post — @SLCyberSec — 2024-05-23 05:51 UTC (2024-05-23 06:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1793519981076058478
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> Remember, The Dark Dive is available on all major podcast platforms. Enjoy and let us know what you think!  
+>
+> - YouTube: https://t.co/uLS4MHEICM  
+>
+> - Apple Podcasts: https://t.co/HDEMh5maYT
+>   
+> - Spotify: https://t.co/OxoSVY3DD3
+
+
+---
+
+## 2024-05-23 · Post · We take a deep dive into this law enforcement operation with a twist, including how Operation Cronos
+
+
+### Post — @SLCyberSec — 2024-05-23 05:50 UTC (2024-05-23 06:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1793519777857900571
+- Metrics (at fetch): bookmark 0, impression 68, like 0, quote 0, reply 1, retweet 0
+
+> We take a deep dive into this law enforcement operation with a twist, including how Operation Cronos played out as the "most epic trolling in cybersecurity history", how LockBit responded, and the reveal of LockBitSupp's identity (2/3) https://t.co/tQOQN7Ke5n
+
+
+---
+
+## 2024-05-23 · Post · Season 2 of TheDarkDivePodcast has arrived! Our first episode back is about OperationCronos - the 
+
+
+### Post — @SLCyberSec — 2024-05-23 05:49 UTC (2024-05-23 06:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1793519594566828230
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 1, retweet 0
+
+> Season 2 of #TheDarkDivePodcast has arrived! Our first episode back is about #OperationCronos - the major international law enforcement takedown of the #LockBit #ransomware group. (1/3) https://t.co/ai2eTZSLnu
+
+
+---
+
+## 2024-05-21 · Post · Are you missing out on Beacon, our weekly darkweb cybersecurity newsletter? Subscribe and get updat
+
+
+### Post — @SLCyberSec — 2024-05-21 14:02 UTC (2024-05-21 15:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1792919009630855370
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> Are you missing out on Beacon, our weekly #darkweb cybersecurity newsletter? Subscribe and get updates on recent happenings in #cybersecurity and the dark web, including the latest insights on #ransomware group activity. Delivered every Thursday at 10 AM. https://t.co/incu7HKlV6 https://t.co/38peRpNZ36
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GOG5nvNWYAATZ0n.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-20 · Post · In our upcoming webinar we're going explore the vital role of DigitalForensics and IncidentRespons
+
+
+### Post — @SLCyberSec — 2024-05-20 15:34 UTC (2024-05-20 16:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1792579649744113973
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 0, retweet 0
+
+> In our upcoming webinar we're going explore the vital role of #DigitalForensics and #IncidentResponse (#DFIR) with Alejandro Rivas Vasquez, Global DFIR at @NCCGroupplc, including the role of #darkweb monitoring. Register today: https://t.co/rmFuZmJqCl https://t.co/uNCSPGoV3H
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GOCFcJwXQAAVtvw.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-20 · Post · We're proud to have been shortlisted for Best Emerging Technology at this year's SCAwardsEurope2024
+
+
+### Post — @SLCyberSec — 2024-05-20 10:35 UTC (2024-05-20 11:35 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1792504411257799100
+- Metrics (at fetch): bookmark 0, impression 61, like 1, quote 0, reply 0, retweet 0
+
+> We're proud to have been shortlisted for Best Emerging Technology at this year's #SCAwardsEurope2024. We'll see you at the ceremony! https://t.co/nGsgkRPdBQ
+
+**Quoted post (full text):**
+
+    #### Quoted post — @15071408 — 2024-05-20 09:27 UTC (2024-05-20 10:27 WAT)
+    
+    - URL: https://x.com/15071408/status/1792487258882220045
+    - Metrics (at fetch): bookmark 0, impression 1076, like 6, quote 1, reply 1, retweet 3
+    
+    > Congratulations to:
+    >
+    > @SaltSecurity 
+    > @KnowBe4 
+    > @Centripetal_AI 
+    > @SLCyberSec 
+    > OX Security
+    > @WithSecure 
+    > @Claroty
+    >
+    > on being shortlisted in the Best Emerging Technology category at the #SCAwardsEurope2024 🥳
+    >
+    > Buy your ceremony tickets now 👉 https://t.co/FtViUXS9ZY https://t.co/bykIXpYdnC
+    
+    **Media:**
+    - media `3_1792486764617080833` (details not returned by the API)
+    
+
+
+---
+
+## 2024-05-17 · Post · How did partnering with Searchlight Cyber result in City Credit Union saving the equivalent of more 
+
+
+### Post — @SLCyberSec — 2024-05-17 14:43 UTC (2024-05-17 15:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1791479613752791127
+- Metrics (at fetch): bookmark 0, impression 140, like 0, quote 0, reply 0, retweet 0
+
+> How did partnering with Searchlight Cyber result in City Credit Union saving the equivalent of more than one full-time employee's time? Read our recent case study to find out more: https://t.co/c10LoPyvad #darkwebmonitoring #threatintelligence
+
+
+---
+
+## 2024-05-15 · Post · Unlock the darkweb data your team needs. Data includes compromised usernames, crypto wallets, IP ad
+
+
+### Post — @SLCyberSec — 2024-05-15 13:39 UTC (2024-05-15 14:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1790738685505261580
+- Metrics (at fetch): bookmark 0, impression 97, like 0, quote 0, reply 0, retweet 0
+
+> Unlock the #darkweb data your team needs. Data includes compromised usernames, crypto wallets, IP addresses, emails, PGP keys, cookies, and PII that could be used in a #socialengineering, #phishing, or attack on your organization. Learn more: https://t.co/tVCSdBYZ0M https://t.co/SEfuNCzeAa
+
+**Media:**
+- video:  — no alt text provided by author
+
+
+---
+
+## 2024-05-15 · Post · Join our next webinar where we will be interviewing Alejandro Rivas Vasquez from @NCCGroupplc to lea
+
+
+### Post — @SLCyberSec — 2024-05-15 13:01 UTC (2024-05-15 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1790729251689218154
+- Metrics (at fetch): bookmark 0, impression 45, like 1, quote 0, reply 0, retweet 0
+
+> Join our next webinar where we will be interviewing Alejandro Rivas Vasquez from @NCCGroupplc to learn about the important role #DigitalForensics and #IncidentResponse plays in protecting digital assets and boosting #cybersecurity defenses. Register: https://t.co/rmFuZmJqCl https://t.co/oNqDA6Z8ZF
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GNnymK9WMAA8ydN.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-14 · Post · Last week saw LockBit leader Dmitry Khoroshev sanctioned and unmasked by Operation Cronos. Take a de
+
+
+### Post — @SLCyberSec — 2024-05-14 11:21 UTC (2024-05-14 12:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1790341626931368276
+- Metrics (at fetch): bookmark 0, impression 100, like 1, quote 0, reply 0, retweet 0
+
+> Last week saw LockBit leader Dmitry Khoroshev sanctioned and unmasked by Operation Cronos. Take a deep dive into how the work of Operation Cronos culminated in a $10m reward for information leading to Khoroshev's arrest. #LockBit #OperationCronos https://t.co/fyw6m4iK5D
+
+
+---
+
+## 2024-05-13 · Post · We're teaming up with @DarkReading to talk about the ransomware kill chain. Learn from a real-life c
+
+
+### Post — @SLCyberSec — 2024-05-13 15:27 UTC (2024-05-13 16:27 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1790041201275510847
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> We're teaming up with @DarkReading to talk about the ransomware kill chain. Learn from a real-life case study ransomware attack, get intelligence on how ransomware groups operate, and find out how the dark web can aid ransomware prevention. Register: https://t.co/NU3auynmfD
+
+
+---
+
+## 2024-05-09 · Post · Today is the final day at both the International Symposium on Security in Brazil and RSA Conference 
+
+
+### Post — @SLCyberSec — 2024-05-09 14:24 UTC (2024-05-09 15:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1788575725173227860
+- Metrics (at fetch): bookmark 0, impression 119, like 0, quote 0, reply 0, retweet 0
+
+> Today is the final day at both the International Symposium on Security in Brazil and RSA Conference #RSAC2024 in San Francisco! If you are at either event make sure you don't miss the chance to meet our team members and find out more about #darkwebintelligence https://t.co/z3rfc0NqK4
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GNJMEyyXAAAHkFz.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GNJMEywWAAIXv2P.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GNJMEzMXMAALAKl.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/GNJMEzvXIAAV75J.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-08 · Post · Not listened to Season 1 of TheDarkDive yet? Catch up with all episodes on your podcast app of choi
+
+
+### Post — @SLCyberSec — 2024-05-08 11:25 UTC (2024-05-08 12:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1788168317447868584
+- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
+
+> Not listened to Season 1 of #TheDarkDive yet? Catch up with all episodes on your podcast app of choice!
+>
+> 🔸Listen on YouTube: https://t.co/GQcL4hPrGi
+>
+> 🔸Listen on Spotify: https://t.co/wqnk2Aglil
+>
+> 🔸Listen on Apple Podcasts: https://t.co/gaCwdEu6vU
+
+
+---
+
+## 2024-05-08 · Post · Our podcast The Dark Dive is returning for a second season! Stay tuned for new, monthly episodes foc
+
+
+### Post — @SLCyberSec — 2024-05-08 11:24 UTC (2024-05-08 12:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1788168053789745567
+- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 1, retweet 0
+
+> Our podcast The Dark Dive is returning for a second season! Stay tuned for new, monthly episodes focused on different aspects of the dark web. Drop us a DM if you'd like a specific topic covered! #TheDarkDivePodcast https://t.co/Xh2a4HDKBK
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GNDZVy0XEAEwEFF.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-07 · Post · Tim Warner has been appointed VP of Global Enterprise Sales for Searchlight Cyber, bringing decades 
+
+
+### Post — @SLCyberSec — 2024-05-07 13:00 UTC (2024-05-07 14:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1787829849110786131
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
+
+> Tim Warner has been appointed VP of Global Enterprise Sales for Searchlight Cyber, bringing decades of experience in scaling #cybersecurity companies. Click the link below to read the full press release. https://t.co/esmrWZXgxh
+
+
+---
+
+## 2024-05-06 · Post · Today is Day 1 at RSA Conference! If you're at the show don't forget to visit our booth  1951 for o
+
+
+### Post — @SLCyberSec — 2024-05-06 16:06 UTC (2024-05-06 17:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1787514161263452555
+- Metrics (at fetch): bookmark 0, impression 62, like 0, quote 0, reply 0, retweet 0
+
+> Today is Day 1 at RSA Conference! If you're at the show don't forget to visit our booth # 1951 for one of the first copies of the 2024 edition of The Practitioner's Guide to the Dark Web, officially being launched at #RSAC today! https://t.co/l6A4Xtcig1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GM6Gp8eXcAAncfP.jpg — no alt text provided by author
+
+
+---
+
+## 2024-05-03 · Post · Q1 saw a number of cyberattacks against Decentralized Finance (DeFi) institutions, with losses rac
+
+
+Tags (automatic): Smart contract / DeFi
+
+
+### Post — @SLCyberSec — 2024-05-03 13:40 UTC (2024-05-03 14:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1786390289835315225
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> Q1 saw a number of #cyberattacks against Decentralized Finance (#DeFi) institutions, with losses racking up into the hundreds of millions. Read our latest blog from Carlito Perschky summarizing the most noteworthy #crypto-related hacks of the year so far: https://t.co/2OO8rKXc7H
+
+
+---
+
+## 2024-05-02 · Post · Did you miss our webinar this week on how to elevate cyber threat intelligence CTI within an organi
+
+
+### Post — @SLCyberSec — 2024-05-02 14:46 UTC (2024-05-02 15:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1786044495529697781
+- Metrics (at fetch): bookmark 0, impression 51, like 1, quote 0, reply 0, retweet 0
+
+> Did you miss our webinar this week on how to elevate cyber threat intelligence #CTI within an organization? Catch up now on demand to find out how you can get the most value out of #threatintelligence: https://t.co/B3YGOdRP6R
+
+
+---
+
+## 2024-05-01 · Post · Download our latest Mitigation Guide to find out how five tactics in the MITRE ATT&amp;CK Enterprise
+
+
+### Post — @SLCyberSec — 2024-05-01 13:11 UTC (2024-05-01 14:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1785658413604614250
+- Metrics (at fetch): bookmark 0, impression 175, like 0, quote 0, reply 0, retweet 0
+
+> Download our latest Mitigation Guide to find out how five tactics in the MITRE ATT&amp;CK Enterprise Matrix could be identified by monitoring network traffic going between your company's infrastructure and #thedarkweb. #darkwebmonitoring #darkwebintelligence https://t.co/HqKiY3LYgt
+
+
+---
+
+## 2024-04-30 · Post · Organizations must comply to the new ISO27001:2022 standard before the deadline of October 2025. In 
+
+
+### Post — @SLCyberSec — 2024-04-30 13:55 UTC (2024-04-30 14:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1785306906703110195
+- Metrics (at fetch): bookmark 0, impression 32, like 0, quote 0, reply 0, retweet 0
+
+> Organizations must comply to the new ISO27001:2022 standard before the deadline of October 2025. In this blog we provide an overview of what has changed in the new version, especially with regards to the #ThreatIntelligence requirements. #ISO27001 https://t.co/hlJUgK34kv
+
+
+---
+
+## 2024-04-29 · Post · We were proud to contribute to the webinar of our partner @CalibraSL last week, on the topic of how 
+
+
+### Post — @SLCyberSec — 2024-04-29 14:33 UTC (2024-04-29 15:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1784954254320373871
+- Metrics (at fetch): bookmark 0, impression 66, like 2, quote 0, reply 0, retweet 1
+
+> We were proud to contribute to the webinar of our partner @CalibraSL last week, on the topic of how law enforcement agencies, governments, and enterprises can gather intelligence from the dark web. Use the link below to watch the full webinar on demand! https://t.co/jLKX411mZY
+
+
+---
+
+## 2024-04-26 · Post · Attending RSAC this year? Don't miss the chance to get your hands on the 2024 Edition of The Practi
+
+
+### Post — @SLCyberSec — 2024-04-26 15:34 UTC (2024-04-26 16:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1783882451820949775
+- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
+
+> Attending #RSAC this year? Don't miss the chance to get your hands on the 2024 Edition of The Practitioner's Guide to the Dark Web, launching at the show! Meet the Searchlight Cyber team on Booth # 1951 or book a meeting to guarantee yourself a book: https://t.co/Jj1lTCo6CN https://t.co/83I6ZvqkWz
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GMGfl3wWoAAqIj_.jpg — no alt text provided by author
+
+
+---
+
+## 2024-04-25 · Post · How did financial services company, City Credit Union successfully transition from manual dark web s
+
+
+### Post — @SLCyberSec — 2024-04-25 12:59 UTC (2024-04-25 13:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1783481078889488447
+- Metrics (at fetch): not returned
+
+> How did financial services company, City Credit Union successfully transition from manual dark web searches to automated #darkwebmonitoring – saving them the equivalent of more than one full-time employee’s time? Read the story in full: https://eu1.hubs.ly/H08N0wB0 #cybersecurity
+
+**Links in post:** https://eu1.hubs.ly/H08N0wB0
+
+
+---
+
+## 2024-04-24 · Thread · The sixth episode of TheDarkDivePodcast is a fascinating conversation between our CEO Ben Jones, CT
+
+
+### Post — @SLCyberSec — 2024-04-24 10:52 UTC (2024-04-24 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1783086645266321507
+- Metrics (at fetch): not returned
+
+> The sixth episode of #TheDarkDivePodcast is a fascinating conversation between our CEO Ben Jones, CTO Dr. Gareth Owenson, and GM of North America Evan Blair on how the #LawEnforcement and #cybersecurity communities are combatting dark web criminality: https://www.slcyber.io/dark-web/combatting-dark-web-criminality/
+
+**Links in post:** https://www.slcyber.io/dark-web/combatting-dark-web-criminality/
+
+
+### Thread part 2 — @SLCyberSec — 2024-04-24 10:55 UTC (2024-04-24 11:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1783087372176929226
+- Metrics (at fetch): not returned
+
+> Remember, The Dark Dive is available wherever you listen to podcasts:  
+>
+> 🔸Apple Podcasts: https://podcasts.apple.com/gb/podcast/combatting-dark-web-criminality/id1725998593?i=1000649075045
+>
+> 🔸YouTube: https://www.youtube.com/watch?v=JWAaknxblIQ  
+>
+> 🔸Spotify: https://open.spotify.com/episode/0qWiE8RZrXQUMlcEyEo6cH?si=6G8sFWaSRoede-hsKBlqeQ&nd=1&dlsi=caf33288d3634a73
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/combatting-dark-web-criminality/id1725998593?i=1000649075045, https://www.youtube.com/watch?v=JWAaknxblIQ, https://open.spotify.com/episode/0qWiE8RZrXQUMlcEyEo6cH?si=6G8sFWaSRoede-hsKBlqeQ&nd=1&dlsi=caf33288d3634a73
+
+
+---
+
+## 2024-04-22 · Thread · When does your company need to transition onto the new ISO27001 standard? Our Head of Infrastructur
+
+
+### Post — @SLCyberSec — 2024-04-22 11:03 UTC (2024-04-22 12:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1782364591613202489
+- Metrics (at fetch): not returned
+
+> When does your company need to transition onto the new #ISO27001 standard? Our Head of Infrastructure, Security, and Compliance - shares his expertise in our video series https://youtube.com/shorts/2nUs2RZGnfY?si=DBmSNctMce9qCWzx
+
+**Links in post:** https://youtube.com/shorts/2nUs2RZGnfY?si=DBmSNctMce9qCWzx
+
+
+### Thread part 2 — @SLCyberSec — 2024-04-22 11:05 UTC (2024-04-22 12:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1782365074507620764
+- Metrics (at fetch): not returned
+
+> Want to find out more about the new #IS027001 standard? Read Dr. Nick Savage's full blog for more information on the biggest changes and what is meant by #ThreatIntelligence in the ISO 27001:2022 👇 #InfoSec #CyberSecurity #Compliance #RiskManagement https://www.slcyber.io/how-to-prepare-for-iso-27001-2022/
+
+**Links in post:** https://www.slcyber.io/how-to-prepare-for-iso-27001-2022/
+
+
+---
+
+## 2024-04-19 · Post · RSA Conference is fast approaching! The Searchlight team will be at Booth  1951 giving demos, handi
+
+
+### Post — @SLCyberSec — 2024-04-19 13:24 UTC (2024-04-19 14:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1781312856316666038
+- Metrics (at fetch): not returned
+
+> RSA Conference is fast approaching! The Searchlight team will be at Booth # 1951 giving demos, handing out copies of the 2024 edition of the Practitioner's Guide to the Dark Web, and talking all things #darkwebintelligence. Use the link to book a meeting https://www.slcyber.io/rsa-2024-book-a-meeting/
+
+**Links in post:** https://www.slcyber.io/rsa-2024-book-a-meeting/
+
+
+---
+
+## 2024-04-18 · Thread · How can law enforcement identify criminals operating on thedarkweb? In this bumper-episode of TheD
+
+
+### Post — @SLCyberSec — 2024-04-18 13:46 UTC (2024-04-18 14:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780956127649575056
+- Metrics (at fetch): not returned
+
+> How can law enforcement identify criminals operating on #thedarkweb? In this bumper-episode of #TheDarkDivePodcast - Combatting Dark Web Criminality - our CEO, CTO, and GM North America discuss how the security community tackles dark web threats: https://www.slcyber.io/dark-web/combatting-dark-web-criminality/ [pic.x.com/J2Q3YdOVPR]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1780954888408829952/pu/img/XskkGDio9A-yKRDv.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/dark-web/combatting-dark-web-criminality/
+
+
+### Thread part 2 — @SLCyberSec — 2024-04-18 13:48 UTC (2024-04-18 14:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780956460199084211
+- Metrics (at fetch): not returned
+
+> Remember, The Dark Dive is available wherever you listen to #podcasts:  
+>
+> 🔸YouTube: https://www.youtube.com/watch?v=JWAaknxblIQ  
+>
+> 🔸Spotify: https://open.spotify.com/episode/0qWiE8RZrXQUMlcEyEo6cH?si=6G8sFWaSRoede-hsKBlqeQ&nd=1&dlsi=caf33288d3634a73  
+>
+> 🔸Apple Podcasts: https://podcasts.apple.com/gb/podcast/combatting-dark-web-criminality/id1725998593?i=1000649075045
+
+**Links in post:** https://www.youtube.com/watch?v=JWAaknxblIQ, https://open.spotify.com/episode/0qWiE8RZrXQUMlcEyEo6cH?si=6G8sFWaSRoede-hsKBlqeQ&nd=1&dlsi=caf33288d3634a73, https://podcasts.apple.com/gb/podcast/combatting-dark-web-criminality/id1725998593?i=1000649075045
+
+
+---
+
+## 2024-04-17 · Post · Join our upcoming webinar to hear from our threat intelligence experts about the role of a modern C
+
+
+### Post — @SLCyberSec — 2024-04-17 10:57 UTC (2024-04-17 11:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780551274703790548
+- Metrics (at fetch): not returned
+
+> Join our upcoming #webinar to hear from our threat intelligence experts about the role of a modern Cyber Threat Intelligence (#CTI) team and how to ensure it delivers value to the organization. April 30, 4pm BST | 11am ET #Cybersecurity #ThreatIntelligence https://www.slcyber.io/webinars/how-to-elevate-cyber-threat-intelligence-in-your-organization/
+
+**Links in post:** https://www.slcyber.io/webinars/how-to-elevate-cyber-threat-intelligence-in-your-organization/
+
+
+---
+
+## 2024-04-16 · Thread · We are delighted to announce that we will be releasing a 2024 Edition of The Practitioner's Guide to
+
+
+### Post — @SLCyberSec — 2024-04-16 12:59 UTC (2024-04-16 13:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780219430720442618
+- Metrics (at fetch): not returned
+
+> We are delighted to announce that we will be releasing a 2024 Edition of The Practitioner's Guide to The Dark Web at RSA Conference from May 6th! #ThePractitionersGuidetotheDarkWeb #DarkWebGuide #DarkWebIntelligence #RSAC (1/5) https://www.slcyber.io/press/searchlight-cyber-to-launch-2024-edition-of-the-practitioners-guide-to-the-dark-web-at-rsa-conference/
+
+**Links in post:** https://www.slcyber.io/press/searchlight-cyber-to-launch-2024-edition-of-the-practitioners-guide-to-the-dark-web-at-rsa-conference/
+
+
+### Thread part 2 — @SLCyberSec — 2024-04-16 13:00 UTC (2024-04-16 14:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780219834564853998
+- Metrics (at fetch): not returned
+
+> The first, 2023 Edition of The Practitioner's Guide was published with the mission of arming law enforcement and #cybersecurity professionals with the latest intelligence on the dark web. It has been incredibly popular, with more than 4k copies distributed. (2/5)
+
+
+### Thread part 3 — @SLCyberSec — 2024-04-16 13:01 UTC (2024-04-16 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780219977548595249
+- Metrics (at fetch): not returned
+
+> The new 2024 Edition is updated with entries on dozens of sites, ransomware groups, marketplaces, and forums. Plus new chapters on hacktivist groups, Initial Access Brokers, cryptocurrencies, and more.  (3/5)
+
+
+### Thread part 4 — @SLCyberSec — 2024-04-16 13:01 UTC (2024-04-16 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780220093202366477
+- Metrics (at fetch): not returned
+
+> The new book will be available on our Booth # 1951 from day 1 of RSA Conference. If you're attending and want to guarentee yourself a copy of the book you can register to meet us at the show using this link (4/5): https://www.slcyber.io/rsa-2024-book-a-meeting/
+
+**Links in post:** https://www.slcyber.io/rsa-2024-book-a-meeting/
+
+
+### Thread part 5 — @SLCyberSec — 2024-04-16 13:02 UTC (2024-04-16 14:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1780220164279021715
+- Metrics (at fetch): not returned
+
+> If you are not attending RSA you can register your interest in receiving a copy of the book here (5/5): https://www.slcyber.io/the-practitioners-guide-to-the-dark-web/
+
+**Links in post:** https://www.slcyber.io/the-practitioners-guide-to-the-dark-web/
+
+
+---
+
+## 2024-04-12 · Post · We are less than a month out from RSA San Francisco! Don't miss the chance to meet the Searchlight C
+
+
+### Post — @SLCyberSec — 2024-04-12 10:07 UTC (2024-04-12 11:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1778726751062892990
+- Metrics (at fetch): not returned
+
+> We are less than a month out from RSA San Francisco! Don't miss the chance to meet the Searchlight Cyber team at the biggest #cybersecurity conference of the year. Visit us on Booth # 1951 - South Hall Moscone - or book a meeting now with this link #RSAC: https://eu1.hubs.ly/H08xyfJ0
+
+**Links in post:** https://eu1.hubs.ly/H08xyfJ0
+
+
+---
+
+## 2024-04-11 · Post · How can security teams identify cyberattacks by monitoring dark web traffic? In this article for @TE
+
+
+### Post — @SLCyberSec — 2024-04-11 10:06 UTC (2024-04-11 11:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1778363883402535003
+- Metrics (at fetch): not returned
+
+> How can security teams identify cyberattacks by monitoring dark web traffic? In this article for @TEISS, Senior Threat Intelligence Engineer @robfitz87 explains the warning signs that can be derived from traffic between a company's infrastructure and #Tor: https://eu1.hubs.ly/H08xzqY0
+
+**Links in post:** https://eu1.hubs.ly/H08xzqY0
+
+
+---
+
+## 2024-04-10 · Thread · How do criminals "cash out" their crypto from the dark web? This episode of The Dark Dive podcast d
+
+
+### Post — @SLCyberSec — 2024-04-10 09:39 UTC (2024-04-10 10:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1777994929542734038
+- Metrics (at fetch): not returned
+
+> How do criminals "cash out" their #crypto from the dark web? This episode of The Dark Dive podcast discusses how #cryptocurrency underpins the criminal ecosystem that exists on the dark web, plus the paradox of dark web "search engines" and "link sites": https://www.slcyber.io/dark-web/cryptomixers-linksites-and-dark-web-search-engines/ [pic.x.com/bHHZ09XNug]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1777994599979499520/pu/img/XtOGq07j1kFwhIGi.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/dark-web/cryptomixers-linksites-and-dark-web-search-engines/
+
+
+### Thread part 2 — @SLCyberSec — 2024-04-10 09:40 UTC (2024-04-10 10:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1777995113467171240
+- Metrics (at fetch): not returned
+
+> You can find #TheDarkDivePodcast on all major podcast platforms:
+>
+> 🔸 Spotify: https://open.spotify.com/episode/4pw18LK0EVoY4rq3L6FZ9n?si=sbMZpIaQQMy4W6wqpPE3vg&nd=1&dlsi=f9c44cbc594b4196
+>
+> 🔸 Apple Podcast: https://podcasts.apple.com/gb/podcast/cryptomixers-linksites-and-dark-web-search-engines/id1725998593?i=1000649074638
+>
+> 🔸 YouTube: https://www.youtube.com/watch?v=2zQHSOGPN1w
+
+**Links in post:** https://open.spotify.com/episode/4pw18LK0EVoY4rq3L6FZ9n?si=sbMZpIaQQMy4W6wqpPE3vg&nd=1&dlsi=f9c44cbc594b4196, https://podcasts.apple.com/gb/podcast/cryptomixers-linksites-and-dark-web-search-engines/id1725998593?i=1000649074638, https://www.youtube.com/watch?v=2zQHSOGPN1w
+
+
+---
+
+## 2024-04-08 · Post · Searchlight Cyber gives cybersecurity professionals access to in-platform translation for the top 1
+
+
+### Post — @SLCyberSec — 2024-04-08 13:19 UTC (2024-04-08 14:19 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1777325271504363809
+- Metrics (at fetch): not returned
+
+> Searchlight Cyber gives #cybersecurity professionals access to in-platform translation for the top 10 languages on the dark web. Learn how we make it easy for you to instantly search, monitor, AND UNDERSTAND threats in other languages on the dark web: https://eu1.hubs.ly/H08qmXL0 [pic.x.com/idsXD7CFjQ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GKpT6j6WYAAbar-.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H08qmXL0
+
+
+---
+
+## 2024-04-05 · Thread · While ransomware gang's methods have evolved since the early days of floppy disks and cheques, this
+
+
+### Post — @SLCyberSec — 2024-04-05 07:38 UTC (2024-04-05 08:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1776152362173796585
+- Metrics (at fetch): not returned
+
+> While #ransomware gang's methods have evolved since the early days of floppy disks and cheques, this episode of #TheDarkDivePodcast explains that the fundamentals are the same: "I'm going to find a point of pain within your organization, and leverage it for my financial gain." [pic.x.com/meqLkcQl4r]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1776149642318598144/pu/img/_zEWxO-BSPmhtBl_.jpg — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2024-04-05 07:39 UTC (2024-04-05 08:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1776152546702192915
+- Metrics (at fetch): not returned
+
+> You can find The Dark Dive podcast on all major podcast platforms:  
+>
+> Apple Podcasts: https://podcasts.apple.com/gb/podcast/ransomware-gangs-on-the-dark-web/id1725998593?i=1000649074992  
+>
+> Spotify: https://open.spotify.com/episode/2JGAEM8DR01Qvk7KFZCncv?si=-oxK4zUiS_OdzR1rJazAgg&nd=1&dlsi=cf4cccdead73403d 
+>
+> YouTube: https://www.youtube.com/watch?v=YHcisBDVBF8
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/ransomware-gangs-on-the-dark-web/id1725998593?i=1000649074992, https://open.spotify.com/episode/2JGAEM8DR01Qvk7KFZCncv?si=-oxK4zUiS_OdzR1rJazAgg&nd=1&dlsi=cf4cccdead73403d, https://www.youtube.com/watch?v=YHcisBDVBF8
+
+
+---
+
+## 2024-04-04 · Post · We're delighted to share that Searchlight's darkwebintelligence solutions have been shortlisted for
+
+
+### Post — @SLCyberSec — 2024-04-04 12:30 UTC (2024-04-04 13:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1775863506778132736
+- Metrics (at fetch): not returned
+
+> We're delighted to share that Searchlight's #darkwebintelligence solutions have been shortlisted for two categories at this year's SC Awards Europe: Best Threat Intelligence Technology and Best Emerging Technology - a huge credit to our team and products. https://www.scawardseurope.com/shortlist-2024 [pic.x.com/33eGe0cnCr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GKUhAsHXwAccHlP.png — no alt text provided by author
+
+**Links in post:** https://www.scawardseurope.com/shortlist-2024
+
+
+---
+
+## 2024-04-03 · Post · How can SOC teams use darkwebintelligence to identify and mitigate cyberattacks? Our own Alex Bla
+
+
+### Post — @SLCyberSec — 2024-04-03 12:28 UTC (2024-04-03 13:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1775500597216661557
+- Metrics (at fetch): not returned
+
+> How can #SOC teams use #darkwebintelligence to identify and mitigate #cyberattacks? Our own Alex Blackman summarizes some of the key talking points from the recent webinar with our partners @DigitalXRAID in the latest Searchlight Cyber blog: https://www.slcyber.io/how-dark-web-data-is-helping-soc-teams-spot-threats-earlier/
+
+**Links in post:** https://www.slcyber.io/how-dark-web-data-is-helping-soc-teams-spot-threats-earlier/
+
+
+---
+
+## 2024-03-28 · Thread · Looking for a podcast to listen to over the Easter weekend? Try our podcast The Dark Dive for a fasc
+
+
+### Post — @SLCyberSec — 2024-03-28 17:25 UTC (2024-03-28 18:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1773400961643388988
+- Metrics (at fetch): not returned
+
+> Looking for a podcast to listen to over the Easter weekend? Try our podcast The Dark Dive for a fascinating insight into the world of the dark web. This episode looks at exactly what happens on dark web #hackingforums. #TheDarkDivePodcast https://www.slcyber.io/dark-web/dark-web-hacking-forums/
+
+**Links in post:** https://www.slcyber.io/dark-web/dark-web-hacking-forums/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-28 17:25 UTC (2024-03-28 18:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1773401073681633569
+- Metrics (at fetch): not returned
+
+> You can find #TheDarkDivePodcast on all major podcast platforms:
+>
+> 🔸Apple Podcasts: https://podcasts.apple.com/gb/podcast/dark-web-hacking-forums/id1725998593?i=1000649074990
+> 🔸Spotify: https://open.spotify.com/episode/5pc6JAfdzMNXfB6gwX996t?si=1lMRXdPWTe-cKq2pVEz5Cg&nd=1&dlsi=766f116fa9a14c28
+> 🔸YouTube: https://www.youtube.com/watch?v=-UUoYmuMBWE
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/dark-web-hacking-forums/id1725998593?i=1000649074990, https://open.spotify.com/episode/5pc6JAfdzMNXfB6gwX996t?si=1lMRXdPWTe-cKq2pVEz5Cg&nd=1&dlsi=766f116fa9a14c28, https://www.youtube.com/watch?v=-UUoYmuMBWE
+
+
+---
+
+## 2024-03-28 · Post · Check out the webinar via the link below to see how Arina supports government, lawenforcement, an
+
+
+### Post — @SLCyberSec — 2024-03-28 14:03 UTC (2024-03-28 15:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1773350110811836671
+- Metrics (at fetch): not returned
+
+> Check out the #webinar via the link below to see how Arina supports #government, #lawenforcement, and #enterprise customers globally in combatting criminals with our cutting-edge #darkwebinvestigation platform, Cerberus: https://eu1.hubs.ly/H08kPCQ0 [pic.x.com/mIaPAR7coy]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1773350076888260609/pu/img/BsHpSfMlDrHDXa-T.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H08kPCQ0
+
+
+---
+
+## 2024-03-27 · Thread · The third episode of TheDarkDivePodcast focuses on hackingforums such as Dread, Exploit, and XSS. 
+
+
+Tags (automatic): XSS
+
+
+### Post — @SLCyberSec — 2024-03-27 10:50 UTC (2024-03-27 11:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1772939290843975725
+- Metrics (at fetch): not returned
+
+> The third episode of #TheDarkDivePodcast focuses on #hackingforums such as Dread, Exploit, and XSS. We look at the barrier to entry to forums, how they're used by #InitialAccessBrokers, and the blurry lines between Russian, English, and Chinese sites. https://www.slcyber.io/dark-web/dark-web-hacking-forums/
+
+**Links in post:** https://www.slcyber.io/dark-web/dark-web-hacking-forums/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-27 10:52 UTC (2024-03-27 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1772939623095746564
+- Metrics (at fetch): not returned
+
+> You can find The Dark Dive podcast on all major podcast platforms:
+>
+> Apple Podcasts: https://podcasts.apple.com/gb/podcast/dark-web-hacking-forums/id1725998593?i=1000649074990  
+>
+> Spotify: https://open.spotify.com/episode/5pc6JAfdzMNXfB6gwX996t?si=1lMRXdPWTe-cKq2pVEz5Cg&nd=1&dlsi=766f116fa9a14c28
+>
+> YouTube: https://www.youtube.com/watch?v=-UUoYmuMBWE
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/dark-web-hacking-forums/id1725998593?i=1000649074990, https://open.spotify.com/episode/5pc6JAfdzMNXfB6gwX996t?si=1lMRXdPWTe-cKq2pVEz5Cg&nd=1&dlsi=766f116fa9a14c28, https://www.youtube.com/watch?v=-UUoYmuMBWE
+
+
+---
+
+## 2024-03-26 · Post · We are delighted to welcome Caleb Barlow, Advisory Director at Charlesbank Capital Partners, to our 
+
+
+### Post — @SLCyberSec — 2024-03-26 13:04 UTC (2024-03-26 14:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1772610493397508329
+- Metrics (at fetch): not returned
+
+> We are delighted to welcome Caleb Barlow, Advisory Director at Charlesbank Capital Partners, to our board of directors. Caleb brings expertise from organizations including IBM X-Force, Cynergistek/Redspin, and Cyberbit. Read the full press release: https://www.slcyber.io/press/former-ibm-x-force-leader-caleb-barlow-appointed-to-searchlight-cybers-board-of-directors/
+
+**Links in post:** https://www.slcyber.io/press/former-ibm-x-force-leader-caleb-barlow-appointed-to-searchlight-cybers-board-of-directors/
+
+
+---
+
+## 2024-03-26 · Post · Hiring update: we're looking for an Inside Sales Representative focused on the Public Sector market
+
+
+### Post — @SLCyberSec — 2024-03-26 10:43 UTC (2024-03-26 11:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1772575158269562970
+- Metrics (at fetch): not returned
+
+> #Hiring update: we're looking for an Inside Sales Representative focused on the Public Sector market to join our sales team. Get in touch if you're interested in joining a fast-growth cybersecurity startup with a proven track record in the public sector: https://searchlight.bamboohr.com/careers/145
+
+**Links in post:** https://searchlight.bamboohr.com/careers/145
+
+
+---
+
+## 2024-03-25 · Post · Did you miss last week's webinar on how SOC analysts can spot threats earlier with darkwebmonitori
+
+
+### Post — @SLCyberSec — 2024-03-25 11:46 UTC (2024-03-25 12:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1772228589057880151
+- Metrics (at fetch): not returned
+
+> Did you miss last week's webinar on how #SOC analysts can spot threats earlier with #darkwebmonitoring? Catch up on demand for the joint Searchlight and @DigitalXRAID perspective on where #darkwebintelligence fits into #securityoperations 👇 https://www.slcyber.io/webinars/how-can-soc-analysts-spot-threats-earlier-with-dark-web-monitoring/
+
+**Links in post:** https://www.slcyber.io/webinars/how-can-soc-analysts-spot-threats-earlier-with-dark-web-monitoring/
+
+
+---
+
+## 2024-03-22 · Post · Update to TheDarkWebHub: the Nemesis dark web marketplace has been taken down by German authorities
+
+
+### Post — @SLCyberSec — 2024-03-22 13:35 UTC (2024-03-22 14:35 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1771168818078880035
+- Metrics (at fetch): not returned
+
+> Update to #TheDarkWebHub: the Nemesis dark web marketplace has been taken down by German authorities. The market’s infrastructure in Germany and Lithuania and cryptocurrency worth the equivalent of approximately 102,000 USD was seized. #Nemesis https://www.slcyber.io/dark-web/nemesis/
+
+**Links in post:** https://www.slcyber.io/dark-web/nemesis/
+
+
+---
+
+## 2024-03-20 · Thread · We’re proud to announce the launch of The Dark Web Academy - our dark web investigation training pro
+
+
+### Post — @SLCyberSec — 2024-03-20 13:00 UTC (2024-03-20 14:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1770435343570935845
+- Metrics (at fetch): not returned
+
+> We’re proud to announce the launch of The Dark Web Academy - our dark web investigation training program for law enforcement, cybersecurity professionals, and channel partners. #TheDarkWebAcademy #cyberskills #cybersecuritytraining https://www.slcyber.io/press/searchlight-cyber-launches-the-dark-web-academy-to-upskill-cybersecurity-professionals-law-enforcement-and-channel-partners-in-dark-web-investigations/
+
+**Links in post:** https://www.slcyber.io/press/searchlight-cyber-launches-the-dark-web-academy-to-upskill-cybersecurity-professionals-law-enforcement-and-channel-partners-in-dark-web-investigations/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-20 13:01 UTC (2024-03-20 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1770435502249787897
+- Metrics (at fetch): not returned
+
+> Our two-day, instructor-led training course provides participants with technical knowledge of the dark web and hands-on experience in conducting investigations, using our dark web investigation platform #Cerberus. https://www.slcyber.io/bridging-the-dark-web-investigation-skills-gap-with-the-dark-web-academy/
+
+**Links in post:** https://www.slcyber.io/bridging-the-dark-web-investigation-skills-gap-with-the-dark-web-academy/
+
+
+### Thread part 3 — @SLCyberSec — 2024-03-20 13:02 UTC (2024-03-20 14:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1770435681111638415
+- Metrics (at fetch): not returned
+
+> The Dark Web Academy is available to Searchlight Cyber customers and partners and the next course will take place April 22-23, 2024. Visit the link below to find out more or register. https://www.slcyber.io/dark-web-security-products/dark-web-training/
+
+**Links in post:** https://www.slcyber.io/dark-web-security-products/dark-web-training/
+
+
+---
+
+## 2024-03-19 · Thread · The second episode of The Dark Dive podcast focuses on DarkWebMarketplaces and starts with the obvi
+
+
+### Post — @SLCyberSec — 2024-03-19 11:38 UTC (2024-03-19 12:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1770052163953197361
+- Metrics (at fetch): not returned
+
+> The second episode of The Dark Dive podcast focuses on #DarkWebMarketplaces and starts with the obvious question: what types of products do people go to a dark web market for? Listen to the whole episode: https://www.slcyber.io/dark-web/dark-web-marketplaces/ #TheDarkDivePodcast #DarkWebMarkets [pic.x.com/XtoSKRW5sI]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1770051646413836289/pu/img/7K4lSuxmK9JQRlJW.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/dark-web/dark-web-marketplaces/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-19 11:39 UTC (2024-03-19 12:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1770052538940735826
+- Metrics (at fetch): not returned
+
+> The Dark Dive is available on all major podcast platforms:
+>
+> Spotify: https://open.spotify.com/episode/16qLH61E8UTD2aaIe97xcr?si=TcTiLpX6QealVbBpArvNSw&nd=1&dlsi=c1a5ac3248b64d05   
+>
+> YouTube: https://www.youtube.com/watch?v=J7N7oEXKeXE 
+>
+> Apple Podcasts: https://podcasts.apple.com/gb/podcast/dark-web-marketplaces/id1725998593?i=1000649074991
+
+**Links in post:** https://open.spotify.com/episode/16qLH61E8UTD2aaIe97xcr?si=TcTiLpX6QealVbBpArvNSw&nd=1&dlsi=c1a5ac3248b64d05, https://www.youtube.com/watch?v=J7N7oEXKeXE, https://podcasts.apple.com/gb/podcast/dark-web-marketplaces/id1725998593?i=1000649074991
+
+
+---
+
+## 2024-03-18 · Post · Our Ransomware Search and Insights module gives security teams the tactical advantage, so you can s
+
+
+### Post — @SLCyberSec — 2024-03-18 14:09 UTC (2024-03-18 15:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1769727764410646865
+- Metrics (at fetch): not returned
+
+> Our #Ransomware Search and Insights module gives security teams the tactical advantage, so you can spot what groups are doing - at a fraction of the cost of the static intelligence reports provided by consultants: https://eu1.hubs.ly/H085Jvv0  #RaaS #Cybersecurity #thedarkwebexperts [pic.x.com/WW4uo2fDmp]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1769727708466982912/pu/img/fbjdjcCnYawaYj0w.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H085Jvv0
+
+
+---
+
+## 2024-03-18 · Thread · In the first episode of The Dark Dive podcast we start with a "simple" question that has a complex a
+
+
+### Post — @SLCyberSec — 2024-03-18 11:49 UTC (2024-03-18 12:49 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1769692555627704785
+- Metrics (at fetch): not returned
+
+> In the first episode of The Dark Dive podcast we start with a "simple" question that has a complex answer: what is the dark web?  #TheDarkWeb #TheDarkDivePodcast https://www.slcyber.io/dark-web/how-the-dark-web-works/
+
+**Links in post:** https://www.slcyber.io/dark-web/how-the-dark-web-works/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-18 11:51 UTC (2024-03-18 12:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1769693052816269523
+- Metrics (at fetch): not returned
+
+> You can find #TheDarkDivePodcast on all major podcast platforms:
+>
+> Apple Podcasts: https://podcasts.apple.com/gb/podcast/how-the-dark-web-works/id1725998593?i=1000649075021
+>
+> YouTube: https://youtu.be/lek0mVJoywE
+>
+> Spotify: https://open.spotify.com/episode/4C0mqThtyw9jC2DuRfAofH?si=HW_oPoX5RUqaZZaCq2qPWQ
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/how-the-dark-web-works/id1725998593?i=1000649075021, https://youtu.be/lek0mVJoywE, https://open.spotify.com/episode/4C0mqThtyw9jC2DuRfAofH?si=HW_oPoX5RUqaZZaCq2qPWQ
+
+
+---
+
+## 2024-03-15 · Thread · Introducing The Dark Dive - The podcast designed to demystify TheDarkWeb. Our six-part limited pod
+
+
+### Post — @SLCyberSec — 2024-03-15 10:51 UTC (2024-03-15 11:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768590900668559477
+- Metrics (at fetch): not returned
+
+> Introducing The Dark Dive - The podcast designed to demystify #TheDarkWeb. Our six-part limited #podcast series is packed with experts taking a deep dive into dark web markets, hacking forums, and ransomware leak sites. #TheDarkDivePodcast https://www.slcyber.io/dark-web-hub-podcasts/
+
+**Links in post:** https://www.slcyber.io/dark-web-hub-podcasts/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-15 10:52 UTC (2024-03-15 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768591177660449091
+- Metrics (at fetch): not returned
+
+> In this first episode we start at the beginning - defining exactly what the dark web is and how it works. In the process, we cover the types of  criminal activity that take place on the dark web, while busting (and confirming) some dark web myths (see clip). #TheDarkDivePodcast [pic.x.com/sgmWA3P2H2]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1768590972839931904/pu/img/j4b6JqZx2bYHzL_c.jpg — no alt text provided by author
+
+
+### Thread part 3 — @SLCyberSec — 2024-03-15 10:55 UTC (2024-03-15 11:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1768591792968986699
+- Metrics (at fetch): not returned
+
+> You can find The Dark Dive podcast on our Dark Web Hub or search for us on your podcast platform of choice!
+>
+> ▪️Apple Podcasts: https://podcasts.apple.com/gb/podcast/how-the-dark-web-works/id1725998593?i=1000649075021
+>
+> ▪️Spotify: https://open.spotify.com/episode/4C0mqThtyw9jC2DuRfAofH?si=HW_oPoX5RUqaZZaCq2qPWQ
+>
+> ▪️YouTube: https://youtu.be/lek0mVJoywE
+>
+> #TheDarkDivePodcast
+
+**Links in post:** https://podcasts.apple.com/gb/podcast/how-the-dark-web-works/id1725998593?i=1000649075021, https://open.spotify.com/episode/4C0mqThtyw9jC2DuRfAofH?si=HW_oPoX5RUqaZZaCq2qPWQ, https://youtu.be/lek0mVJoywE
+
+
+---
+
+## 2024-03-13 · Thread · We are proud to announce our partnership with @DigitalXRAID, and award-winning MSSP that is using o
+
+
+### Post — @SLCyberSec — 2024-03-13 09:16 UTC (2024-03-13 10:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1767842086387155453
+- Metrics (at fetch): not returned
+
+> We are proud to announce our partnership with @DigitalXRAID, and award-winning #MSSP that is using our #darkwebintelligence in its #SOC services to protect customers from emerging #cybersecurity threats. #partnership #darkwebmonitoring 
+> https://www.slcyber.io/press/digitalxraid-partners-with-searchlight-cyber-to-enhance-its-soc-service-with-comprehensive-dark-web-intelligence/
+
+**Links in post:** https://www.slcyber.io/press/digitalxraid-partners-with-searchlight-cyber-to-enhance-its-soc-service-with-comprehensive-dark-web-intelligence/
+
+
+### Thread part 2 — @SLCyberSec — 2024-03-13 09:17 UTC (2024-03-13 10:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1767842319045136510
+- Metrics (at fetch): not returned
+
+> Join next week's joint Searchlight/DigitalXRAID webinar to find out how #darkwebintelligence has enabled DigitalXRAID to identify threats such as malicious traffic, phishing, and ransomware attempts. https://www.slcyber.io/webinars/how-can-soc-analysts-spot-threats-earlier-with-dark-web-monitoring/
+
+**Links in post:** https://www.slcyber.io/webinars/how-can-soc-analysts-spot-threats-earlier-with-dark-web-monitoring/
+
+
+---
+
+## 2024-03-12 · Post · We are at the @ukhomeoffice Security &amp; Policing event this week. If you're at the conference mak
+
+
+### Post — @SLCyberSec — 2024-03-12 11:46 UTC (2024-03-12 12:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1767517442505322962
+- Metrics (at fetch): not returned
+
+> We are at the @ukhomeoffice Security &amp; Policing event this week. If you're at the conference make sure you visit the Searchlight Cyber stand (A123) to find out how we can help combat criminality on the dark web. #securityandpolicing #darkwebintelligence [pic.x.com/r2EunuZUMY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GId7nMpXkAAJbD_.jpg — no alt text provided by author

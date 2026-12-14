@@ -1,11 +1,106 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 446
-- Conversations/threads: 393
+- Posts in this file: 453
+- Conversations/threads: 395
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Post · Ethereum won't just survive, it will thrive and become stronger more resilient than ever.
+
+
+### Post — @DevDacian — 2026-12-13 12:52 UTC (2026-12-13 13:52 WAT)
+
+- URL: https://x.com/DevDacian/status/2132096285037699361
+- Metrics (at fetch): bookmark 0, impression 1392, like 54, quote 0, reply 0, retweet 2
+
+> Ethereum won't just survive, it will thrive and become stronger more resilient than ever.
+>
+> Ethereum will win 💪 https://twitter.com/VitalikButerin/status/2132091765842972908
+
+**Links in post:** https://twitter.com/VitalikButerin/status/2132091765842972908
+
+**Quoted post (full text):**
+
+    #### Quoted post — @VitalikButerin — 2026-12-13 12:34 UTC (2026-12-13 13:34 WAT)
+    
+    - URL: https://x.com/VitalikButerin/status/2132091765842972908
+    - Metrics (at fetch): bookmark 1577, impression 2075120, like 30659, quote 1399, reply 2414, retweet 3555
+    
+    > regular reminder that if ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90%
+    >
+    > and I am not selling
+    >
+    > instead we're gonna survive the AI cybersecurity apocalypse
+    
+
+
+---
+
+## 2026-12-13 · Thread · For 99.99% of smart contract security researchers & developers, the recent @OpenAI gpt-6.3-astra rel
+
+
+Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, Memory corruption / native, AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-13 03:38 UTC (2026-12-13 04:38 WAT)
+
+- URL: https://x.com/DevDacian/status/2131956802061574641
+- Metrics (at fetch): bookmark 30, impression 7888, like 142, quote 2, reply 11, retweet 8
+
+> For 99.99% of smart contract security researchers & developers, the recent @OpenAI gpt-6.3-astra release is a complete nothingburger.
+>
+> OpenAI models continue to have the highest cyber refusal rates making them mostly useless for blockchain security research and their Daybreak Blue program is stuck on gpt-6-sol which in my testing gets outperformed by deepseek-v4.1-flash which is 50-100x cheaper.
+>
+> In contrast Opus-5.5 with CVP (especially business/team version) and Google Neon have far lower cyber refusal rates for smart contract security and are much better models in terms of performance than gpt-6-sol.
+>
+> The chance of 99.99% of you getting access to OpenAI's Daybreak Red program is zero so you are stuck on gpt-6-sol which should no longer be used for any serious smart contract security work as it is far too dated.
+>
+> Sadly at this point I must advise not relying upon OpenAI models for smart contract security unless you want to be exploited. Anyone serious about smart contract security must be using Opus-5.5 (or Mythos) and Google Neon, proprietary AIs or top open models from providers such as glm & deepseek.
+
+
+### Thread part 2 — @DevDacian — 2026-12-13 07:23 UTC (2026-12-13 08:23 WAT)
+
+- URL: https://x.com/DevDacian/status/2132013476860342621
+- Metrics (at fetch): bookmark 0, impression 298, like 3, quote 0, reply 0, retweet 0
+
+> @__alexlazar__ @OpenAI No reason to yet for my use cases as opus-5.5 &amp; neon give me no refusals.
+
+
+### Thread part 3 — @DevDacian — 2026-12-13 07:24 UTC (2026-12-13 08:24 WAT)
+
+- URL: https://x.com/DevDacian/status/2132013662818689510
+- Metrics (at fetch): bookmark 0, impression 248, like 1, quote 0, reply 1, retweet 0
+
+> @duelinggalois @OpenAI Ive personally never had a single refusal from neon for smart contract security work
+
+
+### Thread part 4 — @DevDacian — 2026-12-13 07:26 UTC (2026-12-13 08:26 WAT)
+
+- URL: https://x.com/DevDacian/status/2132014208778658074
+- Metrics (at fetch): bookmark 0, impression 33, like 1, quote 0, reply 1, retweet 0
+
+> @kethcode @dotnet_enjoyer @OpenAI @thsottiaux Could you please share more info on your local ds setup? Eg hardware, quantization, number of parallel subagents you can run well etc
+
+
+### Thread part 5 — @DevDacian — 2026-12-13 10:53 UTC (2026-12-13 11:53 WAT)
+
+- URL: https://x.com/DevDacian/status/2132066256203432255
+- Metrics (at fetch): bookmark 0, impression 155, like 0, quote 0, reply 0, retweet 0
+
+> @Meadowbrook_ @OpenAI i'm a practical person, will use whatever is best and available to keep our clients safe
+
+
+### Thread part 6 — @DevDacian — 2026-12-13 11:59 UTC (2026-12-13 12:59 WAT)
+
+- URL: https://x.com/DevDacian/status/2132083074016104883
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> @duelinggalois @OpenAI i've only ever used neon inside antigravity and no refusals, may try using it inside its agy as it is meant to be used and see how you go
 
 
 ---

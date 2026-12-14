@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **525**
+Total distinct URLs: **528**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -531,3 +531,6 @@ Total distinct URLs: **525**
 | [2442](https://t.me/defendor_eng/2442) | 2026-12-09 17:37:03 | 🔍 MSTFinance Analysis: $1.37M Pulled From MST/USDT Pool | https://www.certik.com/blog/mobius-mst-incident-analysis |
 | [2445](https://t.me/defendor_eng/2445) | 2026-12-10 12:36:00 | 🔍 Rekt on ApeChain: How 1 APE Became 268 Million | https://rekt.news/apecoin-rekt |
 | [2451](https://t.me/defendor_eng/2451) | 2026-12-11 20:30:14 | 🔍 Rekt on Hydration: A Bug Let an Attacker Sign as Nobody | https://rekt.news/hydration-rekt |
+| [2457](https://t.me/defendor_eng/2457) | 2026-12-13 14:59:07 | 🛡 Certora Releases Lusterna: Lean-Checked Proofs for Solana | https://www.certora.com/blog/lusterna-solana-formal-verification-lean |
+| [2458](https://t.me/defendor_eng/2458) | 2026-12-13 17:19:43 | 🤖 Anthropic Research: LLMs Find Logic Bugs Without Bug Oracles | https://www.anthropic.com/research/finding-logic-bugs |
+| [2459](https://t.me/defendor_eng/2459) | 2026-12-13 20:36:25 | 🔬 Formally Verifying Solana CPI: AI Proofs Hit a Limit | https://osec.io/blog/formally-verifying-solana-cpi |

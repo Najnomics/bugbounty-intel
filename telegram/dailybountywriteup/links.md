@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13229**
+Total distinct URLs: **13239**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13235,3 +13235,13 @@ Total distinct URLs: **13229**
 | [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | REDCELL AI | https://medium.com/@pentesterclubpvtltd/redcell-ai-let-ai-agents-run-your-penetration-testing-workflow-1b5cb09ec890 |
 | [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | From Self-XSS to Mass Account Takeover | https://medium.com/@harshawasthi919/from-self-xss-to-mass-account-takeover-2babbd97a82b |
 | [15047](https://t.me/dailybountywriteup/15047) | 2026-12-12 19:50:38 | Red-Teaming Your Own AI Agent | https://medium.com/@jackbug/red-teaming-your-own-ai-agent-where-do-you-draw-the-line-23fab2f39759 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | API Security Testing | https://medium.com/@akshaykp7892/api-security-testing-the-complete-guide-from-beginner-to-advanced-10a778c2f111 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | Breaking Insecure Broadcast Receiver — A Permission Re-Delegation Bug Hiding Behind “Explicit”… | https://medium.com/@eddi.mboya/breaking-insecure-broadcast-receiver-a-permission-re-delegation-bug-hiding-behind-explicit-1d4d9f8fba51 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | The Exposed Blueprint | https://infosecwriteups.com/the-exposed-blueprint-openapi-disclosure-missing-pinning-and-the-qa-domain-in-production-bafb6d3a9f2f |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | Signed Is Not Encrypted | https://kd-200.medium.com/signed-is-not-encrypted-the-flask-cookie-behind-a-90-000-bug-6a9495f70cde |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | What’s a net cat? — CyLab Academy | https://medium.com/@Kamal_S/whats-a-net-cat-cylab-academy-b660fae1cd38 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | How a Pasted cURL Command Led to a $20,000 Bounty on HackerOne | https://meetcyber.net/how-a-pasted-curl-command-led-to-a-20-000-bounty-on-hackerone-002853cb0bfe |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | Login & Signup Vulnerabilities | https://medium.com/@MohammedMHassan/login-signup-vulnerabilities-bc8286378577 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | How To Run Your Own UNCENSORED Local AI For Hacking (Offline) | https://medium.com/@pentesterclubpvtltd/how-to-run-your-own-uncensored-local-ai-for-hacking-offline-fcd03ea0d6b1 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | I Built a Bug Bounty Lab Without Kali and It Was a Mess (But It Works Now!) | https://medium.com/@kastorlarper/i-built-a-bug-bounty-lab-without-kali-and-it-was-a-mess-but-it-works-now-05f5828c1c41 |
+| [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | 6 Nmap Commands That Reveal Everything a Server Is Trying to Hide | https://v3n0m.medium.com/6-nmap-commands-that-reveal-everything-a-server-is-trying-to-hide-576c726096c7 |

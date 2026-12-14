@@ -1,11 +1,37 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 105
-- Conversations/threads: 64
+- Posts in this file: 107
+- Conversations/threads: 65
 - Oldest post captured: 2026-05-22
-- Newest post captured: 2026-12-08
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-12 · Thread · I just found a confirmed bug on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=high&st
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-12 19:32 UTC (2026-12-12 20:32 WAT)
+
+- URL: https://x.com/naresh_1337/status/2131834676998508601
+- Metrics (at fetch): not returned
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=high&status=confirmed&gifId=0&programType=audit-competition&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=high&status=confirmed&gifId=0&programType=audit-competition&studio=1
+
+
+### Thread part 2 — @naresh_1337 — 2026-12-13 01:18 UTC (2026-12-13 02:18 WAT)
+
+- URL: https://x.com/naresh_1337/status/2131921739064234176
+- Metrics (at fetch): not returned
+
+> @LordePerreas @immunefi Yes sir
 
 
 ---

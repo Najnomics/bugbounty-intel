@@ -1,11 +1,39 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-12 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2291
-- Conversations/threads: 2210
+- Posts in this file: 2293
+- Conversations/threads: 2211
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-13
+
+
+---
+
+## 2026-12-13 · Thread · let me remind everyone that an ethereum that is cryptographically sound but no longer meaningfully s
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @pcaversaccio — 2026-12-13 10:54 UTC (2026-12-13 11:54 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132066533266665588
+- Metrics (at fetch): bookmark 11, impression 10621, like 343, quote 4, reply 24, retweet 48
+
+> let me remind everyone that an ethereum that is cryptographically sound but no longer meaningfully self-sovereign has still failed.
+>
+> **the objective is not merely to make Ethereum quantum-resistant. cryptographic security is _not_ an end in itself. the objective is to make Ethereum quantum-resistant w/o sacrificing the sovereignty of its users.**
+>
+> everyone working on the pq transition must _never_ forget this.
+
+
+### Thread part 2 — @pcaversaccio — 2026-12-13 11:36 UTC (2026-12-13 12:36 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132077149574357403
+- Metrics (at fetch): bookmark 2, impression 605, like 14, quote 0, reply 1, retweet 1
+
+> ultimately, i think the long-term goal should be to _abstract everything_ that can reasonably be abstracted away from the protocol into the application layer. account validation, execution and future account features should be programmable rather than enshrined (i still think we should enshrine privacy tho, but this is another convo). the protocol should provide the minimal, sufficiently expressive primitives for users to innovate w/o requiring consensus-layer changes. if adding new account functionality still requires a hardfork, then we haven't achieved the goal of aa. we should be building towards a protocol that can progressively ossify precisely because users no longer need protocol changes to evolve.
 
 
 ---
