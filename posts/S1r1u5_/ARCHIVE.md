@@ -1,11 +1,82 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 601
-- Conversations/threads: 458
+- Posts in this file: 604
+- Conversations/threads: 461
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Reply · @samthewhitehat indeed!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1269323896861396992 — 2026-12-14 19:04 UTC (2026-12-14 20:04 WAT)
+
+- URL: https://x.com/1269323896861396992/status/2132552426410692674
+- Metrics (at fetch): bookmark 0, impression 401, like 1, quote 0, reply 1, retweet 0
+
+> @S1r1u5_ I know it’s amazing
+
+
+### Post — @S1r1u5_ — 2026-12-14 19:10 UTC (2026-12-14 20:10 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132553900372918486
+- Metrics (at fetch): bookmark 0, impression 345, like 3, quote 0, reply 0, retweet 0
+
+> @samthewhitehat indeed!
+
+
+---
+
+## 2026-12-14 · Post · !!!!!!!!!
+
+
+### Post — @S1r1u5_ — 2026-12-14 18:30 UTC (2026-12-14 19:30 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132543828225863692
+- Metrics (at fetch): bookmark 2, impression 4865, like 30, quote 0, reply 3, retweet 1
+
+> !!!!!!!!!
+
+
+---
+
+## 2026-12-14 · Post · dang https://twitter.com/deepseek_ai/status/2132452693746864478
+
+
+### Post — @S1r1u5_ — 2026-12-14 13:32 UTC (2026-12-14 14:32 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132468723529490811
+- Metrics (at fetch): bookmark 10, impression 6169, like 88, quote 0, reply 2, repost 0
+
+> dang https://twitter.com/deepseek_ai/status/2132452693746864478
+
+**Links in post:** https://twitter.com/deepseek_ai/status/2132452693746864478
+
+**Quoted post (full text):**
+
+    #### Quoted post — @deepseek_ai — 2026-12-14 12:28 UTC (2026-12-14 13:28 WAT)
+    
+    - URL: https://x.com/deepseek_ai/status/2132452693746864478
+    - Metrics (at fetch): bookmark 6739, impression 4535014, like 45093, quote 3197, reply 2337, retweet 4951
+    
+    > 🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.
+    >
+    > Now live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.
+    >
+    > V4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.
+    >
+    > 1/5
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZf9DpVakAADeK4.png — no alt text provided by author
+    - photo: https://pbs.twimg.com/media/HZf9EkIa0AAoWRk.jpg — no alt text provided by author
+    
 
 
 ---
@@ -27,7 +98,7 @@ _Generated 2026-12-14 from the X API (full-archive search + timeline). Every pos
     #### Quoted post — @calif_io — 2026-12-13 18:05 UTC (2026-12-13 19:05 WAT)
     
     - URL: https://x.com/calif_io/status/2132175198455812146
-    - Metrics (at fetch): not returned
+    - Metrics (at fetch): bookmark 385, impression 796744, like 1326, quote 91, reply 173, retweet 81
     
     > b99b9f5e05cbd510f443ddda3223f1018747c7716270da559b7fb78cbf9a6460
     

@@ -4,6 +4,15 @@ Everything consulted while building this knowledge base. **Consulted** dates are
 
 X data came from the public-read `x` MCP tools (`get_users_by_usernames`, `get_posts_by_ids`, `get_users_posts`, `search_posts_all`). Web pages were fetched or summarized via WebSearch / WebFetch. No posts were liked, reposted, or replied to.
 
+## 2026-12-15 (Africa/Lagos)
+
+- X full-archive search of watched researchers since 2026-12-14T03:00Z; timeline backfill @SLCyberSec + @mikio815 (pagination_token cursors).
+- Telegram incremental t.me/s/defendor_eng + dailybountywriteup; pending writeup batch (~220).
+- CVE: cvelistV5 delta+full, NVD lastMod, KEV, GHSA/OSV rebuild, kernel CNA, ZDI/P0 check (no new).
+- H1 GraphQL disclosed_at window 2026-12-13..15 (0 new).
+- Project GHSA advisories (unauth API) — 0 new since Oct 2026.
+- Linked writeups: Endor Labs Docker Sandboxes, irsdl CVE-2026-105519 gist, BB Arena DeepSeek pages, mdpsec.com/security-test.
+
 ## Daily update — 25 November 2026 (Africa/Lagos)
 
 - X public reads via the `x` MCP (search_posts_all / get_posts_by_ids); no likes, reposts, replies or follows. Telegram previews t.me/s/defendor_eng and t.me/s/dailybountywriteup. Medium writeups fetched from authors' public RSS feeds (medium.com/feed/@user, user.medium.com/feed); Medium/infosecwriteups HTML pages still return 403 and Wayback was unreachable. Failed: huntdeck.io (403), two Medium URLs (404), X Article URL for the b612 post (404 outside the API; text taken from the API's article field). Project advisories (Zcash, Ethereum, Solana) and mdpsec.com checked: nothing new.

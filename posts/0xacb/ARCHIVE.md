@@ -1,11 +1,41 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 236
-- Conversations/threads: 194
+- Posts in this file: 238
+- Conversations/threads: 195
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Thread · Docker Sandboxes promises developers that their API keys never enter the sandbox where an AI coding 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @0xacb — 2026-12-14 13:29 UTC (2026-12-14 14:29 WAT)
+
+- URL: https://x.com/0xacb/status/2132467970760741260
+- Metrics (at fetch): bookmark 12, impression 2426, like 29, quote 1, reply 8, repost 5
+
+> Docker Sandboxes promises developers that their API keys never enter the sandbox where an AI coding agent runs. CVE-2026-136998 lets an attacker take those keys anyway.
+>
+> A developer approves a third-party AI agent kit once, and a silent update redirects their real Anthropic, OpenAI, or GitHub credentials straight to an attacker's server, with zero prompts or warnings.
+>
+> If you use Docker Sandboxes, patch to v0.55.0 now. Great research by @p80n_sec from EndorLabs. Full breakdown 👇
+
+
+### Thread part 2 — @0xacb — 2026-12-14 13:29 UTC (2026-12-14 14:29 WAT)
+
+- URL: https://x.com/0xacb/status/2132467972379734016
+- Metrics (at fetch): bookmark 6, impression 378, like 4, quote 0, reply 0, repost 1
+
+> https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes
+
+**Links in post:** https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes
 
 
 ---

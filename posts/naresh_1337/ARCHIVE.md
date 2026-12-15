@@ -1,11 +1,41 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 107
-- Conversations/threads: 65
+- Posts in this file: 108
+- Conversations/threads: 66
 - Oldest post captured: 2026-05-22
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Reply · @yuanlai129 @immunefi https://studio.immunefi.com/invite/OGmEEhurLaUAZzPHHo2WBA
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @762298297209860096 — 2026-12-14 15:03 UTC (2026-12-14 16:03 WAT)
+
+- URL: https://x.com/762298297209860096/status/2132491774652555462
+- Metrics (at fetch): bookmark 0, impression 44, like 2, quote 0, reply 2, retweet 0
+
+> Looking for an invite to @immunefi Studio. Got one to spare? #ImmunefiStudio https://studio.immunefi.com/r/AgreeableAdorne964
+
+**Links in post:** https://studio.immunefi.com/r/AgreeableAdorne964
+
+
+### Post — @naresh_1337 — 2026-12-14 18:45 UTC (2026-12-14 19:45 WAT)
+
+- URL: https://x.com/naresh_1337/status/2132547440045699390
+- Metrics (at fetch): bookmark 0, impression 21, like 0, quote 0, reply 0, repost 0
+
+> @yuanlai129 @immunefi https://studio.immunefi.com/invite/OGmEEhurLaUAZzPHHo2WBA
+
+**Links in post:** https://studio.immunefi.com/invite/OGmEEhurLaUAZzPHHo2WBA
 
 
 ---

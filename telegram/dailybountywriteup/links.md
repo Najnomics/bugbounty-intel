@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13239**
+Total distinct URLs: **13249**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13245,3 +13245,13 @@ Total distinct URLs: **13239**
 | [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | How To Run Your Own UNCENSORED Local AI For Hacking (Offline) | https://medium.com/@pentesterclubpvtltd/how-to-run-your-own-uncensored-local-ai-for-hacking-offline-fcd03ea0d6b1 |
 | [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | I Built a Bug Bounty Lab Without Kali and It Was a Mess (But It Works Now!) | https://medium.com/@kastorlarper/i-built-a-bug-bounty-lab-without-kali-and-it-was-a-mess-but-it-works-now-05f5828c1c41 |
 | [15048](https://t.me/dailybountywriteup/15048) | 2026-12-13 19:20:47 | 6 Nmap Commands That Reveal Everything a Server Is Trying to Hide | https://v3n0m.medium.com/6-nmap-commands-that-reveal-everything-a-server-is-trying-to-hide-576c726096c7 |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | Access Revoked, But the Resources Were Still Accessible | https://medium.com/@ashour2j83/access-revoked-but-the-resources-were-still-accessible-8d01ebe39a40 |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | My AI Recon Co-Pilot Obeys Scope | https://kd-200.medium.com/my-ai-recon-co-pilot-obeys-scope-4a4cff4429ee |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | Supply Chain Plugin Dependency Resolution RCE | https://medium.com/@jpd12/supply-chain-plugin-dependency-resolution-rce-an-overlooked-attack-surface-in-the-npm-ecosystem-b6f7b09f1134 |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | How to Recon a Target the Right Way | https://meetcyber.net/how-to-recon-a-target-the-right-way-tools-commands-and-one-script-b69a457d0d58 |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | NemesIIS | https://medium.com/@vedanthore/nemesiis-one-request-took-over-3-000-iis-servers-and-patching-is-not-enough-63be5a15f844 |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | Potential 2FA / OTP Verification Bypass Through Incomplete Account Registration | https://medium.com/@apop69166/potential-2fa-otp-verification-bypass-through-incomplete-account-registration-cb34314e78df |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | TryHackMe Advent of Cyber 2026 — Day 12 | https://medium.com/@vishweshdangeti/tryhackme-advent-of-cyber-2026-day-12-last-cookie-standing-walkthrough-a5ef1940ece4 |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | The Anatomy of a JWT | https://infosecwriteups.com/the-anatomy-of-a-jwt-understanding-how-json-web-tokens-jwts-really-work-4f26e59a610a |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | I Turned Kaggle into a 0 Cost VPS to Scan GitHub for Leaked Secrets | https://icecream23.medium.com/i-turned-kaggle-into-a-0-cost-vps-to-scan-github-for-leaked-secrets-bada5eed525d |
+| [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | How Stored XSS Really Works — and Why Output Encoding Beats Input Filtering | https://medium.com/@jackbug/how-stored-xss-really-works-and-why-output-encoding-beats-input-filtering-c04099bf5b35 |

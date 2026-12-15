@@ -1,11 +1,34 @@
 # @krishnsec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 219
-- Conversations/threads: 209
+- Posts in this file: 220
+- Conversations/threads: 210
 - Oldest post captured: 2021-08-17
-- Newest post captured: 2026-12-08
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @gdb that’s it , verbal hunting r we heading to
+
+
+**Context — post being replied to:**
+
+#### Parent post — @gdb — 2026-12-15 02:54 UTC (2026-12-15 03:54 WAT)
+
+- URL: https://x.com/gdb/status/2132670615970824583
+- Metrics (at fetch): bookmark 152, impression 109098, like 2977, quote 105, reply 456, retweet 139
+
+> free yourself from your keyboard and mouse
+
+
+### Post — @krishnsec — 2026-12-15 05:01 UTC (2026-12-15 06:01 WAT)
+
+- URL: https://x.com/krishnsec/status/2132702673761874377
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 0, retweet 0
+
+> @gdb that’s it , verbal hunting r we heading to
 
 
 ---

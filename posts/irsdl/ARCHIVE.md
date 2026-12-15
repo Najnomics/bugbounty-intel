@@ -1,11 +1,105 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 664
-- Conversations/threads: 573
+- Posts in this file: 668
+- Conversations/threads: 577
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Post · Now that most affected servers should be patched, I'm sharing my analysis of CVE-2026-105519 on IIS/
+
+
+### Post — @irsdl — 2026-12-15 02:24 UTC (2026-12-15 03:24 WAT)
+
+- URL: https://x.com/irsdl/status/2132662999915573386
+- Metrics (at fetch): bookmark 37, impression 3293, like 56, quote 0, reply 2, repost 10
+
+> Now that most affected servers should be patched, I'm sharing my analysis of CVE-2026-105519 on IIS/.NET, why I believe it should be rated High rather than Critical, and why Microsoft's WAF rules are insufficient:
+> https://gist.github.com/irsdl/a64fc4ae4cb51aa3a40c757bf686f911
+
+**Links in post:** https://gist.github.com/irsdl/a64fc4ae4cb51aa3a40c757bf686f911
+
+
+---
+
+## 2026-12-14 · Reply · @tahadraidia @BSidesLondon Likewise Taha ☺️
+
+
+**Context — post being replied to:**
+
+#### Parent post — @358365752 — 2026-12-14 16:32 UTC (2026-12-14 17:32 WAT)
+
+- URL: https://x.com/358365752/status/2132514087011553559
+- Metrics (at fetch): bookmark 0, impression 16, like 1, quote 0, reply 1, retweet 0
+
+> @irsdl @BSidesLondon It was nice seeing you buddy!
+
+
+### Post — @irsdl — 2026-12-14 16:54 UTC (2026-12-14 17:54 WAT)
+
+- URL: https://x.com/irsdl/status/2132519616295715313
+- Metrics (at fetch): bookmark 0, impression 16, like 1, quote 0, reply 0, retweet 0
+
+> @tahadraidia @BSidesLondon Likewise Taha ☺️
+
+
+---
+
+## 2026-12-14 · Post · comeee oonnnn [pic.x.com/RYX9Ybzc1o] https://twitter.com/calif_io/status/2132175198455812146
+
+
+### Post — @irsdl — 2026-12-14 11:00 UTC (2026-12-14 12:00 WAT)
+
+- URL: https://x.com/irsdl/status/2132430631606866162
+- Metrics (at fetch): bookmark 1, impression 638, like 0, quote 0, reply 0, repost 0
+
+> comeee oonnnn [pic.x.com/RYX9Ybzc1o] https://twitter.com/calif_io/status/2132175198455812146
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZfqW82XcAA7xZi.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/calif_io/status/2132175198455812146
+
+**Quoted post (full text):**
+
+    #### Quoted post — @calif_io — 2026-12-13 18:05 UTC (2026-12-13 19:05 WAT)
+    
+    - URL: https://x.com/calif_io/status/2132175198455812146
+    - Metrics (at fetch): bookmark 385, impression 796744, like 1326, quote 91, reply 173, retweet 81
+    
+    > b99b9f5e05cbd510f443ddda3223f1018747c7716270da559b7fb78cbf9a6460
+    
+
+
+---
+
+## 2026-12-14 · Post · I guess with all IIS servers getting updated, the cookieless duodrop issues are surely gone (hopeful
+
+
+### Post — @irsdl — 2026-12-14 10:58 UTC (2026-12-14 11:58 WAT)
+
+- URL: https://x.com/irsdl/status/2132430066999075277
+- Metrics (at fetch): bookmark 8, impression 1442, like 18, quote 0, reply 1, repost 1
+
+> I guess with all IIS servers getting updated, the cookieless duodrop issues are surely gone (hopefully?😁) https://twitter.com/irsdl/status/2087279465479245886
+
+**Links in post:** https://twitter.com/irsdl/status/2087279465479245886
+
+**Quoted post (full text):**
+
+    #### Quoted post — @irsdl — 2026-08-11 20:46 UTC (2026-08-11 21:46 WAT)
+    
+    - URL: https://x.com/irsdl/status/2087279465479245886
+    - Metrics (at fetch): bookmark 23, impression 5732, like 50, quote 1, reply 0, retweet 8
+    
+    > A URL-encoded ASP .NET Cookieless marker could partially bypass the CVE-2023-36899 fix and cross IIS application boundaries. http://x.com/i/article/2087269856156467201
+    
+    **Links in post:** http://x.com/i/article/2087269856156467201
+    
 
 
 ---
@@ -2463,7 +2557,9 @@ Tags (automatic): AI-assisted hunting
     - URL: https://x.com/irsdl/status/2087279465479245886
     - Metrics (at fetch): bookmark 23, impression 5732, like 50, quote 1, reply 0, retweet 8
     
-    > A URL-encoded ASP .NET Cookieless marker could partially bypass the CVE-2023-36899 fix and cross IIS application boundaries. https://t.co/99bfwV8PV2
+    > A URL-encoded ASP .NET Cookieless marker could partially bypass the CVE-2023-36899 fix and cross IIS application boundaries. http://x.com/i/article/2087269856156467201
+    
+    **Links in post:** http://x.com/i/article/2087269856156467201
     
 
 
@@ -2477,7 +2573,9 @@ Tags (automatic): AI-assisted hunting
 - URL: https://x.com/irsdl/status/2087279465479245886
 - Metrics (at fetch): bookmark 23, impression 5732, like 50, quote 1, reply 0, retweet 8
 
-> A URL-encoded ASP .NET Cookieless marker could partially bypass the CVE-2023-36899 fix and cross IIS application boundaries. https://t.co/99bfwV8PV2
+> A URL-encoded ASP .NET Cookieless marker could partially bypass the CVE-2023-36899 fix and cross IIS application boundaries. http://x.com/i/article/2087269856156467201
+
+**Links in post:** http://x.com/i/article/2087269856156467201
 
 
 ---

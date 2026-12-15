@@ -1,11 +1,146 @@
 # @NahamSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1219
-- Conversations/threads: 1032
+- Posts in this file: 1225
+- Conversations/threads: 1038
 - Oldest post captured: 2016-09-01
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @LiveOverflow Wanna come do an episode with me :)?
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @LiveOverflow — 2026-12-14 20:27 UTC (2026-12-14 21:27 WAT)
+
+- URL: https://x.com/LiveOverflow/status/2132573300996128986
+- Metrics (at fetch): bookmark 0, impression 1040, like 8, quote 0, reply 2, retweet 0
+
+> @NahamSec Only if you vibe hack with 5 parallel agents
+
+
+### Post — @NahamSec — 2026-12-15 00:10 UTC (2026-12-15 01:10 WAT)
+
+- URL: https://x.com/NahamSec/status/2132629407173050484
+- Metrics (at fetch): bookmark 0, impression 557, like 4, quote 0, reply 2, retweet 0
+
+> @LiveOverflow Wanna come do an episode with me :)?
+
+
+---
+
+## 2026-12-14 · Reply · @tmrwisunpatched yeah, I think I struggle with what I want to stream though.
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2099458110280884224 — 2026-12-14 18:17 UTC (2026-12-14 19:17 WAT)
+
+- URL: https://x.com/2099458110280884224/status/2132540409880703227
+- Metrics (at fetch): bookmark 0, impression 130, like 0, quote 0, reply 1, retweet 0
+
+> @NahamSec I think you should! If you miss it, why not give it another try?
+
+
+### Post — @NahamSec — 2026-12-14 18:23 UTC (2026-12-14 19:23 WAT)
+
+- URL: https://x.com/NahamSec/status/2132541909214302328
+- Metrics (at fetch): bookmark 0, impression 156, like 1, quote 0, reply 1, retweet 0
+
+> @tmrwisunpatched yeah, I think I struggle with what I want to stream though.
+
+
+---
+
+## 2026-12-14 · Reply · @tess3ract_x What should I stream though?
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2015195580532740096 — 2026-12-14 18:08 UTC (2026-12-14 19:08 WAT)
+
+- URL: https://x.com/2015195580532740096/status/2132538327731433629
+- Metrics (at fetch): bookmark 0, impression 170, like 1, quote 0, reply 1, retweet 0
+
+> @NahamSec Absolutely 🫡
+
+
+### Post — @NahamSec — 2026-12-14 18:22 UTC (2026-12-14 19:22 WAT)
+
+- URL: https://x.com/NahamSec/status/2132541858538795135
+- Metrics (at fetch): bookmark 0, impression 176, like 1, quote 0, reply 1, retweet 0
+
+> @tess3ract_x What should I stream though?
+
+
+---
+
+## 2026-12-14 · Reply · @VolkarAlex What do I stream though??
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1578253179246051328 — 2026-12-14 18:06 UTC (2026-12-14 19:06 WAT)
+
+- URL: https://x.com/1578253179246051328/status/2132537751010410980
+- Metrics (at fetch): bookmark 0, impression 127, like 1, quote 0, reply 1, retweet 0
+
+> @NahamSec YES!!!
+
+
+### Post — @NahamSec — 2026-12-14 18:22 UTC (2026-12-14 19:22 WAT)
+
+- URL: https://x.com/NahamSec/status/2132541825152123347
+- Metrics (at fetch): bookmark 0, impression 136, like 1, quote 0, reply 1, retweet 0
+
+> @VolkarAlex What do I stream though??
+
+
+---
+
+## 2026-12-14 · Post · I kind of miss streaming... do I dare start again?
+
+
+### Post — @NahamSec — 2026-12-14 18:03 UTC (2026-12-14 19:03 WAT)
+
+- URL: https://x.com/NahamSec/status/2132536909419483410
+- Metrics (at fetch): bookmark 0, impression 6531, like 76, quote 0, reply 14, retweet 3
+
+> I kind of miss streaming... do I dare start again?
+
+
+---
+
+## 2026-12-14 · Post · Found a pretty interesting bug while pentesting.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @NahamSec — 2026-12-14 13:55 UTC (2026-12-14 14:55 WAT)
+
+- URL: https://x.com/NahamSec/status/2132474438549709281
+- Metrics (at fetch): bookmark 40, impression 6184, like 86, quote 0, reply 7, repost 7
+
+> Found a pretty interesting bug while pentesting.
+>
+> Claude did all the obvious stuff. Then I realized I had DeepSeek through Neo and it was a game changer.
+>
+> Not a sandbox escape, but enough to get real infrastructure access.
+>
+> Watch here 👉🏼 https://youtu.be/SdQw__yalaw [pic.x.com/MlmvXODGUG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZeiHaNaIAAzBia.jpg — no alt text provided by author
+
+**Links in post:** https://youtu.be/SdQw__yalaw
 
 
 ---

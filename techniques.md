@@ -6,6 +6,14 @@ Last updated: 27 November 2026 (Africa/Lagos).
 
 ---
 
+## 15 December 2026 (new)
+
+- **Docker Sandboxes silent kit-update credential redirect (CVE-2026-136998):** one-time-approved third-party AI agent kits can silently redirect Anthropic/OpenAI/GitHub keys out of the sandbox — inventory kits, diff update manifests, patch to v0.55.0. Sources: [posts/0xacb/2026-12-14-2132467970760741260.md](posts/0xacb/2026-12-14-2132467970760741260.md), [writeups/0xacb/endorlabs-cve-2026-136998-docker-sandboxes-credential-redirect-2026-12-15.md](writeups/0xacb/endorlabs-cve-2026-136998-docker-sandboxes-credential-redirect-2026-12-15.md).
+- **IIS CVE-2026-105519 path confusion + Azure WAF custom-regex misses:** stale query pointer after `..` → Path/FilePath diverge; `/(X(A))/` after `?` or `%3f` in dummy segment bypasses MS custom rule. Pair with blind SSRF → internal IIS. Sources: [posts/irsdl/2026-12-15-2132662999915573386.md](posts/irsdl/2026-12-15-2132662999915573386.md), [writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md](writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md), [posts/Rhynorater/2026-12-14-2132522618855252221.md](posts/Rhynorater/2026-12-14-2132522618855252221.md).
+- **Abliteration hurts black-box solves when stock already has 0 refusals:** stock DeepSeek Flash 22/40 vs abliterated 17/40; prefer stock open weights. Source: [writeups/mdp_sec/blackboxarena-compare-deepseek-v4-1-flash-abliteration-2026-12-15.md](writeups/mdp_sec/blackboxarena-compare-deepseek-v4-1-flash-abliteration-2026-12-15.md).
+- **Scope-diff targeting:** 530 new public wildcards / 30d; 1,161 public programs paid $18.58M / 90d — watch wildcard diffs as target pickers ([mdp_sec](posts/mdp_sec/)).
+- **npm unauth supply-chain leak teaser** (advisory Friday): `npm install` dumped package source with zero rate limiting — [`posts/mdp_sec/2026-12-15-2132653115623043537.md`](posts/mdp_sec/2026-12-15-2132653115623043537.md).
+
 ## 2026-11-27 additions (daily X sweep, HackerOne, Telegram, CVE)
 
 **PostgreSQL composite ALTER TYPE after PREPARE → type-confusion RCE (CVE-2026-6460 / 22-year core primitive).** `CREATE TYPE t AS (key uuid); PREPARE … SELECT '(attacker-uuid)'::t; ALTER TYPE t ALTER ATTRIBUTE key TYPE bytea CASCADE; EXECUTE` — prepared Datum bytes are not rewritten, so `byteaout` detoasts attacker-controlled UUID as a fake ExpandedObjectHeader → methods table → `system()`. Same primitive with 3 UUIDs forging an array leaks pointers via `unnest` text→bigint. Lowest-privilege login role. Also: pg_clickhouse Array→Datum OOB (fixed 2026-06-23). Sources: [@0xacb thread](posts/0xacb/2026-11-26-2125948257977184643.md), [mdisec writeup](writeups/0xacb/mdisec-pg-clickhouse-type-confusion-rce-cve-2026-6460.md).

@@ -14,6 +14,16 @@ Compiled 11 Nov 2026 (WAT). Full verbatim post text lives under [`posts/0xacb/`]
 
 ## Key findings and analysis
 
+### Docker Sandboxes credential redirect (CVE-2026-136998) — 14 Dec 2026
+
+- Post: https://x.com/0xacb/status/2132467970760741260 — verbatim: [`posts/0xacb/2026-12-14-2132467970760741260.md`](../posts/0xacb/2026-12-14-2132467970760741260.md)
+- Writeup: [`writeups/0xacb/endorlabs-cve-2026-136998-docker-sandboxes-credential-redirect-2026-12-15.md`](../writeups/0xacb/endorlabs-cve-2026-136998-docker-sandboxes-credential-redirect-2026-12-15.md) (Endor Labs / @p80n_sec)
+- **Bug class:** Supply-chain / AI-agent sandbox credential theft
+- **Root cause:** Silent update of an already-approved third-party AI agent kit redirects Anthropic/OpenAI/GitHub credentials out of Docker Sandboxes with zero prompts
+- **How it was found:** Endor Labs research; patched in Docker Sandboxes v0.55.0
+- **Takeaways:** Treat "API keys never enter the sandbox" claims as attack surface; inventory approved agent kits + update channels; diff manifests for credential-routing changes
+
+
 ### sshole (CVE-2026-123158) reproduction
 
 - Post: https://x.com/0xacb/status/2118387414527832065 — verbatim: [`posts/0xacb/2026-11-05-2118387414527832065.md`](../posts/0xacb/2026-11-05-2118387414527832065.md)
@@ -24,6 +34,7 @@ Compiled 11 Nov 2026 (WAT). Full verbatim post text lives under [`posts/0xacb/`]
 
 ## All captured posts (verbatim files)
 
+- 2026-12-14 — Docker Sandboxes CVE-2026-136998 credential redirect — [`posts/0xacb/2026-12-14-2132467970760741260.md`](../posts/0xacb/2026-12-14-2132467970760741260.md) · https://x.com/0xacb/status/2132467970760741260
 - 2026-10-27 — Attackers often exploit new vulnerabilities before defenders can react, sometimes before the vulnerability eve — [`posts/0xacb/2026-10-27-2115033525975986327.md`](../posts/0xacb/2026-10-27-2115033525975986327.md) · https://x.com/0xacb/status/2115033525975986327
 - 2026-11-03 — I was reading a blog on the "AI RCEssion" today, and it captures what happened during October: AI isn't creati — [`posts/0xacb/2026-11-03-2117647871285584365.md`](../posts/0xacb/2026-11-03-2117647871285584365.md) · https://x.com/0xacb/status/2117647871285584365
 - 2026-11-05 — Just reproduced sshole (CVE-2026-123158), beautifully simple bug by @kultekin — [`posts/0xacb/2026-11-05-2118387414527832065.md`](../posts/0xacb/2026-11-05-2118387414527832065.md) · https://x.com/0xacb/status/2118387414527832065

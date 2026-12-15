@@ -14,10 +14,21 @@ Compiled 11 Nov 2026 (WAT). Full verbatim post text lives under [`posts/irsdl/`]
 
 ## Key findings and analysis
 
+### CVE-2026-105519 IIS/.NET post-patch analysis (High not Critical; WAF misses) — 15 Dec 2026
+
+- Post: https://x.com/irsdl/status/2132662999915573386 — verbatim: [`posts/irsdl/2026-12-15-2132662999915573386.md`](../posts/irsdl/2026-12-15-2132662999915573386.md)
+- Gist writeup: [`writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md`](../writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md)
+- **Bug class:** Auth bypass / path confusion (IIS URL cleaner stale query pointer → SkipAuthorization via WebResource.axd)
+- **Root cause:** After `..` removes path text, IIS returns stale query pointer; ASP.NET Path vs FilePath diverge
+- **How it was found:** Lab on WS2022 Dec 8 build; offline DLL compare with Dec 10 fix
+- **Takeaways:** Exact payloads for .ashx/.aspx/web.config.js; MS Azure WAF custom regex misses when `/(X(A))/` is after `?` or `%3f` in dummy segment; fix KB5143584 + Dec 8 .NET NemesIIS update
+
+
 _No single post in this capture describes a specific vulnerability in enough detail for a root-cause write-up; see the posts list and writeups below._
 
 ## All captured posts (verbatim files)
 
+- 2026-12-15 — CVE-2026-105519 IIS analysis (WAF misses) — [`posts/irsdl/2026-12-15-2132662999915573386.md`](../posts/irsdl/2026-12-15-2132662999915573386.md) · https://x.com/irsdl/status/2132662999915573386
 - 2026-11-04 — This feels like AI did all the research while the researcher was away, then published everything on GitHub and — [`posts/irsdl/2026-11-04-2118039406674076081.md`](../posts/irsdl/2026-11-04-2118039406674076081.md) · https://x.com/irsdl/status/2118039406674076081
 - 2026-11-03 — 371 articles and counting in 2026! 🚀 — [`posts/irsdl/2026-11-03-2117689463291977773.md`](../posts/irsdl/2026-11-03-2117689463291977773.md) · https://x.com/irsdl/status/2117689463291977773
 - 2026-10-30 — Thanks to @vladko312 ,  is a bit safer when displaying diagrams in mermaid now — [`posts/irsdl/2026-10-30-2116300986364932605.md`](../posts/irsdl/2026-10-30-2116300986364932605.md) · https://x.com/irsdl/status/2116300986364932605
@@ -26,6 +37,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 
 ## Writeups saved (full text)
 
+- [`writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md`](../writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md)
 - None fetched in this pass.
 
 ## Key findings (mined into harness)

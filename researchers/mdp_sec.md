@@ -37,6 +37,16 @@ His full retrievable original-post timeline was captured verbatim: **430+ post f
 
 ## Key findings and analysis
 
+### 14–15 Dec 2026 — BAC $1,106; SSRF→cred-read $2,500; DeepSeek Flash 1214 #1 BB Arena; abliteration loses; npm supply-chain teaser
+
+- BAC $1,106: [`posts/mdp_sec/2026-12-14-2132358676631412866.md`](../posts/mdp_sec/2026-12-14-2132358676631412866.md) — BBHunt 10–15 live / ~100 open; ~90% DeepSeek
+- SSRF→credential read $2,500: [`posts/mdp_sec/2026-12-12-2131883041710592219.md`](../posts/mdp_sec/) (root in archive) — autonomous path, manual verify
+- Abliteration comparison (stock better): [`writeups/mdp_sec/blackboxarena-compare-deepseek-v4-1-flash-abliteration-2026-12-15.md`](../writeups/mdp_sec/blackboxarena-compare-deepseek-v4-1-flash-abliteration-2026-12-15.md)
+- BB Arena #1 DeepSeek Flash 1214 (37/100): [`writeups/mdp_sec/blackboxarena-deepseek-flash-1214-max-2026-12-15.md`](../writeups/mdp_sec/blackboxarena-deepseek-flash-1214-max-2026-12-15.md)
+- Unauth npm supply-chain leak teaser (advisory Friday): [`posts/mdp_sec/2026-12-15-2132653115623043537.md`](../posts/mdp_sec/2026-12-15-2132653115623043537.md)
+- Harness note: vuln-class focus prompts beat "find crits only" for his coverage
+
+
 ### Horizontal IDOR in an AI support bot's tools — pair-consistency check without ownership → $1,500 (Bugcrowd) (2026-11-16)
 
 - Post: https://x.com/mdp_sec/status/2122270955019919655 — verbatim: [`posts/mdp_sec/2026-11-16-2122270955019919655.md`](../posts/mdp_sec/2026-11-16-2122270955019919655.md)

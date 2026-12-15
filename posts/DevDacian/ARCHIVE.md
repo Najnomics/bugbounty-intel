@@ -1,11 +1,106 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 453
-- Conversations/threads: 395
+- Posts in this file: 457
+- Conversations/threads: 399
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Post · Is @deepseek_ai the real "Open" AI?
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-15 04:31 UTC (2026-12-15 05:31 WAT)
+
+- URL: https://x.com/DevDacian/status/2132695026945954063
+- Metrics (at fetch): bookmark 1, impression 467, like 4, quote 0, reply 1, retweet 1
+
+> Is @deepseek_ai the real "Open" AI?
+>
+> ✅ Open weights (MIT)
+> ✅ 4.1-Flash extremely efficient (only ~16B active params) runs well locally on 4× DGX Spark
+> ✅ Strong performance + competitive API pricing
+> ✅ Low cyber refusals - solid for security work
+
+
+---
+
+## 2026-12-14 · Post · Love getting messages like these from our wonderful clients, yes we are always going above &amp; bey
+
+
+### Post — @DevDacian — 2026-12-14 12:22 UTC (2026-12-14 13:22 WAT)
+
+- URL: https://x.com/DevDacian/status/2132451258237845964
+- Metrics (at fetch): bookmark 0, impression 648, like 14, quote 0, reply 0, repost 1
+
+> Love getting messages like these from our wonderful clients, yes we are always going above &amp; beyond doing our best to help keep our clients safe 🫡 [pic.x.com/6msCmXD1vV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZf801aaUAAsYO0.png — no alt text provided by author
+
+
+---
+
+## 2026-12-14 · Reply · @FrankCSouthie @abbaskhan selling the yield is only selling ETH if the generated yield is ETH.
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1278975913355546624 — 2026-12-14 07:20 UTC (2026-12-14 08:20 WAT)
+
+- URL: https://x.com/1278975913355546624/status/2132375104692892070
+- Metrics (at fetch): bookmark 0, impression 30, like 2, quote 0, reply 1, retweet 0
+
+> @DevDacian @abbaskhan Selling the yield is still selling ETH
+>
+> The net is the same: sell pressure on ETH, the only difference is they reduce the yield that other validators get.
+
+
+### Post — @DevDacian — 2026-12-14 07:51 UTC (2026-12-14 08:51 WAT)
+
+- URL: https://x.com/DevDacian/status/2132382933285761338
+- Metrics (at fetch): bookmark 0, impression 27, like 1, quote 0, reply 0, retweet 0
+
+> @FrankCSouthie @abbaskhan selling the yield is only selling ETH if the generated yield is ETH.
+>
+> depending on how the principal is used, the generated yield could be USD, USDC etc and hence no ETH is ever sold.
+
+
+---
+
+## 2026-12-14 · Reply · @abbaskhan "ideal" scenario would be for the EF to use its ETH to earn yield, then use that yield to
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1261220379193991169 — 2026-12-14 02:36 UTC (2026-12-14 03:36 WAT)
+
+- URL: https://x.com/1261220379193991169/status/2132303728975999189
+- Metrics (at fetch): bookmark 2, impression 2560, like 62, quote 0, reply 10, retweet 0
+
+> I find it difficult to understand people who are constantly shitting on the Ethereum Foundation.
+>
+> How else do you expect the Foundation to fund operations? https://twitter.com/i/status/2132140359069356078
+
+**Links in post:** https://twitter.com/i/status/2132140359069356078
+
+**Quoted post** 2132140359069356078: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @DevDacian — 2026-12-14 07:06 UTC (2026-12-14 08:06 WAT)
+
+- URL: https://x.com/DevDacian/status/2132371655880216806
+- Metrics (at fetch): bookmark 0, impression 296, like 4, quote 0, reply 1, repost 0
+
+> @abbaskhan "ideal" scenario would be for the EF to use its ETH to earn yield, then use that yield to fund operations hence "never sell" (apart from the yield).
+>
+> such a strategy would not be without its own risks and challenges, but nevertheless it would be the ideal if achieved.
 
 
 ---

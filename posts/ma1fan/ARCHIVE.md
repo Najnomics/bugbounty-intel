@@ -1,11 +1,51 @@
 # @ma1fan — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 175
-- Conversations/threads: 161
+- Posts in this file: 176
+- Conversations/threads: 162
 - Oldest post captured: 2018-07-19
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Post · 有点搞笑的是黑客可以直接在数据库插入提币数据，难道数据库不做多备份，然后提币的时候做个多数据库节点对比吗…… https://twitter.com/wublockchain12/status/213
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @ma1fan — 2026-12-14 11:17 UTC (2026-12-14 12:17 WAT)
+
+- URL: https://x.com/ma1fan/status/2132434869116625279
+- Metrics (at fetch): bookmark 0, impression 1140, like 4, quote 0, reply 2, repost 0
+
+> 有点搞笑的是黑客可以直接在数据库插入提币数据，难道数据库不做多备份，然后提币的时候做个多数据库节点对比吗…… https://twitter.com/wublockchain12/status/2132267718816752082
+
+**Links in post:** https://twitter.com/wublockchain12/status/2132267718816752082
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1428246848301502464 — 2026-12-14 00:13 UTC (2026-12-14 01:13 WAT)
+    
+    - URL: https://x.com/1428246848301502464/status/2132267718816752082
+    - Metrics (at fetch): bookmark 45, impression 37067, like 54, quote 7, reply 21, retweet 10
+    
+    > 独家：币安 2019 年被盗 7000 BTC 细节，员工对 IT 撒谎引发安全防线崩塌
+    >
+    > 一位币安安全前员工对吴说独家披露了 2019 年安全事件的经过，回忆了事发前的异常检测、员工设备感染、生产环境入侵与应急响应过程。
+    >
+    > 复盘显示，币安安全团队早在当年 4 月便发现入侵迹象，但由于资产管理、管理员权限、密码管理及跨部门协作等问题，最终未能阻止 7000 BTC 被盗。
+    >
+    > 阅读全文：
+    > https://www.wublock123.com/articles/binance-2019-7000-btc-theft-employee-lies-security-breach-60002
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZdWKNabkAAvw9w.jpg — no alt text provided by author
+    
+    **Links in post:** https://www.wublock123.com/articles/binance-2019-7000-btc-theft-employee-lies-security-breach-60002
+    
 
 
 ---

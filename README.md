@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **14 December 2026** (Africa/Lagos).
+Last updated: **15 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,14 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 15 December 2026 highlights
+
+- **X:** +275 new verbatim posts (176 root files; 240 from @mdp_sec): [Docker Sandboxes CVE-2026-136998 credential redirect (@0xacb)](posts/0xacb/2026-12-14-2132467970760741260.md), [IIS CVE-2026-105519 analysis + WAF misses (@irsdl)](posts/irsdl/2026-12-15-2132662999915573386.md), [mdp_sec BAC $1,106](posts/mdp_sec/2026-12-14-2132358676631412866.md) + [DeepSeek Flash 1214 #1 BB Arena](posts/mdp_sec/2026-12-14-2132616811942457851.md) + [abliteration loses vs stock](writeups/mdp_sec/blackboxarena-compare-deepseek-v4-1-flash-abliteration-2026-12-15.md). Backfill +397 (SLCyberSec ~219, mikio815 ~209).
+- **Telegram:** +5 messages (defendor_eng 2460–2463, dailybountywriteup 15049) +142 pending writeups fetched (6742 remain): [ApeChain/CTC/Hydration runtime defects](writeups/telegram-defendor_eng/apechain-ctc-chain-hydration-exploits-9d90dc72.md), [Chainflip Part 3 hardening](writeups/telegram-defendor_eng/incident-report-vault-exploit-21-november-2026-part-3-092ff361.md), [NemeIIS writeup](writeups/telegram-dailybountywriteup/vedanthore-nemesiis-one-request-took-over-3-000-iis-servers-and-patching-is-not-enough-63b-1d72e6e4.md).
+- **HackerOne:** +0 disclosed (12,848). **CVE:** cvelistV5 +868 new / 919 updated → 446,710; NVD +804 → 446,665; KEV 1,826; GHSA 38,613; OSV 24,415; kernel CNA 21,391; ZDI 17,675; P0 260.
+- **Projects:** no new Zcash/Ethereum/Solana repo advisories since 2026-10-01 cutoff.
+- **Harness:** [2026-12-15 bug classes](harness/bug-classes/2026-12-15-docker-sandbox-cred-redirect-iis-path-confusion-waf-miss-abliteration.md).
 
 ## 14 December 2026 highlights
 

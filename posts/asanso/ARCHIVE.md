@@ -1,11 +1,27 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 206
-- Conversations/threads: 191
+- Posts in this file: 207
+- Conversations/threads: 192
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Post · [ITA] bella mattinata in compagnia dell’ottimo @VitoLops  !  Felice di essere di nuovo suo ospite ne
+
+
+### Post — @asanso — 2026-12-14 14:40 UTC (2026-12-14 15:40 WAT)
+
+- URL: https://x.com/asanso/status/2132485861501706653
+- Metrics (at fetch): bookmark 0, impression 2586, like 37, quote 1, reply 4, repost 3
+
+> [ITA] bella mattinata in compagnia dell’ottimo @VitoLops  !  Felice di essere di nuovo suo ospite nel suo podcast “Cripto”. [pic.x.com/FBpNsTubyX]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZgclWCWYAEEcsn.jpg — no alt text provided by author
 
 
 ---

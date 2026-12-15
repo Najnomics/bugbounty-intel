@@ -1,11 +1,27 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 444
-- Conversations/threads: 343
+- Posts in this file: 445
+- Conversations/threads: 344
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-14
+
+
+---
+
+## 2026-12-14 · Post · Just realized NemeIIS is gonna be AMAZING for escalating blind SSRF if there is an unpatched anythin
+
+
+Tags (automatic): SSRF
+
+
+### Post — @Rhynorater — 2026-12-14 17:06 UTC (2026-12-14 18:06 WAT)
+
+- URL: https://x.com/Rhynorater/status/2132522618855252221
+- Metrics (at fetch): bookmark 54, impression 12456, like 245, quote 1, reply 7, retweet 13
+
+> Just realized NemeIIS is gonna be AMAZING for escalating blind SSRF if there is an unpatched anything on the internal network...
 
 
 ---

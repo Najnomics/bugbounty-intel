@@ -1,73 +1,73 @@
 {
   "defendor_eng": {
-    "newest_id": 2459,
+    "newest_id": 2463,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 2220,
+    "count": 2224,
     "url": "https://t.me/defendor_eng",
     "preview_url": "https://t.me/s/defendor_eng",
-    "title": "Defendor — DeFi Security",
+    "title": "Defendor \u2014 DeFi Security",
     "first_date_wat": "2025-04-22T08:42:27+01:00",
-    "last_date_wat": "2026-12-13T20:36:25+01:00",
+    "last_date_wat": "2026-12-14T20:10:52+01:00",
     "years": {
       "2025": 833,
-      "2026": 1387
+      "2026": 1391
     },
-    "distinct_writeup_urls": 528,
+    "distinct_writeup_urls": 531,
     "writeup_queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-    "updated": "2026-12-14T06:50:23+01:00",
-    "writeups_fetched": 378,
-    "writeups_failed": 222,
+    "updated": "2026-12-15T06:47:19+01:00",
+    "writeups_fetched": 380,
+    "writeups_failed": 223,
     "writeups_pending": 0,
     "writeups": {
-      "fetched": 378,
-      "failed": 222,
+      "fetched": 380,
+      "failed": 223,
       "pending": 0,
       "target_this_run": null,
       "fetched_file": "data/telegram_defendor_eng_writeups_fetched.jsonl",
       "failed_file": "data/telegram_defendor_eng_writeups_failed.jsonl",
       "pending_file": "data/telegram_defendor_eng_writeups_pending.jsonl",
       "queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-      "updated": "2026-12-14T06:52:57+01:00",
-      "note": "378 writeups stored under writeups/telegram-defendor_eng/; 222 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-15T07:21:05+01:00",
+      "note": "380 writeups stored under writeups/telegram-defendor_eng/; 223 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   },
   "dailybountywriteup": {
-    "newest_id": 15048,
+    "newest_id": 15049,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 15036,
+    "count": 15037,
     "url": "https://t.me/dailybountywriteup",
     "preview_url": "https://t.me/s/dailybountywriteup",
     "title": "Daily Bounty Writeups",
     "first_date_wat": "2022-08-22T20:46:34+01:00",
-    "last_date_wat": "2026-12-13T19:20:47+01:00",
+    "last_date_wat": "2026-12-14T20:57:15+01:00",
     "years": {
       "2022": 1225,
       "2023": 3627,
       "2024": 3476,
       "2025": 4011,
-      "2026": 2697
+      "2026": 2698
     },
-    "distinct_writeup_urls": 13239,
+    "distinct_writeup_urls": 13249,
     "writeup_queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-    "updated": "2026-12-14T06:50:23+01:00",
-    "writeups_fetched": 4202,
-    "writeups_failed": 1947,
-    "writeups_pending": 6962,
+    "updated": "2026-12-15T06:47:19+01:00",
+    "writeups_fetched": 4210,
+    "writeups_failed": 1949,
+    "writeups_pending": 6742,
     "writeups": {
-      "fetched": 4202,
-      "failed": 1947,
-      "pending": 6962,
-      "target_this_run": 220,
+      "fetched": 4210,
+      "failed": 1949,
+      "pending": 6742,
+      "target_this_run": null,
       "fetched_file": "data/telegram_dailybountywriteup_writeups_fetched.jsonl",
       "failed_file": "data/telegram_dailybountywriteup_writeups_failed.jsonl",
       "pending_file": "data/telegram_dailybountywriteup_writeups_pending.jsonl",
       "queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-      "updated": "2026-12-14T07:16:11+01:00",
-      "note": "4202 writeups stored under writeups/telegram-dailybountywriteup/; 1947 fetch failures recorded; 6962 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-15T07:21:05+01:00",
+      "note": "4210 writeups stored under writeups/telegram-dailybountywriteup/; 1949 fetch failures recorded; 6742 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   }
 }

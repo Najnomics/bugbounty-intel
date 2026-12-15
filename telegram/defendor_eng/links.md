@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **528**
+Total distinct URLs: **531**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -534,3 +534,6 @@ Total distinct URLs: **528**
 | [2457](https://t.me/defendor_eng/2457) | 2026-12-13 14:59:07 | 🛡 Certora Releases Lusterna: Lean-Checked Proofs for Solana | https://www.certora.com/blog/lusterna-solana-formal-verification-lean |
 | [2458](https://t.me/defendor_eng/2458) | 2026-12-13 17:19:43 | 🤖 Anthropic Research: LLMs Find Logic Bugs Without Bug Oracles | https://www.anthropic.com/research/finding-logic-bugs |
 | [2459](https://t.me/defendor_eng/2459) | 2026-12-13 20:36:25 | 🔬 Formally Verifying Solana CPI: AI Proofs Hit a Limit | https://osec.io/blog/formally-verifying-solana-cpi |
+| [2460](https://t.me/defendor_eng/2460) | 2026-12-14 09:58:32 | 🔍 Review: Three December Chain Attacks Traced to Runtime Defects | https://blocksec.com/blog/apechain-ctc-chain-hydration-exploits |
+| [2461](https://t.me/defendor_eng/2461) | 2026-12-14 13:16:51 | 🛠 Chainflip Part 3: Security Hardening Before Relaunch | https://chainflip.io/blog/incident-report-vault-exploit-21-november-2026-part-3 |
+| [2463](https://t.me/defendor_eng/2463) | 2026-12-14 20:10:52 | 🛡 Solana Update: On Track for Post-Quantum Asset Security by March 2027 | https://solana.com/news/post-quantum-update-december-14 |

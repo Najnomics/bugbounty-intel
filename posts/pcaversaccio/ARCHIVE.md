@@ -1,11 +1,11 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-14 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2293
+- Posts in this file: 2296
 - Conversations/threads: 2211
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-14
 
 
 ---
@@ -34,6 +34,30 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 - Metrics (at fetch): bookmark 2, impression 605, like 14, quote 0, reply 1, retweet 1
 
 > ultimately, i think the long-term goal should be to _abstract everything_ that can reasonably be abstracted away from the protocol into the application layer. account validation, execution and future account features should be programmable rather than enshrined (i still think we should enshrine privacy tho, but this is another convo). the protocol should provide the minimal, sufficiently expressive primitives for users to innovate w/o requiring consensus-layer changes. if adding new account functionality still requires a hardfork, then we haven't achieved the goal of aa. we should be building towards a protocol that can progressively ossify precisely because users no longer need protocol changes to evolve.
+
+
+### Thread part 3 — @pcaversaccio — 2026-12-14 10:56 UTC (2026-12-14 11:56 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132429463157977444
+- Metrics (at fetch): bookmark 0, impression 66, like 4, quote 0, reply 1, repost 0
+
+> well, hmmm, i think these are legitimate concerns, but moving functionality out of the protocol does _not_ mean pushing responsibility onto wallets or dapps. that's precisely what aa aims to avoid: making account functionality programmable w/o requiring protocol changes or every wallet to reinvent the underlying machinery.
+
+
+### Thread part 4 — @pcaversaccio — 2026-12-14 21:22 UTC (2026-12-14 22:22 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132587027807842732
+- Metrics (at fetch): bookmark 0, impression 282, like 8, quote 0, reply 1, retweet 0
+
+> @maurelian_ we need to prioritise the user's ability to exit their wallet at any point. we don't wanna end up with an ecosystem owned by wallets via proprietary implementations basically.
+
+
+### Thread part 5 — @pcaversaccio — 2026-12-14 22:30 UTC (2026-12-14 23:30 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132604204414054798
+- Metrics (at fetch): bookmark 0, impression 74, like 3, quote 0, reply 0, retweet 0
+
+> @maurelian_ all proposals are basically draft/WIP and i don't want to get into a state where we have to advocate against a final proposal basically. thus my statement to keep this always in mind when we design our future now.
 
 
 ---
