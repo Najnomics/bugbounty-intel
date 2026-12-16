@@ -1,11 +1,45 @@
 # @usmannk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 65
-- Conversations/threads: 61
+- Posts in this file: 66
+- Conversations/threads: 62
 - Oldest post captured: 2023-08-16
-- Newest post captured: 2026-11-27
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @maurelian_ i own many jars, so i do every feed into a fresh jar. note these are maintenance feeds f
+
+
+**Context — post being replied to:**
+
+#### Parent post — @maurelian_ — 2026-12-15 18:15 UTC (2026-12-15 19:15 WAT)
+
+- URL: https://x.com/maurelian_/status/2132902383705358494
+- Metrics (at fetch): bookmark 1, impression 721, like 5, quote 0, reply 2, retweet 0
+
+> This is my sourdough starter jar. 
+>
+> The following things annoy me about it: 
+> - the inside isn't quite smooth, so the walls get gunky quickly
+> - the coffee filter gets stuck to the rim
+> - for the reasons above, I have to change jars about once a week
+>
+> Is it worth investing in these https://t.co/VyLhzFCvSb
+
+**Media:**
+- media `3_2132901199913365504` (details not returned by the API)
+- media `3_2132902305531895808` (details not returned by the API)
+
+
+### Post — @usmannk — 2026-12-15 19:36 UTC (2026-12-15 20:36 WAT)
+
+- URL: https://x.com/usmannk/status/2132922668051730825
+- Metrics (at fetch): bookmark 0, impression 66, like 0, quote 0, reply 0, retweet 0
+
+> @maurelian_ i own many jars, so i do every feed into a fresh jar. note these are maintenance feeds for a mature starter that is kept in the fridge, so it’s also only once a week
 
 
 ---

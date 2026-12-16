@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13249**
+Total distinct URLs: **13259**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13255,3 +13255,13 @@ Total distinct URLs: **13249**
 | [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | The Anatomy of a JWT | https://infosecwriteups.com/the-anatomy-of-a-jwt-understanding-how-json-web-tokens-jwts-really-work-4f26e59a610a |
 | [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | I Turned Kaggle into a 0 Cost VPS to Scan GitHub for Leaked Secrets | https://icecream23.medium.com/i-turned-kaggle-into-a-0-cost-vps-to-scan-github-for-leaked-secrets-bada5eed525d |
 | [15049](https://t.me/dailybountywriteup/15049) | 2026-12-14 20:57:15 | How Stored XSS Really Works — and Why Output Encoding Beats Input Filtering | https://medium.com/@jackbug/how-stored-xss-really-works-and-why-output-encoding-beats-input-filtering-c04099bf5b35 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | Change One Number, See Someone Else’s Data | https://medium.com/@Msumyansafdar/change-one-number-see-someone-elses-data-how-idor-works-b4a024fd19ee |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | JWT Security | https://infosecwriteups.com/jwt-security-20-vulnerabilities-attack-techniques-and-real-world-cves-2b676f460e10 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | InsecureBankv2 Walkthrough | https://medium.com/@Mr_Error/insecurebankv2-walkthrough-exploiting-a-vulnerable-android-banking-app-part-2-95348a1fbfd8 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | Google Offered Me $0 for a NotebookLM Bug. Then Paid Me $500. | https://medium.com/@vivekps143/google-offered-me-0-for-a-notebooklm-bug-then-paid-me-500-8e127cafbf72 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | I Found an Authentication Bypass in Sony Pictures Entertainment. Got Swags | https://medium.com/@tumaradost69/i-found-an-authentication-bypass-in-sony-pictures-entertainment-got-swags-4ff1397ba532 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | Local Privilege Escalation in CyberGhost VPN for macOS | https://medium.com/@diego.caridei/local-privilege-escalation-in-cyberghost-vpn-for-macos-d11f8e2e3743 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | Security Updates Explained | https://medium.com/@jackbug/security-updates-explained-how-to-read-a-patch-note-like-a-researcher-f6e3027bd382 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | TryHackMe Advent of Cyber 2026 — Day 5 | https://mukibas37.medium.com/tryhackme-advent-of-cyber-2026-day-5-open-house-osint-walkthrough-831d38938f81 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | From APK Analysis to My First Android Vulnerability | https://ultron0e.medium.com/from-apk-analysis-to-my-first-android-vulnerability-0e1624034ad1 |
+| [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | Hacker Mindset | https://medium.com/@Vulnerability_researcher/hacker-mindset-acb47a5d9d8b |

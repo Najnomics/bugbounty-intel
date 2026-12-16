@@ -1,11 +1,90 @@
 # @xssdoctor — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 211
-- Conversations/threads: 145
+- Posts in this file: 214
+- Conversations/threads: 148
 - Oldest post captured: 2018-11-20
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @garethheyes So cool!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @garethheyes — 2026-12-15 18:40 UTC (2026-12-15 19:40 WAT)
+
+- URL: https://x.com/garethheyes/status/2132908793503822251
+- Metrics (at fetch): bookmark 3, impression 1259, like 14, quote 0, reply 3, retweet 0
+
+> I've made a Mac app: Prompt Brush, a vector drawing app where you show the AI what you want as well as telling it. It's on the Mac App Store now.
+>
+> Here's a campfire under a tree, made from a blank canvas: [pic.x.com/LNxx7QJK2L]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2132907416765251584/img/ojKdXFOLw5FlNwwA.jpg — no alt text provided by author
+
+
+### Post — @xssdoctor — 2026-12-16 02:17 UTC (2026-12-16 03:17 WAT)
+
+- URL: https://x.com/xssdoctor/status/2133023570926432538
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 0, retweet 0
+
+> @garethheyes So cool!
+
+
+---
+
+## 2026-12-15 · Reply · @_JohnHammond They mitigated that. Skydive exposes an mcp but the Auth is available only to codex
+
+
+**Context — post being replied to:**
+
+#### Parent post — @_JohnHammond — 2026-12-15 16:54 UTC (2026-12-15 17:54 WAT)
+
+- URL: https://x.com/_JohnHammond/status/2132882007164129533
+- Metrics (at fetch): bookmark 0, impression 185, like 0, quote 0, reply 2, retweet 0
+
+> @xssdoctor I want _every_ model, beyond just OpenAI models, to be able to arbitrarily invoke and orchestrate Skydive 😜
+
+
+### Post — @xssdoctor — 2026-12-15 17:01 UTC (2026-12-15 18:01 WAT)
+
+- URL: https://x.com/xssdoctor/status/2132883875806294167
+- Metrics (at fetch): bookmark 0, impression 71, like 1, quote 0, reply 0, retweet 0
+
+> @_JohnHammond They mitigated that. Skydive exposes an mcp but the Auth is available only to codex
+
+
+---
+
+## 2026-12-15 · Reply · @_JohnHammond You don’t need to do that. Codex cli can interact directly with skydive
+
+
+**Context — post being replied to:**
+
+#### Parent post — @_JohnHammond — 2026-12-15 06:10 UTC (2026-12-15 07:10 WAT)
+
+- URL: https://x.com/_JohnHammond/status/2132719882722509137
+- Metrics (at fetch): bookmark 2, impression 9879, like 64, quote 1, reply 8, retweet 2
+
+> just had astra play voice audio to drive skydive to have skydive drive astra
+>
+> oh my god [pic.x.com/axn3hek7PN]
+
+**Media:**
+- media `3_2132719285491384320` (details not returned by the API)
+
+
+### Post — @xssdoctor — 2026-12-15 14:50 UTC (2026-12-15 15:50 WAT)
+
+- URL: https://x.com/xssdoctor/status/2132850830290112525
+- Metrics (at fetch): bookmark 0, impression 409, like 3, quote 0, reply 1, retweet 0
+
+> @_JohnHammond You don’t need to do that. Codex cli can interact directly with skydive
 
 
 ---

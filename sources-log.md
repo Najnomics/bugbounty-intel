@@ -4,6 +4,15 @@ Everything consulted while building this knowledge base. **Consulted** dates are
 
 X data came from the public-read `x` MCP tools (`get_users_by_usernames`, `get_posts_by_ids`, `get_users_posts`, `search_posts_all`). Web pages were fetched or summarized via WebSearch / WebFetch. No posts were liked, reposted, or replied to.
 
+## 2026-12-16 (Africa/Lagos)
+
+- X full-archive search of watched researchers since 2026-12-15T05:00Z; timeline backfill @SLCyberSec + @mikio815 (pagination_token cursors, 8 pages each).
+- Telegram incremental t.me/s/defendor_eng (2464–2467) + dailybountywriteup (15050); pending writeup batch via Medium RSS + Wayback.
+- CVE: cvelistV5 delta+full, NVD lastMod, KEV (+2 → 1828), GHSA/OSV rebuild, kernel CNA, ZDI/P0 check (no new P0/ZDI).
+- H1 GraphQL disclosed_at window 2026-12-14..16 (+3: Basecamp MagicYUV/OpenEXR FFmpeg heap overflows #3934748/#3935469, H1 Mermaid stored XSS #4266784).
+- Project GHSA advisories (unauth API) — 0 new since Oct 2026 cutoff.
+- Linked writeups: PortSwigger "Pwned as intended", irsdl NemesIIS gist, OpenAI dynamic weird-machine programming, HEIF Heist, depi Trivy blast radius, zkSecurity PQ tracker, Immunefi Polyester, BlockSec quantum Bitcoin.
+
 ## 2026-12-15 (Africa/Lagos)
 
 - X full-archive search of watched researchers since 2026-12-14T03:00Z; timeline backfill @SLCyberSec + @mikio815 (pagination_token cursors).

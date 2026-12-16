@@ -1,11 +1,46 @@
 # @cmichelio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 245
-- Conversations/threads: 199
+- Posts in this file: 246
+- Conversations/threads: 200
 - Oldest post captured: 2016-07-31
-- Newest post captured: 2026-12-02
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · as much as I love @AmpCode and @pidotdev, abstracting over the native harnesses instead of the model
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @cmichelio — 2026-12-16 03:59 UTC (2026-12-16 04:59 WAT)
+
+- URL: https://x.com/cmichelio/status/2133049225709826274
+- Metrics (at fetch): bookmark 8, impression 918, like 5, quote 0, reply 1, retweet 0
+
+> as much as I love @AmpCode and @pidotdev, abstracting over the native harnesses instead of the models is unfortunately the way forward. See Gemini 4 Carbon sub first being unusable in amp/pi/etc and now Gemini's official third-party integration heavily limits usage compared to https://twitter.com/gakonst/status/2132895414244237579
+
+**Links in post:** https://twitter.com/gakonst/status/2132895414244237579
+
+**Quoted post (full text):**
+
+    #### Quoted post — @gakonst — 2026-12-15 17:47 UTC (2026-12-15 18:47 WAT)
+    
+    - URL: https://x.com/gakonst/status/2132895414244237579
+    - Metrics (at fetch): bookmark 776, impression 60654, like 721, quote 19, reply 74, retweet 72
+    
+    > INTRODUCING NANOCODE 1.0: FRONTIER HARNESS FOR DURABLE AGENTS
+    >
+    > Nanocode 1.0 is competitive with Codex and Claude Code on Terminal-Bench 4.1 at comparable or lower cost per pass.
+    >
+    > I've been building Nanocode since July with the thesis that companies will want to own their agent https://twitter.com/gakonst/status/2132895414244237579/photo/1
+    
+    **Media:**
+    - media `3_2132893809327398912` (details not returned by the API)
+    
 
 
 ---

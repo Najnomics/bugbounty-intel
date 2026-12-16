@@ -452,3 +452,15 @@ _Auto-maintained from `harness/findings.jsonl`. 8 finding(s). Full verbatim post
   - Free roadmap (PortSwigger Academy → Juice Shop → BB Arena CTF) ([post](../posts/mdp_sec/2026-12-13-2131957280874611140.md)); triage wants local repro steps, not videos ([post](../posts/mdp_sec/2026-12-12-2131708139754213768.md)); abliteration dropped solves 22/40 → 17/40.
 - Linked: Strix agent README saved [`writeups/mdp_sec/strix-github-readme-2026-12-13.md`](../writeups/mdp_sec/strix-github-readme-2026-12-13.md) (referenced in his X Article roadmap).
 - **Site / disclosures check (2026-12-13):** mdpsec.com unchanged vs 2026-12-11 snapshot (not re-saved). HackerOne `mdpsec`: reputation 1165, resolved 38, rank 2220, signal 6.63; **0 publicly disclosed** reports.
+
+
+## 2026-12-16 run additions
+
+- **147 new posts** (mostly short replies; all verbatim under `posts/mdp_sec/`). Technical/evidence:
+  - **$2,000 unauthenticated admin ATO** (program undisclosed) — DeepSeek Flash heavy lifting + Claude Mythos/Opus strategy. [`posts/mdp_sec/2026-12-15-2132721063465476308.md`](../posts/mdp_sec/2026-12-15-2132721063465476308.md)
+  - **Platform selection > prompt tweaks:** H1 340 reports / 64.6% dupe / $32k vs Bugcrowd 291 / 40.4% / $156k. [`posts/mdp_sec/2026-12-15-2132758812717400165.md`](../posts/mdp_sec/2026-12-15-2132758812717400165.md)
+  - **Mobile API ATO closed N/A** because "web app is fine" (H1 tip #11). [`posts/mdp_sec/2026-12-15-2132796562363556346.md`](../posts/mdp_sec/2026-12-15-2132796562363556346.md)
+  - **bbhunt rebuild gates:** discovery ~97% High → pass 1.5 severity recalib → pass 1.6 cross-model claim check (~40%) → cold policy gate (~20%); >1/3 auto-closed. [`posts/mdp_sec/2026-12-16-2133015503925084546.md`](../posts/mdp_sec/2026-12-16-2133015503925084546.md)
+  - Inject researcher headers at mitmproxy (unKover -H discussion). [`posts/mdp_sec/2026-12-16-2133043739484667997.md`](../posts/mdp_sec/2026-12-16-2133043739484667997.md)
+  - GPT-6.3 Astra refused 45/100 BB Arena envs, 0 solves; DeepSeek Flash 1214 still #1.
+- **Site / disclosures check (2026-12-16):** mdpsec.com unchanged (677 / 153 critical / 324 high / "Last updated: December 2026"). HackerOne `mdpsec`: reputation **1408** (was 1165), rank **1928** (was ~2220); still **0 publicly disclosed** H1 reports.

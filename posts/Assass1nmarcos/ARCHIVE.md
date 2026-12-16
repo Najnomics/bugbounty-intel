@@ -1,11 +1,109 @@
 # @Assass1nmarcos — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 146
-- Conversations/threads: 111
+- Posts in this file: 149
+- Conversations/threads: 113
 - Oldest post captured: 2018-11-24
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @Itx_Shad0w @Hacker0x01 Congratulations mate https://twitter.com/Assass1nmarcos/status/2132870777544
+
+
+Tags (automatic): Platform: HackerOne
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Itx_Shad0w — 2026-12-14 17:03 UTC (2026-12-14 18:03 WAT)
+
+- URL: https://x.com/Itx_Shad0w/status/2132521882616467704
+- Metrics (at fetch): bookmark 181, impression 22332, like 798, quote 1, reply 64, retweet 35
+
+> Today I Was Rewarded 32,000$ in a Single Day in Bounties By @Hacker0x01, In 2025, I started BB, struggling to find my very first bug. I had no experience with what was ahead of me, no idea how far this journey would take me, and certainly never imagined reaching a day like this. https://t.co/z8TsEVIe9y
+
+**Media:**
+- media `3_2132521863922196481` (details not returned by the API)
+
+
+### Post — @Assass1nmarcos — 2026-12-15 16:09 UTC (2026-12-15 17:09 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2132870777544593431
+- Metrics (at fetch): bookmark 0, impression 162, like 2, quote 0, reply 1, retweet 0
+
+> @Itx_Shad0w @Hacker0x01 Congratulations mate https://twitter.com/Assass1nmarcos/status/2132870777544593431/photo/1
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZl6p5bawAA9P42.jpg — no alt text provided by author
+
+
+---
+
+## 2026-10-17 · Thread · Here it is, just from 2 platforms, external bounties and other platforms are additional. All from de
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @Assass1nmarcos — 2026-10-17 09:42 UTC (2026-10-17 10:42 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2111392502314131951
+- Metrics (at fetch): bookmark 648, impression 66067, like 845, quote 4, reply 46, retweet 31
+
+> Here it is, just from 2 platforms, external bounties and other platforms are additional. All from deepseek 4.1 Flash.
+>
+> Monthly billing around $3000 for Deepseek API
+>
+> BTW thanks to @Bugcrowd &amp; @Hacker0x01 
+>  And Special thanks to @ThisIsDK999 https://t.co/wULQIsDVqw https://t.co/SyEfrxDwTp
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HU0sRNDbEAAQlm1.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HU0sRNEbwAAC5aQ.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HU0sRN-bsAAt_yZ.jpg — no alt text provided by author
+
+**Quoted post** 2111068971676176653: not readable via the API (deleted, private, or withheld).
+
+
+### Thread part 2 — @Assass1nmarcos — 2026-12-15 13:10 UTC (2026-12-15 14:10 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2132825682384433576
+- Metrics (at fetch): bookmark 0, impression 14, like 1, quote 0, reply 0, retweet 0
+
+> @adip_official @Bugcrowd @Hacker0x01 @ThisIsDK999 It’s something custom developed internally.
+
+
+---
+
+## 2026-12-15 · Reply · @bishtsec Wow teach me @bishtsec  hehe [pic.x.com/l9KzoWzRc2]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2039042944267628544 — 2026-12-15 12:20 UTC (2026-12-15 13:20 WAT)
+
+- URL: https://x.com/2039042944267628544/status/2132813043272999008
+- Metrics (at fetch): bookmark 32, impression 4503, like 243, quote 0, reply 11, retweet 4
+
+> Stored XSS 🗯️
+> #ItTakesACrowd #bugbounty [pic.x.com/1sZAzluKxy]
+
+**Media:**
+- media `3_2132812807209127936` (details not returned by the API)
+
+
+### Post — @Assass1nmarcos — 2026-12-15 12:22 UTC (2026-12-15 13:22 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2132813457431118178
+- Metrics (at fetch): bookmark 0, impression 598, like 7, quote 0, reply 1, retweet 0
+
+> @bishtsec Wow teach me @bishtsec  hehe [pic.x.com/l9KzoWzRc2]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZlGhSqaoAAp9Ni.jpg — no alt text provided by author
 
 
 ---
@@ -426,34 +524,6 @@ Tags (automatic): AI-assisted hunting
 - Metrics (at fetch): bookmark 0, impression 195, like 1, quote 0, reply 0, retweet 0
 
 > @iamrsthakur They can start but now approach should include AI assistance, mannual you will get only dupes and get demotivated.
-
-
----
-
-## 2026-10-17 · Post · Here it is, just from 2 platforms, external bounties and other platforms are additional. All from de
-
-
-Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
-
-
-### Post — @Assass1nmarcos — 2026-10-17 09:42 UTC (2026-10-17 10:42 WAT)
-
-- URL: https://x.com/Assass1nmarcos/status/2111392502314131951
-- Metrics (at fetch): bookmark 648, impression 66067, like 845, quote 4, reply 46, retweet 31
-
-> Here it is, just from 2 platforms, external bounties and other platforms are additional. All from deepseek 4.1 Flash.
->
-> Monthly billing around $3000 for Deepseek API
->
-> BTW thanks to @Bugcrowd &amp; @Hacker0x01 
->  And Special thanks to @ThisIsDK999 https://t.co/wULQIsDVqw https://t.co/SyEfrxDwTp
-
-**Media:**
-- photo: https://pbs.twimg.com/media/HU0sRNDbEAAQlm1.jpg — no alt text provided by author
-- photo: https://pbs.twimg.com/media/HU0sRNEbwAAC5aQ.jpg — no alt text provided by author
-- photo: https://pbs.twimg.com/media/HU0sRN-bsAAt_yZ.jpg — no alt text provided by author
-
-**Quoted post** 2111068971676176653: not readable via the API (deleted, private, or withheld).
 
 
 ---

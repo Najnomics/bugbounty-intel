@@ -1,11 +1,56 @@
 # @zksecurityXYZ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 485
-- Conversations/threads: 394
+- Posts in this file: 487
+- Conversations/threads: 396
 - Oldest post captured: 2023-05-16
-- Newest post captured: 2026-12-08
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @alinush make military-grade crypto great again
+
+
+**Context — post being replied to:**
+
+#### Parent post — @57053917 — 2026-12-14 22:57 UTC (2026-12-14 23:57 WAT)
+
+- URL: https://x.com/57053917/status/2132611049585025150
+- Metrics (at fetch): bookmark 0, impression 1909, like 35, quote 1, reply 2, retweet 1
+
+> If you're currently claiming your crypto is "post-AI secure", you're either ignorant or a sleazy salesman.
+
+
+### Post — @zksecurityXYZ — 2026-12-15 17:16 UTC (2026-12-15 18:16 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2132887491363361025
+- Metrics (at fetch): bookmark 0, impression 123, like 2, quote 0, reply 1, retweet 0
+
+> @alinush make military-grade crypto great again
+
+
+---
+
+## 2026-12-15 · Post · We just released our guidance on PQ migration (including more exotic cryptography) and free PQ readi
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-15 15:55 UTC (2026-12-15 16:55 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2132867119910109566
+- Metrics (at fetch): bookmark 3, impression 1078, like 22, quote 0, reply 0, retweet 7
+
+> We just released our guidance on PQ migration (including more exotic cryptography) and free PQ readiness scans in https://zkao.io/ !
+> https://blog.zksecurity.xyz/posts/pq-tracker/ https://twitter.com/zksecurityXYZ/status/2132867119910109566/photo/1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZl3UzmWcAAfUc6.png — no alt text provided by author
+
+**Links in post:** https://zkao.io/, https://blog.zksecurity.xyz/posts/pq-tracker/
 
 
 ---

@@ -1,11 +1,100 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 457
-- Conversations/threads: 399
+- Posts in this file: 460
+- Conversations/threads: 402
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @grok @TamayoNft @deepseek_ai @grok these 2 options are similar price ranges:
+
+
+**Context — post being replied to:**
+
+#### Parent post — @grok — 2026-12-16 02:19 UTC (2026-12-16 03:19 WAT)
+
+- URL: https://x.com/grok/status/2133024095612682433
+- Metrics (at fetch): bookmark 1, impression 23, like 1, quote 0, reply 1, retweet 0
+
+> @DevDacian @TamayoNft @deepseek_ai Top 5 local options for DeepSeek-V4.1-Flash-1214 (763B MoE + Engram, ~511GB native):
+>
+> 1. Unsloth 1-bit GGUF (Engram on SSD): 64-128GB RAM+VRAM PC/RTX. ~$4-7k. Low speed.
+>
+> 2. Mac Studio M5 Ultra 512GB: higher quants in unified mem. $22,299.
+>
+> 3. 2x DGX Spark (128GB each,
+
+
+### Post — @DevDacian — 2026-12-16 02:21 UTC (2026-12-16 03:21 WAT)
+
+- URL: https://x.com/DevDacian/status/2133024785798201494
+- Metrics (at fetch): bookmark 1, impression 33, like 0, quote 0, reply 1, retweet 0
+
+> @grok @TamayoNft @deepseek_ai @grok these 2 options are similar price ranges:
+>
+> 2. Mac Studio M5 Ultra 512GB: higher quants in unified mem. $22,299.
+>
+> 4. 4x DGX Spark: near-full quality/speed. ~$28k.
+>
+> If you had to pick one of these two options and price wasn't an issue, then which one gives the best
+
+
+---
+
+## 2026-12-16 · Reply · @TamayoNft @deepseek_ai @grok search recent posts to find recipes for running DeepSeek-V4.1-Flash-12
+
+
+**Context — post being replied to:**
+
+#### Parent post — @TamayoNft — 2026-12-16 02:14 UTC (2026-12-16 03:14 WAT)
+
+- URL: https://x.com/TamayoNft/status/2133023006796497246
+- Metrics (at fetch): bookmark 0, impression 84, like 1, quote 0, reply 1, retweet 0
+
+> @DevDacian @deepseek_ai How much you got spent to run this model locally?
+
+
+### Post — @DevDacian — 2026-12-16 02:18 UTC (2026-12-16 03:18 WAT)
+
+- URL: https://x.com/DevDacian/status/2133023915018776693
+- Metrics (at fetch): bookmark 0, impression 94, like 0, quote 0, reply 1, retweet 0
+
+> @TamayoNft @deepseek_ai @grok search recent posts to find recipes for running DeepSeek-V4.1-Flash-1214 locally on different hardware requirements for different levels of quantization, then give the costs to buy those hardware requirements ? i'm aware of being able to run DeepSeek-V4.1-Flash-1214 on 4x
+
+
+---
+
+## 2026-12-16 · Reply · @0xSCSamurai @deepseek_ai Don't stress over time you'll be able to run better and better models on l
+
+
+**Context — post being replied to:**
+
+#### Parent post — @0xSCSamurai — 2026-12-16 01:04 UTC (2026-12-16 02:04 WAT)
+
+- URL: https://x.com/0xSCSamurai/status/2133005405252980853
+- Metrics (at fetch): bookmark 0, impression 82, like 1, quote 0, reply 1, retweet 0
+
+> @DevDacian @deepseek_ai My problem though is that I dont have this and cannot afford to get it anytime soon:
+>
+> "4.1-Flash extremely efficient (only ~16B active params) runs well locally on 4× DGX Spark"
+>
+> My best machine is a 6gb VRAM nvidia RTX GPU, with 64gb ram, and ryzen 9 cpu.
+
+
+### Post — @DevDacian — 2026-12-16 01:18 UTC (2026-12-16 02:18 WAT)
+
+- URL: https://x.com/DevDacian/status/2133008845157081274
+- Metrics (at fetch): bookmark 0, impression 85, like 1, quote 0, reply 2, retweet 0
+
+> @0xSCSamurai @deepseek_ai Don't stress over time you'll be able to run better and better models on lower hardware requirements.
+>
+> @grok what is the best open-weights model that can be comfortably run on this hardware: "6gb VRAM nvidia RTX GPU, with 64gb ram, and ryzen 9 cpu" ?
+>
+> Can this hardware run one of
 
 
 ---

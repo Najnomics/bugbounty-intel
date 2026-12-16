@@ -1,11 +1,154 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 159
-- Conversations/threads: 118
+- Posts in this file: 165
+- Conversations/threads: 122
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Post · https://immunefi.com/audit-competition/audit-comp-polyester/information/?utm_source=x&utm_medium=soc
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-15 16:10 UTC (2026-12-15 17:10 WAT)
+
+- URL: https://x.com/immunefi/status/2132870824239780156
+- Metrics (at fetch): bookmark 1, impression 457, like 4, quote 0, reply 0, retweet 1
+
+> https://immunefi.com/audit-competition/audit-comp-polyester/information/?utm_source=x&utm_medium=social&utm_campaign=audit-competitions
+
+**Links in post:** https://immunefi.com/audit-competition/audit-comp-polyester/information/?utm_source=x&utm_medium=social&utm_campaign=audit-competitions
+
+
+---
+
+## 2026-12-15 · Post · 5 days left in the @polyester audit competition.
+
+
+### Post — @immunefi — 2026-12-15 16:10 UTC (2026-12-15 17:10 WAT)
+
+- URL: https://x.com/immunefi/status/2132870812189467131
+- Metrics (at fetch): bookmark 14, impression 3394, like 64, quote 0, reply 6, retweet 10
+
+> 5 days left in the @polyester audit competition.
+>
+> ✦ Reward pool: $25,000 in USDC
+> ✦ Closes: Dec 20, 23:00 UTC
+> ✦ No KYC, runnable PoC required
+>
+> Researchers have already sent 545 reports.
+> There's still time to get in ↓ https://twitter.com/1330873852818313227/status/2130241013684068517
+
+**Links in post:** https://twitter.com/1330873852818313227/status/2130241013684068517
+
+**Quoted post (full text):**
+
+    #### Quoted post — @immunefi — 2026-12-08 10:00 UTC (2026-12-08 11:00 WAT)
+    
+    - URL: https://x.com/immunefi/status/2130241013684068517
+    - Metrics (at fetch): bookmark 80, impression 15788, like 388, quote 6, reply 50, repost 66
+    
+    > The @polyester audit competition is now live!
+    >
+    > Polyester is a DEX where you can trade any coin on any chain.
+    >
+    > For researchers:
+    > ✦ Reward pool: $25,000 in USDC
+    > ✦ Scope: ~2.2K lines of Solidity
+    > ✦ Runs: Dec 8 to Dec 20
+    >
+    > Researchers, start hunting ↓ [pic.x.com/FnUHZY8QIy]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZAi6bRbcAAvEFj.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-15 · Thread · There are 2 days left in Hacker Pledging Season 3.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-15 12:56 UTC (2026-12-15 13:56 WAT)
+
+- URL: https://x.com/immunefi/status/2132821980768530657
+- Metrics (at fetch): bookmark 9, impression 3120, like 31, quote 0, reply 4, retweet 4
+
+> There are 2 days left in Hacker Pledging Season 3.
+>
+> Researchers were paid $6M+ in bounties this season, well past the $3.5M target, so the full reward pool is unlocked.
+>
+> A pledge only counts if it's in place before the researcher submits a report, so the time to back someone is before they find the bug ↓
+
+
+### Thread part 2 — @immunefi — 2026-12-15 12:56 UTC (2026-12-15 13:56 WAT)
+
+- URL: https://x.com/immunefi/status/2132821992667795571
+- Metrics (at fetch): bookmark 0, impression 513, like 4, quote 0, reply 1, retweet 0
+
+> New to Hacker Pledging?
+>
+> ✦ IMU holders pledge IMU on a security researcher they think will find the next bug
+> ✦ If that researcher is paid a bounty during the season, the researcher and their backers can earn bonus IMU
+> ✦ Pledged IMU stays in your wallet, and you can unpledge any time
+>
+> Researchers: share your pledge page so backers can find you before your next report ↓
+
+
+### Thread part 3 — @immunefi — 2026-12-15 12:56 UTC (2026-12-15 13:56 WAT)
+
+- URL: https://x.com/immunefi/status/2132822004273410377
+- Metrics (at fetch): bookmark 0, impression 373, like 3, quote 0, reply 1, retweet 1
+
+> https://immunefi.com/hacker-pledging/?utm_source=x&utm_medium=social&utm_campaign=hacker-pledging
+
+**Links in post:** https://immunefi.com/hacker-pledging/?utm_source=x&utm_medium=social&utm_campaign=hacker-pledging
+
+
+---
+
+## 2026-12-15 · Post · Of 268 blockchain criticals paid on Immunefi this year, only 3 paid $175,000 or more. @skydev0h used
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-15 10:04 UTC (2026-12-15 11:04 WAT)
+
+- URL: https://x.com/immunefi/status/2132778694540452073
+- Metrics (at fetch): bookmark 12, impression 3683, like 60, quote 1, reply 4, retweet 9
+
+> Of 268 blockchain criticals paid on Immunefi this year, only 3 paid $175,000 or more. @skydev0h used Studio Review to submit one of them.
+>
+> Studio Signals shows how each program pays, and Review checks your draft for duplicates before you submit. https://twitter.com/1330873852818313227/status/2131329147532353828
+
+**Links in post:** https://twitter.com/1330873852818313227/status/2131329147532353828
+
+**Quoted post (full text):**
+
+    #### Quoted post — @immunefi — 2026-12-11 10:04 UTC (2026-12-11 11:04 WAT)
+    
+    - URL: https://x.com/immunefi/status/2131329147532353828
+    - Metrics (at fetch): bookmark 36, impression 15487, like 266, quote 6, reply 25, retweet 16
+    
+    > A critical bug in blockchain code could have caused a direct loss of funds. @skydev0h reported it and was paid $175,000.
+    >
+    > Of $14.1M paid for 460 criticals on Immunefi this year, $4.5M was for blockchain bugs.
+    >
+    > skydev started in May and now ranks 2nd on the 90-day leaderboard. Congrats!
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZQAkKCawAEfbIB.jpg — alt text: "Immunefi Whitehat Win banner: skydev scored $175,000 for a critical in blockchain code."
+    
 
 
 ---

@@ -1,11 +1,49 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 428
-- Conversations/threads: 376
+- Posts in this file: 429
+- Conversations/threads: 377
 - Oldest post captured: 2015-08-11
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Post · Damn nice, stored xss on a Hackerone report! Very interesting https://twitter.com/nightmaresrea/stat
+
+
+Tags (automatic): XSS, Platform: HackerOne
+
+
+### Post — @zseano — 2026-12-15 22:45 UTC (2026-12-15 23:45 WAT)
+
+- URL: https://x.com/zseano/status/2132970406927904860
+- Metrics (at fetch): bookmark 50, impression 6332, like 103, quote 0, reply 2, retweet 2
+
+> Damn nice, stored xss on a Hackerone report! Very interesting https://twitter.com/nightmaresrea/status/2132892332760658101
+
+**Links in post:** https://twitter.com/nightmaresrea/status/2132892332760658101
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1424127333632512004 — 2026-12-15 17:35 UTC (2026-12-15 18:35 WAT)
+    
+    - URL: https://x.com/1424127333632512004/status/2132892332760658101
+    - Metrics (at fetch): bookmark 186, impression 15801, like 330, quote 2, reply 16, retweet 31
+    
+    > Hackerone - Stored XSS 
+    >
+    > Here we go guys I discloused it ❤️
+    >
+    > https://hackerone.com/reports/4266784
+    >
+    > #xss #stored #fy #hackerone @Hacker0x01 https://twitter.com/nightmaresrea/status/2132665085315416358
+    
+    **Links in post:** https://hackerone.com/reports/4266784, https://twitter.com/nightmaresrea/status/2132665085315416358
+    
+    **Quoted post** 2132665085315416358: not readable via the API (deleted, private, or withheld).
+    
 
 
 ---

@@ -1,11 +1,41 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 176
-- Conversations/threads: 140
+- Posts in this file: 177
+- Conversations/threads: 141
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @HolyDevoti0n @maakayjunior @immunefi Well they'd close the report immediately, so you'd need to req
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — post being replied to:**
+
+#### Parent post — @HolyDevoti0n — 2026-12-15 12:45 UTC (2026-12-15 13:45 WAT)
+
+- URL: https://x.com/HolyDevoti0n/status/2132819302038331862
+- Metrics (at fetch): bookmark 0, impression 69, like 2, quote 0, reply 1, retweet 0
+
+> @maakayjunior @immunefi Well, you are on Immunefi(maybe in other platforms you would be scammed). You can just request concrete evidence of the private known issue with the timestamp. Last time this happened to me, the project was kicked out of the platform. Don't see a problem here.
+
+
+### Post — @farazsth98 — 2026-12-15 15:06 UTC (2026-12-15 16:06 WAT)
+
+- URL: https://x.com/farazsth98/status/2132854910886785181
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
+
+> @HolyDevoti0n @maakayjunior @immunefi Well they'd close the report immediately, so you'd need to request mediation. If you have a free mediation, go for it but it will take 4 weeks at least.
+>
+> If not, would you pay 250 USDC just to potentially lose the mediation + your credits?
+>
+> It's a broken system that needs fixing.
 
 
 ---

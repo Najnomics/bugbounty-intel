@@ -38,3 +38,8 @@ _Auto-maintained from `harness/findings.jsonl`. 2 finding(s). Full verbatim post
 - **HackerOne report #3862641: IDOR allows user to access report details via reference.json endpoint** (`web`)
   - post: https://hackerone.com/reports/3862641
   - local: `writeups/zseano/hackerone-report-3862641.md`
+
+
+## 2026-12-16 additions
+
+- Quoted/commented HackerOne Mermaid stored XSS #4266784 ($7k) — [`posts/zseano/2026-12-15-2132970406927904860.md`](../posts/zseano/2026-12-15-2132970406927904860.md); report [`hackerone/reports/2026/4266784.md`](../hackerone/reports/2026/4266784.md).

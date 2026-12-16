@@ -1,11 +1,48 @@
 # @depi_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 17
-- Conversations/threads: 12
+- Posts in this file: 19
+- Conversations/threads: 14
 - Oldest post captured: 2026-11-11
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Post · @0xMadder @_Worty Full research here 👉🏼 https://depi.security/blog/20261207-inside-the-trivy-blast-r
+
+
+### Post — @depi_ — 2026-12-15 16:29 UTC (2026-12-15 17:29 WAT)
+
+- URL: https://x.com/depi_/status/2132875660708192367
+- Metrics (at fetch): bookmark 0, impression 72, like 3, quote 0, reply 0, retweet 1
+
+> @0xMadder @_Worty Full research here 👉🏼 https://depi.security/blog/20261207-inside-the-trivy-blast-radius/
+
+**Links in post:** https://depi.security/blog/20261207-inside-the-trivy-blast-radius/
+
+
+---
+
+## 2026-12-15 · Post · 433,909 machine dumps later, we estimate 1,275+ stolen secrets could STILL be active six months on.
+
+
+### Post — @depi_ — 2026-12-15 16:28 UTC (2026-12-15 17:28 WAT)
+
+- URL: https://x.com/depi_/status/2132875567116542102
+- Metrics (at fetch): bookmark 6, impression 762, like 19, quote 0, reply 1, retweet 9
+
+> 433,909 machine dumps later, we estimate 1,275+ stolen secrets could STILL be active six months on.
+>
+> Plot twist: dependency bots helped spread the Trivy attack. 💀
+>
+> Props to @0xMadder  &amp; @_Worty  for the research! 👾
+>
+> #SupplyChainSecurity #AppSec https://twitter.com/depi_/status/2132875567116542102/photo/1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZl-TdLXsAAjIsn.jpg — no alt text provided by author
 
 
 ---

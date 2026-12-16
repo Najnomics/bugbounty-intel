@@ -3052,7 +3052,7 @@
 - [4084896](reports/2026/4084896.md) user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces — nextcloud — medium —  — Improper Access Control - Generic
 - [4084889](reports/2026/4084889.md) end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks — nextcloud — low —  — Insecure Direct Object Reference (IDOR)
 
-## security (616)
+## security (617)
 
 - [321](reports/2013/321.md) CSP not consistently applied — security — - —  — Cross-site Scripting (XSS) - Generic
 - [280](reports/2013/280.md) Real impersonation — security — - —  — 
@@ -3670,6 +3670,7 @@
 - [4071670](reports/2026/4071670.md) HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks — security — low — $200 — Insufficiently Protected Credentials
 - [4133874](reports/2026/4133874.md) SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check — security — low — $200 — Server-Side Request Forgery (SSRF)
 - [3989292](reports/2026/3989292.md) Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak — security — medium —  — Uncontrolled Resource Consumption
+- [4266784](reports/2026/4266784.md) Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback — security — high — $7,000 — Cross-site Scripting (XSS) - Stored
 
 ## shopify (470)
 
@@ -9705,6 +9706,72 @@
 - [3797662](reports/2026/3797662.md) SQL Injection via Unsanitized Identifiers and String Literals in `@aws-cdk/aws-redshift-alpha` Custom Resource Handlers — aws_vdp — high —  — SQL Injection
 - [3891423](reports/2026/3891423.md) Python Sandbox Escape in AWS MCP Server `run_script` — aws_vdp — medium —  — Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
 
+## basecamp (63)
+
+- [982291](reports/2020/982291.md) HEY.com email stored XSS — basecamp — critical — $5,000 — Cross-site Scripting (XSS) - Stored
+- [1010132](reports/2020/1010132.md) Possible DOM XSS on app.hey.com — basecamp — high —  — Cross-site Scripting (XSS) - DOM
+- [867577](reports/2020/867577.md) Unauthenticated request smuggling on launchpad.37signals.com — basecamp — critical —  — HTTP Request Smuggling
+- [919175](reports/2020/919175.md) HTTP request smuggling on Basecamp 2 allows web cache poisoning — basecamp — critical —  — HTTP Request Smuggling
+- [850022](reports/2020/850022.md) CSRF on launchpad.37signals.com OAuth2 authorization endpoint — basecamp — high —  — Cross-Site Request Forgery (CSRF)
+- [988272](reports/2020/988272.md) stored XSS in hey.com message content — basecamp — medium —  — Cross-site Scripting (XSS) - Stored
+- [981796](reports/2020/981796.md) Information Disclosure of Garbage Collection Cycle — basecamp — low —  — Information Disclosure
+- [1018037](reports/2020/1018037.md) a very long name in hey.com can prevent anyone from accessing their contacts and probably can cause denial of service — basecamp — high — $1,000 — Uncontrolled Resource Consumption
+- [1016966](reports/2020/1016966.md) Remote Code Execution in Basecamp Windows Electron App — basecamp — high —  — Code Injection
+- [403602](reports/2020/403602.md) Attachments may be hijacked via AppCache+CookieBombing trick (bc3_production_blobs bucket) — basecamp — high —  — Business Logic Errors
+- [365271](reports/2020/365271.md) Remote code execution on Basecamp.com — basecamp — critical — $5,000 — Command Injection - Generic
+- [1021885](reports/2020/1021885.md) Bypass of image rewriting / tracking blocker via srcset — basecamp — medium — $1,000 — Information Disclosure
+- [1024880](reports/2020/1024880.md) SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.  — basecamp — medium —  — Improper Restriction of Authentication Attempts
+- [963774](reports/2020/963774.md) Premium Email Address Check Bypass - Hey — basecamp — medium —  — Business Logic Errors
+- [1026196](reports/2020/1026196.md) Information Disclosure of Garbage Collection Cycle 'Again'  — basecamp — low — $100 — Information Disclosure
+- [1050656](reports/2020/1050656.md) Bypass Tracking Blocker Protection Using Slashes Without Protocol On The Image Source. — basecamp — medium —  — 
+- [981824](reports/2021/981824.md) DNS Setup allows sending mail on behalf of other customers — basecamp — medium —  — Violation of Secure Design Principles
+- [1020371](reports/2021/1020371.md) User can upload files even after closing his account — basecamp — - —  — Improper Authentication - Generic
+- [1019389](reports/2021/1019389.md) Lack of quarantine macOS attribute(com.apple.quarantine) leads multiple issues including RCE — basecamp — medium — $250 — 
+- [1245051](reports/2021/1245051.md) Error Page Content Spoofing or Text Injection  — basecamp — low — $100 — Violation of Secure Design Principles
+- [1241849](reports/2021/1241849.md) Information Disclosure .htaccess accesible for public — basecamp — low —  — 
+- [1288898](reports/2021/1288898.md) Password reset link not expiring after changing password in settings — basecamp — low — $250 — Improper Authentication - Generic
+- [1104874](reports/2021/1104874.md) Insecure Bundler configuration fetching internal Gems (okra) from Rubygems.org — basecamp — high — $5,000 — Command Injection - Generic
+- [1294231](reports/2021/1294231.md) Login session not expire — basecamp — low — $100 — Insufficient Session Expiration
+- [1253926](reports/2021/1253926.md) Domain Takeover [3737signals.com] — basecamp — low —  — Phishing
+- [1211724](reports/2021/1211724.md) HTTP Request Smuggling via HTTP/2 — basecamp — critical — $7,500 — HTTP Request Smuggling
+- [1342422](reports/2021/1342422.md) Subdomain Takeover due to ████████ NS records at us-east4.37signals.com — basecamp — medium —  — Information Disclosure
+- [1307943](reports/2021/1307943.md) Privilege Escalation leads to trash other users comment without having admin rights. — basecamp — low —  — Privilege Escalation
+- [1485788](reports/2022/1485788.md) Improper Authentication via previous backup code login — basecamp — medium —  — Improper Authentication - Generic
+- [1372667](reports/2022/1372667.md) Able to steal bearer token from deep link — basecamp — high — $6,337 — Improper Authentication - Generic
+- [1456063](reports/2022/1456063.md) RCE via exposed JMX server on jabber.37signals.com/jabber.basecamp.com — basecamp — low — $100 — Deserialization of Untrusted Data
+- [1343300](reports/2022/1343300.md) com.basecamp.bc3 Webview Javascript Injection and JS bridge takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
+- [1710541](reports/2023/1710541.md) Arbitrary write in the application's data folder and arbitrary read of server's replies from 3rd party apps.  — basecamp — high —  — Path Traversal
+- [2107680](reports/2023/2107680.md) AWS keys and user cookie leakage via uninitialized memory leak in outdated librsvg version in Basecamp — basecamp — high — $8,868 — Information Disclosure
+- [2516732](reports/2024/2516732.md) Account takeover via insecure intent handling   — basecamp — medium —  — Deserialization of Untrusted Data
+- [2552879](reports/2024/2552879.md) Navgraph confusion allows any 3p app to send and read requests from the server at app.hey.com — basecamp — medium —  — Deserialization of Untrusted Data
+- [2553411](reports/2024/2553411.md) Path traversal in deeplink query parameter can expose any user's private info to a public directory (one click) — basecamp — medium —  — Path Traversal
+- [2521419](reports/2024/2521419.md) Stored XSS on trix editor version 2.1.1 — basecamp — high — $1,000 — Cross-site Scripting (XSS) - Stored
+- [2686225](reports/2025/2686225.md) Critical Data Breach - Big Data for all domains — basecamp — medium —  — 
+- [2819573](reports/2025/2819573.md) Mutation Based Stored XSS on Trix Editor version latest (2.1.8) — basecamp — critical —  — 
+- [3079738](reports/2025/3079738.md) Two click Account Takeover  — basecamp — high —  — Deserialization of Untrusted Data
+- [3329310](reports/2025/3329310.md) Improper bot-authentication allows to impersonate any user when sending messages in a room — basecamp — high — $2,000 — Improper Authentication - Generic
+- [3445890](reports/2025/3445890.md) Link unfurling calls out to arbitrary URLs and the private-network guard misses link-local addresses — basecamp — medium —  — Server-Side Request Forgery (SSRF)
+- [2012659](reports/2026/2012659.md) Spam & Clearance checks disabled with existing referenced Message-ID — basecamp — low — $250 — Improper Access Control - Generic
+- [3467641](reports/2026/3467641.md) Unauthenticated access to private files on app.fizzy.do via Active Storage URLs leads to information disclosure — basecamp — low — $100 — Insecure Direct Object Reference (IDOR)
+- [3543475](reports/2026/3543475.md) Improper Access Control in `fizzy.do` import flow allows cross-tenant ActionText reference resolution and data disclosure — basecamp — low —  — Improper Access Control - Generic
+- [3608199](reports/2026/3608199.md) DOM XSS in `fizzy.do` import filename preview enables one-click victim account takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
+- [3764217](reports/2026/3764217.md) Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity — basecamp — medium —  — Improper Access Control - Generic
+- [3581911](reports/2026/3581911.md) Stored XSS on Trix Editor version latest (2.1.16) - Sanitizer Bypass  — basecamp — low — $337 — Cross-site Scripting (XSS) - Stored
+- [3943339](reports/2026/3943339.md) One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML — basecamp — high —  — Cross-site Scripting (XSS) - Reflected
+- [3972760](reports/2026/3972760.md) Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow — basecamp — medium —  — Open Redirect
+- [4035023](reports/2026/4035023.md) Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses — basecamp — high —  — Improper Access Control - Generic
+- [3962925](reports/2026/3962925.md) Launchpad file read leaks production keys — basecamp — critical — $9,337 — Path Traversal
+- [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
+- [3999856](reports/2026/3999856.md) A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option — basecamp — high —  — Improper Access Control - Generic
+- [3979217](reports/2026/3979217.md)  Cross-account webhook takeover: PUT and DELETE on /<account>/webhooks/<id>.json reach another account's webhook — basecamp — high —  — Improper Authentication - Generic
+- [3955956](reports/2026/3955956.md) launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API  — basecamp — high —  — Improper Authentication - Generic
+- [4151790](reports/2026/4151790.md) Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev — basecamp — low —  — Information Disclosure
+- [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
+- [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
+- [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
+- [3934748](reports/2026/3934748.md) MagicYUV heap overwrite in video analyzer (Very likely RCE) — basecamp — high —  — Classic Buffer Overflow
+- [3935469](reports/2026/3935469.md) OpenEXR heap overwrite in video poster worker — basecamp — high —  — Heap Overflow
+
 ## localize (62)
 
 - [7868](reports/2014/7868.md) XSS in Groups — localize — - —  — Cross-site Scripting (XSS) - Generic
@@ -9769,70 +9836,6 @@
 - [19363](reports/2015/19363.md) PHP PDOException and Full Path Disclosure — localize — - —  — Information Disclosure
 - [30787](reports/2015/30787.md) PHP reveals potentially sensitive information via certain HTTP requests that contain specific QUERY strings. — localize — - —  — 
 - [31255](reports/2015/31255.md) files likes of README.md is public — localize — - —  — Information Disclosure
-
-## basecamp (61)
-
-- [982291](reports/2020/982291.md) HEY.com email stored XSS — basecamp — critical — $5,000 — Cross-site Scripting (XSS) - Stored
-- [1010132](reports/2020/1010132.md) Possible DOM XSS on app.hey.com — basecamp — high —  — Cross-site Scripting (XSS) - DOM
-- [867577](reports/2020/867577.md) Unauthenticated request smuggling on launchpad.37signals.com — basecamp — critical —  — HTTP Request Smuggling
-- [919175](reports/2020/919175.md) HTTP request smuggling on Basecamp 2 allows web cache poisoning — basecamp — critical —  — HTTP Request Smuggling
-- [850022](reports/2020/850022.md) CSRF on launchpad.37signals.com OAuth2 authorization endpoint — basecamp — high —  — Cross-Site Request Forgery (CSRF)
-- [988272](reports/2020/988272.md) stored XSS in hey.com message content — basecamp — medium —  — Cross-site Scripting (XSS) - Stored
-- [981796](reports/2020/981796.md) Information Disclosure of Garbage Collection Cycle — basecamp — low —  — Information Disclosure
-- [1018037](reports/2020/1018037.md) a very long name in hey.com can prevent anyone from accessing their contacts and probably can cause denial of service — basecamp — high — $1,000 — Uncontrolled Resource Consumption
-- [1016966](reports/2020/1016966.md) Remote Code Execution in Basecamp Windows Electron App — basecamp — high —  — Code Injection
-- [403602](reports/2020/403602.md) Attachments may be hijacked via AppCache+CookieBombing trick (bc3_production_blobs bucket) — basecamp — high —  — Business Logic Errors
-- [365271](reports/2020/365271.md) Remote code execution on Basecamp.com — basecamp — critical — $5,000 — Command Injection - Generic
-- [1021885](reports/2020/1021885.md) Bypass of image rewriting / tracking blocker via srcset — basecamp — medium — $1,000 — Information Disclosure
-- [1024880](reports/2020/1024880.md) SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.  — basecamp — medium —  — Improper Restriction of Authentication Attempts
-- [963774](reports/2020/963774.md) Premium Email Address Check Bypass - Hey — basecamp — medium —  — Business Logic Errors
-- [1026196](reports/2020/1026196.md) Information Disclosure of Garbage Collection Cycle 'Again'  — basecamp — low — $100 — Information Disclosure
-- [1050656](reports/2020/1050656.md) Bypass Tracking Blocker Protection Using Slashes Without Protocol On The Image Source. — basecamp — medium —  — 
-- [981824](reports/2021/981824.md) DNS Setup allows sending mail on behalf of other customers — basecamp — medium —  — Violation of Secure Design Principles
-- [1020371](reports/2021/1020371.md) User can upload files even after closing his account — basecamp — - —  — Improper Authentication - Generic
-- [1019389](reports/2021/1019389.md) Lack of quarantine macOS attribute(com.apple.quarantine) leads multiple issues including RCE — basecamp — medium — $250 — 
-- [1245051](reports/2021/1245051.md) Error Page Content Spoofing or Text Injection  — basecamp — low — $100 — Violation of Secure Design Principles
-- [1241849](reports/2021/1241849.md) Information Disclosure .htaccess accesible for public — basecamp — low —  — 
-- [1288898](reports/2021/1288898.md) Password reset link not expiring after changing password in settings — basecamp — low — $250 — Improper Authentication - Generic
-- [1104874](reports/2021/1104874.md) Insecure Bundler configuration fetching internal Gems (okra) from Rubygems.org — basecamp — high — $5,000 — Command Injection - Generic
-- [1294231](reports/2021/1294231.md) Login session not expire — basecamp — low — $100 — Insufficient Session Expiration
-- [1253926](reports/2021/1253926.md) Domain Takeover [3737signals.com] — basecamp — low —  — Phishing
-- [1211724](reports/2021/1211724.md) HTTP Request Smuggling via HTTP/2 — basecamp — critical — $7,500 — HTTP Request Smuggling
-- [1342422](reports/2021/1342422.md) Subdomain Takeover due to ████████ NS records at us-east4.37signals.com — basecamp — medium —  — Information Disclosure
-- [1307943](reports/2021/1307943.md) Privilege Escalation leads to trash other users comment without having admin rights. — basecamp — low —  — Privilege Escalation
-- [1485788](reports/2022/1485788.md) Improper Authentication via previous backup code login — basecamp — medium —  — Improper Authentication - Generic
-- [1372667](reports/2022/1372667.md) Able to steal bearer token from deep link — basecamp — high — $6,337 — Improper Authentication - Generic
-- [1456063](reports/2022/1456063.md) RCE via exposed JMX server on jabber.37signals.com/jabber.basecamp.com — basecamp — low — $100 — Deserialization of Untrusted Data
-- [1343300](reports/2022/1343300.md) com.basecamp.bc3 Webview Javascript Injection and JS bridge takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
-- [1710541](reports/2023/1710541.md) Arbitrary write in the application's data folder and arbitrary read of server's replies from 3rd party apps.  — basecamp — high —  — Path Traversal
-- [2107680](reports/2023/2107680.md) AWS keys and user cookie leakage via uninitialized memory leak in outdated librsvg version in Basecamp — basecamp — high — $8,868 — Information Disclosure
-- [2516732](reports/2024/2516732.md) Account takeover via insecure intent handling   — basecamp — medium —  — Deserialization of Untrusted Data
-- [2552879](reports/2024/2552879.md) Navgraph confusion allows any 3p app to send and read requests from the server at app.hey.com — basecamp — medium —  — Deserialization of Untrusted Data
-- [2553411](reports/2024/2553411.md) Path traversal in deeplink query parameter can expose any user's private info to a public directory (one click) — basecamp — medium —  — Path Traversal
-- [2521419](reports/2024/2521419.md) Stored XSS on trix editor version 2.1.1 — basecamp — high — $1,000 — Cross-site Scripting (XSS) - Stored
-- [2686225](reports/2025/2686225.md) Critical Data Breach - Big Data for all domains — basecamp — medium —  — 
-- [2819573](reports/2025/2819573.md) Mutation Based Stored XSS on Trix Editor version latest (2.1.8) — basecamp — critical —  — 
-- [3079738](reports/2025/3079738.md) Two click Account Takeover  — basecamp — high —  — Deserialization of Untrusted Data
-- [3329310](reports/2025/3329310.md) Improper bot-authentication allows to impersonate any user when sending messages in a room — basecamp — high — $2,000 — Improper Authentication - Generic
-- [3445890](reports/2025/3445890.md) Link unfurling calls out to arbitrary URLs and the private-network guard misses link-local addresses — basecamp — medium —  — Server-Side Request Forgery (SSRF)
-- [2012659](reports/2026/2012659.md) Spam & Clearance checks disabled with existing referenced Message-ID — basecamp — low — $250 — Improper Access Control - Generic
-- [3467641](reports/2026/3467641.md) Unauthenticated access to private files on app.fizzy.do via Active Storage URLs leads to information disclosure — basecamp — low — $100 — Insecure Direct Object Reference (IDOR)
-- [3543475](reports/2026/3543475.md) Improper Access Control in `fizzy.do` import flow allows cross-tenant ActionText reference resolution and data disclosure — basecamp — low —  — Improper Access Control - Generic
-- [3608199](reports/2026/3608199.md) DOM XSS in `fizzy.do` import filename preview enables one-click victim account takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
-- [3764217](reports/2026/3764217.md) Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity — basecamp — medium —  — Improper Access Control - Generic
-- [3581911](reports/2026/3581911.md) Stored XSS on Trix Editor version latest (2.1.16) - Sanitizer Bypass  — basecamp — low — $337 — Cross-site Scripting (XSS) - Stored
-- [3943339](reports/2026/3943339.md) One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML — basecamp — high —  — Cross-site Scripting (XSS) - Reflected
-- [3972760](reports/2026/3972760.md) Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow — basecamp — medium —  — Open Redirect
-- [4035023](reports/2026/4035023.md) Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses — basecamp — high —  — Improper Access Control - Generic
-- [3962925](reports/2026/3962925.md) Launchpad file read leaks production keys — basecamp — critical — $9,337 — Path Traversal
-- [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
-- [3999856](reports/2026/3999856.md) A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option — basecamp — high —  — Improper Access Control - Generic
-- [3979217](reports/2026/3979217.md)  Cross-account webhook takeover: PUT and DELETE on /<account>/webhooks/<id>.json reach another account's webhook — basecamp — high —  — Improper Authentication - Generic
-- [3955956](reports/2026/3955956.md) launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API  — basecamp — high —  — Improper Authentication - Generic
-- [4151790](reports/2026/4151790.md) Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev — basecamp — low —  — Information Disclosure
-- [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
-- [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
-- [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
 
 ## ibm (58)
 

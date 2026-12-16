@@ -1,6 +1,6 @@
 # Researcher index
 
-Last updated: 15 December 2026 (Africa/Lagos)
+Last updated: 16 December 2026 (Africa/Lagos).
 
 | Handle | Name (from profile) | Platforms | Focus | Evidence of consistency | Writeups / blogs |
 | --- | --- | --- | --- | --- | --- |

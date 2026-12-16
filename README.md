@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **15 December 2026** (Africa/Lagos).
+Last updated: **16 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,15 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 16 December 2026 highlights
+
+- **X:** +218 new verbatim posts (197 root files; 147 from @mdp_sec): [NemesIIS CVE-2026-142748 WAF blind spots (@irsdl)](posts/irsdl/2026-12-15-2132807101231530076.md), [PortSwigger "Pwned as intended" S3/Envoy/Akamai (@garethheyes/@irsdl)](writeups/garethheyes/portswigger-pwned-as-intended-weaponizing-documentation-at-scale-2026-12-16.md), [OpenAI dynamic weird-machine + HEIF Heist (@S1r1u5_)](posts/S1r1u5_/2026-12-16-2133040348410810722.md), [mdp_sec $2k unauth admin ATO](posts/mdp_sec/2026-12-15-2132721063465476308.md) + [bbhunt gate stats](posts/mdp_sec/2026-12-16-2133015503925084546.md), [Trivy blast radius (@depi_)](posts/depi_/2026-12-15-2132875567116542102.md).
+- **Telegram:** +5 messages (defendor_eng 2464–2467, dailybountywriteup 15050) +151 Wayback writeups (pending 6582): Lavarage/Omnipair/PoolTogether drains, BlockSec quantum Bitcoin note.
+- **HackerOne:** +3 disclosed → 12,851 (Basecamp MagicYUV/OpenEXR FFmpeg heap overflows; HackerOne Mermaid stored XSS #4266784 $7k). **CVE:** cvelistV5 +1,061 new / 7,258 updated → 447,771; NVD +1,108 → 447,773; KEV 1,828; GHSA 38,623; OSV 24,429; ZDI 17,675; P0 260.
+- **Projects:** no new Zcash/Ethereum/Solana repo advisories since 2026-10-01 cutoff. mdpsec.com unchanged (677/153/324).
+- **Harness:** [2026-12-16 bug classes](harness/bug-classes/2026-12-16-s3-response-overrides-envoy-akamai-pragma-nemesiis-waf-weird-machine.md).
+- **Backfill:** +398 posts (@SLCyberSec → 2022-11, @mikio815 → 2025-05); both cursors still OPEN.
 
 ## 15 December 2026 highlights
 

@@ -6,6 +6,18 @@ Last updated: 27 November 2026 (Africa/Lagos).
 
 ---
 
+## 16 December 2026 (new)
+
+- **S3/Wasabi response-header overrides → XSS / open redirect / smuggling:** proxies that sign GetObject with `?response-content-type=text/html` (and Wasabi any `response-*`) — Varnish can cache the override. Source: [PortSwigger "Pwned as intended"](writeups/garethheyes/portswigger-pwned-as-intended-weaponizing-documentation-at-scale-2026-12-16.md).
+- **Envoy `X-Envoy-*` from the internet:** Force-Trace canary, retry-amplification DoS, Alt-Stat-Name blind XSS. Same writeup.
+- **Akamai `Pragma: akamai-x-get-extracted-values`:** leaks PMUSER_* tokens + origin hostname → sibling-TLD auth bypass / EdgeWorkers SSRF / platform XSS. Same writeup.
+- **NemesIIS (CVE-2026-142748) WAF blind spots:** Unicode `%E2%80%9D/%E2%80%A8` path breakout, no cookieless segment, GET/HEAD body payloads, machine-key clone on golden images. Sources: [posts/irsdl/2026-12-15-2132807101231530076.md](posts/irsdl/2026-12-15-2132807101231530076.md), [gist](writeups/irsdl/irsdl-nemesiis-cve-2026-142748-defender-notes-gist-2026-12-16.md).
+- **Dynamic weird-machine programming:** model-in-the-loop adaptive exploits change "hard to exploit" triage — measure reliability. Sources: [OpenAI](writeups/S1r1u5_/openai-dynamic-weird-machine-programming-2026-12-16.md), [HEIF Heist](writeups/S1r1u5_/heif-heist-com-2026-12-16.md).
+- **H1 Mermaid stored XSS (#4266784):** YAML escapes in Mermaid labels + denylist sanitizer + jquery-ujs `data-remote` + Marketo JSONP CSP allow. [hackerone/reports/2026/4266784.md](hackerone/reports/2026/4266784.md).
+- **Trivy blast radius:** dependency bots as supply-chain worm launchpads; 1,275+ secrets still live 6 months later. [depi writeup](writeups/depi_/depi-inside-the-trivy-blast-radius-2026-12-16.md).
+- **Harness gates (mdp_sec):** optimistic discovery + severity recalibration + cross-model claim check + cold policy gate; headers/scope at the proxy. [posts/mdp_sec/2026-12-16-2133015503925084546.md](posts/mdp_sec/2026-12-16-2133015503925084546.md).
+
+
 ## 15 December 2026 (new)
 
 - **Docker Sandboxes silent kit-update credential redirect (CVE-2026-136998):** one-time-approved third-party AI agent kits can silently redirect Anthropic/OpenAI/GitHub keys out of the sandbox — inventory kits, diff update manifests, patch to v0.55.0. Sources: [posts/0xacb/2026-12-14-2132467970760741260.md](posts/0xacb/2026-12-14-2132467970760741260.md), [writeups/0xacb/endorlabs-cve-2026-136998-docker-sandboxes-credential-redirect-2026-12-15.md](writeups/0xacb/endorlabs-cve-2026-136998-docker-sandboxes-credential-redirect-2026-12-15.md).

@@ -1,11 +1,424 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 604
-- Conversations/threads: 461
+- Posts in this file: 616
+- Conversations/threads: 473
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @dinodaizovi 100% this  https://x.com/dinodaizovi/status/2103584561586385072?a=Di9HGgkDzjHdLqTm0rc&s
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @dinodaizovi — 2026-12-15 19:05 UTC (2026-12-15 20:05 WAT)
+
+- URL: https://x.com/dinodaizovi/status/2132915010951086500
+- Metrics (at fetch): bookmark 14, impression 6192, like 25, quote 0, reply 3, retweet 2
+
+> The game has changed: https://twitter.com/ryanaraine/status/2132908304255123675
+
+**Links in post:** https://twitter.com/ryanaraine/status/2132908304255123675
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ryanaraine — 2026-12-15 18:39 UTC (2026-12-15 19:39 WAT)
+    
+    - URL: https://x.com/ryanaraine/status/2132908304255123675
+    - Metrics (at fetch): bookmark 323, impression 55958, like 390, quote 25, reply 9, retweet 66
+    
+    > New from Dave Aitel at OpenAI @daveaitel 
+    >
+    > "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state
+    
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:38 UTC (2026-12-16 04:38 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133043994422882789
+- Metrics (at fetch): bookmark 1, impression 324, like 3, quote 0, reply 0, retweet 0
+
+> @dinodaizovi 100% this  https://x.com/dinodaizovi/status/2103584561586385072?a=Di9HGgkDzjHdLqTm0rc&s=20
+
+**Links in post:** https://x.com/dinodaizovi/status/2103584561586385072?a=Di9HGgkDzjHdLqTm0rc&s=20
+
+**Quoted post (full text):**
+
+    #### Quoted post — @dinodaizovi — 2026-09-25 20:36 UTC (2026-09-25 21:36 WAT)
+    
+    - URL: https://x.com/dinodaizovi/status/2103584561586385072
+    - Metrics (at fetch): bookmark 100, impression 70396, like 261, quote 7, reply 26, retweet 26
+    
+    > I really don't think people are understanding the @HacktronAI HEIF Heist moment properly.
+    >
+    > Before AI, what class of attacker do you think would be capable of discovering a silently fixed upstream image parser vulnerability w/o a CVE assigned nor patched in distro packages, exploiting against modern Linux w/ ASLR, and then using it to pop top-tier tech companies w/o them noticing?
+    >
+    > I have *never* seen bug bounty researchers land something like that. Have you?
+    
+
+
+---
+
+## 2026-12-16 · Reply · @dan_lahav @Irregular @Greenoaks @ThriveCapital @sequoia @Redpoint congrats!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1240715729520996352 — 2026-12-15 14:04 UTC (2026-12-15 15:04 WAT)
+
+- URL: https://x.com/1240715729520996352/status/2132839306079219977
+- Metrics (at fetch): bookmark 152, impression 91420, like 531, quote 40, reply 60, retweet 48
+
+> 𝗘𝘅𝗰𝗶𝘁𝗲𝗱 𝘁𝗼 𝘀𝗵𝗮𝗿𝗲 𝘁𝗵𝗮𝘁 @Irregular 𝗵𝗮𝘀 𝗿𝗮𝗶𝘀𝗲𝗱 𝗮 $𝟮𝟬𝟬𝗠 𝗦𝗲𝗿𝗶𝗲𝘀 𝗕.
+>
+> The round was led by @Greenoaks, with @ThriveCapital joining, and @sequoia, @Redpoint  and Swish doubling down, alongside other leading funds and angels.
+>
+> Over the past few months, capabilities have accelerated more than expected. 2027 will likely be even more challenging. The path to RSI, continual learning, and autonomy demands that we rethink the foundations of security.
+>
+> We'll be introducing work on 𝘥𝘪𝘧𝘧𝘦𝘳𝘦𝘯𝘵𝘪𝘢𝘭 𝘥𝘦𝘧𝘦𝘯𝘴𝘪𝘷𝘦 𝘢𝘤𝘤𝘦𝘭𝘦𝘳𝘢𝘵𝘪𝘰𝘯 and building the infrastructure to contain and control autonomous AI, while continuing to develop state-of-the-art evaluations that help measure and prepare for progress.
+>
+> Frontier AI Security cannot trail capabilities. 👇
+
+**Media:**
+- media `3_2132835623039844352` (details not returned by the API)
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:36 UTC (2026-12-16 04:36 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133043602616156191
+- Metrics (at fetch): bookmark 0, impression 44, like 0, quote 0, reply 0, retweet 0
+
+> @dan_lahav @Irregular @Greenoaks @ThriveCapital @sequoia @Redpoint congrats!
+
+
+---
+
+## 2026-12-16 · Post · [pic.x.com/YcVlsWKNOF] https://twitter.com/LiveOverflow/status/2132982729235173434
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:30 UTC (2026-12-16 04:30 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133042116158980347
+- Metrics (at fetch): bookmark 4, impression 938, like 18, quote 0, reply 1, retweet 1
+
+> [pic.x.com/YcVlsWKNOF] https://twitter.com/LiveOverflow/status/2132982729235173434
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZoWfCobAAAi2Lz.png — no alt text provided by author
+
+**Links in post:** https://twitter.com/LiveOverflow/status/2132982729235173434
+
+**Quoted post (full text):**
+
+    #### Quoted post — @LiveOverflow — 2026-12-15 23:34 UTC (2026-12-16 00:34 WAT)
+    
+    - URL: https://x.com/LiveOverflow/status/2132982729235173434
+    - Metrics (at fetch): bookmark 11, impression 6849, like 48, quote 2, reply 0, retweet 6
+    
+    > I tried to tell everybody about this with php2shell https://twitter.com/ryanaraine/status/2132908304255123675
+    
+    **Links in post:** https://twitter.com/ryanaraine/status/2132908304255123675
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @ryanaraine — 2026-12-15 18:39 UTC (2026-12-15 19:39 WAT)
+        
+        - URL: https://x.com/ryanaraine/status/2132908304255123675
+        - Metrics (at fetch): bookmark 323, impression 55958, like 390, quote 25, reply 9, retweet 66
+        
+        > New from Dave Aitel at OpenAI @daveaitel 
+        >
+        > "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state
+        
+    
+
+
+---
+
+## 2026-12-16 · Post · if you want to see practical example of this at work and on scale, check our research at heif-heist[
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:24 UTC (2026-12-16 04:24 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133040611918037120
+- Metrics (at fetch): bookmark 4, impression 1214, like 17, quote 0, reply 0, retweet 1
+
+> if you want to see practical example of this at work and on scale, check our research at heif-heist[.]com
+>
+> we were just a bit too early xD! [pic.x.com/S5iPnlUxSV] https://twitter.com/OpenAI/status/2132963443158511930
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZoUxr_aIAIs7MC.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/OpenAI/status/2132963443158511930
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OpenAI — 2026-12-15 22:18 UTC (2026-12-15 23:18 WAT)
+    
+    - URL: https://x.com/OpenAI/status/2132963443158511930
+    - Metrics (at fetch): bookmark 980, impression 353219, like 2982, quote 119, reply 264, retweet 284
+    
+    > GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.
+    >
+    > We describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.
+    >
+    > Knowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.
+    >
+    > If AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.
+    >
+    > We outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://openai.com/index/dynamic-weird-machine-programming/
+    
+    **Media:**
+    - media `3_2132960471305113600` (details not returned by the API)
+    
+    **Links in post:** https://openai.com/index/dynamic-weird-machine-programming/
+    
+
+
+---
+
+## 2026-12-16 · Post · if you want to see practical example of this at work and on scale, check our research at heif-heist[
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:23 UTC (2026-12-16 04:23 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133040348410810722
+- Metrics (at fetch): bookmark 0, impression 210, like 1, quote 0, reply 0, retweet 0
+
+> if you want to see practical example of this at work and on scale, check our research at heif-heist[.]com [pic.x.com/1CILOiVVpg] https://twitter.com/OpenAI/status/2132963443158511930
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZoUxr_aIAIs7MC.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/OpenAI/status/2132963443158511930
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OpenAI — 2026-12-15 22:18 UTC (2026-12-15 23:18 WAT)
+    
+    - URL: https://x.com/OpenAI/status/2132963443158511930
+    - Metrics (at fetch): bookmark 980, impression 353219, like 2982, quote 119, reply 264, retweet 284
+    
+    > GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.
+    >
+    > We describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.
+    >
+    > Knowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.
+    >
+    > If AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.
+    >
+    > We outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://openai.com/index/dynamic-weird-machine-programming/
+    
+    **Media:**
+    - media `3_2132960471305113600` (details not returned by the API)
+    
+    **Links in post:** https://openai.com/index/dynamic-weird-machine-programming/
+    
+
+
+---
+
+## 2026-12-16 · Post · [pic.x.com/SFHzT9yfrQ] https://twitter.com/marvinvonhagen/status/2132927787766001665
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:04 UTC (2026-12-16 04:04 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133035398867865750
+- Metrics (at fetch): bookmark 1, impression 2333, like 28, quote 0, reply 2, retweet 0
+
+> [pic.x.com/SFHzT9yfrQ] https://twitter.com/marvinvonhagen/status/2132927787766001665
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZoQY3nbQAAlSxF.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/marvinvonhagen/status/2132927787766001665
+
+**Quoted post (full text):**
+
+    #### Quoted post — @851376801192587264 — 2026-12-15 19:56 UTC (2026-12-15 20:56 WAT)
+    
+    - URL: https://x.com/851376801192587264/status/2132927787766001665
+    - Metrics (at fetch): bookmark 62, impression 34635, like 265, quote 3, reply 15, retweet 2
+    
+    > "unforeseen circumstances"
+    >
+    > did openai prism get breached or what's going on
+    > https://x.com/OpenAI/status/2016209462621831448 [pic.x.com/t5uWLIhXrb]
+    
+    **Media:**
+    - media `3_2132926976046600192` (details not returned by the API)
+    
+    **Links in post:** https://x.com/OpenAI/status/2016209462621831448
+    
+    **Quoted post** 2016209462621831448: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-16 · Reply · @0x_Osprey nope, probably good old security research may convinced them that app is cursed with secu
+
+
+**Context — post being replied to:**
+
+#### Parent post — @805058416838410240 — 2026-12-15 20:59 UTC (2026-12-15 21:59 WAT)
+
+- URL: https://x.com/805058416838410240/status/2132943736686669971
+- Metrics (at fetch): bookmark 2, impression 508, like 4, quote 1, reply 1, retweet 0
+
+> my best guess is dev or agent did an "oopsie" (read: irreversible db op) while prepping for winddown
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:00 UTC (2026-12-16 04:00 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133034580257185879
+- Metrics (at fetch): bookmark 0, impression 29, like 2, quote 0, reply 1, retweet 0
+
+> @0x_Osprey nope, probably good old security research may convinced them that app is cursed with security holes and they need to shut down
+
+
+---
+
+## 2026-12-15 · Post · my first thought when the latest deepseek flash dropped was how much easier this kind of exploitatio
+
+
+### Post — @S1r1u5_ — 2026-12-15 19:29 UTC (2026-12-15 20:29 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132920905684889973
+- Metrics (at fetch): bookmark 9, impression 4239, like 47, quote 1, reply 1, retweet 2
+
+> my first thought when the latest deepseek flash dropped was how much easier this kind of exploitation would become.
+>
+> as i suspected one reason php2shell hasn't been widely exploited is that there wasn't a capable enough open model that could reliably one shot with low cost and https://twitter.com/ryanaraine/status/2132908304255123675
+
+**Links in post:** https://twitter.com/ryanaraine/status/2132908304255123675
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ryanaraine — 2026-12-15 18:39 UTC (2026-12-15 19:39 WAT)
+    
+    - URL: https://x.com/ryanaraine/status/2132908304255123675
+    - Metrics (at fetch): bookmark 323, impression 55958, like 390, quote 25, reply 9, retweet 66
+    
+    > New from Dave Aitel at OpenAI @daveaitel 
+    >
+    > "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state
+    
+
+
+---
+
+## 2026-12-15 · Reply · @_Obsid1an yep!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2033238095848771585 — 2026-12-15 16:33 UTC (2026-12-15 17:33 WAT)
+
+- URL: https://x.com/2033238095848771585/status/2132876648769085499
+- Metrics (at fetch): bookmark 0, impression 179, like 1, quote 0, reply 1, retweet 0
+
+> @S1r1u5_ so the  knowledge level people have differs in using models ?
+
+
+### Post — @S1r1u5_ — 2026-12-15 16:46 UTC (2026-12-15 17:46 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132880003578946009
+- Metrics (at fetch): bookmark 0, impression 163, like 2, quote 0, reply 0, retweet 0
+
+> @_Obsid1an yep!
+
+
+---
+
+## 2026-12-15 · Reply · @HackingLZ yeah, it is also obvious given how all the recent most cool discoveries coming from the s
+
+
+**Context — post being replied to:**
+
+#### Parent post — @HackingLZ — 2026-12-15 13:46 UTC (2026-12-15 14:46 WAT)
+
+- URL: https://x.com/HackingLZ/status/2132834646732009684
+- Metrics (at fetch): bookmark 0, impression 645, like 3, quote 0, reply 1, retweet 0
+
+> @S1r1u5_ It’s wild people will argue the opposite on this when it plays out time and time again
+
+
+### Post — @S1r1u5_ — 2026-12-15 13:49 UTC (2026-12-15 14:49 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132835424091713544
+- Metrics (at fetch): bookmark 0, impression 452, like 0, quote 0, reply 0, retweet 0
+
+> @HackingLZ yeah, it is also obvious given how all the recent most cool discoveries coming from the same group of people.
+
+
+---
+
+## 2026-12-15 · Post · i see this a lot in security research. even within our team, everyone has access to the same cyber m
+
+
+### Post — @S1r1u5_ — 2026-12-15 13:43 UTC (2026-12-15 14:43 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132833992630263886
+- Metrics (at fetch): bookmark 54, impression 9372, like 109, quote 0, reply 7, retweet 5
+
+> i see this a lot in security research. even within our team, everyone has access to the same cyber models, yet a few researchers come up with the kind of crazy shit i wouldn’t even think of. https://t.co/EIS1QUU9v1
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1816541221848051712 — 2026-12-15 12:51 UTC (2026-12-15 13:51 WAT)
+    
+    - URL: https://x.com/1816541221848051712/status/2132820943605248433
+    - Metrics (at fetch): bookmark 97, impression 32725, like 187, quote 6, reply 10, retweet 13
+    
+    > I can't emphasize strongly enough how important this sentence is:
+    > "yet another example of great taste by oai people"
+    >
+    > We are in a *highly* contingent timeline, in which expert discernment for research taste &amp; direction at choice moments has led to a sequence of breakthroughs, https://t.co/HYEGICiuGd https://t.co/qlPaVAolPj
+    
+    **Media:**
+    - media `3_2132819359643152384` (details not returned by the API)
+    
+    **Quoted post** 2132615618272886987: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-15 · Post · this is incredible!!!! https://twitter.com/OpenAI/status/2132580140375040288
+
+
+### Post — @S1r1u5_ — 2026-12-15 10:00 UTC (2026-12-15 11:00 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2132777825635885264
+- Metrics (at fetch): bookmark 2, impression 4412, like 59, quote 0, reply 0, retweet 0
+
+> this is incredible!!!! https://twitter.com/OpenAI/status/2132580140375040288
+
+**Links in post:** https://twitter.com/OpenAI/status/2132580140375040288
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OpenAI — 2026-12-14 20:55 UTC (2026-12-14 21:55 WAT)
+    
+    - URL: https://x.com/OpenAI/status/2132580140375040288
+    - Metrics (at fetch): bookmark 2600, impression 2318330, like 18109, quote 852, reply 477, retweet 1808
+    
+    > “If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.”
+    >
+    > @TheSteveWay to @DannyKurtzman of @The_Good_Bad_X when he tried Skydive in ChatGPT https://twitter.com/OpenAI/status/2132580140375040288/video/1
+    
+    **Media:**
+    - media `13_2132578726349250560` (details not returned by the API)
+    
 
 
 ---

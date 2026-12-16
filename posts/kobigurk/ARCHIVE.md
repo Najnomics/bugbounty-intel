@@ -1,11 +1,24 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 167
-- Conversations/threads: 146
+- Posts in this file: 168
+- Conversations/threads: 147
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · No matter, they will only prove a slight delay
+
+
+### Post — @kobigurk — 2026-12-16 00:58 UTC (2026-12-16 01:58 WAT)
+
+- URL: https://x.com/kobigurk/status/2133003869831462925
+- Metrics (at fetch): bookmark 0, impression 411, like 0, quote 0, reply 0, retweet 0
+
+> No matter, they will only prove a slight delay
 
 
 ---

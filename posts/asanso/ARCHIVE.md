@@ -1,11 +1,57 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 207
-- Conversations/threads: 192
+- Posts in this file: 209
+- Conversations/threads: 194
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @cryptodavidw I feel me :)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @cryptodavidw — 2026-12-15 18:44 UTC (2026-12-15 19:44 WAT)
+
+- URL: https://x.com/cryptodavidw/status/2132909685460390058
+- Metrics (at fetch): bookmark 4, impression 3246, like 64, quote 0, reply 3, retweet 1
+
+> So basically if you don’t work at a frontier lab good luck having a career as a cryptanalyst
+
+
+### Post — @asanso — 2026-12-15 19:39 UTC (2026-12-15 20:39 WAT)
+
+- URL: https://x.com/asanso/status/2132923422799700167
+- Metrics (at fetch): bookmark 0, impression 241, like 2, quote 0, reply 0, retweet 0
+
+> @cryptodavidw I feel me :)
+
+
+---
+
+## 2026-12-15 · Reply · @n1ckler congrats!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1327575097 — 2026-12-15 16:16 UTC (2026-12-15 17:16 WAT)
+
+- URL: https://x.com/1327575097/status/2132872479915782480
+- Metrics (at fetch): bookmark 35, impression 58779, like 889, quote 21, reply 29, retweet 140
+
+> SHRINCS was assigned BIP 363
+
+
+### Post — @asanso — 2026-12-15 19:32 UTC (2026-12-15 20:32 WAT)
+
+- URL: https://x.com/asanso/status/2132921831145578949
+- Metrics (at fetch): bookmark 0, impression 243, like 1, quote 0, reply 0, retweet 0
+
+> @n1ckler congrats!
 
 
 ---

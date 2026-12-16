@@ -14,6 +14,16 @@ Compiled 11 Nov 2026 (WAT). Full verbatim post text lives under [`posts/irsdl/`]
 
 ## Key findings and analysis
 
+### NemesIIS (CVE-2026-142748) WAF blind spots + incident recovery — 16 Dec 2026
+
+- Post: https://x.com/irsdl/status/2132807101231530076 — verbatim: [`posts/irsdl/2026-12-15-2132807101231530076.md`](../posts/irsdl/2026-12-15-2132807101231530076.md)
+- Gist: [`writeups/irsdl/irsdl-nemesiis-cve-2026-142748-defender-notes-gist-2026-12-16.md`](../writeups/irsdl/irsdl-nemesiis-cve-2026-142748-defender-notes-gist-2026-12-16.md)
+- Exchange variant note: [`posts/irsdl/2026-12-15-2132805189090324689.md`](../posts/irsdl/2026-12-15-2132805189090324689.md)
+- **Bug class:** RCE / path confusion (ASP.NET Framework cookieless/path + Unicode quote/line-separator breakout into VB.NET preprocessor)
+- **Root cause:** Generated path string can be broken with `%E2%80%9D` / `%E2%80%A8`; no cookieless segment required; GET/HEAD bodies accepted; machine keys persist across golden-image clones
+- **How found / shared:** Public defender notes after patch window; WAF signature analysis
+- **Takeaways:** Probe Unicode encodings + GET-body payloads; rebuild (not just patch) if w3wp ran attacker code; rotate AutoGenKeys / validationKey+decryptionKey; Exchange OWA/ECP in scope of same family
+
 ### CVE-2026-105519 IIS/.NET post-patch analysis (High not Critical; WAF misses) — 15 Dec 2026
 
 - Post: https://x.com/irsdl/status/2132662999915573386 — verbatim: [`posts/irsdl/2026-12-15-2132662999915573386.md`](../posts/irsdl/2026-12-15-2132662999915573386.md)
@@ -28,6 +38,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 
 ## All captured posts (verbatim files)
 
+- 2026-12-15 — NemesIIS CVE-2026-142748 defender notes — [`posts/irsdl/2026-12-15-2132807101231530076.md`](../posts/irsdl/2026-12-15-2132807101231530076.md)
 - 2026-12-15 — CVE-2026-105519 IIS analysis (WAF misses) — [`posts/irsdl/2026-12-15-2132662999915573386.md`](../posts/irsdl/2026-12-15-2132662999915573386.md) · https://x.com/irsdl/status/2132662999915573386
 - 2026-11-04 — This feels like AI did all the research while the researcher was away, then published everything on GitHub and — [`posts/irsdl/2026-11-04-2118039406674076081.md`](../posts/irsdl/2026-11-04-2118039406674076081.md) · https://x.com/irsdl/status/2118039406674076081
 - 2026-11-03 — 371 articles and counting in 2026! 🚀 — [`posts/irsdl/2026-11-03-2117689463291977773.md`](../posts/irsdl/2026-11-03-2117689463291977773.md) · https://x.com/irsdl/status/2117689463291977773
@@ -37,6 +48,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 
 ## Writeups saved (full text)
 
+- [`writeups/irsdl/irsdl-nemesiis-cve-2026-142748-defender-notes-gist-2026-12-16.md`](../writeups/irsdl/irsdl-nemesiis-cve-2026-142748-defender-notes-gist-2026-12-16.md)
 - [`writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md`](../writeups/irsdl/irsdl-cve-2026-105519-iis-dotnet-analysis-gist-2026-12-15.md)
 - None fetched in this pass.
 

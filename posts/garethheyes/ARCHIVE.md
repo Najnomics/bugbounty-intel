@@ -1,11 +1,126 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 601
-- Conversations/threads: 528
+- Posts in this file: 606
+- Conversations/threads: 533
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Post · Prompt Brush runs on macOS 15 or later. The AI tools use your own Anthropic or OpenAI API key, and t
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @garethheyes — 2026-12-15 18:41 UTC (2026-12-15 19:41 WAT)
+
+- URL: https://x.com/garethheyes/status/2132908801179181133
+- Metrics (at fetch): bookmark 0, impression 200, like 0, quote 0, reply 0, retweet 0
+
+> Prompt Brush runs on macOS 15 or later. The AI tools use your own Anthropic or OpenAI API key, and the drawing tools work without one.
+>
+> Videos, docs and the download: https://promptbrush.co.uk/
+
+**Links in post:** https://promptbrush.co.uk/
+
+
+---
+
+## 2026-12-15 · Post · And the rest of the toolbox, on a lake at dusk.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @garethheyes — 2026-12-15 18:40 UTC (2026-12-15 19:40 WAT)
+
+- URL: https://x.com/garethheyes/status/2132908798872592584
+- Metrics (at fetch): bookmark 0, impression 284, like 0, quote 0, reply 1, retweet 0
+
+> And the rest of the toolbox, on a lake at dusk.
+>
+> A selection bites the moon into a crescent, the AI draws mountains inside a Pen outline, a boat is refined to have a red sail, and the Reflection tool mirrors it all in the water. https://twitter.com/garethheyes/status/2132908798872592584/video/1
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2132907696194023424/img/1um3CWrfasmJoVt8.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-15 · Post · It can design logos too.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @garethheyes — 2026-12-15 18:40 UTC (2026-12-15 19:40 WAT)
+
+- URL: https://x.com/garethheyes/status/2132908796351557849
+- Metrics (at fetch): bookmark 0, impression 122, like 0, quote 0, reply 1, retweet 0
+
+> It can design logos too.
+>
+> Eight marks in this one. Seven are built by hand from plain shapes: repeated round a centre, offset, woven, sliced with the Knife. The eighth the AI builds from a description.
+>
+> They all stay editable shapes and export as SVG. https://twitter.com/garethheyes/status/2132908796351557849/video/1
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2132907581110616064/img/WhjbLibxXxJB0PEj.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-15 · Post · I've made a Mac app: Prompt Brush, a vector drawing app where you show the AI what you want as well 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @garethheyes — 2026-12-15 18:40 UTC (2026-12-15 19:40 WAT)
+
+- URL: https://x.com/garethheyes/status/2132908793503822251
+- Metrics (at fetch): bookmark 3, impression 1259, like 14, quote 0, reply 3, retweet 0
+
+> I've made a Mac app: Prompt Brush, a vector drawing app where you show the AI what you want as well as telling it. It's on the Mac App Store now.
+>
+> Here's a campfire under a tree, made from a blank canvas: [pic.x.com/LNxx7QJK2L]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2132907416765251584/img/ojKdXFOLw5FlNwwA.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-15 · Post · Fantastic research! https://twitter.com/zakfedotkin/status/2132818360954220995
+
+
+### Post — @garethheyes — 2026-12-15 12:47 UTC (2026-12-15 13:47 WAT)
+
+- URL: https://x.com/garethheyes/status/2132819926356230485
+- Metrics (at fetch): bookmark 27, impression 3048, like 52, quote 0, reply 0, retweet 7
+
+> Fantastic research! https://twitter.com/zakfedotkin/status/2132818360954220995
+
+**Links in post:** https://twitter.com/zakfedotkin/status/2132818360954220995
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1151719984910995457 — 2026-12-15 12:41 UTC (2026-12-15 13:41 WAT)
+    
+    - URL: https://x.com/1151719984910995457/status/2132818360954220995
+    - Metrics (at fetch): bookmark 55, impression 6303, like 85, quote 4, reply 4, retweet 15
+    
+    > Who needs zero-days when you have vendor documentation? 
+    > See how seemingly harmless features can lead to DoS, platform-wide XSS, and full read/write access to cloud storage in my latest research:
+    > Pwned as Intended: Weaponizing Documentation at Scale 👇 [pic.x.com/HgaFA8YtGj]
+    
+    **Media:**
+    - media `13_2132818254489919488` (details not returned by the API)
+    
 
 
 ---

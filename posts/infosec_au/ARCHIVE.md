@@ -1,11 +1,36 @@
 # @infosec_au — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 255
-- Conversations/threads: 229
+- Posts in this file: 257
+- Conversations/threads: 230
 - Oldest post captured: 2015-07-16
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Thread · it’s going to get worse until it gets better! we are in the middle part of it getting worse. there w
+
+
+### Post — @infosec_au — 2026-12-15 10:15 UTC (2026-12-15 11:15 WAT)
+
+- URL: https://x.com/infosec_au/status/2132781470200787113
+- Metrics (at fetch): bookmark 127, impression 11573, like 218, quote 1, reply 5, retweet 24
+
+> it’s going to get worse until it gets better! we are in the middle part of it getting worse. there will be light at the end of the tunnel. basically what was in my blog from august. but i’m more confident about the “getting better” part now.
+>
+> https://shubs.io/frontier-class-vulnerabilities-it-gets-worse-before-it-maybe-gets-better/
+
+**Links in post:** https://shubs.io/frontier-class-vulnerabilities-it-gets-worse-before-it-maybe-gets-better/
+
+
+### Thread part 2 — @infosec_au — 2026-12-15 10:55 UTC (2026-12-15 11:55 WAT)
+
+- URL: https://x.com/infosec_au/status/2132791732471529968
+- Metrics (at fetch): bookmark 1, impression 1755, like 36, quote 0, reply 1, retweet 2
+
+> @mdp_sec the world is much bigger than your bug bounty reports
 
 
 ---

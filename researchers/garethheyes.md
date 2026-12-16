@@ -13,7 +13,15 @@ Compiled 11 Nov 2026 (WAT). Full verbatim post text lives under [`posts/garethhe
 | Evidence of valid finds | XSS research; Frag CSS exfil tool. |
 | Links | https://portswigger.net/research |
 
-## Key findings and analysis
+## Key findings
+### PortSwigger "Pwned as intended" (Zak Fedotkin) — quoted 15 Dec 2026
+
+- Post: [`posts/garethheyes/2026-12-15-2132819926356230485.md`](../posts/garethheyes/2026-12-15-2132819926356230485.md)
+- Full writeup: [`writeups/garethheyes/portswigger-pwned-as-intended-weaponizing-documentation-at-scale-2026-12-16.md`](../writeups/garethheyes/portswigger-pwned-as-intended-weaponizing-documentation-at-scale-2026-12-16.md)
+- **Bug classes:** S3/Wasabi response overrides; Envoy X-Envoy-* DoS/XSS; Akamai Pragma debug → EdgeWorkers SSRF → platform XSS; NetStorage R/W
+- **How found:** BigQuery header corpus → Param Miner → worker+validator AI agent loop (Ralph) + Burp MCP
+- **Takeaways:** documentation-as-attack-surface; two-agent validation with mandatory replay; human needed for impact after agent finds secret
+ and analysis
 
 ### XSS from a response header (Firefox XSLT via Link header)
 

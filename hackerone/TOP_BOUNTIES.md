@@ -130,6 +130,7 @@
 - [682442](reports/2019/682442.md) Git flag injection - Search API with scope 'blobs'  — gitlab — high — $7,000 — Command Injection - Generic
 - [130133](reports/2020/130133.md) Access to some Slack workspace metadata and settings available to unauthorized parties — slack — - — $7,000 — Improper Authentication - Generic
 - [3694007](reports/2026/3694007.md) Authenticated Elasticsearch Painless script execution via Query.search.sort_query on hackerone.com/graphql — security — high — $7,000 — Code Injection
+- [4266784](reports/2026/4266784.md) Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback — security — high — $7,000 — Cross-site Scripting (XSS) - Stored
 - [617543](reports/2021/617543.md) Arbitrary File Reading on Uber SSL VPN — uber — high — $6,500 — Plaintext Storage of a Password
 - [1372667](reports/2022/1372667.md) Able to steal bearer token from deep link — basecamp — high — $6,337 — Improper Authentication - Generic
 - [1258871](reports/2022/1258871.md) Exposed Cortex API at https://cortex-ingest.shopifycloud.com/ — shopify — medium — $6,300 — Misconfiguration
@@ -499,4 +500,3 @@
 - [927567](reports/2020/927567.md) Ability to publish a paid theme without purchasing it. — shopify — low — $2,000 — Improper Access Control - Generic
 - [953083](reports/2020/953083.md) Ability to publish a paid theme without purchasing it. — shopify — low — $2,000 — Improper Access Control - Generic
 - [981472](reports/2020/981472.md) Undocumented `fileCopy` GraphQL API — shopify — medium — $2,000 — Improper Access Control - Generic
-- [859333](reports/2020/859333.md) Stored XSS in group issue list — gitlab — medium — $2,000 — Cross-site Scripting (XSS) - Stored

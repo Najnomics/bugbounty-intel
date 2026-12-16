@@ -1,11 +1,59 @@
 # @brandon_shi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 74
-- Conversations/threads: 73
+- Posts in this file: 77
+- Conversations/threads: 75
 - Oldest post captured: 2021-06-04
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @ret2basic +200 for anthropic
+
+
+**Context — post being replied to:**
+
+#### Parent post — @ret2basic — 2026-12-16 04:59 UTC (2026-12-16 05:59 WAT)
+
+- URL: https://x.com/ret2basic/status/2133064386214605138
+- Metrics (at fetch): bookmark 0, impression 394, like 13, quote 0, reply 2, retweet 0
+
+> claude account got banned within 1 day after paying 200 bucks and passing cvp😇
+
+
+### Post — @brandon_shi — 2026-12-16 05:18 UTC (2026-12-16 06:18 WAT)
+
+- URL: https://x.com/brandon_shi/status/2133069277876134290
+- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
+
+> @ret2basic +200 for anthropic
+
+
+---
+
+## 2026-12-15 · Thread · TIL deepseek explicitly allows distillation of their own model: https://cdn.deepseek.com/policies/en
+
+
+### Post — @brandon_shi — 2026-12-15 06:16 UTC (2026-12-15 07:16 WAT)
+
+- URL: https://x.com/brandon_shi/status/2132721343351415117
+- Metrics (at fetch): bookmark 3, impression 1268, like 32, quote 0, reply 2, retweet 0
+
+> TIL deepseek explicitly allows distillation of their own model: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html
+>
+> actually goated
+
+**Links in post:** https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html
+
+
+### Thread part 2 — @brandon_shi — 2026-12-15 06:33 UTC (2026-12-15 07:33 WAT)
+
+- URL: https://x.com/brandon_shi/status/2132725763938107681
+- Metrics (at fetch): bookmark 0, impression 105, like 0, quote 0, reply 0, retweet 0
+
+> @jm33_m0 太伟大了 梁圣
 
 
 ---

@@ -1,11 +1,152 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 358
-- Conversations/threads: 267
+- Posts in this file: 362
+- Conversations/threads: 271
 - Oldest post captured: 2023-12-17
-- Newest post captured: 2026-12-13
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @Yongongx Whatever Tao writes isn’t Claude’s mathematical thinking.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2064581678568550400 — 2026-12-15 23:54 UTC (2026-12-16 00:54 WAT)
+
+- URL: https://x.com/2064581678568550400/status/2132987657844375564
+- Metrics (at fetch): bookmark 205, impression 64113, like 661, quote 19, reply 21, retweet 109
+
+> フィールズ賞受賞者のテレンス・タオが、数日かけて、Claude が「不変部分空間問題」に与えた5ページの反例証明を、35ページの論文に書き広げました。 https://t.co/xBzHYIxr8s
+
+**Media:**
+- media `3_2132987646750461952` (details not returned by the API)
+
+
+### Post — @lonelysloth_sec — 2026-12-16 05:47 UTC (2026-12-16 06:47 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133076572517409033
+- Metrics (at fetch): bookmark 0, impression 2, like 0, quote 0, reply 0, retweet 0
+
+> @Yongongx Whatever Tao writes isn’t Claude’s mathematical thinking.
+>
+> There’s no thinking going on. It’s search with statistical heuristics.
+>
+> Tao is adding his own original thinking bc there was no thinking at all in the original proof.
+
+
+---
+
+## 2026-12-15 · Reply · @rperezmarco @AnthropicAI I think the “obfuscated” is far better than the “meaningful” AI ones.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2603024598 — 2026-12-15 11:09 UTC (2026-12-15 12:09 WAT)
+
+- URL: https://x.com/2603024598/status/2132795115047416225
+- Metrics (at fetch): bookmark 6, impression 4678, like 73, quote 0, reply 11, retweet 4
+
+> In light of the latest Lean formalization from @AnthropicAI employees, I hope those who criticized the sharp distinction between "lean validation" and "proof" that I proposed are now reconsidering.
+>
+> The code has so far only been obfuscated. If someone produces one day a
+
+
+### Post — @lonelysloth_sec — 2026-12-15 20:26 UTC (2026-12-15 21:26 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2132935421181182301
+- Metrics (at fetch): bookmark 0, impression 122, like 0, quote 0, reply 0, retweet 1
+
+> @rperezmarco @AnthropicAI I think the “obfuscated” is far better than the “meaningful” AI ones.
+>
+> The reality is there is no thought process to it — because what produced it isnt a mind.
+>
+> All the names and explanations are plausible confabulations, not actual meaning.
+>
+> The only thing true is that this
+
+
+---
+
+## 2026-12-15 · Post · To all people freaking out about “AI” recovering handwriting from old videos.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-15 17:08 UTC (2026-12-15 18:08 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2132885554228580648
+- Metrics (at fetch): bookmark 0, impression 826, like 7, quote 0, reply 1, retweet 0
+
+> To all people freaking out about “AI” recovering handwriting from old videos.
+>
+> This has been possible for many years.
+>
+> I would be very surprised if NSA and their peers around the world hadn’t been doing it before the first ChatGPT was released. https://twitter.com/skalskip92/status/2132499277264105716
+
+**Links in post:** https://twitter.com/skalskip92/status/2132499277264105716
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2353861069 — 2026-12-14 15:33 UTC (2026-12-14 16:33 WAT)
+    
+    - URL: https://x.com/2353861069/status/2132499277264105716
+    - Metrics (at fetch): bookmark 5749, impression 2845725, like 14737, quote 404, reply 296, retweet 1026
+    
+    > I asked GPT-6.3 Astra to reconstruct Meghan Markle’s handwriting from a video recorded in 2019
+    >
+    > turns out this works on archival footage too https://twitter.com/skalskip92/status/2132499277264105716/video/1 https://twitter.com/i/status/2132156440534270400
+    
+    **Media:**
+    - media `13_2132499213917315072` (details not returned by the API)
+    
+    **Links in post:** https://twitter.com/i/status/2132156440534270400
+    
+    **Quoted post** 2132156440534270400: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-15 · Reply · @daveeyyy_ So instead of government using tax dollars to give people money they give tax dollars to 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1847539836481130496 — 2026-12-15 12:43 UTC (2026-12-15 13:43 WAT)
+
+- URL: https://x.com/1847539836481130496/status/2132818942951342334
+- Metrics (at fetch): bookmark 710, impression 1232389, like 915, quote 956, reply 998, retweet 85
+
+> Sam Altman: When Al takes jobs, don't just send people welfare checks give every person on Earth their own quota of Al compute so they can build with it or sell it for income.
+>
+> ​"I sort of like universal basic wealth better than universal basic income... What I would want is an https://t.co/Rf6G6K0sOd
+
+**Media:**
+- media `13_2132818638717452288` (details not returned by the API)
+
+
+### Post — @lonelysloth_sec — 2026-12-15 15:46 UTC (2026-12-15 16:46 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2132864780792897882
+- Metrics (at fetch): bookmark 0, impression 404, like 2, quote 0, reply 0, retweet 0
+
+> @daveeyyy_ So instead of government using tax dollars to give people money they give tax dollars to AI labs.
+>
+> Then maybe people use these tokens to make some money — but the AI labs are definitely making money already.
 
 
 ---

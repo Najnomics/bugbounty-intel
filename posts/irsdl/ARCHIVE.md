@@ -1,16 +1,142 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 668
-- Conversations/threads: 577
+- Posts in this file: 681
+- Conversations/threads: 583
 - Oldest post captured: 2010-05-25
 - Newest post captured: 2026-12-15
 
 
 ---
 
-## 2026-12-15 · Post · Now that most affected servers should be patched, I'm sharing my analysis of CVE-2026-105519 on IIS/
+## 2026-12-15 · Reply · @Parsamlm چرا نایی و غایی نیومدن اینجا؟ حتی جیسونشون هم بود
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1578921901484904448 — 2026-12-15 12:06 UTC (2026-12-15 13:06 WAT)
+
+- URL: https://x.com/1578921901484904448/status/2132809522527780910
+- Metrics (at fetch): bookmark 35, impression 17165, like 169, quote 4, reply 22, retweet 4
+
+> جدی جدی حال یه ایران بده :)))) https://t.co/NWc19aLLer https://t.co/CHbI6sGPRJ
+
+**Media:**
+- media `3_2132809517515575296` (details not returned by the API)
+- media `3_2132809517503062016` (details not returned by the API)
+
+**Quoted post** 2132507057513541932: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @irsdl — 2026-12-15 21:43 UTC (2026-12-15 22:43 WAT)
+
+- URL: https://x.com/irsdl/status/2132954820306948449
+- Metrics (at fetch): bookmark 0, impression 276, like 1, quote 0, reply 1, retweet 0
+
+> @Parsamlm چرا نایی و غایی نیومدن اینجا؟ حتی جیسونشون هم بود
+
+
+---
+
+## 2026-12-15 · Reply · @EFromeden https://x.com/irsdl/status/2132807101231530076 https://twitter.com/irsdl/status/213280710
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1621036683591294980 — 2026-12-15 15:28 UTC (2026-12-15 16:28 WAT)
+
+- URL: https://x.com/1621036683591294980/status/2132860243952493052
+- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 1, retweet 0
+
+> @irsdl Which post ?
+
+
+### Post — @irsdl — 2026-12-15 19:11 UTC (2026-12-15 20:11 WAT)
+
+- URL: https://x.com/irsdl/status/2132916584104825029
+- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, retweet 0
+
+> @EFromeden https://x.com/irsdl/status/2132807101231530076 https://twitter.com/irsdl/status/2132807101231530076
+
+**Links in post:** https://x.com/irsdl/status/2132807101231530076, https://twitter.com/irsdl/status/2132807101231530076
+
+**Quoted post (full text):**
+
+    #### Quoted post — @irsdl — 2026-12-15 11:56 UTC (2026-12-15 12:56 WAT)
+    
+    - URL: https://x.com/irsdl/status/2132807101231530076
+    - Metrics (at fetch): bookmark 34, impression 3854, like 54, quote 2, reply 1, retweet 13
+    
+    > NemesIIS (CVE-2026-142748) defender notes: WAF rules can miss working path variants, including those without cookieless segments. Inspect GET/HEAD bodies. Patch promptly. If w3wp.exe ran attacker code, rebuild and rotate exposed keys.
+    >
+    > https://gist.github.com/irsdl/8c70d681664a4f757003c79be3320487
+    >
+    > #AppSec #Defense
+    
+    **Links in post:** https://gist.github.com/irsdl/8c70d681664a4f757003c79be3320487
+    
+
+
+---
+
+## 2026-12-15 · Reply · @zakfedotkin @BSidesLondon Well you may find more issues if you look at it again 🫣🤣
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1151719984910995457 — 2026-12-15 15:37 UTC (2026-12-15 16:37 WAT)
+
+- URL: https://x.com/1151719984910995457/status/2132862712325558416
+- Metrics (at fetch): bookmark 0, impression 79, like 1, quote 0, reply 1, retweet 0
+
+> @irsdl @BSidesLondon Will do 🤣
+
+
+### Post — @irsdl — 2026-12-15 15:38 UTC (2026-12-15 16:38 WAT)
+
+- URL: https://x.com/irsdl/status/2132862964952670587
+- Metrics (at fetch): bookmark 0, impression 48, like 0, quote 0, reply 0, retweet 0
+
+> @zakfedotkin @BSidesLondon Well you may find more issues if you look at it again 🫣🤣
+
+
+---
+
+## 2026-12-15 · Post · I saw this talk at @BSidesLondon , thanks to @zakfedotkin and of course Akamai, we have some more in
+
+
+### Post — @irsdl — 2026-12-15 15:30 UTC (2026-12-15 16:30 WAT)
+
+- URL: https://x.com/irsdl/status/2132860745507655990
+- Metrics (at fetch): bookmark 6, impression 1172, like 8, quote 0, reply 1, retweet 0
+
+> I saw this talk at @BSidesLondon , thanks to @zakfedotkin and of course Akamai, we have some more interesting params/techniques to add to the arsenal. Review it if you haven't already. https://twitter.com/zakfedotkin/status/2132818360954220995
+
+**Links in post:** https://twitter.com/zakfedotkin/status/2132818360954220995
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1151719984910995457 — 2026-12-15 12:41 UTC (2026-12-15 13:41 WAT)
+    
+    - URL: https://x.com/1151719984910995457/status/2132818360954220995
+    - Metrics (at fetch): bookmark 55, impression 6303, like 85, quote 4, reply 4, retweet 15
+    
+    > Who needs zero-days when you have vendor documentation? 
+    > See how seemingly harmless features can lead to DoS, platform-wide XSS, and full read/write access to cloud storage in my latest research:
+    > Pwned as Intended: Weaponizing Documentation at Scale 👇 [pic.x.com/HgaFA8YtGj]
+    
+    **Media:**
+    - media `13_2132818254489919488` (details not returned by the API)
+    
+
+
+---
+
+## 2026-12-15 · Thread · Now that most affected servers should be patched, I'm sharing my analysis of CVE-2026-105519 on IIS/
+
+
+Tags (automatic): SSRF, AI-assisted hunting
 
 
 ### Post — @irsdl — 2026-12-15 02:24 UTC (2026-12-15 03:24 WAT)
@@ -22,6 +148,107 @@ _Generated 2026-12-15 from the X API (full-archive search + timeline). Every pos
 > https://gist.github.com/irsdl/a64fc4ae4cb51aa3a40c757bf686f911
 
 **Links in post:** https://gist.github.com/irsdl/a64fc4ae4cb51aa3a40c757bf686f911
+
+
+### Thread part 2 — @irsdl — 2026-12-15 07:14 UTC (2026-12-15 08:14 WAT)
+
+- URL: https://x.com/irsdl/status/2132736115769843897
+- Metrics (at fetch): bookmark 0, impression 405, like 1, quote 0, reply 1, retweet 0
+
+> @Darkfibr3 NemesIIS is insane, don't get me wrong. This second patch was also important but not as critical in my view unless I have missed something (which is possible but I also used AI to check my hypothesis 😶‍🌫️)
+
+
+### Thread part 3 — @irsdl — 2026-12-15 07:19 UTC (2026-12-15 08:19 WAT)
+
+- URL: https://x.com/irsdl/status/2132737207047700578
+- Metrics (at fetch): bookmark 0, impression 390, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Not sure what you mean Marius by "their own find". I was just trying to find the original issue for Dec10 patch. There might be other ways that I have missed. Waiting here to be proven wrong.
+
+
+### Thread part 4 — @irsdl — 2026-12-15 14:55 UTC (2026-12-15 15:55 WAT)
+
+- URL: https://x.com/irsdl/status/2132851942812504352
+- Metrics (at fetch): bookmark 0, impression 231, like 1, quote 0, reply 1, retweet 0
+
+> @stacksmasher I don't think they contradict each other.  What stands out to me is that WAFs are normally external, if you get into a corp by SSRF etc, you can deliver the payload and then it is internal and can crawl internally without WAFs. Even a link in an email can be enough 😣
+
+
+### Thread part 5 — @irsdl — 2026-12-15 14:56 UTC (2026-12-15 15:56 WAT)
+
+- URL: https://x.com/irsdl/status/2132852249122721926
+- Metrics (at fetch): bookmark 0, impression 105, like 0, quote 0, reply 0, retweet 0
+
+> @stacksmasher They are exploiting NemesIIS , if your server doesn't have the Dec. 8 patch, you don't have Dec 10 patch either
+
+
+### Thread part 6 — @irsdl — 2026-12-15 15:25 UTC (2026-12-15 16:25 WAT)
+
+- URL: https://x.com/irsdl/status/2132859715675668648
+- Metrics (at fetch): bookmark 0, impression 27, like 1, quote 0, reply 1, retweet 0
+
+> @EFromeden To be clear, that would not fully stop NemesIIS but it will stop this one. Please see my other tweet. Of course if you block just /.. or \.. then you were in a good position but it comes with false positives (better than a breach)
+
+
+### Thread part 7 — @irsdl — 2026-12-15 15:26 UTC (2026-12-15 16:26 WAT)
+
+- URL: https://x.com/irsdl/status/2132859942931664942
+- Metrics (at fetch): bookmark 0, impression 156, like 1, quote 0, reply 0, retweet 0
+
+> @techspence I agree, CVSS goes for the worst case scenarios.
+
+
+---
+
+## 2026-12-15 · Thread · NemesIIS (CVE-2026-142748) defender notes: WAF rules can miss working path variants, including those
+
+
+### Post — @irsdl — 2026-12-15 11:56 UTC (2026-12-15 12:56 WAT)
+
+- URL: https://x.com/irsdl/status/2132807101231530076
+- Metrics (at fetch): bookmark 34, impression 3854, like 54, quote 2, reply 1, retweet 13
+
+> NemesIIS (CVE-2026-142748) defender notes: WAF rules can miss working path variants, including those without cookieless segments. Inspect GET/HEAD bodies. Patch promptly. If w3wp.exe ran attacker code, rebuild and rotate exposed keys.
+>
+> https://gist.github.com/irsdl/8c70d681664a4f757003c79be3320487
+>
+> #AppSec #Defense
+
+**Links in post:** https://gist.github.com/irsdl/8c70d681664a4f757003c79be3320487
+
+
+### Thread part 2 — @irsdl — 2026-12-15 13:19 UTC (2026-12-15 14:19 WAT)
+
+- URL: https://x.com/irsdl/status/2132827789191512370
+- Metrics (at fetch): bookmark 0, impression 79, like 0, quote 0, reply 0, retweet 0
+
+> @fcerullo I agree. What they also forget about rebuild is they may clone a good copy which actually uses the same Machine Key seed (even if not in web .config)! They need to rotate it on their base copy and elsewhere too.
+
+
+---
+
+## 2026-12-15 · Reply · @testanull Also the payload can be a bit different there so WAFs might not catch it if they haven't 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @4011167475 — 2026-12-15 03:34 UTC (2026-12-15 04:34 WAT)
+
+- URL: https://x.com/4011167475/status/2132680777137877404
+- Metrics (at fetch): bookmark 134, impression 32461, like 405, quote 0, reply 14, retweet 43
+
+> Maybe you already know that Exchange also got affected by NemesIIS ;) [pic.x.com/0w7rPVcbQv]
+
+**Media:**
+- media `3_2132680565329661952` (details not returned by the API)
+
+
+### Post — @irsdl — 2026-12-15 11:49 UTC (2026-12-15 12:49 WAT)
+
+- URL: https://x.com/irsdl/status/2132805189090324689
+- Metrics (at fetch): bookmark 0, impression 855, like 1, quote 0, reply 0, retweet 0
+
+> @testanull Also the payload can be a bit different there so WAFs might not catch it if they haven't been configured properly. Also on Exchange I think we have form auth so the other CVE will be applicable too.
 
 
 ---

@@ -1,11 +1,80 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-15 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2296
-- Conversations/threads: 2211
+- Posts in this file: 2299
+- Conversations/threads: 2214
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-15
+
+
+---
+
+## 2026-12-15 · Reply · @PryvitKyle @kassandraETH yeah it's a tough call, imho the balance is _friction_, not permission. a 
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1522895134756585472 — 2026-12-15 18:09 UTC (2026-12-15 19:09 WAT)
+
+- URL: https://x.com/1522895134756585472/status/2132900804508205458
+- Metrics (at fetch): bookmark 0, impression 13, like 0, quote 0, reply 2, retweet 0
+
+> @pcaversaccio @kassandraETH It is wrong, I just don’t see a better option between maximum openness such that it becomes unuseful because the fraud rates are too high. Our push to be maximally open has come with an accepted tradeoff that we’re less threat resistant. How should we balance that better with AA?
+
+
+### Post — @pcaversaccio — 2026-12-15 18:31 UTC (2026-12-15 19:31 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132906311709020665
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 1, retweet 0
+
+> @PryvitKyle @kassandraETH yeah it's a tough call, imho the balance is _friction_, not permission. a gatekeeper can warn and delay but _never_ veto.
+
+
+---
+
+## 2026-12-15 · Reply · @PryvitKyle @kassandraETH i mean i see more shit daily than probably anyone else lol, but still i do
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1522895134756585472 — 2026-12-15 10:39 UTC (2026-12-15 11:39 WAT)
+
+- URL: https://x.com/1522895134756585472/status/2132787630429622760
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 1, retweet 0
+
+> @pcaversaccio @kassandraETH While I genuinely hate the idea of “protect the user from themselves” I’ve heard of way too much fraud that occurs in this way. It’s the reason people delegate responsibility to experts. No one really wants to be an expert in the latest methods scammers use except the specialists
+
+
+### Post — @pcaversaccio — 2026-12-15 10:51 UTC (2026-12-15 11:51 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132790741877580159
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 1, retweet 0
+
+> @PryvitKyle @kassandraETH i mean i see more shit daily than probably anyone else lol, but still i don't wanna make wallets gatekeepers because it's simply wrong
+
+
+---
+
+## 2026-12-15 · Reply · @PryvitKyle @kassandraETH so i think we're converging on the same principle, but i'd be careful not 
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1522895134756585472 — 2026-12-14 18:56 UTC (2026-12-14 19:56 WAT)
+
+- URL: https://x.com/1522895134756585472/status/2132550338674893309
+- Metrics (at fetch): bookmark 0, impression 34, like 1, quote 0, reply 1, retweet 0
+
+> @pcaversaccio @kassandraETH In terms of what I think would work is a safe modules design. So there’s standardized or custom non-standard authn and authz safe modules that can be registered. For basic SPHINCs sigs that’s a standard module. For our recursive ZKPs and &gt;=250 multisig it’s a custom module.
+
+
+### Post — @pcaversaccio — 2026-12-15 10:30 UTC (2026-12-15 11:30 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2132785481389891810
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 1, retweet 0
+
+> @PryvitKyle @kassandraETH so i think we're converging on the same principle, but i'd be careful not to conflate wallet-owned extensibility with user sovereignty. wallets as control points are exactly why authn/authz _must_ be user-replaceable modules, not wallet-owned. if i can't unilaterally swap, remove
 
 
 ---
