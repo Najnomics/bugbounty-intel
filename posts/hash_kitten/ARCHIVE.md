@@ -1,11 +1,42 @@
 # @hash_kitten — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 14
-- Conversations/threads: 13
+- Posts in this file: 15
+- Conversations/threads: 14
 - Oldest post captured: 2022-09-17
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · Gemini Titanium is by far the strongest model I have used for cyber. Absolutely shredded anything I 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @hash_kitten — 2026-12-16 23:25 UTC (2026-12-17 00:25 WAT)
+
+- URL: https://x.com/hash_kitten/status/2133342861924167874
+- Metrics (at fetch): bookmark 13, impression 4160, like 99, quote 0, reply 6, retweet 1
+
+> Gemini Titanium is by far the strongest model I have used for cyber. Absolutely shredded anything I threw at it, significantly better than anything else available https://t.co/QcQQsC7gYI
+
+**Quoted post (full text):**
+
+    #### Quoted post — @GoogleDeepMind — 2026-12-16 16:01 UTC (2026-12-16 17:01 WAT)
+    
+    - URL: https://x.com/GoogleDeepMind/status/2133231054593167371
+    - Metrics (at fetch): bookmark 1605, impression 854150, like 10987, quote 588, reply 445, repost 961
+    
+    > Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.
+    >
+    > It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. [pic.x.com/z1HuKxakms]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png — no alt text provided by author
+    
 
 
 ---

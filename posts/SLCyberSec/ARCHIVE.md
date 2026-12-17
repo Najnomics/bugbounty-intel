@@ -1,11 +1,24 @@
 # @SLCyberSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1045
-- Conversations/threads: 930
-- Oldest post captured: 2022-11-24
-- Newest post captured: 2026-12-15
+- Posts in this file: 1256
+- Conversations/threads: 1130
+- Oldest post captured: 2021-08-04
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · NSPM-19 gives federal agencies 30 days to inventory every internet-facing IT and OT system. The dead
+
+
+### Post — @SLCyberSec — 2026-12-16 15:38 UTC (2026-12-16 16:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/2133225247180456045
+- Metrics (at fetch): bookmark 0, impression 109, like 0, quote 0, reply 0, retweet 0
+
+> NSPM-19 gives federal agencies 30 days to inventory every internet-facing IT and OT system. The deadline is 10 January. Here's what it takes to hit it, and why a static asset register won't be enough: https://t.co/C3v85aPf0w #NSPM19 #Cybersecurity #FederalCybersecurity
 
 
 ---
@@ -16201,3 +16214,3549 @@ Tags (automatic): AI-assisted hunting
 
 **Media:**
 - photo: https://pbs.twimg.com/media/FiVa2d3WQAQuZJ8.jpg — no alt text provided by author
+
+
+---
+
+## 2022-11-24 · Thread · Following news last night that a "pro-Russian" group was responsible for a denial-of-service attack 
+
+
+### Post — @SLCyberSec — 2022-11-24 11:05 UTC (2022-11-24 12:05 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1595735299262648324
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 2
+
+> Following news last night that a "pro-Russian" group was responsible for a denial-of-service attack against the European Parliament's website, messages on Killnet's Telegram channel appear to confirm that the group is behind the attack (Thread) https://www.reuters.com/world/europe/pro-kremlin-group-says-responsible-cyberattack-eu-parliament-official-2022-11-23/
+
+**Links in post:** https://www.reuters.com/world/europe/pro-kremlin-group-says-responsible-cyberattack-eu-parliament-official-2022-11-23/
+
+
+### Thread part 2 — @SLCyberSec — 2022-11-24 11:06 UTC (2022-11-24 12:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1595735702251180034
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> The message in the screenshot below contains a link to an attack report and reads:
+>
+> ⚠️The official website of the European Parliament has been asleep for 4 hours 😴
+>
+> It can only be woken up with the "Western Collective Apology to Russia" [pic.x.com/mDlMkLaajN]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FiUw2VJXoAEk8ml.png — no alt text provided by author
+
+
+---
+
+## 2022-11-23 · Post · Have you heard of I2P? Our Co-Founder and CTO Dr. Gareth Owenson gives an overview of this darkweb 
+
+
+### Post — @SLCyberSec — 2022-11-23 10:46 UTC (2022-11-23 11:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1595368140904747009
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Have you heard of I2P? Our Co-Founder and CTO Dr. Gareth Owenson gives an overview of this #darkweb network, amid signs that cybercriminals may be taking an increased interest in #I2P as an alternative to #Tor: https://www.slcyber.io/blog/what-is-the-invisible-internet-project-i2p [pic.x.com/7IAA0z4W2U]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FiPiz4uWQAE0-Cy.jpg — alt text: "https://www.slcyber.io/blog/what-is-the-invisible-internet-project-i2p"
+
+**Links in post:** https://www.slcyber.io/blog/what-is-the-invisible-internet-project-i2p
+
+
+---
+
+## 2022-11-22 · Post · How do you convince leadership to invest in dark web threatintelligence? Our Co-Founder gave advice
+
+
+### Post — @SLCyberSec — 2022-11-22 15:20 UTC (2022-11-22 16:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1595074855510364160
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> How do you convince leadership to invest in dark web #threatintelligence? Our Co-Founder gave advice to #CISOs in a @TEISS Talk earlier this month. 
+>
+> Interest to find out more about #darkwebintelligence? Watch the full panel on demand: https://www.teiss.co.uk/teisstalk-on-demand/get-smart-how-top-cisos-are-maximising-their-threat-intelligence [pic.x.com/kHkYeTYaET]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1595074754305744897/pu/img/m-yOTni8cjJVM9gK.jpg — no alt text provided by author
+
+**Links in post:** https://www.teiss.co.uk/teisstalk-on-demand/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+
+
+---
+
+## 2022-11-21 · Thread · Which of these do you think is the most expensive item for sale on the dark web, according to Visual
+
+
+### Post — @SLCyberSec — 2022-11-21 11:00 UTC (2022-11-21 12:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1594646873247195138
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 2
+
+> Which of these do you think is the most expensive item for sale on the dark web, according to Visual Capitalist’s Dark Web Price Index 2022?
+
+
+### Thread part 2 — @SLCyberSec — 2022-11-21 11:01 UTC (2022-11-21 12:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1594647118832082952
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Curious to know the answer? Check here for the value of these products and more on the dark web (but only after voting!) https://www.visualcapitalist.com/cp/charted-the-dark-web-price-index-2022/
+
+**Links in post:** https://www.visualcapitalist.com/cp/charted-the-dark-web-price-index-2022/
+
+
+---
+
+## 2022-11-17 · Post · At ISS World North America today? Come and visit the team on Booth 3 to learn more about how dark we
+
+
+### Post — @SLCyberSec — 2022-11-17 16:22 UTC (2022-11-17 17:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1593278369940049923
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> At ISS World North America today? Come and visit the team on Booth 3 to learn more about how dark web investigation can help you turn the tables on criminals operating with impunity online.
+>
+> #darkwebinvestigation #darkwebintelligence #darkwebmonitoring #issworld [pic.x.com/iy7oI6crzl]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fhx2JvDWQAA73ht.jpg — no alt text provided by author
+
+
+---
+
+## 2022-11-14 · Post · How do you convince leadership to invest in dark web threatintelligence? Check out our co-founder's
+
+
+### Post — @SLCyberSec — 2022-11-14 10:46 UTC (2022-11-14 11:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1592106616807358464
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> How do you convince leadership to invest in dark web #threatintelligence? Check out our co-founder's response in the #teisstalk clip below 👇 
+>
+> Catch the full episode on demand @TEISS: https://www.teiss.co.uk/teisstalk-on-demand/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+>
+> #cybersecurity #darkwebintelligence #webinar [pic.x.com/89Acz1xUUc]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1592105936272998401/pu/img/EzeS2Sva3PFe0kxo.jpg — no alt text provided by author
+
+**Links in post:** https://www.teiss.co.uk/teisstalk-on-demand/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+
+
+---
+
+## 2022-11-10 · Post · Have you signed up for Beacon - our weekly email roundup of the latest darkweb and cybersecurity n
+
+
+### Post — @SLCyberSec — 2022-11-10 13:56 UTC (2022-11-10 14:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1590704930855456769
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Have you signed up for Beacon - our weekly email roundup of the latest #darkweb and #cybersecurity news? Provide just an email address in the link below to get insights straight from our #threatintelligence team directly to your inbox 📩:https://www.slcyber.io/page/beacon [pic.x.com/1SNoS8TgJB]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FhNRq6YXgAA-tlX.jpg — alt text: "https://www.slcyber.io/page/beacon "
+
+**Links in post:** https://www.slcyber.io/page/beacon
+
+
+---
+
+## 2022-11-09 · Post · Haven't found the time to read the NCSC's Annual Review? Take four minutes to read our five key tak
+
+
+### Post — @SLCyberSec — 2022-11-09 10:45 UTC (2022-11-09 11:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1590294481223692291
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Haven't found the time to read the #NCSC's Annual Review? Take four minutes to read our five key takeaways from the report, which covered everything from nation-state threats to emerging #cybersecurity trends: https://www.slcyber.io/blog/five-takeaways-from-the-ncsc-s-annual-review [pic.x.com/JGGub5ZqxU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FhHcVeGXoAI7ji8.jpg — alt text: "https://www.slcyber.io/blog/five-takeaways-from-the-ncsc-s-annual-review"
+
+**Links in post:** https://www.slcyber.io/blog/five-takeaways-from-the-ncsc-s-annual-review
+
+
+---
+
+## 2022-11-07 · Post · Attending ISS World North America in Washington next week? Don't miss two talks from our CTO on Wedn
+
+
+### Post — @SLCyberSec — 2022-11-07 16:53 UTC (2022-11-07 17:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1589662460134531075
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Attending ISS World North America in Washington next week? Don't miss two talks from our CTO on Wednesday November 16:
+>
+> - Track 4, 🕘9.10 am: Defeating the Tor Dark Web
+> - Track 5, 🕘3.15 pm: Using Threat Intelligence to Track Malicious Infrastructure
+>
+> https://eu1.hubs.ly/H025Dj50
+
+**Links in post:** https://eu1.hubs.ly/H025Dj50
+
+
+---
+
+## 2022-11-07 · Post · What is the modern day CISO prioritizing? 
+
+
+### Post — @SLCyberSec — 2022-11-07 14:31 UTC (2022-11-07 15:31 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1589626686081232896
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> What is the modern day #CISO prioritizing? 
+>
+> Our CTO Dr. Gareth Owenson explains the increased interest in #darkwebmonitoring in @IntelligentCISO, as #CISOs look to identify cybercriminals before they hit their network. 
+>
+> #cybersecurity #threatintelligence https://www.intelligentciso.com/2022/11/07/what-is-the-modern-day-ciso-prioritising-as-cyber-risks-continue-to-surge/
+
+**Links in post:** https://www.intelligentciso.com/2022/11/07/what-is-the-modern-day-ciso-prioritising-as-cyber-risks-continue-to-surge/
+
+
+---
+
+## 2022-11-04 · Post · Did you miss our CTO Dr. Gareth Owenson on teisstalk this week? Fear not, because you can catch the
+
+
+### Post — @SLCyberSec — 2022-11-04 10:42 UTC (2022-11-04 11:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1588481787193610245
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Did you miss our CTO Dr. Gareth Owenson on #teisstalk this week? Fear not, because you can catch the likely panel on gathering pre-attack #threatintelligence on demand on the @TEISS site 👇📺 
+>
+> #cybersecurity #webinars #infosecurity #infosec 
+>
+> https://www.teiss.co.uk/teisstalk-on-demand/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+
+**Links in post:** https://www.teiss.co.uk/teisstalk-on-demand/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+
+
+---
+
+## 2022-11-03 · Post · This week the NCSC released its Annual Review, a roundup of the nation-level cyberthreats it's hel
+
+
+### Post — @SLCyberSec — 2022-11-03 10:47 UTC (2022-11-03 11:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1588120555366006786
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> This week the #NCSC released its Annual Review, a roundup of the nation-level #cyberthreats it's helped the UK see off over the past year, and its predictions for the future. Read our CTO Dr. Gareth Owenson's take on the top 5 points for businesses: https://www.slcyber.io/blog/five-takeaways-from-the-ncsc-s-annual-review [pic.x.com/MGfRnkIesT]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FgojIycXkAAzobF.jpg — alt text: "https://www.slcyber.io/blog/five-takeaways-from-the-ncsc-s-annual-review"
+
+**Links in post:** https://www.slcyber.io/blog/five-takeaways-from-the-ncsc-s-annual-review
+
+
+---
+
+## 2022-11-02 · Post · Three good reasons that supplychaincybersecurity is a struggle:
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2022-11-02 12:28 UTC (2022-11-02 13:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1587783768546447364
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Three good reasons that #supplychaincybersecurity is a struggle:
+>
+> 1️⃣ Supply chains are complex
+> 2️⃣ You can't access to your suppliers’ systems
+> 3️⃣ You have to trust your suppliers
+>
+> Read our blog on how monitoring your suppliers' dark web exposure can help: https://www.slcyber.io/blog/using-dark-web-monitoring-for-supply-chain-cybersecurity [pic.x.com/Dv0hBVh8j1]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fgjw10tXwAI5q50.jpg — alt text: "https://www.slcyber.io/blog/using-dark-web-monitoring-for-supply-chain-cybersecurity"
+
+**Links in post:** https://www.slcyber.io/blog/using-dark-web-monitoring-for-supply-chain-cybersecurity
+
+
+---
+
+## 2022-11-01 · Post · Don't miss today's teissTalk webinar "how top CISOs are leveraging the dark web to gather pre-attac
+
+
+### Post — @SLCyberSec — 2022-11-01 12:16 UTC (2022-11-01 13:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1587418368239439873
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Don't miss today's #teissTalk webinar "how top CISOs are leveraging the dark web to gather pre-attack intelligence", featuring our CTO Dr. Gareth Owenson.
+>
+> 🕓 4pm GMT / 12pm ET. Sign up at the link 👇 @TEISS 
+>
+> https://www.teiss.co.uk/teisstalk/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+
+**Links in post:** https://www.teiss.co.uk/teisstalk/get-smart-how-top-cisos-are-maximising-their-threat-intelligence
+
+
+---
+
+## 2022-10-31 · Post · Happy Halloween from the Searchlight Security team 🎃! Strong showing from everyone participating in 
+
+
+### Post — @SLCyberSec — 2022-10-31 14:52 UTC (2022-10-31 15:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1587095155290640385
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Happy Halloween from the Searchlight Security team 🎃! Strong showing from everyone participating in the fancy dress competition in the UK office today 👻🧙🏻‍♀️💀
+>
+>  #teambuilding #team #teamculture [pic.x.com/1lFa94pDhl]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FgZ-n9dXEAERh98.jpg — no alt text provided by author
+
+
+---
+
+## 2022-10-31 · Post · Read about our dark web monitoring solution's "MSSP factor" in @msspalert. Last week we launched mul
+
+
+### Post — @SLCyberSec — 2022-10-31 09:59 UTC (2022-10-31 10:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1587021557989351424
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Read about our dark web monitoring solution's "MSSP factor" in @msspalert. Last week we launched multi-tenancy in DarkIQ, making it easier for MSSPs to manage all of their customer's profiles through one account. Read on: https://eu1.hubs.ly/H022w3v0 #MSSPs #cybersecurity #channel
+
+**Links in post:** https://eu1.hubs.ly/H022w3v0
+
+
+---
+
+## 2022-10-28 · Post · Our latest blog breaks down the challenges of supplychain cybersecurity as we launch multi-tenancy
+
+
+### Post — @SLCyberSec — 2022-10-28 14:18 UTC (2022-10-28 15:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1585999365520338944
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Our latest blog breaks down the challenges of #supplychain #cybersecurity as we launch multi-tenancy to help enterprises monitor the dark web exposure of their suppliers. Read on: https://www.slcyber.io/blog/using-dark-web-monitoring-for-supply-chain-cybersecurity
+>
+> #enterprisesecurity #supplychaincybersecurity #supplychainrisk [pic.x.com/hMGBno2BN0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FgKZ5o4XwAAPC2w.jpg — alt text: "https://www.slcyber.io/blog/using-dark-web-monitoring-for-supply-chain-cybersecurity"
+
+**Links in post:** https://www.slcyber.io/blog/using-dark-web-monitoring-for-supply-chain-cybersecurity
+
+
+---
+
+## 2022-10-28 · Post · Searchlight Security unveils new DarkIQ multi-tenancy feature to expand dark web monitoring to the s
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2022-10-28 09:59 UTC (2022-10-28 10:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1585934318890647552
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Searchlight Security unveils new DarkIQ multi-tenancy feature to expand dark web monitoring to the supply chain https://www.helpnetsecurity.com/2022/10/28/searchlight-security-darkiq/ via @helpnetsecurity 
+>
+> #supplychainsecurity #cybersecurity #darkwebmonitoring
+
+**Links in post:** https://www.helpnetsecurity.com/2022/10/28/searchlight-security-darkiq/
+
+
+---
+
+## 2022-10-27 · Post · Today we've launched multi-tenancy in our darkwebmonitoring platform, DarkIQ. Enterprises can now m
+
+
+### Post — @SLCyberSec — 2022-10-27 13:09 UTC (2022-10-27 14:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1585619726704713730
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Today we've launched multi-tenancy in our #darkwebmonitoring platform, DarkIQ. Enterprises can now monitor their #supplychain's dark web exposure and #MSSPs can manage customers without having to toggle through accounts. 
+>
+> Read the full press release: https://www.slcyber.io/news/searchlight-security-launches-new-multi-tenancy-capability-for-dark-web-monitoring-solution-darkiq [pic.x.com/8BKQaxUtET]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FgFArZRXEAIQQWo.jpg — alt text: "https://www.slcyber.io/news/searchlight-security-launches-new-multi-tenancy-capability-for-dark-web-monitoring-solution-darkiq"
+
+**Links in post:** https://www.slcyber.io/news/searchlight-security-launches-new-multi-tenancy-capability-for-dark-web-monitoring-solution-darkiq
+
+
+---
+
+## 2022-10-26 · Post · Did you know that Searchlight Security has a weekly roundup of dark web news and insights? Sign up f
+
+
+### Post — @SLCyberSec — 2022-10-26 14:17 UTC (2022-10-26 15:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1585274303922184194
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Did you know that Searchlight Security has a weekly roundup of dark web news and insights? Sign up for free to receive the latest cybersecurity news, dark web developments, and threat intelligence every Thursday→ https://www.slcyber.io/page/beacon 
+>
+> #cybersecurity #infosec #infosecnews [pic.x.com/6jpi1GF2sO]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FgAGgGrXoAcoNZh.jpg — alt text: "https://www.slcyber.io/page/beacon"
+
+**Links in post:** https://www.slcyber.io/page/beacon
+
+
+---
+
+## 2022-10-25 · Post · Don't miss next Tuesday's teissTalk on how top CISOs are gathering pre-attack intelligence from th
+
+
+### Post — @SLCyberSec — 2022-10-25 08:53 UTC (2022-10-25 09:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1584830482969071616
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 2, reply 0, retweet 0
+
+> Don't miss next Tuesday's #teissTalk on how top #CISOs are gathering pre-attack intelligence from the dark web, featuring our CTO Dr. Gareth Owenson, @Jenny_Radcliffe from @TEISS , Matt Gregory from Penguin Random House &amp; Leen van Dujn from KLM. 
+> Sign up: https://www.teiss.co.uk/teisstalk/get-smart---how-top-cisos-are-leveraging-the-dark-web-to-gather-pre-attack-intelligence
+
+**Links in post:** https://www.teiss.co.uk/teisstalk/get-smart---how-top-cisos-are-leveraging-the-dark-web-to-gather-pre-attack-intelligence
+
+
+---
+
+## 2022-10-24 · Post · “Seeing a client’s weaknesses from an adversary’s perspective is the best way to help protect an org
+
+
+### Post — @SLCyberSec — 2022-10-24 10:22 UTC (2022-10-24 11:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1584490442678497280
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> “Seeing a client’s weaknesses from an adversary’s perspective is the best way to help protect an organization." - Read our #casestudy with @AliasInfosec to find out how the consultancy is using our #darkwebmonitoring solution for its #securityassessments: https://t.co/gXnWCnroxc [pic.x.com/dPPEr4qYlh]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Ff09D7ZXoAEsDRk.jpg — alt text: "https://www.slcyber.io/files/reports/2022/10/Alias-Case-Study-v5.pdf"
+
+
+---
+
+## 2022-10-20 · Post · What if you could catch cybercriminals planning an attack a year before they strike? Watch our video
+
+
+### Post — @SLCyberSec — 2022-10-20 11:10 UTC (2022-10-20 12:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1583053035189972992
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> What if you could catch cybercriminals planning an attack a year before they strike? Watch our video to found out how a real #ransomware incident could have been spotted and stopped three times before the #cyberattack was executed 👇
+>
+> #ThreatIntelligence #darkwebintelligence [pic.x.com/rMa9uc9k1d]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1583052975416786944/pu/img/hqeLWl-pBgRL0sqt.jpg — no alt text provided by author
+
+
+---
+
+## 2022-10-19 · Post · Our CTO Dr. Gareth Owenson gave a keynote at the ecrimecongress Summit this morning about how you c
+
+
+### Post — @SLCyberSec — 2022-10-19 11:45 UTC (2022-10-19 12:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1582699470453542913
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Our CTO Dr. Gareth Owenson gave a keynote at the #ecrimecongress Summit this morning about how you can gather pre-attack #threatintelligence from the #darkweb. Missed the talk or want to find out more? Download a free copy of our report on the topic: https://t.co/rATZqErqge https://t.co/BRtrQvD8tf
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FfbgWJlXoAADMhO.jpg — no alt text provided by author
+
+
+---
+
+## 2022-10-19 · Post · Today we’re at the @eCrime_Congress Mid-Year Summit in London. Come by the stand to meet the team an
+
+
+### Post — @SLCyberSec — 2022-10-19 08:08 UTC (2022-10-19 09:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1582644734526300160
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 0, retweet 1
+
+> Today we’re at the @eCrime_Congress Mid-Year Summit in London. Come by the stand to meet the team and don’t miss our CTO Dr Gareth Owenson’s keynote on using the dark web to gather pre-attack intelligence at 9.40!
+>
+> #cybersecurity #events #team #darkwebintelligence #ecrimecongress https://t.co/LxLZEWrNyM
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Ffau_wDXwAEPiso.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/Ffau_wDX0AI1V2J.jpg — no alt text provided by author
+
+
+---
+
+## 2022-10-18 · Post · Our latest blog from @SkyWalkerSec looks at 3 critical national infrastructure (CNI) attacks that t
+
+
+### Post — @SLCyberSec — 2022-10-18 10:39 UTC (2022-10-18 11:39 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1582320368361930752
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Our latest blog from @SkyWalkerSec looks at 3 critical national infrastructure (#CNI) attacks that took place over a 2 week period in August to show how the war in Ukraine in translating into #cyberwarfare: https://t.co/Bw6gmCpU8T https://t.co/xcNIbkw2oP
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FfWH5FcXkAARGts.jpg — alt text: "https://www.slcyber.io/blog/critical-national-infrastructure-in-the-firing-line"
+
+
+---
+
+## 2022-10-17 · Post · Read about how cybersecurity consultancy @AliasInfosec is using our dark web intelligence to enhance
+
+
+### Post — @SLCyberSec — 2022-10-17 14:59 UTC (2022-10-17 15:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1582023420421685249
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Read about how cybersecurity consultancy @AliasInfosec is using our dark web intelligence to enhance its security assessment service in @ChannelVisionMg: https://t.co/uzqXsw6ZYN
+>
+> #cybersecurity #darkwebintelligence #cybersecurityservices
+
+
+---
+
+## 2022-10-17 · Post · On the dark web, what you don't know can hurt you. Read our report Executives Under Threat to find o
+
+
+### Post — @SLCyberSec — 2022-10-17 08:48 UTC (2022-10-17 09:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1581930127889682432
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> On the dark web, what you don't know can hurt you. Read our report Executives Under Threat to find out how you can identify when your leadership team is being targeted by cybercriminals online: https://t.co/3r2TSGaFtq
+>
+> #executivethreat #cybercrime #cybersecurityawarenessmonth https://t.co/MqZ0lIqeKO
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FfQk-6NXEAA2tID.jpg — alt text: "https://resources.slcyber.io/executives-under-threat"
+
+
+---
+
+## 2022-10-14 · Post · Our latest blog: @SkyWalkerSec looks at the recent spate of cyberattacks against CNI as the war in
+
+
+Tags (automatic): ZK
+
+
+### Post — @SLCyberSec — 2022-10-14 12:16 UTC (2022-10-14 13:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1580895406887927808
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Our latest blog: @SkyWalkerSec looks at the recent spate of #cyberattacks against #CNI as the war in Ukraine brings the existential threat to services like water supply systems, energy companies, and transport networks into stark reality: https://t.co/Bw6gmCI3n1 https://t.co/V8Dzm4n5Eg
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FfB2aDCXoAcsPri.jpg — alt text: "https://www.slcyber.io/blog/critical-national-infrastructure-in-the-firing-line"
+
+
+---
+
+## 2022-10-14 · Post · "Partnering with Searchlight means we can automate searches with access to clear, deep, and dark web
+
+
+### Post — @SLCyberSec — 2022-10-14 08:44 UTC (2022-10-14 09:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1580841858640801797
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> "Partnering with Searchlight means we can automate searches with access to clear, deep, and dark web sites, and present it back to our customers in a meaningful way.” Find out how @AliasInfosec is using #darkwebintelligence in @helpnetsecurity https://t.co/6GUR4tA0rC
+
+
+---
+
+## 2022-10-13 · Post · Thursday is new Searchlight Beacon day! Sign up here to get the latest dark web news and insights de
+
+
+### Post — @SLCyberSec — 2022-10-13 11:16 UTC (2022-10-13 12:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1580517794915160067
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Thursday is new Searchlight Beacon day! Sign up here to get the latest dark web news and insights delivered directly to your inbox at this time every week 📩: https://t.co/tLw9JqsFqV
+>
+> #cybersecuritynews #darkwebintelligence #threatintelligence https://t.co/Cw5gRpVmbV
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fe8gdP9XgAMqjWF.jpg — alt text: "https://www.slcyber.io/page/beacon"
+
+
+---
+
+## 2022-10-13 · Post · Happy to contribute to @TechInformed's Ransomware Special Report, published for CybersecurityAware
+
+
+### Post — @SLCyberSec — 2022-10-13 09:34 UTC (2022-10-13 10:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1580492190383415296
+- Metrics (at fetch): bookmark 0, impression 0, like 4, quote 0, reply 0, retweet 0
+
+> Happy to contribute to @TechInformed's #Ransomware Special Report, published for #CybersecurityAwarenessMonth. 
+>
+> Read the report for #ThreatIntelligence and insight on how ransomware groups operate on the dark web: https://t.co/bKfncwyixV
+
+
+---
+
+## 2022-10-12 · Post · Today we have announced our work with the cybersecurity consultancy @AliasInfosec, who uses our Da
+
+
+### Post — @SLCyberSec — 2022-10-12 13:01 UTC (2022-10-12 14:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1580181952661184517
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 2
+
+> Today we have announced our work with the #cybersecurity consultancy @AliasInfosec, who uses our #DarkWebIntelligence to enhance its #SecurityAssessment service and provide its clients with the "adversary's perspective". Read the full press release: https://t.co/Pp3a38a9KG https://t.co/uhEzn0yyda
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fe3uwB3XEAEKgwU.jpg — alt text: "https://www.slcyber.io/news/cybersecurity-consultancy-alias-gets-dark-web-threat-intelligence-boost-with-searchlight-security"
+
+
+---
+
+## 2022-10-12 · Post · Attending the e-Crime &amp; Cybersecurity Mid-Year Summit in London next Wednesday (19 October)? 
+
+
+### Post — @SLCyberSec — 2022-10-12 09:34 UTC (2022-10-12 10:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1580129883950153728
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Attending the e-Crime &amp; Cybersecurity Mid-Year Summit in London next Wednesday (19 October)? 
+>
+> Don't miss our CTO Dr Gareth Owenson's keynote and come by the Searchlight Security stand to find out how you can gather #ThreatIntelligence from the #darkweb
+>
+> https://t.co/QNOzIHE0Qa
+
+
+---
+
+## 2022-10-10 · Post · We helped the cybersecurity team of a healthcare organization identify personal details belonging t
+
+
+### Post — @SLCyberSec — 2022-10-10 11:25 UTC (2022-10-10 12:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1579433017051078657
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> We helped the #cybersecurity team of a healthcare organization identify personal details belonging to their CEO and his family, which had been leaked online. Download our report to find out how #darkwebintelligence can be used to combat #executivethreats: https://t.co/nEhrsYxKqY https://t.co/BkqhW6JmZJ
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FetF3UVWYAIVlNH.jpg — alt text: "https://www.slcyber.io/files/reports/2022/09/ExecutivesUnderThreat-Report-2022.pdf"
+
+
+---
+
+## 2022-10-06 · Post · Did you know that Searchlight Security has a weekly roundup of dark web news and insights? Sign up f
+
+
+### Post — @SLCyberSec — 2022-10-06 13:10 UTC (2022-10-06 14:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1578009795692736513
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 1, reply 0, retweet 1
+
+> Did you know that Searchlight Security has a weekly roundup of dark web news and insights? Sign up for free for all the latest cybersecurity news, dark web developments, and threat intelligence: https://t.co/tLw9JqsFqV 
+>
+> #darkwebintelligence #cybersecurityawarenessmonth https://t.co/bcABCNmlxL
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FeY3UuIWAAE5Aza.jpg — alt text: "https://www.slcyber.io/page/beacon"
+
+
+---
+
+## 2022-10-05 · Post · Are you attending the e-Crime &amp; Cybersecurity Mid-Year Summit in London this October? Don't miss
+
+
+### Post — @SLCyberSec — 2022-10-05 14:00 UTC (2022-10-05 15:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1577659875622010881
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Are you attending the e-Crime &amp; Cybersecurity Mid-Year Summit in London this October? Don't miss our CTO Dr. Gareth Owenson's keynote on using the dark web to gather pre-attack intelligence. Follow the link to find out more or sign up: https://t.co/QNOzIHVCeK 
+> @eCrime_Congress
+
+
+---
+
+## 2022-10-04 · Post · Executives are high profile targets for cybercriminals. Our latest blog from @robfitz87 looks at ex
+
+
+### Post — @SLCyberSec — 2022-10-04 16:06 UTC (2022-10-04 17:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1577329261173776385
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Executives are high profile targets for cybercriminals. Our latest blog from @robfitz87 looks at #executivethreats and how security teams identify when their business leaders are being targeted on the clear, deep, and dark web: https://t.co/KyMU4P4KvY https://t.co/DUx0IGLeGb
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FePMB-hWIAI1CZ9.jpg — alt text: "https://www.slcyber.io/blog/how-can-you-stop-executive-threats-with-dark-web-intelligence"
+
+
+---
+
+## 2022-10-03 · Post · Last week, the Russian ransomware gang BlackCat posted the details of US defense contractor to its 
+
+
+### Post — @SLCyberSec — 2022-10-03 13:59 UTC (2022-10-03 14:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1576935065509982209
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Last week, the Russian #ransomware gang BlackCat posted the details of US defense contractor to its victim blog. Searchlight Threat Intelligence Analyst Louise Ferrett spoke to @ClaudiaGlover6 from @techmonitorai about the situation. Read the full story: https://t.co/VJ9LAcHGom
+
+
+---
+
+## 2022-10-03 · Post · In 2021 a UK University suffered a major ransomware attack. Watch this video to find out how the ear
+
+
+### Post — @SLCyberSec — 2022-10-03 11:00 UTC (2022-10-03 12:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1576890027204046854
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> In 2021 a UK University suffered a major ransomware attack. Watch this video to find out how the early warning signs the attack could have been spotted on the dark web 👇
+>
+> #darkwebintelligence #threatintelligence #ransomwareattack #cyberattack #cybersecurityawarenessmonth https://t.co/6WD1iU8xnH
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1576889931607248897/pu/img/K0aeqhpM9gKxAhEX.jpg — no alt text provided by author
+
+
+---
+
+## 2022-09-30 · Post · This is a real Telegram post that the threat group LASPSUS$ put out earlier this year looking to rec
+
+
+### Post — @SLCyberSec — 2022-09-30 08:55 UTC (2022-09-30 09:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1575771316958863361
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 1
+
+> This is a real Telegram post that the threat group LASPSUS$ put out earlier this year looking to recruit employees 👇. As we come to the end to National Insider Threat Awareness Month #NITAM don't miss our blog on how you can spot an #insiderthreats: https://t.co/0bH5kbQsTG https://t.co/FnOeoazMRj
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fd5DbnJWQAEf2fp.png — no alt text provided by author
+
+
+---
+
+## 2022-09-28 · Post · On the dark web, what you don't know can hurt you. @robfitz87 looks at how executivethreats can be 
+
+
+### Post — @SLCyberSec — 2022-09-28 10:30 UTC (2022-09-28 11:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1575070548736212993
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 1, reply 0, retweet 0
+
+> On the dark web, what you don't know can hurt you. @robfitz87 looks at how #executivethreats can be identified by monitoring #darkweb forums, paste bins, and dox sites where business leader's data might have been leaked without them knowing about it: https://t.co/KyMU4P5ilw https://t.co/e6TccoIpWg
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdvGGZWX0AAnWNt.jpg — alt text: "https://www.slcyber.io/blog/how-can-you-stop-executive-threats-with-dark-web-intelligence"
+
+
+---
+
+## 2022-09-27 · Post · Louise Ferrett comments on the cybersecurity risk to luxury brands that hold the data of VIPs in @T
+
+
+### Post — @SLCyberSec — 2022-09-27 14:59 UTC (2022-09-27 15:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1574775869050175489
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Louise Ferrett comments on the #cybersecurity risk to luxury brands that hold the data of VIPs in @TEISS, after a #ransomware group allegedly leaked a 80GB file on the #darkweb containing the data of celebrities including David Attenborough and Tim Henman: https://t.co/4ptSoV6zmA
+
+
+---
+
+## 2022-09-27 · Post · Our Threat Intelligence Analyst Louise Ferrett gave more insight into the breach on https://t.co/lAC
+
+
+### Post — @SLCyberSec — 2022-09-27 12:57 UTC (2022-09-27 13:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1574745144288759808
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Our Threat Intelligence Analyst Louise Ferrett gave more insight into the breach on https://t.co/lACTUmGNpX to @TEISS - check out the full analysis: https://t.co/MXS77qKPSV
+
+
+---
+
+## 2022-09-23 · Post · “Cyber-criminals approach employees privately or even advertise that they are looking for employees 
+
+
+### Post — @SLCyberSec — 2022-09-23 15:53 UTC (2022-09-23 16:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1573339905446510592
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> “Cyber-criminals approach employees privately or even advertise that they are looking for employees in particular organizations" - Luke Walker, Senior Threat Intelligence Analyst at Searchlight speaks to @InfosecurityMag for #NITAM: https://t.co/WA5am56fhW by @InfosecurityMag
+
+
+---
+
+## 2022-09-23 · Post · SSO logs users in without having to enter a password, usually authenticating via a single identity s
+
+
+### Post — @SLCyberSec — 2022-09-23 12:42 UTC (2022-09-23 13:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1573291695881560065
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> SSO logs users in without having to enter a password, usually authenticating via a single identity such as a social media account. This is the latest in a series of breaches to bring SSO security to the forefront. In particular - the 2022 attack on SSO provider Okta. (3/3)
+
+
+---
+
+## 2022-09-23 · Post · If the database is legitimate, this is a significant breach as it's a very large sample of relativel
+
+
+### Post — @SLCyberSec — 2022-09-23 12:41 UTC (2022-09-23 13:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1573291448203714561
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> If the database is legitimate, this is a significant breach as it's a very large sample of relatively recent (2020) records. In addition to usernames, email addresses and passwords, 45m records also contain a single sign on (SSO) login. (2/3)
+
+
+---
+
+## 2022-09-23 · Post · A user with the alias “Data” has posted on a popular breach site selling 350 million records for use
+
+
+### Post — @SLCyberSec — 2022-09-23 12:40 UTC (2022-09-23 13:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1573291331459350529
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> A user with the alias “Data” has posted on a popular breach site selling 350 million records for users of https://t.co/lACTUmGfAp. https://t.co/lACTUmGfAp is a "question and answer" social network launched in Latvia in 2010 (1/3) https://t.co/FMgeIRBxGy
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdVz_2GXwAEj8QK.jpg — no alt text provided by author
+
+
+---
+
+## 2022-09-23 · Post · We're hiring for an Events Marketing Manager to curate our strategy for international conferences, 
+
+
+### Post — @SLCyberSec — 2022-09-23 10:09 UTC (2022-09-23 11:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1573253090454667264
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We're #hiring for an Events Marketing Manager to curate our strategy for international conferences, infosecurity trade shows, and run our own events and webinars. If you're a passionate event marketer please read on: https://eu1.hubs.ly/H01Q6YX0
+>
+> #marketingjobs #eventsjobs [pic.x.com/jVZ3N7a1Q9]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdVRWS6XEAE9lzM.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H01Q6YX0
+
+
+---
+
+## 2022-09-22 · Post · For National Insider Threat Awareness Month NATAM our @SkyWalkerSec spoke to @ReporterCoker at @Inf
+
+
+### Post — @SLCyberSec — 2022-09-22 13:37 UTC (2022-09-22 14:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572943076624142336
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> For National Insider Threat Awareness Month #NATAM our @SkyWalkerSec spoke to @ReporterCoker at @InfosecurityMag about how employees are recruited by cybercriminals, why #InsiderThreat is increasing, and how organizations can monitor and put a stop to it: https://www.infosecurity-magazine.com/news-features/preventing-recruitment-insider/
+
+**Links in post:** https://www.infosecurity-magazine.com/news-features/preventing-recruitment-insider/
+
+
+---
+
+## 2022-09-22 · Post · Latest in Iranian cyberattacks on Albania (via @philmuncaster at @InfosecurityMag): @CISAgov and the
+
+
+### Post — @SLCyberSec — 2022-09-22 09:25 UTC (2022-09-22 10:25 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572879661130043392
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Latest in Iranian cyberattacks on Albania (via @philmuncaster at @InfosecurityMag): @CISAgov and the @FBI have issued a joint alert outlining how state-backed actors executed the ransomware attack more than two years after gaining initial access https://www.infosecurity-magazine.com/news/iranian-hackers-albanian-networks/
+
+**Links in post:** https://www.infosecurity-magazine.com/news/iranian-hackers-albanian-networks/
+
+
+---
+
+## 2022-09-22 · Post · Our own Louise Ferrett spoke to @Info_Sec_Buzz about the possibility of LAPSUS$ being behind the cyb
+
+
+### Post — @SLCyberSec — 2022-09-22 08:59 UTC (2022-09-22 09:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572873332139204609
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Our own Louise Ferrett spoke to @Info_Sec_Buzz about the possibility of LAPSUS$ being behind the cyberattacks on #RockstarGames and Uber, as other cybercriminals suggest that the gang is behind the activity https://eu1.hubs.ly/H01Pv6F0
+
+**Links in post:** https://eu1.hubs.ly/H01Pv6F0
+
+
+---
+
+## 2022-09-21 · Post · Our threat intelligence analyst Louise Ferrett shared some insight on the RockstarGames attack with
+
+
+### Post — @SLCyberSec — 2022-09-21 13:41 UTC (2022-09-21 14:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572581898236596228
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Our threat intelligence analyst Louise Ferrett shared some insight on the #RockstarGames attack with @IT_SecGuru, as members of cybercriminal forums point the finger at LAPSUS$ https://twitter.com/IT_SecGuru/status/1572514922902454273
+
+**Links in post:** https://twitter.com/IT_SecGuru/status/1572514922902454273
+
+**Quoted post (full text):**
+
+    #### Quoted post — @531470180 — 2022-09-21 09:15 UTC (2022-09-21 10:15 WAT)
+    
+    - URL: https://x.com/531470180/status/1572514922902454273
+    - Metrics (at fetch): bookmark 1, impression 0, like 0, quote 1, reply 0, retweet 1
+    
+    > Earlier this week Rockstar, the publishers behind #GTA, announced that they had suffered a data leak. We asked #cybersecurity experts what they think.
+    >
+    > Read the full article:
+    > https://www.itsecurityguru.org/2022/09/21/experts-weigh-in-on-rockstar-gta-leak/
+    
+    **Links in post:** https://www.itsecurityguru.org/2022/09/21/experts-weigh-in-on-rockstar-gta-leak/
+    
+
+
+---
+
+## 2022-09-21 · Post · Breaches involving malicious insiders are on average 10 times larger. For National Insider Threat Aw
+
+
+### Post — @SLCyberSec — 2022-09-21 09:59 UTC (2022-09-21 10:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572525898829828096
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 1, retweet 2
+
+> Breaches involving malicious insiders are on average 10 times larger. For National Insider Threat Awareness Month we've answered common questions on #insiderthreat including how employees are recruited, why it is increasing, and how it can be spotted: https://www.slcyber.io/blog/how-can-you-spot-an-insider-threat-with-dark-web-intelligence [pic.x.com/a9QDC5KkMN]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdK5YTSWAAEYe5t.jpg — alt text: "https://www.slcyber.io/blog/how-can-you-spot-an-insider-threat-with-dark-web-intelligence"
+
+**Links in post:** https://www.slcyber.io/blog/how-can-you-spot-an-insider-threat-with-dark-web-intelligence
+
+
+---
+
+## 2022-09-20 · Thread · Users on cybercriminal forums are pointing to a member of LAPSUS$ as the perpetrator of the cyberatt
+
+
+### Post — @SLCyberSec — 2022-09-20 13:13 UTC (2022-09-20 14:13 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572212377998790659
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Users on cybercriminal forums are pointing to a member of LAPSUS$ as the perpetrator of the cyberattacks against Rockstar and Uber. For example, this post on Doxbin accuses the LAPSUS$ member known by the alias 'White' (1/3) [pic.x.com/PrrTdjw7je]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdGeS18WIAEO3Jp.png — no alt text provided by author
+
+
+### Thread part 2 — @SLCyberSec — 2022-09-20 13:15 UTC (2022-09-20 14:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572212975909437441
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> It goes without saying that attributions on cybercriminal forums should not be taken as concrete proof, especially since this user clearly harbors a grudge against White, originally doxxing them in January of this year (2/3) [pic.x.com/E1oVrPhonX]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdGfWDTXoAEdwo9.jpg — no alt text provided by author
+
+
+### Thread part 3 — @SLCyberSec — 2022-09-20 13:17 UTC (2022-09-20 14:17 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572213323520954368
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> However, the attacks on Rockstar and Uber do fit the pattern of the LAPSUS$ group's previous attacks, which focused on noteworthy targets and has previously included the gaming company EA. This means it is possible that the user on Doxbin is telling the truth. (3/3)
+
+
+---
+
+## 2022-09-20 · Thread · Is the leader of Lapsus$ behind the Uberbreach? Uber seem to think so. A post on Doxbin, as well as
+
+
+### Post — @SLCyberSec — 2022-09-20 08:56 UTC (2022-09-20 09:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572147665151959042
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Is the leader of Lapsus$ behind the #Uberbreach? Uber seem to think so. A post on Doxbin, as well as the owner of the cybercrime forum BreachForums are pointing the finger at the teenager as well. https://twitter.com/happygeek/status/1572121822740762624
+
+**Links in post:** https://twitter.com/happygeek/status/1572121822740762624
+
+**Quoted post (full text):**
+
+    #### Quoted post — @767362 — 2022-09-20 07:13 UTC (2022-09-20 08:13 WAT)
+    
+    - URL: https://x.com/767362/status/1572121822740762624
+    - Metrics (at fetch): bookmark 3, impression 0, like 24, quote 1, reply 2, retweet 0
+    
+    > By me @Forbes: As FBI investigates Uber and Rockstar Games breaches, one name keeps cropping up: the 16-year-old leader of Lapsus$.
+    >
+    > #infosec #uber #GTA6 #lapsus #TechNews
+    >
+    > https://www.forbes.com/sites/daveywinder/2022/09/20/fbi-probes-uber--gta-6-hacks-uk-teen-extortion-gang-leader-suspected/
+    
+    **Links in post:** https://www.forbes.com/sites/daveywinder/2022/09/20/fbi-probes-uber--gta-6-hacks-uk-teen-extortion-gang-leader-suspected/
+    
+
+
+### Thread part 2 — @SLCyberSec — 2022-09-20 09:48 UTC (2022-09-20 10:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572160728202870784
+- Metrics (at fetch): bookmark 1, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> This isn't the first time this member of Lapsus$ has been doxxed. In January 2022 a Doxbin post accused a teenager operating under the alias "White", ahead of the UK police arresting 7 teenagers in March. Download our free report for more info on Lapsus$: https://resources.slcyber.io/using-the-dark-web-for-pre-attack-intelligence [pic.x.com/37F55m6OpM]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdFqPWmXwAMe6vG.jpg — no alt text provided by author
+
+**Links in post:** https://resources.slcyber.io/using-the-dark-web-for-pre-attack-intelligence
+
+
+---
+
+## 2022-09-20 · Thread · Uber's latest statement on the cyberattack last week confirms that an attacker purchased a "contract
+
+
+### Post — @SLCyberSec — 2022-09-20 08:23 UTC (2022-09-20 09:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572139434568740866
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 1
+
+> Uber's latest statement on the cyberattack last week confirms that an attacker purchased a "contractor’s Uber corporate password on the dark web" and then used MFA prompt bombing to get the individual to provide them with access #uberhack #UberBreach  https://www.uber.com/newsroom/security-update/
+
+**Links in post:** https://www.uber.com/newsroom/security-update/
+
+
+### Thread part 2 — @SLCyberSec — 2022-09-20 08:27 UTC (2022-09-20 09:27 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1572140282912837633
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> This is an example of one of the many techniques criminals use to bypass MFA, which we outlined in our recent blog on why organizations can't ignore leaked corporate credentials on the dark web https://www.slcyber.io/blog/yes-company-credentials-on-the-dark-web-are-a-problem [pic.x.com/HXbReCIDwJ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FdFdDFGWYAEiPyM.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/blog/yes-company-credentials-on-the-dark-web-are-a-problem
+
+
+---
+
+## 2022-09-16 · Post · We are proud to support The National Child Protection Task Force in its mission help law enforcement
+
+
+### Post — @SLCyberSec — 2022-09-16 13:14 UTC (2022-09-16 14:14 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1570763039401713671
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> We are proud to support The National Child Protection Task Force in its mission help law enforcement bring an end to child exploitation and human trafficking online. Follow the links below to find out more: https://t.co/8iHO7RmnsA
+
+**Links in post:** https://t.co/8iHO7RmnsA
+
+**Quoted post** 1570428532211187712: not readable via the API (deleted, private, or withheld).
+
+
+---
+
+## 2022-09-16 · Post · An 18 year old has claimed to be behind a cyberattack effecting Uber. Check out the latest informati
+
+
+### Post — @SLCyberSec — 2022-09-16 08:29 UTC (2022-09-16 09:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1570691346415120389
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> An 18 year old has claimed to be behind a cyberattack effecting Uber. Check out the latest information on the breach from @happygeek @Forbes  https://www.forbes.com/sites/daveywinder/2022/09/15/has-uber-been-hacked-company-investigates-cybersecurity-incident-as-law-enforcement-alerted/?sh=2d77318615b4
+
+**Links in post:** https://www.forbes.com/sites/daveywinder/2022/09/15/has-uber-been-hacked-company-investigates-cybersecurity-incident-as-law-enforcement-alerted/?sh=2d77318615b4
+
+
+---
+
+## 2022-07-08 · Thread · Louise Ferrett, Threat Analyst at Searchlight Security, speaks to @BBCTech after a listing on a dar
+
+
+### Post — @SLCyberSec — 2022-07-08 16:35 UTC (2022-07-08 17:35 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1545446570908336129
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 1, reply 1, retweet 0
+
+> Louise Ferrett, Threat Analyst at Searchlight Security, speaks to @BBCTech after a listing on a #darkweb forum claims to be selling the data of 1 billion Chinese citizens stolen from the Shanghai National Police https://www.bbc.co.uk/news/technology-62097594
+
+**Links in post:** https://www.bbc.co.uk/news/technology-62097594
+
+
+### Thread part 2 — @SLCyberSec — 2022-09-15 11:53 UTC (2022-09-15 12:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1570380385875361794
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Update on this story: Bloomberg reports that hundreds of millions of records concerning Chinese citizens are being sold on the dark web marketplace Breach Forums in this wake of this initial leak in June https://www.bloomberg.com/news/articles/2022-09-15/record-chinese-cyber-breach-spurs-eruption-in-data-for-sale?leadSource=uverify%20wall
+
+**Links in post:** https://www.bloomberg.com/news/articles/2022-09-15/record-chinese-cyber-breach-spurs-eruption-in-data-for-sale?leadSource=uverify%20wall
+
+
+---
+
+## 2022-09-15 · Post · “The most sophisticated groups manage internal user interfaces and messaging channels so that they c
+
+
+### Post — @SLCyberSec — 2022-09-15 10:35 UTC (2022-09-15 11:35 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1570360667244224514
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 0, retweet 2
+
+> “The most sophisticated groups manage internal user interfaces and messaging channels so that they can rapidly fire off multiple attacks" - @robfitz87 spoke to @TechInformed for their feature on #ransomware groups and their #darkweb presence https://techinformed.com/ransomware-the-hackers-and-their-marketplace/
+
+**Links in post:** https://techinformed.com/ransomware-the-hackers-and-their-marketplace/
+
+
+---
+
+## 2022-09-14 · Post · DDoS attacks against UK financial institutions have surged since the war started in Ukraine, accordi
+
+
+### Post — @SLCyberSec — 2022-09-14 13:24 UTC (2022-09-14 14:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1570040906090266625
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> DDoS attacks against UK financial institutions have surged since the war started in Ukraine, according to data from the financial conduct authority. Via @philmuncaster @InfosecurityMag https://www.infosecurity-magazine.com/news/ddos-attacks-uk-firms-surge-during/
+
+**Links in post:** https://www.infosecurity-magazine.com/news/ddos-attacks-uk-firms-surge-during/
+
+
+---
+
+## 2022-09-14 · Post · In the past few weeks Nato has had to investigate two instances of sensitive military documents circ
+
+
+### Post — @SLCyberSec — 2022-09-14 09:01 UTC (2022-09-14 10:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1569974612758339585
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> In the past few weeks Nato has had to investigate two instances of sensitive military documents circulating on the #darkweb. Our latest blog looks at what we can learn from these cases: https://www.slcyber.io/blog/nato-tackles-military-documents-for-sale-on-the-dark-web [pic.x.com/rovroJobuI]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fcmrf1rWAAAoD8D.jpg — alt text: "https://www.slcyber.io/blog/nato-tackles-military-documents-for-sale-on-the-dark-web"
+
+**Links in post:** https://www.slcyber.io/blog/nato-tackles-military-documents-for-sale-on-the-dark-web
+
+
+---
+
+## 2022-09-13 · Post · The most sophisticated ransomware groups have distinct job roles: middle management, developers, pub
+
+
+### Post — @SLCyberSec — 2022-09-13 10:15 UTC (2022-09-13 11:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1569630790996180992
+- Metrics (at fetch): bookmark 0, impression 0, like 6, quote 0, reply 0, retweet 3
+
+> The most sophisticated ransomware groups have distinct job roles: middle management, developers, publicists, and negotiators - and outsource parts of the attack. Check out @TechInformed's #ransomware series, featuring #darkweb intel from our own @robfitz87 https://techinformed.com/ransomware-the-hackers-and-their-marketplace/
+
+**Links in post:** https://techinformed.com/ransomware-the-hackers-and-their-marketplace/
+
+
+---
+
+## 2022-08-12 · Thread · Our Threat Intelligence Analyst Louise Ferrett shares some insight with @happygeek on the Cisco bre
+
+
+### Post — @SLCyberSec — 2022-08-12 08:20 UTC (2022-08-12 09:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1558005442831335424
+- Metrics (at fetch): bookmark 0, impression 0, like 6, quote 2, reply 1, retweet 2
+
+> Our Threat Intelligence Analyst Louise Ferrett shares some insight with @happygeek on the #Cisco breach in @ForbesTech. They discuss the severity of the leak, the 'cred' Yanluowang might be trying to gain, and the link to LAPSUS$:
+>
+> https://t.co/gSHoaO1Krw
+
+
+### Thread part 2 — @SLCyberSec — 2022-09-12 08:23 UTC (2022-09-12 09:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1569240382759632896
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Latest in this story: Cisco Talos has updated its blog as Yanluowang "publishe[s] a list of file names from this security incident to the dark web". The company says its continues to see no impact to its business https://blog.talosintelligence.com/2022/08/recent-cyber-attack.html
+
+**Links in post:** https://blog.talosintelligence.com/2022/08/recent-cyber-attack.html
+
+
+---
+
+## 2022-09-08 · Post · Lazarus Group uses custom malware MagicRAT to conduct an espionage campaign against energy providers
+
+
+### Post — @SLCyberSec — 2022-09-08 13:34 UTC (2022-09-08 14:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1567868859943632896
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Lazarus Group uses custom malware MagicRAT to conduct an espionage campaign against energy providers in the US, Canada, and Japan. Via @TheRegister https://www.theregister.com/2022/09/08/lazarus_group_energy_firms_trade_secrets/
+
+**Links in post:** https://www.theregister.com/2022/09/08/lazarus_group_energy_firms_trade_secrets/
+
+
+---
+
+## 2022-09-08 · Thread · The FBI has warned that cybercriminal gangs are using residential proxies to bypass basic protection
+
+
+### Post — @SLCyberSec — 2022-09-08 10:56 UTC (2022-09-08 11:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1567829103704772613
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> The FBI has warned that cybercriminal gangs are using residential proxies to bypass basic protections and conduct large-scale credential stuffing attacks. Via @BleepinComputer:  https://www.bleepingcomputer.com/news/security/fbi-warns-of-residential-proxies-used-in-credential-stuffing-attacks/
+
+**Links in post:** https://www.bleepingcomputer.com/news/security/fbi-warns-of-residential-proxies-used-in-credential-stuffing-attacks/
+
+
+### Thread part 2 — @SLCyberSec — 2022-09-08 11:08 UTC (2022-09-08 12:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1567832233834123265
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Our last blog looked at why credentials leaked on the dark web are a problem for exactly this reason. If hackers are determined enough they will find a way to bypass security such as blocklists and MFA. Read on: https://www.slcyber.io/blog/yes-company-credentials-on-the-dark-web-are-a-problem [pic.x.com/bbqZnhGNA2]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FcIPB0ZWYAEOUxt.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/blog/yes-company-credentials-on-the-dark-web-are-a-problem
+
+
+---
+
+## 2022-09-07 · Post · We are proud to support the National Child Protection Task Force (@NCPTF8) in its mission to help la
+
+
+### Post — @SLCyberSec — 2022-09-07 13:55 UTC (2022-09-07 14:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1567511985750695939
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We are proud to support the National Child Protection Task Force (@NCPTF8) in its mission to help law enforcement investigate and prosecute child exploitation cases.
+>
+> Visit our website http://www.slcyber.io to find out more about our dark web investigation products. https://t.co/ymrPdyFr1n
+
+**Links in post:** http://www.slcyber.io
+
+**Quoted post** 1565357313908785153: not readable via the API (deleted, private, or withheld).
+
+
+---
+
+## 2022-09-06 · Post · ...and what his day-to-day role looks like as a Senior Developer at Searchlight https://t.co/a6crD05
+
+
+### Post — @SLCyberSec — 2022-09-06 13:46 UTC (2022-09-06 14:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1567147221786791936
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> ...and what his day-to-day role looks like as a Senior Developer at Searchlight https://t.co/a6crD05jqp
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fb-f59PXgAcW2PJ.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/Fb-f63HWYAIUZAC.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/Fb-f7dvWYAERT-q.jpg — no alt text provided by author
+
+
+---
+
+## 2022-09-06 · Post · The next team member to feature in our Employee Spotlight series is David, a Senior Developer at Sea
+
+
+### Post — @SLCyberSec — 2022-09-06 13:45 UTC (2022-09-06 14:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1567146937844908032
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> The next team member to feature in our Employee Spotlight series is David, a Senior Developer at Searchlight who has been with us for three years. 
+>
+> Click through to see how Die Hard 4.0 played an unlikely role in setting off his passion for coding (cont...) https://t.co/7voAR1re4I
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fb-fJkfXkAA9b6W.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/Fb-fKSPXEAIqKAE.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/Fb-fLT4X0AEhqv8.jpg — no alt text provided by author
+
+
+---
+
+## 2022-09-05 · Post · Our latest report takes a real life cyberattack against a UK university and uses DarkWebIntelligenc
+
+
+### Post — @SLCyberSec — 2022-09-05 10:07 UTC (2022-09-05 11:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1566729604999614465
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Our latest report takes a real life cyberattack against a UK university and uses #DarkWebIntelligence to plot the actions of the cybercriminals in the year leading up to the attack. Click the link to download a free copy: https://t.co/oLmzl2LMQT
+>
+> #cyberattack #threatintelligence https://t.co/Yk2hjdMkw8
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fb4kRefXwAElw8H.jpg — no alt text provided by author
+
+
+---
+
+## 2022-09-02 · Post · Organizations are anxious about their risk exposure on the dark web but some don't have the resource
+
+
+### Post — @SLCyberSec — 2022-09-02 10:08 UTC (2022-09-02 11:08 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1565642691358216193
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Organizations are anxious about their risk exposure on the dark web but some don't have the resource to investigate themselves. MSSPs can help. Read our blog to find out how: https://t.co/x8nE8ZaXCE #MSSPs #DarkWebInvestigation #DarkWebMonitoring https://t.co/eu81OPgtAe
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FbpHuv8WIAA3UyO.jpg — no alt text provided by author
+
+
+---
+
+## 2022-09-01 · Post · Read our CTO Dr Gareth Owenson's article in Professional Security Magazine, which uses dark web inte
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2022-09-01 07:59 UTC (2022-09-01 08:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1565248087874015232
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Read our CTO Dr Gareth Owenson's article in Professional Security Magazine, which uses dark web intelligence from supply chain attacks to show how companies gain visibility into the external threat profile of their suppliers:
+>
+> https://t.co/32mLcXluZG @profsecmag
+
+
+---
+
+## 2022-08-31 · Post · Is MFA enough to render company emails addresses and passwords leaked on the dark web redundant? In 
+
+
+### Post — @SLCyberSec — 2022-08-31 11:15 UTC (2022-08-31 12:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1564934950427688962
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Is MFA enough to render company emails addresses and passwords leaked on the dark web redundant? In short, no. 
+>
+> Our latest blog looks at recent #MFA bypass attacks that prove credentials on the dark web can't be ignored: https://t.co/MtCzlEfdpB https://t.co/AgAYoynUL5
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FbfDzDRXwAArdAc.jpg — no alt text provided by author
+
+
+---
+
+## 2022-08-30 · Post · How can you stop attackers earlier in the cyberkillchain? 
+
+
+### Post — @SLCyberSec — 2022-08-30 11:51 UTC (2022-08-30 12:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1564581573520986114
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 1, reply 0, retweet 0
+
+> How can you stop attackers earlier in the #cyberkillchain? 
+>
+> Download a free copy of our latest report to find out how #darkwebintelligence can be used to disrupt cybercriminals’ operations *before* they reach the network: https://t.co/PYh7PGs6Kl https://t.co/hksD7oSMLm
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FbaCiG0XkAgcQHq.jpg — alt text: "https://resources.slcyber.io/shifting-left-in-the-cyber-kill-chain"
+
+
+---
+
+## 2022-08-25 · Post · We know from our MSSP partners that their customers are increasingly asking them for insight into t
+
+
+### Post — @SLCyberSec — 2022-08-25 09:44 UTC (2022-08-25 10:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1562737725408653313
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> We know from our #MSSP partners that their customers are increasingly asking them for insight into the dark web. Read our latest blog to find out how #MSSPs can enhance their services with #darkwebintelligence: https://t.co/der5mvBzxF
+>
+> #pentesting #securityaudit #managedsecurity https://t.co/UkMy5qVkRw
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fa_1evRWYAAWjW0.jpg — alt text: "https://www.slcyber.io/blog/the-value-of-dark-web-intelligence-for-mssps"
+
+
+---
+
+## 2022-08-24 · Post · Two ransomware groups, two vastly different communication strategies. This blog explores what LAPSU
+
+
+### Post — @SLCyberSec — 2022-08-24 13:57 UTC (2022-08-24 14:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1562438995145297921
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Two #ransomware groups, two vastly different communication strategies. This blog explores what LAPSUS$'s abrasive Telegram messages and DarkSide's "professional" dark web communications machine taught the threat intel community:  https://t.co/V9nnxyFHqi https://t.co/48buyhuVhg
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Fa7l5itWQAAe7DW.jpg — no alt text provided by author
+
+
+---
+
+## 2022-08-23 · Post · School friends who went into security and defense, and developed a shared passion for doing social g
+
+
+### Post — @SLCyberSec — 2022-08-23 13:23 UTC (2022-08-23 14:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1562068119702700032
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 0
+
+> School friends who went into security and defense, and developed a shared passion for doing social good - Read about how our co-founders Ben Jones and Dr Gareth Owenson set about creating Searchlight Security in @IT_SecGuru  https://t.co/AK6zGKHZFy
+
+
+---
+
+## 2022-08-22 · Post · How have threat groups like LAPSUS$, DarkSide and Sandworm gone about planning their most notorious 
+
+
+### Post — @SLCyberSec — 2022-08-22 10:04 UTC (2022-08-22 11:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1561655656624578560
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> How have threat groups like LAPSUS$, DarkSide and Sandworm gone about planning their most notorious attacks? Download a free copy of our report, which shows how the pre-attack actions of cybercriminals can be monitored on the dark web: https://t.co/9wjIstore7 #ThreatIntelligence https://t.co/2N0tgmR9nj
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FawdfNvXEAYDH-A.jpg — alt text: "https://bit.ly/3A2UmnT"
+
+
+---
+
+## 2022-08-19 · Post · It sounds strange, but sometimes threat groups in the dark web *want* to be seen. In our latest blog
+
+
+### Post — @SLCyberSec — 2022-08-19 11:32 UTC (2022-08-19 12:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1560590445742215169
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> It sounds strange, but sometimes threat groups in the dark web *want* to be seen. In our latest blog, we look at LAPSUS$ and DarkSide's historic dark web presence to show what you can learn from an threat group's comms strategy: https://t.co/V9nnxyWKsi
+>
+> #ransomware #threatintel https://t.co/r13xvoMTTA
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FahQD6kVQAAyLDU.jpg — no alt text provided by author
+
+
+---
+
+## 2022-08-18 · Post · Download a free copy of our report, "Using the Dark Web for Pre-Attack Intelligence", which uses rea
+
+
+### Post — @SLCyberSec — 2022-08-18 13:50 UTC (2022-08-18 14:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1560262838999953409
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 1, reply 0, retweet 0
+
+> Download a free copy of our report, "Using the Dark Web for Pre-Attack Intelligence", which uses real #threatintelligence on some of the most notorious cyberattacks to demonstrate how the early warning signs of attack can be spotted on the dark web: https://t.co/9wjIst6PPx https://t.co/mv5E8rqHUR
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FacqtFwUsAEnwCa.jpg — alt text: "https://bit.ly/3A2UmnT"
+
+
+---
+
+## 2022-08-16 · Post · Interestingly, just two weeks ago another threat group - LockBit - misattributed a leak that it fals
+
+
+### Post — @SLCyberSec — 2022-08-16 13:53 UTC (2022-08-16 14:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1559538761410744322
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Interestingly, just two weeks ago another threat group - LockBit - misattributed a leak that it falsely claimed was data from the the Italian Revenue Agency. Our threat intel team looked into that case in depth on our blog https://t.co/xMPtTLki2c
+
+
+---
+
+## 2022-08-16 · Post · The timing capitalizes on the publics' concerns during a drought in the UK. In this context, one exp
+
+
+### Post — @SLCyberSec — 2022-08-16 12:54 UTC (2022-08-16 13:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1559523963457372161
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> The timing capitalizes on the publics' concerns during a drought in the UK. In this context, one explanation for the misattribution of the data to Thames Water is that it was a deliberate tactic to induce more fear, as Thames Water is the largest water services company in the UK.
+
+
+---
+
+## 2022-08-16 · Post · Our threat intel team has been looking into the Cl0p group attack on South Staffs Water, which it or
+
+
+### Post — @SLCyberSec — 2022-08-16 12:52 UTC (2022-08-16 13:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1559523504600530946
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 1
+
+> Our threat intel team has been looking into the Cl0p group attack on South Staffs Water, which it originally claimed was against Thames Water. Thanks for the mention @alexscroxton @ComputerWeekly (cont...) https://t.co/JSZkJ2hiQI
+
+
+---
+
+## 2022-08-15 · Post · How did Searchlight Security become what it is today? Our co-founders sat down with Cole Aungle from
+
+
+### Post — @SLCyberSec — 2022-08-15 13:37 UTC (2022-08-15 14:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1559172465263263745
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> How did Searchlight Security become what it is today? Our co-founders sat down with Cole Aungle from @IT_SecGuru to share the story of the company and how our products are helping customers protect themselves from dark web threats https://t.co/AK6zGKHZFy
+
+
+---
+
+## 2022-08-15 · Post · Our Threat Intelligence Analyst Louise Ferrett comments on the reliability of Killnet's claim that i
+
+
+### Post — @SLCyberSec — 2022-08-15 08:29 UTC (2022-08-15 09:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1559094880118444032
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 2
+
+> Our Threat Intelligence Analyst Louise Ferrett comments on the reliability of Killnet's claim that it breached Lockheed Martin in @SecurityWeek via @kevtownsend https://t.co/ZUE4629jmZ
+
+
+---
+
+## 2022-08-11 · Post · Day 2 at the Searchlight booth in the exhibit hall of Black Hat! Don’t miss the chance to meet the f
+
+
+### Post — @SLCyberSec — 2022-08-11 17:29 UTC (2022-08-11 18:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557781188114370561
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 1, reply 0, retweet 1
+
+> Day 2 at the Searchlight booth in the exhibit hall of Black Hat! Don’t miss the chance to meet the fantastic Searchlight team out in Vegas. Come by booth 2950 to say hello and learn more about dark web threats
+>
+> #team #blackhat2022 #bhusa #bhusa2022 https://t.co/hnronZfi96
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZ5ZusaWYAEg26U.jpg — no alt text provided by author
+
+
+---
+
+## 2022-08-11 · Post · Following Killnet's alleged breach of Lockheed Martin (denied by the company), our threat intellige
+
+
+### Post — @SLCyberSec — 2022-08-11 14:30 UTC (2022-08-11 15:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557736275347935234
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 1
+
+> Following #Killnet's alleged breach of Lockheed Martin (denied by the company), our threat intelligence analyst Louise Ferrett speaks to @ClaudiaGlover6 from @techmonitorai about the legitimacy of the claim.
+>
+> https://t.co/usut6TxkBz
+
+
+---
+
+## 2022-08-11 · Post · Thread (4/4): Cross-referencing a sample of the data confirms they are (or were) genuine Lockheed em
+
+
+### Post — @SLCyberSec — 2022-08-11 10:59 UTC (2022-08-11 11:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557683077337518081
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Thread (4/4): Cross-referencing a sample of the data confirms they are (or were) genuine Lockheed employees but this does NOT not necessarily confirm that the company was breached. It could be a rehash of old or open source data to undermine the organization/intimidate employees.
+
+
+---
+
+## 2022-08-11 · Post · Thread (3/4): Plus two spreadsheets with the following message: "For those who have nothing to do, y
+
+
+### Post — @SLCyberSec — 2022-08-11 10:58 UTC (2022-08-11 11:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557682966150750214
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Thread (3/4): Plus two spreadsheets with the following message: "For those who have nothing to do, you can email Lockheed Martin Terrorists - photos and videos of the consequences of their manufactured weapons! Let them realize what they create and what they contribute to." https://t.co/feUAQPBpnE
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZ4AVTOX0AE5-od.png — no alt text provided by author
+
+
+---
+
+## 2022-08-11 · Post · Thread (2/4): Killnet shared a video on their Telegram group this morning (August 11th) with what ap
+
+
+### Post — @SLCyberSec — 2022-08-11 10:58 UTC (2022-08-11 11:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557682802203795456
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Thread (2/4): Killnet shared a video on their Telegram group this morning (August 11th) with what appears to be Lockheed Martin employee names, email addresses, and phone numbers, with pictures of people - presumably the employees - overlaid.
+
+
+---
+
+## 2022-08-11 · Post · Thread (1/4): Russian hacking group Killnet claims to have breached the U.S. aerospace manufacturer 
+
+
+### Post — @SLCyberSec — 2022-08-11 10:57 UTC (2022-08-11 11:57 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557682735736655873
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Thread (1/4): Russian hacking group Killnet claims to have breached the U.S. aerospace manufacturer Lockheed Martin in its Telegram Group. Lockheed Martin denies the breach. Read on:
+
+
+---
+
+## 2022-08-10 · Post · Our Black Hat stand is open for business! Come and check it out at Booth 2950 to meet the team, get 
+
+
+### Post — @SLCyberSec — 2022-08-10 16:24 UTC (2022-08-10 17:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557402640497217536
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> Our Black Hat stand is open for business! Come and check it out at Booth 2950 to meet the team, get a demo, get your hands on some Searchlight merch, and take a look at our latest dark web intelligence research reports! #BHUSA #BHUSA2022 @BlackHatEvents [pic.x.com/W741XAxAxM]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZ0BZQ8XgAA2U1U.jpg — no alt text provided by author
+
+
+---
+
+## 2022-08-09 · Post · In Vegas for Black Hat this week? Interested in dark web ThreatIntelligence? There's still time to 
+
+
+### Post — @SLCyberSec — 2022-08-09 19:59 UTC (2022-08-09 20:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1557094360411406337
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 2
+
+> In Vegas for Black Hat this week? Interested in dark web #ThreatIntelligence? There's still time to book a meeting with us or come by booth 2950 on Wednesday and Thursday! #BHUSA #BHUSA2022 @BlackHatEvents https://eu1.hubs.ly/H01vhBr0
+
+**Links in post:** https://eu1.hubs.ly/H01vhBr0
+
+
+---
+
+## 2022-08-09 · Post · As excited as we are to be back out in Vegas for Black Hat and DEF CON? Check out this great article
+
+
+### Post — @SLCyberSec — 2022-08-09 10:24 UTC (2022-08-09 11:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1556949527084539904
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> As excited as we are to be back out in Vegas for Black Hat and DEF CON? Check out this great article from the @DailySwig reflecting on some of the conferences' best talks. And don't forget to come see us on Booth 2950! #BHUSA2022 https://portswigger.net/daily-swig/the-best-black-hat-and-def-con-talks-of-all-time
+
+**Links in post:** https://portswigger.net/daily-swig/the-best-black-hat-and-def-con-talks-of-all-time
+
+
+---
+
+## 2022-08-08 · Post · We've landed in Vegas for Black Hat! Interested in meeting us out here to talk dark web ThreatIntel
+
+
+### Post — @SLCyberSec — 2022-08-08 15:29 UTC (2022-08-08 16:29 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1556663860068814848
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We've landed in Vegas for Black Hat! Interested in meeting us out here to talk dark web #ThreatIntelligence? Click this link to book a meeting or come by booth 2950 on Wednesday and Thursday. We'll see you there! #BHUSA #BHUSA2022 @BlackHatEvents https://info.slcyber.io/black-hat-usa
+
+**Links in post:** https://info.slcyber.io/black-hat-usa
+
+
+---
+
+## 2022-08-08 · Post · Are you looking for a job in tech? Our talent manager gives his top 5 tips for what applicants shoul
+
+
+### Post — @SLCyberSec — 2022-08-08 10:10 UTC (2022-08-08 11:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1556583503520841731
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Are you looking for a job in tech? Our talent manager gives his top 5 tips for what applicants should be looking for when interviewing https://eu1.hubs.ly/H01sKCT0 [pic.x.com/f1YfK2mXF3]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZoYcbvWQAI9wJ3.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H01sKCT0
+
+
+---
+
+## 2022-08-05 · Post · Black Hat officially kicks off tomorrow! If you're attending, our team would love to meet you there 
+
+
+### Post — @SLCyberSec — 2022-08-05 16:03 UTC (2022-08-05 17:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1555585256312430592
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Black Hat officially kicks off tomorrow! If you're attending, our team would love to meet you there for a demo or to discuss how dark web #ThreatIntelligence could benefit your business. Follow this link to book a meeting #BHUSA @BlackHatEvents  https://info.slcyber.io/black-hat-usa
+
+**Links in post:** https://info.slcyber.io/black-hat-usa
+
+
+---
+
+## 2022-08-05 · Post · We've launched a new automated reporting functionality to our DarkIQ dark web monitoring solution to
+
+
+### Post — @SLCyberSec — 2022-08-05 13:00 UTC (2022-08-05 14:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1555539365589401601
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We've launched a new automated reporting functionality to our DarkIQ dark web monitoring solution to help security analysts and MSSPs to quickly and easily communicate external threats to executives.
+>
+> Find out more: https://eu1.hubs.ly/H01trYb0
+
+**Links in post:** https://eu1.hubs.ly/H01trYb0
+
+
+---
+
+## 2022-08-05 · Post · On Monday the ransomware gang LockBit published data it claimed to belong to the Italian Revenue Ag
+
+
+### Post — @SLCyberSec — 2022-08-05 10:01 UTC (2022-08-05 11:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1555494072965627905
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> On Monday the #ransomware gang LockBit published data it claimed to belong to the Italian Revenue Agency... but didn't. Our #ThreatIntelligence analyst uses insight from the dark web to try and unpick the truth https://eu1.hubs.ly/H01sKwF0 [pic.x.com/xxnu7N5LSU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZY5ndGXkAAkalu.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H01sKwF0
+
+
+---
+
+## 2022-08-04 · Post · Where does dark web intelligence fit into the MITRE ATT&amp;CK framework? Our blog explains all: htt
+
+
+### Post — @SLCyberSec — 2022-08-04 10:09 UTC (2022-08-04 11:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1555133693643161601
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Where does dark web intelligence fit into the MITRE ATT&amp;CK framework? Our blog explains all: https://eu1.hubs.ly/H01sKtT0 
+>
+> #DarkWebIntelligence #PreAttackIntelligence #ThreatIntelligence #MITREATTACK #CyberSecurity #CyberDefense [pic.x.com/2O1GmYDRmi]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZTx2nWXwAIusvy.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H01sKtT0
+
+
+---
+
+## 2022-08-03 · Post · This week LockBit claimed an attack on the Italian Revenue Agency. This turned out to be false. 
+
+
+### Post — @SLCyberSec — 2022-08-03 14:12 UTC (2022-08-03 15:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1554832508151160838
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> This week LockBit claimed an attack on the Italian Revenue Agency. This turned out to be false. 
+>
+> Who was the real victim? Why would a #ransomware gang lie about a victim identity? Why would two gangs publish the same data? Find out: https://www.slcyber.io/blog/unpicking-the-truth-behind-lockbit-s-latest-exploits-in-italy [pic.x.com/ipK4ewrinX]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FZPfi5eUcAIgX9M.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/blog/unpicking-the-truth-behind-lockbit-s-latest-exploits-in-italy
+
+
+---
+
+## 2022-08-01 · Post · We have launched automated reporting for our dark web monitoring solution, DarkIQ. This helps securi
+
+
+### Post — @SLCyberSec — 2022-08-01 13:04 UTC (2022-08-01 14:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1554090726207676418
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 0, retweet 0
+
+> We have launched automated reporting for our dark web monitoring solution, DarkIQ. This helps security teams to quickly and easily communicate dark web #ThreatIntelligence so they can spend more time focusing on their day jobs: stopping the bad guys. https://bwnews.pr/3QbEgi4
+
+**Links in post:** https://bwnews.pr/3QbEgi4
+
+
+---
+
+## 2022-07-29 · Post · Black Hat USA is just on the horizon! We'll be on Booth 2950 on August 10 &amp;11 ready to talk ever
+
+
+### Post — @SLCyberSec — 2022-07-29 15:50 UTC (2022-07-29 16:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1553045214440349700
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Black Hat USA is just on the horizon! We'll be on Booth 2950 on August 10 &amp;11 ready to talk everything dark web intelligence. Come by to find out how you can protect your organization from imminent threats.
+>
+> #cybersecurity #BHUSA @BlackHatEvents [pic.x.com/oQ9hEpfE6E]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1553045181234036739/pu/img/etQhZww4Q7rEr79G.jpg — no alt text provided by author
+
+
+---
+
+## 2022-07-29 · Post · Tip No 5 from our very own CTO: make sure your corporate credentials aren't out there for sale on th
+
+
+### Post — @SLCyberSec — 2022-07-29 09:56 UTC (2022-07-29 10:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1552956139234623488
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Tip No 5 from our very own CTO: make sure your corporate credentials aren't out there for sale on the dark web for #CyberCriminals to buy and use for #PhishingAttacks. Check out @CSOonline's top tips to prevent #phishing: 
+>
+> https://www.csoonline.com/article/2132618/9-tips-to-prevent-phishing.html
+
+**Links in post:** https://www.csoonline.com/article/2132618/9-tips-to-prevent-phishing.html
+
+
+---
+
+## 2022-07-28 · Post · In our latest blog @robfitz87 explains DarkWeb intelligence's role in combatting cybercriminal's Re
+
+
+### Post — @SLCyberSec — 2022-07-28 14:12 UTC (2022-07-28 15:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1552658216516866048
+- Metrics (at fetch): bookmark 1, impression 0, like 2, quote 0, reply 0, retweet 2
+
+> In our latest blog @robfitz87 explains #DarkWeb intelligence's role in combatting cybercriminal's Reconnaissance (TA0043) and Resource Development (TA0042) tactics, as defined in the pre-attack stage of the MITRE ATT&amp;CK framework. #MITREATTACK 
+>
+> https://slcyber.io/blog/where-does-dark-web-intelligence-fit-in-the-mitre-attack-framework [pic.x.com/ty4zT5jXCX]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FYwmPjGVsAE1abM.jpg — alt text: "https://slcyber.io/blog/where-does-dark-web-intelligence-fit-in-the-mitre-attack-framework
+"
+
+**Links in post:** https://slcyber.io/blog/where-does-dark-web-intelligence-fit-in-the-mitre-attack-framework
+
+
+---
+
+## 2022-07-28 · Post · We're looking for a Product Marketing Manager to join the team! Check out the job description below 
+
+
+### Post — @SLCyberSec — 2022-07-28 08:33 UTC (2022-07-28 09:33 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1552572961479065601
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> We're looking for a Product Marketing Manager to join the team! Check out the job description below and click this link to find out more or apply https://t.co/TMIcNJaDxD
+>
+> #marketing #marketingjobs #productmarketing #productmarketingmanager #infosecjobs [pic.x.com/pIqAyReBGo]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1552572693094047750/pu/img/7txTTjZ85WP7pSBe.jpg — no alt text provided by author
+
+
+---
+
+## 2022-07-25 · Post · Less than two weeks until Black Hat USA kicks off in Las Vegas! If you're attending to learn more ab
+
+
+### Post — @SLCyberSec — 2022-07-25 15:51 UTC (2022-07-25 16:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1551596131058155521
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Less than two weeks until Black Hat USA kicks off in Las Vegas! If you're attending to learn more about #darkweb #threatintelligence make sure you stop by the Searchlight Security booth: 2950
+>
+> @BlackHatEvents #BHUSA
+
+
+---
+
+## 2022-07-25 · Post · Our CTO contributes to @CSOonline's top tips to prevent phishing:
+
+
+### Post — @SLCyberSec — 2022-07-25 11:28 UTC (2022-07-25 12:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1551529817731989504
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Our CTO contributes to @CSOonline's top tips to prevent phishing:
+>
+> "Monitoring the dark web should be a core part of any organization's strategy as many phishing operations begin with company credentials that have been leaked on marketplaces or forums."
+>
+> https://www.csoonline.com/article/2132618/9-tips-to-prevent-phishing.html
+
+**Links in post:** https://www.csoonline.com/article/2132618/9-tips-to-prevent-phishing.html
+
+
+---
+
+## 2022-07-20 · Thread · TechRoles are in high demand, but how can applicants work out which company offers the best career
+
+
+### Post — @SLCyberSec — 2022-07-20 13:04 UTC (2022-07-20 14:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1549741923728064513
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 0
+
+> #TechRoles are in high demand, but how can applicants work out which company offers the best #career opportunity for them? 
+>
+> Our Talent Manager gives his #TopTips of what candidates should be thinking about as they go through a company's #hiring process:
+>
+> https://eu1.hubs.ly/H01mvn20 [pic.x.com/w65Wx82MUo]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FYHKEF9XoAQElQG.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H01mvn20
+
+
+### Thread part 2 — @SLCyberSec — 2022-07-21 08:21 UTC (2022-07-21 09:21 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1550033161668665344
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 1
+
+> Are you looking for a new role? We're #hiring for a number of positions - including for an awesome UX Designer 👇. Check out our careers page here https://searchlight.bamboohr.com/jobs/ [pic.x.com/6ntINyIGlT]
+
+**Media:**
+- video: https://pbs.twimg.com/ext_tw_video_thumb/1550031871945367552/pu/img/yNhkFLY-bgKrbPO7.jpg — no alt text provided by author
+
+**Links in post:** https://searchlight.bamboohr.com/jobs/
+
+
+### Thread part 3 — @SLCyberSec — 2022-07-22 08:41 UTC (2022-07-22 09:41 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1550400749280051204
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> @LouiswhyteTM Thanks Louis! Our Talent Manager will be in touch
+
+
+---
+
+## 2022-07-20 · Post · How can threat intelligence be used by financial services to tackle cyber crime in the dark web? Rea
+
+
+### Post — @SLCyberSec — 2022-07-20 10:56 UTC (2022-07-20 11:56 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1549709925110145031
+- Metrics (at fetch): bookmark 0, impression 0, like 4, quote 0, reply 0, retweet 3
+
+> How can threat intelligence be used by financial services to tackle cyber crime in the dark web? Read our CTO's view in his contributed article for @eWeekUK 
+>
+> #ThreatIntelligence #CyberSecurity #financialservices  
+>
+> https://www.eweekuk.com/cybersecurity/using-dark-web-threat-intelligence-to-counter-financial-crimes/
+
+**Links in post:** https://www.eweekuk.com/cybersecurity/using-dark-web-threat-intelligence-to-counter-financial-crimes/
+
+
+---
+
+## 2022-07-14 · Post · We share an insight into the ransomware gang Hive's DarkWeb blog with @ClaudiaGloverTM at @techmon
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @SLCyberSec — 2022-07-14 13:15 UTC (2022-07-14 14:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1547570507062472705
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We share an insight into the #ransomware gang Hive's #DarkWeb blog with @ClaudiaGloverTM at @techmonitorai, as the group claims new victims https://techmonitor.ai/technology/cybersecurity/hive-ransomware-victims-apetito-exale-g4s
+
+**Links in post:** https://techmonitor.ai/technology/cybersecurity/hive-ransomware-victims-apetito-exale-g4s
+
+
+---
+
+## 2022-07-14 · Post · One of the biggest challenges for LawEnforcement is how to tackle criminals that are operating anon
+
+
+### Post — @SLCyberSec — 2022-07-14 10:37 UTC (2022-07-14 11:37 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1547530790363348992
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> One of the biggest challenges for #LawEnforcement is how to tackle criminals that are operating anonymously on the dark web. Our latest blog looks at how #DarkWebIntelligence can change that status quo: https://www.slcyber.io/blog/fighting-for-child-protection-on-the-dark-web [pic.x.com/RvvkhRq73H]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FXnUUT7XoAECEME.jpg — no alt text provided by author
+
+**Links in post:** https://www.slcyber.io/blog/fighting-for-child-protection-on-the-dark-web
+
+
+---
+
+## 2022-07-11 · Post · Our Director of Threat Intelligence, Jim Simpson, comments on the possible repercussions of the high
+
+
+### Post — @SLCyberSec — 2022-07-11 13:50 UTC (2022-07-11 14:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1546492013620727808
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 0
+
+> Our Director of Threat Intelligence, Jim Simpson, comments on the possible repercussions of the high supply of #PersonalData for sale on the #DarkWeb in @SpiceworksNews: 
+>
+> #CyberSecurity #DataSecurity #DarkWebIntelligence https://twitter.com/SpiceworksNews/status/1545452549196910592
+
+**Links in post:** https://twitter.com/SpiceworksNews/status/1545452549196910592
+
+**Quoted post (full text):**
+
+    #### Quoted post — @130575807 — 2022-07-08 16:59 UTC (2022-07-08 17:59 WAT)
+    
+    - URL: https://x.com/130575807/status/1545452549196910592
+    - Metrics (at fetch): bookmark 0, impression 0, like 1, quote 1, reply 0, retweet 0
+    
+    > Rising number of #DataDumps for sale driving down prices at #DarkWeb marketplaces. Read more - https://www.spiceworks.com/it-security/security-general/news/dark-web-marketplace-product-prices/
+    >
+    > Via @WadhwaniSumeet
+    
+    **Links in post:** https://www.spiceworks.com/it-security/security-general/news/dark-web-marketplace-product-prices/
+    
+
+
+---
+
+## 2022-07-11 · Post · Louise Ferrett, Threat Analyst at Searchlight, spoke to @joetidy on Friday about the possible legiti
+
+
+### Post — @SLCyberSec — 2022-07-11 09:10 UTC (2022-07-11 10:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1546421582394003456
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 0
+
+> Louise Ferrett, Threat Analyst at Searchlight, spoke to @joetidy on Friday about the possible legitimacy of a forum listing for the data of 1bn Chinese citizens. Read more: https://t.co/RghU0dV13A
+
+**Quoted post (full text):**
+
+    #### Quoted post — @16527091 — 2022-07-08 16:50 UTC (2022-07-08 17:50 WAT)
+    
+    - URL: https://x.com/16527091/status/1545450180031414272
+    - Metrics (at fetch): bookmark 0, impression 0, like 5, quote 2, reply 0, retweet 2
+    
+    > Security warning after sale of 1bn hacked Chinese records. President Xi urging public bodies to "defend information security". The hacker advert has now been removed from a cyber crime forum and no one knows why. https://t.co/pXhOtO668V
+    
+
+
+---
+
+## 2022-07-08 · Post · What is the Cyber Kill Chain? Our blog examines the framework that maps the actions of cybercriminal
+
+
+### Post — @SLCyberSec — 2022-07-08 08:50 UTC (2022-07-08 09:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1545329566020935681
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 1, reply 0, retweet 1
+
+> What is the Cyber Kill Chain? Our blog examines the framework that maps the actions of cybercriminals and explains how to intervene at the earliest possible opportunity https://t.co/7XhIRVSQvL #cyberkillchain #cybercrime #darkwebintelligence https://t.co/ayTVtWL3HI
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FXIc85EXEAAtQSS.jpg — no alt text provided by author
+
+
+---
+
+## 2022-07-06 · Post · Our Director of Threat Intelligence Jim Simpson speaks to @ClaudiaGloverTM from @techmonitorai about
+
+
+### Post — @SLCyberSec — 2022-07-06 09:00 UTC (2022-07-06 10:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1544607080845398018
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Our Director of Threat Intelligence Jim Simpson speaks to @ClaudiaGloverTM from @techmonitorai about cybercriminals turning to lower-risk activity, as the #AstraLocker group claims to be leaving the #ransomware business in favor of #cryptojacking https://t.co/aSJ4cJlXTO
+
+
+---
+
+## 2022-07-05 · Post · Following the cyberattack against the DTEK Group, our director of threat intelligence shared intel w
+
+
+### Post — @SLCyberSec — 2022-07-05 12:04 UTC (2022-07-05 13:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1544291103007981573
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Following the cyberattack against the DTEK Group, our director of threat intelligence shared intel with @DataBreachToday which shows that the Ukrainian energy firm was being targeted on RaidForums as far back as January @prajeetspeaks @ISMG_News 
+>
+> https://t.co/ef1JjRN6YD
+
+
+---
+
+## 2022-07-05 · Post · Our CTO Dr Gareth Owenson just delivered his keynote on “Threats to Financial Services from the Dark
+
+
+### Post — @SLCyberSec — 2022-07-05 09:35 UTC (2022-07-05 10:35 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1544253660686942209
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Our CTO Dr Gareth Owenson just delivered his keynote on “Threats to Financial Services from the Dark Web” at the @eCrime_Congress Securing Financial Services Summit. Read our latest blog on the topic to find out more https://t.co/QVim0wy4oC https://t.co/qM6xUDiUPK
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FW5KhJqXEAAlE6b.jpg — no alt text provided by author
+
+
+---
+
+## 2022-07-05 · Post · Today we're at @eCrime_Congress's Securing Financial Services Summit. If you're attending come by th
+
+
+### Post — @SLCyberSec — 2022-07-05 07:20 UTC (2022-07-05 08:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1544219707162648582
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Today we're at @eCrime_Congress's Securing Financial Services Summit. If you're attending come by the Searchlight stand to find out how we help #financialservices protect themselves from #darkweb threats #ecrimecongress https://t.co/pQprlmN3CD
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FW4rovtXEAMbEWV.jpg — no alt text provided by author
+
+
+---
+
+## 2022-07-04 · Post · Leaked credentials, vulnerabilities on sale, and dark web traffic: our latest blog looks at the ear
+
+
+### Post — @SLCyberSec — 2022-07-04 10:06 UTC (2022-07-04 11:06 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1543898916260876288
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Leaked credentials, #vulnerabilities on sale, and dark web traffic: our latest blog looks at the early warning signs on the #darkweb that #financialservices are under attack https://t.co/N3PrVyfjvK https://t.co/gcyFS6hiXb
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FW0H4cAXoAIOkRJ.jpg — no alt text provided by author
+
+
+---
+
+## 2022-07-01 · Post · Next Tuesday (5th July) our CTO Gareth Owenson will be giving a keynote on “Threats to Financial Ser
+
+
+### Post — @SLCyberSec — 2022-07-01 07:45 UTC (2022-07-01 08:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1542776329694859265
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Next Tuesday (5th July) our CTO Gareth Owenson will be giving a keynote on “Threats to Financial Services from the Dark Web” at the @eCrime_Congress Securing Financial Services Summit in London. Follow the link below to sign up or find out more. https://t.co/W4c33wsQvE
+
+
+---
+
+## 2022-06-30 · Post · Jim Simpson, director of threat intelligence at Searchlight Security, was quoted in @ComputerWeekly 
+
+
+### Post — @SLCyberSec — 2022-06-30 10:30 UTC (2022-06-30 11:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1542455525358575617
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Jim Simpson, director of threat intelligence at Searchlight Security, was quoted in @ComputerWeekly discussing the impact and implications of #RansomHouse’s campaigns.
+>
+> Read more here: https://t.co/vXM1Uedo4p
+>
+> #security #intelligence
+
+
+---
+
+## 2022-06-29 · Post · Our CTO Dr Gareth Owenson will be giving a keynote talk on “Threats to Financial Services from the D
+
+
+### Post — @SLCyberSec — 2022-06-29 09:52 UTC (2022-06-29 10:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1542083586274336768
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Our CTO Dr Gareth Owenson will be giving a keynote talk on “Threats to Financial Services from the Dark Web” at the Securing Financial Services Summit in London next Tuesday 5th July.  Find out more or register to attend here: https://t.co/W4c33wsQvE
+
+
+---
+
+## 2022-06-29 · Post · Our latest blog looks at how cybercriminals use the deep and dark web to carry out financial attacks
+
+
+### Post — @SLCyberSec — 2022-06-29 09:52 UTC (2022-06-29 10:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1542083536827686912
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 1
+
+> Our latest blog looks at how cybercriminals use the deep and dark web to carry out financial attacks against consumers and how financial institutions can use #darkweb #intelligence to prevent financial crimes against their customers. Read more:
+>
+> https://t.co/52m6wAxiFd https://t.co/0cTE7Spyeu
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FWaUy_IXkAA9TWC.jpg — no alt text provided by author
+
+
+---
+
+## 2022-06-28 · Post · We are proud to sponsor the National Child Protection Task Force's Annual Conference, taking place t
+
+
+### Post — @SLCyberSec — 2022-06-28 09:12 UTC (2022-06-28 10:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1541711114463059970
+- Metrics (at fetch): bookmark 0, impression 0, like 3, quote 0, reply 0, retweet 1
+
+> We are proud to sponsor the National Child Protection Task Force's Annual Conference, taking place this week in the United States. Visit the website to find out more about the NCPTF's work and mission @NCPTF8 https://t.co/XgNxbkVpz2
+
+
+---
+
+## 2022-06-27 · Post · Once an attacker is in your network it’s already too late
+
+
+### Post — @SLCyberSec — 2022-06-27 11:11 UTC (2022-06-27 12:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1541378719264264193
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Once an attacker is in your network it’s already too late
+> Be proactive - move to the left of the Cyber Kill Chain with dark web intelligence and monitoring at Searchlight Security.
+>
+> Book a free demo now! https://t.co/1lUn1umUGt
+>
+> #Darkweb #Darknet #ITSecurity #ThreatIntelligence
+
+
+---
+
+## 2022-06-24 · Post · Did you know that cybercriminals often create a footprint of their activity on the darkweb before 
+
+
+### Post — @SLCyberSec — 2022-06-24 11:23 UTC (2022-06-24 12:23 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1540294498240151552
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 2
+
+> Did you know that #cybercriminals often create a footprint of their activity on the #darkweb before they attack?
+>
+> In our latest blog we examine the #CyberKillChain framework and how you can combat cybercriminal reconnaissance through #darkwebintelligence:
+> https://t.co/7QkjkPi4Jd https://t.co/os2odJK5ko
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FWA5qvdXgAEen0S.jpg — no alt text provided by author
+
+
+---
+
+## 2022-06-17 · Post · ICYMI Searchlight Security Appoints Cylance and Blackberry’s Eric Milam to Lead its Dark Web Intell
+
+
+### Post — @SLCyberSec — 2022-06-17 10:20 UTC (2022-06-17 11:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1537741864660508673
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> #ICYMI Searchlight Security Appoints Cylance and Blackberry’s Eric Milam to Lead its Dark Web Intelligence Product Strategy.
+>
+> Read more here: https://t.co/o8fGoUkPuB
+
+
+---
+
+## 2022-06-16 · Post · What does a Full Stack Developer do? In this spotlight Ellie shares what her job role looks like and
+
+
+### Post — @SLCyberSec — 2022-06-16 10:12 UTC (2022-06-16 11:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1537377477538066433
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> What does a Full Stack Developer do? In this spotlight Ellie shares what her job role looks like and what makes here team unique! 
+>
+> Click here to learn more about Searchlight Security and our other amazing team members: https://t.co/64zzyRLsYv https://t.co/yr0qx3zkQG
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FVXcqV-WYAM2RSw.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FVXcqWCX0AAbnf0.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FVXcqWzWQAAPQJc.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FVXcqWZX0AAWwwE.jpg — no alt text provided by author
+
+
+---
+
+## 2022-06-15 · Post · What if Companies could stop an external threat to supply chain attacks before they happen?
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @SLCyberSec — 2022-06-15 10:46 UTC (2022-06-15 11:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1537023805125799938
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> What if Companies could stop an external threat to supply chain attacks before they happen?
+>
+> Identifying early signs of an attack on the Dark Web is vital to the protection of a company's assets and could stop cybercriminals in their tracks.
+>
+> Read more: https://t.co/dPTKjmFFw5
+
+
+---
+
+## 2022-06-14 · Post · Searchlight Security are proud to announce Eric Milam as our new Executive VP of Product!
+
+
+### Post — @SLCyberSec — 2022-06-14 14:11 UTC (2022-06-14 15:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1536712860490993667
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Searchlight Security are proud to announce Eric Milam as our new Executive VP of Product!
+>
+> “Eric brings a wealth of experience, and vision to Searchlight Security" said the CEO of Searchlight Security.
+>
+> Read more here in @IT_SecGuru: 
+> https://t.co/VSXzJ6XNE1
+
+
+---
+
+## 2022-06-14 · Post · Next up in our Employee Spotlight series is Ellie, Lead Full Stack Developer at Searchlight Security
+
+
+### Post — @SLCyberSec — 2022-06-14 11:07 UTC (2022-06-14 12:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1536666610890596352
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> Next up in our Employee Spotlight series is Ellie, Lead Full Stack Developer at Searchlight Security. Ellie is a highly respected member of our team and we’re grateful to have her coding expertise!  
+>
+> Check out our website here:  https://t.co/64zzyRLsYv https://t.co/UPUJVsnzD1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FVNWIYJXEAEZ1Ib.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FVNWIYDWIAAF5no.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FVNWIYKXoAIX9gU.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FVNWIYEWAAsbMND.jpg — no alt text provided by author
+
+
+---
+
+## 2022-06-13 · Post · Jim Simpson, Director of Threat Intelligence at Searchlight Security, told @TEISS, “Targeting local 
+
+
+### Post — @SLCyberSec — 2022-06-13 11:24 UTC (2022-06-13 12:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1536308475151544321
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Jim Simpson, Director of Threat Intelligence at Searchlight Security, told @TEISS, “Targeting local governments has been a popular tactic for ransomware gangs for some time"
+>
+> Read the full story here: https://t.co/sHoxJmC6Cs
+
+
+---
+
+## 2022-06-10 · Post · ICYMI An alarming rise in ransomware breaches, greater than the past five years combined, is among 
+
+
+### Post — @SLCyberSec — 2022-06-10 10:15 UTC (2022-06-10 11:15 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1535204026232586241
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> #ICYMI An alarming rise in ransomware breaches, greater than the past five years combined, is among the findings in the Verizon Business 2022 Data Breach Investigations Report (2022 DBIR).
+>
+> Read more in Professional Security Magazine: https://t.co/K79STy1Ti5
+
+
+---
+
+## 2022-06-09 · Post · Learn about ThreatIntelligence and DarkWebMonitoring at RSA Conference! We'll be onsite at booth 
+
+
+### Post — @SLCyberSec — 2022-06-09 11:01 UTC (2022-06-09 12:01 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1534853191992496128
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> Learn about #ThreatIntelligence and #DarkWebMonitoring at RSA Conference! We'll be onsite at booth #1566 and in #RSAC Marketplace to demonstrate our innovative technology that provides cutting edge dark web intelligence.
+>
+> Click here to learn more: https://t.co/64zzyRLsYv https://t.co/x6us0APyfw
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FUzk1lbWIAM4_Ln.jpg — alt text: "Learn about #ThreatIntelligence and #DarkWebMonitoring at RSA Conference! We'll be onsite at booth #1566 and in #RSAC Marketplace to demonstrate our innovative technology that provides our customers with cutting edge dark web intelligence."
+
+
+---
+
+## 2022-06-08 · Post · We're exhibiting at @RSAConference  2022. Attending in person? Meet with our team at booth 1566 to 
+
+
+### Post — @SLCyberSec — 2022-06-08 11:04 UTC (2022-06-08 12:04 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1534491631256322049
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We're exhibiting at @RSAConference  2022. Attending in person? Meet with our team at booth #1566 to learn more about Searchlight Security and #ThreatIntelligence or find us online at #RSAC Marketplace. 
+>
+> https://t.co/0D0cYU8jaH
+
+
+---
+
+## 2022-06-01 · Post · Click here to learn more about Searchlight Security and our amazing team: https://t.co/64zzyRLsYv ht
+
+
+### Post — @SLCyberSec — 2022-06-01 11:19 UTC (2022-06-01 12:19 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1531958542873382915
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Click here to learn more about Searchlight Security and our amazing team: https://t.co/64zzyRLsYv https://t.co/HpgQeV4xIo
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FUKcDn_WAAAgMv1.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FUKcDoTWQAUWLgy.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FUKcDozWYAIIdRm.jpg — no alt text provided by author
+
+
+---
+
+## 2022-06-01 · Post · First up is Chrysanthi Kotoula, Product Support Analyst. Chrysanthi is an incredibly valuable member
+
+
+### Post — @SLCyberSec — 2022-06-01 11:18 UTC (2022-06-01 12:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1531958376644726784
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> First up is Chrysanthi Kotoula, Product Support Analyst. Chrysanthi is an incredibly valuable member of our team and we are grateful for the work she does every day! https://t.co/EWP4RL3xir
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FUKb8nbXoAEXu3A.jpg — alt text: "Searchlight Security employee spotlight, shining a light on the dark web"
+- photo: https://pbs.twimg.com/media/FUKb8naWUAMAk0o.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FUKb8ncXsAETGE3.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FUKb8nbX0AIkqzs.jpg — no alt text provided by author
+
+
+---
+
+## 2022-06-01 · Post · Searchlight Security is proud to be supported by an incredible team. Over the next few weeks we will
+
+
+### Post — @SLCyberSec — 2022-06-01 11:18 UTC (2022-06-01 12:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1531958234898124801
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 1, retweet 0
+
+> Searchlight Security is proud to be supported by an incredible team. Over the next few weeks we will be shining our spotlight on some of our incredible employees!
+>
+> Click here to learn more about Searchlight Security Ltd: https://t.co/64zzyRLsYv
+
+
+---
+
+## 2022-05-31 · Post · Do you want to keep up to date with all things Searchlight Security, as well as all the latest news 
+
+
+### Post — @SLCyberSec — 2022-05-31 10:30 UTC (2022-05-31 11:30 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1531583830963933184
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Do you want to keep up to date with all things Searchlight Security, as well as all the latest news from Darkweb?
+>
+> Check out or blog page for updates and info: https://t.co/ubijinE1VY
+
+
+---
+
+## 2022-05-30 · Post · There's only a few more days until RSA! If you are at the event be sure to pass by stand 1566 to sa
+
+
+### Post — @SLCyberSec — 2022-05-30 10:51 UTC (2022-05-30 11:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1531226865373007873
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> There's only a few more days until #RSA! If you are at the event be sure to pass by stand 1566 to say hello and ask us any questions you may have.
+>
+> Keep up to date on all of our events here: https://t.co/0D0cYU8jaH
+
+
+---
+
+## 2022-05-27 · Post · This week Verizon released its annual Data Breach Investigations Report (DBIR). Our latest blog an
+
+
+### Post — @SLCyberSec — 2022-05-27 09:10 UTC (2022-05-27 10:10 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1530114230602579969
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> This week #Verizon released its annual Data Breach Investigations Report (#DBIR). Our latest blog analyses cybersecurity incidents throughout the year and providing a a “data-driven, real-world view on what commonly fuels cybercrime”
+>
+> https://t.co/I8ArXEAIGl
+
+
+---
+
+## 2022-05-26 · Post · Interpol warns that cybercriminals may likely be able to gain access to state-developed cyberwarfare
+
+
+### Post — @SLCyberSec — 2022-05-26 09:40 UTC (2022-05-26 10:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1529759463762182144
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Interpol warns that cybercriminals may likely be able to gain access to state-developed cyberwarfare tools through the dark web.
+>
+> Do you monitor the dark web?
+>
+> https://t.co/1D4Ta43mJq - via @SCmagazineUK 
+>
+> #Interpol #Cyber #Darkweb #darkwebmonitoring #threatintelligence https://t.co/IsbHFRvs1V
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FTrMGhZWIAQEH2y.jpg — no alt text provided by author
+
+
+---
+
+## 2022-05-25 · Post · The Verizon Business 2022 Data Breach Investigations Report (2022 DBIR) has been released and Ben Jo
+
+
+### Post — @SLCyberSec — 2022-05-25 09:53 UTC (2022-05-25 10:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1529400345939656705
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> The Verizon Business 2022 Data Breach Investigations Report (2022 DBIR) has been released and Ben Jones, CEO and co-founder of Searchlight Security, commented: “The continuing rise in ransomware attacks is the headline that many will take from the report"
+>
+> https://t.co/K79STy1Ti5
+
+
+---
+
+## 2022-05-24 · Post · Interpol warns that Military-made cyberweapons could soon become available on the dark web.
+
+
+### Post — @SLCyberSec — 2022-05-24 10:52 UTC (2022-05-24 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1529052590960525314
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Interpol warns that Military-made cyberweapons could soon become available on the dark web.
+>
+> Is Dark web #threatintelligence Monitoring more important now than ever before?
+>
+> https://t.co/3dftL6kLMm - via @CNBC
+
+
+---
+
+## 2022-05-23 · Post · Conti Ransomware Gang Shuts Shop Amid Attack on Costa Rica
+
+
+### Post — @SLCyberSec — 2022-05-23 10:59 UTC (2022-05-23 11:59 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1528692030414667778
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 1, retweet 0
+
+> Conti Ransomware Gang Shuts Shop Amid Attack on Costa Rica
+>
+> Louise Ferrett, a threat intelligence analyst at Searchlight Security, told Toolbox that Conti’s behaviour became increasingly reckless.
+>
+> Read more in @ToolboxforB2B https://t.co/PRqtT2XN3s
+
+
+---
+
+## 2022-05-20 · Post · Who is UNC1756 – the hacker threatening Costa Rica? The @IT_SecGuru  Guru wrote an article on Search
+
+
+### Post — @SLCyberSec — 2022-05-20 10:09 UTC (2022-05-20 11:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1527592348896706561
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Who is UNC1756 – the hacker threatening Costa Rica? The @IT_SecGuru  Guru wrote an article on Searchlight Security's latest blog.
+>
+> Read more here: https://t.co/z9px4An62w
+
+
+---
+
+## 2022-05-19 · Post · Conti Attack on Costa Rica: Who is UNC1756?
+
+
+### Post — @SLCyberSec — 2022-05-19 10:43 UTC (2022-05-19 11:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1527238550332268544
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 1
+
+> #Conti Attack on Costa Rica: Who is #UNC1756?
+>
+> In Searchlight Security's latest blog we take a deep dive into the Darkweb activities of this new #cybercrime group:
+>
+> https://t.co/Dxn53ABK30
+
+
+---
+
+## 2022-05-18 · Post · Read @SLCyberSec's latest threat intelligence blog, which digs deeper into the dark web presence of 
+
+
+### Post — @SLCyberSec — 2022-05-18 10:03 UTC (2022-05-18 11:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1526866163027910657
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Read @SLCyberSec's latest threat intelligence blog, which digs deeper into the dark web presence of #UNC1756, the supposed mastermind behind #Conti's devastating attack on #CostaRica https://t.co/Dxn53ABK30
+
+
+---
+
+## 2022-05-18 · Post · Does Conti have help from inside Costa Rica?
+
+
+Tags (automatic): ZK
+
+
+### Post — @SLCyberSec — 2022-05-18 09:40 UTC (2022-05-18 10:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1526860242864291840
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Does #Conti have help from inside Costa Rica?
+>
+> A threat intelligence analyst at Searchlight Security spoke to @ClaudiaGlover6 for her latest piece in @techmonitorai:
+>
+> https://t.co/ZKXVT9W4NE
+> #Ransomware #infosec #ITSecurity #IoT
+
+
+---
+
+## 2022-05-17 · Post · Is Signal safe and sound? Searchlight Security co-founder and CTO, Dr. Gareth Owenson shares his tho
+
+
+### Post — @SLCyberSec — 2022-05-17 14:07 UTC (2022-05-17 15:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1526565196948545544
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Is Signal safe and sound? Searchlight Security co-founder and CTO, Dr. Gareth Owenson shares his thoughts on the privacy-focused messaging provider: 
+>
+> https://t.co/9TZVh2RvAr
+>
+> #Signal #Infosec #Darkweb #ThreatIntelligence https://t.co/LL5FlwvuGM
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FS9y9BcWIAE3pDH.jpg — no alt text provided by author
+
+
+---
+
+## 2022-05-16 · Post · If you are concerned about your brand reputation and are interested in Darkweb Threat Monitoring th
+
+
+### Post — @SLCyberSec — 2022-05-16 11:48 UTC (2022-05-16 12:48 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1526167669518520321
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> If you are concerned about your brand reputation and are interested in #Darkweb Threat Monitoring then reach out to us now for a free demo:
+>
+> https://t.co/2XREHjUrkP https://t.co/LiQXbyOGj2
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FS4JZxoWAAAp8TV.png — no alt text provided by author
+
+
+---
+
+## 2022-05-12 · Post · We will be attending this year’s Black Hat Asia today. Come and visit our Co-Founders at booth B11 t
+
+
+### Post — @SLCyberSec — 2022-05-12 10:47 UTC (2022-05-12 11:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1524702888404176896
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We will be attending this year’s Black Hat Asia today. Come and visit our Co-Founders at booth B11 to learn more about our approach to dark web intelligence and monitoring!
+>
+> More info about Black Hat Asia can be found here: https://t.co/DxLW6k4CK5
+
+
+---
+
+## 2022-05-11 · Post · Costa Rica declares state of emergency as Conti ransomware attack continues.
+
+
+### Post — @SLCyberSec — 2022-05-11 13:45 UTC (2022-05-11 14:45 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1524385182672986117
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Costa Rica declares state of emergency as Conti ransomware attack continues.
+>
+> A Threat Intelligence Analyst at Searchlight Security shared insight into the #Conti #ransomware gang in @ClaudiaGlover6's report in @techmonitorai. 
+>
+> Read more here: https://t.co/M6xqqA4tEa
+
+
+---
+
+## 2022-05-11 · Post · Joe Honey spoke at the University of Southampton's School of Engineering and Computer Sciences on "s
+
+
+### Post — @SLCyberSec — 2022-05-11 10:22 UTC (2022-05-11 11:22 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1524334161649090561
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Joe Honey spoke at the University of Southampton's School of Engineering and Computer Sciences on "storytelling and the art of getting hired". 
+>
+> Here are some pictures of the great event!
+>
+> #threatintelligence #Cyber #Cybersecurity #DarkWeb #Darknet https://t.co/RovPeKCqhJ
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FSeF0e4WQAAovHD.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FSeF0e6XMAUlkTi.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FSeF0e4WQAEZKFL.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/FSeF0e4XwAAjY7t.jpg — no alt text provided by author
+
+
+---
+
+## 2022-05-10 · Post · Day 1 is underway! https://t.co/Vt2PrPjGjd https://t.co/fJmh1E3ouV
+
+
+### Post — @SLCyberSec — 2022-05-10 12:55 UTC (2022-05-10 13:55 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1524010306216894465
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Day 1 is underway! https://t.co/Vt2PrPjGjd https://t.co/fJmh1E3ouV
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FSZfOfQX0AAW24K.jpg — no alt text provided by author
+
+**Quoted post (full text):**
+
+    #### Quoted post — @SLCyberSec — 2022-05-10 10:52 UTC (2022-05-10 11:52 WAT)
+    
+    - URL: https://x.com/SLCyberSec/status/1523979218232741890
+    - Metrics (at fetch): bookmark 0, impression 0, like 0, quote 1, reply 0, retweet 0
+    
+    > If you are attending #cyberuk22 today or tomorrow, come down to meet the Searchlight team at booth A20!
+    >
+    > More information about the event can be found here: https://t.co/kWmuVe2aN4 https://t.co/RAIs7xado4
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/FSZDBRKXwAAyIRq.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2022-05-10 · Post · If you are attending cyberuk22 today or tomorrow, come down to meet the Searchlight team at booth A
+
+
+### Post — @SLCyberSec — 2022-05-10 10:52 UTC (2022-05-10 11:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1523979218232741890
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 1, reply 0, retweet 0
+
+> If you are attending #cyberuk22 today or tomorrow, come down to meet the Searchlight team at booth A20!
+>
+> More information about the event can be found here: https://t.co/kWmuVe2aN4 https://t.co/RAIs7xado4
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FSZDBRKXwAAyIRq.jpg — no alt text provided by author
+
+
+---
+
+## 2022-05-09 · Post · We will be attending this year’s Black Hat Asia. Come and visit our Co-Founders at booth B11 on 12th
+
+
+### Post — @SLCyberSec — 2022-05-09 10:11 UTC (2022-05-09 11:11 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1523606475985534976
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> We will be attending this year’s Black Hat Asia. Come and visit our Co-Founders at booth B11 on 12th May to learn more about our approach to dark web intelligence and monitoring.
+> Click here for more information about this event: https://t.co/DxLW6k5azD
+> #BlackHat22 #Cyber #Infosec https://t.co/BaSiB3k7KW
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FSTwAnwWQAIkiDb.jpg — no alt text provided by author
+
+
+---
+
+## 2022-05-06 · Post · Join us at the UK government's flagship cyber security event - CYBERUK 2022! If you're going to be 
+
+
+### Post — @SLCyberSec — 2022-05-06 14:38 UTC (2022-05-06 15:38 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1522586614978985986
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Join us at the UK government's flagship cyber security event - #CYBERUK 2022! If you're going to be at the event, stop by at booth A20 to meet the Searchlight team. We would love to see you!
+>
+> Learn more about the event here: https://t.co/kWmuVe2aN4 https://t.co/3Tx5n9FahQ
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FSFQdEnX0AAYag1.png — no alt text provided by author
+
+
+---
+
+## 2022-05-06 · Post · A Searchlight Security Threat Intelligence Analyst discussed the revelation that ransomware researc
+
+
+### Post — @SLCyberSec — 2022-05-06 10:40 UTC (2022-05-06 11:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1522526726798123008
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 1
+
+> A Searchlight Security Threat Intelligence Analyst discussed the revelation that #ransomware researchers are being targeted by the criminals they track.
+>
+> Read more here in @techmonitorai: https://t.co/tZTPPZXp75
+> #Darkweb #ThreatIntelligence
+
+
+---
+
+## 2022-05-05 · Post · Did you know that Tor achieves its anonymization via a process called onion routing?
+
+
+Tags (automatic): Path normalization
+
+
+### Post — @SLCyberSec — 2022-05-05 09:36 UTC (2022-05-05 10:36 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1522148228665335808
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Did you know that #Tor achieves its anonymization via a process called onion routing?
+>
+> Click here to learn more about The Onion Router in our blog: https://t.co/1MNCEINtc2
+>
+> #threatintelligence #Darkweb #darkwebmonitoring #Deepweb https://t.co/4kMwvCR9kh
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FR_BqQUWUAEOQU9.jpg — alt text: "Tor the Onion Router, deep web and dark web threat intelligence from Searchlight Security "
+
+
+---
+
+## 2022-05-04 · Post · Following the Trusted Reviews article about Signal yesterday we are interested to hear your thought
+
+
+### Post — @SLCyberSec — 2022-05-04 10:02 UTC (2022-05-04 11:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1521792418672168962
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Following the Trusted Reviews article about #Signal yesterday we are interested to hear your thoughts on the topic. Is Signal Safe?
+>
+> Click here to read the article!
+> https://t.co/fDficZ7MCI
+
+
+---
+
+## 2022-05-03 · Post · Is Signal safe? Trusted Reviews asked security experts about the messaging app and your data...
+
+
+### Post — @SLCyberSec — 2022-05-03 11:02 UTC (2022-05-03 12:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1521445094548811778
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Is Signal safe? Trusted Reviews asked security experts about the messaging app and your data...
+>
+> Learn more here: https://t.co/fDficZ7MCI
+>
+> #Darkweb #Signal #Encryption #threatintelligence
+
+
+---
+
+## 2022-04-29 · Post · Read out latest blog, 'Clear, Deep, and Dark Web: Beyond the Iceberg' to learn about common misconce
+
+
+### Post — @SLCyberSec — 2022-04-29 09:52 UTC (2022-04-29 10:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1519977918939738115
+- Metrics (at fetch): bookmark 1, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Read out latest blog, 'Clear, Deep, and Dark Web: Beyond the Iceberg' to learn about common misconceptions surrounding the Internet...
+>
+> https://t.co/thCI7XlRQs
+>
+> #Darkweb #Deepweb #darkwebmonitoring #ThreatIntelligence #IT #IoT #Infosec https://t.co/5UFZqsT544
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FRgL2pqX0AE-6W1.jpg — no alt text provided by author
+
+
+---
+
+## 2022-04-27 · Post · What is TOR and how does it work?
+
+
+### Post — @SLCyberSec — 2022-04-27 10:58 UTC (2022-04-27 11:58 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1519269680166416385
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> What is #TOR and how does it work?
+>
+> Read the latest blog by a Searchlight Security Threat Intelligence Analyst to learn more: https://t.co/1MNCEINtc2
+>
+> #Darkweb #Darknet #Deepweb #ThreatIntelligence https://t.co/3QMkKFTC57
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FRWHtOkXEAcXJRI.jpg — alt text: "Darkweb Threat Intelligence with Searchlight Security"
+
+
+---
+
+## 2022-04-26 · Post · Breaking: Jack Dorsey backs Elon Musk’s Twitter deal, but CEO Agrawal warns of uncertain future...
+
+
+### Post — @SLCyberSec — 2022-04-26 10:46 UTC (2022-04-26 11:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1518904298184359937
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Breaking: Jack Dorsey backs Elon Musk’s #Twitter deal, but CEO Agrawal warns of uncertain future...
+>
+> What do you think the future will have in store for social media?
+>
+> https://t.co/9l2YowSI1e
+
+
+---
+
+## 2022-04-25 · Post · T-Mobile has confirmed that the Lapsus$ extortion gang breached its network "several weeks ago" usin
+
+
+### Post — @SLCyberSec — 2022-04-25 09:44 UTC (2022-04-25 10:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1518526274653802496
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 0
+
+> T-Mobile has confirmed that the Lapsus$ extortion gang breached its network "several weeks ago" using stolen credentials and gained access to internal systems.
+>
+> Source: https://t.co/obJ0tHroUM
+> #DarkWebMonitoring #DarkWeb #IT #IoT #Infosecurity
+
+
+---
+
+## 2022-04-22 · Post · Who's Behind Attempt to Reboot REvil Ransomware Operation?
+
+
+### Post — @SLCyberSec — 2022-04-22 10:42 UTC (2022-04-22 11:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1517453731947859969
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Who's Behind Attempt to Reboot #REvil #Ransomware Operation?
+>
+> Threat intelligence analysts at Searchlight Security are monitoring the situation closely and shared some information with @ISMG_NEWS: 
+>
+> https://t.co/m8QdUue2lU
+> #IT #ITSecurity #DarkWeb #TOR
+
+
+---
+
+## 2022-04-21 · Post · Do you think that Threat Intelligence is important for your organisation?
+
+
+### Post — @SLCyberSec — 2022-04-21 10:09 UTC (2022-04-21 11:09 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1517083022956318726
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Do you think that Threat Intelligence is important for your organisation?
+
+
+---
+
+## 2022-04-20 · Post · "The collapse of Hydra forces cybercriminals to regroup."
+
+
+### Post — @SLCyberSec — 2022-04-20 10:18 UTC (2022-04-20 11:18 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1516722871808180226
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> "The collapse of #Hydra forces #cybercriminals to regroup."
+>
+> One of Searchlight Security's Dark Web Threat Intelligence Analysts published a blog outlining the repercussions of Hydra's closure.
+>
+> Learn more here: https://t.co/CyMyvFQXTM
+>
+> #ITSecurity #DarkWeb #Darknet #IT #IoT
+
+
+---
+
+## 2022-04-19 · Post · Click here to learn more about Searchlight Security and Darkweb Threat Intelligence: https://t.co/6
+
+
+### Post — @SLCyberSec — 2022-04-19 13:32 UTC (2022-04-19 14:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1516409402152173573
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Click here to learn more about Searchlight Security and #Darkweb Threat Intelligence: https://t.co/64zzyRLsYv https://t.co/CdCPTCf9wt
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FQteRGWXsBQJIW4.jpg — alt text: "Searchlight security darkweb threat intelligence "
+
+
+---
+
+## 2022-04-19 · Post · We would love to have you join our team! https://t.co/0lFcikGICo
+
+
+### Post — @SLCyberSec — 2022-04-19 13:32 UTC (2022-04-19 14:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1516409321290190853
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We would love to have you join our team! https://t.co/0lFcikGICo
+
+**Quoted post (full text):**
+
+    #### Quoted post — @270415851 — 2022-04-14 12:02 UTC (2022-04-14 13:02 WAT)
+    
+    - URL: https://x.com/270415851/status/1514574703939276808
+    - Metrics (at fetch): bookmark 0, impression 0, like 2, quote 1, reply 0, retweet 0
+    
+    > Are seeking a Network Engineer or #CyberSecurity role?
+    >
+    > @SLCyberSec are on the hunt for a Network System Administrator #Apprentice to join their highly experienced and dedicated team. Find out more and apply online! https://t.co/aIxjDlgHSn https://t.co/d2Bda26NZ5
+    
+    **Media:**
+    - media `3_1514574702387384324` (details not returned by the API)
+    
+
+
+---
+
+## 2022-04-14 · Post · Great to meet everyone at Cyber Aware 2022 in Cheltenham last Friday - thanks for having us @Commer
+
+
+### Post — @SLCyberSec — 2022-04-14 11:28 UTC (2022-04-14 12:28 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1514566234477584384
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Great to meet everyone at Cyber Aware 2022 in #Cheltenham last Friday - thanks for having us @Commercial
+>
+> For more information on how dark web intelligence can illuminate the threats to your business, get in touch https://t.co/2XREHjUrkP  
+> #CyberAware #CyberSecurity #DarkWeb https://t.co/7VSGYMJeX1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FQTRz8aWYAcyYHM.jpg — alt text: "Searchlight Security, Dark Web Threat Intelligence"
+
+
+---
+
+## 2022-04-13 · Post · Searchlight Security combines cutting edge cyber-defence and real-life experience to create a world-
+
+
+### Post — @SLCyberSec — 2022-04-13 10:02 UTC (2022-04-13 11:02 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1514182160881758211
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Searchlight Security combines cutting edge cyber-defence and real-life experience to create a world-leading suite of investigative dark web products which afford business and law enforcement agencies in their fight against criminal activity on the #Darkweb
+> https://t.co/hLV3epmArm
+
+
+---
+
+## 2022-04-12 · Post · After the dark web marketplace Hydra was shut down, a Threat Intelligence Analyst at Searchlight Se
+
+
+### Post — @SLCyberSec — 2022-04-12 11:32 UTC (2022-04-12 12:32 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1513842491644071937
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> After the dark web marketplace #Hydra was shut down, a Threat Intelligence Analyst at Searchlight Security spoke to @techmonitorai
+>
+> #DarkWeb threat intelligence is now more important than ever.
+>
+> Read more here: https://t.co/q0gKFXCHYL
+>
+> #ITSecurity #IoT #infosec #darkwebmonitoring
+
+
+---
+
+## 2022-04-11 · Post · Did you know that Searchlight Security is used by the world’s most innovative enterprises and govern
+
+
+### Post — @SLCyberSec — 2022-04-11 09:47 UTC (2022-04-11 10:47 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1513453747514531840
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Did you know that Searchlight Security is used by the world’s most innovative enterprises and government agencies, to illuminate the  hidden realms of the dark web and fulfil its mission to protect society as a whole?
+> https://t.co/64zzyRLsYv
+>
+> #intelligence #security #DarkWeb
+
+
+---
+
+## 2022-04-08 · Post · Searchlight Security has the world's most powerful Darkweb Investigation Tool. Law Enforcement Agen
+
+
+### Post — @SLCyberSec — 2022-04-08 09:12 UTC (2022-04-08 10:12 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1512357612486111238
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Searchlight Security has the world's most powerful #Darkweb Investigation Tool. Law Enforcement Agencies all over the world rely on Cerberus every day to protect their citizens.
+>
+> Stay one step ahead of #cybercriminals with dark web intelligence: https://t.co/kwcixliD1t https://t.co/sMUNusu4FL
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FPz5KQHXMAIuN1i.jpg — alt text: "Searchlight Security provides Actionable Intelligence & Real-Time Threat Monitoring of the #deepweb and #Darkweb allows organisations to better protect their networks, brands & assets."
+
+
+---
+
+## 2022-04-06 · Post · Actionable Intelligence &amp; Real-Time Threat Monitoring of the deepweb and Darkweb allows organi
+
+
+### Post — @SLCyberSec — 2022-04-06 11:19 UTC (2022-04-06 12:19 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1511664920777080832
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 0
+
+> Actionable Intelligence &amp; Real-Time Threat Monitoring of the #deepweb and #Darkweb allows organisations to better protect their networks, brands &amp; assets.
+>
+> Learn more here: https://t.co/xZEvxDzaUX
+
+
+---
+
+## 2022-04-05 · Post · Learn how Searchlight Security can help you by providing actionable intelligence and real-time threa
+
+
+### Post — @SLCyberSec — 2022-04-05 10:43 UTC (2022-04-05 11:43 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1511293555859468295
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Learn how Searchlight Security can help you by providing actionable intelligence and real-time threat monitoring of the #Darkweb with our free demo: https://t.co/2XREHjUrkP
+>
+> #IT #Infosec #DarkNet #IoT https://t.co/PnrXq9Jf6B
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FPkxbyrXwAAi2GL.jpg — no alt text provided by author
+
+
+---
+
+## 2022-04-04 · Post · “The ‘dark web’ means we aren't dealing with regional crime anymore, but international offending tha
+
+
+### Post — @SLCyberSec — 2022-04-04 09:40 UTC (2022-04-04 10:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1510915276900126721
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> “The ‘dark web’ means we aren't dealing with regional crime anymore, but international offending that presents challenges to law enforcement across the world."
+>
+> Read more about the experience of law enforcement agencies on the #Darkweb
+> https://t.co/NMIa7U9Po2
+> #IT #IoT #Infosec
+
+
+---
+
+## 2022-03-31 · Post · The frequency and scope of cyberattacks are rising – and threat actors have long been thriving on th
+
+
+### Post — @SLCyberSec — 2022-03-31 10:16 UTC (2022-03-31 11:16 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1509474586680868866
+- Metrics (at fetch): bookmark 1, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> The frequency and scope of cyberattacks are rising – and threat actors have long been thriving on the dark web to gain valuable insight and increase sophistication in their attack methods.
+>
+> https://t.co/aHp2pvn1Sj - read more in @cpomagazine
+>
+> #Darkweb #Darknet #infosec
+
+
+---
+
+## 2022-03-24 · Post · LAPSUS$: The Next Generation of Financial Threat Actors?
+
+
+### Post — @SLCyberSec — 2022-03-24 17:14 UTC (2022-03-24 18:14 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1507043286799859719
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> LAPSUS$: The Next Generation of Financial Threat Actors?
+>
+> Read our latest blog on the #cybercriminal group as our Threat Analysts explain the origin, tactics and controversies of the LAPSUS$ group: https://t.co/tZ1VhQZHPV
+>
+> #IT #IoT #Infosec
+
+
+---
+
+## 2022-03-24 · Post · Yesterday we had the privilege of speaking to some students at University of @unisouthampton encoura
+
+
+### Post — @SLCyberSec — 2022-03-24 11:20 UTC (2022-03-24 12:20 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1506954107583614984
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Yesterday we had the privilege of speaking to some students at University of @unisouthampton encouraging the next generation of #cybersecurity talent.
+>
+> https://t.co/64zzyRLsYv
+>
+> #DarkWeb https://t.co/cQtVQeqOKw
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FOnGw1wXMAE4lmr.jpg — no alt text provided by author
+
+
+---
+
+## 2022-03-22 · Post · There is speculation that some Lapsus$ members may have been active in the cybercrime community for 
+
+
+### Post — @SLCyberSec — 2022-03-22 12:07 UTC (2022-03-22 13:07 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1506241101031784459
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 3
+
+> There is speculation that some Lapsus$ members may have been active in the cybercrime community for a while, including selling #0day exploits. These claims are currently unverified
+>
+> Read more in @techmonitor: https://t.co/SuxXmBm8YE
+> #Microsoft #IT #DarkWeb by @ClaudiaGloverTM
+
+
+---
+
+## 2022-03-18 · Post · The ringleader of a major DarkWeb drug dealing operation has struck a plea deal in NYC. 
+
+
+### Post — @SLCyberSec — 2022-03-18 11:54 UTC (2022-03-18 12:54 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1504788407813353493
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> The ringleader of a major #DarkWeb drug dealing operation has struck a plea deal in NYC. 
+>
+> Cybercriminals thrive on the dark web and without threat intelligence they have the upper hand.
+>
+> https://t.co/ONOzvuNUL6
+
+
+---
+
+## 2022-03-17 · Post · Searchlight Security is delighted to announce a partnership with Omniscope to bring next-level threa
+
+
+### Post — @SLCyberSec — 2022-03-17 12:24 UTC (2022-03-17 13:24 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1504433575554424832
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> Searchlight Security is delighted to announce a partnership with Omniscope to bring next-level threat intelligence to enterprise customers and law enforcement agencies on the deep and dark web.
+>
+> Read more about the partnership on @IntelligentCISO here: https://t.co/PjC0qwUwWM
+
+
+---
+
+## 2022-03-16 · Post · A bill introduced by U.S. Senate would increase penalties for dark web drug-trafficking.
+
+
+### Post — @SLCyberSec — 2022-03-16 10:00 UTC (2022-03-16 11:00 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1504034809290625032
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> A bill introduced by U.S. Senate would increase penalties for dark web drug-trafficking.
+> As the #DarkWeb becomes crucial to cybercriminal activity, it is essential to ensure that you are able to monitor these illicit platforms for threat intelligence.
+> https://t.co/W7i8QXk0KE
+> #IT https://t.co/rfGjDWKKx4
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FN9nYrXWQAMqe-d.jpg — alt text: "As the DarkWeb becomes more crucial to cybercriminal activity, it is essential to ensure that you are able to monitor these illicit platforms for threat intelligence. Searchlight Security, DarkNet threat intelligence"
+
+
+---
+
+## 2022-03-15 · Post · Twitter has launched on the DarkWeb to allow access for users in countries that have banned the app
+
+
+### Post — @SLCyberSec — 2022-03-15 09:51 UTC (2022-03-15 10:51 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1503670141170630659
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 1
+
+> Twitter has launched on the #DarkWeb to allow access for users in countries that have banned the app.
+>  
+> The site can be accessed through the Tor browser, enabling users to access the app anonymously.
+>
+> What impact will this have on Twitter users? 
+>
+> https://t.co/leaCYP7XYJ - @MSN https://t.co/VIN82xvOUa
+
+**Media:**
+- photo: https://pbs.twimg.com/media/FN4bzy2XEAMi2gb.jpg — alt text: "Searchlight Security discusses the implications of TOR and DarkWeb social platforms for Threat Intelligence"
+
+
+---
+
+## 2022-03-14 · Post · Cybercriminals are using the DarkWeb to sell breached passwords. Monitoring the dark web would help
+
+
+### Post — @SLCyberSec — 2022-03-14 11:34 UTC (2022-03-14 12:34 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1503333688989396995
+- Metrics (at fetch): bookmark 0, impression 0, like 2, quote 0, reply 0, retweet 0
+
+> Cybercriminals are using the #DarkWeb to sell breached passwords. Monitoring the dark web would help prevent the use of stolen passwords.
+>
+> Click here to see @CNBC’s list of the 20 most common leaked passwords:
+> https://t.co/AxXfM3ul1Y - via @tjhuddle
+> #DarkNet #Passwordsecurity #IT
+
+
+---
+
+## 2022-03-11 · Post · In this time of uncertainty, @unherd  suggests that rising sanctions could force Russia to normalise
+
+
+### Post — @SLCyberSec — 2022-03-11 11:50 UTC (2022-03-11 12:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1502250701342314499
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> In this time of uncertainty, @unherd  suggests that rising sanctions could force Russia to normalise ‘dark web’ activity.
+>
+> Normalising the #DarkWeb means that cybercriminal activity may increase. If you don’t have dark web threat intelligence, don't delay
+>
+> https://t.co/SrVhWlaE2D
+
+
+---
+
+## 2022-03-08 · Post · LAPSUS$ group has reportedly struck again, claiming to have stolen various source codes from the tec
+
+
+### Post — @SLCyberSec — 2022-03-08 11:53 UTC (2022-03-08 12:53 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1501164216476184584
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> LAPSUS$ group has reportedly struck again, claiming to have stolen various source codes from the tech giant #Samsung. 
+>
+> Samsung confirmed the breach on Monday, but as yet cannot comprehend the full scope of the attack. 
+>
+> Read more in @InfosecurityMag : https://t.co/N3ieLKs7Pe
+
+
+---
+
+## 2022-03-07 · Post · After Nvidia admitted that employee and internal data was stolen in an attack last week, threat int
+
+
+### Post — @SLCyberSec — 2022-03-07 15:42 UTC (2022-03-07 16:42 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1500859534163783681
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 1, reply 0, retweet 0
+
+> After #Nvidia admitted that employee and internal data was stolen in an attack last week, threat intelligence analysts at Searchlight Security shed light on the LAPSUS$ gang that claimed responsibility for the incident on the #Darkweb.
+>
+> via @IT_SecGuru
+> https://t.co/0WZTeKFWIC
+> #IT
+
+
+---
+
+## 2022-03-07 · Post · Ukraine has created a volunteer "IT army" to conduct cyber attacks against Russian targets, but secu
+
+
+### Post — @SLCyberSec — 2022-03-07 15:26 UTC (2022-03-07 16:26 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1500855369232527363
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Ukraine has created a volunteer "IT army" to conduct cyber attacks against Russian targets, but security experts warn that such direct action could ultimately do more harm than good. Read more in @ComputerWeekly #darkweb #ThreatIntelligence https://t.co/Ar14dTsx37
+
+
+---
+
+## 2022-03-04 · Reply · @alexscroxton writes in @ComputerWeekly. Ukraine has created a volunteer "IT army" to conduct cyber 
+
+
+### Post — @SLCyberSec — 2022-03-04 17:46 UTC (2022-03-04 18:46 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1499803526398193670
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> @alexscroxton writes in @ComputerWeekly. Ukraine has created a volunteer "IT army" to conduct cyber attacks against Russian targets, but security experts warn that such direct action could ultimately do more harm than good. #darkweb #threatintelligence
+> https://t.co/Ar14dTsx37
+
+
+---
+
+## 2021-08-05 · Post · We're live again at blackhat2021 - If you missed your chance yesterday to find out about our world 
+
+
+### Post — @SLCyberSec — 2021-08-05 15:40 UTC (2021-08-05 16:40 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1423307815951769613
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> We're live again at #blackhat2021 - If you missed your chance yesterday to find out about our world leading services and tools for both law enforcement &amp; businesses then don't worry. You can find us at IC26 or on our Virtual Booth! https://t.co/W7kSAGcgQm
+
+**Media:**
+- photo: https://pbs.twimg.com/media/E8Ca5PgWYAcBUw0.jpg — no alt text provided by author
+
+
+---
+
+## 2021-08-04 · Post · Whether it's for law enforcement or protecting your vital commercial assets, Searchlight Security ha
+
+
+### Post — @SLCyberSec — 2021-08-04 19:52 UTC (2021-08-04 20:52 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1423008897149833220
+- Metrics (at fetch): bookmark 0, impression 0, like 0, quote 0, reply 0, retweet 0
+
+> Whether it's for law enforcement or protecting your vital commercial assets, Searchlight Security has the tools, services &amp; expertise to keep you protected from the threats of the #DarkWeb - Find out more today at #blackhat2021 https://t.co/SUCPs4bWkb
+
+**Media:**
+- photo: https://pbs.twimg.com/media/E7-Kgz5XsAg4JHg.jpg — no alt text provided by author
+
+
+---
+
+## 2021-08-04 · Post · Come down to visit us at blackhat2021 at Booth IC26. If you're not able to visit us in person, you 
+
+
+### Post — @SLCyberSec — 2021-08-04 17:50 UTC (2021-08-04 18:50 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1422978169414557700
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Come down to visit us at #blackhat2021 at Booth IC26. If you're not able to visit us in person, you can book a Virtual Tour of our products from the meeting section.
+>
+> #CyberSecurity #DarkWeb 
+>
+> https://t.co/BfHSOxypGr https://t.co/izuGZDM3bN
+
+**Media:**
+- photo: https://pbs.twimg.com/media/E79tPFAX0AU4tKM.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/E79tPFGWEAMxDwF.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/E79tPFBWUAMwXIu.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/E79tPFRWYAUxQbt.jpg — no alt text provided by author
+
+
+---
+
+## 2021-08-04 · Post · Join us today at blackhat2021 at Booth IC26. The number one Darkweb toolset for law enforcement and
+
+
+### Post — @SLCyberSec — 2021-08-04 16:44 UTC (2021-08-04 17:44 WAT)
+
+- URL: https://x.com/SLCyberSec/status/1422961732889292803
+- Metrics (at fetch): bookmark 0, impression 0, like 1, quote 0, reply 0, retweet 1
+
+> Join us today at #blackhat2021 at Booth IC26. The number one Darkweb toolset for law enforcement and cyber threat intelligence used by the world’s leading investigators and security professionals. https://t.co/N2hPvsea7W
+
+**Media:**
+- photo: https://pbs.twimg.com/media/E79f59vXMAURolL.jpg — no alt text provided by author

@@ -1,11 +1,37 @@
 # @Assass1nmarcos — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 149
-- Conversations/threads: 113
+- Posts in this file: 150
+- Conversations/threads: 114
 - Oldest post captured: 2018-11-24
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @ThisIsDK999 https://t.co/bk9PAKLM1Z
+
+
+**Context — post being replied to:**
+
+#### Parent post — @ThisIsDK999 — 2026-12-16 19:08 UTC (2026-12-16 20:08 WAT)
+
+- URL: https://x.com/ThisIsDK999/status/2133278031745859716
+- Metrics (at fetch): bookmark 0, impression 1294, like 18, quote 1, reply 2, retweet 0
+
+> Yeah, okay, y'all will get to know about some cool bugs soon.
+
+
+### Post — @Assass1nmarcos — 2026-12-16 19:17 UTC (2026-12-16 20:17 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2133280468028252508
+- Metrics (at fetch): bookmark 0, impression 124, like 3, quote 0, reply 0, retweet 0
+
+> @ThisIsDK999 https://t.co/bk9PAKLM1Z
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZrvRfKaYAAovQ9.jpg — no alt text provided by author
 
 
 ---

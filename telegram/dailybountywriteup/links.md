@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13259**
+Total distinct URLs: **13269**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13265,3 +13265,13 @@ Total distinct URLs: **13259**
 | [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | TryHackMe Advent of Cyber 2026 — Day 5 | https://mukibas37.medium.com/tryhackme-advent-of-cyber-2026-day-5-open-house-osint-walkthrough-831d38938f81 |
 | [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | From APK Analysis to My First Android Vulnerability | https://ultron0e.medium.com/from-apk-analysis-to-my-first-android-vulnerability-0e1624034ad1 |
 | [15050](https://t.me/dailybountywriteup/15050) | 2026-12-16 00:44:01 | Hacker Mindset | https://medium.com/@Vulnerability_researcher/hacker-mindset-acb47a5d9d8b |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | YouTube IDOR | https://masimshahzad.medium.com/youtube-idor-private-videos-leaked-through-google-ads-02bba78d65cd |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | GitHub Account Takeover | https://masimshahzad.medium.com/github-account-takeover-the-dotless-%C4%B1-password-reset-b7f7915921e0 |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | A reflection is not a vulnerability | https://anmolksachan.medium.com/a-reflection-is-not-a-vulnerability-be035600464e |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | I Solved All 11 PortSwigger CSRF Labs Using Caido (No Burp Suite) | https://medium.com/@muhammad-ayan-cyber/i-solved-all-11-portswigger-csrf-labs-using-caido-no-burp-suite-7cb689ff31bc |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | Cross-Instance JWT Trust | https://medium.com/@abdoalkaser53/cross-instance-jwt-trust-how-one-signing-key-broke-tenant-isolation-across-an-entire-waf-fleet-a100b5e68674 |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | Nuclei Templates With AI, Proven In A Lab | https://kd-200.medium.com/nuclei-templates-with-ai-proven-in-a-lab-3e949f4b5944 |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | The Professional Penetration Testing Lifecycle | https://meetcyber.net/the-professional-penetration-testing-lifecycle-an-end-to-end-guide-e0ae4745db38 |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | When “Run Python” Is a Feature | https://medium.com/@kenjisubagja/when-run-python-is-a-feature-escaping-a-well-built-sandbox-through-proc-46442adb1963 |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | How I Found a Critical SQL Injection in Software Used by 100+ Indian Governments… | https://medium.com/@chauhansarthak3212/how-i-found-a-critical-sql-injection-in-software-used-by-100-indian-governments-48fcd2e9f166 |
+| [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | Professional Bug Bounty Hunting | https://medium.com/techaion/professional-bug-bounty-hunting-reporting-7c83930f95b4 |

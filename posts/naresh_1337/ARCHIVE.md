@@ -1,11 +1,42 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 108
-- Conversations/threads: 66
+- Posts in this file: 110
+- Conversations/threads: 67
 - Oldest post captured: 2026-05-22
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Thread · Okay I'm genuinely obsessed with this — built a hacker-terminal Home Screen widget that tails my @im
+
+
+Tags (automatic): Mobile / Android / iOS, AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-16 20:18 UTC (2026-12-16 21:18 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133295841615978752
+- Metrics (at fetch): bookmark 1, impression 195, like 4, quote 0, reply 2, retweet 0
+
+> Okay I'm genuinely obsessed with this — built a hacker-terminal Home Screen widget that tails my @immunefi bug bounty reports straight off Gmail. Escalated, Confirmed, Paid, all in real time, phosphor green and all. 🟢👾
+>
+> Dropping the link below you'll need the newest Claude app (iOS 26.4+). Add it to your Home Screen and connect your own Gmail, and it'll tail your own @immunefi reports, not mine 👀
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZr9Qw8XAAAiko7.jpg — no alt text provided by author
+
+
+### Thread part 2 — @naresh_1337 — 2026-12-16 20:19 UTC (2026-12-16 21:19 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133296010919129313
+- Metrics (at fetch): bookmark 0, impression 16, like 1, quote 0, reply 0, retweet 0
+
+> https://claude.ai/artifact/LF9bV7ntLPwqPoX1kBk7Gz
+
+**Links in post:** https://claude.ai/artifact/LF9bV7ntLPwqPoX1kBk7Gz
 
 
 ---

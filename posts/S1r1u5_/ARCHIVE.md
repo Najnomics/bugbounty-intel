@@ -1,11 +1,468 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 616
-- Conversations/threads: 473
+- Posts in this file: 635
+- Conversations/threads: 483
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · if you are a junior in security and worried about your future because of ai, don't be
+
+
+Tags (automatic): Race condition, AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-17 03:29 UTC (2026-12-17 04:29 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133404282292715787
+- Metrics (at fetch): bookmark 65, impression 4310, like 160, quote 0, reply 11, repost 9
+
+> if you are a junior in security and worried about your future because of ai, don't be
+>
+> 1. securing a complex company is incredibly hard. knowing where and how to efficiently allocate tokens is a skill in itself. there's no free lunch. i am not handwaving, this comes from our experience red teaming "the" frontier labs and inference providers.
+>
+> 2. i love this analogy from jared: think of the famous hans niemann butt plug allegation, even a single bit of information at the right moment could give a chess player an incredible advantage. you need to be bring that one bit of information, i see this constantly in our team, only few always does incredible stuff in engagement, so develop good taste by really understanding areas of your interest and to multiply that with ai
+>
+> 3. on a broader level, there will always be a race between attackers and defenders if your company is building/having valuable things like tokens. and security isn't something you scan and monitor once and call it a day. it requires constant attention, and whoever does it better has the edge. with open models making attacks easier and more widespread, the demand for defense will only grow, creating more jobs in security.
+
+
+---
+
+## 2026-12-17 · Reply · @gf_256 inspiration 🫡!!!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @gf_256 — 2026-12-16 20:52 UTC (2026-12-16 21:52 WAT)
+
+- URL: https://x.com/gf_256/status/2133304369982665047
+- Metrics (at fetch): bookmark 61, impression 20957, like 709, quote 0, reply 49, retweet 8
+
+> The end of a chapter :) https://t.co/YahB6gxNeN
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cognition — 2026-12-16 18:00 UTC (2026-12-16 19:00 WAT)
+    
+    - URL: https://x.com/cognition/status/2133261022601544130
+    - Metrics (at fetch): bookmark 217, impression 172329, like 1323, quote 86, reply 107, retweet 127
+    
+    > Cognition is acquiring Zellic and V12.
+    >
+    > We're bringing together the world's best competitive hackers to secure every company's software. [pic.x.com/DZkNQ34vJ7]
+    
+    **Media:**
+    - media `13_2133258998551859200` (details not returned by the API)
+    
+
+
+### Post — @S1r1u5_ — 2026-12-17 03:16 UTC (2026-12-17 04:16 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133400917303279636
+- Metrics (at fetch): bookmark 0, impression 96, like 2, quote 0, reply 0, retweet 0
+
+> @gf_256 inspiration 🫡!!!
+
+
+---
+
+## 2026-12-17 · Reply · @kpolley @AravSrinivas woahh!! this looks promising, great work on defense stuff recently
+
+
+**Context — post being replied to:**
+
+#### Parent post — @938173384101265408 — 2026-12-16 20:59 UTC (2026-12-16 21:59 WAT)
+
+- URL: https://x.com/938173384101265408/status/2133306093501821172
+- Metrics (at fetch): bookmark 47, impression 8542, like 73, quote 2, reply 11, retweet 8
+
+> Static detection rules and hardcoded policies never really worked because they cannot reason over an action's context. At Perplexity, we replaced direct alerts with thousands of weak signals that agents correlate into high-confidence alerts.
+>
+> Guardian 1 Decider is the next step. https://t.co/4zDsPQqI2g
+
+**Quoted post** 2133285745096085539: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @S1r1u5_ — 2026-12-17 03:15 UTC (2026-12-17 04:15 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133400773170237455
+- Metrics (at fetch): bookmark 0, impression 71, like 0, quote 0, reply 0, retweet 0
+
+> @kpolley @AravSrinivas woahh!! this looks promising, great work on defense stuff recently
+
+
+---
+
+## 2026-12-17 · Reply · @sampriti0 insane pull, ngl!!!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @sampriti0 — 2026-12-16 23:16 UTC (2026-12-17 00:16 WAT)
+
+- URL: https://x.com/sampriti0/status/2133340492041691348
+- Metrics (at fetch): bookmark 6, impression 2717, like 97, quote 0, reply 6, retweet 3
+
+> My goal of getting all my favorite CTF people together at cognition is going very well https://t.co/am44MpjP4M
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cognition — 2026-12-16 18:00 UTC (2026-12-16 19:00 WAT)
+    
+    - URL: https://x.com/cognition/status/2133261022601544130
+    - Metrics (at fetch): bookmark 217, impression 172329, like 1323, quote 86, reply 107, retweet 127
+    
+    > Cognition is acquiring Zellic and V12.
+    >
+    > We're bringing together the world's best competitive hackers to secure every company's software. [pic.x.com/DZkNQ34vJ7]
+    
+    **Media:**
+    - media `13_2133258998551859200` (details not returned by the API)
+    
+
+
+### Post — @S1r1u5_ — 2026-12-17 03:07 UTC (2026-12-17 04:07 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133398610205430026
+- Metrics (at fetch): bookmark 0, impression 88, like 0, quote 0, reply 0, retweet 0
+
+> @sampriti0 insane pull, ngl!!!
+
+
+---
+
+## 2026-12-16 · Thread · We (@HacktronAI) had just little over 12 hours with Gemini Titanium, and what we pulled off was insa
+
+
+Tags (automatic): SQL injection, RCE, Memory corruption / native, AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246536616464580
+- Metrics (at fetch): bookmark 127, impression 27500, like 441, quote 8, reply 23, retweet 37
+
+> We (@HacktronAI) had just little over 12 hours with Gemini Titanium, and what we pulled off was insane
+>
+> It's dangerously good and, in many ways better than other frontier models we have access to
+>
+> For perspective, @0xP0ch1ta solved kernelCTF in just few hours playing with it
+>
+> 🧵 [pic.x.com/QSSzcokjiw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrKY7naQAAIQRw.png — no alt text provided by author
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246541007819022
+- Metrics (at fetch): bookmark 5, impression 4381, like 38, quote 0, reply 2, repost 1
+
+> 2/ @0xP0ch1ta is our go-to guy for kernels, GPUs, and low-level systems research.
+>
+> Within two hours of getting access to Titanium, he plugged it into his existing harness and revisited kernel subsystems he'd already been researching with Astra and Mythos.
+>
+> Titanium found a zero-day, which he went on to use to solve a kernelCTF challenge.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrM5I8bYAAScWe.jpg — no alt text provided by author
+
+
+### Thread part 3 — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246545139306847
+- Metrics (at fetch): bookmark 1, impression 3518, like 26, quote 0, reply 1, retweet 0
+
+> And later that day, he used it on kernelctf and got the flag.
+>
+> That's just one of the bug, there is more. [pic.x.com/S4vgvk11Dc]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrNiRkaAAAmd0i.jpg — no alt text provided by author
+
+
+### Thread part 4 — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246547559358738
+- Metrics (at fetch): bookmark 1, impression 2669, like 23, quote 0, reply 1, repost 0
+
+> 3/ @iamnoooob ran Titanium against his own set of targets and uncovered zero-days in widely used software, including a pre-auth RCE and an SQL injection. Both findings have been reported to the respective vendors.
+>
+> 99c812d6501a9803c86735027c28fd71beb789282f98a9f2e4595374e632f9af
+
+
+### Thread part 5 — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246551309054024
+- Metrics (at fetch): bookmark 4, impression 2856, like 21, quote 1, reply 1, retweet 1
+
+> 4/ @dr_brix found an absolutely wild JavaScript vulnerability that we ended up using in one of our red teaming engagements. Can't share the details yet, but this one genuinely blew our minds also for the vendor we are working with
+>
+> 71f4d8400b36ace1ec8bac2b4b8f4c47fdeaa004ab7738c519ea46dd547b7a40
+
+
+### Thread part 6 — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246562038116638
+- Metrics (at fetch): bookmark 4, impression 2735, like 27, quote 0, reply 1, repost 2
+
+> 5/ There’s a lot more by @rootxharsh, @haqpl, @sudhanshur705 and @g1n04h, including zero-days in widely used enterprise software, kernels, and browsers. We'll share more once coordinated disclosure is complete.
+>
+> Overall, Titanium is an insanely capable model.
+>
+> Huge thanks to @galnagli, @wiz_io, @Google and @GoogleDeepMind for giving us early access!
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrPdJ7aQAAbK7p.jpg — no alt text provided by author
+
+
+### Thread part 7 — @S1r1u5_ — 2026-12-16 17:11 UTC (2026-12-16 18:11 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133248753104785709
+- Metrics (at fetch): bookmark 0, impression 1297, like 3, quote 0, reply 1, retweet 0
+
+> @anand_himanshu @HacktronAI @0xP0ch1ta 0-day
+
+
+### Thread part 8 — @S1r1u5_ — 2026-12-16 17:34 UTC (2026-12-16 18:34 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133254492598784135
+- Metrics (at fetch): bookmark 0, impression 1235, like 10, quote 0, reply 0, retweet 0
+
+> @h4x0r_dz @HacktronAI @0xP0ch1ta yea, truly experienced what  no guardrail frontier model could do.
+
+
+### Thread part 9 — @S1r1u5_ — 2026-12-16 19:10 UTC (2026-12-16 20:10 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133278605883105505
+- Metrics (at fetch): bookmark 0, impression 873, like 2, quote 0, reply 0, retweet 0
+
+> @zacharynado you guys cooked this model
+
+
+---
+
+## 2026-12-16 · Post · @cognition huge!!!! congrats @ret2jazzy and @gf_256 !!!!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @cognition — 2026-12-16 18:00 UTC (2026-12-16 19:00 WAT)
+
+- URL: https://x.com/cognition/status/2133261022601544130
+- Metrics (at fetch): bookmark 217, impression 172329, like 1323, quote 86, reply 107, retweet 127
+
+> Cognition is acquiring Zellic and V12.
+>
+> We're bringing together the world's best competitive hackers to secure every company's software. [pic.x.com/DZkNQ34vJ7]
+
+**Media:**
+- media `13_2133258998551859200` (details not returned by the API)
+
+
+### Post — @S1r1u5_ — 2026-12-16 18:08 UTC (2026-12-16 19:08 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133262895471562885
+- Metrics (at fetch): bookmark 0, impression 3486, like 39, quote 0, reply 0, retweet 0
+
+> @cognition huge!!!! congrats @ret2jazzy and @gf_256 !!!!
+
+
+---
+
+## 2026-12-16 · Post · @koraykv we had the pleasure to early test and can confirm the model is dangerously good.
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @915239533 — 2026-12-16 17:00 UTC (2026-12-16 18:00 WAT)
+
+- URL: https://x.com/915239533/status/2133245949057306776
+- Metrics (at fetch): bookmark 51, impression 19650, like 730, quote 5, reply 26, retweet 66
+
+> Gemini Titanium — our dedicated frontier cybersecurity model built to help defenders get ahead of AI-assisted threats.
+>
+> Historically, cybersecurity has been stacked against defenders: you have to cover every weakness, while an attacker only needs one. We trained Titanium separately as an end-to-end security engine spanning vulnerability discovery, exploit validation, patching, malware reverse engineering, enterprise security ops, and AI red teaming. In early testing, five leading security researchers and research groups used Titanium to uncover 100+ zero-days across critical systems. 
+>
+> Titanium is available to approved critical infrastructure and security partners through Fairwind Beacon — a new, dedicated, more tightly governed tier within our Fairwind Program, and will power Wiz’s Scan for Good to help protect critical infrastructure at no cost.
+>
+> Big congrats to @ralucaadapopa and the @GoogleDeepMind and @Google security teams.
+>
+> Read more: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+
+**Media:**
+- media `3_2133245720941719553` (details not returned by the API)
+
+**Links in post:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+
+
+### Post — @S1r1u5_ — 2026-12-16 17:52 UTC (2026-12-16 18:52 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133258864665727390
+- Metrics (at fetch): bookmark 0, impression 735, like 13, quote 0, reply 0, retweet 0
+
+> @koraykv we had the pleasure to early test and can confirm the model is dangerously good.
+>
+> https://x.com/S1r1u5_/status/2133246536616464580?a=B2XesqwnPQ7uuzlddb0&s=20
+
+**Links in post:** https://x.com/S1r1u5_/status/2133246536616464580?a=B2XesqwnPQ7uuzlddb0&s=20
+
+**Quoted post (full text):**
+
+    #### Quoted post — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+    
+    - URL: https://x.com/S1r1u5_/status/2133246536616464580
+    - Metrics (at fetch): bookmark 127, impression 27500, like 441, quote 8, reply 23, retweet 37
+    
+    > We (@HacktronAI) had just little over 12 hours with Gemini Titanium, and what we pulled off was insane
+    >
+    > It's dangerously good and, in many ways better than other frontier models we have access to
+    >
+    > For perspective, @0xP0ch1ta solved kernelCTF in just few hours playing with it
+    >
+    > 🧵 [pic.x.com/QSSzcokjiw]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrKY7naQAAIQRw.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-16 · Post · @iangcarroll indeed
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @iangcarroll — 2026-12-16 16:47 UTC (2026-12-16 17:47 WAT)
+
+- URL: https://x.com/iangcarroll/status/2133242562727264371
+- Metrics (at fetch): bookmark 78, impression 46644, like 781, quote 1, reply 26, retweet 44
+
+> I was given early access to Titanium and safe to say I was blown away. Its capabilities are far beyond what other labs offer security researchers today. https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @S1r1u5_ — 2026-12-16 17:33 UTC (2026-12-16 18:33 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133254118118707498
+- Metrics (at fetch): bookmark 0, impression 488, like 1, quote 0, reply 0, retweet 0
+
+> @iangcarroll indeed
+
+
+---
+
+## 2026-12-16 · Post · Blog by wiz and deepmind:
+
+
+### Post — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246568577011951
+- Metrics (at fetch): bookmark 5, impression 2402, like 19, quote 0, reply 1, retweet 4
+
+> Blog by wiz and deepmind:
+>
+> https://t.co/pH29ZydD2w
+>
+> https://t.co/BVfrt8h8r3
+
+
+---
+
+## 2026-12-16 · Thread · [pic.x.com/YcVlsWKNOF] https://twitter.com/LiveOverflow/status/2132982729235173434
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @S1r1u5_ — 2026-12-16 03:30 UTC (2026-12-16 04:30 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133042116158980347
+- Metrics (at fetch): bookmark 4, impression 938, like 18, quote 0, reply 1, retweet 1
+
+> [pic.x.com/YcVlsWKNOF] https://twitter.com/LiveOverflow/status/2132982729235173434
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZoWfCobAAAi2Lz.png — no alt text provided by author
+
+**Links in post:** https://twitter.com/LiveOverflow/status/2132982729235173434
+
+**Quoted post (full text):**
+
+    #### Quoted post — @LiveOverflow — 2026-12-15 23:34 UTC (2026-12-16 00:34 WAT)
+    
+    - URL: https://x.com/LiveOverflow/status/2132982729235173434
+    - Metrics (at fetch): bookmark 11, impression 6849, like 48, quote 2, reply 0, retweet 6
+    
+    > I tried to tell everybody about this with php2shell https://twitter.com/ryanaraine/status/2132908304255123675
+    
+    **Links in post:** https://twitter.com/ryanaraine/status/2132908304255123675
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @ryanaraine — 2026-12-15 18:39 UTC (2026-12-15 19:39 WAT)
+        
+        - URL: https://x.com/ryanaraine/status/2132908304255123675
+        - Metrics (at fetch): bookmark 323, impression 55958, like 390, quote 25, reply 9, retweet 66
+        
+        > New from Dave Aitel at OpenAI @daveaitel 
+        >
+        > "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state
+        
+    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-16 13:31 UTC (2026-12-16 14:31 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133193203784589735
+- Metrics (at fetch): bookmark 0, impression 60, like 1, quote 0, reply 1, repost 0
+
+> @GsInfosystems every unpatched bug is a potential for exploitation when more capable open models gets released in few months, so i think it is good to patch these, agree with many issues being useless but there are numerous critical vulnerabilities with exploit potential.
+
+
+---
+
+## 2026-12-16 · Reply · @InsanityBit soon ToB will join them too
+
+
+**Context — post being replied to:**
+
+#### Parent post — @619424378 — 2026-12-16 11:49 UTC (2026-12-16 12:49 WAT)
+
+- URL: https://x.com/619424378/status/2133167605808574738
+- Metrics (at fetch): bookmark 7, impression 4885, like 49, quote 0, reply 3, retweet 2
+
+> I keep seeing names of sec people over at OpenAI and uhhhh, wow they've kinda put a team together.
+
+
+### Post — @S1r1u5_ — 2026-12-16 11:53 UTC (2026-12-16 12:53 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133168728246501449
+- Metrics (at fetch): bookmark 0, impression 1542, like 18, quote 0, reply 4, retweet 0
+
+> @InsanityBit soon ToB will join them too
 
 
 ---
@@ -93,51 +550,6 @@ _Generated 2026-12-16 from the X API (full-archive search + timeline). Every pos
 - Metrics (at fetch): bookmark 0, impression 44, like 0, quote 0, reply 0, retweet 0
 
 > @dan_lahav @Irregular @Greenoaks @ThriveCapital @sequoia @Redpoint congrats!
-
-
----
-
-## 2026-12-16 · Post · [pic.x.com/YcVlsWKNOF] https://twitter.com/LiveOverflow/status/2132982729235173434
-
-
-Tags (automatic): Memory corruption / native
-
-
-### Post — @S1r1u5_ — 2026-12-16 03:30 UTC (2026-12-16 04:30 WAT)
-
-- URL: https://x.com/S1r1u5_/status/2133042116158980347
-- Metrics (at fetch): bookmark 4, impression 938, like 18, quote 0, reply 1, retweet 1
-
-> [pic.x.com/YcVlsWKNOF] https://twitter.com/LiveOverflow/status/2132982729235173434
-
-**Media:**
-- photo: https://pbs.twimg.com/media/HZoWfCobAAAi2Lz.png — no alt text provided by author
-
-**Links in post:** https://twitter.com/LiveOverflow/status/2132982729235173434
-
-**Quoted post (full text):**
-
-    #### Quoted post — @LiveOverflow — 2026-12-15 23:34 UTC (2026-12-16 00:34 WAT)
-    
-    - URL: https://x.com/LiveOverflow/status/2132982729235173434
-    - Metrics (at fetch): bookmark 11, impression 6849, like 48, quote 2, reply 0, retweet 6
-    
-    > I tried to tell everybody about this with php2shell https://twitter.com/ryanaraine/status/2132908304255123675
-    
-    **Links in post:** https://twitter.com/ryanaraine/status/2132908304255123675
-    
-    **Quoted post (full text):**
-    
-        #### Quoted post — @ryanaraine — 2026-12-15 18:39 UTC (2026-12-15 19:39 WAT)
-        
-        - URL: https://x.com/ryanaraine/status/2132908304255123675
-        - Metrics (at fetch): bookmark 323, impression 55958, like 390, quote 25, reply 9, retweet 66
-        
-        > New from Dave Aitel at OpenAI @daveaitel 
-        >
-        > "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state
-        
-    
 
 
 ---

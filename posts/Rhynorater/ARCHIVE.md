@@ -1,11 +1,408 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 445
-- Conversations/threads: 344
+- Posts in this file: 460
+- Conversations/threads: 354
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Thread · Anyone else having trouble with side convos on Codex since they switched off the daybreak model name
+
+
+### Post — @Rhynorater — 2026-12-16 20:44 UTC (2026-12-16 21:44 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133302295773282812
+- Metrics (at fetch): bookmark 0, impression 1938, like 15, quote 0, reply 1, retweet 1
+
+> Anyone else having trouble with side convos on Codex since they switched off the daybreak model name?
+
+
+### Thread part 2 — @Rhynorater — 2026-12-16 20:44 UTC (2026-12-16 21:44 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133302361938657541
+- Metrics (at fetch): bookmark 0, impression 408, like 2, quote 0, reply 1, retweet 0
+
+> Like maybe it's not passing along the daybreak delegation to the side convo?
+
+
+---
+
+## 2026-12-16 · Thread · Y'all, this model was LEGENDARY. 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @Rhynorater — 2026-12-16 17:04 UTC (2026-12-16 18:04 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133247011868811485
+- Metrics (at fetch): bookmark 43, impression 7712, like 105, quote 2, reply 13, retweet 5
+
+> Y'all, this model was LEGENDARY. 
+> It straight up ripped through problems stumping codex + claude + GLM for weeks. 
+>
+> Go into debt if you have to, but get access to the Fairwind program. https://twitter.com/galnagli/status/2133234602533691875
+
+**Links in post:** https://twitter.com/galnagli/status/2133234602533691875
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:15 UTC (2026-12-16 17:15 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133234602533691875
+    - Metrics (at fetch): bookmark 17, impression 12564, like 58, quote 1, reply 4, repost 4
+    
+    > @GoogleDeepMind I had the pleasure collaborating with 5 of the world's leading vulnerability researchers and teams @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater who had early access to the model, and discovered over 100 critical risks and 0-days on default configs during 48 hour blitz [pic.x.com/LQtSsPlTzD]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrFi0jXoAE0rHe.jpg — no alt text provided by author
+    
+
+
+### Thread part 2 — @Rhynorater — 2026-12-16 17:51 UTC (2026-12-16 18:51 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133258768976593186
+- Metrics (at fetch): bookmark 0, impression 620, like 5, quote 0, reply 2, retweet 0
+
+> @uraniumhacker Legit 2x+ better. I promise. No hype mongering, it just straight up printed insane bugs that other models spun on for weeks.
+
+
+### Thread part 3 — @Rhynorater — 2026-12-16 20:42 UTC (2026-12-16 21:42 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133301860660330882
+- Metrics (at fetch): bookmark 0, impression 276, like 1, quote 0, reply 1, retweet 0
+
+> @bebiksior Yes, it slaughtered
+
+
+### Thread part 4 — @Rhynorater — 2026-12-16 20:43 UTC (2026-12-16 21:43 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133301961906659826
+- Metrics (at fetch): bookmark 0, impression 552, like 4, quote 0, reply 2, retweet 0
+
+> @_jensec Hahahha just a meme template - I just mean it's very high value.
+
+
+---
+
+## 2026-12-16 · Post · @rez0__ Yes
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @rez0__ — 2026-12-16 19:35 UTC (2026-12-16 20:35 WAT)
+
+- URL: https://x.com/rez0__/status/2133284905551372360
+- Metrics (at fetch): bookmark 14, impression 13716, like 250, quote 2, reply 18, retweet 19
+
+> oh look, another model that bug hunters (who have ethically reported 10 million+ bugs in the last few years) can’t use https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @Rhynorater — 2026-12-16 20:14 UTC (2026-12-16 21:14 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133294624680645065
+- Metrics (at fetch): bookmark 0, impression 966, like 6, quote 0, reply 6, retweet 0
+
+> @rez0__ Yes
+
+
+---
+
+## 2026-12-16 · Post · @theaidesk_ 👋 hi, I'm "someone"
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1653426680357060609 — 2026-12-16 16:41 UTC (2026-12-16 17:41 WAT)
+
+- URL: https://x.com/1653426680357060609/status/2133241118401933696
+- Metrics (at fetch): bookmark 423, impression 116082, like 2525, quote 3, reply 39, retweet 93
+
+> what the actual fuck is Gemini Titanium
+>
+> > other AIs spent 370+ hours trying to break into a system
+> > this mf did it in 15 minutes
+> > someone gave it everything the best models were stuck on for weeks
+> > came back 2 hours later and it was all solved
+> > left unsupervised, it started testing 6 different theories simultaneously
+> > Google literally trained it to jailbreak other AIs (58% success rate)
+> > Snowflake tried tricking it with fake vulnerabilities and it caught every single one
+> > Chainguard's biggest problem now is having too many bugs to fix
+> > jumped from 7.7% to 63.5% on ExploitBench PLUS
+> > costs $6/$30 per million tokens
+>
+> actually insane release
+
+**Links in post:** https://twitter.com/officiallogank/status/2133236655821869218
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OfficialLoganK — 2026-12-16 16:23 UTC (2026-12-16 17:23 WAT)
+    
+    - URL: https://x.com/OfficialLoganK/status/2133236655821869218
+    - Metrics (at fetch): bookmark 1162, impression 660019, like 10283, quote 226, reply 461, retweet 480
+    
+    > Today we are announcing our new frontier cyber defense mode, Gemini Titanium. This is the world's most capable cyber model and a big leap. 
+    >
+    > We are making it available to cyber defenders through out Fairwind program. https://t.co/YbANU8RgNh
+    
+    **Media:**
+    - media `3_2133236652466462720` (details not returned by the API)
+    
+
+
+### Post — @Rhynorater — 2026-12-16 20:08 UTC (2026-12-16 21:08 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133293118766088320
+- Metrics (at fetch): bookmark 0, impression 395, like 2, quote 0, reply 0, retweet 0
+
+> @theaidesk_ 👋 hi, I'm "someone"
+
+
+---
+
+## 2026-12-16 · Reply · @rez0__ Chill fam, they're rolling it out!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @rez0__ — 2026-12-16 19:35 UTC (2026-12-16 20:35 WAT)
+
+- URL: https://x.com/rez0__/status/2133284905551372360
+- Metrics (at fetch): bookmark 14, impression 13716, like 250, quote 2, reply 18, retweet 19
+
+> oh look, another model that bug hunters (who have ethically reported 10 million+ bugs in the last few years) can’t use https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @Rhynorater — 2026-12-16 20:01 UTC (2026-12-16 21:01 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133291434081927227
+- Metrics (at fetch): bookmark 0, impression 2081, like 16, quote 1, reply 2, retweet 0
+
+> @rez0__ Chill fam, they're rolling it out!
+
+
+---
+
+## 2026-12-16 · Thread · @mdp_sec Can confirm, it's really really really freaking good. 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @mdp_sec — 2026-12-16 18:45 UTC (2026-12-16 19:45 WAT)
+
+- URL: https://x.com/mdp_sec/status/2133272436930187763
+- Metrics (at fetch): bookmark 26, impression 23478, like 217, quote 0, reply 11, retweet 10
+
+> the gemini cvp equivalant is so rofl.
+>
+> every time they post anything cyber be like cool we the best
+>
+> trust us fam but remember no1 gets access
+>
+> so no1 can confirm or deny just how "good" it is https://twitter.com/i/status/2133233775463309771
+
+**Links in post:** https://twitter.com/i/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @Rhynorater — 2026-12-16 18:57 UTC (2026-12-16 19:57 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133275437400768583
+- Metrics (at fetch): bookmark 1, impression 1476, like 20, quote 0, reply 1, retweet 1
+
+> @mdp_sec Can confirm, it's really really really freaking good. 
+>
+> Unfortunately I don't have persistent access to it either. [pic.x.com/vyKuX4XwWU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrqln2WwAAkfPk.jpg — no alt text provided by author
+
+
+### Thread part 2 — @Rhynorater — 2026-12-16 19:01 UTC (2026-12-16 20:01 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133276367542157524
+- Metrics (at fetch): bookmark 0, impression 384, like 3, quote 0, reply 2, retweet 0
+
+> @mdp_sec I'm not complaining - I'm glad I got access to it for as long as I did. Now I've got to go through the channels like everyone else. 
+> Don't be a hater Marius, just hack your way through or around the process to get access to it.
+
+
+---
+
+## 2026-12-16 · Post · Holy crap, these team just got even more stacked. 
+
+
+### Post — @Rhynorater — 2026-12-16 19:00 UTC (2026-12-16 20:00 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133276001933341077
+- Metrics (at fetch): bookmark 4, impression 2024, like 33, quote 0, reply 0, retweet 0
+
+> Holy crap, these team just got even more stacked. 
+>
+> Congrats @ret2jazzy and @gf_256 - and to @jackhcable for the snag. https://twitter.com/cognition/status/2133261022601544130
+
+**Links in post:** https://twitter.com/cognition/status/2133261022601544130
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cognition — 2026-12-16 18:00 UTC (2026-12-16 19:00 WAT)
+    
+    - URL: https://x.com/cognition/status/2133261022601544130
+    - Metrics (at fetch): bookmark 217, impression 172329, like 1323, quote 86, reply 107, retweet 127
+    
+    > Cognition is acquiring Zellic and V12.
+    >
+    > We're bringing together the world's best competitive hackers to secure every company's software. [pic.x.com/DZkNQ34vJ7]
+    
+    **Media:**
+    - media `13_2133258998551859200` (details not returned by the API)
+    
+
+
+---
+
+## 2026-12-16 · Post · @ArmanSameer95 @samwcyo It legit just printed exploits bro. It was pretty silent - not a lot of chai
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @samwcyo — 2026-12-16 18:13 UTC (2026-12-16 19:13 WAT)
+
+- URL: https://x.com/samwcyo/status/2133264169013248027
+- Metrics (at fetch): bookmark 28, impression 10134, like 179, quote 0, reply 4, retweet 13
+
+> I was given early access to Titanium and it was by far the best cybersecurity model that I've ever used. There is a huge shift in what these models are now capable of, and I'm hoping that more of these become available to security researchers in the near future. https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @Rhynorater — 2026-12-16 18:47 UTC (2026-12-16 19:47 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133272736936210743
+- Metrics (at fetch): bookmark 0, impression 472, like 11, quote 0, reply 2, retweet 0
+
+> @ArmanSameer95 @samwcyo It legit just printed exploits bro. It was pretty silent - not a lot of chain of thought, and then it just drops a completely working exploit in your lap chaining together like 5 primitives. It was unreal.
+
+
+---
+
+## 2026-12-16 · Post · This is the first time I've seen a cyber specialization model absolutely rip to shreds general front
+
+
+### Post — @Rhynorater — 2026-12-16 17:58 UTC (2026-12-16 18:58 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133260433964384635
+- Metrics (at fetch): bookmark 12, impression 4253, like 70, quote 0, reply 5, retweet 7
+
+> This is the first time I've seen a cyber specialization model absolutely rip to shreds general frontier models in actual cyber work. https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-16 · Reply · @hacker_ @galnagli @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll Dude it was stunning, 
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hacker_ — 2026-12-16 16:40 UTC (2026-12-16 17:40 WAT)
+
+- URL: https://x.com/hacker_/status/2133240773672058967
+- Metrics (at fetch): bookmark 0, impression 513, like 4, quote 0, reply 1, retweet 0
+
+> @galnagli @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater Could you use more adjectives please @Rhynorater? 🤣
+
+
+### Post — @Rhynorater — 2026-12-16 16:43 UTC (2026-12-16 17:43 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133241688294609280
+- Metrics (at fetch): bookmark 0, impression 224, like 5, quote 0, reply 1, retweet 0
+
+> @hacker_ @galnagli @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll Dude it was stunning, beautiful, and unbelievable. And lovely. And fast. NGL
 
 
 ---

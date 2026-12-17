@@ -1,10 +1,10 @@
 # @mikio815 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1008
-- Conversations/threads: 872
-- Oldest post captured: 2025-05-25
+- Posts in this file: 1259
+- Conversations/threads: 1111
+- Oldest post captured: 2025-04-15
 - Newest post captured: 2026-12-01
 
 
@@ -15576,24 +15576,3850 @@ Tags (automatic): AI-assisted hunting
 
 ---
 
-## 2025-05-25 · Reply · @Teratto57_gd62h それアリですね、顔は自分で変えればいいので楽そうです
+## 2025-05-24 · Thread · VRC用モデル、素体だけとか売ってないかな
 
 
-**Context — post being replied to:**
+### Post — @mikio815 — 2025-05-24 17:10 UTC (2025-05-24 18:10 WAT)
 
-#### Parent post — @1650033691689897984 — 2025-05-24 17:23 UTC (2025-05-24 18:23 WAT)
+- URL: https://x.com/mikio815/status/1926325013751153073
+- Metrics (at fetch): bookmark 0, impression 179, like 0, quote 0, reply 1, retweet 0
 
-- URL: https://x.com/1650033691689897984/status/1926328136922267667
-- Metrics (at fetch): bookmark 0, impression 97, like 0, quote 0, reply 1, retweet 0
-
-> @mikio815 僕は Vroid studioで体だけ作って服とかをblenderでやりましたが、Vroid っぽい顔になってしまいますね……
-> blenderでゴリゴリ改変できるなら、何のモデルを買っても大丈夫だとは思います。
-> あと、手とかを作るのに意外と時間はかからないので作ってみるのもオススメです。
+> VRC用モデル、素体だけとか売ってないかな
+> 髪、目、服とかは自分で作りたいが手とかは先にあったらとても楽なんだけど
 
 
-### Post — @mikio815 — 2025-05-25 00:03 UTC (2025-05-25 01:03 WAT)
+### Thread part 2 — @mikio815 — 2025-05-25 00:03 UTC (2025-05-25 01:03 WAT)
 
 - URL: https://x.com/mikio815/status/1926428916408868942
 - Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 0, retweet 0
 
 > @Teratto57_gd62h それアリですね、顔は自分で変えればいいので楽そうです
+
+
+---
+
+## 2025-05-24 · Post · いつもワオがいない時にピザが食されている
+
+
+### Post — @mikio815 — 2025-05-24 16:41 UTC (2025-05-24 17:41 WAT)
+
+- URL: https://x.com/mikio815/status/1926317755101286906
+- Metrics (at fetch): bookmark 0, impression 142, like 2, quote 0, reply 0, retweet 0
+
+> いつもワオがいない時にピザが食されている
+
+
+---
+
+## 2025-05-24 · Post · 五月祭のTPCvsTSGも見に行きたかったにょ〜
+
+
+### Post — @mikio815 — 2025-05-24 04:12 UTC (2025-05-24 05:12 WAT)
+
+- URL: https://x.com/mikio815/status/1926129111145083179
+- Metrics (at fetch): bookmark 0, impression 305, like 5, quote 0, reply 0, retweet 0
+
+> 五月祭のTPCvsTSGも見に行きたかったにょ〜
+
+
+---
+
+## 2025-05-24 · Post · 予算会も破壊してしまい申し訳なさすぎる
+
+
+### Post — @mikio815 — 2025-05-24 04:06 UTC (2025-05-24 05:06 WAT)
+
+- URL: https://x.com/mikio815/status/1926127610922201294
+- Metrics (at fetch): bookmark 0, impression 166, like 1, quote 0, reply 0, retweet 0
+
+> 予算会も破壊してしまい申し訳なさすぎる
+
+
+---
+
+## 2025-05-24 · Post · ヤケ作業をした反動で体調を破壊し、気絶…
+
+
+### Post — @mikio815 — 2025-05-24 04:03 UTC (2025-05-24 05:03 WAT)
+
+- URL: https://x.com/mikio815/status/1926126864533279115
+- Metrics (at fetch): bookmark 0, impression 205, like 7, quote 0, reply 0, retweet 0
+
+> ヤケ作業をした反動で体調を破壊し、気絶…
+
+
+---
+
+## 2025-05-23 · Post · @n4mlz おめでとうございます！！！！！！！！
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1320661806398885888 — 2025-05-23 10:00 UTC (2025-05-23 11:00 WAT)
+
+- URL: https://x.com/1320661806398885888/status/1925854465141195077
+- Metrics (at fetch): bookmark 1, impression 10903, like 133, quote 0, reply 10, retweet 3
+
+> ！！！！！！！！！！！！
+> #SecHack365 [pic.x.com/8HxECTDhyN]
+
+**Media:**
+- media `3_1925854295854874624` (details not returned by the API)
+
+
+### Post — @mikio815 — 2025-05-23 10:05 UTC (2025-05-23 11:05 WAT)
+
+- URL: https://x.com/mikio815/status/1925855703194849341
+- Metrics (at fetch): bookmark 0, impression 250, like 1, quote 0, reply 1, retweet 0
+
+> @n4mlz おめでとうございます！！！！！！！！
+
+
+---
+
+## 2025-05-23 · Post · 9億回ぐらいスクロールしてもメールの一番上イソたその課題リマインドしか来てなくて死にたい
+
+
+### Post — @mikio815 — 2025-05-23 09:48 UTC (2025-05-23 10:48 WAT)
+
+- URL: https://x.com/mikio815/status/1925851226219934042
+- Metrics (at fetch): bookmark 0, impression 445, like 4, quote 0, reply 0, retweet 0
+
+> 9億回ぐらいスクロールしてもメールの一番上イソたその課題リマインドしか来てなくて死にたい
+
+
+---
+
+## 2025-05-23 · Post · 30日"までに"らしい　
+
+
+### Post — @mikio815 — 2025-05-23 09:41 UTC (2025-05-23 10:41 WAT)
+
+- URL: https://x.com/mikio815/status/1925849607126344091
+- Metrics (at fetch): bookmark 0, impression 345, like 3, quote 0, reply 0, retweet 0
+
+> 30日"までに"らしい　
+> 今来てるのは先発組なのか https://twitter.com/mikio815/status/1925849200962478208
+
+**Links in post:** https://twitter.com/mikio815/status/1925849200962478208
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-23 09:40 UTC (2025-05-23 10:40 WAT)
+    
+    - URL: https://x.com/mikio815/status/1925849200962478208
+    - Metrics (at fetch): bookmark 0, impression 667, like 4, quote 1, reply 0, retweet 0
+    
+    > 不合格者にはお祈りすらこない仕様だったりする？
+    
+
+
+---
+
+## 2025-05-23 · Post · 不合格者にはお祈りすらこない仕様だったりする？
+
+
+### Post — @mikio815 — 2025-05-23 09:40 UTC (2025-05-23 10:40 WAT)
+
+- URL: https://x.com/mikio815/status/1925849200962478208
+- Metrics (at fetch): bookmark 0, impression 667, like 4, quote 1, reply 0, retweet 0
+
+> 不合格者にはお祈りすらこない仕様だったりする？
+
+
+---
+
+## 2025-05-22 · Post · 今日の唐揚げ [pic.x.com/Zki2KVYEel]
+
+
+Tags (automatic): ZK
+
+
+### Post — @mikio815 — 2025-05-22 20:57 UTC (2025-05-22 21:57 WAT)
+
+- URL: https://x.com/mikio815/status/1925657284400607588
+- Metrics (at fetch): bookmark 0, impression 266, like 4, quote 0, reply 0, retweet 0
+
+> #今日の唐揚げ [pic.x.com/Zki2KVYEel]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GrlPAvUXcAIW98S.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-22 · Post · 形式的な論理、セーフ
+
+
+### Post — @mikio815 — 2025-05-22 20:56 UTC (2025-05-22 21:56 WAT)
+
+- URL: https://x.com/mikio815/status/1925657144751276526
+- Metrics (at fetch): bookmark 0, impression 146, like 3, quote 0, reply 0, retweet 0
+
+> 形式的な論理、セーフ
+
+
+---
+
+## 2025-05-21 · Thread · お絵描き、作曲、DJ, VR等に興味がある方はぜひ https://twitter.com/mikio815/status/1925300780854304991
+
+
+### Post — @mikio815 — 2025-05-21 21:40 UTC (2025-05-21 22:40 WAT)
+
+- URL: https://x.com/mikio815/status/1925305679843340437
+- Metrics (at fetch): bookmark 0, impression 937, like 8, quote 0, reply 2, retweet 0
+
+> お絵描き、作曲、DJ, VR等に興味がある方はぜひ https://twitter.com/mikio815/status/1925300780854304991
+
+**Links in post:** https://twitter.com/mikio815/status/1925300780854304991
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-21 21:20 UTC (2025-05-21 22:20 WAT)
+    
+    - URL: https://x.com/mikio815/status/1925300780854304991
+    - Metrics (at fetch): bookmark 0, impression 1118, like 4, quote 1, reply 0, retweet 0
+    
+    > WORDクリエイティ部の鯖を立てました
+    
+
+
+### Thread part 2 — @mikio815 — 2025-05-22 06:39 UTC (2025-05-22 07:39 WAT)
+
+- URL: https://x.com/mikio815/status/1925441415875870944
+- Metrics (at fetch): bookmark 0, impression 38, like 1, quote 0, reply 0, retweet 0
+
+> @takacheer これはそう、すまない
+
+
+### Thread part 3 — @mikio815 — 2025-05-22 07:21 UTC (2025-05-22 08:21 WAT)
+
+- URL: https://x.com/mikio815/status/1925451899861704848
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 0, retweet 0
+
+> @kaigainikisenri そうだね、基本的には
+
+
+---
+
+## 2025-05-21 · Post · VR美少女　なりたすぎる
+
+
+### Post — @mikio815 — 2025-05-21 21:49 UTC (2025-05-21 22:49 WAT)
+
+- URL: https://x.com/mikio815/status/1925307889453015484
+- Metrics (at fetch): bookmark 0, impression 184, like 2, quote 0, reply 0, retweet 0
+
+> VR美少女　なりたすぎる
+
+
+---
+
+## 2025-05-21 · Post · WORDクリエイティ部の鯖を立てました
+
+
+### Post — @mikio815 — 2025-05-21 21:20 UTC (2025-05-21 22:20 WAT)
+
+- URL: https://x.com/mikio815/status/1925300780854304991
+- Metrics (at fetch): bookmark 0, impression 1118, like 4, quote 1, reply 0, retweet 0
+
+> WORDクリエイティ部の鯖を立てました
+
+
+---
+
+## 2025-05-21 · Thread · 唯一、ミラーボールもどきが回ってることだけわかる
+
+
+### Post — @mikio815 — 2025-05-21 16:21 UTC (2025-05-21 17:21 WAT)
+
+- URL: https://x.com/mikio815/status/1925225392090304846
+- Metrics (at fetch): bookmark 0, impression 368, like 6, quote 0, reply 0, retweet 0
+
+> 唯一、ミラーボールもどきが回ってることだけわかる
+
+
+### Thread part 2 — @mikio815 — 2025-05-21 16:56 UTC (2025-05-21 17:56 WAT)
+
+- URL: https://x.com/mikio815/status/1925234256558924148
+- Metrics (at fetch): bookmark 0, impression 30, like 0, quote 0, reply 0, retweet 0
+
+> @neko_meron_22 いまからでもいいなら
+
+
+### Thread part 3 — @mikio815 — 2025-05-21 16:57 UTC (2025-05-21 17:57 WAT)
+
+- URL: https://x.com/mikio815/status/1925234411936915576
+- Metrics (at fetch): bookmark 0, impression 20, like 0, quote 0, reply 0, retweet 0
+
+> @neko_meron_22 いきます
+
+
+---
+
+## 2025-05-21 · Post · 電気消えてるからカメラでもなんも見えん
+
+
+### Post — @mikio815 — 2025-05-21 16:20 UTC (2025-05-21 17:20 WAT)
+
+- URL: https://x.com/mikio815/status/1925225196501577922
+- Metrics (at fetch): bookmark 0, impression 167, like 5, quote 0, reply 0, retweet 0
+
+> 電気消えてるからカメラでもなんも見えん
+
+
+---
+
+## 2025-05-21 · Post · イーアスに北から行く道めっちゃ平らになっていて感動
+
+
+### Post — @mikio815 — 2025-05-21 05:56 UTC (2025-05-21 06:56 WAT)
+
+- URL: https://x.com/mikio815/status/1925068268085391600
+- Metrics (at fetch): bookmark 0, impression 124, like 2, quote 0, reply 0, retweet 0
+
+> イーアスに北から行く道めっちゃ平らになっていて感動
+
+
+---
+
+## 2025-05-20 · Post · サイクリングするには暑い季節になったしまったな
+
+
+### Post — @mikio815 — 2025-05-20 19:37 UTC (2025-05-20 20:37 WAT)
+
+- URL: https://x.com/mikio815/status/1924912391093157943
+- Metrics (at fetch): bookmark 0, impression 150, like 3, quote 0, reply 0, retweet 0
+
+> サイクリングするには暑い季節になったしまったな
+
+
+---
+
+## 2025-05-20 · Post · 海は、もっと行きたい　今年こそ https://twitter.com/mikio815/status/1924844657693077930
+
+
+### Post — @mikio815 — 2025-05-20 15:12 UTC (2025-05-20 16:12 WAT)
+
+- URL: https://x.com/mikio815/status/1924845618637504900
+- Metrics (at fetch): bookmark 0, impression 373, like 5, quote 0, reply 0, retweet 0
+
+> 海は、もっと行きたい　今年こそ https://twitter.com/mikio815/status/1924844657693077930
+
+**Links in post:** https://twitter.com/mikio815/status/1924844657693077930
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-20 15:08 UTC (2025-05-20 16:08 WAT)
+    
+    - URL: https://x.com/mikio815/status/1924844657693077930
+    - Metrics (at fetch): bookmark 0, impression 478, like 2, quote 1, reply 1, retweet 0
+    
+    > クルーズ船ってやつに、乗りたい
+    
+
+
+---
+
+## 2025-05-20 · Post · クルーズ船ってやつに、乗りたい
+
+
+### Post — @mikio815 — 2025-05-20 15:08 UTC (2025-05-20 16:08 WAT)
+
+- URL: https://x.com/mikio815/status/1924844657693077930
+- Metrics (at fetch): bookmark 0, impression 478, like 2, quote 1, reply 1, retweet 0
+
+> クルーズ船ってやつに、乗りたい
+
+
+---
+
+## 2025-05-20 · Post · @nukkonukko11 で、でた
+
+
+### Post — @mikio815 — 2025-05-20 15:06 UTC (2025-05-20 16:06 WAT)
+
+- URL: https://x.com/mikio815/status/1924844155601354861
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 で、でた
+
+
+---
+
+## 2025-05-20 · Post · @nukkonukko11 ゴーイーアス
+
+
+### Post — @mikio815 — 2025-05-20 14:56 UTC (2025-05-20 15:56 WAT)
+
+- URL: https://x.com/mikio815/status/1924841707981701316
+- Metrics (at fetch): bookmark 0, impression 87, like 1, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 ゴーイーアス
+
+
+---
+
+## 2025-05-20 · Post · computer brain rot https://t.co/4vmSmeOehG
+
+
+### Post — @mikio815 — 2025-05-20 08:49 UTC (2025-05-20 09:49 WAT)
+
+- URL: https://x.com/mikio815/status/1924749266557534247
+- Metrics (at fetch): bookmark 0, impression 197, like 1, quote 0, reply 0, retweet 0
+
+> computer brain rot https://t.co/4vmSmeOehG
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-20 08:07 UTC (2025-05-20 09:07 WAT)
+    
+    - URL: https://x.com/mikio815/status/1924738804856066343
+    - Metrics (at fetch): bookmark 0, impression 293, like 0, quote 1, reply 0, retweet 0
+    
+    > arduino coccodino
+    
+
+
+---
+
+## 2025-05-20 · Post · arduino coccodino
+
+
+### Post — @mikio815 — 2025-05-20 08:07 UTC (2025-05-20 09:07 WAT)
+
+- URL: https://x.com/mikio815/status/1924738804856066343
+- Metrics (at fetch): bookmark 0, impression 293, like 0, quote 1, reply 0, retweet 0
+
+> arduino coccodino
+
+
+---
+
+## 2025-05-20 · Post · イソたその応募フォームにTwitterID任意で求められたんだけど
+
+
+### Post — @mikio815 — 2025-05-20 01:16 UTC (2025-05-20 02:16 WAT)
+
+- URL: https://x.com/mikio815/status/1924635347222462837
+- Metrics (at fetch): bookmark 0, impression 204, like 6, quote 0, reply 0, retweet 0
+
+> イソたその応募フォームにTwitterID任意で求められたんだけど
+
+
+---
+
+## 2025-05-19 · Post · 気になるゼミはあるんだが最終日がちょうどサークル参加の日に被ってるのが終わってる
+
+
+### Post — @mikio815 — 2025-05-19 18:17 UTC (2025-05-19 19:17 WAT)
+
+- URL: https://x.com/mikio815/status/1924529787542110445
+- Metrics (at fetch): bookmark 0, impression 127, like 1, quote 0, reply 0, retweet 0
+
+> 気になるゼミはあるんだが最終日がちょうどサークル参加の日に被ってるのが終わってる
+
+
+---
+
+## 2025-05-19 · Post · 5月30はSecHackの合否だし、6月2までにセキュキャンの申し込み決めないといけないし、6月6は夏コミの当落
+
+
+### Post — @mikio815 — 2025-05-19 18:14 UTC (2025-05-19 19:14 WAT)
+
+- URL: https://x.com/mikio815/status/1924529015165223419
+- Metrics (at fetch): bookmark 0, impression 611, like 5, quote 0, reply 0, retweet 0
+
+> 5月30はSecHackの合否だし、6月2までにセキュキャンの申し込み決めないといけないし、6月6は夏コミの当落
+
+
+---
+
+## 2025-05-17 · Post · 起北ネル
+
+
+### Post — @mikio815 — 2025-05-17 23:37 UTC (2025-05-18 00:37 WAT)
+
+- URL: https://x.com/mikio815/status/1923885606192677376
+- Metrics (at fetch): bookmark 0, impression 136, like 4, quote 0, reply 0, retweet 0
+
+> 起北ネル
+
+
+---
+
+## 2025-05-17 · Post · powerPCのバイナリ,　初めて見た
+
+
+### Post — @mikio815 — 2025-05-17 19:31 UTC (2025-05-17 20:31 WAT)
+
+- URL: https://x.com/mikio815/status/1923823804612288974
+- Metrics (at fetch): bookmark 0, impression 228, like 5, quote 0, reply 0, retweet 0
+
+> powerPCのバイナリ,　初めて見た
+
+
+---
+
+## 2025-05-17 · Post · ﾁｬｰﾝ https://t.co/1scUqP1Jc9
+
+
+### Post — @mikio815 — 2025-05-17 13:26 UTC (2025-05-17 14:26 WAT)
+
+- URL: https://x.com/mikio815/status/1923731750724993306
+- Metrics (at fetch): bookmark 0, impression 315, like 13, quote 0, reply 0, retweet 0
+
+> ﾁｬｰﾝ https://t.co/1scUqP1Jc9
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GrJ3w-qWIAAWXKL.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-17 · Post · アニメーションで加算機の実装面白すぎる
+
+
+### Post — @mikio815 — 2025-05-17 08:54 UTC (2025-05-17 09:54 WAT)
+
+- URL: https://x.com/mikio815/status/1923663459067277324
+- Metrics (at fetch): bookmark 0, impression 201, like 3, quote 0, reply 0, retweet 0
+
+> アニメーションで加算機の実装面白すぎる
+> #until_lt0x07
+
+
+---
+
+## 2025-05-17 · Post · ひが…とうだい通り
+
+
+### Post — @mikio815 — 2025-05-17 08:41 UTC (2025-05-17 09:41 WAT)
+
+- URL: https://x.com/mikio815/status/1923660246070984976
+- Metrics (at fetch): bookmark 0, impression 97, like 1, quote 0, reply 0, retweet 0
+
+> ひが…とうだい通り
+
+
+---
+
+## 2025-05-17 · Post · ryogaさんのスライド、右とか下とかに移動しておもしろい
+
+
+### Post — @mikio815 — 2025-05-17 08:19 UTC (2025-05-17 09:19 WAT)
+
+- URL: https://x.com/mikio815/status/1923654499362869560
+- Metrics (at fetch): bookmark 0, impression 151, like 4, quote 0, reply 0, retweet 0
+
+> ryogaさんのスライド、右とか下とかに移動しておもしろい
+
+
+---
+
+## 2025-05-17 · Post · tsukuda[.]ac[.]jp until_lt0x07
+
+
+### Post — @mikio815 — 2025-05-17 08:10 UTC (2025-05-17 09:10 WAT)
+
+- URL: https://x.com/mikio815/status/1923652394614919549
+- Metrics (at fetch): bookmark 0, impression 129, like 2, quote 0, reply 0, retweet 0
+
+> tsukuda[.]ac[.]jp #until_lt0x07
+
+
+---
+
+## 2025-05-17 · Post · そぽ祭オンラインシステムであるところのSOS until_lt0x07
+
+
+### Post — @mikio815 — 2025-05-17 08:08 UTC (2025-05-17 09:08 WAT)
+
+- URL: https://x.com/mikio815/status/1923651919995863454
+- Metrics (at fetch): bookmark 0, impression 106, like 1, quote 0, reply 0, retweet 0
+
+> そぽ祭オンラインシステムであるところのSOS #until_lt0x07
+
+
+---
+
+## 2025-05-17 · Post · おもしろインターフェースっていっぱいあったほうがいいしな、マウス以外が合う人もいるかもしれないし
+
+
+### Post — @mikio815 — 2025-05-17 07:36 UTC (2025-05-17 08:36 WAT)
+
+- URL: https://x.com/mikio815/status/1923643767392961021
+- Metrics (at fetch): bookmark 0, impression 215, like 4, quote 0, reply 0, retweet 0
+
+> おもしろインターフェースっていっぱいあったほうがいいしな、マウス以外が合う人もいるかもしれないし
+> #until_lt0x07
+
+
+---
+
+## 2025-05-17 · Post · until現金じゃなくても許されたりしない？しないか
+
+
+### Post — @mikio815 — 2025-05-17 07:19 UTC (2025-05-17 08:19 WAT)
+
+- URL: https://x.com/mikio815/status/1923639534115487964
+- Metrics (at fetch): bookmark 0, impression 97, like 0, quote 0, reply 0, retweet 0
+
+> until現金じゃなくても許されたりしない？しないか
+
+
+---
+
+## 2025-05-17 · Post · うーん起床失敗
+
+
+### Post — @mikio815 — 2025-05-17 06:46 UTC (2025-05-17 07:46 WAT)
+
+- URL: https://x.com/mikio815/status/1923631078016991464
+- Metrics (at fetch): bookmark 0, impression 133, like 4, quote 0, reply 0, retweet 0
+
+> うーん起床失敗
+
+
+---
+
+## 2025-05-16 · Post · jsys 25MT、始まっているらしい
+
+
+### Post — @mikio815 — 2025-05-16 09:38 UTC (2025-05-16 10:38 WAT)
+
+- URL: https://x.com/mikio815/status/1923311991252304328
+- Metrics (at fetch): bookmark 0, impression 159, like 2, quote 0, reply 0, retweet 0
+
+> jsys 25MT、始まっているらしい
+
+
+---
+
+## 2025-05-16 · Post · CTF部のもくもく会も行ってみようかな
+
+
+### Post — @mikio815 — 2025-05-16 01:09 UTC (2025-05-16 02:09 WAT)
+
+- URL: https://x.com/mikio815/status/1923184022827540807
+- Metrics (at fetch): bookmark 0, impression 175, like 6, quote 0, reply 0, retweet 0
+
+> CTF部のもくもく会も行ってみようかな
+
+
+---
+
+## 2025-05-15 · Post · アスレチックとサイクリングがしたいですね
+
+
+### Post — @mikio815 — 2025-05-15 19:42 UTC (2025-05-15 20:42 WAT)
+
+- URL: https://x.com/mikio815/status/1923101621510115430
+- Metrics (at fetch): bookmark 0, impression 134, like 2, quote 0, reply 0, retweet 0
+
+> アスレチックとサイクリングがしたいですね
+
+
+---
+
+## 2025-05-15 · Post · 最近日が昇るのが早い
+
+
+### Post — @mikio815 — 2025-05-15 19:41 UTC (2025-05-15 20:41 WAT)
+
+- URL: https://x.com/mikio815/status/1923101518170829227
+- Metrics (at fetch): bookmark 0, impression 129, like 2, quote 0, reply 0, retweet 0
+
+> 最近日が昇るのが早い
+
+
+---
+
+## 2025-05-15 · Post · げんしけんブルーアーカイブ班　どこ　検索
+
+
+### Post — @mikio815 — 2025-05-15 18:20 UTC (2025-05-15 19:20 WAT)
+
+- URL: https://x.com/mikio815/status/1923081054354550879
+- Metrics (at fetch): bookmark 0, impression 345, like 7, quote 0, reply 0, retweet 1
+
+> げんしけんブルーアーカイブ班　どこ　検索
+
+
+---
+
+## 2025-05-15 · Post · コースがない！ https://t.co/1rD4tLqzGk
+
+
+### Post — @mikio815 — 2025-05-15 15:15 UTC (2025-05-15 16:15 WAT)
+
+- URL: https://x.com/mikio815/status/1923034445369471155
+- Metrics (at fetch): bookmark 0, impression 223, like 4, quote 0, reply 0, retweet 0
+
+> コースがない！ https://t.co/1rD4tLqzGk
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-15 15:08 UTC (2025-05-15 16:08 WAT)
+    
+    - URL: https://x.com/mikio815/status/1923032750346363036
+    - Metrics (at fetch): bookmark 0, impression 348, like 5, quote 1, reply 0, retweet 0
+    
+    > 小学生の頃はできなかった富豪のミニ四駆やりたくなってきた
+    
+
+
+---
+
+## 2025-05-15 · Post · 小学生の頃はできなかった富豪のミニ四駆やりたくなってきた
+
+
+### Post — @mikio815 — 2025-05-15 15:08 UTC (2025-05-15 16:08 WAT)
+
+- URL: https://x.com/mikio815/status/1923032750346363036
+- Metrics (at fetch): bookmark 0, impression 348, like 5, quote 1, reply 0, retweet 0
+
+> 小学生の頃はできなかった富豪のミニ四駆やりたくなってきた
+
+
+---
+
+## 2025-05-15 · Reply · @takacheer いく、か
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1785938094312845312 — 2025-05-15 08:40 UTC (2025-05-15 09:40 WAT)
+
+- URL: https://x.com/1785938094312845312/status/1922935126880575751
+- Metrics (at fetch): bookmark 0, impression 177, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 お祝いマックおごり待ってますーーーー
+
+
+### Post — @mikio815 — 2025-05-15 08:41 UTC (2025-05-15 09:41 WAT)
+
+- URL: https://x.com/mikio815/status/1922935237513707754
+- Metrics (at fetch): bookmark 0, impression 47, like 1, quote 0, reply 0, retweet 0
+
+> @takacheer いく、か
+
+
+---
+
+## 2025-05-15 · Reply · @takacheer good job bro my goat
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1785938094312845312 — 2025-05-15 08:21 UTC (2025-05-15 09:21 WAT)
+
+- URL: https://x.com/1785938094312845312/status/1922930355176108498
+- Metrics (at fetch): bookmark 0, impression 5550, like 42, quote 1, reply 7, retweet 4
+
+> オーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガーオーマイガー https://t.co/bLVDOk0Eht
+
+**Media:**
+- media `3_1922929597412409344` (details not returned by the API)
+
+
+### Post — @mikio815 — 2025-05-15 08:35 UTC (2025-05-15 09:35 WAT)
+
+- URL: https://x.com/mikio815/status/1922933777443000740
+- Metrics (at fetch): bookmark 0, impression 222, like 0, quote 0, reply 1, retweet 0
+
+> @takacheer good job bro my goat
+
+
+---
+
+## 2025-05-15 · Post · 各ブースでそこそこ深めのお話できたらしくガチ後悔中 https://t.co/pubPqM79ya
+
+
+### Post — @mikio815 — 2025-05-15 07:53 UTC (2025-05-15 08:53 WAT)
+
+- URL: https://x.com/mikio815/status/1922923284686864518
+- Metrics (at fetch): bookmark 0, impression 468, like 3, quote 1, reply 0, retweet 0
+
+> 各ブースでそこそこ深めのお話できたらしくガチ後悔中 https://t.co/pubPqM79ya
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-15 07:52 UTC (2025-05-15 08:52 WAT)
+    
+    - URL: https://x.com/mikio815/status/1922922974320930984
+    - Metrics (at fetch): bookmark 0, impression 353, like 3, quote 1, reply 0, retweet 0
+    
+    > 昨日のイソたそ行かなかったの結構まずいかもな
+    
+
+
+---
+
+## 2025-05-15 · Post · 昨日のイソたそ行かなかったの結構まずいかもな
+
+
+### Post — @mikio815 — 2025-05-15 07:52 UTC (2025-05-15 08:52 WAT)
+
+- URL: https://x.com/mikio815/status/1922922974320930984
+- Metrics (at fetch): bookmark 0, impression 353, like 3, quote 1, reply 0, retweet 0
+
+> 昨日のイソたそ行かなかったの結構まずいかもな
+
+
+---
+
+## 2025-05-14 · Post · 本新歓は人間がたくさんいた
+
+
+### Post — @mikio815 — 2025-05-14 13:16 UTC (2025-05-14 14:16 WAT)
+
+- URL: https://x.com/mikio815/status/1922642056083656975
+- Metrics (at fetch): bookmark 0, impression 132, like 2, quote 0, reply 0, retweet 0
+
+> 本新歓は人間がたくさんいた
+
+
+---
+
+## 2025-05-14 · Reply · @bb_mase2 日本総研が今アツい！
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-05-14 09:59 UTC (2025-05-14 10:59 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1922592625959252021
+- Metrics (at fetch): bookmark 0, impression 3471, like 21, quote 0, reply 1, retweet 0
+
+> 企業イメージの悪化 https://t.co/4secx7hDdU
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-14 09:35 UTC (2025-05-14 10:35 WAT)
+    
+    - URL: https://x.com/mikio815/status/1922586657926021316
+    - Metrics (at fetch): bookmark 0, impression 3961, like 9, quote 1, reply 0, retweet 0
+    
+    > 日本総研出資ルーム暑すぎる
+    
+
+
+### Post — @mikio815 — 2025-05-14 10:03 UTC (2025-05-14 11:03 WAT)
+
+- URL: https://x.com/mikio815/status/1922593532398772590
+- Metrics (at fetch): bookmark 0, impression 249, like 1, quote 0, reply 0, retweet 0
+
+> @bb_mase2 日本総研が今アツい！
+
+
+---
+
+## 2025-05-14 · Post · 日本総研出資ルーム暑すぎる
+
+
+### Post — @mikio815 — 2025-05-14 09:35 UTC (2025-05-14 10:35 WAT)
+
+- URL: https://x.com/mikio815/status/1922586657926021316
+- Metrics (at fetch): bookmark 0, impression 3961, like 9, quote 1, reply 0, retweet 0
+
+> 日本総研出資ルーム暑すぎる
+
+
+---
+
+## 2025-05-14 · Post · FFRIの人とお話したいだけ
+
+
+### Post — @mikio815 — 2025-05-14 06:35 UTC (2025-05-14 07:35 WAT)
+
+- URL: https://x.com/mikio815/status/1922541158632173782
+- Metrics (at fetch): bookmark 1, impression 215, like 1, quote 0, reply 0, retweet 0
+
+> FFRIの人とお話したいだけ
+
+
+---
+
+## 2025-05-14 · Reply · @tactilium https://t.co/EgjpaTp0nO
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1259803823884779521 — 2025-05-14 06:29 UTC (2025-05-14 07:29 WAT)
+
+- URL: https://x.com/1259803823884779521/status/1922539683243798929
+- Metrics (at fetch): bookmark 0, impression 60, like 1, quote 0, reply 1, retweet 0
+
+> @mikio815 はい
+
+
+### Post — @mikio815 — 2025-05-14 06:33 UTC (2025-05-14 07:33 WAT)
+
+- URL: https://x.com/mikio815/status/1922540767320375423
+- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 1, retweet 0
+
+> @tactilium https://t.co/EgjpaTp0nO
+
+
+---
+
+## 2025-05-14 · Post · もしかして：終わり
+
+
+### Post — @mikio815 — 2025-05-14 06:25 UTC (2025-05-14 07:25 WAT)
+
+- URL: https://x.com/mikio815/status/1922538704054206517
+- Metrics (at fetch): bookmark 0, impression 208, like 1, quote 0, reply 1, retweet 0
+
+> もしかして：終わり
+
+
+---
+
+## 2025-05-14 · Post · イソたそ～出席失敗
+
+
+### Post — @mikio815 — 2025-05-14 06:14 UTC (2025-05-14 07:14 WAT)
+
+- URL: https://x.com/mikio815/status/1922536049907061132
+- Metrics (at fetch): bookmark 0, impression 250, like 5, quote 0, reply 0, retweet 0
+
+> イソたそ～出席失敗
+
+
+---
+
+## 2025-05-13 · Post · 本新歓だから寝坊するわけにはいかないな
+
+
+### Post — @mikio815 — 2025-05-13 20:00 UTC (2025-05-13 21:00 WAT)
+
+- URL: https://x.com/mikio815/status/1922381372942926247
+- Metrics (at fetch): bookmark 0, impression 91, like 1, quote 0, reply 0, retweet 0
+
+> 本新歓だから寝坊するわけにはいかないな
+
+
+---
+
+## 2025-05-13 · Post · イラレわからなすぎてテキスト+直線のsvg出力すらできず、敗北
+
+
+### Post — @mikio815 — 2025-05-13 19:35 UTC (2025-05-13 20:35 WAT)
+
+- URL: https://x.com/mikio815/status/1922375282826064066
+- Metrics (at fetch): bookmark 0, impression 119, like 2, quote 0, reply 0, retweet 0
+
+> イラレわからなすぎてテキスト+直線のsvg出力すらできず、敗北
+
+
+---
+
+## 2025-05-13 · Post · ポートフォリオの飾り付け用で使えそうなシャレオツな写真が1枚もない　今日の自炊しかない
+
+
+### Post — @mikio815 — 2025-05-13 17:44 UTC (2025-05-13 18:44 WAT)
+
+- URL: https://x.com/mikio815/status/1922347240086995426
+- Metrics (at fetch): bookmark 0, impression 112, like 1, quote 0, reply 0, retweet 0
+
+> ポートフォリオの飾り付け用で使えそうなシャレオツな写真が1枚もない　今日の自炊しかない
+
+
+---
+
+## 2025-05-13 · Post · ぞい！ https://t.co/r9IAwTQDEz
+
+
+### Post — @mikio815 — 2025-05-13 00:09 UTC (2025-05-13 01:09 WAT)
+
+- URL: https://x.com/mikio815/status/1922081730556789172
+- Metrics (at fetch): bookmark 0, impression 899, like 21, quote 0, reply 0, retweet 0
+
+> ぞい！ https://t.co/r9IAwTQDEz
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqybHm9XcAAyPwS.png — no alt text provided by author
+
+
+---
+
+## 2025-05-12 · Post · いかん　成果作りをしていたらこんな時間になってしまった一限がまずい
+
+
+### Post — @mikio815 — 2025-05-12 23:24 UTC (2025-05-13 00:24 WAT)
+
+- URL: https://x.com/mikio815/status/1922070379171860795
+- Metrics (at fetch): bookmark 0, impression 115, like 0, quote 0, reply 0, retweet 0
+
+> いかん　成果作りをしていたらこんな時間になってしまった一限がまずい
+
+
+---
+
+## 2025-05-12 · Post · テニヌッした反動で全身が痛い
+
+
+### Post — @mikio815 — 2025-05-12 21:35 UTC (2025-05-12 22:35 WAT)
+
+- URL: https://x.com/mikio815/status/1922042857638002876
+- Metrics (at fetch): bookmark 0, impression 121, like 1, quote 0, reply 0, retweet 0
+
+> テニヌッした反動で全身が痛い
+
+
+---
+
+## 2025-05-12 · Post · あーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+
+### Post — @mikio815 — 2025-05-12 20:12 UTC (2025-05-12 21:12 WAT)
+
+- URL: https://x.com/mikio815/status/1922022153794253031
+- Metrics (at fetch): bookmark 0, impression 112, like 1, quote 0, reply 0, retweet 0
+
+> あーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
+
+
+---
+
+## 2025-05-12 · Post · 文章書くの難しすぎてワロタ
+
+
+### Post — @mikio815 — 2025-05-12 19:13 UTC (2025-05-12 20:13 WAT)
+
+- URL: https://x.com/mikio815/status/1922007296789352510
+- Metrics (at fetch): bookmark 0, impression 146, like 3, quote 0, reply 0, retweet 0
+
+> 文章書くの難しすぎてワロタ
+
+
+---
+
+## 2025-05-12 · Post · テニヌしてきた https://t.co/pwF2IpaM55
+
+
+### Post — @mikio815 — 2025-05-12 05:53 UTC (2025-05-12 06:53 WAT)
+
+- URL: https://x.com/mikio815/status/1921805905261187144
+- Metrics (at fetch): bookmark 0, impression 444, like 10, quote 0, reply 0, retweet 0
+
+> テニヌしてきた https://t.co/pwF2IpaM55
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqugQm5aYAAL7Y0.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-11 · Post · 今天的自炊 https://t.co/LQpLMxcsTM
+
+
+### Post — @mikio815 — 2025-05-11 13:30 UTC (2025-05-11 14:30 WAT)
+
+- URL: https://x.com/mikio815/status/1921558538184224818
+- Metrics (at fetch): bookmark 0, impression 366, like 14, quote 0, reply 0, retweet 0
+
+> #今天的自炊 https://t.co/LQpLMxcsTM
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gqq-5BubcAI95f4.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-11 · Post · SecHack応募のための進捗、進みません
+
+
+### Post — @mikio815 — 2025-05-11 13:25 UTC (2025-05-11 14:25 WAT)
+
+- URL: https://x.com/mikio815/status/1921557371861516520
+- Metrics (at fetch): bookmark 0, impression 747, like 15, quote 0, reply 0, retweet 0
+
+> SecHack応募のための進捗、進みません
+
+
+---
+
+## 2025-05-11 · Post · 「オブセ　みるくもっち」うますぎる
+
+
+### Post — @mikio815 — 2025-05-11 12:07 UTC (2025-05-11 13:07 WAT)
+
+- URL: https://x.com/mikio815/status/1921537606942105827
+- Metrics (at fetch): bookmark 0, impression 107, like 2, quote 0, reply 0, retweet 0
+
+> 「オブセ　みるくもっち」うますぎる
+
+
+---
+
+## 2025-05-10 · Post · 今日こそ16時に起きるのは止めて午前起床をし、学校に行きたい　がmacでVS使えないせいで作業効率が著しく下がるのが困る
+
+
+### Post — @mikio815 — 2025-05-10 18:26 UTC (2025-05-10 19:26 WAT)
+
+- URL: https://x.com/mikio815/status/1921270755230105634
+- Metrics (at fetch): bookmark 0, impression 140, like 2, quote 0, reply 0, retweet 0
+
+> 今日こそ16時に起きるのは止めて午前起床をし、学校に行きたい　がmacでVS使えないせいで作業効率が著しく下がるのが困る
+
+
+---
+
+## 2025-05-10 · Post · ジェーソンのレジは日本が文字化けしてるし￥がバクスラで表示されているが誰も直そうとしてない
+
+
+### Post — @mikio815 — 2025-05-10 17:50 UTC (2025-05-10 18:50 WAT)
+
+- URL: https://x.com/mikio815/status/1921261513387430114
+- Metrics (at fetch): bookmark 0, impression 449, like 11, quote 0, reply 0, retweet 0
+
+> ジェーソンのレジは日本が文字化けしてるし￥がバクスラで表示されているが誰も直そうとしてない
+
+
+---
+
+## 2025-05-10 · Post · 前のバージョンのIMEを使う設定がデフォで有効化されてて、それやめたら一応直った https://t.co/dudCjZIAcg
+
+
+### Post — @mikio815 — 2025-05-10 09:14 UTC (2025-05-10 10:14 WAT)
+
+- URL: https://x.com/mikio815/status/1921131715197616528
+- Metrics (at fetch): bookmark 0, impression 223, like 2, quote 0, reply 0, retweet 0
+
+> 前のバージョンのIMEを使う設定がデフォで有効化されてて、それやめたら一応直った https://t.co/dudCjZIAcg
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-10 09:08 UTC (2025-05-10 10:08 WAT)
+    
+    - URL: https://x.com/mikio815/status/1921130228182552721
+    - Metrics (at fetch): bookmark 0, impression 339, like 0, quote 1, reply 0, retweet 0
+    
+    > Windowsで貼り付け後に半角しか打てなくなる不具合、もしかして結構多いのか
+    
+
+
+---
+
+## 2025-05-10 · Post · Windowsで貼り付け後に半角しか打てなくなる不具合、もしかして結構多いのか
+
+
+### Post — @mikio815 — 2025-05-10 09:08 UTC (2025-05-10 10:08 WAT)
+
+- URL: https://x.com/mikio815/status/1921130228182552721
+- Metrics (at fetch): bookmark 0, impression 339, like 0, quote 1, reply 0, retweet 0
+
+> Windowsで貼り付け後に半角しか打てなくなる不具合、もしかして結構多いのか
+
+
+---
+
+## 2025-05-10 · Post · これは絵描きにも言えて、今まで絵を描いてこなかった層の一部が絵を出力できるようになっただけで本質的に「描ける」人間が減るわけではない https://twitter.com/mikio815/stat
+
+
+### Post — @mikio815 — 2025-05-10 08:05 UTC (2025-05-10 09:05 WAT)
+
+- URL: https://x.com/mikio815/status/1921114381510676957
+- Metrics (at fetch): bookmark 0, impression 206, like 3, quote 0, reply 0, retweet 0
+
+> これは絵描きにも言えて、今まで絵を描いてこなかった層の一部が絵を出力できるようになっただけで本質的に「描ける」人間が減るわけではない https://twitter.com/mikio815/status/1921113477424332995
+
+**Links in post:** https://twitter.com/mikio815/status/1921113477424332995
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-10 08:02 UTC (2025-05-10 09:02 WAT)
+    
+    - URL: https://x.com/mikio815/status/1921113477424332995
+    - Metrics (at fetch): bookmark 0, impression 324, like 3, quote 1, reply 0, retweet 0
+    
+    > AIにコーディングを任せて自分は挙動を追おうとしない人間はAIが無かったとしてもネットとか本で拾ってきたサンプルをコピペするだけであろうし、学習するしない人間の比率はAIの存在に関わらない
+    
+
+
+---
+
+## 2025-05-10 · Post · AIにコーディングを任せて自分は挙動を追おうとしない人間はAIが無かったとしてもネットとか本で拾ってきたサンプルをコピペするだけであろうし、学習するしない人間の比率はAIの存在に関わらない
+
+
+### Post — @mikio815 — 2025-05-10 08:02 UTC (2025-05-10 09:02 WAT)
+
+- URL: https://x.com/mikio815/status/1921113477424332995
+- Metrics (at fetch): bookmark 0, impression 324, like 3, quote 1, reply 0, retweet 0
+
+> AIにコーディングを任せて自分は挙動を追おうとしない人間はAIが無かったとしてもネットとか本で拾ってきたサンプルをコピペするだけであろうし、学習するしない人間の比率はAIの存在に関わらない
+
+
+---
+
+## 2025-05-10 · Post · @Mikhail_Garland おめでたい
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1357139144581869572 — 2025-05-09 15:03 UTC (2025-05-09 16:03 WAT)
+
+- URL: https://x.com/1357139144581869572/status/1920857210105536578
+- Metrics (at fetch): bookmark 0, impression 1256, like 41, quote 0, reply 19, retweet 0
+
+> win に TDM-GCC を入れていたら、10代が終わっていた。 [pic.x.com/Rg97FGAmip]
+
+**Media:**
+- media `3_1920857203919253505` (details not returned by the API)
+
+
+### Post — @mikio815 — 2025-05-10 00:24 UTC (2025-05-10 01:24 WAT)
+
+- URL: https://x.com/mikio815/status/1920998337580322891
+- Metrics (at fetch): bookmark 0, impression 67, like 1, quote 0, reply 1, retweet 0
+
+> @Mikhail_Garland おめでたい
+
+
+---
+
+## 2025-05-09 · Post · 油彩やりたい　自分　油彩やりたいです
+
+
+### Post — @mikio815 — 2025-05-09 17:37 UTC (2025-05-09 18:37 WAT)
+
+- URL: https://x.com/mikio815/status/1920895909501521972
+- Metrics (at fetch): bookmark 0, impression 131, like 5, quote 0, reply 0, retweet 0
+
+> 油彩やりたい　自分　油彩やりたいです
+
+
+---
+
+## 2025-05-09 · Post · コンプロ課題RTA、始まるよ～
+
+
+### Post — @mikio815 — 2025-05-09 14:28 UTC (2025-05-09 15:28 WAT)
+
+- URL: https://x.com/mikio815/status/1920848392340529183
+- Metrics (at fetch): bookmark 0, impression 126, like 3, quote 0, reply 0, retweet 0
+
+> コンプロ課題RTA、始まるよ～
+
+
+---
+
+## 2025-05-09 · Post · そろそろ朝が来ちゃうよ
+
+
+### Post — @mikio815 — 2025-05-09 11:13 UTC (2025-05-09 12:13 WAT)
+
+- URL: https://x.com/mikio815/status/1920799232237125860
+- Metrics (at fetch): bookmark 0, impression 112, like 2, quote 0, reply 0, retweet 0
+
+> そろそろ朝が来ちゃうよ
+
+
+---
+
+## 2025-05-09 · Post · 本当に何回延期するのさ どこがmotivated peopleなんだ
+
+
+### Post — @mikio815 — 2025-05-09 11:12 UTC (2025-05-09 12:12 WAT)
+
+- URL: https://x.com/mikio815/status/1920799094269719007
+- Metrics (at fetch): bookmark 0, impression 124, like 0, quote 0, reply 0, retweet 0
+
+> 本当に何回延期するのさ どこがmotivated peopleなんだ
+
+
+---
+
+## 2025-05-08 · Thread · これ伸びないのマジでなんで https://t.co/sp9mXZRENv
+
+
+### Post — @mikio815 — 2025-05-08 18:55 UTC (2025-05-08 19:55 WAT)
+
+- URL: https://x.com/mikio815/status/1920553183341891807
+- Metrics (at fetch): bookmark 0, impression 559, like 1, quote 0, reply 1, retweet 0
+
+> これ伸びないのマジでなんで https://t.co/sp9mXZRENv
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-08 13:54 UTC (2025-05-08 14:54 WAT)
+    
+    - URL: https://x.com/mikio815/status/1920477353349697834
+    - Metrics (at fetch): bookmark 0, impression 754, like 4, quote 1, reply 0, retweet 0
+    
+    > visual stdio
+    
+
+
+### Thread part 2 — @mikio815 — 2025-05-08 19:09 UTC (2025-05-08 20:09 WAT)
+
+- URL: https://x.com/mikio815/status/1920556574465999335
+- Metrics (at fetch): bookmark 0, impression 95, like 0, quote 0, reply 1, retweet 0
+
+> @sksat_tty さすがに上手すぎる一本取られました、時代はGUIらしい
+
+
+### Thread part 3 — @mikio815 — 2025-05-08 19:28 UTC (2025-05-08 20:28 WAT)
+
+- URL: https://x.com/mikio815/status/1920561550034599985
+- Metrics (at fetch): bookmark 0, impression 82, like 0, quote 0, reply 1, retweet 0
+
+> @sksat_tty あまりにも𝒗𝒊𝒔𝒖𝒂𝒍すぎるstdioなんですかこれ
+
+
+### Thread part 4 — @mikio815 — 2025-05-08 19:31 UTC (2025-05-08 20:31 WAT)
+
+- URL: https://x.com/mikio815/status/1920562301683323203
+- Metrics (at fetch): bookmark 0, impression 89, like 0, quote 0, reply 1, retweet 0
+
+> @sksat_tty error List
+> ↑よすぎるポイントですね
+
+
+---
+
+## 2025-05-08 · Post · visual stdio
+
+
+### Post — @mikio815 — 2025-05-08 13:54 UTC (2025-05-08 14:54 WAT)
+
+- URL: https://x.com/mikio815/status/1920477353349697834
+- Metrics (at fetch): bookmark 0, impression 754, like 4, quote 1, reply 0, retweet 0
+
+> visual stdio
+
+
+---
+
+## 2025-05-08 · Post · セキュキャン行きたかったがC106とモロ被りしてて泣き
+
+
+### Post — @mikio815 — 2025-05-08 05:07 UTC (2025-05-08 06:07 WAT)
+
+- URL: https://x.com/mikio815/status/1920344891789549833
+- Metrics (at fetch): bookmark 0, impression 243, like 6, quote 0, reply 0, retweet 0
+
+> セキュキャン行きたかったがC106とモロ被りしてて泣き
+
+
+---
+
+## 2025-05-07 · Post · 今日の自炊 [pic.x.com/ubVnpYXjK7]
+
+
+### Post — @mikio815 — 2025-05-07 12:18 UTC (2025-05-07 13:18 WAT)
+
+- URL: https://x.com/mikio815/status/1920090874165231750
+- Metrics (at fetch): bookmark 0, impression 284, like 14, quote 0, reply 0, retweet 0
+
+> #今日の自炊 [pic.x.com/ubVnpYXjK7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqWIcuWaEAAvrTw.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-07 · Thread · [pic.x.com/SAWD3RCi0L]
+
+
+### Post — @mikio815 — 2025-05-07 10:18 UTC (2025-05-07 11:18 WAT)
+
+- URL: https://x.com/mikio815/status/1920060740343566544
+- Metrics (at fetch): bookmark 0, impression 767, like 26, quote 0, reply 1, retweet 0
+
+> [pic.x.com/SAWD3RCi0L]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqVtCjFa0AAAK2L.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mikio815 — 2025-05-07 10:32 UTC (2025-05-07 11:32 WAT)
+
+- URL: https://x.com/mikio815/status/1920064096252436491
+- Metrics (at fetch): bookmark 0, impression 77, like 1, quote 0, reply 0, retweet 0
+
+> @HomeKijitora 新視点Bot（従順な筑波大生）
+
+
+---
+
+## 2025-05-07 · Post · Welcome to Tukuba [pic.x.com/XZdqPEtc8F]
+
+
+### Post — @mikio815 — 2025-05-07 00:17 UTC (2025-05-07 01:17 WAT)
+
+- URL: https://x.com/mikio815/status/1919909533780214180
+- Metrics (at fetch): bookmark 0, impression 225, like 10, quote 0, reply 0, retweet 0
+
+> Welcome to Tukuba [pic.x.com/XZdqPEtc8F]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqTjhOhbYAA1Cyb.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-06 · Post · イソターネシトおじさん動画と黒歴史動画視聴会してたら一限始まっていた
+
+
+### Post — @mikio815 — 2025-05-06 23:51 UTC (2025-05-07 00:51 WAT)
+
+- URL: https://x.com/mikio815/status/1919902814194827758
+- Metrics (at fetch): bookmark 0, impression 182, like 6, quote 0, reply 0, retweet 0
+
+> イソターネシトおじさん動画と黒歴史動画視聴会してたら一限始まっていた
+
+
+---
+
+## 2025-05-06 · Post · カラーサンライズにブチギレ視聴
+
+
+### Post — @mikio815 — 2025-05-06 15:55 UTC (2025-05-06 16:55 WAT)
+
+- URL: https://x.com/mikio815/status/1919783151293104322
+- Metrics (at fetch): bookmark 0, impression 120, like 2, quote 0, reply 0, retweet 0
+
+> カラーサンライズにブチギレ視聴
+
+
+---
+
+## 2025-05-06 · Post · にゃーん
+
+
+### Post — @mikio815 — 2025-05-06 15:54 UTC (2025-05-06 16:54 WAT)
+
+- URL: https://x.com/mikio815/status/1919782905238237650
+- Metrics (at fetch): bookmark 0, impression 96, like 1, quote 0, reply 0, retweet 0
+
+> にゃーん
+
+
+---
+
+## 2025-05-06 · Post · 水着回どころではなく発狂
+
+
+### Post — @mikio815 — 2025-05-06 15:40 UTC (2025-05-06 16:40 WAT)
+
+- URL: https://x.com/mikio815/status/1919779356521726323
+- Metrics (at fetch): bookmark 0, impression 115, like 0, quote 0, reply 0, retweet 0
+
+> 水着回どころではなく発狂
+
+
+---
+
+## 2025-05-06 · Post · カラーさん、ガンダムをToLoveると勘違いする
+
+
+### Post — @mikio815 — 2025-05-06 15:39 UTC (2025-05-06 16:39 WAT)
+
+- URL: https://x.com/mikio815/status/1919779118985707857
+- Metrics (at fetch): bookmark 0, impression 129, like 2, quote 0, reply 0, retweet 0
+
+> カラーさん、ガンダムをToLoveると勘違いする
+
+
+---
+
+## 2025-05-06 · Thread · ビヴンセキヴン
+
+
+### Post — @mikio815 — 2025-05-06 11:06 UTC (2025-05-06 12:06 WAT)
+
+- URL: https://x.com/mikio815/status/1919710378302582909
+- Metrics (at fetch): bookmark 0, impression 515, like 6, quote 1, reply 1, retweet 0
+
+> ビヴンセキヴン
+
+
+### Thread part 2 — @mikio815 — 2025-05-06 11:24 UTC (2025-05-06 12:24 WAT)
+
+- URL: https://x.com/mikio815/status/1919714958117351869
+- Metrics (at fetch): bookmark 0, impression 218, like 2, quote 0, reply 0, retweet 1
+
+> @bb_mase2 ビヴンヴンヘローヨウツウッベ
+
+
+---
+
+## 2025-05-06 · Post · Be boom, Shake it boom https://twitter.com/mikio815/status/1919710378302582909
+
+
+### Post — @mikio815 — 2025-05-06 11:07 UTC (2025-05-06 12:07 WAT)
+
+- URL: https://x.com/mikio815/status/1919710730204467488
+- Metrics (at fetch): bookmark 0, impression 347, like 4, quote 0, reply 0, retweet 1
+
+> Be boom, Shake it boom https://twitter.com/mikio815/status/1919710378302582909
+
+**Links in post:** https://twitter.com/mikio815/status/1919710378302582909
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-06 11:06 UTC (2025-05-06 12:06 WAT)
+    
+    - URL: https://x.com/mikio815/status/1919710378302582909
+    - Metrics (at fetch): bookmark 0, impression 515, like 6, quote 1, reply 1, retweet 0
+    
+    > ビヴンセキヴン
+    
+
+
+---
+
+## 2025-05-05 · Reply · @Eranica1_ いま学校だから後で
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1474753151261900805 — 2025-05-05 14:15 UTC (2025-05-05 15:15 WAT)
+
+- URL: https://x.com/1474753151261900805/status/1919395432188559840
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 ktkr
+
+
+### Post — @mikio815 — 2025-05-05 14:16 UTC (2025-05-05 15:16 WAT)
+
+- URL: https://x.com/mikio815/status/1919395752121618916
+- Metrics (at fetch): bookmark 0, impression 89, like 0, quote 0, reply 0, retweet 0
+
+> @Eranica1_ いま学校だから後で
+
+
+---
+
+## 2025-05-05 · Reply · @Eranica1_ 褒められてるのか怪しいけど、strinovaっぽいのならやる気だけはある
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1474753151261900805 — 2025-05-05 13:59 UTC (2025-05-05 14:59 WAT)
+
+- URL: https://x.com/1474753151261900805/status/1919391629519049124
+- Metrics (at fetch): bookmark 0, impression 26, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 ぬっこに似てるから
+
+
+### Post — @mikio815 — 2025-05-05 14:06 UTC (2025-05-05 15:06 WAT)
+
+- URL: https://x.com/mikio815/status/1919393301347635437
+- Metrics (at fetch): bookmark 0, impression 62, like 0, quote 0, reply 1, retweet 0
+
+> @Eranica1_ 褒められてるのか怪しいけど、strinovaっぽいのならやる気だけはある
+
+
+---
+
+## 2025-05-05 · Reply · @Eranica1_ なぜ、おれ
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1474753151261900805 — 2025-05-05 13:42 UTC (2025-05-05 14:42 WAT)
+
+- URL: https://x.com/1474753151261900805/status/1919387226720342132
+- Metrics (at fetch): bookmark 0, impression 312, like 0, quote 0, reply 1, retweet 0
+
+> mikio、owをやらないか？
+
+
+### Post — @mikio815 — 2025-05-05 13:45 UTC (2025-05-05 14:45 WAT)
+
+- URL: https://x.com/mikio815/status/1919388042831314978
+- Metrics (at fetch): bookmark 0, impression 44, like 0, quote 0, reply 1, retweet 0
+
+> @Eranica1_ なぜ、おれ
+
+
+---
+
+## 2025-05-05 · Post · 今日の自炊
+
+
+### Post — @mikio815 — 2025-05-05 11:40 UTC (2025-05-05 12:40 WAT)
+
+- URL: https://x.com/mikio815/status/1919356453250306419
+- Metrics (at fetch): bookmark 0, impression 215, like 9, quote 0, reply 0, retweet 0
+
+> #今日の自炊
+> 大穂 https://t.co/F0wvn17wAQ
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqLsdKyaMAAscLu.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-05 · Post · @nukkonukko11 中毒全てに言えるのでは
+
+
+### Post — @mikio815 — 2025-05-05 10:55 UTC (2025-05-05 11:55 WAT)
+
+- URL: https://x.com/mikio815/status/1919345120018932077
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 中毒全てに言えるのでは
+
+
+---
+
+## 2025-05-05 · Post · 縮小を復活させた
+
+
+### Post — @mikio815 — 2025-05-05 08:09 UTC (2025-05-05 09:09 WAT)
+
+- URL: https://x.com/mikio815/status/1919303369430032594
+- Metrics (at fetch): bookmark 0, impression 136, like 3, quote 0, reply 0, retweet 0
+
+> 縮小を復活させた
+
+
+---
+
+## 2025-05-05 · Reply · @takacheer 今あるのはなんか包括的なやつすぎて募集かけにくいから、valo以外でもゲーム募集しやすい鯖があったら嬉しい
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1785938094312845312 — 2025-05-05 06:42 UTC (2025-05-05 07:42 WAT)
+
+- URL: https://x.com/1785938094312845312/status/1919281589693133300
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 俺らが作るべきか？わりといそう
+
+
+### Post — @mikio815 — 2025-05-05 06:45 UTC (2025-05-05 07:45 WAT)
+
+- URL: https://x.com/mikio815/status/1919282291270127697
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 0, retweet 0
+
+> @takacheer 今あるのはなんか包括的なやつすぎて募集かけにくいから、valo以外でもゲーム募集しやすい鯖があったら嬉しい
+
+
+---
+
+## 2025-05-05 · Post · 24生ゲーム用鯖ってない?
+
+
+### Post — @mikio815 — 2025-05-05 05:56 UTC (2025-05-05 06:56 WAT)
+
+- URL: https://x.com/mikio815/status/1919269967884927482
+- Metrics (at fetch): bookmark 0, impression 246, like 1, quote 0, reply 1, retweet 0
+
+> 24生ゲーム用鯖ってない?
+
+
+---
+
+## 2025-05-04 · Post · 最近作業中は一生ガム食べてるからガム無いと集中できない体になってしまっており、まずい
+
+
+### Post — @mikio815 — 2025-05-04 19:04 UTC (2025-05-04 20:04 WAT)
+
+- URL: https://x.com/mikio815/status/1919105834266870249
+- Metrics (at fetch): bookmark 0, impression 289, like 7, quote 0, reply 0, retweet 0
+
+> 最近作業中は一生ガム食べてるからガム無いと集中できない体になってしまっており、まずい
+
+
+---
+
+## 2025-05-04 · Post · 今日はずっとお絵描きしてたから起きたら出勤してパソ・デーにしよう
+
+
+### Post — @mikio815 — 2025-05-04 18:59 UTC (2025-05-04 19:59 WAT)
+
+- URL: https://x.com/mikio815/status/1919104694288294089
+- Metrics (at fetch): bookmark 0, impression 150, like 5, quote 0, reply 0, retweet 0
+
+> 今日はずっとお絵描きしてたから起きたら出勤してパソ・デーにしよう
+
+
+---
+
+## 2025-05-04 · Post · @nukkonukko11 oh
+
+
+### Post — @mikio815 — 2025-05-04 17:13 UTC (2025-05-04 18:13 WAT)
+
+- URL: https://x.com/mikio815/status/1919077974411772119
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 oh
+
+
+---
+
+## 2025-05-04 · Post · そういえば、最近コメ欄が開放されていて嬉しかった https://t.co/j27QkIuh0C
+
+
+### Post — @mikio815 — 2025-05-04 17:01 UTC (2025-05-04 18:01 WAT)
+
+- URL: https://x.com/mikio815/status/1919074995952590864
+- Metrics (at fetch): bookmark 0, impression 176, like 0, quote 0, reply 0, retweet 0
+
+> そういえば、最近コメ欄が開放されていて嬉しかった https://t.co/j27QkIuh0C
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-04 16:52 UTC (2025-05-04 17:52 WAT)
+    
+    - URL: https://x.com/mikio815/status/1919072729027825877
+    - Metrics (at fetch): bookmark 0, impression 423, like 6, quote 1, reply 0, retweet 0
+    
+    > https://t.co/BJ0IIYd2LC
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/GqHqeM9boAAzJVe.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2025-05-04 · Post · https://t.co/BJ0IIYd2LC
+
+
+### Post — @mikio815 — 2025-05-04 16:52 UTC (2025-05-04 17:52 WAT)
+
+- URL: https://x.com/mikio815/status/1919072729027825877
+- Metrics (at fetch): bookmark 0, impression 423, like 6, quote 1, reply 0, retweet 0
+
+> https://t.co/BJ0IIYd2LC
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GqHqeM9boAAzJVe.jpg — no alt text provided by author
+
+
+---
+
+## 2025-05-04 · Post · 何の生産性もない芸術的活動を行うことでGWを過ごす
+
+
+### Post — @mikio815 — 2025-05-04 05:49 UTC (2025-05-04 06:49 WAT)
+
+- URL: https://x.com/mikio815/status/1918905789437075870
+- Metrics (at fetch): bookmark 0, impression 105, like 1, quote 0, reply 0, retweet 0
+
+> 何の生産性もない芸術的活動を行うことでGWを過ごす
+
+
+---
+
+## 2025-05-04 · Reply · @n4mlz おめでとうございます〜〜〜
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1320661806398885888 — 2025-05-03 23:33 UTC (2025-05-04 00:33 WAT)
+
+- URL: https://x.com/1320661806398885888/status/1918811281638776910
+- Metrics (at fetch): bookmark 0, impression 2172, like 98, quote 0, reply 27, retweet 0
+
+> 風船上がりました 🎉🎉 https://t.co/4Xd0TLUcYA
+
+**Media:**
+- media `3_1918811279281848320` (details not returned by the API)
+
+
+### Post — @mikio815 — 2025-05-04 03:14 UTC (2025-05-04 04:14 WAT)
+
+- URL: https://x.com/mikio815/status/1918866803306213457
+- Metrics (at fetch): bookmark 0, impression 46, like 1, quote 0, reply 1, retweet 0
+
+> @n4mlz おめでとうございます〜〜〜
+
+
+---
+
+## 2025-05-03 · Post · 班長なのにイラ班鯖の絵チャンネルに居なすぎる
+
+
+### Post — @mikio815 — 2025-05-03 18:18 UTC (2025-05-03 19:18 WAT)
+
+- URL: https://x.com/mikio815/status/1918731948954161525
+- Metrics (at fetch): bookmark 0, impression 97, like 0, quote 0, reply 0, retweet 0
+
+> 班長なのにイラ班鯖の絵チャンネルに居なすぎる
+
+
+---
+
+## 2025-05-03 · Post · え、dreamhackのlearnほとんど有料化されてませんか
+
+
+### Post — @mikio815 — 2025-05-03 16:01 UTC (2025-05-03 17:01 WAT)
+
+- URL: https://x.com/mikio815/status/1918697338098299096
+- Metrics (at fetch): bookmark 0, impression 120, like 3, quote 0, reply 0, retweet 0
+
+> え、dreamhackのlearnほとんど有料化されてませんか
+
+
+---
+
+## 2025-05-03 · Post · ツクテリアってインテリア大好きサークルだと約一年間思っていた
+
+
+### Post — @mikio815 — 2025-05-03 15:49 UTC (2025-05-03 16:49 WAT)
+
+- URL: https://x.com/mikio815/status/1918694416048689424
+- Metrics (at fetch): bookmark 0, impression 301, like 7, quote 0, reply 0, retweet 0
+
+> ツクテリアってインテリア大好きサークルだと約一年間思っていた
+
+
+---
+
+## 2025-05-03 · Post · @nukkonukko11 そうなんだよね　キーボードから手を離す必要があること以外で明確な欠点が一つもない
+
+
+### Post — @mikio815 — 2025-05-03 15:21 UTC (2025-05-03 16:21 WAT)
+
+- URL: https://x.com/mikio815/status/1918687486877773978
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 そうなんだよね　キーボードから手を離す必要があること以外で明確な欠点が一つもない
+> 使用が簡単、もちろんポインティングも直感的で、コストも低い
+
+
+---
+
+## 2025-05-03 · Post · @nukkonukko11 という話もあるけど、主流ではないなと
+
+
+### Post — @mikio815 — 2025-05-03 15:14 UTC (2025-05-03 16:14 WAT)
+
+- URL: https://x.com/mikio815/status/1918685484005405177
+- Metrics (at fetch): bookmark 0, impression 68, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 という話もあるけど、主流ではないなと
+
+
+---
+
+## 2025-05-03 · Post · カーソル移動のためのデバイスとして、マウスかthinkpadの赤ポチしかないのってなんでだろう　別に他にいくらでもカーソル移動させる方法とかありそうなものだけど
+
+
+### Post — @mikio815 — 2025-05-03 14:40 UTC (2025-05-03 15:40 WAT)
+
+- URL: https://x.com/mikio815/status/1918677059418915082
+- Metrics (at fetch): bookmark 0, impression 291, like 1, quote 0, reply 0, retweet 0
+
+> カーソル移動のためのデバイスとして、マウスかthinkpadの赤ポチしかないのってなんでだろう　別に他にいくらでもカーソル移動させる方法とかありそうなものだけど
+
+
+---
+
+## 2025-05-03 · Post · マウスって技術進歩とともに形があんま変わってないランキング第一位では
+
+
+### Post — @mikio815 — 2025-05-03 14:36 UTC (2025-05-03 15:36 WAT)
+
+- URL: https://x.com/mikio815/status/1918675924612157856
+- Metrics (at fetch): bookmark 0, impression 85, like 0, quote 0, reply 0, retweet 0
+
+> マウスって技術進歩とともに形があんま変わってないランキング第一位では
+
+
+---
+
+## 2025-05-03 · Reply · @bb_mase2 それはそうか
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-05-03 14:22 UTC (2025-05-03 15:22 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1918672505310785936
+- Metrics (at fetch): bookmark 0, impression 59, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 ？
+> それは、そう
+
+
+### Post — @mikio815 — 2025-05-03 14:29 UTC (2025-05-03 15:29 WAT)
+
+- URL: https://x.com/mikio815/status/1918674342029713600
+- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 0, retweet 0
+
+> @bb_mase2 それはそうか
+> 残念です
+
+
+---
+
+## 2025-05-03 · Reply · @bb_mase2 トラックボール回すと視点も動いてしまう？
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-05-03 14:18 UTC (2025-05-03 15:18 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1918671389491438079
+- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 Minecraftできます
+
+
+### Post — @mikio815 — 2025-05-03 14:21 UTC (2025-05-03 15:21 WAT)
+
+- URL: https://x.com/mikio815/status/1918672160551264522
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 1, retweet 0
+
+> @bb_mase2 トラックボール回すと視点も動いてしまう？
+
+
+---
+
+## 2025-05-03 · Post · トラックボール使ったこと無いんだけどゲーム兼用だと普通に邪魔そう https://twitter.com/mikio815/status/1918667027507540274
+
+
+### Post — @mikio815 — 2025-05-03 14:17 UTC (2025-05-03 15:17 WAT)
+
+- URL: https://x.com/mikio815/status/1918671287926599858
+- Metrics (at fetch): bookmark 0, impression 249, like 2, quote 0, reply 1, retweet 0
+
+> トラックボール使ったこと無いんだけどゲーム兼用だと普通に邪魔そう https://twitter.com/mikio815/status/1918667027507540274
+
+**Links in post:** https://twitter.com/mikio815/status/1918667027507540274
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-05-03 14:00 UTC (2025-05-03 15:00 WAT)
+    
+    - URL: https://x.com/mikio815/status/1918667027507540274
+    - Metrics (at fetch): bookmark 0, impression 334, like 0, quote 1, reply 0, retweet 0
+    
+    > うちのMX Masterくん右クリ壊れちゃった
+    
+
+
+---
+
+## 2025-05-03 · Post · うちのMX Masterくん右クリ壊れちゃった
+
+
+### Post — @mikio815 — 2025-05-03 14:00 UTC (2025-05-03 15:00 WAT)
+
+- URL: https://x.com/mikio815/status/1918667027507540274
+- Metrics (at fetch): bookmark 0, impression 334, like 0, quote 1, reply 0, retweet 0
+
+> うちのMX Masterくん右クリ壊れちゃった
+
+
+---
+
+## 2025-05-03 · Post · Meteor俺と同じカオスの色使っててファンボ泣き
+
+
+### Post — @mikio815 — 2025-05-03 11:43 UTC (2025-05-03 12:43 WAT)
+
+- URL: https://x.com/mikio815/status/1918632541843861715
+- Metrics (at fetch): bookmark 0, impression 110, like 1, quote 0, reply 0, retweet 0
+
+> Meteor俺と同じカオスの色使っててファンボ泣き
+
+
+---
+
+## 2025-05-03 · Post · カスミでﾚﾃﾞｨｰﾎﾞﾃﾞｰﾝが4割引してるので行ったほうがいいですよ　でかいの300円小さいの120円くらいなので
+
+
+### Post — @mikio815 — 2025-05-03 09:40 UTC (2025-05-03 10:40 WAT)
+
+- URL: https://x.com/mikio815/status/1918601492933771512
+- Metrics (at fetch): bookmark 0, impression 141, like 5, quote 0, reply 0, retweet 0
+
+> カスミでﾚﾃﾞｨｰﾎﾞﾃﾞｰﾝが4割引してるので行ったほうがいいですよ　でかいの300円小さいの120円くらいなので
+
+
+---
+
+## 2025-05-03 · Thread · 免許あったらこういう時便利だな
+
+
+### Post — @mikio815 — 2025-05-03 07:03 UTC (2025-05-03 08:03 WAT)
+
+- URL: https://x.com/mikio815/status/1918561976550383702
+- Metrics (at fetch): bookmark 0, impression 209, like 3, quote 0, reply 1, retweet 0
+
+> 免許あったらこういう時便利だな
+
+
+### Thread part 2 — @mikio815 — 2025-05-03 09:38 UTC (2025-05-03 10:38 WAT)
+
+- URL: https://x.com/mikio815/status/1918601033602969871
+- Metrics (at fetch): bookmark 0, impression 44, like 1, quote 0, reply 0, retweet 0
+
+> @Ryoga_exe @bb_mase2 間瀬くんのこといじめないでください🥲
+
+
+---
+
+## 2025-05-03 · Post · ならせっかくの連休だし小旅行いきて～～
+
+
+### Post — @mikio815 — 2025-05-03 07:01 UTC (2025-05-03 08:01 WAT)
+
+- URL: https://x.com/mikio815/status/1918561519975186655
+- Metrics (at fetch): bookmark 0, impression 125, like 4, quote 0, reply 0, retweet 0
+
+> ならせっかくの連休だし小旅行いきて～～
+
+
+---
+
+## 2025-05-03 · Post · midnight sunまた延期してら
+
+
+### Post — @mikio815 — 2025-05-03 06:57 UTC (2025-05-03 07:57 WAT)
+
+- URL: https://x.com/mikio815/status/1918560640559386985
+- Metrics (at fetch): bookmark 0, impression 84, like 1, quote 0, reply 0, retweet 0
+
+> midnight sunまた延期してら
+
+
+---
+
+## 2025-05-02 · Post · 最近tailscale繋げてる時に数秒〜数分間名前解決できなくなって死ぬんだけどなんででしょうか
+
+
+### Post — @mikio815 — 2025-05-02 04:59 UTC (2025-05-02 05:59 WAT)
+
+- URL: https://x.com/mikio815/status/1918168432677405149
+- Metrics (at fetch): bookmark 0, impression 132, like 0, quote 0, reply 0, retweet 0
+
+> 最近tailscale繋げてる時に数秒〜数分間名前解決できなくなって死ぬんだけどなんででしょうか
+
+
+---
+
+## 2025-05-01 · Post · グレゴリオ戦のピアノ弾ける人材募集中
+
+
+### Post — @mikio815 — 2025-05-01 17:44 UTC (2025-05-01 18:44 WAT)
+
+- URL: https://x.com/mikio815/status/1917998522437406743
+- Metrics (at fetch): bookmark 0, impression 124, like 0, quote 0, reply 0, retweet 0
+
+> グレゴリオ戦のピアノ弾ける人材募集中
+
+
+---
+
+## 2025-05-01 · Post · サイバー系ガジェットの起動音でｷｭｲｰﾝみたいなの効果音でよく流れるけど、あれ何　モーターなのかファンなのかまた別のものなのか
+
+
+### Post — @mikio815 — 2025-05-01 14:59 UTC (2025-05-01 15:59 WAT)
+
+- URL: https://x.com/mikio815/status/1917957027202302112
+- Metrics (at fetch): bookmark 0, impression 103, like 0, quote 0, reply 0, retweet 0
+
+> サイバー系ガジェットの起動音でｷｭｲｰﾝみたいなの効果音でよく流れるけど、あれ何　モーターなのかファンなのかまた別のものなのか
+
+
+---
+
+## 2025-05-01 · Post · モンスターウルトラピーチうまいですよ
+
+
+### Post — @mikio815 — 2025-05-01 13:46 UTC (2025-05-01 14:46 WAT)
+
+- URL: https://x.com/mikio815/status/1917938797628866849
+- Metrics (at fetch): bookmark 0, impression 113, like 1, quote 0, reply 0, retweet 0
+
+> モンスターウルトラピーチうまいですよ
+
+
+---
+
+## 2025-05-01 · Post · 今年度のイラ班新歓人いっぱいで嬉しいね〜　3回目でもこんな来てくれるとは
+
+
+### Post — @mikio815 — 2025-05-01 11:52 UTC (2025-05-01 12:52 WAT)
+
+- URL: https://x.com/mikio815/status/1917910007439593811
+- Metrics (at fetch): bookmark 0, impression 165, like 8, quote 0, reply 0, retweet 0
+
+> 今年度のイラ班新歓人いっぱいで嬉しいね〜　3回目でもこんな来てくれるとは
+
+
+---
+
+## 2025-05-01 · Post · ラグランパンチ👊👊👊
+
+
+### Post — @mikio815 — 2025-05-01 05:47 UTC (2025-05-01 06:47 WAT)
+
+- URL: https://x.com/mikio815/status/1917818101661589668
+- Metrics (at fetch): bookmark 0, impression 110, like 1, quote 0, reply 0, retweet 0
+
+> ラグランパンチ👊👊👊
+
+
+---
+
+## 2025-05-01 · Post · 木曜に一生敗北している
+
+
+### Post — @mikio815 — 2025-05-01 03:34 UTC (2025-05-01 04:34 WAT)
+
+- URL: https://x.com/mikio815/status/1917784770173624361
+- Metrics (at fetch): bookmark 0, impression 88, like 2, quote 0, reply 0, retweet 0
+
+> 木曜に一生敗北している
+
+
+---
+
+## 2025-04-30 · Thread · スキーでは失敗した、パソコンしない旅行がしたい　キャンプなど
+
+
+### Post — @mikio815 — 2025-04-30 18:15 UTC (2025-04-30 19:15 WAT)
+
+- URL: https://x.com/mikio815/status/1917644060032131400
+- Metrics (at fetch): bookmark 0, impression 177, like 2, quote 0, reply 1, retweet 0
+
+> スキーでは失敗した、パソコンしない旅行がしたい　キャンプなど
+
+
+### Thread part 2 — @mikio815 — 2025-05-01 00:17 UTC (2025-05-01 01:17 WAT)
+
+- URL: https://x.com/mikio815/status/1917734987614543941
+- Metrics (at fetch): bookmark 0, impression 64, like 1, quote 0, reply 1, retweet 0
+
+> @bb_mase2 オタク禁止❗
+
+
+---
+
+## 2025-04-30 · Post · びっくりするくらい水泳行きたくない
+
+
+### Post — @mikio815 — 2025-04-30 16:21 UTC (2025-04-30 17:21 WAT)
+
+- URL: https://x.com/mikio815/status/1917615271579377810
+- Metrics (at fetch): bookmark 0, impression 133, like 4, quote 0, reply 0, retweet 0
+
+> びっくりするくらい水泳行きたくない
+
+
+---
+
+## 2025-04-30 · Post · オンライン面談中にブラウザだけ接続切れて全然復旧しなくて本当に死ぬかと思った冷や汗出まくり
+
+
+### Post — @mikio815 — 2025-04-30 09:17 UTC (2025-04-30 10:17 WAT)
+
+- URL: https://x.com/mikio815/status/1917508721531670810
+- Metrics (at fetch): bookmark 0, impression 142, like 7, quote 0, reply 0, retweet 0
+
+> オンライン面談中にブラウザだけ接続切れて全然復旧しなくて本当に死ぬかと思った冷や汗出まくり
+
+
+---
+
+## 2025-04-30 · Post · 畳んで電車に乗れるような自転車を買えば何も考えずに好きなだけサイクリングできるのだが
+
+
+### Post — @mikio815 — 2025-04-30 02:05 UTC (2025-04-30 03:05 WAT)
+
+- URL: https://x.com/mikio815/status/1917399832190410878
+- Metrics (at fetch): bookmark 0, impression 159, like 5, quote 0, reply 0, retweet 0
+
+> 畳んで電車に乗れるような自転車を買えば何も考えずに好きなだけサイクリングできるのだが
+
+
+---
+
+## 2025-04-29 · Post · untilして〜〜〜〜〜
+
+
+### Post — @mikio815 — 2025-04-29 18:43 UTC (2025-04-29 19:43 WAT)
+
+- URL: https://x.com/mikio815/status/1917288604050809232
+- Metrics (at fetch): bookmark 0, impression 83, like 0, quote 0, reply 0, retweet 0
+
+> untilして〜〜〜〜〜
+
+
+---
+
+## 2025-04-29 · Post · 3時半にipcからメール来ててウケ
+
+
+### Post — @mikio815 — 2025-04-29 18:42 UTC (2025-04-29 19:42 WAT)
+
+- URL: https://x.com/mikio815/status/1917288476720128104
+- Metrics (at fetch): bookmark 0, impression 44, like 1, quote 0, reply 0, retweet 0
+
+> 3時半にipcからメール来ててウケ
+
+
+---
+
+## 2025-04-29 · Post · 今週のｼﾞｸｰｱｸｽのネタバレします　ネタバレしたいです
+
+
+### Post — @mikio815 — 2025-04-29 15:56 UTC (2025-04-29 16:56 WAT)
+
+- URL: https://x.com/mikio815/status/1917246642048364960
+- Metrics (at fetch): bookmark 0, impression 116, like 2, quote 0, reply 0, retweet 0
+
+> 今週のｼﾞｸｰｱｸｽのネタバレします　ネタバレしたいです
+
+
+---
+
+## 2025-04-29 · Post · @genzeLive おめでとうございます〜〜！！
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1602981615981821952 — 2025-04-29 15:04 UTC (2025-04-29 16:04 WAT)
+
+- URL: https://x.com/1602981615981821952/status/1917233515256860901
+- Metrics (at fetch): bookmark 0, impression 1141, like 41, quote 0, reply 7, retweet 0
+
+> 風船飛びました〜
+> 21歳です。 [pic.x.com/JQ9eMtfTr9]
+
+**Media:**
+- media `3_1917233512438214656` (details not returned by the API)
+
+
+### Post — @mikio815 — 2025-04-29 15:09 UTC (2025-04-29 16:09 WAT)
+
+- URL: https://x.com/mikio815/status/1917234755017560176
+- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 1, retweet 0
+
+> @genzeLive おめでとうございます〜〜！！
+
+
+---
+
+## 2025-04-29 · Post · 製本と紙に気持ちあるからIGX2025明日やっててほしかったにょ
+
+
+### Post — @mikio815 — 2025-04-29 07:58 UTC (2025-04-29 08:58 WAT)
+
+- URL: https://x.com/mikio815/status/1917126423480762651
+- Metrics (at fetch): bookmark 0, impression 115, like 0, quote 0, reply 0, retweet 0
+
+> 製本と紙に気持ちあるからIGX2025明日やっててほしかったにょ
+
+
+---
+
+## 2025-04-29 · Reply · @Eranica1_ いい話だ
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1474753151261900805 — 2025-04-29 06:37 UTC (2025-04-29 07:37 WAT)
+
+- URL: https://x.com/1474753151261900805/status/1917105938307420488
+- Metrics (at fetch): bookmark 0, impression 50, like 1, quote 0, reply 1, retweet 0
+
+> @mikio815 go
+
+
+### Post — @mikio815 — 2025-04-29 06:47 UTC (2025-04-29 07:47 WAT)
+
+- URL: https://x.com/mikio815/status/1917108572577796544
+- Metrics (at fetch): bookmark 0, impression 69, like 0, quote 0, reply 0, retweet 0
+
+> @Eranica1_ いい話だ
+
+
+---
+
+## 2025-04-29 · Reply · @bb_mase2 ♋️
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-04-29 06:46 UTC (2025-04-29 07:46 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1917108152950263973
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 イーロソマスクが言ってそうって感じだ
+
+
+### Post — @mikio815 — 2025-04-29 06:47 UTC (2025-04-29 07:47 WAT)
+
+- URL: https://x.com/mikio815/status/1917108531339399608
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 1, retweet 0
+
+> @bb_mase2 ♋️
+
+
+---
+
+## 2025-04-29 · Reply · @bb_mase2 Twitterで、生きていく。←そういうキャッチフレーズ
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-04-29 06:36 UTC (2025-04-29 07:36 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1917105662515154995
+- Metrics (at fetch): bookmark 0, impression 38, like 1, quote 0, reply 1, retweet 0
+
+> @mikio815 いや、キミはTwitterで生きていくからしゅーしょく？ってやつ使うガクチカも要りませんよ
+
+
+### Post — @mikio815 — 2025-04-29 06:45 UTC (2025-04-29 07:45 WAT)
+
+- URL: https://x.com/mikio815/status/1917107857411215587
+- Metrics (at fetch): bookmark 0, impression 120, like 1, quote 1, reply 1, retweet 0
+
+> @bb_mase2 Twitterで、生きていく。←そういうキャッチフレーズ
+
+
+---
+
+## 2025-04-29 · Reply · @bb_mase2 学生時代に力を入れたことは、Twitterの運営です。
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-04-29 06:32 UTC (2025-04-29 07:32 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1917104613008019646
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 君Twitter上手いって言われるでしょ
+
+
+### Post — @mikio815 — 2025-04-29 06:34 UTC (2025-04-29 07:34 WAT)
+
+- URL: https://x.com/mikio815/status/1917105283547205839
+- Metrics (at fetch): bookmark 0, impression 44, like 2, quote 0, reply 1, retweet 0
+
+> @bb_mase2 学生時代に力を入れたことは、Twitterの運営です。
+> 毎日欠かさずトレーニングを行い、2年の冬には万バズを獲ることもできました。
+
+
+---
+
+## 2025-04-29 · Post · 絵師100でもいいな
+
+
+### Post — @mikio815 — 2025-04-29 06:32 UTC (2025-04-29 07:32 WAT)
+
+- URL: https://x.com/mikio815/status/1917104584939782333
+- Metrics (at fetch): bookmark 0, impression 126, like 1, quote 0, reply 1, retweet 0
+
+> 絵師100でもいいな
+
+
+---
+
+## 2025-04-29 · Reply · @bb_mase2 イーアサ　つくば店
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-04-29 06:21 UTC (2025-04-29 07:21 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1917101967949893980
+- Metrics (at fetch): bookmark 0, impression 442, like 6, quote 0, reply 1, retweet 0
+
+> #今日の午前起床 https://t.co/qWZB98auqm
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-04-29 06:13 UTC (2025-04-29 07:13 WAT)
+    
+    - URL: https://x.com/mikio815/status/1917099985503719725
+    - Metrics (at fetch): bookmark 0, impression 541, like 3, quote 1, reply 0, retweet 0
+    
+    > いい朝だ
+    
+
+
+### Post — @mikio815 — 2025-04-29 06:31 UTC (2025-04-29 07:31 WAT)
+
+- URL: https://x.com/mikio815/status/1917104369755165006
+- Metrics (at fetch): bookmark 0, impression 425, like 3, quote 1, reply 1, retweet 1
+
+> @bb_mase2 イーアサ　つくば店
+
+
+---
+
+## 2025-04-29 · Post · @nukkonukko11 明日かも
+
+
+### Post — @mikio815 — 2025-04-29 06:30 UTC (2025-04-29 07:30 WAT)
+
+- URL: https://x.com/mikio815/status/1917104234069430614
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 明日かも
+
+
+---
+
+## 2025-04-29 · Post · 秋葉に行きたいので秋葉に行こう
+
+
+### Post — @mikio815 — 2025-04-29 06:17 UTC (2025-04-29 07:17 WAT)
+
+- URL: https://x.com/mikio815/status/1917100956589953545
+- Metrics (at fetch): bookmark 0, impression 176, like 5, quote 0, reply 0, retweet 0
+
+> 秋葉に行きたいので秋葉に行こう
+
+
+---
+
+## 2025-04-29 · Post · いい朝だ
+
+
+### Post — @mikio815 — 2025-04-29 06:13 UTC (2025-04-29 07:13 WAT)
+
+- URL: https://x.com/mikio815/status/1917099985503719725
+- Metrics (at fetch): bookmark 0, impression 541, like 3, quote 1, reply 0, retweet 0
+
+> いい朝だ
+
+
+---
+
+## 2025-04-28 · Post · respon美少女ラッパー計画のやつ誰も絵送ってくれないし俺も描かないから完全に忘れてた
+
+
+### Post — @mikio815 — 2025-04-28 17:25 UTC (2025-04-28 18:25 WAT)
+
+- URL: https://x.com/mikio815/status/1916906755197702546
+- Metrics (at fetch): bookmark 0, impression 120, like 4, quote 0, reply 0, retweet 0
+
+> respon美少女ラッパー計画のやつ誰も絵送ってくれないし俺も描かないから完全に忘れてた
+
+
+---
+
+## 2025-04-28 · Post · 今日作って貼ったコラ、ギリカメラで見られるな
+
+
+### Post — @mikio815 — 2025-04-28 17:22 UTC (2025-04-28 18:22 WAT)
+
+- URL: https://x.com/mikio815/status/1916905987937865837
+- Metrics (at fetch): bookmark 0, impression 87, like 0, quote 0, reply 0, retweet 0
+
+> 今日作って貼ったコラ、ギリカメラで見られるな
+
+
+---
+
+## 2025-04-28 · Post · ラズパイ5とか、じょっとくの予算で下りないかな
+
+
+### Post — @mikio815 — 2025-04-28 12:22 UTC (2025-04-28 13:22 WAT)
+
+- URL: https://x.com/mikio815/status/1916830338510450789
+- Metrics (at fetch): bookmark 0, impression 104, like 1, quote 0, reply 0, retweet 0
+
+> ラズパイ5とか、じょっとくの予算で下りないかな
+
+
+---
+
+## 2025-04-28 · Post · 今日は少しお話ができてとてもいい日だった
+
+
+### Post — @mikio815 — 2025-04-28 12:21 UTC (2025-04-28 13:21 WAT)
+
+- URL: https://x.com/mikio815/status/1916830184382275660
+- Metrics (at fetch): bookmark 0, impression 79, like 0, quote 0, reply 0, retweet 0
+
+> 今日は少しお話ができてとてもいい日だった
+
+
+---
+
+## 2025-04-28 · Reply · @bb_mase2 @nukkonukko11 いこう
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-04-28 04:22 UTC (2025-04-28 05:22 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1916709629285024013
+- Metrics (at fetch): bookmark 0, impression 132, like 0, quote 0, reply 1, retweet 0
+
+> @nukkonukko11 いくかあ
+
+
+### Post — @mikio815 — 2025-04-28 04:23 UTC (2025-04-28 05:23 WAT)
+
+- URL: https://x.com/mikio815/status/1916709709609828830
+- Metrics (at fetch): bookmark 0, impression 78, like 1, quote 0, reply 0, retweet 0
+
+> @bb_mase2 @nukkonukko11 いこう
+
+
+---
+
+## 2025-04-28 · Post · 線形代数の教室にクッキー剥き出しで落ちてた
+
+
+### Post — @mikio815 — 2025-04-28 02:29 UTC (2025-04-28 03:29 WAT)
+
+- URL: https://x.com/mikio815/status/1916681196748312737
+- Metrics (at fetch): bookmark 0, impression 128, like 3, quote 0, reply 0, retweet 0
+
+> 線形代数の教室にクッキー剥き出しで落ちてた
+
+
+---
+
+## 2025-04-26 · Post · 最近、小さい頃に親に見させられたけど怖くてあまり覚えてない映画をよく見ている
+
+
+### Post — @mikio815 — 2025-04-26 18:57 UTC (2025-04-26 19:57 WAT)
+
+- URL: https://x.com/mikio815/status/1916205009462759604
+- Metrics (at fetch): bookmark 0, impression 118, like 3, quote 0, reply 0, retweet 0
+
+> 最近、小さい頃に親に見させられたけど怖くてあまり覚えてない映画をよく見ている
+
+
+---
+
+## 2025-04-26 · Post · 何も考えずに買ったけど、もしかして大きめの液晶に何か映したい場合はラズピコじゃなくてラズパイを買うべきだったか
+
+
+### Post — @mikio815 — 2025-04-26 13:28 UTC (2025-04-26 14:28 WAT)
+
+- URL: https://x.com/mikio815/status/1916122230947516877
+- Metrics (at fetch): bookmark 0, impression 175, like 7, quote 0, reply 0, retweet 0
+
+> 何も考えずに買ったけど、もしかして大きめの液晶に何か映したい場合はラズピコじゃなくてラズパイを買うべきだったか
+
+
+---
+
+## 2025-04-26 · Reply · @neruneru_tigaku なるほど、ありがとう
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1341943533570179078 — 2025-04-26 02:55 UTC (2025-04-26 03:55 WAT)
+
+- URL: https://x.com/1341943533570179078/status/1915962929415156122
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 私はあれ好きだからそうしてる
+
+
+### Post — @mikio815 — 2025-04-26 02:56 UTC (2025-04-26 03:56 WAT)
+
+- URL: https://x.com/mikio815/status/1915963145086242822
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 0
+
+> @neruneru_tigaku なるほど、ありがとう
+
+
+---
+
+## 2025-04-26 · Reply · @neruneru_tigaku いい話だ
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1341943533570179078 — 2025-04-26 02:52 UTC (2025-04-26 03:52 WAT)
+
+- URL: https://x.com/1341943533570179078/status/1915962245869408523
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 1, retweet 0
+
+> @mikio815 ﾅｶｰﾏ
+
+
+### Post — @mikio815 — 2025-04-26 02:54 UTC (2025-04-26 03:54 WAT)
+
+- URL: https://x.com/mikio815/status/1915962775517728971
+- Metrics (at fetch): bookmark 0, impression 49, like 0, quote 0, reply 1, retweet 0
+
+> @neruneru_tigaku いい話だ
+> 付属してたペーパーライクみたいなフィルム貼った？
+
+
+---
+
+## 2025-04-26 · Post · 𝙈𝙮 𝙣𝙚𝙬 𝙜𝙚𝙖𝙧... https://t.co/cdRcNYY5WU
+
+
+### Post — @mikio815 — 2025-04-26 02:51 UTC (2025-04-26 03:51 WAT)
+
+- URL: https://x.com/mikio815/status/1915961866842746979
+- Metrics (at fetch): bookmark 0, impression 497, like 22, quote 0, reply 1, retweet 0
+
+> 𝙈𝙮 𝙣𝙚𝙬 𝙜𝙚𝙖𝙧... https://t.co/cdRcNYY5WU
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Gpbc_HTakAA0EdJ.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-25 · Post · つくば市大←そういう地名 https://t.co/Xkw9HC46Et
+
+
+### Post — @mikio815 — 2025-04-25 18:40 UTC (2025-04-25 19:40 WAT)
+
+- URL: https://x.com/mikio815/status/1915838281931231544
+- Metrics (at fetch): bookmark 0, impression 199, like 5, quote 0, reply 0, retweet 0
+
+> つくば市大←そういう地名 https://t.co/Xkw9HC46Et
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-04-25 18:37 UTC (2025-04-25 19:37 WAT)
+    
+    - URL: https://x.com/mikio815/status/1915837617192796187
+    - Metrics (at fetch): bookmark 0, impression 342, like 2, quote 1, reply 0, retweet 0
+    
+    > つくば市大公民館（小） https://t.co/aNsDj1SOr4
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/GpZsIEkbEAQJgZv.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2025-04-25 · Post · つくば市大公民館（小） https://t.co/aNsDj1SOr4
+
+
+### Post — @mikio815 — 2025-04-25 18:37 UTC (2025-04-25 19:37 WAT)
+
+- URL: https://x.com/mikio815/status/1915837617192796187
+- Metrics (at fetch): bookmark 0, impression 342, like 2, quote 1, reply 0, retweet 0
+
+> つくば市大公民館（小） https://t.co/aNsDj1SOr4
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpZsIEkbEAQJgZv.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-25 · Post · @neko_meron_22 アズレンで鍛えてるからね
+
+
+### Post — @mikio815 — 2025-04-25 15:57 UTC (2025-04-25 16:57 WAT)
+
+- URL: https://x.com/mikio815/status/1915797408933634511
+- Metrics (at fetch): bookmark 0, impression 70, like 0, quote 0, reply 0, retweet 0
+
+> @neko_meron_22 アズレンで鍛えてるからね
+
+
+---
+
+## 2025-04-25 · Post · @neko_meron_22 実は半身クラスのデカさのもある
+
+
+### Post — @mikio815 — 2025-04-25 15:51 UTC (2025-04-25 16:51 WAT)
+
+- URL: https://x.com/mikio815/status/1915795915551682961
+- Metrics (at fetch): bookmark 0, impression 44, like 1, quote 0, reply 0, retweet 0
+
+> @neko_meron_22 実は半身クラスのデカさのもある
+
+
+---
+
+## 2025-04-25 · Post · @neko_meron_22 ヒント：等身大
+
+
+### Post — @mikio815 — 2025-04-25 15:49 UTC (2025-04-25 16:49 WAT)
+
+- URL: https://x.com/mikio815/status/1915795346162426181
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 0, retweet 0
+
+> @neko_meron_22 ヒント：等身大
+
+
+---
+
+## 2025-04-25 · Reply · @5unsetpowerln 今確認したら確かに移動してました
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1608470626972626945 — 2025-04-25 13:08 UTC (2025-04-25 14:08 WAT)
+
+- URL: https://x.com/1608470626972626945/status/1915754696196719078
+- Metrics (at fetch): bookmark 0, impression 83, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 midnight sunは来週に延期になったようです
+
+
+### Post — @mikio815 — 2025-04-25 13:10 UTC (2025-04-25 14:10 WAT)
+
+- URL: https://x.com/mikio815/status/1915755258128507386
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 0, retweet 0
+
+> @5unsetpowerln 今確認したら確かに移動してました
+> 助かりました〜〜〜〜〜〜
+
+
+---
+
+## 2025-04-25 · Post · 明日Dreamhack, Midnight Sun, UMDが全部かぶっている？？？
+
+
+### Post — @mikio815 — 2025-04-25 11:40 UTC (2025-04-25 12:40 WAT)
+
+- URL: https://x.com/mikio815/status/1915732616546070594
+- Metrics (at fetch): bookmark 0, impression 219, like 0, quote 0, reply 1, retweet 0
+
+> 明日Dreamhack, Midnight Sun, UMDが全部かぶっている？？？
+
+
+---
+
+## 2025-04-25 · Post · 主専攻実験のカーネルハックドカ・おもろそうでよい
+
+
+### Post — @mikio815 — 2025-04-25 09:39 UTC (2025-04-25 10:39 WAT)
+
+- URL: https://x.com/mikio815/status/1915702085015765457
+- Metrics (at fetch): bookmark 0, impression 156, like 3, quote 0, reply 0, retweet 0
+
+> 主専攻実験のカーネルハックドカ・おもろそうでよい
+
+
+---
+
+## 2025-04-25 · Post · @Nuko_Paradise_ 参加調査も投げておいたので、よければぜひ関わらせてください〜
+
+
+### Post — @mikio815 — 2025-04-25 09:03 UTC (2025-04-25 10:03 WAT)
+
+- URL: https://x.com/mikio815/status/1915693027781468206
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> @Nuko_Paradise_ 参加調査も投げておいたので、よければぜひ関わらせてください〜
+
+
+---
+
+## 2025-04-25 · Post · シェフェール・ステラさんがとても可愛いと思いました
+
+
+### Post — @mikio815 — 2025-04-25 08:48 UTC (2025-04-25 09:48 WAT)
+
+- URL: https://x.com/mikio815/status/1915689336839844243
+- Metrics (at fetch): bookmark 0, impression 201, like 2, quote 0, reply 0, retweet 0
+
+> シェフェール・ステラさんがとても可愛いと思いました
+
+
+---
+
+## 2025-04-24 · Post · 家外で液タブ出すのも変だしな…と思って板タブにしたけど、液に慣れた手で板使えるんだろうか
+
+
+### Post — @mikio815 — 2025-04-24 19:26 UTC (2025-04-24 20:26 WAT)
+
+- URL: https://x.com/mikio815/status/1915487558810964207
+- Metrics (at fetch): bookmark 0, impression 144, like 1, quote 0, reply 0, retweet 0
+
+> 家外で液タブ出すのも変だしな…と思って板タブにしたけど、液に慣れた手で板使えるんだろうか
+
+
+---
+
+## 2025-04-24 · Post · 外でお絵描きできるように3台目買った
+
+
+### Post — @mikio815 — 2025-04-24 19:23 UTC (2025-04-24 20:23 WAT)
+
+- URL: https://x.com/mikio815/status/1915486810765185282
+- Metrics (at fetch): bookmark 0, impression 236, like 10, quote 0, reply 0, retweet 0
+
+> 外でお絵描きできるように3台目買った
+> ＃今日の節約 https://t.co/KTnW7hZMK4
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpUs44cbYAA5-V9.png — no alt text provided by author
+
+
+---
+
+## 2025-04-24 · Post · 一人暮らし始めたら好きな漫画群を全巻ずつ揃えたいと思っていた時期もあったが、そんなことはなく我が家の棚は同人誌で埋まりきってしまった
+
+
+### Post — @mikio815 — 2025-04-24 18:14 UTC (2025-04-24 19:14 WAT)
+
+- URL: https://x.com/mikio815/status/1915469297029456072
+- Metrics (at fetch): bookmark 0, impression 135, like 4, quote 0, reply 0, retweet 0
+
+> 一人暮らし始めたら好きな漫画群を全巻ずつ揃えたいと思っていた時期もあったが、そんなことはなく我が家の棚は同人誌で埋まりきってしまった
+
+
+---
+
+## 2025-04-24 · Post · @Nuko_Paradise_ それは光栄です🙏🙏ありがとうございます
+
+
+### Post — @mikio815 — 2025-04-24 15:26 UTC (2025-04-24 16:26 WAT)
+
+- URL: https://x.com/mikio815/status/1915427251950326166
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> @Nuko_Paradise_ それは光栄です🙏🙏ありがとうございます
+
+
+---
+
+## 2025-04-24 · Reply · @kumajake1222 うお～～感謝です🫰🫰🫰🫰
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1034298389804904448 — 2025-04-24 15:04 UTC (2025-04-24 16:04 WAT)
+
+- URL: https://x.com/1034298389804904448/status/1915421554147811675
+- Metrics (at fetch): bookmark 0, impression 79, like 1, quote 0, reply 1, retweet 0
+
+> @mikio815 とても良かった2✌️
+
+
+### Post — @mikio815 — 2025-04-24 15:26 UTC (2025-04-24 16:26 WAT)
+
+- URL: https://x.com/mikio815/status/1915427086053015758
+- Metrics (at fetch): bookmark 0, impression 60, like 1, quote 0, reply 0, retweet 0
+
+> @kumajake1222 うお～～感謝です🫰🫰🫰🫰
+
+
+---
+
+## 2025-04-24 · Reply · @Stupa_5 それはそれは、wakuさんありがとうですね
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1506407775299305475 — 2025-04-24 14:55 UTC (2025-04-24 15:55 WAT)
+
+- URL: https://x.com/1506407775299305475/status/1915419334241120501
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 とても良かった
+
+
+### Post — @mikio815 — 2025-04-24 14:56 UTC (2025-04-24 15:56 WAT)
+
+- URL: https://x.com/mikio815/status/1915419701003624855
+- Metrics (at fetch): bookmark 0, impression 52, like 2, quote 0, reply 0, retweet 0
+
+> @Stupa_5 それはそれは、wakuさんありがとうですね
+
+
+---
+
+## 2025-04-24 · Reply · @genzeLive な、泣けますね…
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1602981615981821952 — 2025-04-24 14:55 UTC (2025-04-24 15:55 WAT)
+
+- URL: https://x.com/1602981615981821952/status/1915419217593278573
+- Metrics (at fetch): bookmark 0, impression 59, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 終末OL発表時、新入生ゼロでした😭
+
+
+### Post — @mikio815 — 2025-04-24 14:56 UTC (2025-04-24 15:56 WAT)
+
+- URL: https://x.com/mikio815/status/1915419636943995216
+- Metrics (at fetch): bookmark 0, impression 63, like 1, quote 0, reply 1, retweet 0
+
+> @genzeLive な、泣けますね…
+
+
+---
+
+## 2025-04-24 · Post · それで、企画発表会での終末OLはいかがでしたでしょうか
+
+
+### Post — @mikio815 — 2025-04-24 14:51 UTC (2025-04-24 15:51 WAT)
+
+- URL: https://x.com/mikio815/status/1915418318082891803
+- Metrics (at fetch): bookmark 0, impression 425, like 5, quote 0, reply 3, retweet 0
+
+> それで、企画発表会での終末OLはいかがでしたでしょうか
+
+
+---
+
+## 2025-04-24 · Post · https://t.co/A6kq4KJKje
+
+
+### Post — @mikio815 — 2025-04-24 12:19 UTC (2025-04-24 13:19 WAT)
+
+- URL: https://x.com/mikio815/status/1915380195017843071
+- Metrics (at fetch): bookmark 0, impression 149, like 0, quote 0, reply 0, retweet 0
+
+> https://t.co/A6kq4KJKje
+> 30日に士郎正宗展に一緒に行ってくれる人間募集
+
+
+---
+
+## 2025-04-24 · Post · 清書すればよかタケルノミコト
+
+
+### Post — @mikio815 — 2025-04-24 05:42 UTC (2025-04-24 06:42 WAT)
+
+- URL: https://x.com/mikio815/status/1915280203158597673
+- Metrics (at fetch): bookmark 0, impression 149, like 2, quote 0, reply 0, retweet 0
+
+> 清書すればよかタケルノミコト
+
+
+---
+
+## 2025-04-24 · Reply · @genzeLive 別教室借りてるなら全然ありでしたね
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1602981615981821952 — 2025-04-24 04:00 UTC (2025-04-24 05:00 WAT)
+
+- URL: https://x.com/1602981615981821952/status/1915254478938529937
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 それはそうなんですよね～。
+> 新歓曜日だけずらしたい気持ちがあります。
+
+
+### Post — @mikio815 — 2025-04-24 04:09 UTC (2025-04-24 05:09 WAT)
+
+- URL: https://x.com/mikio815/status/1915256772282982505
+- Metrics (at fetch): bookmark 0, impression 42, like 1, quote 0, reply 1, retweet 0
+
+> @genzeLive 別教室借りてるなら全然ありでしたね
+> もう遅いですが…
+
+
+---
+
+## 2025-04-24 · Reply · @genzeLive 普段はMTないはずなので…
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1602981615981821952 — 2025-04-24 03:47 UTC (2025-04-24 04:47 WAT)
+
+- URL: https://x.com/1602981615981821952/status/1915251297651139030
+- Metrics (at fetch): bookmark 0, impression 249, like 3, quote 0, reply 1, retweet 0
+
+> イラ班と美ゲ班が活動日被ってるの、やっぱりよくないよ。
+
+
+### Post — @mikio815 — 2025-04-24 03:51 UTC (2025-04-24 04:51 WAT)
+
+- URL: https://x.com/mikio815/status/1915252130593624413
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 1, retweet 0
+
+> @genzeLive 普段はMTないはずなので…
+
+
+---
+
+## 2025-04-24 · Post · 企画発表会行きたかったわね　イラスト上げられてなくてすみません案件だけど
+
+
+### Post — @mikio815 — 2025-04-24 03:40 UTC (2025-04-24 04:40 WAT)
+
+- URL: https://x.com/mikio815/status/1915249359974998415
+- Metrics (at fetch): bookmark 0, impression 137, like 2, quote 0, reply 0, retweet 0
+
+> 企画発表会行きたかったわね　イラスト上げられてなくてすみません案件だけど
+
+
+---
+
+## 2025-04-23 · Reply · @reversed_R Twitterをやってらっしゃるからね
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1766600271843708928 — 2025-04-23 02:49 UTC (2025-04-23 03:49 WAT)
+
+- URL: https://x.com/1766600271843708928/status/1914874257978626237
+- Metrics (at fetch): bookmark 0, impression 81, like 1, quote 0, reply 1, retweet 0
+
+> @mikio815 エグい検索避け2
+> 縦に重ねれば切り読めるか
+
+
+### Post — @mikio815 — 2025-04-23 02:58 UTC (2025-04-23 03:58 WAT)
+
+- URL: https://x.com/mikio815/status/1914876474546643209
+- Metrics (at fetch): bookmark 0, impression 46, like 2, quote 0, reply 0, retweet 0
+
+> @reversed_R Twitterをやってらっしゃるからね
+
+
+---
+
+## 2025-04-23 · Post · 一一一ハ人口先生が優しいおかげで面談バトルに勝利
+
+
+### Post — @mikio815 — 2025-04-23 00:28 UTC (2025-04-23 01:28 WAT)
+
+- URL: https://x.com/mikio815/status/1914838687264989243
+- Metrics (at fetch): bookmark 0, impression 231, like 6, quote 0, reply 1, retweet 0
+
+> 一一一ハ人口先生が優しいおかげで面談バトルに勝利
+
+
+---
+
+## 2025-04-22 · Post · 中学校でのガクチカは今日は休みます。です
+
+
+### Post — @mikio815 — 2025-04-22 18:06 UTC (2025-04-22 19:06 WAT)
+
+- URL: https://x.com/mikio815/status/1914742703025480124
+- Metrics (at fetch): bookmark 0, impression 117, like 1, quote 0, reply 0, retweet 0
+
+> 中学校でのガクチカは今日は休みます。です
+
+
+---
+
+## 2025-04-22 · Post · 「カンペキな ⅰ」を作りました！ https://t.co/k5JIBI9uDI unity1week カンペキなi
+
+
+### Post — @mikio815 — 2025-04-22 17:39 UTC (2025-04-22 18:39 WAT)
+
+- URL: https://x.com/mikio815/status/1914735739293852107
+- Metrics (at fetch): bookmark 0, impression 156, like 1, quote 0, reply 0, retweet 0
+
+> 「カンペキな ⅰ」を作りました！ https://t.co/k5JIBI9uDI #unity1week #カンペキなi
+
+
+---
+
+## 2025-04-22 · Post · 「今日の天気は」「いいですね、行きましょう」←これ会話文のテンプレにしよう
+
+
+### Post — @mikio815 — 2025-04-22 16:28 UTC (2025-04-22 17:28 WAT)
+
+- URL: https://x.com/mikio815/status/1914717893402747378
+- Metrics (at fetch): bookmark 0, impression 226, like 3, quote 0, reply 0, retweet 0
+
+> 「今日の天気は」「いいですね、行きましょう」←これ会話文のテンプレにしよう
+
+
+---
+
+## 2025-04-22 · Post · @nukkonukko11 wo
+
+
+### Post — @mikio815 — 2025-04-22 15:34 UTC (2025-04-22 16:34 WAT)
+
+- URL: https://x.com/mikio815/status/1914704414545469622
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 wo
+
+
+---
+
+## 2025-04-22 · Post · @nukkonukko11 明日アマプラでみてもよい
+
+
+### Post — @mikio815 — 2025-04-22 15:33 UTC (2025-04-22 16:33 WAT)
+
+- URL: https://x.com/mikio815/status/1914704008545210448
+- Metrics (at fetch): bookmark 0, impression 48, like 0, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 明日アマプラでみてもよい
+
+
+---
+
+## 2025-04-22 · Post · あ、今日ｼﾞｸｰｱｸｽなの完全に忘れて帰ってきてしまった
+
+
+### Post — @mikio815 — 2025-04-22 15:30 UTC (2025-04-22 16:30 WAT)
+
+- URL: https://x.com/mikio815/status/1914703307328934025
+- Metrics (at fetch): bookmark 0, impression 217, like 2, quote 0, reply 0, retweet 0
+
+> あ、今日ｼﾞｸｰｱｸｽなの完全に忘れて帰ってきてしまった
+
+
+---
+
+## 2025-04-22 · Post · モンスター薄めたみたいな味する https://t.co/s0zQLynC0f
+
+
+### Post — @mikio815 — 2025-04-22 15:11 UTC (2025-04-22 16:11 WAT)
+
+- URL: https://x.com/mikio815/status/1914698648681898025
+- Metrics (at fetch): bookmark 0, impression 163, like 1, quote 0, reply 0, retweet 0
+
+> モンスター薄めたみたいな味する https://t.co/s0zQLynC0f
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-04-22 15:10 UTC (2025-04-22 16:10 WAT)
+    
+    - URL: https://x.com/mikio815/status/1914698413578575914
+    - Metrics (at fetch): bookmark 0, impression 405, like 8, quote 1, reply 0, retweet 0
+    
+    > ベルクで買った謎の100円エナジードリンクでも飲むか https://t.co/PIiTuHZ78p
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/GpJf_wna4AcV-c4.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2025-04-22 · Post · ベルクで買った謎の100円エナジードリンクでも飲むか https://t.co/PIiTuHZ78p
+
+
+### Post — @mikio815 — 2025-04-22 15:10 UTC (2025-04-22 16:10 WAT)
+
+- URL: https://x.com/mikio815/status/1914698413578575914
+- Metrics (at fetch): bookmark 0, impression 405, like 8, quote 1, reply 0, retweet 0
+
+> ベルクで買った謎の100円エナジードリンクでも飲むか https://t.co/PIiTuHZ78p
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpJf_wna4AcV-c4.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-22 · Reply · @05_uki14 おめ～～～
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1575484161925599233 — 2025-04-22 15:00 UTC (2025-04-22 16:00 WAT)
+
+- URL: https://x.com/1575484161925599233/status/1914695893816893938
+- Metrics (at fetch): bookmark 0, impression 939, like 45, quote 0, reply 9, retweet 0
+
+> 風船飛んだー20歳になりました https://t.co/KVUY75MTws
+
+**Media:**
+- media `3_1914695891375808514` (details not returned by the API)
+
+
+### Post — @mikio815 — 2025-04-22 15:07 UTC (2025-04-22 16:07 WAT)
+
+- URL: https://x.com/mikio815/status/1914697488503910582
+- Metrics (at fetch): bookmark 0, impression 28, like 1, quote 0, reply 1, retweet 0
+
+> @05_uki14 おめ～～～
+
+
+---
+
+## 2025-04-22 · Post · オムライスのすし、オムライすし https://t.co/rw73iMr7Dn
+
+
+### Post — @mikio815 — 2025-04-22 12:12 UTC (2025-04-22 13:12 WAT)
+
+- URL: https://x.com/mikio815/status/1914653530868343135
+- Metrics (at fetch): bookmark 0, impression 1064, like 23, quote 1, reply 0, retweet 1
+
+> オムライスのすし、オムライすし https://t.co/rw73iMr7Dn
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpI3MKRaUAAFCy6.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-22 · Post · じょっとく、思ったよりできる幅が狭いぞ　アプリかハードかみたいに結構二極化してる気がする
+
+
+### Post — @mikio815 — 2025-04-22 09:25 UTC (2025-04-22 10:25 WAT)
+
+- URL: https://x.com/mikio815/status/1914611605972607455
+- Metrics (at fetch): bookmark 0, impression 319, like 14, quote 0, reply 0, retweet 0
+
+> じょっとく、思ったよりできる幅が狭いぞ　アプリかハードかみたいに結構二極化してる気がする
+
+
+---
+
+## 2025-04-22 · Reply · @n4mlz_sub 今年が全枠埋まったのであればかなり厳しい戦いになりそうですね…頑張ります
+
+
+### Post — @mikio815 — 2025-04-22 08:04 UTC (2025-04-22 09:04 WAT)
+
+- URL: https://x.com/mikio815/status/1914591034287514041
+- Metrics (at fetch): bookmark 0, impression 81, like 1, quote 0, reply 0, retweet 0
+
+> @n4mlz_sub 今年が全枠埋まったのであればかなり厳しい戦いになりそうですね…頑張ります
+
+
+---
+
+## 2025-04-22 · Post · yもカーネルハックしたいぞ
+
+
+### Post — @mikio815 — 2025-04-22 07:58 UTC (2025-04-22 08:58 WAT)
+
+- URL: https://x.com/mikio815/status/1914589511927189937
+- Metrics (at fetch): bookmark 0, impression 191, like 5, quote 0, reply 0, retweet 0
+
+> yもカーネルハックしたいぞ
+
+
+---
+
+## 2025-04-22 · Post · もしかしてGPAカスだと主専攻実験選べない？？？？？
+
+
+### Post — @mikio815 — 2025-04-22 07:57 UTC (2025-04-22 08:57 WAT)
+
+- URL: https://x.com/mikio815/status/1914589317349171544
+- Metrics (at fetch): bookmark 0, impression 1006, like 10, quote 0, reply 1, retweet 0
+
+> もしかしてGPAカスだと主専攻実験選べない？？？？？
+
+
+---
+
+## 2025-04-22 · Post · 二食カレーが辛すぎて敗北
+
+
+### Post — @mikio815 — 2025-04-22 02:52 UTC (2025-04-22 03:52 WAT)
+
+- URL: https://x.com/mikio815/status/1914512698542567512
+- Metrics (at fetch): bookmark 0, impression 170, like 6, quote 0, reply 0, retweet 0
+
+> 二食カレーが辛すぎて敗北
+
+
+---
+
+## 2025-04-21 · Post · カジュアル面談の申し込み送ってしまった
+
+
+### Post — @mikio815 — 2025-04-21 16:54 UTC (2025-04-21 17:54 WAT)
+
+- URL: https://x.com/mikio815/status/1914362111855353883
+- Metrics (at fetch): bookmark 0, impression 135, like 1, quote 0, reply 0, retweet 0
+
+> カジュアル面談の申し込み送ってしまった
+
+
+---
+
+## 2025-04-21 · Post · ノアのほうがかわいいという話です https://t.co/tMTmkQlfSm
+
+
+### Post — @mikio815 — 2025-04-21 11:51 UTC (2025-04-21 12:51 WAT)
+
+- URL: https://x.com/mikio815/status/1914285750708842535
+- Metrics (at fetch): bookmark 0, impression 404, like 7, quote 0, reply 0, retweet 0
+
+> ノアのほうがかわいいという話です https://t.co/tMTmkQlfSm
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1606866834237820930 — 2025-04-21 04:26 UTC (2025-04-21 05:26 WAT)
+    
+    - URL: https://x.com/1606866834237820930/status/1914173981554319629
+    - Metrics (at fetch): bookmark 0, impression 1754, like 15, quote 1, reply 1, retweet 0
+    
+    > ワの外まで「ユウカも可愛いだろ！💢」の声が漏れ出ており最悪
+    
+
+
+---
+
+## 2025-04-21 · Post · こんにちは https://t.co/0RCvDCqcVt
+
+
+### Post — @mikio815 — 2025-04-21 10:32 UTC (2025-04-21 11:32 WAT)
+
+- URL: https://x.com/mikio815/status/1914265934526861772
+- Metrics (at fetch): bookmark 0, impression 334, like 14, quote 0, reply 0, retweet 0
+
+> こんにちは https://t.co/0RCvDCqcVt
+
+**Media:**
+- photo: https://pbs.twimg.com/media/GpDWtY5bAAAVPNa.jpg — no alt text provided by author
+
+
+---
+
+## 2025-04-21 · Post · 新入生が先輩とひたち海浜公園行くのって毎年の恒例行事なんですか？
+
+
+### Post — @mikio815 — 2025-04-21 02:45 UTC (2025-04-21 03:45 WAT)
+
+- URL: https://x.com/mikio815/status/1914148516743839800
+- Metrics (at fetch): bookmark 1, impression 1285, like 12, quote 0, reply 0, retweet 0
+
+> 新入生が先輩とひたち海浜公園行くのって毎年の恒例行事なんですか？
+
+
+---
+
+## 2025-04-20 · Post · pwnとrevだけでも完答したかったですが、実力不足を痛感したので出直してきます
+
+
+### Post — @mikio815 — 2025-04-20 17:56 UTC (2025-04-20 18:56 WAT)
+
+- URL: https://x.com/mikio815/status/1914015234358198274
+- Metrics (at fetch): bookmark 0, impression 127, like 1, quote 0, reply 0, retweet 0
+
+> pwnとrevだけでも完答したかったですが、実力不足を痛感したので出直してきます
+
+
+---
+
+## 2025-04-20 · Reply · @bb_mase2 BIG BRAIN QUERY行きたかったです
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1768144454123479040 — 2025-04-20 17:43 UTC (2025-04-20 18:43 WAT)
+
+- URL: https://x.com/1768144454123479040/status/1914012066031210887
+- Metrics (at fetch): bookmark 0, impression 250, like 1, quote 0, reply 1, retweet 0
+
+> mikioくん、おはようございます
+
+
+### Post — @mikio815 — 2025-04-20 17:53 UTC (2025-04-20 18:53 WAT)
+
+- URL: https://x.com/mikio815/status/1914014522739945665
+- Metrics (at fetch): bookmark 0, impression 58, like 1, quote 0, reply 0, retweet 0
+
+> @bb_mase2 BIG BRAIN QUERY行きたかったです
+
+
+---
+
+## 2025-04-20 · Post · カーネルレベルのアンチチートならしょうがない話な気もする
+
+
+### Post — @mikio815 — 2025-04-20 17:42 UTC (2025-04-20 18:42 WAT)
+
+- URL: https://x.com/mikio815/status/1914011864205590945
+- Metrics (at fetch): bookmark 0, impression 197, like 1, quote 0, reply 0, retweet 0
+
+> カーネルレベルのアンチチートならしょうがない話な気もする
+
+
+---
+
+## 2025-04-20 · Post · 🔍️vanguardとの付き合い方 https://t.co/5WzCQ0l0a8
+
+
+### Post — @mikio815 — 2025-04-20 17:30 UTC (2025-04-20 18:30 WAT)
+
+- URL: https://x.com/mikio815/status/1914008807963074823
+- Metrics (at fetch): bookmark 0, impression 157, like 1, quote 0, reply 0, retweet 0
+
+> 🔍️vanguardとの付き合い方 https://t.co/5WzCQ0l0a8
+
+**Media:**
+- photo: https://pbs.twimg.com/media/Go_sww1bcAAdBCU.png — no alt text provided by author
+
+
+---
+
+## 2025-04-20 · Post · 早起きは二度寝するから3文の損
+
+
+### Post — @mikio815 — 2025-04-20 04:17 UTC (2025-04-20 05:17 WAT)
+
+- URL: https://x.com/mikio815/status/1913809224213385681
+- Metrics (at fetch): bookmark 0, impression 150, like 5, quote 0, reply 0, retweet 0
+
+> 早起きは二度寝するから3文の損
+
+
+---
+
+## 2025-04-19 · Post · Event_Analyzeも復活してるから解きたいけど、あと14時間しかない上に今日はBBQあって厳しそう
+
+
+### Post — @mikio815 — 2025-04-19 20:03 UTC (2025-04-19 21:03 WAT)
+
+- URL: https://x.com/mikio815/status/1913685008528916774
+- Metrics (at fetch): bookmark 0, impression 115, like 1, quote 0, reply 0, retweet 0
+
+> Event_Analyzeも復活してるから解きたいけど、あと14時間しかない上に今日はBBQあって厳しそう
+
+
+---
+
+## 2025-04-19 · Post · 起きてから買い物と夜ご飯以外ずっとrev問とバトルしてたけど、やっと糸口が少し掴めてきた気がする
+
+
+### Post — @mikio815 — 2025-04-19 20:02 UTC (2025-04-19 21:02 WAT)
+
+- URL: https://x.com/mikio815/status/1913684556085072030
+- Metrics (at fetch): bookmark 0, impression 101, like 0, quote 0, reply 0, retweet 0
+
+> 起きてから買い物と夜ご飯以外ずっとrev問とバトルしてたけど、やっと糸口が少し掴めてきた気がする
+
+
+---
+
+## 2025-04-19 · Post · @nukkonukko11 実は、ベータテストと本番稼働の間はそこそこ時間的余裕があるべきらしい
+
+
+### Post — @mikio815 — 2025-04-19 13:10 UTC (2025-04-19 14:10 WAT)
+
+- URL: https://x.com/mikio815/status/1913580953911582732
+- Metrics (at fetch): bookmark 0, impression 301, like 6, quote 0, reply 0, retweet 0
+
+> @nukkonukko11 実は、ベータテストと本番稼働の間はそこそこ時間的余裕があるべきらしい
+
+
+---
+
+## 2025-04-19 · Post · Level4の問題ほとんど競プロで泣ける
+
+
+### Post — @mikio815 — 2025-04-19 12:34 UTC (2025-04-19 13:34 WAT)
+
+- URL: https://x.com/mikio815/status/1913571854322647139
+- Metrics (at fetch): bookmark 0, impression 119, like 1, quote 0, reply 0, retweet 0
+
+> Level4の問題ほとんど競プロで泣ける
+
+
+---
+
+## 2025-04-18 · Post · 雙峰祭のステージ生配信を視聴しています！
+
+
+### Post — @mikio815 — 2025-04-18 17:00 UTC (2025-04-18 18:00 WAT)
+
+- URL: https://x.com/mikio815/status/1913276400930533405
+- Metrics (at fetch): bookmark 0, impression 152, like 1, quote 0, reply 0, retweet 0
+
+> 雙峰祭のステージ生配信を視聴しています！
+> #雙峰祭
+> https://t.co/Xqls4Uo3Gw
+
+
+---
+
+## 2025-04-18 · Post · すみません、flask... https://t.co/DC3f7Higpl
+
+
+### Post — @mikio815 — 2025-04-18 16:39 UTC (2025-04-18 17:39 WAT)
+
+- URL: https://x.com/mikio815/status/1913271184822862095
+- Metrics (at fetch): bookmark 0, impression 235, like 4, quote 0, reply 0, retweet 0
+
+> すみません、flask... https://t.co/DC3f7Higpl
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-04-18 15:58 UTC (2025-04-18 16:58 WAT)
+    
+    - URL: https://x.com/mikio815/status/1913260936934420932
+    - Metrics (at fetch): bookmark 0, impression 325, like 2, quote 1, reply 0, retweet 0
+    
+    > webまじわからなくて発狂
+    
+
+
+---
+
+## 2025-04-18 · Post · webまじわからなくて発狂
+
+
+### Post — @mikio815 — 2025-04-18 15:58 UTC (2025-04-18 16:58 WAT)
+
+- URL: https://x.com/mikio815/status/1913260936934420932
+- Metrics (at fetch): bookmark 0, impression 325, like 2, quote 1, reply 0, retweet 0
+
+> webまじわからなくて発狂
+
+
+---
+
+## 2025-04-18 · Post · @bear_wash9663 へい
+
+
+### Post — @mikio815 — 2025-04-18 03:51 UTC (2025-04-18 04:51 WAT)
+
+- URL: https://x.com/mikio815/status/1913078024779739575
+- Metrics (at fetch): bookmark 0, impression 83, like 1, quote 0, reply 0, retweet 0
+
+> @bear_wash9663 へい
+
+
+---
+
+## 2025-04-18 · Reply · @bear_wash9663 睡眠
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1714645262222942208 — 2025-04-18 03:31 UTC (2025-04-18 04:31 WAT)
+
+- URL: https://x.com/1714645262222942208/status/1913072949105738026
+- Metrics (at fetch): bookmark 0, impression 134, like 0, quote 0, reply 1, retweet 0
+
+> @mikio815 なにをしてらっしゃる？
+
+
+### Post — @mikio815 — 2025-04-18 03:38 UTC (2025-04-18 04:38 WAT)
+
+- URL: https://x.com/mikio815/status/1913074736403484815
+- Metrics (at fetch): bookmark 0, impression 107, like 2, quote 0, reply 1, retweet 0
+
+> @bear_wash9663 睡眠
+
+
+---
+
+## 2025-04-18 · Post · 今日全ての授業を破壊しまくっており、まずい
+
+
+### Post — @mikio815 — 2025-04-18 03:23 UTC (2025-04-18 04:23 WAT)
+
+- URL: https://x.com/mikio815/status/1913070770588401935
+- Metrics (at fetch): bookmark 0, impression 670, like 9, quote 0, reply 1, retweet 0
+
+> 今日全ての授業を破壊しまくっており、まずい
+
+
+---
+
+## 2025-04-17 · Post · 今日からDwagとCP両方始まるけど、どっちやろう
+
+
+### Post — @mikio815 — 2025-04-17 16:59 UTC (2025-04-17 17:59 WAT)
+
+- URL: https://x.com/mikio815/status/1912913732675780705
+- Metrics (at fetch): bookmark 0, impression 130, like 0, quote 0, reply 0, retweet 0
+
+> 今日からDwagとCP両方始まるけど、どっちやろう
+
+
+---
+
+## 2025-04-17 · Post · す、すみません　ジークアクスのノンクレジット公式EDムービーは…
+
+
+### Post — @mikio815 — 2025-04-17 15:45 UTC (2025-04-17 16:45 WAT)
+
+- URL: https://x.com/mikio815/status/1912895238081053114
+- Metrics (at fetch): bookmark 0, impression 155, like 0, quote 0, reply 0, retweet 0
+
+> す、すみません　ジークアクスのノンクレジット公式EDムービーは…
+
+
+---
+
+## 2025-04-17 · Post · もうどうなってもいいや / 星街すいせい(official) https://t.co/yM2MlqW8gW @YouTubeより
+
+
+### Post — @mikio815 — 2025-04-17 15:42 UTC (2025-04-17 16:42 WAT)
+
+- URL: https://x.com/mikio815/status/1912894397760585913
+- Metrics (at fetch): bookmark 0, impression 211, like 0, quote 0, reply 0, retweet 0
+
+> もうどうなってもいいや / 星街すいせい(official) https://t.co/yM2MlqW8gW @YouTubeより
+
+
+---
+
+## 2025-04-17 · Post · ここ数ヶ月起動のたびに毎日悩まされてきたブルスク、GHUBの問題だと判明
+
+
+### Post — @mikio815 — 2025-04-17 15:28 UTC (2025-04-17 16:28 WAT)
+
+- URL: https://x.com/mikio815/status/1912890979289542761
+- Metrics (at fetch): bookmark 0, impression 253, like 6, quote 0, reply 0, retweet 0
+
+> ここ数ヶ月起動のたびに毎日悩まされてきたブルスク、GHUBの問題だと判明
+
+
+---
+
+## 2025-04-17 · Post · 名刺を作れ、という話
+
+
+### Post — @mikio815 — 2025-04-17 09:37 UTC (2025-04-17 10:37 WAT)
+
+- URL: https://x.com/mikio815/status/1912802667665277359
+- Metrics (at fetch): bookmark 0, impression 97, like 0, quote 0, reply 0, retweet 0
+
+> 名刺を作れ、という話
+
+
+---
+
+## 2025-04-17 · Post · ｻﾄｰ先生の授業を聴講させていただいております。
+
+
+### Post — @mikio815 — 2025-04-17 06:23 UTC (2025-04-17 07:23 WAT)
+
+- URL: https://x.com/mikio815/status/1912753720670187800
+- Metrics (at fetch): bookmark 0, impression 153, like 4, quote 0, reply 0, retweet 0
+
+> ｻﾄｰ先生の授業を聴講させていただいております。
+
+
+---
+
+## 2025-04-17 · Post · パソ・コンダクター（パソコンする人）
+
+
+### Post — @mikio815 — 2025-04-17 06:18 UTC (2025-04-17 07:18 WAT)
+
+- URL: https://x.com/mikio815/status/1912752534319518124
+- Metrics (at fetch): bookmark 0, impression 203, like 4, quote 0, reply 0, retweet 1
+
+> パソ・コンダクター（パソコンする人）
+
+
+---
+
+## 2025-04-17 · Post · 全身がCl₂に
+
+
+### Post — @mikio815 — 2025-04-17 03:26 UTC (2025-04-17 04:26 WAT)
+
+- URL: https://x.com/mikio815/status/1912709259458191689
+- Metrics (at fetch): bookmark 0, impression 105, like 2, quote 0, reply 0, retweet 0
+
+> 全身がCl₂に
+
+
+---
+
+## 2025-04-17 · Post · 最初の十分間泳の時点でキツく、無事死亡
+
+
+### Post — @mikio815 — 2025-04-17 02:58 UTC (2025-04-17 03:58 WAT)
+
+- URL: https://x.com/mikio815/status/1912702228680655357
+- Metrics (at fetch): bookmark 0, impression 136, like 3, quote 0, reply 0, retweet 0
+
+> 最初の十分間泳の時点でキツく、無事死亡
+
+
+---
+
+## 2025-04-17 · Post · 🏊
+
+
+### Post — @mikio815 — 2025-04-17 00:04 UTC (2025-04-17 01:04 WAT)
+
+- URL: https://x.com/mikio815/status/1912658271598731617
+- Metrics (at fetch): bookmark 0, impression 121, like 3, quote 0, reply 0, retweet 0
+
+> 🏊
+
+
+---
+
+## 2025-04-16 · Post · @sakurarru ぜひ遊びに来てください
+
+
+### Post — @mikio815 — 2025-04-16 18:44 UTC (2025-04-16 19:44 WAT)
+
+- URL: https://x.com/mikio815/status/1912577804358807775
+- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
+
+> @sakurarru ぜひ遊びに来てください
+
+
+---
+
+## 2025-04-16 · Post · テオ子
+
+
+### Post — @mikio815 — 2025-04-16 18:23 UTC (2025-04-16 19:23 WAT)
+
+- URL: https://x.com/mikio815/status/1912572608153022563
+- Metrics (at fetch): bookmark 0, impression 88, like 1, quote 0, reply 0, retweet 0
+
+> テオ子
+
+
+---
+
+## 2025-04-16 · Post · めんどくさすぎてプール行くときの水着しか無いし持って行く予定ないが、競技用じゃなくても許されるかな
+
+
+### Post — @mikio815 — 2025-04-16 16:36 UTC (2025-04-16 17:36 WAT)
+
+- URL: https://x.com/mikio815/status/1912545731929600373
+- Metrics (at fetch): bookmark 0, impression 134, like 3, quote 0, reply 0, retweet 0
+
+> めんどくさすぎてプール行くときの水着しか無いし持って行く予定ないが、競技用じゃなくても許されるかな
+
+
+---
+
+## 2025-04-16 · Post · @05_uki14 我々は楽だけど、春日3学はたしかにとおいな
+
+
+### Post — @mikio815 — 2025-04-16 14:53 UTC (2025-04-16 15:53 WAT)
+
+- URL: https://x.com/mikio815/status/1912519639487377853
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> @05_uki14 我々は楽だけど、春日3学はたしかにとおいな
+
+
+---
+
+## 2025-04-16 · Post · @05_uki14 https://t.co/HKJgsWStHt
+
+
+### Post — @mikio815 — 2025-04-16 14:46 UTC (2025-04-16 15:46 WAT)
+
+- URL: https://x.com/mikio815/status/1912518007504650370
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 1, retweet 0
+
+> @05_uki14 https://t.co/HKJgsWStHt
+> これによると
+
+
+---
+
+## 2025-04-16 · Post · 噂によると全体新歓は文サじゃなくて3Aでやるらしい　ラッキー https://t.co/RHdz5e4onR
+
+
+### Post — @mikio815 — 2025-04-16 14:44 UTC (2025-04-16 15:44 WAT)
+
+- URL: https://x.com/mikio815/status/1912517428908814485
+- Metrics (at fetch): bookmark 0, impression 362, like 2, quote 0, reply 2, retweet 0
+
+> 噂によると全体新歓は文サじゃなくて3Aでやるらしい　ラッキー https://t.co/RHdz5e4onR
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-04-16 14:42 UTC (2025-04-16 15:42 WAT)
+    
+    - URL: https://x.com/mikio815/status/1912517035457933447
+    - Metrics (at fetch): bookmark 0, impression 435, like 1, quote 1, reply 0, retweet 0
+    
+    > 新入生に文サ→3学というエクストリーム移動を強いることになり、いけるか？？？？
+    
+
+
+---
+
+## 2025-04-16 · Post · 新入生に文サ→3学というエクストリーム移動を強いることになり、いけるか？？？？
+
+
+### Post — @mikio815 — 2025-04-16 14:42 UTC (2025-04-16 15:42 WAT)
+
+- URL: https://x.com/mikio815/status/1912517035457933447
+- Metrics (at fetch): bookmark 0, impression 435, like 1, quote 1, reply 0, retweet 0
+
+> 新入生に文サ→3学というエクストリーム移動を強いることになり、いけるか？？？？
+
+
+---
+
+## 2025-04-16 · Post · 明日全体新歓+イラ班びしょげ個別新歓が被ってるの終わってるな
+
+
+### Post — @mikio815 — 2025-04-16 14:41 UTC (2025-04-16 15:41 WAT)
+
+- URL: https://x.com/mikio815/status/1912516811612123553
+- Metrics (at fetch): bookmark 0, impression 212, like 9, quote 0, reply 0, retweet 0
+
+> 明日全体新歓+イラ班びしょげ個別新歓が被ってるの終わってるな
+
+
+---
+
+## 2025-04-16 · Post · 喫茶で日和ったの普通にミスだったかもしれんな
+
+
+### Post — @mikio815 — 2025-04-16 14:29 UTC (2025-04-16 15:29 WAT)
+
+- URL: https://x.com/mikio815/status/1912513758683107792
+- Metrics (at fetch): bookmark 0, impression 93, like 1, quote 0, reply 0, retweet 0
+
+> 喫茶で日和ったの普通にミスだったかもしれんな
+
+
+---
+
+## 2025-04-16 · Post · あ、健康診断
+
+
+### Post — @mikio815 — 2025-04-16 05:47 UTC (2025-04-16 06:47 WAT)
+
+- URL: https://x.com/mikio815/status/1912382278195650609
+- Metrics (at fetch): bookmark 0, impression 130, like 6, quote 0, reply 0, retweet 0
+
+> あ、健康診断
+
+
+---
+
+## 2025-04-15 · Post · このプロジェクトにご協賛いただける方は、提出してそうな美少女のイラストを描いて私に送ってくださると嬉しいです https://t.co/4qX2B3phHJ
+
+
+### Post — @mikio815 — 2025-04-15 16:13 UTC (2025-04-15 17:13 WAT)
+
+- URL: https://x.com/mikio815/status/1912177545795293240
+- Metrics (at fetch): bookmark 0, impression 653, like 4, quote 0, reply 0, retweet 2
+
+> このプロジェクトにご協賛いただける方は、提出してそうな美少女のイラストを描いて私に送ってくださると嬉しいです https://t.co/4qX2B3phHJ
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mikio815 — 2025-04-15 03:17 UTC (2025-04-15 04:17 WAT)
+    
+    - URL: https://x.com/mikio815/status/1911982105019777212
+    - Metrics (at fetch): bookmark 0, impression 1181, like 11, quote 2, reply 0, retweet 0
+    
+    > 何番目に出しても絶対美少女が出てきて褒めてくれるresponラッパー作ろうかなあ
+    
+
+
+---
+
+## 2025-04-15 · Post · 何番目に出しても絶対美少女が出てきて褒めてくれるresponラッパー作ろうかなあ
+
+
+### Post — @mikio815 — 2025-04-15 03:17 UTC (2025-04-15 04:17 WAT)
+
+- URL: https://x.com/mikio815/status/1911982105019777212
+- Metrics (at fetch): bookmark 0, impression 1181, like 11, quote 2, reply 0, retweet 0
+
+> 何番目に出しても絶対美少女が出てきて褒めてくれるresponラッパー作ろうかなあ

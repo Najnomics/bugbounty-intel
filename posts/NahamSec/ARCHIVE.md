@@ -1,11 +1,32 @@
 # @NahamSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1225
+- Posts in this file: 1226
 - Conversations/threads: 1038
 - Oldest post captured: 2016-09-01
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-14 · Thread · I kind of miss streaming... do I dare start again?
+
+
+### Post — @NahamSec — 2026-12-14 18:03 UTC (2026-12-14 19:03 WAT)
+
+- URL: https://x.com/NahamSec/status/2132536909419483410
+- Metrics (at fetch): bookmark 0, impression 6531, like 76, quote 0, reply 14, retweet 3
+
+> I kind of miss streaming... do I dare start again?
+
+
+### Thread part 2 — @NahamSec — 2026-12-16 18:32 UTC (2026-12-16 19:32 WAT)
+
+- URL: https://x.com/NahamSec/status/2133269157915582642
+- Metrics (at fetch): bookmark 0, impression 94, like 0, quote 0, reply 0, retweet 0
+
+> @LooseSecurity Sounds like good entertainment to me
 
 
 ---
@@ -101,19 +122,6 @@ Tags (automatic): Memory corruption / native
 - Metrics (at fetch): bookmark 0, impression 136, like 1, quote 0, reply 1, retweet 0
 
 > @VolkarAlex What do I stream though??
-
-
----
-
-## 2026-12-14 · Post · I kind of miss streaming... do I dare start again?
-
-
-### Post — @NahamSec — 2026-12-14 18:03 UTC (2026-12-14 19:03 WAT)
-
-- URL: https://x.com/NahamSec/status/2132536909419483410
-- Metrics (at fetch): bookmark 0, impression 6531, like 76, quote 0, reply 14, retweet 3
-
-> I kind of miss streaming... do I dare start again?
 
 
 ---

@@ -61,3 +61,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 ## 2026-11-26 run additions
 
 - [Partnership on inference proofs with @lucidcomputing](../posts/zksecurityXYZ/2026-11-25-2125629516282274272.md) (quotes @AbdelStark's "InferenceProofs" video announcement; no bug content).
+
+## 2026-12-17 run additions
+
+- **Crypto-vuln benchmark: DeepSeek V4.1 Flash 1214** — 35/50 bugs (most of 13 models), $6.49/epoch; pass^3 22; recall ZK 59%, MPC 33%, enc/KEX 95%, signatures 73%, side-channel/PQ 25%. Thread: [`2133230783150072280`](../posts/zksecurityXYZ/2026-12-16-2133230783150072280.md) (+3 replies). Saved [zkao public evals](../writeups/zksecurityXYZ/zkao-public-evals-crypto-benchmark-2026-12-16.md).

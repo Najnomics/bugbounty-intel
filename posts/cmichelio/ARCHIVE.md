@@ -1,11 +1,37 @@
 # @cmichelio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 246
-- Conversations/threads: 200
+- Posts in this file: 247
+- Conversations/threads: 201
 - Oldest post captured: 2016-07-31
 - Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @hrkrshnn @AmpCode @pidotdev no, you can add your sub but it's not using the native harness. which i
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hrkrshnn — 2026-12-16 04:05 UTC (2026-12-16 05:05 WAT)
+
+- URL: https://x.com/hrkrshnn/status/2133050843146473979
+- Metrics (at fetch): bookmark 0, impression 590, like 0, quote 0, reply 2, retweet 0
+
+> @cmichelio @AmpCode @pidotdev Thought amp did that?
+
+
+### Post — @cmichelio — 2026-12-16 08:50 UTC (2026-12-16 09:50 WAT)
+
+- URL: https://x.com/cmichelio/status/2133122581335015608
+- Metrics (at fetch): bookmark 0, impression 421, like 1, quote 0, reply 1, retweet 0
+
+> @hrkrshnn @AmpCode @pidotdev no, you can add your sub but it's not using the native harness. which is fine for OpenAI/Claude but not Google
 
 
 ---

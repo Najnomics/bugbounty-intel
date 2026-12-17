@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **532**
+Total distinct URLs: **533**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -538,3 +538,4 @@ Total distinct URLs: **532**
 | [2461](https://t.me/defendor_eng/2461) | 2026-12-14 13:16:51 | 🛠 Chainflip Part 3: Security Hardening Before Relaunch | https://chainflip.io/blog/incident-report-vault-exploit-21-november-2026-part-3 |
 | [2463](https://t.me/defendor_eng/2463) | 2026-12-14 20:10:52 | 🛡 Solana Update: On Track for Post-Quantum Asset Security by March 2027 | https://solana.com/news/post-quantum-update-december-14 |
 | [2465](https://t.me/defendor_eng/2465) | 2026-12-15 12:32:10 | ⚛️ Can Quantum Computing Crack Bitcoin? No Public Evidence Yet | https://blocksec.com/blog/can-quantum-computing-crack-bitcoin |
+| [2470](https://t.me/defendor_eng/2470) | 2026-12-16 15:47:49 | 🎙 Free live workshop with Arsen on 13 January | https://workshop.arsen.ac/ |

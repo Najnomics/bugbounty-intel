@@ -4,6 +4,7 @@ _30 advisories, captured 2026-11-11 (WAT), updated 2026-11-18 (WAT) from GitHub 
 
 | Published | GHSA | CVE | Severity | Repo | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [GHSA-hq9h-5hr4-xp4j](advisories/ghsa-hq9h-5hr4-xp4j.md) |  | high | hyperledger/besu | JDK 25 C2 bug (JDK-8394840) can make SDIV/SMOD throw, so Besu rejects a valid block and st |
 | 2026-12-14 | [GHSA-fg6x-vrrf-7qff](advisories/ghsa-fg6x-vrrf-7qff.md) |  | medium | hyperledger/besu | Peers can crash Besu with OutOfMemoryError by sending EIP-7702 transactions with oversized |
 | 2026-12-14 | [GHSA-wjfv-gwxv-g7m5](advisories/ghsa-wjfv-gwxv-g7m5.md) |  | medium | hyperledger/besu | Denial of service via decimal rendering of a multi-megabyte typed-transaction chainId |
 | 2026-12-14 | [GHSA-qxg3-c2vr-hr22](advisories/ghsa-qxg3-c2vr-hr22.md) |  | high | hyperledger/besu | Unrecoverable IBFT Commit Seals Can Stall Consensus Rounds |

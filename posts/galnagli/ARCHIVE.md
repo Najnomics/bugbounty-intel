@@ -1,11 +1,369 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 319
-- Conversations/threads: 222
+- Posts in this file: 333
+- Conversations/threads: 233
 - Oldest post captured: 2020-07-24
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @hash_kitten big compliment coming from you 🤝 💪
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hash_kitten — 2026-12-16 23:25 UTC (2026-12-17 00:25 WAT)
+
+- URL: https://x.com/hash_kitten/status/2133342861924167874
+- Metrics (at fetch): bookmark 13, impression 4160, like 99, quote 0, reply 6, retweet 1
+
+> Gemini Titanium is by far the strongest model I have used for cyber. Absolutely shredded anything I threw at it, significantly better than anything else available https://t.co/QcQQsC7gYI
+
+**Quoted post (full text):**
+
+    #### Quoted post — @GoogleDeepMind — 2026-12-16 16:01 UTC (2026-12-16 17:01 WAT)
+    
+    - URL: https://x.com/GoogleDeepMind/status/2133231054593167371
+    - Metrics (at fetch): bookmark 1605, impression 854150, like 10987, quote 588, reply 445, repost 961
+    
+    > Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.
+    >
+    > It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. [pic.x.com/z1HuKxakms]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png — no alt text provided by author
+    
+
+
+### Post — @galnagli — 2026-12-16 23:39 UTC (2026-12-17 00:39 WAT)
+
+- URL: https://x.com/galnagli/status/2133346360900346208
+- Metrics (at fetch): bookmark 0, impression 422, like 4, quote 0, reply 1, retweet 0
+
+> @hash_kitten big compliment coming from you 🤝 💪
+
+
+---
+
+## 2026-12-16 · Post · Oliver is one of the key reasons Gemini Titanium is SOTA for pretty much every cyber security task, 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @galnagli — 2026-12-16 22:43 UTC (2026-12-16 23:43 WAT)
+
+- URL: https://x.com/galnagli/status/2133332270044123238
+- Metrics (at fetch): bookmark 22, impression 8585, like 140, quote 0, reply 2, retweet 3
+
+> Oliver is one of the key reasons Gemini Titanium is SOTA for pretty much every cyber security task, it's a pleasure to collaborate with him, @ralucaadapopa and all the talented @GoogleDeepMind folks : ) https://t.co/sJnoEcc5qf
+
+**Quoted post (full text):**
+
+    #### Quoted post — @740795131234770944 — 2026-12-16 21:16 UTC (2026-12-16 22:16 WAT)
+    
+    - URL: https://x.com/740795131234770944/status/2133310238480793895
+    - Metrics (at fetch): bookmark 23, impression 11101, like 129, quote 1, reply 9, retweet 6
+    
+    > Haven't posted in a while, but we've been hard at work on improving Gemini's cyber security capabilities! Our latest model, Titanium, puts us at the frontier. 
+    >
+    > https://t.co/U9h1q8Fjq8
+    
+
+
+---
+
+## 2026-12-16 · Reply · @samwcyo thanks for the feedback! it's amazing to see what you were able to find in a single weekend
+
+
+**Context — post being replied to:**
+
+#### Parent post — @samwcyo — 2026-12-16 18:13 UTC (2026-12-16 19:13 WAT)
+
+- URL: https://x.com/samwcyo/status/2133264169013248027
+- Metrics (at fetch): bookmark 28, impression 10134, like 179, quote 0, reply 4, retweet 13
+
+> I was given early access to Titanium and it was by far the best cybersecurity model that I've ever used. There is a huge shift in what these models are now capable of, and I'm hoping that more of these become available to security researchers in the near future. https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @galnagli — 2026-12-16 18:14 UTC (2026-12-16 19:14 WAT)
+
+- URL: https://x.com/galnagli/status/2133264551894298717
+- Metrics (at fetch): bookmark 0, impression 524, like 3, quote 0, reply 0, retweet 0
+
+> @samwcyo thanks for the feedback! it's amazing to see what you were able to find in a single weekend 👑
+
+
+---
+
+## 2026-12-16 · Reply · @ralucaadapopa congratulations on leading this amazing effort : )
+
+
+**Context — post being replied to:**
+
+#### Parent post — @3466862294 — 2026-12-16 17:04 UTC (2026-12-16 18:04 WAT)
+
+- URL: https://x.com/3466862294/status/2133246964510941678
+- Metrics (at fetch): bookmark 12, impression 9304, like 191, quote 5, reply 14, retweet 25
+
+> Today we are introducing Gemini Titanium, our frontier cyber security model to accelerate cyberdefenders. It excels across the spectrum of security capabilities: finding/exploiting/patching vulnerabilities, penetration testing, secops and AI red teaming. It leads on the toughest https://t.co/1hMiZMPs67
+
+**Media:**
+- media `3_2133246756125315072` (details not returned by the API)
+
+
+### Post — @galnagli — 2026-12-16 17:33 UTC (2026-12-16 18:33 WAT)
+
+- URL: https://x.com/galnagli/status/2133254301388833223
+- Metrics (at fetch): bookmark 0, impression 156, like 0, quote 0, reply 0, retweet 0
+
+> @ralucaadapopa congratulations on leading this amazing effort : )
+
+
+---
+
+## 2026-12-16 · Reply · @S1r1u5_ @HacktronAI @0xP0ch1ta amazing team!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133246536616464580
+- Metrics (at fetch): bookmark 127, impression 27500, like 441, quote 8, reply 23, retweet 37
+
+> We (@HacktronAI) had just little over 12 hours with Gemini Titanium, and what we pulled off was insane
+>
+> It's dangerously good and, in many ways better than other frontier models we have access to
+>
+> For perspective, @0xP0ch1ta solved kernelCTF in just few hours playing with it
+>
+> 🧵 [pic.x.com/QSSzcokjiw]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrKY7naQAAIQRw.png — no alt text provided by author
+
+
+### Post — @galnagli — 2026-12-16 17:27 UTC (2026-12-16 18:27 WAT)
+
+- URL: https://x.com/galnagli/status/2133252680860778909
+- Metrics (at fetch): bookmark 0, impression 1096, like 3, quote 0, reply 1, retweet 0
+
+> @S1r1u5_ @HacktronAI @0xP0ch1ta amazing team!
+
+
+---
+
+## 2026-12-16 · Reply · @demishassabis amazing effort by the team, this model is truly incredible @ralucaadapopa
+
+
+**Context — post being replied to:**
+
+#### Parent post — @demishassabis — 2026-12-16 16:50 UTC (2026-12-16 17:50 WAT)
+
+- URL: https://x.com/demishassabis/status/2133243450736730354
+- Metrics (at fetch): bookmark 158, impression 79420, like 2124, quote 24, reply 102, retweet 159
+
+> Cyber defence is an urgent priority. Gemini Titanium brings frontier cyber defence to approved partners via our Fairwind Beacon program - helping safeguard vital systems and stay ahead of rapidly evolving threats. More info: https://t.co/EtKv5zbwKA https://t.co/MKusbjpzVU
+
+**Quoted post (full text):**
+
+    #### Quoted post — @GoogleDeepMind — 2026-12-16 16:01 UTC (2026-12-16 17:01 WAT)
+    
+    - URL: https://x.com/GoogleDeepMind/status/2133231054593167371
+    - Metrics (at fetch): bookmark 1605, impression 854150, like 10987, quote 588, reply 445, repost 961
+    
+    > Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.
+    >
+    > It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. [pic.x.com/z1HuKxakms]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png — no alt text provided by author
+    
+
+
+### Post — @galnagli — 2026-12-16 16:53 UTC (2026-12-16 17:53 WAT)
+
+- URL: https://x.com/galnagli/status/2133244225852789097
+- Metrics (at fetch): bookmark 0, impression 376, like 1, quote 0, reply 0, retweet 0
+
+> @demishassabis amazing effort by the team, this model is truly incredible @ralucaadapopa
+
+
+---
+
+## 2026-12-16 · Post · this model completely changed all my assumptions on what is possible with autonomous penetration tes
+
+
+### Post — @galnagli — 2026-12-16 16:51 UTC (2026-12-16 17:51 WAT)
+
+- URL: https://x.com/galnagli/status/2133243511537549606
+- Metrics (at fetch): bookmark 17, impression 6835, like 159, quote 0, reply 12, retweet 8
+
+> this model completely changed all my assumptions on what is possible with autonomous penetration testing and bug bounty hunting https://t.co/tXIZmtxLke
+
+**Quoted post (full text):**
+
+    #### Quoted post — @GoogleDeepMind — 2026-12-16 16:01 UTC (2026-12-16 17:01 WAT)
+    
+    - URL: https://x.com/GoogleDeepMind/status/2133231054593167371
+    - Metrics (at fetch): bookmark 1605, impression 854150, like 10987, quote 588, reply 445, repost 961
+    
+    > Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.
+    >
+    > It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. [pic.x.com/z1HuKxakms]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-16 · Reply · @Rhynorater @hacker_ @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll 😅😅
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Rhynorater — 2026-12-16 16:43 UTC (2026-12-16 17:43 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133241688294609280
+- Metrics (at fetch): bookmark 0, impression 224, like 5, quote 0, reply 1, retweet 0
+
+> @hacker_ @galnagli @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll Dude it was stunning, beautiful, and unbelievable. And lovely. And fast. NGL
+
+
+### Post — @galnagli — 2026-12-16 16:45 UTC (2026-12-16 17:45 WAT)
+
+- URL: https://x.com/galnagli/status/2133242058123141249
+- Metrics (at fetch): bookmark 0, impression 181, like 2, quote 0, reply 0, retweet 0
+
+> @Rhynorater @hacker_ @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll 😅😅
+
+
+---
+
+## 2026-12-16 · Reply · @OfficialLoganK it's time to secure the internet with the power of our gemini cyber models.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @OfficialLoganK — 2026-12-16 16:23 UTC (2026-12-16 17:23 WAT)
+
+- URL: https://x.com/OfficialLoganK/status/2133236655821869218
+- Metrics (at fetch): bookmark 1162, impression 660019, like 10283, quote 226, reply 461, retweet 480
+
+> Today we are announcing our new frontier cyber defense mode, Gemini Titanium. This is the world's most capable cyber model and a big leap. 
+>
+> We are making it available to cyber defenders through out Fairwind program. https://t.co/YbANU8RgNh
+
+**Media:**
+- media `3_2133236652466462720` (details not returned by the API)
+
+
+### Post — @galnagli — 2026-12-16 16:25 UTC (2026-12-16 17:25 WAT)
+
+- URL: https://x.com/galnagli/status/2133237097796702388
+- Metrics (at fetch): bookmark 0, impression 709, like 6, quote 0, reply 1, retweet 0
+
+> @OfficialLoganK it's time to secure the internet with the power of our gemini cyber models.
+
+
+---
+
+## 2026-12-16 · Post · @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater Titanium is now also behind o
+
+
+### Post — @galnagli — 2026-12-16 16:16 UTC (2026-12-16 17:16 WAT)
+
+- URL: https://x.com/galnagli/status/2133234915172835660
+- Metrics (at fetch): bookmark 10, impression 4337, like 35, quote 0, reply 3, retweet 0
+
+> @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater Titanium is now also behind our Scan For Good initiative, and we have much more coming! : )
+>
+> read more on our blog
+>
+> https://t.co/0mxl0pKKlu
+>
+> https://t.co/nKUsrkLany
+
+
+---
+
+## 2026-12-16 · Thread · Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+
+- URL: https://x.com/galnagli/status/2133233775463309771
+- Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+
+> Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+>
+> The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+
+
+### Thread part 2 — @galnagli — 2026-12-16 16:14 UTC (2026-12-16 17:14 WAT)
+
+- URL: https://x.com/galnagli/status/2133234391996395750
+- Metrics (at fetch): bookmark 6, impression 8045, like 29, quote 0, reply 1, repost 0
+
+> @GoogleDeepMind We achieved SOTA score on WebExploitBench, a public benchmark that tests the models capabilities of findings web based vulnerabilities and 0-days - demonstrating huge jump in capabilities compared to Neon and Carbon on our internal autonomous pentesting evals built with GDM [pic.x.com/UKU0MNMrOe]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrFSyqWMAA4QWP.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZrFXgwWYAAmQav.png — no alt text provided by author
+
+
+### Thread part 3 — @galnagli — 2026-12-16 16:15 UTC (2026-12-16 17:15 WAT)
+
+- URL: https://x.com/galnagli/status/2133234602533691875
+- Metrics (at fetch): bookmark 17, impression 12564, like 58, quote 1, reply 4, repost 4
+
+> @GoogleDeepMind I had the pleasure collaborating with 5 of the world's leading vulnerability researchers and teams @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater who had early access to the model, and discovered over 100 critical risks and 0-days on default configs during 48 hour blitz [pic.x.com/LQtSsPlTzD]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrFi0jXoAE0rHe.jpg — no alt text provided by author
+
+
+### Thread part 4 — @galnagli — 2026-12-16 16:16 UTC (2026-12-16 17:16 WAT)
+
+- URL: https://x.com/galnagli/status/2133234787259490518
+- Metrics (at fetch): bookmark 7, impression 5005, like 29, quote 1, reply 1, repost 0
+
+> @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater Gemini Titanium now powers our new Red Agent Swarm capability in the Wiz Product - using it helped us find critical complex vulnerability in 15 minutes, on a target that previous frontier models couldn't find anything on for over 400 agent hours [pic.x.com/IhKEhu1azf]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrFtrZWoAAU2A6.jpg — no alt text provided by author
 
 
 ---

@@ -48,3 +48,7 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 - Intmax V3 competition: 21 unique criticals in 5 days, 639 reports — [`post`](../posts/immunefi/2026-12-11-2131432378530934920.md).
 - Plether case study (2-week comp after AI reviews found no criticals) — [`post`](../posts/immunefi/2026-12-11-2131470744869879991.md), [`writeups/immunefi/plether-case-study.md`](../writeups/immunefi/plether-case-study.md).
 - $7.3B of $8.84B 2026 losses from compromised keys/infra — [`post`](../posts/immunefi/2026-12-11-2131410735603601870.md), [`article`](../writeups/immunefi/cointelegraph-crypto-hacks-keys-infra-2026-12-11.md).
+
+## 2026-12-17 run additions
+
+- **Bounty evidence:** critical smart-contract direct-theft bug, "owen" paid **$50,000** ([post](../posts/immunefi/2026-12-16-2133184375680573553.md)). intmax v3 audit competition: $21k, closes 2026-12-20 23:00 UTC, runnable PoC required, 880 reports so far ([post](../posts/immunefi/2026-12-16-2133229668497293711.md)). Roundtable clip on Neptune Cash crypto backup plans ([post](../posts/immunefi/2026-12-16-2133151431465324550.md)).

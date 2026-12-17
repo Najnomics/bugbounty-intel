@@ -1,11 +1,40 @@
 # @ma1fan — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 176
-- Conversations/threads: 162
+- Posts in this file: 177
+- Conversations/threads: 163
 - Oldest post captured: 2018-07-19
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · Why has Initia’s MoveVM always sucked? https://t.co/brz4PvSrye
+
+
+### Post — @ma1fan — 2026-12-17 03:07 UTC (2026-12-17 04:07 WAT)
+
+- URL: https://x.com/ma1fan/status/2133398650755924342
+- Metrics (at fetch): bookmark 0, impression 181, like 1, quote 0, reply 0, retweet 0
+
+> Why has Initia’s MoveVM always sucked? https://t.co/brz4PvSrye
+
+**Quoted post (full text):**
+
+    #### Quoted post — @initia — 2026-12-16 14:37 UTC (2026-12-16 15:37 WAT)
+    
+    - URL: https://x.com/initia/status/2133209890445463918
+    - Metrics (at fetch): bookmark 82, impression 89202, like 280, quote 99, reply 73, repost 15
+    
+    > The Initia L1 halted at 12:56:45 UTC. Several rollups have since been halted.
+    >
+    > Our preliminary investigation indicates that an attacker exploited a vulnerability in Initia’s MoveVM that allowed them to impersonate any address onchain. This code has been audited and unchanged since genesis.
+    >
+    > The attacker stole approximately 3.5 million USDC, impersonated the governance address to lift outbound rate limits on the affected USDC route, and transferred funds to Ethereum, where they were converted to DAI. As of 12:52:11, the funds were held at the following address: 0xf206d92e23036fd89a7afbf2e5534f98d2aa941a.
+    >
+    > We are already working with law enforcement, security teams, validators, and exchanges. We will share more details as they become available. Please remain cautious of unofficial links, messages, or claims.
+    
 
 
 ---

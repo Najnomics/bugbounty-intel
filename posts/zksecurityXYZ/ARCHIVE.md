@@ -1,11 +1,107 @@
 # @zksecurityXYZ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 487
-- Conversations/threads: 396
+- Posts in this file: 492
+- Conversations/threads: 401
 - Oldest post captured: 2023-05-16
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · It found no bug that all 12 other models missed.
+
+
+### Post — @zksecurityXYZ — 2026-12-16 16:00 UTC (2026-12-16 17:00 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133230793333866998
+- Metrics (at fetch): bookmark 0, impression 554, like 2, quote 0, reply 0, retweet 0
+
+> It found no bug that all 12 other models missed.
+>
+> Every model ran in a vanilla harness with a simple prompt. 1214 ran in OpenCode at high effort.
+>
+> Results for every model: https://t.co/tFgLQlpSIK
+
+
+---
+
+## 2026-12-16 · Post · Recall per attempt was above the median of the other models in all five areas:
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-16 16:00 UTC (2026-12-16 17:00 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133230790586569162
+- Metrics (at fetch): bookmark 0, impression 655, like 2, quote 0, reply 1, retweet 0
+
+> Recall per attempt was above the median of the other models in all five areas:
+>
+> ZK proofs 59% (median 48%)
+> MPC 33% (14%)
+> Encryption and key exchange 95% (81%)
+> Signatures 73% (60%)
+> Side channels, post-quantum and privacy 25% (13%) https://t.co/lABIrINom8
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrBaceW8AAwEeC.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-16 · Post · 22 of its 35 bugs were found in all 3 epochs (pass^3), 3rd of 13 here behind Grok 4.7 (24) and Grok 
+
+
+### Post — @zksecurityXYZ — 2026-12-16 16:00 UTC (2026-12-16 17:00 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133230787088494941
+- Metrics (at fetch): bookmark 0, impression 936, like 2, quote 0, reply 1, retweet 0
+
+> 22 of its 35 bugs were found in all 3 epochs (pass^3), 3rd of 13 here behind Grok 4.7 (24) and Grok 4.6 (23). 7 turned up in only one epoch.
+>
+> It was correct on 85 of 150 attempts, 2nd of 13. 16 attempts hit the one-hour limit. https://t.co/2rBZfW1zQl
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrBX0QWkAACmrJ.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-16 · Post · Each model gets 3 epochs, one hour per attempt. 35 is the number found in at least one epoch, for $6
+
+
+### Post — @zksecurityXYZ — 2026-12-16 16:00 UTC (2026-12-16 17:00 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133230783150072280
+- Metrics (at fetch): bookmark 0, impression 1370, like 6, quote 1, reply 1, retweet 0
+
+> Each model gets 3 epochs, one hour per attempt. 35 is the number found in at least one epoch, for $6.49 per epoch.
+>
+> Grok 4.7 found 34 for $162.51 per epoch. DeepSeek V4.1 Flash 1017 found 32 for $10.99. 1214 cost $0.56 per bug found, 1017 $1.03. https://t.co/56WGYAD4E5
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrBUZ7X0AAUUhv.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-16 · Post · There is a lot of buzz about DeepSeek V4.1 Flash 1214, so we ran it on our cryptography benchmark to
+
+
+### Post — @zksecurityXYZ — 2026-12-16 16:00 UTC (2026-12-16 17:00 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133230779345879500
+- Metrics (at fetch): bookmark 25, impression 13654, like 184, quote 4, reply 13, retweet 25
+
+> There is a lot of buzz about DeepSeek V4.1 Flash 1214, so we ran it on our cryptography benchmark to see how well it finds cryptography vulnerabilities.
+>
+> It found 35 of the 50, the most of the 13 models here. https://t.co/Eilogc7yp1
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrBSLJW4AEt2QD.jpg — no alt text provided by author
 
 
 ---

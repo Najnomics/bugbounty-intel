@@ -63,3 +63,7 @@ _Auto-maintained from `harness/findings.jsonl`. 5 finding(s). Full verbatim post
 ### Update 2026-11-20
 
 - **Gemini 4 Neon (w/ Google DeepMind): SOTA web-pentest model** — https://x.com/galnagli/status/2123296653692301598 — WebExploitBench v1.2 51.26% at ~half cost; found benchmark 0-days + criticals larger models missed; BUT denies black-box web-app testing (hopes for tiered Fairwind researcher program). [`posts/galnagli/2026-11-19-2123296653692301598.md`](../posts/galnagli/2026-11-19-2123296653692301598.md), writeup [`writeups/galnagli/google-introducing-gemini-4-neon.md`](../writeups/galnagli/google-introducing-gemini-4-neon.md).
+
+## 2026-12-17 run additions
+
+- **Gemini Titanium launch (Wiz + Google DeepMind):** SOTA WebExploitBench v1.2; 100+ critical risks/0-days by 5 early-access researchers in 48h; Wiz Red Agent Swarm found a complex critical in 15 min vs 400+ agent hours. [post](../posts/galnagli/2026-12-16-2133233775463309771.md); writeups [Wiz](../writeups/galnagli/wiz-gemini-titanium-offensive-security-2026-12-16.md), [Google](../writeups/galnagli/google-gemini-titanium-frontier-cyber-defense-2026-12-16.md).

@@ -1,11 +1,39 @@
 # @brandon_shi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 77
-- Conversations/threads: 75
+- Posts in this file: 78
+- Conversations/threads: 76
 - Oldest post captured: 2021-06-04
 - Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · @ret2basic @immunefi 这个新图不如以前那个
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ret2basic — 2026-12-16 06:12 UTC (2026-12-16 07:12 WAT)
+
+- URL: https://x.com/ret2basic/status/2133082723615215687
+- Metrics (at fetch): bookmark 6, impression 2425, like 91, quote 1, reply 8, retweet 1
+
+> A 5-month old report submitted as crit, downgraded to med, pushed to high in mediation and eventually pushed to crit again. This mediation was handled by that legendary mediator (you know who he is, starts with T) @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=1&programType=bug-bounty
+
+**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=1&programType=bug-bounty
+
+
+### Post — @brandon_shi — 2026-12-16 06:33 UTC (2026-12-16 07:33 WAT)
+
+- URL: https://x.com/brandon_shi/status/2133088013773324453
+- Metrics (at fetch): bookmark 0, impression 192, like 4, quote 0, reply 0, retweet 0
+
+> @ret2basic @immunefi 这个新图不如以前那个
 
 
 ---
@@ -13,9 +41,9 @@ _Generated 2026-12-16 from the X API (full-archive search + timeline). Every pos
 ## 2026-12-16 · Reply · @ret2basic +200 for anthropic
 
 
-**Context — post being replied to:**
+**Context — conversation root by another account:**
 
-#### Parent post — @ret2basic — 2026-12-16 04:59 UTC (2026-12-16 05:59 WAT)
+#### Root post — @ret2basic — 2026-12-16 04:59 UTC (2026-12-16 05:59 WAT)
 
 - URL: https://x.com/ret2basic/status/2133064386214605138
 - Metrics (at fetch): bookmark 0, impression 394, like 13, quote 0, reply 2, retweet 0
@@ -26,7 +54,7 @@ _Generated 2026-12-16 from the X API (full-archive search + timeline). Every pos
 ### Post — @brandon_shi — 2026-12-16 05:18 UTC (2026-12-16 06:18 WAT)
 
 - URL: https://x.com/brandon_shi/status/2133069277876134290
-- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 561, like 2, quote 0, reply 0, retweet 0
 
 > @ret2basic +200 for anthropic
 

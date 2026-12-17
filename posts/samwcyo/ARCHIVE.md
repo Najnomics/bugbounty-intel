@@ -1,11 +1,41 @@
 # @samwcyo — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 216
-- Conversations/threads: 200
+- Posts in this file: 217
+- Conversations/threads: 201
 - Oldest post captured: 2017-02-12
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · I was given early access to Titanium and it was by far the best cybersecurity model that I've ever u
+
+
+### Post — @samwcyo — 2026-12-16 18:13 UTC (2026-12-16 19:13 WAT)
+
+- URL: https://x.com/samwcyo/status/2133264169013248027
+- Metrics (at fetch): bookmark 28, impression 10134, like 179, quote 0, reply 4, retweet 13
+
+> I was given early access to Titanium and it was by far the best cybersecurity model that I've ever used. There is a huge shift in what these models are now capable of, and I'm hoping that more of these become available to security researchers in the near future. https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
 
 
 ---

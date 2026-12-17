@@ -1,11 +1,97 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 238
-- Conversations/threads: 195
+- Posts in this file: 242
+- Conversations/threads: 199
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-12-14
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @galnagli @GoogleDeepMind Yo, access pls
+
+
+**Context — post being replied to:**
+
+#### Parent post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+
+- URL: https://x.com/galnagli/status/2133233775463309771
+- Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+
+> Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+>
+> The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+
+
+### Post — @0xacb — 2026-12-16 16:20 UTC (2026-12-16 17:20 WAT)
+
+- URL: https://x.com/0xacb/status/2133235720592535995
+- Metrics (at fetch): bookmark 0, impression 860, like 4, quote 0, reply 0, retweet 0
+
+> @galnagli @GoogleDeepMind Yo, access pls
+
+
+---
+
+## 2026-12-16 · Reply · @virqdroid 👀
+
+
+**Context — post being replied to:**
+
+#### Parent post — @14224793 — 2026-12-16 13:11 UTC (2026-12-16 14:11 WAT)
+
+- URL: https://x.com/14224793/status/2133188180497301602
+- Metrics (at fetch): bookmark 0, impression 142, like 2, quote 0, reply 1, retweet 0
+
+> @0xacb Thanks for sharing @0xacb , soon dropping part 2
+
+
+### Post — @0xacb — 2026-12-16 13:16 UTC (2026-12-16 14:16 WAT)
+
+- URL: https://x.com/0xacb/status/2133189494647951591
+- Metrics (at fetch): bookmark 0, impression 117, like 0, quote 0, reply 0, retweet 0
+
+> @virqdroid 👀
+
+
+---
+
+## 2026-12-16 · Post · https://t.co/Hd7SNTa8Tg
+
+
+### Post — @0xacb — 2026-12-16 11:07 UTC (2026-12-16 12:07 WAT)
+
+- URL: https://x.com/0xacb/status/2133157176038318245
+- Metrics (at fetch): bookmark 4, impression 405, like 5, quote 0, reply 0, retweet 1
+
+> https://t.co/Hd7SNTa8Tg
+
+
+---
+
+## 2026-12-16 · Post · Sandboxed AI agents turned the Internet Archive into an offensive proxy 🤯
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @0xacb — 2026-12-16 11:07 UTC (2026-12-16 12:07 WAT)
+
+- URL: https://x.com/0xacb/status/2133157174696202622
+- Metrics (at fetch): bookmark 64, impression 3395, like 78, quote 0, reply 8, repost 10
+
+> Sandboxed AI agents turned the Internet Archive into an offensive proxy 🤯
+>
+> Crazy writeup from Cygient on how agents with restricted network access used "Save Page Now" + public echo services + https://ntfy.sh to execute JS and attack web apps and APIs.
+>
+> Writeup 👇
+
+**Links in post:** https://ntfy.sh
 
 
 ---

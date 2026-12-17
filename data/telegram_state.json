@@ -1,27 +1,27 @@
 {
   "defendor_eng": {
-    "newest_id": 2467,
+    "newest_id": 2471,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 2228,
+    "count": 2232,
     "url": "https://t.me/defendor_eng",
     "preview_url": "https://t.me/s/defendor_eng",
     "title": "Defendor — DeFi Security",
     "first_date_wat": "2025-04-22T08:42:27+01:00",
-    "last_date_wat": "2026-12-15T20:14:36+01:00",
+    "last_date_wat": "2026-12-16T20:06:54+01:00",
     "years": {
       "2025": 833,
-      "2026": 1395
+      "2026": 1399
     },
-    "distinct_writeup_urls": 532,
+    "distinct_writeup_urls": 533,
     "writeup_queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-    "updated": "2026-12-16T06:50:31+01:00",
-    "writeups_fetched": 381,
+    "updated": "2026-12-17T06:44:29+01:00",
+    "writeups_fetched": 382,
     "writeups_failed": 223,
     "writeups_pending": 0,
     "writeups": {
-      "fetched": 381,
+      "fetched": 382,
       "failed": 223,
       "pending": 0,
       "target_this_run": null,
@@ -29,45 +29,45 @@
       "failed_file": "data/telegram_defendor_eng_writeups_failed.jsonl",
       "pending_file": "data/telegram_defendor_eng_writeups_pending.jsonl",
       "queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-      "updated": "2026-12-16T06:53:46+01:00",
-      "note": "381 writeups stored under writeups/telegram-defendor_eng/; 223 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-17T06:48:15+01:00",
+      "note": "382 writeups stored under writeups/telegram-defendor_eng/; 223 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   },
   "dailybountywriteup": {
-    "newest_id": 15050,
+    "newest_id": 15051,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 15038,
+    "count": 15039,
     "url": "https://t.me/dailybountywriteup",
     "preview_url": "https://t.me/s/dailybountywriteup",
     "title": "Daily Bounty Writeups",
     "first_date_wat": "2022-08-22T20:46:34+01:00",
-    "last_date_wat": "2026-12-16T00:44:01+01:00",
+    "last_date_wat": "2026-12-16T15:47:52+01:00",
     "years": {
       "2022": 1225,
       "2023": 3627,
       "2024": 3476,
       "2025": 4011,
-      "2026": 2699
+      "2026": 2700
     },
-    "distinct_writeup_urls": 13259,
+    "distinct_writeup_urls": 13269,
     "writeup_queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-    "updated": "2026-12-16T06:50:31+01:00",
-    "writeups_fetched": 4368,
-    "writeups_failed": 2039,
-    "writeups_pending": 6582,
+    "updated": "2026-12-17T06:44:29+01:00",
+    "writeups_fetched": 4529,
+    "writeups_failed": 2144,
+    "writeups_pending": 6326,
     "writeups": {
-      "fetched": 4368,
-      "failed": 2039,
-      "pending": 6582,
+      "fetched": 4529,
+      "failed": 2144,
+      "pending": 6326,
       "target_this_run": 150,
       "fetched_file": "data/telegram_dailybountywriteup_writeups_fetched.jsonl",
       "failed_file": "data/telegram_dailybountywriteup_writeups_failed.jsonl",
       "pending_file": "data/telegram_dailybountywriteup_writeups_pending.jsonl",
       "queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-      "updated": "2026-12-16T07:10:44+01:00",
-      "note": "4368 writeups stored under writeups/telegram-dailybountywriteup/; 2039 fetch failures recorded; 6582 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-17T07:02:06+01:00",
+      "note": "4529 writeups stored under writeups/telegram-dailybountywriteup/; 2144 fetch failures recorded; 6326 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   }
 }

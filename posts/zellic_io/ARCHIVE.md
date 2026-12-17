@@ -1,11 +1,41 @@
 # @zellic_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 552
-- Conversations/threads: 131
+- Posts in this file: 553
+- Conversations/threads: 132
 - Oldest post captured: 2022-01-27
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · 🤝🤝🤝 https://twitter.com/cognition/status/2133261022601544130
+
+
+### Post — @zellic_io — 2026-12-16 18:08 UTC (2026-12-16 19:08 WAT)
+
+- URL: https://x.com/zellic_io/status/2133262989080019227
+- Metrics (at fetch): bookmark 3, impression 10257, like 183, quote 2, reply 9, retweet 10
+
+> 🤝🤝🤝 https://twitter.com/cognition/status/2133261022601544130
+
+**Links in post:** https://twitter.com/cognition/status/2133261022601544130
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cognition — 2026-12-16 18:00 UTC (2026-12-16 19:00 WAT)
+    
+    - URL: https://x.com/cognition/status/2133261022601544130
+    - Metrics (at fetch): bookmark 217, impression 172329, like 1323, quote 86, reply 107, retweet 127
+    
+    > Cognition is acquiring Zellic and V12.
+    >
+    > We're bringing together the world's best competitive hackers to secure every company's software. [pic.x.com/DZkNQ34vJ7]
+    
+    **Media:**
+    - media `13_2133258998551859200` (details not returned by the API)
+    
 
 
 ---

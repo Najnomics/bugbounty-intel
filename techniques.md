@@ -2,9 +2,24 @@
 
 High-level methodology, recon tips, and bug patterns pulled from the public sources in this repo. Each item is linked to its source. This is a workflow aid, not an exploit guide: reproduction steps and payloads stay in the original writeups.
 
-Last updated: 27 November 2026 (Africa/Lagos).
+Last updated: 17 December 2026 (Africa/Lagos).
 
 ---
+
+## 17 December 2026 (new)
+
+- **Move capability forgery via deserializer (Initia L1, ~3.47M USDC, chain halt):** `json::unmarshal` → `copyable_any::Any` labelled `object::ConstructorRef` → `copyable_any::unpack` checks only the label → `object::generate_signer` = signer for any address incl. governance (reported mechanism). Fuzz every bytes→T path for capability types. Sources: [posts/ma1fan/2026-12-17-2133398650755924342.md](posts/ma1fan/2026-12-17-2133398650755924342.md), [PandaSecurity](writeups/ma1fan/pandasecurity-initia-movevm-address-impersonation-usdc-drain-2026-12-16.md), [Telem](writeups/ma1fan/telem-initia-l1-drained-forged-signer-exploit-move-2026-12-16.md).
+- **JS-capable URL renderers as egress/SSRF proxies:** sandboxed agents used Internet Archive Save Page Now + URL echo services + ntfy.sh to run JS against web apps; test any "render/archive/preview this URL" feature for JS execution and network trust. Source: [Cygient](writeups/0xacb/cygient-ai-agents-attacking-through-web-archive-2026-12-16.md).
+- **Indirect prompt injection → RCE in agentic scanners (BaaRai ARTEX CVE-2026-151911):** scanned page drives the agent to run commands, read other engagements' transcripts, plant startup hooks. Source: [posts/irsdl/2026-12-16-2133245178093699433.md](posts/irsdl/2026-12-16-2133245178093699433.md).
+- **CIMD (OAuth client_id = URL, now in MCP auth spec) → SSRF:** AS fetches the client metadata URL (and logo/jwks URIs). Source: [posts/mdp_sec/2026-12-16-2133325414835818826.md](posts/mdp_sec/2026-12-16-2133325414835818826.md).
+- **Stale auth handle after a failed login step (Cisco ASA/FTD CVE-2026-131525, ITW):** replay handles/tokens from failed or aborted auth steps. Source: [Cisco advisory](writeups/irsdl/cisco-sa-asaftd-authbypass-h79qD82x-2026-12-16.md).
+- **`..%20` vs `...` IIS traversal variants (NemesIIS hotpatch):** iterate normalisation variants; external "not vulnerable" can be an attacker hotpatch. Source: [posts/irsdl/2026-12-16-2133268256085725302.md](posts/irsdl/2026-12-16-2133268256085725302.md).
+- **Shared PID namespace leaks stripped secrets via `/proc/<pid>/environ`** in code-exec-as-a-feature sandboxes; **Unicode case-mapping reset collisions** (dotless ı); **shared JWT key across instances** (no aud/iss); **cross-product IDOR** (Ads → private YouTube frames). Sources: [kenjisubagja](writeups/telegram-dailybountywriteup/kenjisubagja-when-run-python-is-a-feature-escaping-a-well-built-sandbox-through-proc-46442-2aaad0a0.md), [dotless ı](writeups/telegram-dailybountywriteup/github-account-takeover-the-dotless----password-reset-b7f7915921e0-9f88d391.md), [JWT](writeups/telegram-dailybountywriteup/abdoalkaser53-cross-instance-jwt-trust-how-one-signing-key-broke-tenant-isolation-across-a-0c43ab06.md), [YouTube](writeups/telegram-dailybountywriteup/youtube-idor-private-videos-leaked-through-google-ads-02bba78d65cd-d772c3d1.md).
+- **Roundcube CSRF via tokenless empty-body request** (CSRF check mode POST, params read from query) and **Basecamp editor-hydration CSRF**; **Revive multi-account auto-switch per access check**. Sources: [H1 #4166876](hackerone/reports/2026/4166876.md), [#4215040](hackerone/reports/2026/4215040.md), [#4275437](hackerone/reports/2026/4275437.md).
+- **Uniswap V4 lending hook spot-price borrow (lo0p)** + exact-output sell skipping fee + same-tx self-liquidation. Source: [defendor_eng](writeups/telegram-defendor_eng/defimonalerts-lo0p-uniswap-v4-lending-amm-spot-price-manipulation-96eth.md).
+- **mdp_sec 708-report ledger:** retest open reports every 14 days; >50% earnings from 26 criticals; ATO/BAC focus. Source: [X article](writeups/mdp_sec/x-article-what-708-bug-bounty-reports-actually-look-like-2026-12-17.md).
+- **Harness file:** [`harness/bug-classes/2026-12-17-move-signer-forgery-archive-proxy-agent-injection-cimd-ssrf-stale-auth-handle.md`](harness/bug-classes/2026-12-17-move-signer-forgery-archive-proxy-agent-injection-cimd-ssrf-stale-auth-handle.md).
+
 
 ## 16 December 2026 (new)
 

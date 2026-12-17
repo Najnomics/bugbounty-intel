@@ -41,3 +41,7 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 - **Solana governance: any validator could silently erase its delegators' dissenting votes** (`Governance program logic`)
   - post: https://x.com/asymmetric_re/status/2112236410455597403
   - local: `posts/asymmetric_re/2026-10-19-2112236410455597403.md`
+
+## 2026-12-17 run additions
+
+- **X Article "After BN254: Pairings, Proofs and What Comes Next"** (by @u_0x8888, 2026-12-16) — where BN254 pairings are used in production (EIP-196/197, Groth16/PLONK verifiers, EigenLayer BLS, Monad/Commonware, Avalanche Warp, sync committees) and migration options (BLS12-381, lattice/hash-based, leanVM). [verbatim](../writeups/asymmetric_re/x-article-after-bn254-pairings-proofs-and-what-comes-next-2026-12-16.md), posts [`2133279030355153193`](../posts/asymmetric_re/2026-12-16-2133279030355153193.md), [`2133290978136191388`](../posts/asymmetric_re/2026-12-16-2133290978136191388.md).

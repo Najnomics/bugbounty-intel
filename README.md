@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **16 December 2026** (Africa/Lagos).
+Last updated: **17 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,15 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 17 December 2026 highlights
+
+- **X:** +255 new verbatim posts (235 root files; 159 from @mdp_sec): [Initia MoveVM signer forgery, L1 halt (@ma1fan)](posts/ma1fan/2026-12-17-2133398650755924342.md), [Cygient: AI agents using the Internet Archive as an attack proxy (@0xacb)](writeups/0xacb/cygient-ai-agents-attacking-through-web-archive-2026-12-16.md), [BaaRai ARTEX CVE-2026-151911 + NemesIIS `..%20` + Cisco ASA/FTD stale auth handle (@irsdl)](posts/irsdl/2026-12-16-2133245178093699433.md), [mdp_sec 708-report ledger](writeups/mdp_sec/x-article-what-708-bug-bounty-reports-actually-look-like-2026-12-17.md) + [CIMD SSRF lead](posts/mdp_sec/2026-12-16-2133325414835818826.md) + $910 RCE / $3,500 LFI, [After BN254 (@asymmetric_re)](writeups/asymmetric_re/x-article-after-bn254-pairings-proofs-and-what-comes-next-2026-12-16.md), [zkSecurity crypto benchmark](posts/zksecurityXYZ/2026-12-16-2133230783150072280.md), Gemini Titanium launch (@galnagli/@S1r1u5_), Immunefi $50k critical.
+- **Telegram:** +5 messages (defendor_eng 2468–2471, dailybountywriteup 15051) +165 writeups (151 Wayback backlog; pending 6,326): lo0p V4 hook spot-price, FCNY oracle, Kabila stale allowances, PID-namespace `/proc/environ` credential leak, dotless-ı reset ATO, cross-instance JWT key.
+- **HackerOne:** +9 disclosed → 12,860 (Revive Adserver ×7, Roundcube tokenless CSRF #4166876, Basecamp #4215040). **CVE:** cvelistV5 +1,136 new / 3,222 updated → 448,907; NVD +1,013 → 448,786; KEV 1,850; GHSA 38,632; OSV 24,489; ZDI 17,676; P0 260.
+- **Projects:** +2 Zcash (zebra) and +1 Ethereum (Besu JDK-25 C2) advisories. mdpsec.com unchanged (677/153/324).
+- **Harness:** [2026-12-17 bug classes](harness/bug-classes/2026-12-17-move-signer-forgery-archive-proxy-agent-injection-cimd-ssrf-stale-auth-handle.md).
+- **Backfill:** +466 posts — @SLCyberSec cursor **DONE** (→2021-08), @mikio815 → 2025-04-15 (still OPEN).
 
 ## 16 December 2026 highlights
 

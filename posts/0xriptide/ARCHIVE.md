@@ -1,11 +1,113 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 237
-- Conversations/threads: 230
+- Posts in this file: 241
+- Conversations/threads: 234
 - Oldest post captured: 2014-07-21
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @caciquenunez lmao
+
+
+**Context — post being replied to:**
+
+#### Parent post — @caciquenunez — 2026-12-16 11:20 UTC (2026-12-16 12:20 WAT)
+
+- URL: https://x.com/caciquenunez/status/2133160315172835491
+- Metrics (at fetch): bookmark 0, impression 16, like 1, quote 0, reply 1, retweet 0
+
+> @0xriptide it clicks all the time but that’s how I count the reps
+
+
+### Post — @0xriptide — 2026-12-16 11:37 UTC (2026-12-16 12:37 WAT)
+
+- URL: https://x.com/0xriptide/status/2133164512576475209
+- Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 0, retweet 0
+
+> @caciquenunez lmao
+
+
+---
+
+## 2026-12-16 · Reply · @caciquenunez is your shoulder still in one piece?? 💪
+
+
+**Context — post being replied to:**
+
+#### Parent post — @caciquenunez — 2026-12-16 11:11 UTC (2026-12-16 12:11 WAT)
+
+- URL: https://x.com/caciquenunez/status/2133158030657081400
+- Metrics (at fetch): bookmark 0, impression 29, like 1, quote 0, reply 1, retweet 0
+
+> @0xriptide 20 seconds here as well https://t.co/U7rgdTpQg2
+
+**Media:**
+- media `13_2133157984037486592` (details not returned by the API)
+
+
+### Post — @0xriptide — 2026-12-16 11:19 UTC (2026-12-16 12:19 WAT)
+
+- URL: https://x.com/0xriptide/status/2133160102240584167
+- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 1, retweet 0
+
+> @caciquenunez is your shoulder still in one piece?? 💪
+
+
+---
+
+## 2026-12-16 · Reply · @zigtur you can out push any of these anons ser
+
+
+**Context — post being replied to:**
+
+#### Parent post — @zigtur — 2026-12-16 09:50 UTC (2026-12-16 10:50 WAT)
+
+- URL: https://x.com/zigtur/status/2133137674651472252
+- Metrics (at fetch): bookmark 0, impression 255, like 0, quote 0, reply 1, retweet 0
+
+> @0xriptide But sir, I'm not 98 years and 165 days old...
+
+
+### Post — @0xriptide — 2026-12-16 09:54 UTC (2026-12-16 10:54 WAT)
+
+- URL: https://x.com/0xriptide/status/2133138791103971735
+- Metrics (at fetch): bookmark 0, impression 103, like 0, quote 0, reply 0, retweet 0
+
+> @zigtur you can out push any of these anons ser
+
+
+---
+
+## 2026-12-16 · Post · takes 20 seconds
+
+
+### Post — @0xriptide — 2026-12-16 09:49 UTC (2026-12-16 10:49 WAT)
+
+- URL: https://x.com/0xriptide/status/2133137490085314844
+- Metrics (at fetch): bookmark 3, impression 1884, like 33, quote 0, reply 2, retweet 0
+
+> takes 20 seconds
+>
+> no equipment needed
+>
+> what is your excuse today? https://t.co/sOMbyUshHT
+
+**Quoted post (full text):**
+
+    #### Quoted post — @18073623 — 2026-12-15 09:31 UTC (2026-12-15 10:31 WAT)
+    
+    - URL: https://x.com/18073623/status/2132770631900885288
+    - Metrics (at fetch): bookmark 5314, impression 4661802, like 61509, quote 2114, reply 1792, retweet 8436
+    
+    > Congratulations to Bill Kober, who has become the oldest person to perform 25 push ups at the age of 98 years and 165 days old 💪 https://t.co/AMlBhFtweC
+    
+    **Media:**
+    - media `13_2132769643882291200` (details not returned by the API)
+    
 
 
 ---

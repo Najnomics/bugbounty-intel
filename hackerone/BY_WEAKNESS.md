@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12851 reports)
+# HackerOne disclosed reports by weakness (12860 reports)
 
 
 ## Unspecified (1284)
@@ -1288,7 +1288,7 @@
 - [4089063](reports/2026/4089063.md) Dot-segment request canonicalization crosses cache route identity — django — medium —  — 
 - [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
 
-## Information Disclosure (1198)
+## Information Disclosure (1199)
 
 - [231460](reports/2017/231460.md) Open prod Jenkins instance — snapchat — high — $15,000 — Information Disclosure
 - [911606](reports/2021/911606.md) Leaked JFrog Artifactory  username and password exposed on GitHub - https://snapchat.jfrog.io — snapchat — high — $15,000 — Information Disclosure
@@ -2488,6 +2488,7 @@
 - [4206093](reports/2026/4206093.md) Cross-agency advertiser and website name disclosure in XLS reports — revive_adserver — medium —  — Information Disclosure
 - [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
 - [4161226](reports/2026/4161226.md) Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants — nodejs — low —  — Information Disclosure
+- [4260588](reports/2026/4260588.md) Report scope field lists all agencies' websites to advertiser users — revive_adserver — medium —  — Information Disclosure
 
 ## Cross-site Scripting (XSS) - Generic (744)
 
@@ -3236,7 +3237,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (721)
+## Improper Access Control - Generic (724)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3959,6 +3960,9 @@
 - [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
 - [3838598](reports/2026/3838598.md) Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write` — nodejs — low —  — Improper Access Control - Generic
 - [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
+- [4264891](reports/2026/4264891.md) Zone deletion and banner activation permissions not enforced in the API — revive_adserver — medium —  — Improper Access Control - Generic
+- [4275437](reports/2026/4275437.md) Cross-agency entity moves through automatic account switching — revive_adserver — medium —  — Improper Access Control - Generic
+- [4250617](reports/2026/4250617.md) Cross-agency channels can be used in banner delivery rules — revive_adserver — low —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -5361,7 +5365,7 @@
 - [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
 - [3896425](reports/2026/3896425.md) TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication — nodejs — high —  — Improper Authentication - Generic
 
-## Cross-site Scripting (XSS) - Reflected (526)
+## Cross-site Scripting (XSS) - Reflected (527)
 
 - [1549206](reports/2022/1549206.md) Reflected xss in https://sh.reddit.com — reddit — high — $5,000 — Cross-site Scripting (XSS) - Reflected
 - [2352968](reports/2024/2352968.md) Reflected XSS on Pangle Endpoint  — tiktok — high — $5,000 — Cross-site Scripting (XSS) - Reflected
@@ -5889,6 +5893,7 @@
 - [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 - [1051395](reports/2026/1051395.md) Reflected XSS in ImpressCMS 1.4.1 — impresscms — medium —  — Cross-site Scripting (XSS) - Reflected
+- [4249532](reports/2026/4249532.md) Reflected XSS in adlayer invocation colour settings — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 
 ## Uncontrolled Resource Consumption (515)
 
@@ -6888,7 +6893,7 @@
 - [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
 - [3986667](reports/2026/3986667.md) Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ — essity — medium —  — Cross-site Scripting (XSS) - Stored
 
-## Cross-Site Request Forgery (CSRF) (424)
+## Cross-Site Request Forgery (CSRF) (426)
 
 - [1497169](reports/2022/1497169.md) CSRF protection bypass in GitHub Enterprise management console — github — high — $10,000 — Cross-Site Request Forgery (CSRF)
 - [2326194](reports/2024/2326194.md) Argo CD CSRF leads to Kubernetes cluster compromise — ibb — high — $4,660 — Cross-Site Request Forgery (CSRF)
@@ -7314,6 +7319,8 @@
 - [3981932](reports/2026/3981932.md) CSRF in tracker invocation page — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
 - [3882740](reports/2026/3882740.md)  All stored Slack and Teams credentials can be deleted via Management Console CSRF — github — medium —  — Cross-Site Request Forgery (CSRF)
 - [3894647](reports/2026/3894647.md) Tokenless GET request releases held private messages and applies mailbox rules — phpbb — medium —  — Cross-Site Request Forgery (CSRF)
+- [4166876](reports/2026/4166876.md) CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1.7.5 — nextcloud — medium —  — Cross-Site Request Forgery (CSRF)
+- [4215040](reports/2026/4215040.md) Client can make a member trash a whole project they have no access to (zero click) — basecamp — low —  — Cross-Site Request Forgery (CSRF)
 
 ## Privilege Escalation (376)
 
@@ -8671,7 +8678,7 @@
 - [3859000](reports/2026/3859000.md) Formula injection in conversion tracking report export — revive_adserver — medium —  — Code Injection
 - [4193662](reports/2026/4193662.md) Formula injection via entity names in XLS reports — revive_adserver — medium —  — Code Injection
 
-## Insecure Direct Object Reference (IDOR) (298)
+## Insecure Direct Object Reference (IDOR) (299)
 
 - [767770](reports/2022/767770.md) Private objects exposed through project import — gitlab — critical — $20,000 — Insecure Direct Object Reference (IDOR)
 - [743953](reports/2022/743953.md) Steal private objects of other projects via project import — gitlab — critical — $20,000 — Insecure Direct Object Reference (IDOR)
@@ -8971,6 +8978,7 @@
 - [4084889](reports/2026/4084889.md) end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks — nextcloud — low —  — Insecure Direct Object Reference (IDOR)
 - [4205414](reports/2026/4205414.md) customers PII leak on ████████.com from sequential IDOR — essity — high —  — Insecure Direct Object Reference (IDOR)
 - [4172573](reports/2026/4172573.md) In-Game Overlay UI Displays Spoofed Names in Received Game Invites — rockstargames — medium —  — Insecure Direct Object Reference (IDOR)
+- [4247648](reports/2026/4247648.md) Cross-agency tracker access and takeover through tracker-edit.php — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
 
 ## Open Redirect (273)
 
@@ -12953,6 +12961,14 @@
 - [1278050](reports/2021/1278050.md) [CVE-2021-29156 on ForgeRock OpenAm] LDAP Injection in Webfinger Protocol! — deptofdefense — medium —  — LDAP Injection
 - [1278891](reports/2021/1278891.md) [CVE-2021-29156] LDAP Injection at https://██████ — deptofdefense — medium —  — LDAP Injection
 
+## XML Injection (5)
+
+- [845832](reports/2020/845832.md) SVG file upload leads to XML injection — lab45 — low —  — XML Injection
+- [997381](reports/2021/997381.md) XML Injection on https://www.█████████ (███ parameter) — deptofdefense — high —  — XML Injection
+- [1150799](reports/2021/1150799.md) XML Injection / External Service Interaction (HTTP/DNS) On https://█████████.mil — deptofdefense — high —  — XML Injection
+- [4209444](reports/2026/4209444.md) VAST XML injection can replace video playback tracking — revive_adserver — medium —  — XML Injection
+- [4246200](reports/2026/4246200.md) XML injection in VAST delivery of Inline Network Video Ad banners — revive_adserver — medium —  — XML Injection
+
 ## Improper Check or Handling of Exceptional Conditions (5)
 
 - [1542881](reports/2022/1542881.md) curl proceeds with unsafe connections when -K file can't be read — curl — high —  — Improper Check or Handling of Exceptional Conditions
@@ -13025,13 +13041,6 @@
 - [2353237](reports/2024/2353237.md) Infromation Disclosure To Use of Hard-coded Cryptographic Key — reddit — medium —  — Use of Hard-coded Cryptographic Key
 - [1302395](reports/2024/1302395.md) Sauce Labs API key unencrypted in an old commit — rails — medium —  — Use of Hard-coded Cryptographic Key
 - [3295650](reports/2025/3295650.md) Exposure of Hard-coded Private Keys and Credentials in curl Source Repository (CWE-321) — curl — critical —  — Use of Hard-coded Cryptographic Key
-
-## XML Injection (4)
-
-- [845832](reports/2020/845832.md) SVG file upload leads to XML injection — lab45 — low —  — XML Injection
-- [997381](reports/2021/997381.md) XML Injection on https://www.█████████ (███ parameter) — deptofdefense — high —  — XML Injection
-- [1150799](reports/2021/1150799.md) XML Injection / External Service Interaction (HTTP/DNS) On https://█████████.mil — deptofdefense — high —  — XML Injection
-- [4209444](reports/2026/4209444.md) VAST XML injection can replace video playback tracking — revive_adserver — medium —  — XML Injection
 
 ## Improper Handling of URL Encoding (Hex Encoding) (4)
 

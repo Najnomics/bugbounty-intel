@@ -1,11 +1,201 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 362
-- Conversations/threads: 271
+- Posts in this file: 369
+- Conversations/threads: 278
 - Oldest post captured: 2023-12-17
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · I cant imagine anyone who lived through all of internet history sees what we are going through as pr
+
+
+### Post — @lonelysloth_sec — 2026-12-17 01:23 UTC (2026-12-17 02:23 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133372388226301960
+- Metrics (at fetch): bookmark 2, impression 445, like 7, quote 0, reply 1, retweet 0
+
+> I cant imagine anyone who lived through all of internet history sees what we are going through as progress.
+>
+> I hope there is really a way out like they describe.
+>
+> But when people become meat proxies in real life then what do we do?
+>
+> https://t.co/Ozpjh6apeC
+
+
+---
+
+## 2026-12-16 · Reply · Whatever they have will be rediscovered, turn out not to be very significant, but they will noy disc
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @9395312 — 2026-12-11 01:37 UTC (2026-12-11 02:37 WAT)
+
+- URL: https://x.com/9395312/status/2131201792398729497
+- Metrics (at fetch): bookmark 51, impression 21093, like 203, quote 3, reply 9, retweet 11
+
+> To this all I can add is: despite minimal concrete disclosure, if you're a researcher it's actually A LOT: like the Eye of Sauron, all attention is fixed on just a couple conceptual places in cryptography. Someone will independently rediscover this. Probably soon. https://twitter.com/EdFelten/status/2131027907170431122
+
+**Links in post:** https://twitter.com/EdFelten/status/2131027907170431122
+
+**Quoted post** 2131027907170431122: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-16 21:47 UTC (2026-12-16 22:47 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133318009074978971
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, repost 0
+
+> Whatever they have will be rediscovered, turn out not to be very significant, but they will noy disclose what they did find so everyone will keep thinking their discovery hasn’t been reproduced— forever.
+>
+> If people discover something and it *is* significant then there will be panic about the AI secret discoveries being even *more* significant.
+>
+> BTW i think even with zero AI help its likely people will rediscover it soon.
+
+
+---
+
+## 2026-12-16 · Reply · @adam3us And just claims. No real proof of anything.
+
+
+**Context — post being replied to:**
+
+#### Parent post — @213236426 — 2026-12-16 11:11 UTC (2026-12-16 12:11 WAT)
+
+- URL: https://x.com/213236426/status/2133158147241984473
+- Metrics (at fetch): bookmark 134, impression 110145, like 1734, quote 33, reply 87, retweet 225
+
+> of today's crop of AI elliptic curve papers: again the parameters are giga galactic, not of practical use, cross over above 20,000+ bits where it starts to win, otherwise it's enormously worse than even brute force and so useless, of zero practical concern for bitcoin. Of number https://t.co/wbsaU1COsp
+
+**Quoted post** 2133141270600319332: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-16 17:53 UTC (2026-12-16 18:53 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133259260280946890
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 0, retweet 0
+
+> @adam3us And just claims. No real proof of anything.
+
+
+---
+
+## 2026-12-16 · Post · Apparently you can just claim things about cryptography, and people will take you seriously even if 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-16 17:51 UTC (2026-12-16 18:51 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133258786555252880
+- Metrics (at fetch): bookmark 1, impression 793, like 21, quote 0, reply 3, repost 0
+
+> Apparently you can just claim things about cryptography, and people will take you seriously even if you say you dont understand the reason for your own claims — as long as you also claim an AI did it for you.
+>
+> And even Bitcoin core devs will take you seriously.
+>
+> The problem isnt just that algos are galactic.
+>
+> Nobody even know the claim is true.
+>
+> And even if true they are about sci fi computers further away from existence than quantum computers.
+>
+> All we have is an unverified claim about fictional entities.
+
+
+---
+
+## 2026-12-16 · Reply · @marcohextor Instead of democratizing protection against the surveillance state
+
+
+**Context — post being replied to:**
+
+#### Parent post — @marcohextor — 2026-12-16 13:36 UTC (2026-12-16 14:36 WAT)
+
+- URL: https://x.com/marcohextor/status/2133194679877243308
+- Metrics (at fetch): bookmark 2, impression 308, like 6, quote 0, reply 1, retweet 2
+
+> We have been able to infer PINs from videos with OpenCV for over a decade. The only news here is that maybe anyone can one-shot this with an LLM now.
+>
+> Randomised PIN layouts solve this since forever, but neither Apple nor Google ships it on stock phones.
+>
+> Apparently, we'll have https://t.co/oF9YvH3UtE
+
+**Quoted post** 2132995321836052915: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-16 17:32 UTC (2026-12-16 18:32 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133253827096944762
+- Metrics (at fetch): bookmark 0, impression 70, like 1, quote 0, reply 2, retweet 1
+
+> @marcohextor Instead of democratizing protection against the surveillance state
+>
+> We democratized building a surveillance state!
+>
+> Anyone can do it now!
+
+
+---
+
+## 2026-12-16 · Reply · @trentdotsol Isnt that proved already?
+
+
+**Context — post being replied to:**
+
+#### Parent post — @trentdotsol — 2026-12-16 06:55 UTC (2026-12-16 07:55 WAT)
+
+- URL: https://x.com/trentdotsol/status/2133093634404934088
+- Metrics (at fetch): bookmark 0, impression 659, like 8, quote 0, reply 2, retweet 0
+
+> any of the labs working on proving that transformers are exponential on training data and inference compute or nah?
+
+
+### Post — @lonelysloth_sec — 2026-12-16 17:30 UTC (2026-12-16 18:30 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133253480978813339
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 0, retweet 0
+
+> @trentdotsol Isnt that proved already?
+
+
+---
+
+## 2026-12-16 · Reply · @_benkaufman Not even that. These days you can just say you have some AI slop proving the existence 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2779106119 — 2026-12-16 11:51 UTC (2026-12-16 12:51 WAT)
+
+- URL: https://x.com/2779106119/status/2133168097372823731
+- Metrics (at fetch): bookmark 6, impression 7259, like 238, quote 3, reply 19, retweet 16
+
+> Cryptography is an amazing field because you can publish a paper where the title will sound like “we broke ECC” but then you read it and it’s just “well actually this will take even longer than the existing impractical approach but look how scared we had you lmfao” https://t.co/Uw4po2hzzJ
+
+**Quoted post** 2132965867675889980: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @lonelysloth_sec — 2026-12-16 16:57 UTC (2026-12-16 17:57 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133245176575623416
+- Metrics (at fetch): bookmark 0, impression 68, like 0, quote 0, reply 0, retweet 0
+
+> @_benkaufman Not even that. These days you can just say you have some AI slop proving the existence of such a galactic algo.
+>
+> Bc its in practice useless nobody will actually check it.
 
 
 ---
@@ -16,14 +206,26 @@ _Generated 2026-12-16 from the X API (full-archive search + timeline). Every pos
 Tags (automatic): AI-assisted hunting
 
 
-**Context — post being replied to:**
+**Context — conversation root by another account:**
 
-#### Parent post — @2064581678568550400 — 2026-12-15 23:54 UTC (2026-12-16 00:54 WAT)
+#### Root post — @2064581678568550400 — 2026-12-15 23:54 UTC (2026-12-16 00:54 WAT)
 
 - URL: https://x.com/2064581678568550400/status/2132987657844375564
 - Metrics (at fetch): bookmark 205, impression 64113, like 661, quote 19, reply 21, retweet 109
 
-> フィールズ賞受賞者のテレンス・タオが、数日かけて、Claude が「不変部分空間問題」に与えた5ページの反例証明を、35ページの論文に書き広げました。 https://t.co/xBzHYIxr8s
+> フィールズ賞受賞者のテレンス・タオが、数日かけて、Claude が「不変部分空間問題」に与えた5ページの反例証明を、35ページの論文に書き広げました。
+>
+> この否定解は当初わずか5ページで、論証は極めて圧縮され、考え方の説明はほとんどありませんでした。タオは、基本的な戦略を理解するまでに1時間近くかかり、いくつかの細部はまだ完全には追いきれていないと言っています。
+>
+> しかし、彼がしたのは証明を読み解くことだけではありません。
+>
+> 彼は Claude が当初どのようにしてこの証明の道筋を発見したのかを逆算しようとし、数日かけて、探索の過程全体を35ページの論文に書き直し、arXiv にアップロードしたばかりです。
+>
+> この論文の最も特別な点は、仮定から結論へ一直線に推論するだけではなく、証明を探す過程そのものを書き込んでいることです。なぜこの道を選んだのか、なぜ別の道を捨てたのか、さらには通らなかった試みまであえて示しています。
+>
+> タオの挙げた理由は率直です。AI の時代、素の証明はますます容易に得られるようになり、本当に価値があるのは、証明の背後にある動機や思考の過程、そして最終的に通らなかった道のほうだというのです。
+>
+> タオがやろうとしたのは、単に5ページの証明を35ページにすることではなく、AI が書かなかった数学的思考の部分を補い戻すことなのです。
 
 **Media:**
 - media `3_2132987646750461952` (details not returned by the API)
@@ -32,7 +234,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-12-16 05:47 UTC (2026-12-16 06:47 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2133076572517409033
-- Metrics (at fetch): bookmark 0, impression 2, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 218, like 3, quote 0, reply 0, retweet 0
 
 > @Yongongx Whatever Tao writes isn’t Claude’s mathematical thinking.
 >

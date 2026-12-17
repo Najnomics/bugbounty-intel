@@ -4,6 +4,8 @@ _102 advisories, captured 2026-11-11 (WAT), updated 2026-11-26 (WAT) from GitHub
 
 | Published | GHSA | CVE | Severity | Repo | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | [GHSA-7vxv-9632-vrcj](advisories/ghsa-7vxv-9632-vrcj.md) |  | medium | ZcashFoundation/zebra | Unbounded address strings cause quadratic-time Base58 decoding in the lightwalletd gRPC se |
+| 2026-12-16 | [GHSA-mcmq-59xj-4j68](advisories/ghsa-mcmq-59xj-4j68.md) |  | medium | ZcashFoundation/zebra | A JSON-RPC request with nested raw-value keys can overflow a thread's stack and crash zebr |
 | 2026-12-10 | [GHSA-pp38-3hgc-wcc3](advisories/ghsa-pp38-3hgc-wcc3.md) |  | medium | ZcashFoundation/zebra | A peer that floods messages needing no reply can delay a node's other work |
 | 2026-12-10 | [GHSA-65jc-h9m4-f844](advisories/ghsa-65jc-h9m4-f844.md) |  | medium | ZcashFoundation/zebra | A node syncing below a network upgrade bans its honest peers and stalls |
 | 2026-12-10 | [GHSA-65g4-c4v4-9rfq](advisories/ghsa-65g4-c4v4-9rfq.md) |  | high | ZcashFoundation/zebra | Two peers can stop a syncing node at a block they advertise by refusing it with an oversiz |

@@ -1,11 +1,142 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 165
-- Conversations/threads: 122
+- Posts in this file: 170
+- Conversations/threads: 127
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · https://t.co/Ouff5oTGeX
+
+
+### Post — @immunefi — 2026-12-16 15:56 UTC (2026-12-16 16:56 WAT)
+
+- URL: https://x.com/immunefi/status/2133229681604538376
+- Metrics (at fetch): bookmark 0, impression 333, like 1, quote 0, reply 0, retweet 0
+
+> https://t.co/Ouff5oTGeX
+
+
+---
+
+## 2026-12-16 · Post · 4 days left in the @intmaxIO audit competition.
+
+
+### Post — @immunefi — 2026-12-16 15:56 UTC (2026-12-16 16:56 WAT)
+
+- URL: https://x.com/immunefi/status/2133229668497293711
+- Metrics (at fetch): bookmark 5, impression 2070, like 18, quote 0, reply 2, retweet 3
+
+> 4 days left in the @intmaxIO audit competition.
+>
+> ✦ Reward pool: $21,000 in USDC
+> ✦ Closes: Dec 20, 23:00 UTC
+> ✦ No KYC, runnable PoC required
+>
+> Researchers have already sent 880 reports.
+> There's still time to send yours ↓ https://t.co/k52h19pL79
+
+**Quoted post (full text):**
+
+    #### Quoted post — @immunefi — 2026-12-07 10:47 UTC (2026-12-07 11:47 WAT)
+    
+    - URL: https://x.com/immunefi/status/2129890434520633686
+    - Metrics (at fetch): bookmark 41, impression 12505, like 95, quote 4, reply 8, repost 9
+    
+    > The @intmaxIO audit competition is now live 🚀
+    >
+    > 💰 $21,000 in USDC rewards for finding bugs in a payment rollup built on Ethereum.
+    >
+    > In scope: ~28K lines of Rust and Solidity, covering payment channels, encrypted balances, and onchain proof verification.
+    >
+    > Researchers, start hunting ↓
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HY7kD-cbYAAXqoI.png — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-16 · Post · A critical bug in a smart contract could have allowed the direct theft of user funds. owen reported 
+
+
+Tags (automatic): Smart contract / DeFi, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-16 12:56 UTC (2026-12-16 13:56 WAT)
+
+- URL: https://x.com/immunefi/status/2133184375680573553
+- Metrics (at fetch): bookmark 16, impression 5551, like 113, quote 1, reply 3, repost 5
+
+> A critical bug in a smart contract could have allowed the direct theft of user funds. owen reported it and was paid $50,000.
+>
+> owen has 3 paid reports on Immunefi, all in the last 90 days, and now sits 14th on the 90-day leaderboard.
+>
+> Congrats, owen! [pic.x.com/Xq2YA1jjka]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZqX4mGbkAAdPmt.jpg — alt text: "owen scored $50,000, securing a critical smart contract vulnerability. Immunefi."
+
+
+---
+
+## 2026-12-16 · Post · Full episode: https://t.co/rWsQR3UC8K
+
+
+### Post — @immunefi — 2026-12-16 10:45 UTC (2026-12-16 11:45 WAT)
+
+- URL: https://x.com/immunefi/status/2133151443402305666
+- Metrics (at fetch): bookmark 0, impression 442, like 3, quote 0, reply 0, retweet 0
+
+> Full episode: https://t.co/rWsQR3UC8K
+
+**Quoted post (full text):**
+
+    #### Quoted post — @immunefi — 2026-12-08 16:14 UTC (2026-12-08 17:14 WAT)
+    
+    - URL: https://x.com/immunefi/status/2130335097635197121
+    - Metrics (at fetch): bookmark 15, impression 6192, like 48, quote 10, reply 5, repost 6
+    
+    > Quantum rumors, AI labs reporting cryptography weaknesses to the US government, and a warning that BN254 is insecure. If the last two weeks left you unsure what's broken, you're not alone.
+    >
+    > In Immunefi Roundtables Ep. 01, three experts clear the air as we cover:
+    >
+    > ✦ Why the weaknesses reported so far came from AI cryptanalysis and not anything post-quantum-related
+    > ✦ Whether the labs should publish what they found
+    > ✦ Bitcoin's likely path: opt-in post-quantum addresses first, then switching off old signatures
+    > ✦ Whether immutable contracts still make sense, and how to keep the cryptography swappable
+    >
+    > With @aszepieniec and @ThorkilVaerge of @NeptuneCash, and @manel1874 of @QuantumFDN
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2130333888949968896/img/MWVufC9efau3ywP6.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-16 · Post · "I still think the likelihood of one of our cryptographic primitives being undermined is very, very 
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-16 10:45 UTC (2026-12-16 11:45 WAT)
+
+- URL: https://x.com/immunefi/status/2133151431465324550
+- Metrics (at fetch): bookmark 2, impression 2414, like 22, quote 1, reply 3, repost 2
+
+> "I still think the likelihood of one of our cryptographic primitives being undermined is very, very small. But I would estimate it's a little higher than I would have estimated it one year ago."
+>
+> @aszepieniec on why Neptune Cash still wants a backup plan, from Immunefi Roundtables Ep. 01.
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2133151397529124865/img/uIPDLavkc3YNermO.jpg — no alt text provided by author
 
 
 ---

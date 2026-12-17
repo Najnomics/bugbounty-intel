@@ -1,11 +1,173 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 681
-- Conversations/threads: 583
+- Posts in this file: 686
+- Conversations/threads: 588
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @0xc0ffee_ Oh sorry, I think I got it wrong then. I thought they patched the issues in Sept. but kep
+
+
+**Context — post being replied to:**
+
+#### Parent post — @0xc0ffee_ — 2026-12-16 19:05 UTC (2026-12-16 20:05 WAT)
+
+- URL: https://x.com/0xc0ffee_/status/2133277462305931499
+- Metrics (at fetch): bookmark 3, impression 290, like 4, quote 0, reply 1, repost 0
+
+> @irsdl Why _possibly_ crash it when you can gain VPN tunnel access? This one isn't getting the credit it deserves: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+
+**Links in post:** https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+
+
+### Post — @irsdl — 2026-12-16 19:12 UTC (2026-12-16 20:12 WAT)
+
+- URL: https://x.com/irsdl/status/2133279116312854824
+- Metrics (at fetch): bookmark 0, impression 209, like 1, quote 0, reply 0, retweet 0
+
+> @0xc0ffee_ Oh sorry, I think I got it wrong then. I thought they patched the issues in Sept. but kept it quiet to prevent people reversing the patch. Reading it again, it seems like not everything was patched.
+> Nice find!
+
+
+---
+
+## 2026-12-16 · Reply · @lcamtuf Vendors may also need to rethink about the patching process and redesign it. If patches are
+
+
+**Context — post being replied to:**
+
+#### Parent post — @lcamtuf — 2026-12-16 16:36 UTC (2026-12-16 17:36 WAT)
+
+- URL: https://x.com/lcamtuf/status/2133239908261326956
+- Metrics (at fetch): bookmark 9, impression 4968, like 99, quote 0, reply 4, retweet 14
+
+> Constant patching of known vulns has never kept any enterprise secure, a reality that AI is now making impossible to ignore. This is why it's critically important to redouble our patching efforts today
+
+
+### Post — @irsdl — 2026-12-16 19:06 UTC (2026-12-16 20:06 WAT)
+
+- URL: https://x.com/irsdl/status/2133277702224502840
+- Metrics (at fetch): bookmark 0, impression 79, like 0, quote 0, reply 0, retweet 0
+
+> @lcamtuf Vendors may also need to rethink about the patching process and redesign it. If patches are somehow designed to not break things and can be applied with minimal outage, they can be applied as soon as they are out automatically.
+
+
+---
+
+## 2026-12-16 · Post · This is wild but also understandable but also is only going to work once? 😅 https://twitter.com/TheH
+
+
+### Post — @irsdl — 2026-12-16 19:01 UTC (2026-12-16 20:01 WAT)
+
+- URL: https://x.com/irsdl/status/2133276464225333653
+- Metrics (at fetch): bookmark 5, impression 3695, like 11, quote 0, reply 2, retweet 0
+
+> This is wild but also understandable but also is only going to work once? 😅 https://twitter.com/TheHackersNews/status/2133274154493489300
+
+**Links in post:** https://twitter.com/TheHackersNews/status/2133274154493489300
+
+**Quoted post (full text):**
+
+    #### Quoted post — @TheHackersNews — 2026-12-16 18:52 UTC (2026-12-16 19:52 WAT)
+    
+    - URL: https://x.com/TheHackersNews/status/2133274154493489300
+    - Metrics (at fetch): bookmark 281, impression 137582, like 1021, quote 41, reply 47, repost 257
+    
+    > ‼️ BREAKING — Hackers are exploiting a maximum-severity (CVSS 10.0) Cisco VPN flaw in ASA and FTD firewalls that allows remote code execution as root -- no login required.
+    >
+    > Cisco knew about the attacks in November but didn't publicly disclose the flaw until December.
+    >
+    > Full details ↓ https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrpa6GbQAAQexu.jpg — no alt text provided by author
+    
+    **Links in post:** https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+    
+
+
+---
+
+## 2026-12-16 · Reply · @ellishlomo Let's bypass it using ..%20 instead of ... 🫣
+
+
+**Context — post being replied to:**
+
+#### Parent post — @ellishlomo — 2026-12-16 04:51 UTC (2026-12-16 05:51 WAT)
+
+- URL: https://x.com/ellishlomo/status/2133062427012960536
+- Metrics (at fetch): bookmark 56, impression 9123, like 61, quote 0, reply 3, repost 10
+
+> IIS Armageddon, the NemesIIS crew now patches the boxes it owns, a second request uses reflection (binding flags 40) to write -1 into the private static _useLegacyPathHandling in System.AppContextSwitches, so w3wp.exe drops the legacy path handling the "..." traversal depends on and nobody else gets in.
+>
+> The flip is memory only, so a hidden PowerShell loop re-checks every five minutes after any recycle, and your outside scan reports not vulnerable on a server that's already owned, which is why I'd hunt the guard and rebuild rather than kill it and reopen the hole:
+>
+> - nemesiis-local-guard user agent from the server's own IPs or 127.0.0.1
+> - URIs carrying _useLegacyPathHandling or AppContextSwitches
+> - hidden powershell.exe with NEMGUARD, NEMESIIS-EXEC or GzipStream
+> - NEMGUARD-<12 hex> and NEMGUARD-<12 hex>-PREFLIGHT mutexes
+> - C:\Windows\Temp\Chrome-2.exe
+
+
+### Post — @irsdl — 2026-12-16 18:29 UTC (2026-12-16 19:29 WAT)
+
+- URL: https://x.com/irsdl/status/2133268256085725302
+- Metrics (at fetch): bookmark 0, impression 183, like 0, quote 0, reply 0, retweet 0
+
+> @ellishlomo Let's bypass it using ..%20 instead of ... 🫣
+
+
+---
+
+## 2026-12-16 · Post · https://t.co/0cKWD6ZMk7 https://t.co/iXRSV07h5O
+
+
+### Post — @irsdl — 2026-12-16 16:57 UTC (2026-12-16 17:57 WAT)
+
+- URL: https://x.com/irsdl/status/2133245178093699433
+- Metrics (at fetch): bookmark 1, impression 969, like 6, quote 0, reply 0, retweet 0
+
+> https://t.co/0cKWD6ZMk7 https://t.co/iXRSV07h5O
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZrPLh3XsAETss5.jpg — no alt text provided by author
+
+**Quoted post (full text):**
+
+    #### Quoted post — @DailyDarkWeb — 2026-12-16 00:24 UTC (2026-12-16 01:24 WAT)
+    
+    - URL: https://x.com/DailyDarkWeb/status/2132995278001057822
+    - Metrics (at fetch): bookmark 229, impression 27623, like 319, quote 6, reply 19, repost 57
+    
+    > 🚨 CRITICAL FLAW IN BAARAI ARTEX LETS A SCANNED WEBSITE HIJACK THE ATTACKER'S OWN AI AGENT (CVE-2026-151911)
+    >
+    > BaaRai ARTEX, the open-source agentic offensive framework that attackers have used alongside NemesIIS (CVE-2026-142748), has a critical indirect prompt-injection flaw tracked as CVE-2026-151911. A website that ARTEX scans can plant instructions in a page the AI agent fetches, and the agent can then carry them out as commands inside the ARTEX panel container. The website needs no credentials and no access to the ARTEX instance.
+    >
+    > According to BaaRai's security advisory, the commands run with the agent's limited account inside the panel container. That account can still read the transcripts of other engagements stored on the same instance, which can contain test credentials and other secrets, and it can plant persistent startup hooks that run in later tasks for other clients.
+    >
+    > Affected: ARTEX before 0.7.1
+    > Fixed: ARTEX 0.7.1
+    >
+    > The flaw is rated Critical (CVSS 4.0 score 9.4; CVSS 3.1 score 9.6). BaaRai published its advisory and released 0.7.1 on Dec. 1, 2026. In 0.7.1, every task runs in its own disposable sandbox container. The CVE record was published on Dec. 14, and Upwind Security MDR flagged the issue publicly on X on Dec. 15. CISA's enrichment currently lists exploitation as none.
+    >
+    > ⚠️ Analyst Note:
+    > The tool attackers point at defenders is itself exposed to the sites it scans. In principle, a defender-controlled page could make a vulnerable ARTEX agent's actions work against its own operator, exposing secrets from the operator's other engagements. That makes this bug notable, but it is not a reason to set traps: defenders should stick to patching, monitoring and incident response. Anyone running ARTEX for legitimate security testing should upgrade to 0.7.1 or later, and treat earlier instances as potentially exposed if they scanned untrusted sites.
+    >
+    > Sources: BaaRai ARTEX security advisory GHSA-9fqx-7xv3-gj58; BaaRai ARTEX 0.7.1 release notes; NVD
+    > https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58
+    >
+    > #DDW #ARTEX #CVE2026151911 #PromptInjection #AIsecurity #Vulnerability
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZnr5YqXYAA3QgV.jpg — no alt text provided by author
+    
+    **Links in post:** https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58
+    
 
 
 ---

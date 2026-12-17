@@ -1,11 +1,40 @@
 # @PaulosYibelo — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 216
-- Conversations/threads: 206
+- Posts in this file: 217
+- Conversations/threads: 207
 - Oldest post captured: 2015-01-10
-- Newest post captured: 2026-11-23
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @S1r1u5_ !!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @S1r1u5_ — 2026-12-17 03:29 UTC (2026-12-17 04:29 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133404282292715787
+- Metrics (at fetch): bookmark 65, impression 4310, like 160, quote 0, reply 11, repost 9
+
+> if you are a junior in security and worried about your future because of ai, don't be
+>
+> 1. securing a complex company is incredibly hard. knowing where and how to efficiently allocate tokens is a skill in itself. there's no free lunch. i am not handwaving, this comes from our experience red teaming "the" frontier labs and inference providers.
+>
+> 2. i love this analogy from jared: think of the famous hans niemann butt plug allegation, even a single bit of information at the right moment could give a chess player an incredible advantage. you need to be bring that one bit of information, i see this constantly in our team, only few always does incredible stuff in engagement, so develop good taste by really understanding areas of your interest and to multiply that with ai
+>
+> 3. on a broader level, there will always be a race between attackers and defenders if your company is building/having valuable things like tokens. and security isn't something you scan and monitor once and call it a day. it requires constant attention, and whoever does it better has the edge. with open models making attacks easier and more widespread, the demand for defense will only grow, creating more jobs in security.
+
+
+### Post — @PaulosYibelo — 2026-12-17 03:51 UTC (2026-12-17 04:51 WAT)
+
+- URL: https://x.com/PaulosYibelo/status/2133409766051360877
+- Metrics (at fetch): bookmark 0, impression 240, like 1, quote 0, reply 0, retweet 0
+
+> @S1r1u5_ !!
 
 
 ---

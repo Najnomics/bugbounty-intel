@@ -97,3 +97,9 @@ _Auto-maintained from `harness/findings.jsonl`. 3 finding(s). Full verbatim post
 ## 2026-12-12 run additions
 
 - IIS CVE-2026-105519 / ASP.NET CVE-2026-142748 aftermath: Microsoft compromise guidance incl. machine-key rotation ([post](../posts/irsdl/2026-12-11-2131520591517913104.md)); attackers may patch boxes themselves after stealing keys/backdooring ([post](../posts/irsdl/2026-12-11-2131530007734551033.md)); reboot-free patching argument ([post](../posts/irsdl/2026-12-12-2131546187434262983.md)). Harness: post-patch, test for leaked/static machineKey (ViewState) and backdoors.
+
+## 2026-12-17 run additions
+
+- **BaaRai ARTEX CVE-2026-151911** (agentic offensive framework, indirect prompt injection → commands in panel container, cross-engagement transcript read) — [post](../posts/irsdl/2026-12-16-2133245178093699433.md).
+- **NemesIIS hotpatch** (attackers flip `_useLegacyPathHandling` via reflection to lock others out) → irsdl: "bypass it using `..%20` instead of `...`" — [post](../posts/irsdl/2026-12-16-2133268256085725302.md).
+- **Cisco ASA/FTD SSL VPN auth bypass chain (CVE-2026-131525/6/7/9, exploited ITW)** — stale auth handle after rejected password; [post](../posts/irsdl/2026-12-16-2133276464225333653.md), [reply](../posts/irsdl/2026-12-16-2133279116312854824.md); writeups [Cisco advisory](../writeups/irsdl/cisco-sa-asaftd-authbypass-h79qD82x-2026-12-16.md), [THN](../writeups/irsdl/thehackernews-cisco-asa-ftd-actively-exploited-cvss10-2026-12-16.md). Patch-process opinion: [post](../posts/irsdl/2026-12-16-2133277702224502840.md).

@@ -1,11 +1,34 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2299
-- Conversations/threads: 2214
+- Posts in this file: 2300
+- Conversations/threads: 2215
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Reply · @Bobbybill417 @Ledger i still use OG ledger products every day and they work. ledger's most problema
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1847114845763559424 — 2026-12-16 03:09 UTC (2026-12-16 04:09 WAT)
+
+- URL: https://x.com/1847114845763559424/status/2133036724834148727
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 1, retweet 0
+
+> @pcaversaccio @Ledger @pcaversaccio I do value your opinion on this topic. Do you find ledger less safe than they used to be?
+
+
+### Post — @pcaversaccio — 2026-12-16 09:07 UTC (2026-12-16 10:07 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133126744995778954
+- Metrics (at fetch): bookmark 0, impression 65, like 1, quote 0, reply 1, retweet 0
+
+> @Bobbybill417 @Ledger i still use OG ledger products every day and they work. ledger's most problematic "thing" is their leadership, the CEO sucks ass.
 
 
 ---

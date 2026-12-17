@@ -1,11 +1,51 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 177
-- Conversations/threads: 141
+- Posts in this file: 178
+- Conversations/threads: 142
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · "nothing ever happens" believers in shambles (it's me, i was one of them) https://t.co/kWGrO1nAkk
+
+
+### Post — @farazsth98 — 2026-12-16 18:20 UTC (2026-12-16 19:20 WAT)
+
+- URL: https://x.com/farazsth98/status/2133265964930335111
+- Metrics (at fetch): bookmark 0, impression 2113, like 54, quote 0, reply 0, retweet 0
+
+> "nothing ever happens" believers in shambles (it's me, i was one of them) https://t.co/kWGrO1nAkk
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zellic_io — 2026-12-16 18:08 UTC (2026-12-16 19:08 WAT)
+    
+    - URL: https://x.com/zellic_io/status/2133262989080019227
+    - Metrics (at fetch): bookmark 3, impression 10257, like 183, quote 2, reply 9, retweet 10
+    
+    > 🤝🤝🤝 https://twitter.com/cognition/status/2133261022601544130
+    
+    **Links in post:** https://twitter.com/cognition/status/2133261022601544130
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @cognition — 2026-12-16 18:00 UTC (2026-12-16 19:00 WAT)
+        
+        - URL: https://x.com/cognition/status/2133261022601544130
+        - Metrics (at fetch): bookmark 217, impression 172329, like 1323, quote 86, reply 107, retweet 127
+        
+        > Cognition is acquiring Zellic and V12.
+        >
+        > We're bringing together the world's best competitive hackers to secure every company's software. [pic.x.com/DZkNQ34vJ7]
+        
+        **Media:**
+        - media `13_2133258998551859200` (details not returned by the API)
+        
+    
 
 
 ---

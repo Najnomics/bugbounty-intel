@@ -1,11 +1,40 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 168
-- Conversations/threads: 147
+- Posts in this file: 169
+- Conversations/threads: 148
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · AGI started at @zksecurityXYZ https://t.co/US3AuiggUa
+
+
+Tags (automatic): ZK
+
+
+### Post — @kobigurk — 2026-12-17 00:11 UTC (2026-12-17 01:11 WAT)
+
+- URL: https://x.com/kobigurk/status/2133354422344503603
+- Metrics (at fetch): bookmark 0, impression 501, like 9, quote 0, reply 1, retweet 0
+
+> AGI started at @zksecurityXYZ https://t.co/US3AuiggUa
+
+**Quoted post (full text):**
+
+    #### Quoted post — @cryptodavidw — 2026-12-16 21:56 UTC (2026-12-16 22:56 WAT)
+    
+    - URL: https://x.com/cryptodavidw/status/2133320385445707857
+    - Metrics (at fetch): bookmark 1, impression 1687, like 23, quote 1, reply 2, retweet 1
+    
+    > our company bot just started meme'ing out of nowhere https://t.co/lk8S6BUiU5
+    
+    **Media:**
+    - media `3_2133320358262403072` (details not returned by the API)
+    
 
 
 ---

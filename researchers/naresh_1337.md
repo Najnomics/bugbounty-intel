@@ -56,3 +56,7 @@ Profile earnings ($35,538 on 11 Nov 2026) and the "12 reports / 8 criticals" sna
 ## 2026-12-13 run additions
 
 - **Bounty evidence:** confirmed High in an Immunefi audit competition (details undisclosed). [post](../posts/naresh_1337/2026-12-12-2131834676998508601.md).
+
+## 2026-12-17 run additions
+
+- Tooling: Claude artifact widget tailing Immunefi report-status emails (Escalated/Confirmed/Paid) — [post](../posts/naresh_1337/2026-12-16-2133295841615978752.md).

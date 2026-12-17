@@ -1,11 +1,69 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 429
-- Conversations/threads: 377
+- Posts in this file: 431
+- Conversations/threads: 378
 - Oldest post captured: 2015-08-11
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Thread · @rez0__ i don't trust gemini for hacking stuff.. simple things get you flagged, and then you run the
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @rez0__ — 2026-12-16 19:35 UTC (2026-12-16 20:35 WAT)
+
+- URL: https://x.com/rez0__/status/2133284905551372360
+- Metrics (at fetch): bookmark 14, impression 13716, like 250, quote 2, reply 18, retweet 19
+
+> oh look, another model that bug hunters (who have ethically reported 10 million+ bugs in the last few years) can’t use https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
+
+
+### Post — @zseano — 2026-12-16 20:06 UTC (2026-12-16 21:06 WAT)
+
+- URL: https://x.com/zseano/status/2133292649394196710
+- Metrics (at fetch): bookmark 1, impression 1678, like 19, quote 0, reply 2, repost 0
+
+> @rez0__ i don't trust gemini for hacking stuff.. simple things get you flagged, and then you run the risk of losing your account. i'm sure their models are great, but it's too risky imo.
+>
+> (I know people say i should use a diff account. but i shouldn't have to tbh) [pic.x.com/xpGUxLaazU]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZr5xAnWYAAnjrf.png — no alt text provided by author
+
+
+### Thread part 2 — @zseano — 2026-12-16 20:17 UTC (2026-12-16 21:17 WAT)
+
+- URL: https://x.com/zseano/status/2133295509364510737
+- Metrics (at fetch): bookmark 1, impression 461, like 8, quote 0, reply 1, repost 0
+
+> @rez0__ tbh i still wouldn't trust using a diff account with my billing info on it and potentially linking it back to my main. too scared now if anything is randomly flagged if im honest lol
+>
+>  for me codex has always been the best, the team at @OpenAI are good. never had a single problem
 
 
 ---

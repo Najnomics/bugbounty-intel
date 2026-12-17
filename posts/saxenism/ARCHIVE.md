@@ -1,11 +1,41 @@
 # @saxenism — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-16 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1408
-- Conversations/threads: 1022
+- Posts in this file: 1409
+- Conversations/threads: 1023
 - Oldest post captured: 2020-03-15
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-16
+
+
+---
+
+## 2026-12-16 · Post · What do I need to do to get access to this 😭😭 https://twitter.com/galnagli/status/213323377546330977
+
+
+### Post — @saxenism — 2026-12-16 17:32 UTC (2026-12-16 18:32 WAT)
+
+- URL: https://x.com/saxenism/status/2133253883250237815
+- Metrics (at fetch): bookmark 2, impression 1140, like 16, quote 0, reply 2, retweet 0
+
+> What do I need to do to get access to this 😭😭 https://twitter.com/galnagli/status/2133233775463309771
+
+**Links in post:** https://twitter.com/galnagli/status/2133233775463309771
+
+**Quoted post (full text):**
+
+    #### Quoted post — @galnagli — 2026-12-16 16:12 UTC (2026-12-16 17:12 WAT)
+    
+    - URL: https://x.com/galnagli/status/2133233775463309771
+    - Metrics (at fetch): bookmark 152, impression 144230, like 658, quote 21, reply 39, repost 49
+    
+    > Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind.  
+    >
+    > The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. [pic.x.com/IgxOg77rgr]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
+    
 
 
 ---
