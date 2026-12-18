@@ -1,11 +1,143 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 170
-- Conversations/threads: 127
+- Posts in this file: 176
+- Conversations/threads: 130
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · Hacker Pledging Season 3 is closed. Season 4 starts now.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-17 17:11 UTC (2026-12-17 18:11 WAT)
+
+- URL: https://x.com/immunefi/status/2133611016881901602
+- Metrics (at fetch): bookmark 7, impression 2285, like 28, quote 0, reply 5, repost 3
+
+> Hacker Pledging Season 3 is closed. Season 4 starts now.
+>
+> $6.2M+ in bounties were paid during Season 3, against a $3.5M target.
+>
+> About 2.42M IMU in rewards goes to 228 researchers and 41 backers. [pic.x.com/i1Li3jG0RS]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwb6a6bcAA9nZn.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-17 17:11 UTC (2026-12-17 18:11 WAT)
+
+- URL: https://x.com/immunefi/status/2133611029276070366
+- Metrics (at fetch): bookmark 1, impression 378, like 3, quote 0, reply 2, repost 0
+
+> Season 4 is live now and runs 6 months with the same rules:
+>
+> ✦ You pledge IMU on a security researcher
+> ✦ If they're paid a bounty during the season, you can both earn bonus IMU
+> ✦ Your tokens stay in your wallet and you can unpledge any time
+>
+> A pledge only counts if it's in place before the researcher submits, so back someone before they find the bug.
+>
+> Researchers: share your pledge page so backers can find you before your next report ↓
+
+
+### Thread part 3 — @immunefi — 2026-12-17 17:11 UTC (2026-12-17 18:11 WAT)
+
+- URL: https://x.com/immunefi/status/2133611040894324955
+- Metrics (at fetch): bookmark 0, impression 270, like 2, quote 0, reply 0, repost 0
+
+> https://immunefi.com/hacker-pledging/?utm_source=x&utm_medium=social&utm_campaign=hacker-pledging
+
+**Links in post:** https://immunefi.com/hacker-pledging/?utm_source=x&utm_medium=social&utm_campaign=hacker-pledging
+
+
+---
+
+## 2026-12-17 · Post · The Immunefi HQ is already lit up for the holidays, right beside our friends at @TrustSecAudits. Pro
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-17 15:08 UTC (2026-12-17 16:08 WAT)
+
+- URL: https://x.com/immunefi/status/2133580140919791962
+- Metrics (at fetch): bookmark 1, impression 2133, like 30, quote 0, reply 7, repost 3
+
+> The Immunefi HQ is already lit up for the holidays, right beside our friends at @TrustSecAudits. Probably the safest block in town.
+>
+> Merry Ryskmas! [pic.x.com/wpxay57rEV] https://twitter.com/1446424992623828994/status/2133540988618748351
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZv_1KVaUAEOFhx.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/1446424992623828994/status/2133540988618748351
+
+**Quoted post (full text):**
+
+    #### Quoted post — @ryskfinance — 2026-12-17 12:33 UTC (2026-12-17 13:33 WAT)
+    
+    - URL: https://x.com/ryskfinance/status/2133540988618748351
+    - Metrics (at fetch): bookmark 6, impression 6817, like 68, quote 11, reply 51, repost 2
+    
+    > It's Ryskmas, the devs played Santa and shipped a special dark mode edition
+    >
+    > And they also increase the HYPE accumulator cap so it's now open for deposit
+    >
+    > Come hang out at the Christmas HQ to feel the Ryskmas spirit: https://app.rysk.finance/christmas/ [pic.x.com/KrnGH4AOOF]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2133538367715348480/img/U-1s1J8IDiQlHaiV.jpg — no alt text provided by author
+    
+    **Links in post:** https://app.rysk.finance/christmas/
+    
+
+
+---
+
+## 2026-12-17 · Thread · A new Bug Bounty is live!
+
+
+Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-17 13:32 UTC (2026-12-17 14:32 WAT)
+
+- URL: https://x.com/immunefi/status/2133555887285719301
+- Metrics (at fetch): bookmark 32, impression 12748, like 85, quote 1, reply 8, repost 9
+
+> A new Bug Bounty is live!
+>
+> @DeriveXYZ has joined the Immunefi security ecosystem, putting their code in front of thousands of independent researchers.
+>
+> The program covers the Derive protocol, which handles margining and settlement for onchain options, perps and spot.
+>
+> For researchers:
+> ✦ Reward: up to $250,000
+> ✦ Scope: Smart Contract
+> ✦ Live: now, Dec 17
+>
+> Ready?
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZvpxcYboAAl1GR.jpg — alt text: "Immunefi new bug bounty card for Derive, up to $250,000. Three hooded researchers study a glowing options payoff curve on a glass screen."
+
+
+### Thread part 2 — @immunefi — 2026-12-17 13:32 UTC (2026-12-17 14:32 WAT)
+
+- URL: https://x.com/immunefi/status/2133555899478446104
+- Metrics (at fetch): bookmark 0, impression 699, like 7, quote 0, reply 0, repost 0
+
+> Start here:
+> https://immunefi.com/bug-bounty/derive-v3/
+
+**Links in post:** https://immunefi.com/bug-bounty/derive-v3/
 
 
 ---
@@ -1449,9 +1581,9 @@ Tags (automatic): Platform: Immunefi
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1446424992623828994 — 2026-12-03 17:08 UTC (2026-12-03 18:08 WAT)
+    #### Quoted post — @ryskfinance — 2026-12-03 17:08 UTC (2026-12-03 18:08 WAT)
     
-    - URL: https://x.com/1446424992623828994/status/2128536935677178107
+    - URL: https://x.com/ryskfinance/status/2128536935677178107
     - Metrics (at fetch): bookmark 108, impression 47650, like 352, quote 32, reply 53, repost 31
     
     > Introducing the first HYPE Accumulator.

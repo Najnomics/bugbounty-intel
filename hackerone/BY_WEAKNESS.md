@@ -1,7 +1,7 @@
-# HackerOne disclosed reports by weakness (12860 reports)
+# HackerOne disclosed reports by weakness (12864 reports)
 
 
-## Unspecified (1284)
+## Unspecified (1285)
 
 - [1087489](reports/2021/1087489.md) Github access token exposure — shopify — critical — $50,000 — 
 - [1618347](reports/2025/1618347.md) Disclosing  PolicyPageAssetGroup in Private Programs via /graphql `gid://hackerone/PolicyPageAssetGroupsIndex::PolicyPageAssetGroup/{id}` — security — critical — $25,000 — 
@@ -145,6 +145,7 @@
 - [1192470](reports/2021/1192470.md) Clients do not verify server public key — nextcloud — low — $250 — 
 - [838510](reports/2022/838510.md) user can bypass password enforcement when federated sharing is enabled — nextcloud — - — $250 — 
 - [2021684](reports/2023/2021684.md) Issuer not verified from obtained token in user_oidc  — nextcloud — medium — $250 — 
+- [4188849](reports/2026/4188849.md) libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization — filezilla — low — $250 — 
 - [1188128](reports/2021/1188128.md) "urllib" will result to deny of service — ibb — low — $240 — 
 - [104543](reports/2015/104543.md) HTML injection in apps user review  — coinbase — - — $200 — 
 - [411679](reports/2018/411679.md) View Failed Approval and Pending videos other users — chaturbate — low — $200 — 
@@ -3237,7 +3238,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (724)
+## Improper Access Control - Generic (726)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3963,6 +3964,8 @@
 - [4264891](reports/2026/4264891.md) Zone deletion and banner activation permissions not enforced in the API — revive_adserver — medium —  — Improper Access Control - Generic
 - [4275437](reports/2026/4275437.md) Cross-agency entity moves through automatic account switching — revive_adserver — medium —  — Improper Access Control - Generic
 - [4250617](reports/2026/4250617.md) Cross-agency channels can be used in banner delivery rules — revive_adserver — low —  — Improper Access Control - Generic
+- [4322580](reports/2026/4322580.md) Managers without the delete items permission can delete trackers — revive_adserver — none —  — Improper Access Control - Generic
+- [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -6413,7 +6416,7 @@
 - [4131267](reports/2026/4131267.md) HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown — nodejs — high —  — Uncontrolled Resource Consumption
 - [4089663](reports/2026/4089663.md) HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams — nodejs — medium —  — Uncontrolled Resource Consumption
 
-## Cross-site Scripting (XSS) - Stored (477)
+## Cross-site Scripting (XSS) - Stored (478)
 
 - [1212067](reports/2021/1212067.md) Stored XSS in markdown via the DesignReferenceFilter  — gitlab — critical — $16,000 — Cross-site Scripting (XSS) - Stored
 - [1578400](reports/2022/1578400.md) New /add_contacts /remove_contacts quick commands susseptible to XSS from Customer Contact firstname/lastname fields — gitlab — high — $13,950 — Cross-site Scripting (XSS) - Stored
@@ -6892,6 +6895,7 @@
 - [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
 - [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
 - [3986667](reports/2026/3986667.md) Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ — essity — medium —  — Cross-site Scripting (XSS) - Stored
+- [4203838](reports/2026/4203838.md) Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org — wordpress — high —  — Cross-site Scripting (XSS) - Stored
 
 ## Cross-Site Request Forgery (CSRF) (426)
 

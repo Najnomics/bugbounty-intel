@@ -1,6 +1,6 @@
 # Backfill status (X full-archive search)
 
-Updated 2026-12-17 06:59 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
+Updated 2026-12-18 06:57 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
 
 | Handle | Before (d427256) | Now | Oldest captured |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Updated 2026-12-17 06:59 WAT (Africa/Lagos). Counts = verbatim posts per account
 | @ChainLight_io | 150 | 1081 | 2022-11-05 |
 | @NahamSec | 176 | 1226 | 2016-09-01 |
 | @SLCyberSec | – | 1256 | 2021-08-04 |
-| @mikio815 | – | 1259 | 2025-04-15 |
+| @mikio815 | – | 1658 | 2025-02-05 |
 | @saxenism | 651 | 1409 | 2020-03-15 |
 | @trailofbits | 65 | 1475 | 2012-02-13 |
 | @pcaversaccio | 37 | 2300 | 2022-06-13 |
@@ -159,7 +159,7 @@ Each cursor pages backwards with `until_id` = oldest post id already fetched by 
 | tl_lj1nu | 139 | 2022-10-17 | DONE (timeline end reached 2026-12-12) | DONE | `get_users_posts timeline id=775471354170580992 exclude=retweets max_results=25 (resume with pagination_token=next)` |
 | tl_SLCyberSec | 1042 | 2021-08-04 | pagination_token 7140dibdnow9c7btw424c8n9debr7erd5lvtgg88brlte | DONE (2026-12-17: +~235 (2022-10→2021-08); timeline exhausted (next_token absent) -> DONE) | `get_users_posts timeline id=1265567215916593153 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-10-12T13:00Z]` |
 | tl_ipwning | 146 | 2019-04-04 | DONE (timeline end reached 2026-12-12) | DONE | `get_users_posts timeline id=1101876971758247944 exclude=retweets max_results=25 (resume with pagination_token=next)` |
-| tl_mikio815 | 1008 | 2025-04-15 | pagination_token 7140dibdnow9c7btw4e02dgj1s6xtyliugr6kzms8o180 | OPEN | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
+| tl_mikio815 | 1407 | 2025-02-05 | pagination_token 7140dibdnow9c7btw4b38vc9d6kfjmciqf9xbipwi8wmp | OPEN (2026-12-18: +399 new posts, 2025-04-15 → 2025-02-05, 17 timeline pages) | `get_users_posts timeline id=1828355733861343232 exclude=retweets max_results=25 (resume with pagination_token=next) [end_time 2026-11-11T00:00Z]` |
 
 ## Older cursors (passes 1–4, next_token paging) — superseded by pass-5 cursors above
 

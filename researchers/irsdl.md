@@ -103,3 +103,8 @@ _Auto-maintained from `harness/findings.jsonl`. 3 finding(s). Full verbatim post
 - **BaaRai ARTEX CVE-2026-151911** (agentic offensive framework, indirect prompt injection → commands in panel container, cross-engagement transcript read) — [post](../posts/irsdl/2026-12-16-2133245178093699433.md).
 - **NemesIIS hotpatch** (attackers flip `_useLegacyPathHandling` via reflection to lock others out) → irsdl: "bypass it using `..%20` instead of `...`" — [post](../posts/irsdl/2026-12-16-2133268256085725302.md).
 - **Cisco ASA/FTD SSL VPN auth bypass chain (CVE-2026-131525/6/7/9, exploited ITW)** — stale auth handle after rejected password; [post](../posts/irsdl/2026-12-16-2133276464225333653.md), [reply](../posts/irsdl/2026-12-16-2133279116312854824.md); writeups [Cisco advisory](../writeups/irsdl/cisco-sa-asaftd-authbypass-h79qD82x-2026-12-16.md), [THN](../writeups/irsdl/thehackernews-cisco-asa-ftd-actively-exploited-cvss10-2026-12-16.md). Patch-process opinion: [post](../posts/irsdl/2026-12-16-2133277702224502840.md).
+
+## 2026-12-18 run additions
+
+- Reply to @tmrwisunpatched "NemesIIS had an off switch" (sanitization from Microsoft's patch disabled under a specific configuration, restoring the original RCE path; reported, High with preconditions): Microsoft normally does not patch things you can toggle in web.config. [post](../posts/irsdl/2026-12-17-2133613441910702147.md)
+- Local model testing with Strata (speed, accuracy, cyber refusal); quantized models refused at some point in his exploit tests. [post](../posts/irsdl/2026-12-17-2133662908211241295.md)

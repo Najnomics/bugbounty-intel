@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **17 December 2026** (Africa/Lagos).
+Last updated: **18 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,15 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 18 December 2026 highlights
+
+- **X:** +269 new daily verbatim posts + 399 backfill posts (@mikio815 `tl_mikio815` -> 1,658, oldest 2025-02-05; total 28,228): [Cloudflare Workers tenant-isolation break via V8 n-day CVE-2026-85046 + workerd JSG (@S1r1u5_ / LiveOverflow, $10k)](posts/S1r1u5_/2026-12-17-2133597817180656121.md), [MacroView CCTV pre-auth RCE via redirect-without-exit + CGI bypass (@0xacb)](posts/0xacb/2026-12-17-2133575529492074959.md), [Response header injection escalations: bare `\n`, `Clear-Site-Data`, `No-Vary-Search`, NEL, `Content-Encoding` (@garethheyes / PortSwigger)](posts/garethheyes/2026-12-17-2133562065881337993.md), [Gateway/backend trust gap + gift-card purchase race 3-4x + recon pacing (@mdp_sec)](posts/mdp_sec/2026-12-17-2133457167004905740.md), [NemesIIS config off-switch follow-up (@irsdl)](posts/irsdl/2026-12-17-2133613441910702147.md), [ZK compilers considered harmful (@zksecurityXYZ)](writeups/zksecurityXYZ/zksecurity-compilers-considered-harmful-2026-12-17.md). 15 linked writeups saved in full.
+- **Telegram:** +5 messages (`defendor_eng` 2472-2475, `dailybountywriteup` 15052) + 192 writeup files added (188 `dailybountywriteup` [8 RSS + 180 Wayback], 1 `defendor_eng` CertiK + 3 verbatim X posts; pending 6,019): Initia $3.5M `copyable_any` signer forgery, CosmicSignatureV3 12.39 ETH expired-deadline `_extendMainPrizeTime()` drain, S3 pre-signed URL Content-Type JS execution, YouTube cast CSRF ($6k), Instagram "Book" de-anonymisation ($15k), GitHub Actions short-hash collision DoS.
+- **HackerOne:** +4 disclosed -> 12,864 (WordPress Openverse SVG thumbnail proxy stored XSS #4203838 [High], libfilezilla HTTP->HTTPS conn reuse #4188849 [$250], BuddyPress nopriv AJAX disclosure #3934220, Revive #4322580).
+- **CVE / Advisories:** cvelistV5 +788 new / 3,254 updated -> 449,695; NVD +912 -> 449,698; KEV +3 -> 1,853 (Barracuda ESG CVE-2026-151754, Drupal JSON:API CVE-2026-154269, PingAM CVE-2026-133146); GHSA +12 -> 38,644; OSV +5 -> 24,494; ZDI +16 -> 17,692/17,692; P0 260; ExploitDB 47,182; Linux kernel CNA 21,703; Repo advisories +56 -> 246 (php-src 98 incl. 5 critical 2026-12-17, electron 75, wordpress-develop 73). Highlights: Node.js `JSON.parse()` RCE (CVE-2026-143945), Apache Traffic Server smuggling & ACL fail-open (CVE-2026-150577/536/543), ServiceNow AI sandbox escape (CVE-2026-138442).
+- **Projects & @mdp_sec:** 0 new Zcash/Ethereum/Solana advisories since 2026-12-17. mdpsec.com unchanged (677/153/324); HackerOne profile blocked by Cloudflare challenge.
+- **Harness:** [2026-12-18 bug classes](harness/bug-classes/2026-12-18-cloudflare-workers-v8-nday-macroview-auth-bypass-response-header-injection-gateway-trust-gap.md); `h1_harness.py` (+25 findings) and `tg_harness.py` (+434 findings, +286 payloads -> 12,529 total).
 
 ## 17 December 2026 highlights
 

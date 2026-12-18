@@ -1,11 +1,76 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 460
-- Conversations/threads: 402
+- Posts in this file: 463
+- Conversations/threads: 404
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · Senior Devs & Security Researchers who adapted well to AI are winning hard:
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-17 14:28 UTC (2026-12-17 15:28 WAT)
+
+- URL: https://x.com/DevDacian/status/2133570138792468668
+- Metrics (at fetch): bookmark 11, impression 1675, like 44, quote 0, reply 5, repost 3
+
+> Senior Devs & Security Researchers who adapted well to AI are winning hard:
+>
+> ✅ learned everything hard way gaining tons of useful skills, knowledge & intuition
+> ✅ 10-100x more productive leveraging AI
+> ✅ already established position/career/brand/network
+> ✅ less human competition in the future, will never be another generation like us because ⬇️ 
+>
+> In contrast future generations:
+>
+> ❌ shallow learning, speed-run outsource thinking to AI
+> ❌ no depth of technical domain experience, no trained intuition
+> ❌ tik-tok generation very short attention spans
+> ❌ junior roles non-existent, hard to even get career started
+> ❌ useless university degrees, saddled with debt
+
+
+### Thread part 2 — @DevDacian — 2026-12-17 23:55 UTC (2026-12-18 00:55 WAT)
+
+- URL: https://x.com/DevDacian/status/2133712781308547293
+- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
+
+> @savantchat that's the point - they don't lol. it's harder than ever for new market participants to get started on the career ladder as junior roles are far and few
+
+
+---
+
+## 2026-12-17 · Reply · @cmichelio "not to worry friend, your data is safely backed up in our proprietary weights" 😅
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @cmichelio — 2026-12-17 17:31 UTC (2026-12-17 18:31 WAT)
+
+- URL: https://x.com/cmichelio/status/2133616043742416934
+- Metrics (at fetch): bookmark 3, impression 845, like 14, quote 0, reply 1, retweet 1
+
+> "Our data has been backed up by a small number of companies."
+> By the same AI labs and data brokers mentioned in that March 2026 lawsuit? Of course it gets shut down once they're all done downloading.
+> Don't get me wrong, I'm all for open access to knowledge - the cat's out of the bag anyway. I'm just anti companies secretly infringing copyright and pulling up the ladder behind them, while publicly acting all virtuous and having their guardrails lecture me on ethics and what I'm allowed to do.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwbS3RWAAAU44c.jpg — no alt text provided by author
+
+
+### Post — @DevDacian — 2026-12-17 23:31 UTC (2026-12-18 00:31 WAT)
+
+- URL: https://x.com/DevDacian/status/2133706711802556847
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 0, retweet 0
+
+> @cmichelio "not to worry friend, your data is safely backed up in our proprietary weights" 😅
 
 
 ---

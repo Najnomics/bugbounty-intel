@@ -1,11 +1,53 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 241
-- Conversations/threads: 234
+- Posts in this file: 244
+- Conversations/threads: 235
 - Oldest post captured: 2014-07-21
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · I recall bountyhunting on multiple targets with different exploit ideas, but then often having more 
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
+
+
+### Post — @0xriptide — 2026-12-17 10:23 UTC (2026-12-17 11:23 WAT)
+
+- URL: https://x.com/0xriptide/status/2133508347961671751
+- Metrics (at fetch): bookmark 19, impression 3125, like 80, quote 0, reply 10, retweet 3
+
+> I recall bountyhunting on multiple targets with different exploit ideas, but then often having more ideas than time to actually investigate each new lead I would create
+>
+> AI accelerates this process and rewards creativity, yet certainly the intellectual challenge is not at the same level with the advent of AI
+>
+> Pounding your head on the table trying to figure out how to solve a problem is forever gone. This is replaced with deeper creative sessions and increasingly expansive workflows managing agents like a proper maestro at a symphony
+>
+> Is it what you make of it though ... if you choose to lazily delegate your creative mind and thought process to the thinking machine entirely ... i'm not sure what the future holds for you anon, but if you've ever seen a limb after 6 weeks sitting in a cast ... well, you get the idea
+>
+> The New Golden Age of Bug Hunting
+>
+> MAX CRIT
+
+
+### Thread part 2 — @0xriptide — 2026-12-17 13:31 UTC (2026-12-17 14:31 WAT)
+
+- URL: https://x.com/0xriptide/status/2133555587434598714
+- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 0, retweet 0
+
+> @0xmonkeyz great point
+
+
+### Thread part 3 — @0xriptide — 2026-12-17 14:50 UTC (2026-12-17 15:50 WAT)
+
+- URL: https://x.com/0xriptide/status/2133575603832209492
+- Metrics (at fetch): bookmark 0, impression 70, like 0, quote 0, reply 1, retweet 0
+
+> @TheBlockChainer that is where human expertise comes in
 
 
 ---

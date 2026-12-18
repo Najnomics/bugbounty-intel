@@ -1,11 +1,38 @@
 # @deadrosesxyz — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 88
-- Conversations/threads: 75
+- Posts in this file: 89
+- Conversations/threads: 76
 - Oldest post captured: 2023-03-14
-- Newest post captured: 2026-11-27
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @Evan_ss6 @collie_crypto finally, my quant is once again bull-posting LIT
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1336858870736556033 — 2026-12-17 00:50 UTC (2026-12-17 01:50 WAT)
+
+- URL: https://x.com/1336858870736556033/status/2133364128937070883
+- Metrics (at fetch): bookmark 1, impression 5894, like 30, quote 0, reply 8, repost 0
+
+> What do we think? [pic.x.com/rV6sy4lHFm]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZs4XspbYAAj1GY.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZs7XiNa4AEzUG8.jpg — no alt text provided by author
+
+
+### Post — @deadrosesxyz — 2026-12-17 14:09 UTC (2026-12-17 15:09 WAT)
+
+- URL: https://x.com/deadrosesxyz/status/2133565354433724705
+- Metrics (at fetch): bookmark 0, impression 141, like 0, quote 0, reply 0, repost 0
+
+> @Evan_ss6 @collie_crypto finally, my quant is once again bull-posting LIT
 
 
 ---

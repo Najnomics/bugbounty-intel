@@ -60,3 +60,7 @@ Profile earnings ($35,538 on 11 Nov 2026) and the "12 reports / 8 criticals" sna
 ## 2026-12-17 run additions
 
 - Tooling: Claude artifact widget tailing Immunefi report-status emails (Escalated/Confirmed/Paid) — [post](../posts/naresh_1337/2026-12-16-2133295841615978752.md).
+
+## 2026-12-18 run additions
+
+- **Bounty evidence:** "I just found a confirmed bug on @immunefi #immunefitribe" — share link shows severity=critical, status=confirmed, programType=audit-competition. Details undisclosed. [post](../posts/naresh_1337/2026-12-17-2133679264860168557.md) · https://x.com/naresh_1337/status/2133679264860168557

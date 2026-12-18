@@ -7393,6 +7393,117 @@
 - [1434017](reports/2022/1434017.md) Saving Christmas from Grinchy Gods — h1-ctf — critical —  — SQL Injection
 - [1433581](reports/2022/1433581.md) The Return of the Grinch — h1-ctf — critical —  — Information Disclosure
 
+## wordpress (108)
+
+- [221734](reports/2017/221734.md) Administrator(s) Information disclosure via JSON on wordpress.org — wordpress — medium —  — Information Disclosure
+- [224214](reports/2017/224214.md) Lack of Password Confirmation when Changing Password and Email — wordpress — - —  — 
+- [221893](reports/2017/221893.md) XSS in the search bar of mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [222224](reports/2017/222224.md) Stored but [SELF] XSS in mercantile.wordpress.org — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [230435](reports/2017/230435.md) DOM Based XSS In mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
+- [230234](reports/2017/230234.md) [mercantile.wordpress.org] Reflected XSS via AngularJS Template Injection — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [230581](reports/2017/230581.md) Clickjacking wordcamp.org — wordpress — low —  — UI Redressing (Clickjacking)
+- [149589](reports/2017/149589.md) CSRF to add admin [wordpress] — wordpress — - —  — Cross-Site Request Forgery (CSRF)
+- [230232](reports/2017/230232.md) Stored self-XSS in mercantile.wordpress.org checkout — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [204513](reports/2017/204513.md) Infrastructure - Photon - SSRF — wordpress — medium —  — Server-Side Request Forgery (SSRF)
+- [203515](reports/2017/203515.md) Wordpress 4.7.2 - Two XSS in Media Upload when file too large. — wordpress — high —  — Cross-site Scripting (XSS) - Generic
+- [222040](reports/2017/222040.md) Reflected XSS at https://da.wordpress.org/themes/?s= via "s=" parameter  — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [183568](reports/2017/183568.md) [Buddypress] Arbitrary File Deletion through bp_avatar_set — wordpress — high —  — 
+- [258283](reports/2017/258283.md) Clickjacking - https://mercantile.wordpress.org/ — wordpress — low —  — UI Redressing (Clickjacking)
+- [264125](reports/2017/264125.md) Clickjacking mercantile.wordpress.org — wordpress — low —  — UI Redressing (Clickjacking)
+- [263718](reports/2017/263718.md) Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks of same origin frame scripting in general — wordpress — high —  — 
+- [267075](reports/2017/267075.md) Clickjacking irclogs.wordpress.org — wordpress — - —  — UI Redressing (Clickjacking)
+- [222036](reports/2017/222036.md) Missing SSL can leak job token  — wordpress — low —  — Cleartext Transmission of Sensitive Information
+- [277502](reports/2017/277502.md) [BuddyPress 2.9.1] Open Redirect via "wp_http_referer" parameter on "bp-profile-edit" endpoint — wordpress — low —  — Open Redirect
+- [263109](reports/2017/263109.md) Buddypress 2.9.1 - Exceeding the maximum upload size  - XSS leading to potential RCE.  — wordpress — medium —  — 
+- [282176](reports/2017/282176.md) Unauthenticated hidden groups disclosure via Ajax groups search — wordpress — medium —  — Improper Access Control - Generic
+- [224556](reports/2017/224556.md) Self-XSS in WordPress Editor Link Modal — wordpress — low —  — Cross-site Scripting (XSS) - Generic
+- [179920](reports/2017/179920.md) WordPress DB Class, bad implementation of prepare method guides to sqli and information disclosure — wordpress — critical —  — SQL Injection
+- [153093](reports/2017/153093.md) WordPress core  - Denial of Service via Cross Site Request Forgery — wordpress — - —  — Uncontrolled Resource Consumption
+- [220903](reports/2017/220903.md) Authenticated Cross-site Scripting in Template Name — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [187520](reports/2017/187520.md) Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and basic-auth — wordpress — high —  — Cross-Site Request Forgery (CSRF)
+- [278151](reports/2017/278151.md) Content Spoofing @ https://irclogs.wordpress.org/ — wordpress — low —  — Improper Access Control - Generic
+- [250837](reports/2017/250837.md) Stored xss via template injection — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [249759](reports/2017/249759.md) Lack of Sanitization and Insufficient Authentication — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [309714](reports/2018/309714.md) [support.wordcamp.org] - publicly accessible .svn repository — wordpress — none —  — Improper Access Control - Generic
+- [276105](reports/2018/276105.md) Stored XSS in WordPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [282843](reports/2018/282843.md) UnResolved ChangeSet are Visible to Public That also Causes Information Disclosure — wordpress — none —  — Information Disclosure
+- [299112](reports/2018/299112.md) MediaElements XSS — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
+- [309058](reports/2018/309058.md) Open Redirect on the nl.wordpress.net — wordpress — low —  — Open Redirect
+- [295330](reports/2018/295330.md) code.wordpress.net subdomain Takeover — wordpress — medium —  — 
+- [385322](reports/2018/385322.md) Open API For Username enumeration — wordpress — low —  — 
+- [355773](reports/2018/355773.md) XSS on support.wordcamp.org in ajax-quote.php — wordpress — - —  — Cross-site Scripting (XSS) - Reflected
+- [384112](reports/2018/384112.md) xss - reflected — wordpress — low —  — Cross-site Scripting (XSS) - Reflected
+- [273726](reports/2018/273726.md) Information / sensitive data disclosure on some endpoints — wordpress — medium —  — Information Disclosure
+- [223024](reports/2018/223024.md) Clickjacking In jobs.wordpress.net — wordpress — low —  — UI Redressing (Clickjacking)
+- [291878](reports/2018/291878.md) Arbitrary file deletion in wp-core - guides towards RCE and information disclosure — wordpress — critical —  — Path Traversal
+- [240256](reports/2018/240256.md) [mercantile.wordpress.org] Reflected XSS — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [388254](reports/2018/388254.md) Account takeover vulnerability by editor role privileged users/attackers via clickjacking — wordpress — high —  — UI Redressing (Clickjacking)
+- [270060](reports/2018/270060.md) Reflected Swf XSS In ( plugins.svn.wordpress.org ) — wordpress — medium —  — 
+- [221507](reports/2018/221507.md) Multiple stored XSS in WordPress — wordpress — - —  — Cross-site Scripting (XSS) - Stored
+- [404323](reports/2019/404323.md) Logic flaw in the Post creation process allows creating posts with arbitrary types without needing the corresponding nonce — wordpress — high —  — Business Logic Errors
+- [490782](reports/2019/490782.md) Mssing Authorization on Private Message replies (BuddyPress) — wordpress — low —  — Improper Access Control - Generic
+- [487081](reports/2019/487081.md) Stored XSS in Private Message component (BuddyPress) — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
+- [428019](reports/2019/428019.md) CSRF to HTML Injection in Comments — wordpress — high —  — Cross-Site Request Forgery (CSRF)
+- [643908](reports/2019/643908.md) Stored XSS Vulnerability — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [228854](reports/2019/228854.md) WordPress Automatic Update Protocol Does Not Authenticate Updates Provided by the Server — wordpress — high —  — Cryptographic Issues - Generic
+- [592316](reports/2019/592316.md) Stored XSS on byddypress Plug-in via groups name — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [538008](reports/2019/538008.md) Add users to groups who have restricted group invites — wordpress — high —  — Improper Access Control - Generic
+- [659419](reports/2019/659419.md) Reflected XSS on https://make.wordpress.org via 'channel' parameter — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
+- [495515](reports/2019/495515.md) Reflected XSS: Taxonomy Converter via tax parameter — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [682344](reports/2019/682344.md) Parameter tampering : Price Manipulation of Products — wordpress — - —  — Business Logic Errors
+- [298218](reports/2019/298218.md) antispambot does not always escape <, >, &, " and ' — wordpress — low —  — Cross-site Scripting (XSS) - Generic
+- [460911](reports/2019/460911.md) [FG-VD-18-165] Wordpress Cross-Site Scripting Vulnerability Notification II — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [222692](reports/2019/222692.md) plugins.trac.wordpress.org likely vulnerable to Cross Site Tracing (xst), TRACE HTTP method should be disabled — wordpress — - —  — Violation of Secure Design Principles
+- [339483](reports/2019/339483.md) "Bad Protocols Validation" Bypass in "wp_kses_bad_protocol_once" using HTML-encoding without trailing semicolons — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
+- [754352](reports/2019/754352.md) Stored XSS on Wordpress 5.3 via Title Post — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [509930](reports/2020/509930.md) Potential unprivileged Stored XSS through wp_targeted_link_rel — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [205481](reports/2020/205481.md) Wordpress unzip_file path traversal — wordpress — medium —  — Violation of Secure Design Principles
+- [837018](reports/2020/837018.md) Privilege Escalation in BuddyPress core allows Moderate to Administrator  — wordpress — medium —  — 
+- [836187](reports/2020/836187.md) CSRF in Profile Fields allows deleting any field in BuddyPress — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
+- [833782](reports/2020/833782.md) Allow authenticated users can edit, trash,and add new in BuddyPress Emails function — wordpress — medium —  — Privilege Escalation
+- [837256](reports/2020/837256.md) Improper Access Control in Buddypress core allows reply,delete any user's activity — wordpress — medium —  — Improper Access Control - Generic
+- [436928](reports/2020/436928.md) RCE as Admin defeats WordPress hardening and file permissions — wordpress — critical —  — Path Traversal
+- [881918](reports/2020/881918.md) Authenticated Stored Cross-site Scripting in bbPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [914232](reports/2020/914232.md) CSRF on comment post — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
+- [921709](reports/2020/921709.md) Clickjacking on donation page — wordpress — low —  — UI Redressing (Clickjacking)
+- [633231](reports/2020/633231.md) pre-auth Stored XSS in comments via javascript: url when administrator edits user supplied comment — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [497724](reports/2020/497724.md) Stored XSS in Post Preview as Contributor — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [406289](reports/2020/406289.md) Stored XSS on Broken Themes via filename — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [179695](reports/2020/179695.md) XSS via unicode characters in upload filename — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
+- [881855](reports/2020/881855.md) Arbitrary change of blog's background image via CSRF — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
+- [1107282](reports/2021/1107282.md) Privilege Escalation via REST API to Administrator leads to RCE — wordpress — high —  — Privilege Escalation
+- [1095645](reports/2021/1095645.md) Authenticated XXE — wordpress — medium —  — XML External Entities (XXE)
+- [1172852](reports/2023/1172852.md) PII of users can be downloaded from export pages — wordpress — medium —  — Information Disclosure
+- [1238528](reports/2023/1238528.md) wp-embed XSS on Safari — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
+- [1927360](reports/2023/1927360.md) Previously created sessions continue being valid after 2FA activation — wordpress — low —  — Improper Access Control - Generic
+- [2786591](reports/2024/2786591.md) Unauthenticated WordPress Database Repair DoS — wordpress — high —  — Uncontrolled Resource Consumption
+- [2999394](reports/2025/2999394.md) Pivilege escalation of any new user to Keymaster caused by CSRF — wordpress — medium —  — Privilege Escalation
+- [3931771](reports/2026/3931771.md) Author → stored XSS in wp-admin: unescaped sub-size filename from attachment metadata breaks out of the `src` attribute in `get_media_item()` — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
+- [3931777](reports/2026/3931777.md) Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/<id>/finalize` poisoning `_wp_attachment_metadata` — wordpress — critical —  — Path Traversal
+- [3893632](reports/2026/3893632.md) Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations — wordpress — medium —  — Improper Access Control - Generic
+- [4053546](reports/2026/4053546.md) Information Disclosure - Unauthen Leak Private Content — wordpress — medium —  — Information Disclosure
+- [3801107](reports/2026/3801107.md) Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint — wordpress — critical —  — Improper Access Control - Generic
+- [3878399](reports/2026/3878399.md) Large-site Quick Edit reparses a Contributor display name into active HTML — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
+- [3923967](reports/2026/3923967.md) WordPress 7.1 Media Processing Race Enables Persistent PHP File Write and Author-to-RCE — wordpress — high —  — Code Injection
+- [3933198](reports/2026/3933198.md) wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list — wordpress — medium —  — Open Redirect
+- [4043537](reports/2026/4043537.md) CampTix [camptix_private]: the view token is derived from the requester's own IP, so naming any attendee's e-mail unlocks the gated content — wordpress — medium —  — Improper Authentication - Generic
+- [3871816](reports/2026/3871816.md) Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordCamp Reports — wordpress — high —  — Improper Access Control - Generic
+- [3941626](reports/2026/3941626.md) Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order — wordpress — high —  — Improper Access Control - Generic
+- [3942522](reports/2026/3942522.md) wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles — wordpress — high —  — Improper Access Control - Generic
+- [4029867](reports/2026/4029867.md) WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses — wordpress — medium —  — Improper Access Control - Generic
+- [4152553](reports/2026/4152553.md) Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields — wordpress — high —  — Information Disclosure
+- [3460138](reports/2026/3460138.md) Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns — wordpress — - —  — 
+- [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
+- [3863343](reports/2026/3863343.md) DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attacker run JavaScript on the origin via a single crafted link — wordpress — low —  — Cross-site Scripting (XSS) - DOM
+- [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
+- [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
+- [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
+- [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
+- [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
+- [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
+- [4203838](reports/2026/4203838.md) Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
+
 ## rockstargames (107)
 
 - [152013](reports/2017/152013.md) CSRF in 'set.php' via age causes stored XSS on 'get.php' - http://www.rockstargames.com/php/videoplayer_cache/get.php' — rockstargames — medium —  — Cross-Site Request Forgery (CSRF)
@@ -7502,115 +7613,6 @@
 - [1920908](reports/2025/1920908.md) Access to the business emails of Rockstar Support agents through the support platform — rockstargames — low — $550 — Improper Access Control - Generic
 - [1534465](reports/2026/1534465.md) Ticket Trick Attack allows access to ████████' workspaces — rockstargames — high —  — Improper Access Control - Generic
 - [4172573](reports/2026/4172573.md) In-Game Overlay UI Displays Spoofed Names in Received Game Invites — rockstargames — medium —  — Insecure Direct Object Reference (IDOR)
-
-## wordpress (106)
-
-- [221734](reports/2017/221734.md) Administrator(s) Information disclosure via JSON on wordpress.org — wordpress — medium —  — Information Disclosure
-- [224214](reports/2017/224214.md) Lack of Password Confirmation when Changing Password and Email — wordpress — - —  — 
-- [221893](reports/2017/221893.md) XSS in the search bar of mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [222224](reports/2017/222224.md) Stored but [SELF] XSS in mercantile.wordpress.org — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [230435](reports/2017/230435.md) DOM Based XSS In mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
-- [230234](reports/2017/230234.md) [mercantile.wordpress.org] Reflected XSS via AngularJS Template Injection — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [230581](reports/2017/230581.md) Clickjacking wordcamp.org — wordpress — low —  — UI Redressing (Clickjacking)
-- [149589](reports/2017/149589.md) CSRF to add admin [wordpress] — wordpress — - —  — Cross-Site Request Forgery (CSRF)
-- [230232](reports/2017/230232.md) Stored self-XSS in mercantile.wordpress.org checkout — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [204513](reports/2017/204513.md) Infrastructure - Photon - SSRF — wordpress — medium —  — Server-Side Request Forgery (SSRF)
-- [203515](reports/2017/203515.md) Wordpress 4.7.2 - Two XSS in Media Upload when file too large. — wordpress — high —  — Cross-site Scripting (XSS) - Generic
-- [222040](reports/2017/222040.md) Reflected XSS at https://da.wordpress.org/themes/?s= via "s=" parameter  — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [183568](reports/2017/183568.md) [Buddypress] Arbitrary File Deletion through bp_avatar_set — wordpress — high —  — 
-- [258283](reports/2017/258283.md) Clickjacking - https://mercantile.wordpress.org/ — wordpress — low —  — UI Redressing (Clickjacking)
-- [264125](reports/2017/264125.md) Clickjacking mercantile.wordpress.org — wordpress — low —  — UI Redressing (Clickjacking)
-- [263718](reports/2017/263718.md) Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks of same origin frame scripting in general — wordpress — high —  — 
-- [267075](reports/2017/267075.md) Clickjacking irclogs.wordpress.org — wordpress — - —  — UI Redressing (Clickjacking)
-- [222036](reports/2017/222036.md) Missing SSL can leak job token  — wordpress — low —  — Cleartext Transmission of Sensitive Information
-- [277502](reports/2017/277502.md) [BuddyPress 2.9.1] Open Redirect via "wp_http_referer" parameter on "bp-profile-edit" endpoint — wordpress — low —  — Open Redirect
-- [263109](reports/2017/263109.md) Buddypress 2.9.1 - Exceeding the maximum upload size  - XSS leading to potential RCE.  — wordpress — medium —  — 
-- [282176](reports/2017/282176.md) Unauthenticated hidden groups disclosure via Ajax groups search — wordpress — medium —  — Improper Access Control - Generic
-- [224556](reports/2017/224556.md) Self-XSS in WordPress Editor Link Modal — wordpress — low —  — Cross-site Scripting (XSS) - Generic
-- [179920](reports/2017/179920.md) WordPress DB Class, bad implementation of prepare method guides to sqli and information disclosure — wordpress — critical —  — SQL Injection
-- [153093](reports/2017/153093.md) WordPress core  - Denial of Service via Cross Site Request Forgery — wordpress — - —  — Uncontrolled Resource Consumption
-- [220903](reports/2017/220903.md) Authenticated Cross-site Scripting in Template Name — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [187520](reports/2017/187520.md) Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and basic-auth — wordpress — high —  — Cross-Site Request Forgery (CSRF)
-- [278151](reports/2017/278151.md) Content Spoofing @ https://irclogs.wordpress.org/ — wordpress — low —  — Improper Access Control - Generic
-- [250837](reports/2017/250837.md) Stored xss via template injection — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [249759](reports/2017/249759.md) Lack of Sanitization and Insufficient Authentication — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [309714](reports/2018/309714.md) [support.wordcamp.org] - publicly accessible .svn repository — wordpress — none —  — Improper Access Control - Generic
-- [276105](reports/2018/276105.md) Stored XSS in WordPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [282843](reports/2018/282843.md) UnResolved ChangeSet are Visible to Public That also Causes Information Disclosure — wordpress — none —  — Information Disclosure
-- [299112](reports/2018/299112.md) MediaElements XSS — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
-- [309058](reports/2018/309058.md) Open Redirect on the nl.wordpress.net — wordpress — low —  — Open Redirect
-- [295330](reports/2018/295330.md) code.wordpress.net subdomain Takeover — wordpress — medium —  — 
-- [385322](reports/2018/385322.md) Open API For Username enumeration — wordpress — low —  — 
-- [355773](reports/2018/355773.md) XSS on support.wordcamp.org in ajax-quote.php — wordpress — - —  — Cross-site Scripting (XSS) - Reflected
-- [384112](reports/2018/384112.md) xss - reflected — wordpress — low —  — Cross-site Scripting (XSS) - Reflected
-- [273726](reports/2018/273726.md) Information / sensitive data disclosure on some endpoints — wordpress — medium —  — Information Disclosure
-- [223024](reports/2018/223024.md) Clickjacking In jobs.wordpress.net — wordpress — low —  — UI Redressing (Clickjacking)
-- [291878](reports/2018/291878.md) Arbitrary file deletion in wp-core - guides towards RCE and information disclosure — wordpress — critical —  — Path Traversal
-- [240256](reports/2018/240256.md) [mercantile.wordpress.org] Reflected XSS — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [388254](reports/2018/388254.md) Account takeover vulnerability by editor role privileged users/attackers via clickjacking — wordpress — high —  — UI Redressing (Clickjacking)
-- [270060](reports/2018/270060.md) Reflected Swf XSS In ( plugins.svn.wordpress.org ) — wordpress — medium —  — 
-- [221507](reports/2018/221507.md) Multiple stored XSS in WordPress — wordpress — - —  — Cross-site Scripting (XSS) - Stored
-- [404323](reports/2019/404323.md) Logic flaw in the Post creation process allows creating posts with arbitrary types without needing the corresponding nonce — wordpress — high —  — Business Logic Errors
-- [490782](reports/2019/490782.md) Mssing Authorization on Private Message replies (BuddyPress) — wordpress — low —  — Improper Access Control - Generic
-- [487081](reports/2019/487081.md) Stored XSS in Private Message component (BuddyPress) — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
-- [428019](reports/2019/428019.md) CSRF to HTML Injection in Comments — wordpress — high —  — Cross-Site Request Forgery (CSRF)
-- [643908](reports/2019/643908.md) Stored XSS Vulnerability — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [228854](reports/2019/228854.md) WordPress Automatic Update Protocol Does Not Authenticate Updates Provided by the Server — wordpress — high —  — Cryptographic Issues - Generic
-- [592316](reports/2019/592316.md) Stored XSS on byddypress Plug-in via groups name — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [538008](reports/2019/538008.md) Add users to groups who have restricted group invites — wordpress — high —  — Improper Access Control - Generic
-- [659419](reports/2019/659419.md) Reflected XSS on https://make.wordpress.org via 'channel' parameter — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
-- [495515](reports/2019/495515.md) Reflected XSS: Taxonomy Converter via tax parameter — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [682344](reports/2019/682344.md) Parameter tampering : Price Manipulation of Products — wordpress — - —  — Business Logic Errors
-- [298218](reports/2019/298218.md) antispambot does not always escape <, >, &, " and ' — wordpress — low —  — Cross-site Scripting (XSS) - Generic
-- [460911](reports/2019/460911.md) [FG-VD-18-165] Wordpress Cross-Site Scripting Vulnerability Notification II — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [222692](reports/2019/222692.md) plugins.trac.wordpress.org likely vulnerable to Cross Site Tracing (xst), TRACE HTTP method should be disabled — wordpress — - —  — Violation of Secure Design Principles
-- [339483](reports/2019/339483.md) "Bad Protocols Validation" Bypass in "wp_kses_bad_protocol_once" using HTML-encoding without trailing semicolons — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
-- [754352](reports/2019/754352.md) Stored XSS on Wordpress 5.3 via Title Post — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [509930](reports/2020/509930.md) Potential unprivileged Stored XSS through wp_targeted_link_rel — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [205481](reports/2020/205481.md) Wordpress unzip_file path traversal — wordpress — medium —  — Violation of Secure Design Principles
-- [837018](reports/2020/837018.md) Privilege Escalation in BuddyPress core allows Moderate to Administrator  — wordpress — medium —  — 
-- [836187](reports/2020/836187.md) CSRF in Profile Fields allows deleting any field in BuddyPress — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
-- [833782](reports/2020/833782.md) Allow authenticated users can edit, trash,and add new in BuddyPress Emails function — wordpress — medium —  — Privilege Escalation
-- [837256](reports/2020/837256.md) Improper Access Control in Buddypress core allows reply,delete any user's activity — wordpress — medium —  — Improper Access Control - Generic
-- [436928](reports/2020/436928.md) RCE as Admin defeats WordPress hardening and file permissions — wordpress — critical —  — Path Traversal
-- [881918](reports/2020/881918.md) Authenticated Stored Cross-site Scripting in bbPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [914232](reports/2020/914232.md) CSRF on comment post — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
-- [921709](reports/2020/921709.md) Clickjacking on donation page — wordpress — low —  — UI Redressing (Clickjacking)
-- [633231](reports/2020/633231.md) pre-auth Stored XSS in comments via javascript: url when administrator edits user supplied comment — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [497724](reports/2020/497724.md) Stored XSS in Post Preview as Contributor — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [406289](reports/2020/406289.md) Stored XSS on Broken Themes via filename — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [179695](reports/2020/179695.md) XSS via unicode characters in upload filename — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
-- [881855](reports/2020/881855.md) Arbitrary change of blog's background image via CSRF — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
-- [1107282](reports/2021/1107282.md) Privilege Escalation via REST API to Administrator leads to RCE — wordpress — high —  — Privilege Escalation
-- [1095645](reports/2021/1095645.md) Authenticated XXE — wordpress — medium —  — XML External Entities (XXE)
-- [1172852](reports/2023/1172852.md) PII of users can be downloaded from export pages — wordpress — medium —  — Information Disclosure
-- [1238528](reports/2023/1238528.md) wp-embed XSS on Safari — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
-- [1927360](reports/2023/1927360.md) Previously created sessions continue being valid after 2FA activation — wordpress — low —  — Improper Access Control - Generic
-- [2786591](reports/2024/2786591.md) Unauthenticated WordPress Database Repair DoS — wordpress — high —  — Uncontrolled Resource Consumption
-- [2999394](reports/2025/2999394.md) Pivilege escalation of any new user to Keymaster caused by CSRF — wordpress — medium —  — Privilege Escalation
-- [3931771](reports/2026/3931771.md) Author → stored XSS in wp-admin: unescaped sub-size filename from attachment metadata breaks out of the `src` attribute in `get_media_item()` — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
-- [3931777](reports/2026/3931777.md) Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/<id>/finalize` poisoning `_wp_attachment_metadata` — wordpress — critical —  — Path Traversal
-- [3893632](reports/2026/3893632.md) Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations — wordpress — medium —  — Improper Access Control - Generic
-- [4053546](reports/2026/4053546.md) Information Disclosure - Unauthen Leak Private Content — wordpress — medium —  — Information Disclosure
-- [3801107](reports/2026/3801107.md) Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint — wordpress — critical —  — Improper Access Control - Generic
-- [3878399](reports/2026/3878399.md) Large-site Quick Edit reparses a Contributor display name into active HTML — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
-- [3923967](reports/2026/3923967.md) WordPress 7.1 Media Processing Race Enables Persistent PHP File Write and Author-to-RCE — wordpress — high —  — Code Injection
-- [3933198](reports/2026/3933198.md) wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list — wordpress — medium —  — Open Redirect
-- [4043537](reports/2026/4043537.md) CampTix [camptix_private]: the view token is derived from the requester's own IP, so naming any attendee's e-mail unlocks the gated content — wordpress — medium —  — Improper Authentication - Generic
-- [3871816](reports/2026/3871816.md) Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordCamp Reports — wordpress — high —  — Improper Access Control - Generic
-- [3941626](reports/2026/3941626.md) Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order — wordpress — high —  — Improper Access Control - Generic
-- [3942522](reports/2026/3942522.md) wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles — wordpress — high —  — Improper Access Control - Generic
-- [4029867](reports/2026/4029867.md) WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses — wordpress — medium —  — Improper Access Control - Generic
-- [4152553](reports/2026/4152553.md) Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields — wordpress — high —  — Information Disclosure
-- [3460138](reports/2026/3460138.md) Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns — wordpress — - —  — 
-- [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
-- [3863343](reports/2026/3863343.md) DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attacker run JavaScript on the origin via a single crafted link — wordpress — low —  — Cross-site Scripting (XSS) - DOM
-- [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
-- [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
-- [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
-- [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
-- [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
-- [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
 
 ## ui (98)
 
@@ -8009,7 +8011,7 @@
 - [2041007](reports/2023/2041007.md) Cross-Site Request Forgery  — owncloud — high —  — Cross-Site Request Forgery (CSRF)
 - [2337427](reports/2024/2337427.md) Authentication Bypass with usage of PreSignedURL — owncloud — high — $2,000 — Improper Access Control - Generic
 
-## revive_adserver (93)
+## revive_adserver (94)
 
 - [176116](reports/2017/176116.md) Weak Forgot Password implementation — revive_adserver — low —  — Improper Authentication - Generic
 - [173501](reports/2017/173501.md) Stored XSS on Admin Access Page - Email field — revive_adserver — high —  — Cross-site Scripting (XSS) - Generic
@@ -8104,6 +8106,7 @@
 - [4260588](reports/2026/4260588.md) Report scope field lists all agencies' websites to advertiser users — revive_adserver — medium —  — Information Disclosure
 - [4275437](reports/2026/4275437.md) Cross-agency entity moves through automatic account switching — revive_adserver — medium —  — Improper Access Control - Generic
 - [4250617](reports/2026/4250617.md) Cross-agency channels can be used in banner delivery rules — revive_adserver — low —  — Improper Access Control - Generic
+- [4322580](reports/2026/4322580.md) Managers without the delete items permission can delete trackers — revive_adserver — none —  — Improper Access Control - Generic
 
 ## concretecms (87)
 
@@ -13673,6 +13676,11 @@
 - [672487](reports/2020/672487.md) Business Logic Flaw - A non premium user can change/update retailers to get cashback on all the retailers associated with Curve — curve — medium —  — Business Logic Errors
 - [902733](reports/2020/902733.md) Sensitive Info Leak - An Attacker Can Retrieve All the Users Mobile Numbers at https://website-api.production.curve.app/api/waitlist/us — curve — medium —  — Cleartext Transmission of Sensitive Information
 
+## filezilla (2)
+
+- [798301](reports/2020/798301.md) FileZilla 3.46.3 - 'Scale factor' Buffer Overflow — filezilla — low — $250 — Classic Buffer Overflow
+- [4188849](reports/2026/4188849.md) libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization — filezilla — low — $250 — 
+
 ## insulet_corporation (2)
 
 - [874482](reports/2021/874482.md) Subdomain Takeover due to unclaimed domain pointing to Acquia Cloud — insulet_corporation — high —  — Misconfiguration
@@ -13810,10 +13818,6 @@
 ## figma (1)
 
 - [996141](reports/2020/996141.md) Race condition while removing the love react in community files. — figma — low — $150 — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
-
-## filezilla (1)
-
-- [798301](reports/2020/798301.md) FileZilla 3.46.3 - 'Scale factor' Buffer Overflow — filezilla — low — $250 — Classic Buffer Overflow
 
 ## blockfi (1)
 

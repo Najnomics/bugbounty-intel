@@ -1,11 +1,38 @@
 # @albinowax — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 353
-- Conversations/threads: 314
+- Posts in this file: 354
+- Conversations/threads: 315
 - Oldest post captured: 2011-03-08
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · I'm honoured to announce I've been awarded Practitioner of the Year in the Red Teamer / Offensive Op
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @albinowax — 2026-12-17 14:03 UTC (2026-12-17 15:03 WAT)
+
+- URL: https://x.com/albinowax/status/2133563718654931223
+- Metrics (at fetch): bookmark 4, impression 4403, like 132, quote 0, reply 10, repost 8
+
+> I'm honoured to announce I've been awarded Practitioner of the Year in the Red Teamer / Offensive Operator category at the @SANSInstitute Difference Maker Awards 2026!
+>
+> I'd like to thank @PortSwigger and @DafyddStuttard for giving me the opportunity and belief to do this kind of large-scale research, and my colleagues for supporting me whenever I need a new @Burp_Suite feature to get the job done. I'd also like to thank everyone in the community for sharing their ideas and enthusiasm and inspiring both me the next generation of researchers
+>
+> What keeps me excited about research after 17 years is the belief in the unknown - that there’s always more to discover and that anything can be hacked if you go hard enough. Even today, while AI turns eerything upside down, that belief holds true.
+>
+> It means a lot to have that work recognised. Thank you!
+>
+> #DifferenceMakers #SANSDMA
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZvwn_qXQAAA9J9.jpg — no alt text provided by author
 
 
 ---

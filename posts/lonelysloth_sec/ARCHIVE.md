@@ -1,11 +1,129 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 369
-- Conversations/threads: 278
+- Posts in this file: 372
+- Conversations/threads: 280
 - Oldest post captured: 2023-12-17
 - Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · Life’s but a walking shadow, a poor player,
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-17 20:47 UTC (2026-12-17 21:47 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133665346997666085
+- Metrics (at fetch): bookmark 1, impression 277, like 3, quote 0, reply 0, retweet 0
+
+> Life’s but a walking shadow, a poor player,
+> That struts and frets his hour upon the stage,
+> And then is heard no more. It is a tale
+> Told by an idiot, full of sound and fury,
+> Signifying nothing.
+>
+> Macbeth, about AI. https://twitter.com/tfrab/status/2133473180723683469
+
+**Links in post:** https://twitter.com/tfrab/status/2133473180723683469
+
+**Quoted post (full text):**
+
+    #### Quoted post — @470496803 — 2026-12-17 08:03 UTC (2026-12-17 09:03 WAT)
+    
+    - URL: https://x.com/470496803/status/2133473180723683469
+    - Metrics (at fetch): bookmark 74, impression 9739, like 733, quote 6, reply 3, retweet 120
+    
+    > "writing is communication. it's a way to sync up your brain with someone else's. sending someone AI output doesn't do that. when you produce a bunch of ai text and sign your name to it, it just makes text from you less valuable. reading it won't help me understand your thoughts" [pic.x.com/WS3jvzEluY] https://twitter.com/i/status/2133314850537242880
+    
+    **Media:**
+    - media `3_2133473141833830400` (details not returned by the API)
+    
+    **Links in post:** https://twitter.com/i/status/2133314850537242880
+    
+    **Quoted post** 2133314850537242880: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-17 · Thread · This is something that should be obvious — and that ancient philosophers knew very well.
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @lonelysloth_sec — 2026-12-17 18:35 UTC (2026-12-17 19:35 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133632269235740867
+- Metrics (at fetch): bookmark 4, impression 461, like 9, quote 0, reply 1, retweet 1
+
+> This is something that should be obvious — and that ancient philosophers knew very well.
+>
+> Understanding something means modifying your own being to match an external reality.
+>
+> Human understanding is deepest when it is about *other humans*.
+>
+> Live long enough with someone and both your brains literally change to become in part mirrors of each other’s.
+>
+> Writing is supposed to allow that to take place even at a distance and across time.
+>
+> You dont read poetry from centuries ago because it’s amusing.
+>
+> You read it to commune with a part of mankind that has been physically dead for centuries. And it maybe even fun to do so.
+>
+> What do you commune with when you read randomly generated plausible text?
+>
+> What an award winning piece of AI fiction connects you with?
+>
+> It does the opposite. It doesn’t expand your soul towards other humans and more of the universe.
+>
+> It creates walls between you and other humans — and the universe in general.
+
+**Links in post:** https://twitter.com/tfrab/status/2133473180723683469
+
+**Quoted post (full text):**
+
+    #### Quoted post — @470496803 — 2026-12-17 08:03 UTC (2026-12-17 09:03 WAT)
+    
+    - URL: https://x.com/470496803/status/2133473180723683469
+    - Metrics (at fetch): bookmark 74, impression 9739, like 733, quote 6, reply 3, retweet 120
+    
+    > "writing is communication. it's a way to sync up your brain with someone else's. sending someone AI output doesn't do that. when you produce a bunch of ai text and sign your name to it, it just makes text from you less valuable. reading it won't help me understand your thoughts" [pic.x.com/WS3jvzEluY] https://twitter.com/i/status/2133314850537242880
+    
+    **Media:**
+    - media `3_2133473141833830400` (details not returned by the API)
+    
+    **Links in post:** https://twitter.com/i/status/2133314850537242880
+    
+    **Quoted post** 2133314850537242880: not readable via the API (deleted, private, or withheld).
+    
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-12-17 18:56 UTC (2026-12-17 19:56 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2133637399960002810
+- Metrics (at fetch): bookmark 0, impression 59, like 1, quote 0, reply 1, retweet 0
+
+> How would you do that? Based only on existing texts?
+>
+> Whatever else you’re putting in that seems like Shakespeare is statistical inference.
+>
+> It adds no information only more of the same.
+>
+> You can translate into more modern English, and add some footnotes. But we already have thousands of pages written about each line written by Shakespeare.
+>
+> The best the LLM can do is compress.
+>
+> If you are using LLM to help you compress your writing, then it might indeed be helping connect with reality.
+>
+> If you’re just expanding a small prompt or a few lines of text into several pages then its doing the opposite.
+>
+> If you expand a huge text from a tiny prompt. And reader compressed back it into a summary. All you did is add lots of loss to the communication
 
 
 ---
@@ -637,9 +755,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @63955255 — 2026-12-10 15:06 UTC (2026-12-10 16:06 WAT)
+#### Root post — @StefanoGogioso — 2026-12-10 15:06 UTC (2026-12-10 16:06 WAT)
 
-- URL: https://x.com/63955255/status/2131042973202952231
+- URL: https://x.com/StefanoGogioso/status/2131042973202952231
 - Metrics (at fetch): bookmark 1, impression 632, like 2, quote 0, reply 3, retweet 0
 
 > Landscape of sustained compute rate to break a given ECC security parameter in a given amount of time.

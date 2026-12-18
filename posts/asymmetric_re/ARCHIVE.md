@@ -1,11 +1,66 @@
 # @asymmetric_re — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 147
-- Conversations/threads: 75
+- Posts in this file: 150
+- Conversations/threads: 76
 - Oldest post captured: 2024-01-29
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · Is post-quantum all over your feed lately, but you’re not sure where to start?
+
+
+### Post — @asymmetric_re — 2026-12-17 16:33 UTC (2026-12-17 17:33 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2133601410986229966
+- Metrics (at fetch): bookmark 4, impression 1108, like 20, quote 3, reply 1, retweet 2
+
+> Is post-quantum all over your feed lately, but you’re not sure where to start?
+>
+> Lead Security Engineer Magnus Woodgate (@u_0x8888) explains what happened and breaks down steps your team can take from today onward. [pic.x.com/LnK9imtsG0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwQ4aSbEAEbXcy.jpg — no alt text provided by author
+
+
+### Thread part 2 — @asymmetric_re — 2026-12-17 16:33 UTC (2026-12-17 17:33 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2133601414010257528
+- Metrics (at fetch): bookmark 1, impression 157, like 4, quote 0, reply 1, retweet 0
+
+> https://asymmetric.com/blog/keep-calm-do-inventory-a-practical-guide-to-post-quantum-readiness/
+
+**Links in post:** https://asymmetric.com/blog/keep-calm-do-inventory-a-practical-guide-to-post-quantum-readiness/
+
+
+### Thread part 3 — @asymmetric_re — 2026-12-17 16:33 UTC (2026-12-17 17:33 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2133601415197294641
+- Metrics (at fetch): bookmark 0, impression 141, like 2, quote 0, reply 0, retweet 0
+
+> For more from Magnus, check out his recent talk at DSS in Mumbai:
+> https://x.com/u_0x8888/status/2128438455206072451
+
+**Links in post:** https://x.com/u_0x8888/status/2128438455206072451
+
+**Quoted post (full text):**
+
+    #### Quoted post — @u_0x8888 — 2026-12-03 10:37 UTC (2026-12-03 11:37 WAT)
+    
+    - URL: https://x.com/u_0x8888/status/2128438455206072451
+    - Metrics (at fetch): bookmark 2, impression 731, like 9, quote 1, reply 0, repost 3
+    
+    > With all the recent crypto scares, a lot of people are taking a fresh look at hash-based PQC.
+    >
+    > Here's my talk at DSS this year on reviewing SLH-DSA (and JARDIN), covering what security practitioners should watch for in Ethereum's PQC migration and elsewhere:
+    >
+    > https://www.youtube.com/watch?v=m6GAHXkNEs8
+    
+    **Links in post:** https://www.youtube.com/watch?v=m6GAHXkNEs8
+    
 
 
 ---

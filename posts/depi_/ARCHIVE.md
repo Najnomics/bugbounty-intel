@@ -1,11 +1,57 @@
 # @depi_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 19
-- Conversations/threads: 14
+- Posts in this file: 21
+- Conversations/threads: 16
 - Oldest post captured: 2026-11-11
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · Supply chain hackers when they briefly step away from their terminals. (Surprisingly normal. Mostly.
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @depi_ — 2026-12-17 15:07 UTC (2026-12-17 16:07 WAT)
+
+- URL: https://x.com/depi_/status/2133579870571467204
+- Metrics (at fetch): bookmark 2, impression 408, like 11, quote 0, reply 1, repost 4
+
+> Supply chain hackers when they briefly step away from their terminals. (Surprisingly normal. Mostly.) 👾
+>
+> Behind the Codex research and broken GitHub workflows, it’s just this crew. More weird attack paths coming in 2027. 💙
+>
+> Wildest supply chain bug you saw this year? 👇 [pic.x.com/JF6Rbydxcq]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZv-uHfXsAE42mX.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-17 · Post · Supply chain hackers when they briefly step away from their terminals. (Surprisingly normal. Mostly.
+
+
+Tags (automatic): Dependency confusion / supply chain
+
+
+### Post — @depi_ — 2026-12-17 15:05 UTC (2026-12-17 16:05 WAT)
+
+- URL: https://x.com/depi_/status/2133579307494818135
+- Metrics (at fetch): bookmark 0, impression 121, like 4, quote 1, reply 0, repost 2
+
+> Supply chain hackers when they briefly step away from their terminals. (Surprisingly normal. Mostly.) 👾
+>
+> Behind the Codex research and broken GitHub workflows, it’s just this crew. More weird attack paths coming in 2027. 💙
+>
+> Wildest supply chain bug you saw this year? 👇 [pic.x.com/aXLx7YxAey]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZv-uHfXsAE42mX.jpg — no alt text provided by author
 
 
 ---

@@ -1,11 +1,41 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 242
-- Conversations/threads: 199
+- Posts in this file: 244
+- Conversations/threads: 200
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · Pre-auth Remote Code Execution in MacroView CCTV devices.
+
+
+Tags (automatic): Auth bypass, RCE
+
+
+### Post — @0xacb — 2026-12-17 14:50 UTC (2026-12-17 15:50 WAT)
+
+- URL: https://x.com/0xacb/status/2133575529492074959
+- Metrics (at fetch): bookmark 4, impression 827, like 9, quote 0, reply 1, retweet 0
+
+> Pre-auth Remote Code Execution in MacroView CCTV devices.
+>
+> It was achieved by chaining multiple vulnerabilities. A cool authentication bypass + two post-auth flaws leading to RCE.
+>
+> Writeup 👇
+
+
+### Thread part 2 — @0xacb — 2026-12-17 14:50 UTC (2026-12-17 15:50 WAT)
+
+- URL: https://x.com/0xacb/status/2133575531442381037
+- Metrics (at fetch): bookmark 2, impression 205, like 0, quote 0, reply 0, retweet 0
+
+> https://ssd-disclosure.com/macroview-pre-auth-rce/
+
+**Links in post:** https://ssd-disclosure.com/macroview-pre-auth-rce/
 
 
 ---

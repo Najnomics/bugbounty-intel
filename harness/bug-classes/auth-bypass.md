@@ -105,3 +105,7 @@ for shape in api_shapes:
 - See `harness/findings.jsonl` records with bug_class containing "Auth bypass" / "path normalisation".
 
 - 2026-11-16: see [2026-11-16 check-specs](2026-11-16-mcp-open-data-rpc-tracer-logs.md)
+## Added 2026-12-18
+
+- Auth guard that redirects but never exits: an included `login_timeout.php` destroys the session and prints a JS redirect, yet the script keeps running; non-browser clients (curl/Burp, redirects not followed) get the protected page. Compare bodies of redirecting responses; grep guards for redirect without `exit`/`die`. Source: MacroView pre-auth RCE, [SSD writeup](../../writeups/0xacb/ssd-macroview-pre-auth-rce-2026-12-17.md).
+- Gateway↔backend trust gap: backend reachable directly trusts identity headers the gateway injects (`X-User-Id`, `X-Forwarded-User`, …); new agent/MCP wrappers added without the auth boundary. Source: [@mdp_sec](../../posts/mdp_sec/2026-12-17-2133457167004905740.md). Details: [2026-12-18 daily](2026-12-18-cloudflare-workers-v8-nday-macroview-auth-bypass-response-header-injection-gateway-trust-gap.md).

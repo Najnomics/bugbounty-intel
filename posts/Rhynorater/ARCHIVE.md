@@ -1,11 +1,54 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 460
-- Conversations/threads: 354
+- Posts in this file: 462
+- Conversations/threads: 356
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @thsottiaux Codex feedback from the ethical hacker community:
+
+
+### Post — @Rhynorater — 2026-12-17 15:19 UTC (2026-12-17 16:19 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133582867280380249
+- Metrics (at fetch): bookmark 9, impression 4852, like 68, quote 0, reply 7, retweet 2
+
+> @thsottiaux Codex feedback from the ethical hacker community:
+> * since y'all removed the alias for daybreak blue from the model selector, we lost access to /btw for daybreak sessions
+> * we have to periodically reauth with physical key to prevent frequent cyber security blocks
+
+
+---
+
+## 2026-12-17 · Reply · @benln @bot I use it to assist with my ethical hacking workflows!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @benln — 2026-12-17 14:11 UTC (2026-12-17 15:11 WAT)
+
+- URL: https://x.com/benln/status/2133565643983065583
+- Metrics (at fetch): bookmark 249, impression 171676, like 2634, quote 14, reply 1894, repost 65
+
+> Sending out a few @bot plushies as holiday gifts
+>
+> Reply with your favorite Bot use case, I'll pick a few and DM you [pic.x.com/z0szz4E0iF]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZvxwajakAAtQFU.png — no alt text provided by author
+
+
+### Post — @Rhynorater — 2026-12-17 15:07 UTC (2026-12-17 16:07 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133579782721880261
+- Metrics (at fetch): bookmark 0, impression 214, like 0, quote 0, reply 0, repost 0
+
+> @benln @bot I use it to assist with my ethical hacking workflows!
 
 
 ---
@@ -165,10 +208,10 @@ Tags (automatic): AI-assisted hunting
     
     > Today we are announcing our new frontier cyber defense mode, Gemini Titanium. This is the world's most capable cyber model and a big leap. 
     >
-    > We are making it available to cyber defenders through out Fairwind program. https://t.co/YbANU8RgNh
+    > We are making it available to cyber defenders through out Fairwind program. [pic.x.com/YbANU8RgNh]
     
     **Media:**
-    - media `3_2133236652466462720` (details not returned by the API)
+    - photo: https://pbs.twimg.com/media/HZrHbtwbYAA4_Hb.jpg — no alt text provided by author
     
 
 

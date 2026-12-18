@@ -1,11 +1,35 @@
 # @zksecurityXYZ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 492
-- Conversations/threads: 401
+- Posts in this file: 493
+- Conversations/threads: 402
 - Oldest post captured: 2023-05-16
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · New on the blog: Compilers considered harmful unless they come with proofs
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-17 21:33 UTC (2026-12-17 22:33 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133677087970250858
+- Metrics (at fetch): bookmark 3, impression 939, like 9, quote 2, reply 0, retweet 2
+
+> New on the blog: Compilers considered harmful unless they come with proofs
+>
+> Unverified compilers turn every build into a puzzle you (or your AI) must solve before proving anything about it.
+>
+> Better: languages with formal semantics + verified compilers.
+>
+> https://blog.zksecurity.xyz/posts/compiler/
+
+**Links in post:** https://blog.zksecurity.xyz/posts/compiler/
 
 
 ---

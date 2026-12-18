@@ -135,3 +135,88 @@ grep " SFS2X fraud detected" ${time}.txt | head -n 1
 grep " Memory Injection Detected" ${time}.txt | head -n 1
 grep " Hack detected" ${time}.txt | head -n 1
 ```
+
+## 7. How I made $64k from deleted files — a bug bounty story
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+# cd to cloned repo
+mkdir -p "__ANALYSIS/del"
+# Extract all commits and process each commit
+git rev-list --all | while read -r commit; do
+    echo "Processing commit: $commit"
+    # Get the parent commit
+    parent_commit=$(git log --pretty=format:"%P" -n 1 "$commit")
+    if [ -z "$parent_commit" ]; then
+        continue
+    fi
+    parent_commit=$(echo "$parent_commit" | awk '{print $1}')
+    # Get the diff for the commit
+    git diff --name-status "$parent_commit" "$commit" | while read -r file_status file; do
+        # Replace / with _ for filenames in binary_files_dir
+        safe_file_name=$(echo "$file" | sed 's/\//_/g')
+        # Handle deleted files
+        if [ "$file_status" = "D" ]; then
+                # Handle binary files
+                echo "Binary file deleted: $file" | tee -a "__ANALYSIS/del.log"
+                echo "Saving to __ANALYSIS/del/${commit}___${safe_file_name}"
+                git show "$parent_commit:$file" > "__ANALYSIS/del/${safe_file_name}"
+        fi
+    done
+done
+```
+
+## 8. Beautiful open redirect on Google.com
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1. echo google.com | gau | tee googleurls.txt
+This command uses the gau (GetAllUrls) tool to fetch all known URLs for google.com from public sources such as Wayback Machine, Common Crawl, and others. These URLs are typically historical and may include hidden or deprecated endpoints. The output is saved into a file named googleurls.txt using the tee command so it can be reused later.
+2. cat googleurls.txt | gf redirect
+This command reads the saved URLs from googleurls.txt and pipes them through gf, which uses a predefined pattern named redirect to extract URLs that potentially contain redirect parameters (like url=, redirect=, next=, etc.). This helps narrow down to only the URLs that may be vulnerable to open redirection.
+3. | uro
+uro stands for "Unique URLs Only" — it de-duplicates the list of URLs passed through the pipeline. This ensures that only unique redirect-vulnerable URLs are passed on, reducing redundancy and speeding up further processing.
+4. | qsreplace "https://evil.com"
+This tool replaces the query string parameter values in each URL with https://evil.com, simulating a malicious redirection. This step essentially tests if redirect parameters can be manipulated to point to an attacker-controlled domain.
+5. | httpx-toolkit -silent -fr -mr "evil.com"
+The final command sends requests to the modified URLs using httpx-toolkit. The -silent flag suppresses verbose output, -fr follows redirects, and -mr "evil.com" checks if the response actually leads to evil.com, confirming a successful open redirect.
+```
+
+## 9. How to set up a new Kali Linux virtual machine for Studying | Practicing | Bug Bounty ?
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$ wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/sublimehq-archive.gpg > /dev/null
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$ echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$sudo apt update -y
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$sudo apt install sublime-text
+```
+
+## 10. How I Design My Prefect Bug Bounty Automation(2)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+# Get subdomains and check for HTTP responses
+cat rootdomains.txt | subfinder | tee subdomains.txt | httpx | tee httpx.txt
+# Brute force all subdomains
+cat httpx.txt | while read url; do
+dirsearch.py -e php,aspx,asp,txt,bak -u $url | tee ./bruteforce/$url-dirsearch.txt;
+done
+# Check all domains for open git repositories
+cat httpx.txt | while read url; do
+if curl $url/.git/config | grep -q "\[core\]"
+then echo "Open .git repository at $url" | ./notify.sh
+fi
+done
+# Do another thing
+cat httpx.txt | while read url; do
+# do another thing
+done
+Etc…
+```

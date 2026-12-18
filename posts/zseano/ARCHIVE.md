@@ -1,11 +1,70 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 431
-- Conversations/threads: 378
+- Posts in this file: 436
+- Conversations/threads: 379
 - Oldest post captured: 2015-08-11
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · right now everything is ready for release, but i am going to delay until the new year given how clos
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @zseano — 2026-12-17 15:51 UTC (2026-12-17 16:51 WAT)
+
+- URL: https://x.com/zseano/status/2133590824667787351
+- Metrics (at fetch): bookmark 38, impression 5466, like 235, quote 0, reply 11, retweet 10
+
+> right now everything is ready for release, but i am going to delay until the new year given how close we are to christmas. I want to relax over next week and then release everything in the new year when I can focus :) hope you all understand!
+>
+> See you all in the new year! &lt;3 https://twitter.com/zseano/status/2115578242338058575
+
+**Links in post:** https://twitter.com/zseano/status/2115578242338058575
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zseano — 2026-10-28 22:55 UTC (2026-10-28 23:55 WAT)
+    
+    - URL: https://x.com/zseano/status/2115578242338058575
+    - Metrics (at fetch): bookmark 122, impression 21532, like 554, quote 2, reply 24, repost 29
+    
+    > The new bugbountyhunter site is *hopefully* going to be publicly released next month as I do some final touches, which means yes, zseano methodology v2 will be dropping before Christmas ;)
+    >
+    > So much work has gone into this and I hope to continue helping people on their bb journey!
+    
+
+
+### Thread part 2 — @zseano — 2026-12-17 19:26 UTC (2026-12-17 20:26 WAT)
+
+- URL: https://x.com/zseano/status/2133645023518609743
+- Metrics (at fetch): bookmark 1, impression 339, like 4, quote 0, reply 2, retweet 1
+
+> @ballx__ i have a few guides on how I use AI and how you can too. And the platform has an entire feature built around benchmarking/training your hackbots on Barker and hopefully watching it progress with not only report valid bugs, but write good reports :)
+
+
+### Thread part 3 — @zseano — 2026-12-17 19:29 UTC (2026-12-17 20:29 WAT)
+
+- URL: https://x.com/zseano/status/2133645692686192924
+- Metrics (at fetch): bookmark 1, impression 267, like 1, quote 0, reply 0, retweet 0
+
+> @ballx__ I am generally curious how long it'll take for someones AI bot to find all current bugs (238) with 0% rejection/need more info (so it goes the full way and chains stuff etc). here's one of my demo runs (with zero knowledge on the app) [pic.x.com/QSOcnoEhDP]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZw7TB0WYAANkj5.jpg — no alt text provided by author
+
+
+### Thread part 4 — @zseano — 2026-12-17 21:09 UTC (2026-12-17 22:09 WAT)
+
+- URL: https://x.com/zseano/status/2133670991444226224
+- Metrics (at fetch): bookmark 1, impression 58, like 0, quote 0, reply 0, retweet 0
+
+> @ballx__ Only if your membership has expired (lifetime will remain lifetime). However if you're a member, you should be on our discord, and i've mentioned that expired members will have free time added to their account so you can come back and play :)
 
 
 ---
@@ -64,6 +123,14 @@ Tags (automatic): AI-assisted hunting
 > @rez0__ tbh i still wouldn't trust using a diff account with my billing info on it and potentially linking it back to my main. too scared now if anything is randomly flagged if im honest lol
 >
 >  for me codex has always been the best, the team at @OpenAI are good. never had a single problem
+
+
+### Thread part 3 — @zseano — 2026-12-17 15:51 UTC (2026-12-17 16:51 WAT)
+
+- URL: https://x.com/zseano/status/2133590882850840615
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 0, repost 0
+
+> @Atom_User_ @rez0__ In the new year after christmas/holiday season :) sorry!
 
 
 ---
@@ -142,7 +209,7 @@ Tags (automatic): XSS, Platform: HackerOne
 ### Post — @zseano — 2026-10-28 22:55 UTC (2026-10-28 23:55 WAT)
 
 - URL: https://x.com/zseano/status/2115578242338058575
-- Metrics (at fetch): bookmark 116, impression 11209, like 514, quote 0, reply 18, retweet 27
+- Metrics (at fetch): bookmark 122, impression 21532, like 554, quote 2, reply 24, repost 29
 
 > The new bugbountyhunter site is *hopefully* going to be publicly released next month as I do some final touches, which means yes, zseano methodology v2 will be dropping before Christmas ;)
 >

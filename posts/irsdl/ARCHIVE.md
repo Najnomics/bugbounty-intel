@@ -1,11 +1,116 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 686
-- Conversations/threads: 588
+- Posts in this file: 690
+- Conversations/threads: 591
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @hakluke @fancy_4n6 It all depends on whether you are riding the bike
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hakluke — 2026-12-17 13:29 UTC (2026-12-17 14:29 WAT)
+
+- URL: https://x.com/hakluke/status/2133555096499999095
+- Metrics (at fetch): bookmark 0, impression 224, like 0, quote 0, reply 0, retweet 0
+
+> @fancy_4n6 I am trying to decide whether to laugh or cry
+
+
+### Post — @irsdl — 2026-12-18 00:12 UTC (2026-12-18 01:12 WAT)
+
+- URL: https://x.com/irsdl/status/2133716892011389035
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 0, retweet 0
+
+> @hakluke @fancy_4n6 It all depends on whether you are riding the bike
+
+
+---
+
+## 2026-12-17 · Thread · I use Strata and measure it with my own test cases for speed, accuracy, and cyber refusal.
+
+
+### Post — @irsdl — 2026-12-17 20:37 UTC (2026-12-17 21:37 WAT)
+
+- URL: https://x.com/irsdl/status/2133662908211241295
+- Metrics (at fetch): bookmark 3, impression 819, like 8, quote 0, reply 2, retweet 0
+
+> I use Strata and measure it with my own test cases for speed, accuracy, and cyber refusal.
+>
+> The screenshot shows the recent model comparison. SC117 is really scary! A restricted sandbox for model and harness is definitely needed 😆
+>
+> NVIDIA RTX PRO 5000 24 GB + 128 GB RAM [pic.x.com/4vcO8FAMqA] https://twitter.com/coldniko/status/2132937114123997410
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZxJ8ZMW8AAvLvH.png — no alt text provided by author
+
+**Links in post:** https://twitter.com/coldniko/status/2132937114123997410
+
+**Quoted post (full text):**
+
+    #### Quoted post — @coldniko — 2026-12-15 20:33 UTC (2026-12-15 21:33 WAT)
+    
+    - URL: https://x.com/coldniko/status/2132937114123997410
+    - Metrics (at fetch): bookmark 340, impression 74764, like 690, quote 15, reply 55, retweet 63
+    
+    > A new update with new GSQ-RCO quants for Qwen4 👀
+    >
+    > - New Qwen4-35B-A3B K-quants from @mhelcig 
+    > - BF16 PLE table support
+    > - New MTP layer + improvements on AMD and NVIDIA
+    > - A lot of bugs fixed and many PR's merged!
+    >
+    > See more at: https://github.com/Niko1221/Strata/releases/tag/v0.2.32 [pic.x.com/DClOXQL6DN]
+    
+    **Media:**
+    - media `3_2132935682884550656` (details not returned by the API)
+    
+    **Links in post:** https://github.com/Niko1221/Strata/releases/tag/v0.2.32
+    
+
+
+### Thread part 2 — @irsdl — 2026-12-17 21:14 UTC (2026-12-17 22:14 WAT)
+
+- URL: https://x.com/irsdl/status/2133672283956715958
+- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 0, retweet 0
+
+> @mdp_sec That's interesting. In my tests with the quantized ones, they all refused at some point making me the exploits I needed.
+
+
+---
+
+## 2026-12-17 · Reply · @tmrwisunpatched Microsoft normally does not patch things you can disable or enable in web.config fo
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2099458110280884224 — 2026-12-17 12:30 UTC (2026-12-17 13:30 WAT)
+
+- URL: https://x.com/2099458110280884224/status/2133540451487715381
+- Metrics (at fetch): bookmark 81, impression 34076, like 222, quote 1, reply 10, retweet 20
+
+> Oops... Turns out NemesIIS had an off switch. :D
+>
+> Found a way to disable the sanitization introduced by Microsoft's patch and restore the original RCE path under a specific configuration.
+>
+> Reported to Microsoft. High severity, with preconditions. [pic.x.com/psD6pVyzJV]
+
+**Media:**
+- media `3_2133540441245233152` (details not returned by the API)
+
+
+### Post — @irsdl — 2026-12-17 17:20 UTC (2026-12-17 18:20 WAT)
+
+- URL: https://x.com/irsdl/status/2133613441910702147
+- Metrics (at fetch): bookmark 0, impression 1169, like 2, quote 0, reply 1, retweet 0
+
+> @tmrwisunpatched Microsoft normally does not patch things you can disable or enable in web.config for an issue to work. There are too many dangerous features in there. I am interested if they care? 🫣
 
 
 ---

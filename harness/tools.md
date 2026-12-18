@@ -459,3 +459,7 @@ _References: 5_
   - source: `data/x_posts.jsonl#1121414598006013953` · https://x.com/irsdl/status/1121414598006013953
 - **@irsdl**: If not for profit, you can at least exploit this beautiful deserialization issue via paste! There is also a research behind it that might be interesting to find some cool bugz. Thanks to @pwntester, all the plugins are also now available in
   - source: `data/x_posts.jsonl#1074634085371400193` · https://x.com/irsdl/status/1074634085371400193
+
+## Frag (garethheyes) — updated 2026-12-18
+
+CSS-injection / exfil tooling for header-injection and CSS sinks. 2026-12-17: gained a CLI and an agent skill (https://github.com/hackvertor/frag) and Cloudflare Quick Tunnels support, so it works on real sites without registering a domain. Sources: [post](../posts/garethheyes/2026-12-17-2133590489299562888.md), [post](../posts/garethheyes/2026-12-17-2133687876055712109.md).

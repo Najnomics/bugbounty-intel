@@ -4,6 +4,15 @@ Everything consulted while building this knowledge base. **Consulted** dates are
 
 X data came from the public-read `x` MCP tools (`get_users_by_usernames`, `get_posts_by_ids`, `get_users_posts`, `search_posts_all`). Web pages were fetched or summarized via WebSearch / WebFetch. No posts were liked, reposted, or replied to.
 
+## 2026-12-18 (Africa/Lagos)
+
+- X full-archive search of watched researchers since 2026-12-17T05:40Z (+269 new daily posts; 15 linked writeups fetched in full); timeline backfill @mikio815 (`tl_mikio815`, 17 pages, +399 posts -> 1,658, oldest 2025-02-05). mdpsec.com checked (unchanged 677/153/324); HackerOne profile blocked by Cloudflare challenge.
+- Telegram incremental `t.me/s/defendor_eng` (2472-2475) + `t.me/s/dailybountywriteup` (15052); +192 writeup files added (188 `dailybountywriteup` [8 RSS + 180 Wayback], 1 `defendor_eng` + 3 verbatim X posts; pending 6,019).
+- CVE: cvelistV5 (+788 new / 3,254 updated -> 449,695), NVD (+912 -> 449,698), KEV (+3 -> 1,853), GHSA (+12 -> 38,644), OSV (+5 -> 24,494), ZDI (+16 -> 17,692/17,692), P0 (260), ExploitDB (47,182), Linux kernel CNA (21,703), repo advisories (+56 -> 246: php-src 98, electron 75, wordpress-develop 73).
+- H1 GraphQL `disclosed_at` window 2026-12-16..18 (+4 -> 12,864: WordPress Openverse SVG XSS #4203838, FileZilla #4188849, BuddyPress #3934220, Revive #4322580).
+- Project GHSA advisories (Zcash, Ethereum, Solana) + RustSec/Foundry checked — 0 new disclosures since 2026-12-17 (`solana-program/solana-program-library` returned 404).
+- Linked writeups: Hacktron Cloudflare Workers V8+JSG break, SSD MacroView pre-auth RCE, PortSwigger response header injection, zkSecurity compilers considered harmful, Asymmetric post-quantum inventory, BlackBoxArena pages, Socket Node.js `JSON.parse()` RCE, PHP 2026-12-17 release.
+
 ## 2026-12-16 (Africa/Lagos)
 
 - X full-archive search of watched researchers since 2026-12-15T05:00Z; timeline backfill @SLCyberSec + @mikio815 (pagination_token cursors, 8 pages each).

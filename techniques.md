@@ -2,9 +2,19 @@
 
 High-level methodology, recon tips, and bug patterns pulled from the public sources in this repo. Each item is linked to its source. This is a workflow aid, not an exploit guide: reproduction steps and payloads stay in the original writeups.
 
-Last updated: 17 December 2026 (Africa/Lagos).
+Last updated: 18 December 2026 (Africa/Lagos).
 
 ---
+
+## 18 December 2026 (new)
+
+- **Multi-tenant JS runtime isolation break (Cloudflare Workers, $10k):** combine an upstream-fixed V8 n-day (CVE-2026-85046) not yet shipped in the host runtime with a host-binding layer bug (`workerd` JSG) to read cross-tenant memory. Track upstream V8/SpiderMonkey/JSC patches vs downstream runtime releases. Sources: [posts/S1r1u5_/2026-12-17-2133597817180656121.md](posts/S1r1u5_/2026-12-17-2133597817180656121.md), [Hacktron writeup](writeups/S1r1u5_/hacktron-breaking-cloudflare-workers-2026-12-17.md).
+- **Redirect-without-exit auth bypass + CGI path bypass -> pre-auth RCE (MacroView CCTV):** auth middleware destroys session and sends 302 without calling `exit`, so non-browser clients (curl/Burp) still reach authenticated handlers; requesting PHP outside `/cgi-bin/` exposes source. Always test authenticated endpoints without following redirects. Sources: [posts/0xacb/2026-12-17-2133575529492074959.md](posts/0xacb/2026-12-17-2133575529492074959.md), [SSD advisory](writeups/0xacb/ssd-macroview-pre-auth-rce-2026-12-17.md).
+- **Response header injection escalations (PortSwigger):** bare `\n` splits headers in Firefox; `Clear-Site-Data` enables session fixation; `No-Vary-Search` promotes reflected XSS into Chrome cache; NEL/Reporting headers exfiltrate data; `Content-Encoding` bypasses HTML escaping for XSS. Sources: [posts/garethheyes/2026-12-17-2133562065881337993.md](posts/garethheyes/2026-12-17-2133562065881337993.md), [PortSwigger writeup](writeups/garethheyes/portswigger-response-header-injection-2026-12-17.md).
+- **Gateway/backend auth trust gap + purchase race + recon pacing (@mdp_sec):** test whether backends blindly trust gateway-injected identity headers when reached directly or via header smuggling; race gift-card/credit purchase endpoints (3-4x value); pace requests via mitmproxy and chain medium info leaks into admin ATO. Sources: [gateway gap](posts/mdp_sec/2026-12-17-2133457167004905740.md), [race](posts/mdp_sec/2026-12-18-2133715736132817083.md), [tip #12](posts/mdp_sec/2026-12-17-2133532677324091436.md).
+- **Expired-deadline arithmetic bug (CosmicSignatureGameV3, 12.39 ETH):** `_extendMainPrizeTime()` adds an increment to an already-expired `mainPrizeTime` instead of `max(mainPrizeTime, block.timestamp) + inc`, leaving the deadline in the past so a post-expiry bidder can immediately claim the main prize. Source: [defendor_eng/2474](https://t.me/defendor_eng/2474).
+- **SVG thumbnail proxy stored XSS & S3 pre-signed URL Content-Type JS exec:** test media/thumbnail proxies for unsanitized SVG rendering (WordPress Openverse H1 [#4203838](hackerone/reports/2026/4203838.md)) and S3 pre-signed URLs for attacker-controlled `Content-Type` leading to JS execution (`dailybountywriteup/15052`).
+- **Harness file:** [`harness/bug-classes/2026-12-18-cloudflare-workers-v8-nday-macroview-auth-bypass-response-header-injection-gateway-trust-gap.md`](harness/bug-classes/2026-12-18-cloudflare-workers-v8-nday-macroview-auth-bypass-response-header-injection-gateway-trust-gap.md).
 
 ## 17 December 2026 (new)
 

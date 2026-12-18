@@ -115,3 +115,54 @@ function verifySignerReplayResistant(
 	return true;
 }
 ```
+
+## 4. Extplorer | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+$ pwd
+/var/www/html/filemanager/config
+$ ls -la
+total 36
+drwxr-xr-x  2 www-data www-data 4096 Apr  6  2023 .
+drwxr-xr-x 11 www-data www-data 4096 May 25 15:50 ..
+-rw-r--r--  1 www-data www-data   15 Feb 23  2016 .htaccess
+-rw-r--r--  1 www-data www-data  413 Apr  6  2023 .htusers.php
+-rw-rw-r--  1 www-data www-data   99 Apr  6  2023 bookmarks_extplorer_admin.php
+-rw-r--r--  1 www-data www-data 3007 Jan  6  2022 conf.php
+-rw-r--r--  1 www-data www-data   44 Feb 23  2016 index.html
+-rw-r--r--  1 www-data www-data 7871 Jan  6  2022 mimes.php
+$ cat .htusers.php
+<?php 
+ // ensure this file is being included by a parent file
+ if( !defined( '_JEXEC' ) && !defined( '_VALID_MOS' ) ) die( 'Restricted access' );
+ $GLOBALS["users"]=array(
+ array('admin','21232f297a57a5a743894a0e4a801fc3','/var/www/html','http://localhost','1','','7',1),
+ array('dora','$2a$08$zyiNvVoP/UuSMgO2rKDtLuox.vYj.3hZPVYq3i4oG3/CtgET7CjjS','/var/www/html','http://localhost','1','','0',1),
+);
+```
+
+## 5. FunboxEasyEnum | Proving Grounds | OSCP Preparation
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+$ cat config-db.php
+<?php
+##
+## database access settings in php format
+## automatically generated from /etc/dbconfig-common/phpmyadmin.conf
+## by /usr/sbin/dbconfig-generate-include
+##
+## by default this file is managed via ucf, so you shouldn't have to
+## worry about manual changes being silently discarded.  *however*,
+## you'll probably also want to edit the configuration file mentioned
+## above too.
+##
+$dbuser='phpmyadmin';
+$dbpass='tgbzhnujm!';
+$basepath='';
+$dbname='phpmyadmin';
+$dbserver='localhost';
+$dbport='3306';
+$dbtype='mysql';
+```

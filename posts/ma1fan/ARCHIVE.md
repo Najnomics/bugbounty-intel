@@ -1,11 +1,116 @@
 # @ma1fan — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 177
-- Conversations/threads: 163
+- Posts in this file: 180
+- Conversations/threads: 166
 - Oldest post captured: 2018-07-19
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @hrkrshnn how about the cyber capability? compared with gpt-5.6 sol?
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hrkrshnn — 2026-12-18 03:16 UTC (2026-12-18 04:16 WAT)
+
+- URL: https://x.com/hrkrshnn/status/2133763359363506457
+- Metrics (at fetch): bookmark 4, impression 1581, like 39, quote 0, reply 6, repost 2
+
+> People are sleeping on the new DeepSeek.
+>
+> You can replace 99.9% of workloads with the new DeepSeek: insane bang for buck. It's becoming criminal to pay Opus prices.
+
+
+### Post — @ma1fan — 2026-12-18 03:45 UTC (2026-12-18 04:45 WAT)
+
+- URL: https://x.com/ma1fan/status/2133770705284300983
+- Metrics (at fetch): bookmark 0, impression 181, like 0, quote 0, reply 1, retweet 0
+
+> @hrkrshnn how about the cyber capability? compared with gpt-5.6 sol?
+
+
+---
+
+## 2026-12-18 · Reply · @HackenProof Santa said unfortunately this is a dup!
+
+
+Tags (automatic): Platform: HackenProof
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @HackenProof — 2026-12-17 14:06 UTC (2026-12-17 15:06 WAT)
+
+- URL: https://x.com/HackenProof/status/2133564609772790188
+- Metrics (at fetch): bookmark 10, impression 5619, like 206, quote 6, reply 9, repost 25
+
+> Dear Santa, I wish for a Critical. 
+>              ╲
+>                 (•‿•)
+>                 / | \✉️
+>                  / \
+
+
+### Post — @ma1fan — 2026-12-18 02:59 UTC (2026-12-18 03:59 WAT)
+
+- URL: https://x.com/ma1fan/status/2133758978681393641
+- Metrics (at fetch): bookmark 0, impression 26, like 0, quote 0, reply 0, retweet 0
+
+> @HackenProof Santa said unfortunately this is a dup!
+
+
+---
+
+## 2026-12-17 · Reply · @hrkrshnn @leonardoalt @ethchris lol. I think it also can compiled to llvm IR and then do lean verif
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hrkrshnn — 2026-12-17 06:57 UTC (2026-12-17 07:57 WAT)
+
+- URL: https://x.com/hrkrshnn/status/2133456457123483829
+- Metrics (at fetch): bookmark 27, impression 3766, like 72, quote 0, reply 4, repost 4
+
+> This is really cool work!
+>
+> I was incredibly spoiled early in my career to work with @leonardoalt and @ethchris on the Solidity compiler!
+>
+> They went on to build an entire compiler stack for zero-knowledge cryptographic proofs. Hard to imagine a better team to take on this challenge.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZuPV4DboAAk6gA.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/1972828074908749824/status/2133246736760242215
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1972828074908749824 — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+    
+    - URL: https://x.com/1972828074908749824/status/2133246736760242215
+    - Metrics (at fetch): bookmark 4098, impression 7733762, like 7014, quote 226, reply 483, repost 1082
+    
+    > One of computer science’s hardest problems for 40 years was proving real-world software actually works.
+    >
+    > Axiom is bringing formal software verification to the world - starting with the software securing 3.2 billion devices, in partnership with the OpenSSL Foundation 🔒 [pic.x.com/QM2VFEedTV]
+    
+    **Media:**
+    - video: https://pbs.twimg.com/media/HZr1n3Qa8AAQWE9.jpg — no alt text provided by author
+    
+
+
+### Post — @ma1fan — 2026-12-17 07:12 UTC (2026-12-17 08:12 WAT)
+
+- URL: https://x.com/ma1fan/status/2133460422015717709
+- Metrics (at fetch): bookmark 0, impression 217, like 1, quote 0, reply 1, repost 0
+
+> @hrkrshnn @leonardoalt @ethchris lol. I think it also can compiled to llvm IR and then do lean verify😃
 
 
 ---
@@ -298,9 +403,9 @@ Tags (automatic): AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @11728992 — 2026-12-02 22:36 UTC (2026-12-02 23:36 WAT)
+    #### Quoted post — @kaepora — 2026-12-02 22:36 UTC (2026-12-02 23:36 WAT)
     
-    - URL: https://x.com/11728992/status/2128257041261043889
+    - URL: https://x.com/kaepora/status/2128257041261043889
     - Metrics (at fetch): bookmark 203, impression 192383, like 853, quote 40, reply 48, repost 119
     
     > There's a breathless, self-admittedly hastily written blog post making the rounds about today's NSA advisory, peddling some remarkably ill-supported conclusions.

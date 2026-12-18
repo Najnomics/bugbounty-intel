@@ -1,11 +1,223 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 635
-- Conversations/threads: 483
+- Posts in this file: 647
+- Conversations/threads: 486
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @can1357 @fal congrats!!!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @can1357 — 2026-12-18 00:26 UTC (2026-12-18 01:26 WAT)
+
+- URL: https://x.com/can1357/status/2133720405705683306
+- Metrics (at fetch): bookmark 80, impression 13797, like 383, quote 3, reply 60, retweet 25
+
+> and for my first trick of the day 🎩 (1/n)
+>
+> you guys wanted neon &amp; 🐋 in one place, 
+> @fal wanted omp,
+> happy to report everyone got what they wanted!
+>
+> https://pass.omp.sh https://twitter.com/stencil_labs/status/2133715892114698395
+
+**Links in post:** https://pass.omp.sh, https://twitter.com/stencil_labs/status/2133715892114698395
+
+**Quoted post** 2133715892114698395: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @S1r1u5_ — 2026-12-18 03:50 UTC (2026-12-18 04:50 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133771800471613667
+- Metrics (at fetch): bookmark 0, impression 176, like 1, quote 0, reply 0, retweet 0
+
+> @can1357 @fal congrats!!!
+
+
+---
+
+## 2026-12-18 · Post · 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @S1r1u5_ — 2026-12-18 02:04 UTC (2026-12-18 03:04 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133745242214187193
+- Metrics (at fetch): bookmark 5, impression 2430, like 26, quote 0, reply 1, retweet 0
+
+> 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741
+
+**Links in post:** https://twitter.com/liveoverflow/status/2133710600622731741
+
+**Quoted post (full text):**
+
+    #### Quoted post — @LiveOverflow — 2026-12-17 23:47 UTC (2026-12-18 00:47 WAT)
+    
+    - URL: https://x.com/LiveOverflow/status/2133710600622731741
+    - Metrics (at fetch): bookmark 36, impression 26430, like 254, quote 3, reply 20, retweet 9
+    
+    > Hey @Cloudflare and @Hacker0x01, how do I report a Critical? I have a report ready leaking (sensitive) data from other users and cannot report it... [pic.x.com/Rfu9keSriI]
+    
+    **Media:**
+    - media `3_2133709701061697536` (details not returned by the API)
+    
+
+
+---
+
+## 2026-12-17 · Thread · On August 18, @LiveOverflow and I broke Cloudflare Workers' tenant isolation.
+
+
+Tags (automatic): Memory corruption / native, AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597817180656121
+- Metrics (at fetch): bookmark 236, impression 33415, like 590, quote 9, reply 19, retweet 62
+
+> On August 18, @LiveOverflow and I broke Cloudflare Workers' tenant isolation.
+>
+> Two vulnerabilities gave us access to other customers' memory, including Stripe secrets, internal Cloudflare API tokens, and deployment metadata.
+>
+> 1/🧵 [pic.x.com/3tf9hfEJJS]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwNRkRbIAAbttQ.jpg — no alt text provided by author
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597821622432038
+- Metrics (at fetch): bookmark 11, impression 4507, like 28, quote 0, reply 1, retweet 2
+
+> 2/ In July, I published "Watching GPT-5.6 Write a Chrome Exploit."[1]
+>
+> Curious whether it was really that easy, @LiveOverflow tried it himself. On August 17, he pasted his latest Chrome version into the chat. Roughly 11 hours later, with some guidance, he had a working exploit.
+>
+> [1] https://www.hacktron.ai/blog/sol-ultra-chrome-exploit
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwFq7jaoAA5mGH.jpg — no alt text provided by author
+
+**Links in post:** https://www.hacktron.ai/blog/sol-ultra-chrome-exploit
+
+
+### Thread part 3 — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597825527332923
+- Metrics (at fetch): bookmark 1, impression 3904, like 35, quote 0, reply 1, retweet 1
+
+> 3/ The problem with n-day exploits becoming this easy is that all the unpatched downstream stuff is vulnerable too. Chrome forks, Electron apps, or anything that relies on V8, like Cloudflare Workers.
+>
+> I posted about this issue back in April. [pic.x.com/saUfazb7q6]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwGEYtbIAIbLvQ.jpg — no alt text provided by author
+
+
+### Thread part 4 — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597829440679966
+- Metrics (at fetch): bookmark 1, impression 3348, like 29, quote 0, reply 1, retweet 0
+
+> 4/ Ever since then, I'd been waiting to get my hands on a V8 exploit to try on Cloudflare Workers, but Cloudflare was always faster than me at patching.
+>
+> Then @LiveOverflow came along with his working exploit. [pic.x.com/lX8WA52t9P]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwGSgRbsAAb5Q8.jpg — no alt text provided by author
+
+
+### Thread part 5 — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597833463054772
+- Metrics (at fetch): bookmark 1, impression 3133, like 28, quote 0, reply 2, retweet 0
+
+> 5/ Cloudflare updates V8 within 24 hours of each V8 release. The sort() bug (CVE-2026-85046) was fixed in a commit on 7 Aug, but was still exploitable when we began our work on 18 Aug. 
+>
+> The fix didn't reach Chrome Stable until 3 Sep, 27 days after the commit. [pic.x.com/R8P7zBfK47]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwGaQVakAASRfT.jpg — no alt text provided by author
+
+
+### Thread part 6 — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597837334356340
+- Metrics (at fetch): bookmark 1, impression 3116, like 28, quote 0, reply 1, retweet 1
+
+> 6/ The V8 bug worked on Workers, but our original V8 heap sandbox escape didn't. 
+>
+> Luckily, I had a JSG bug lying around from my earlier workerd research. Chaining the two gave us arbitrary memory read, breaking isolation between customers' Workers.
+>
+> PoC: https://gist.github.com/hacktron-s1r1us/247dac92159ffde4a56ce86e6c6e1cb2 [pic.x.com/Ac4ZJ31yFK]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwGvcsbwAEoWos.jpg — no alt text provided by author
+
+**Links in post:** https://gist.github.com/hacktron-s1r1us/247dac92159ffde4a56ce86e6c6e1cb2
+
+
+### Thread part 7 — @S1r1u5_ — 2026-12-17 16:19 UTC (2026-12-17 17:19 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597841499304239
+- Metrics (at fetch): bookmark 5, impression 5093, like 34, quote 1, reply 1, retweet 2
+
+> Since Cloudflare dynamically schedules Workers across processes, the impact wasn't limited to a single tenant. 
+>
+> You can continuously run the exploit without anyone noticing and dump other users secrets and data.
+>
+> Once we confirmed the memory dump contained other customers' data, including Stripe secrets, internal Cloudflare API tokens, and deployment metadata, we immediately reported it and reached out to Cloudflare on X.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwJub-acAACJTJ.jpg — no alt text provided by author
+
+
+### Thread part 8 — @S1r1u5_ — 2026-12-17 16:19 UTC (2026-12-17 17:19 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597845618045057
+- Metrics (at fetch): bookmark 1, impression 4995, like 52, quote 2, reply 1, retweet 1
+
+> Cloudflare quickly fixed both bugs, and we received a $10k bounty.
+>
+> With the insane number of bugs being found recently, it is really hard to keep up, even for companies like Cloudflare that take V8 security seriously. [pic.x.com/pokyG9MogY]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwJFUbbIAA_j5r.jpg — no alt text provided by author
+
+
+### Thread part 9 — @S1r1u5_ — 2026-12-17 16:19 UTC (2026-12-17 17:19 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133597848180760595
+- Metrics (at fetch): bookmark 12, impression 3091, like 54, quote 0, reply 3, retweet 4
+
+> If you ship anything that relies on V8, you really need to rethink your threat model.
+>
+> With the current frontier models, even a few hours of patch gap can be enough to turn a public fix into a working exploit.
+>
+> Read more about it here: 
+>
+> https://www.hacktron.ai/blog/breaking-cloudflare-workers?utm_source=x&utm_medium=social-founder&utm_campaign=research&utm_content=cloudflare-workers-post&x=1
+
+**Links in post:** https://www.hacktron.ai/blog/breaking-cloudflare-workers?utm_source=x&utm_medium=social-founder&utm_campaign=research&utm_content=cloudflare-workers-post&x=1
+
+
+### Thread part 10 — @S1r1u5_ — 2026-12-17 17:33 UTC (2026-12-17 18:33 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133616545096188403
+- Metrics (at fetch): bookmark 0, impression 1463, like 9, quote 0, reply 0, retweet 0
+
+> @jimfutsu @LiveOverflow i think  even few hours is bad
 
 
 ---
@@ -840,9 +1052,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — post being replied to:**
 
-#### Parent post — @1269323896861396992 — 2026-12-14 19:04 UTC (2026-12-14 20:04 WAT)
+#### Parent post — @samthewhitehat — 2026-12-14 19:04 UTC (2026-12-14 20:04 WAT)
 
-- URL: https://x.com/1269323896861396992/status/2132552426410692674
+- URL: https://x.com/samthewhitehat/status/2132552426410692674
 - Metrics (at fetch): bookmark 0, impression 401, like 1, quote 0, reply 1, retweet 0
 
 > @S1r1u5_ I know it’s amazing

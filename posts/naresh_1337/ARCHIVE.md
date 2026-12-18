@@ -1,11 +1,83 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 110
-- Conversations/threads: 67
+- Posts in this file: 114
+- Conversations/threads: 70
 - Oldest post captured: 2026-05-22
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Post · My GitHub is worth $28,335. Stack Overflow Copy-Paster and 2.1% of torvalds. What's yours? https://m
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @naresh_1337 — 2026-12-18 04:24 UTC (2026-12-18 05:24 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133780363008987599
+- Metrics (at fetch): bookmark 0, impression 18, like 0, quote 0, reply 0, retweet 0
+
+> My GitHub is worth $28,335. Stack Overflow Copy-Paster and 2.1% of torvalds. What's yours? https://my.gitworth.workers.dev/u/nottiboy137
+
+**Links in post:** https://my.gitworth.workers.dev/u/nottiboy137
+
+
+---
+
+## 2026-12-17 · Reply · @W3B_AI_SR @immunefi 👌
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @W3B_AI_SR — 2026-12-17 21:43 UTC (2026-12-17 22:43 WAT)
+
+- URL: https://x.com/W3B_AI_SR/status/2133679586177327152
+- Metrics (at fetch): bookmark 0, impression 484, like 10, quote 0, reply 2, retweet 1
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=2&programType=audit-competition&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=2&programType=audit-competition&studio=1
+
+
+### Post — @naresh_1337 — 2026-12-17 23:34 UTC (2026-12-18 00:34 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133707318814441510
+- Metrics (at fetch): bookmark 0, impression 14, like 0, quote 0, reply 0, retweet 0
+
+> @W3B_AI_SR @immunefi 👌
+
+
+---
+
+## 2026-12-17 · Thread · I just found a confirmed bug on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=critica
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-17 21:42 UTC (2026-12-17 22:42 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133679264860168557
+- Metrics (at fetch): bookmark 0, impression 226, like 10, quote 0, reply 1, retweet 0
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=0&programType=audit-competition&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=0&programType=audit-competition&studio=1
+
+
+### Thread part 2 — @naresh_1337 — 2026-12-17 21:45 UTC (2026-12-17 22:45 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133679999022457074
+- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, retweet 0
+
+> @W3B_AI_SR @immunefi 🤞
 
 
 ---

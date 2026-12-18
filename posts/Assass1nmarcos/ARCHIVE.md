@@ -1,11 +1,37 @@
 # @Assass1nmarcos — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 150
-- Conversations/threads: 114
+- Posts in this file: 151
+- Conversations/threads: 115
 - Oldest post captured: 2018-11-24
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @_godiego__ @ThisIsDK999 @ThisIsDK999 [pic.x.com/9R6Gt6rtEq]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @_godiego__ — 2026-12-17 10:01 UTC (2026-12-17 11:01 WAT)
+
+- URL: https://x.com/_godiego__/status/2133502916346405318
+- Metrics (at fetch): bookmark 14, impression 8052, like 234, quote 1, reply 17, repost 13
+
+> Bb feed has become a mix of 'I submit 33482834 reports a day' and 'My harness / product / hackbot is the best and amazing', so boring honestly
+
+
+### Post — @Assass1nmarcos — 2026-12-17 12:02 UTC (2026-12-17 13:02 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2133533369623572973
+- Metrics (at fetch): bookmark 0, impression 80, like 1, quote 0, reply 0, repost 0
+
+> @_godiego__ @ThisIsDK999 @ThisIsDK999 [pic.x.com/9R6Gt6rtEq]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZvVSGqbYAA1qzN.jpg — no alt text provided by author
 
 
 ---

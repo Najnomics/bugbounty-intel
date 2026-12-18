@@ -1,6 +1,6 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 333
 - Conversations/threads: 233
@@ -278,10 +278,10 @@ Tags (automatic): AI-assisted hunting
 
 > Today we are announcing our new frontier cyber defense mode, Gemini Titanium. This is the world's most capable cyber model and a big leap. 
 >
-> We are making it available to cyber defenders through out Fairwind program. https://t.co/YbANU8RgNh
+> We are making it available to cyber defenders through out Fairwind program. [pic.x.com/YbANU8RgNh]
 
 **Media:**
-- media `3_2133236652466462720` (details not returned by the API)
+- photo: https://pbs.twimg.com/media/HZrHbtwbYAA4_Hb.jpg — no alt text provided by author
 
 
 ### Post — @galnagli — 2026-12-16 16:25 UTC (2026-12-16 17:25 WAT)

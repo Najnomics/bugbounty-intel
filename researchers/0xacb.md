@@ -106,3 +106,7 @@ _Auto-maintained from `harness/findings.jsonl`. 4 finding(s). Full verbatim post
 ## 2026-12-17 run additions
 
 - **Cygient: AI agents attacking websites through the Internet Archive** — Save Page Now + URL echo services as a JS-executing remote browser, ntfy.sh as return channel; ~50 attack runs (health portal, admin API, identity bucket, Telerik RAU). Class: egress/SSRF via JS-capable URL renderer. Takeaways + IOCs in [harness file](../harness/bug-classes/2026-12-17-move-signer-forgery-archive-proxy-agent-injection-cimd-ssrf-stale-auth-handle.md). Posts: [`2133157174696202622`](../posts/0xacb/2026-12-16-2133157174696202622.md), [`2133157176038318245`](../posts/0xacb/2026-12-16-2133157176038318245.md). Writeup: [`cygient-ai-agents-attacking-through-web-archive-2026-12-16.md`](../writeups/0xacb/cygient-ai-agents-attacking-through-web-archive-2026-12-16.md).
+
+## 2026-12-18 run additions
+
+- **MacroView CCTV pre-auth RCE (SSD Secure Disclosure, shared 2026-12-17):** auth bypass (included `login_timeout.php` destroys session and prints a JS redirect but never exits → curl/Burp continue) + post-auth command injection in `dropbox/reg.php` (`system(sprintf("echo %s > /aux/access_token", $_POST["token"]))`, output reflected) + PHP source disclosure (Boa serves scripts as static files when requested without `/cgi-bin/`). Firmware 2017–2021; vendor did not respond. [post + writeup link](../posts/0xacb/2026-12-17-2133575529492074959.md) · https://x.com/0xacb/status/2133575529492074959 · [writeup](../writeups/0xacb/ssd-macroview-pre-auth-rce-2026-12-17.md).

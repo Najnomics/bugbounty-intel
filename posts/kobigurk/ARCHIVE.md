@@ -1,11 +1,62 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 169
-- Conversations/threads: 148
+- Posts in this file: 171
+- Conversations/threads: 150
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Post · Practical thoughts on how to do end to end mobile TEE attestation with the updated AppAttest feature
+
+
+Tags (automatic): TEE / enclave
+
+
+### Post — @kobigurk — 2026-12-18 01:00 UTC (2026-12-18 02:00 WAT)
+
+- URL: https://x.com/kobigurk/status/2133729194978795590
+- Metrics (at fetch): bookmark 4, impression 495, like 9, quote 0, reply 0, retweet 0
+
+> Practical thoughts on how to do end to end mobile TEE attestation with the updated AppAttest features https://twitter.com/socrates1024/status/2133590551412822418
+
+**Links in post:** https://twitter.com/socrates1024/status/2133590551412822418
+
+**Quoted post (full text):**
+
+    #### Quoted post — @socrates1024 — 2026-12-17 15:50 UTC (2026-12-17 16:50 WAT)
+    
+    - URL: https://x.com/socrates1024/status/2133590551412822418
+    - Metrics (at fetch): bookmark 59, impression 9905, like 122, quote 11, reply 11, retweet 17
+    
+    > Could Macs be the next permissionless TEE platform?
+    >
+    > If you looked at App Attest in the past and gave up, you should know that in 2026q3 it dramatically improved: adding MRENCLAVE mode, and supporting Macs as well.
+    >
+    > I wrote a post explaining how to use it in "devproof mode"... [pic.x.com/btwdaCExLy]
+    
+    **Media:**
+    - media `3_2133590039862857728` (details not returned by the API)
+    - media `3_2133590059714564096` (details not returned by the API)
+    - media `3_2133590086423826432` (details not returned by the API)
+    - media `3_2133590127943319552` (details not returned by the API)
+    
+
+
+---
+
+## 2026-12-17 · Post · It will take some time until we’ll be post post-quantum posts
+
+
+### Post — @kobigurk — 2026-12-17 22:15 UTC (2026-12-17 23:15 WAT)
+
+- URL: https://x.com/kobigurk/status/2133687631175184885
+- Metrics (at fetch): bookmark 0, impression 545, like 8, quote 0, reply 1, repost 0
+
+> It will take some time until we’ll be post post-quantum posts
 
 
 ---

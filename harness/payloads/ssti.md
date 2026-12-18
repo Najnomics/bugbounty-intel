@@ -327,3 +327,23 @@ ${7*7}       → 49    (Freemarker, some JSP/EL)
 #{7*7}       → 49    (Velocity-style, some engines)
 <%= 7*7 %>   → 49    (ERB)
 ```
+
+## 21. How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+{% set logo = siteinfo('logo_secure_url') %}
+{% if data.media1 %}
+  <img src="{{ securemedia(data.media1) }}">
+{% endif %}
+```
+
+## 22. How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+<p>MATH-{{ 7*7 }}</p>
+<p>CONCAT-{{ 'foo' ~ 'bar' }}</p>
+<p>SKU-{{ data.sku }}</p>
+<p>SELF-{{ _self }}</p>
+```

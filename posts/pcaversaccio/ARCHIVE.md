@@ -1,11 +1,24 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2300
-- Conversations/threads: 2215
+- Posts in this file: 2301
+- Conversations/threads: 2216
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · the pq era should be the death of cryptographic authority, not its consolidation. the ability to exi
+
+
+### Post — @pcaversaccio — 2026-12-17 19:55 UTC (2026-12-17 20:55 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133652404713492888
+- Metrics (at fetch): bookmark 1, impression 2286, like 47, quote 0, reply 5, repost 4
+
+> the pq era should be the death of cryptographic authority, not its consolidation. the ability to exit is the ultimate check on cryptographic authority.
 
 
 ---

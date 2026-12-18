@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13269**
+Total distinct URLs: **13279**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13275,3 +13275,13 @@ Total distinct URLs: **13269**
 | [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | When “Run Python” Is a Feature | https://medium.com/@kenjisubagja/when-run-python-is-a-feature-escaping-a-well-built-sandbox-through-proc-46442adb1963 |
 | [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | How I Found a Critical SQL Injection in Software Used by 100+ Indian Governments… | https://medium.com/@chauhansarthak3212/how-i-found-a-critical-sql-injection-in-software-used-by-100-indian-governments-48fcd2e9f166 |
 | [15051](https://t.me/dailybountywriteup/15051) | 2026-12-16 15:47:52 | Professional Bug Bounty Hunting | https://medium.com/techaion/professional-bug-bounty-hunting-reporting-7c83930f95b4 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | He Sent Math to a Google Form and Earned $75,000 | https://meetcyber.net/he-sent-math-to-a-google-form-and-earned-75-000-3a934a6d2278 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | YouTube CSRF | https://masimshahzad.medium.com/youtube-csrf-the-6-000-fake-tv-that-stole-private-videos-249e5881da03 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Instagram Privacy Bug | https://masimshahzad.medium.com/instagram-privacy-bug-15-000-to-unmask-any-user-d3d1ac6f2e35 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | GitHub Actions DoS | https://masimshahzad.medium.com/github-actions-dos-the-5-000-commit-hash-collision-f62acb176cb1 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | From P4 to P1 — Day 27 | https://medium.com/@cyb3rD1vvya/from-p4-to-p1-day-27-xml-json-api-parser-vulnerabilities-6505aebdfb8e |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | How a Stored XSS in an Admin Panel Earned Me US$100 | https://medium.com/@madhavanrayzz/how-a-stored-xss-in-an-admin-panel-earned-me-us-100-88621771ec5e |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Can You Hack a Delivery Drone? Exploring the Cybersecurity Vulnerabilities of Autonomous Aircraft | https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/can-you-hack-a-delivery-drone-exploring-the-cybersecurity-vulnerabilities-of-autonomous-aircraft-d553d41c8875 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Hunting Ghost Data | https://medium.com/@boss24ok/hunting-ghost-data-the-story-behind-a-legacy-flag-nobody-noticed-a94df56692f6 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Abusing AWS S3 Pre-Signed URLs | https://medium.com/@sebasvargas2/abusing-aws-s3-pre-signed-urls-aa13db770f96 |
+| [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Fuzzing Deeper | https://medium.com/@Mthirup/fuzzing-deeper-uncovering-high-impact-information-disclosure-vulnerabilities-in-practice-5f032c30944c |

@@ -1,11 +1,51 @@
 # @Swartz068 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 71
-- Conversations/threads: 52
+- Posts in this file: 72
+- Conversations/threads: 53
 - Oldest post captured: 2024-12-30
-- Newest post captured: 2026-12-12
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @ZarxhNebula @PortSwigger [pic.x.com/wz7jzh2RH5]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ZarxhNebula — 2026-12-17 12:55 UTC (2026-12-17 13:55 WAT)
+
+- URL: https://x.com/ZarxhNebula/status/2133546668742377560
+- Metrics (at fetch): bookmark 2, impression 970, like 36, quote 0, reply 9, repost 1
+
+> XSS lab Dump 
+>
+> @PortSwigger labs are important for everyone
+> ok? [pic.x.com/zNy1bkok7T]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZvhGeza0AAjewx.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhHIqbkAAazLX.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhIinbgAEq_9p.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhJGya4AAIpi_.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhKHAbAAA8L8t.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhKq3aIAEhXrI.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhLMdasAAbrFI.png — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhLuwaoAAMjqC.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZvhMTCaQAA1exg.jpg — no alt text provided by author
+
+
+### Post — @Swartz068 — 2026-12-17 13:19 UTC (2026-12-17 14:19 WAT)
+
+- URL: https://x.com/Swartz068/status/2133552588813713474
+- Metrics (at fetch): bookmark 0, impression 49, like 1, quote 0, reply 1, repost 0
+
+> @ZarxhNebula @PortSwigger [pic.x.com/wz7jzh2RH5]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZvmuFQbkAApdAG.jpg — no alt text provided by author
 
 
 ---
@@ -15,9 +55,9 @@ _Generated 2026-12-17 from the X API (full-archive search + timeline). Every pos
 
 **Context — conversation root by another account:**
 
-#### Root post — @1464269739052650496 — 2026-12-12 13:39 UTC (2026-12-12 14:39 WAT)
+#### Root post — @ZarxhNebula — 2026-12-12 13:39 UTC (2026-12-12 14:39 WAT)
 
-- URL: https://x.com/1464269739052650496/status/2131745861554393265
+- URL: https://x.com/ZarxhNebula/status/2131745861554393265
 - Metrics (at fetch): not returned
 
 > i badly want to find a bug❌️
@@ -47,9 +87,9 @@ _Generated 2026-12-17 from the X API (full-archive search + timeline). Every pos
 
 **Context — conversation root by another account:**
 
-#### Root post — @1464269739052650496 — 2026-12-11 13:25 UTC (2026-12-11 14:25 WAT)
+#### Root post — @ZarxhNebula — 2026-12-11 13:25 UTC (2026-12-11 14:25 WAT)
 
-- URL: https://x.com/1464269739052650496/status/2131379873377902707
+- URL: https://x.com/ZarxhNebula/status/2131379873377902707
 - Metrics (at fetch): bookmark 10, impression 3384, like 102, quote 0, reply 41, retweet 4
 
 > hi Im a 2nd year uni student from venus 👾

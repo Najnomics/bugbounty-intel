@@ -1,6 +1,1385 @@
-# Repository security advisories: php/php-src (66 published)
+# Repository security advisories: php/php-src (98 published)
 
-Verbatim from GitHub API `repos/php/php-src/security-advisories` on 2026-11-12.
+Verbatim from GitHub API `repos/php/php-src/security-advisories` on 2026-11-12; +32 published advisories appended 2026-12-18 (Africa/Lagos).
+
+## GHSA-626f-5vcj-8h2p — Temporary files left behind by aborted requests can fill the disk
+- CVE: CVE-2024-8928 | Severity: high | CVSS: None `None` | CWE: CWE-400, CWE-459
+- Published: 2026-12-17T14:14:08Z | URL: https://github.com/php/php-src/security/advisories/GHSA-626f-5vcj-8h2p
+- Affected other/engine: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/engine: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/engine: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/engine: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/engine: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: mihailkirov, alimony, alexandre-daubois, bukka, arnaud-lb, KIKOmanasijev
+
+### Summary
+
+Certain abnormal request-termination paths leave PHP temporary files on disk. In the CGI, FPM and LiteSpeed SAPIs, an unauthenticated remote attacker can make request startup fail after PHP has stored uploaded files or buffered a request body. Repeating the request can exhaust disk space or available inodes.
+
+An unauthenticated remote trigger for the hard memory limit is a denial-of-service security issue in its own right because it terminates the PHP process. This advisory covers the additional problem that temporary files survive that termination and can accumulate across replacement workers. A remotely triggerable hard timeout can have the same additional effect.
+
+### Details
+
+PHP writes multipart uploads to temporary files before the application script starts. It uses `upload_tmp_dir`, with a fallback to the system temporary directory. PHP also buffers non-multipart request bodies in a temporary stream, which spills to disk when it reaches 16 KiB. These files are normally removed during request shutdown.
+
+The CGI, FPM and LiteSpeed SAPIs skip normal request shutdown when startup fails. CGI and FPM also exit the affected worker. Files already written by the request are therefore left behind.
+
+The reported trigger is a multipart request containing one or more file parts followed by a field with a very long name or value. Parsing the later field can exceed `memory_limit` after the uploads have been written. The report reproduced this with a 35 MB field name, `post_max_size=48M` and `memory_limit=128M`.
+
+In FPM, startup can also fail if the FastCGI connection closes while PHP writes a startup warning to it, such as a warning about an excessively nested input variable. This does not require memory exhaustion. Exploitation through an HTTP frontend requires the frontend to close the FastCGI connection and PHP to attempt the warning write.
+
+The fix additionally handles temporary files left by PHP's hard process-exit paths. On non-thread-safe Unix-like builds, the hard timeout terminates a process that has not finished handling its execution timeout. The hard memory limit terminates the process when an ordinary allocation would exceed the limit controlled by `memory_hard_limit_percent`. On thread-safe builds, this ends every thread. Uploaded files, buffered request bodies, and files backing `tmpfile()` or `php://temp` streams can all be left behind.
+
+The fix removes uploaded files and the buffered request body when startup fails. Before a hard timeout or hard memory limit terminates the process, PHP also removes temporary files already registered for cleanup, including those belonging to other threads. Files already moved with `move_uploaded_file()` are retained. This cleanup is best effort. A file created concurrently with process termination can remain before its path has been registered, but it has not yet received the upload or buffered request data.
+
+### Impact
+
+The startup vulnerability can be triggered before application code runs and does not require application credentials. The attacker needs a reachable URL handled by PHP and a request that causes startup to fail. Uploading files requires `file_uploads` to be enabled, which is the default. The memory-exhaustion trigger depends on the accepted request-body size and the memory available during parsing. The demonstrated request body was about a quarter of the configured memory limit.
+
+In the demonstrated startup attack, the attacker supplies the data that remains on disk. PHP does not remove those files when the worker is replaced, so repeated requests can exhaust disk space or inodes and prevent PHP or other software from writing to the affected filesystem. Repeated CGI or FPM worker termination can also reduce service availability.
+
+The hard-exit paths are security-relevant when an unauthenticated remote attacker can trigger them while temporary files exist. A remote trigger for the hard memory limit already causes process-level denial of service, particularly on thread-safe deployments where other active requests are terminated. The file leak adds persistent resource exhaustion and may affect temporary files from those other requests. Such triggers depend on the application or configuration. Examples include an input-dependent large native allocation, prolonged native processing, or a reduced `memory_hard_limit_percent` that allows request parsing itself to reach the hard limit. Temporary-file leaks caused only by trusted application code are additional cleanup bugs addressed by the same fix.
+
+### Affected versions
+
+Code inspection shows the startup cleanup problem was already present in PHP 4.0.6. The exact first affected release has not been established. The hard timeout was added in PHP 7.1.0. The current hard memory limit mechanism was added in PHP 8.2.35, 8.3.36, 8.4.27 and 8.5.12.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, keeping `post_max_size` and the web server's request-body limit well below `memory_limit` reduces exposure to the reported memory-exhaustion trigger. Disable `file_uploads` where uploads are not needed. These measures do not eliminate every startup-abort or hard-exit path.
+
+Use dedicated temporary storage for `upload_tmp_dir` and, where appropriate, `sys_temp_dir` to limit the effect on other services. Periodically remove abandoned PHP temporary files using an age and ownership policy that avoids files belonging to active requests.
+
+PHP cannot guarantee cleanup after an external process kill or crash, so periodic cleanup remains useful after the upgrade.
+
+## GHSA-8w5p-3fr7-83xp — Shell escaping bypass with legacy charsets can lead to command injection
+- CVE: CVE-2026-128988 | Severity: critical | CVSS: None `None` | CWE: CWE-78
+- Published: 2026-12-17T14:14:06Z | URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
+- Affected other/ext-standard: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-standard: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-standard: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-standard: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-standard: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: 0x00000FF, mfernandezts, Yanhaoxi, AdamKorcz, ArtUkrainskiy, bukka, arnaud-lb, iliaal, nithissh7, LeizhenZhang, DshtAnger, Kushalkhemka, matyapiro31
+
+### Summary
+
+PHP can fail to escape shell metacharacters whose byte value is part of a valid multibyte character in the current locale. Applications that pass request-controlled data to `mail()`'s fifth argument, or use `escapeshellcmd()` before executing a shell command, may allow an unauthenticated attacker to run arbitrary commands with the privileges of the PHP process.
+
+### Details
+
+`php_escape_shell_cmd()` uses `php_mblen()` and the process `LC_CTYPE` to determine the length of each input character. If the locale reports a multibyte character, PHP copies all its bytes to the output and continues before checking them for shell syntax. For example, `zh_CN.gbk` can interpret `0xB5 0x7C` as one character, causing the `0x7C` pipe byte to be emitted without escaping. A POSIX shell that tokenises the command by bytes treats it as a pipeline operator.
+
+The issue also applies when PHP and the receiving shell use different character encodings. On Windows, `php_mblen()` classifies the input through `LC_CTYPE`, but PHP subsequently converts the command using its Windows code-page handling before passing a Unicode command line to `cmd.exe`. A byte treated as a GBK trail byte during escaping can consequently become a standalone shell metacharacter during conversion. The reverse also happens on Windows. A command line that is not valid UTF-8 is converted with the ANSI code page, and when that code page is double-byte, the last byte of a UTF-8 character can take the `^` or `"` that PHP emitted after it as its trail byte. On POSIX, PHP keeps a C or UTF-8 `LC_CTYPE` unless the application calls `setlocale()`, while a locale-aware `/bin/sh` such as bash takes its charset from the environment. When that charset is GBK, GB18030, Big5 or Shift_JIS, the last byte of a UTF-8 character can act as a lead byte and take the backslash emitted by PHP as its trail byte, which leaves the following metacharacter unescaped. In an EUC-TW locale the last two bytes of a UTF-8 character can start a four-byte character that takes the backslash in the same way.
+
+`mail()` escapes `additional_parameters`, its fifth argument, with `php_escape_shell_cmd()` unless `mail.force_extra_parameters` overrides it. PHP then appends the result unquoted to `sendmail_path` and starts the command through `popen()`. An input such as `0xB5 0x7C` followed by a command can therefore escape the intended sendmail invocation. `escapeshellcmd()` exposes the same boundary to applications that construct and execute shell command strings.
+
+The same multibyte-copy path exists in `php_escape_shell_arg()`. Ordinary pipe or backtick bytes do not produce POSIX command injection there because the complete argument is wrapped in single quotes. The closing quote can still be lost when the shell decodes the command as GB18030 and PHP does not. A byte with the high bit set followed by a digit starts a four-byte GB18030 character, and bash takes the quote after it as part of that character, so an argument that follows is no longer quoted.
+
+The fix no longer relies on PHP and the shell agreeing on the charset. On POSIX, a multibyte character that contains an ASCII byte is escaped byte by byte, and an empty quoted string (`''`) is placed between a byte with the high bit set and the escaping backslash, because glibc does not accept a quote as a trail byte in these charsets. `escapeshellcmd()` separates a digit that follows such a byte in the same way, as the two can start a four-byte GB18030 character that takes the byte after them. `escapeshellarg()` does this only for a digit in front of a quote, which is the only byte with a meaning inside the quoted argument. No input is discarded and the escaped command keeps its meaning for the shell.
+
+The separator relies on the C library of the shell rejecting a quote as a trail byte. FreeBSD libc and the macOS libc before macOS 26.4 accept any byte after a lead byte in GBK, Big5, Shift_JIS and EUC locales, and macOS still does in EUC locales. On those systems PHP now drops the lead byte of a character whose trail byte cannot belong to the charset, and the fix prevents injection for a shell that reads bytes or runs in the same locale as PHP, although a locale-aware shell can reject the escaped command as a syntax error. A locale-aware shell that runs in one of these locales while PHP uses a different charset is not fully protected there, and it can still take the closing quote of `escapeshellarg()` as a trail byte. The same applies to bash in an EUC-TW locale with glibc, where the first two bytes of a four-byte character take the byte that follows them. Such a shell is only safe when PHP uses the same charset.
+
+On Windows, characters are split with the code page that PHP uses to convert the command line for `CreateProcessW()`. Complete characters are kept and bytes that do not form a character in that code page are dropped. When PHP runs in UTF-8 mode, which is the default, and the ANSI code page is double-byte (932, 936, 949 or 950), a command line that is not valid UTF-8 is no longer converted with the ANSI code page. `popen()`, `proc_open()` and the functions built on them refuse to run it, and `escapeshellcmd()` and `escapeshellarg()` drop bytes that are not UTF-8. Scripts that pass text in a legacy encoding to commands on such systems need to set `default_charset` or `internal_encoding` to that code page, which then applies to both the escaping and the conversion. Single-byte ANSI code pages keep the previous fallback.
+
+### Impact
+
+Exploitation requires request-influenced data that reaches the affected escaping boundary, and a multibyte charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or a Shift_JIS-family charset, on either side of it. That is the case when the application selects such a locale with `setlocale()`. It is also the case when PHP keeps its default C or UTF-8 `LC_CTYPE` while `/bin/sh` is a locale-aware shell such as bash and inherits such a locale through `LANG`, `LC_CTYPE` or `LC_ALL`. A shell in an EUC-TW locale is exposed in the same way. On Windows it is the case when the ANSI code page is double-byte (932, 936, 949 or 950). The most direct built-in route requires an application to use the fifth argument of `mail()` with a shell-based `sendmail_path`. Applications that execute output from `escapeshellcmd()` provide another route. Systems where PHP and the shell both use a C or UTF-8 locale do not have the demonstrated trigger.
+
+Successful exploitation runs arbitrary shell commands as the PHP or web-server user. The attacker can read or modify data accessible to that account and consume or disrupt application resources. No interaction by another user is required.
+
+### Affected versions
+
+The affected code was introduced by the multibyte handling added for CVE-2008-2051 and first released in PHP 5.2.6. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, use a C or UTF-8 locale both for PHP's `LC_CTYPE` and for the environment that `/bin/sh` inherits (`LANG`, `LC_CTYPE`, `LC_ALL`), and do not pass request-controlled input to `mail()`'s fifth argument. On Windows systems with a double-byte ANSI code page, also reject request data that is not valid UTF-8 before it is used in a command. Setting `mail.force_extra_parameters` to a fixed administrator-controlled value removes that input path. Prefer process APIs that accept an argument array without invoking a shell instead of constructing command strings from untrusted data.
+
+The fixed functions still only see the string they are given. If the command text directly before an escaped value ends in a non-ASCII byte, or in such a byte and a digit, a shell that uses a different charset can combine it with the start of the value. Keep a space between non-ASCII text in the command and the escaped value.
+
+
+## GHSA-jh9v-8282-q3w8 — PDO Firebird BLOB fetch can return uninitialized memory
+- CVE: CVE-2026-151112 | Severity: medium | CVSS: None `None` | CWE: CWE-130, CWE-908
+- Published: 2026-12-17T14:14:03Z | URL: https://github.com/php/php-src/security/advisories/GHSA-jh9v-8282-q3w8
+- Affected other/ext-pdo_firebird: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-pdo_firebird: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-pdo_firebird: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-pdo_firebird: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-pdo_firebird: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: alexandre-daubois, bukka, iliaal
+
+### Summary
+
+PDO Firebird can return uninitialized memory of the PHP process as the value of a BLOB column. When the server announces a BLOB length and then delivers fewer bytes, or when reading the BLOB fails, the driver still returns a string of the full announced length. A malicious or compromised Firebird server, or an attacker who impersonates the server on the network path, decides how many bytes of stale heap memory the application receives in that string.
+
+### Details
+
+To fetch a BLOB column, the driver asks the server for the total length of the BLOB and allocates a string of that length without clearing it. It then reads the BLOB segments into the string until the announced length is reached or the server signals the end of the BLOB. The driver returned the string with the announced length, regardless of how many bytes it had received. The Firebird client library does not compare the delivered data with the announced length either.
+
+When the server ends the BLOB early, the string starts with the bytes that were delivered and the rest is whatever the memory held before. When reading a segment fails, the driver records an error, but the string had already been set as the column value. PDO does not raise an error for a failed column read, so the application receives the row with that string in it.
+
+The fix truncates the string to the number of bytes that were read. When reading fails, the string is freed and the column value is `NULL`.
+
+### Impact
+
+The attacker has to control or impersonate the Firebird server that the application connects to. No particular query is needed, because every fetch of a BLOB column goes through the affected code, including text BLOBs.
+
+The server chooses the announced length and with it the amount of memory that is returned. The memory comes from the heap that PHP uses for request data. It can hold data of the current request and data left behind by earlier requests that the same process handled, such as query results, credentials or session data, as well as heap addresses. In a test, a BLOB announced as 200 bytes with 3 bytes delivered came back as a 200-byte string whose remaining 197 bytes included heap addresses.
+
+The server does not receive the string. The memory reaches the attacker only when the application sends the column value somewhere the attacker can read it, for example when it writes the value back to the database or includes it in a response.
+
+No memory is written and PHP does not crash.
+
+### Affected versions
+
+The driver has returned BLOB values with the announced length since PDO Firebird was first released in PHP 5.1.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, connect only to trusted Firebird servers, over a network path that an attacker cannot interfere with.
+
+## GHSA-q8fm-p8fx-h6r6 — PHP-FPM sample status page XSS via status values inserted as HTML
+- CVE: CVE-2026-150387 | Severity: medium | CVSS: None `None` | CWE: CWE-79
+- Published: 2026-12-17T14:13:57Z | URL: https://github.com/php/php-src/security/advisories/GHSA-q8fm-p8fx-h6r6
+- Affected other/sapi-fpm: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/sapi-fpm: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/sapi-fpm: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/sapi-fpm: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/sapi-fpm: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: alimony, cx-joao-cunhadasilva, bukka, arnaud-lb
+
+### Summary
+
+The sample real-time status page that is installed with PHP-FPM (`status.html`) inserts values from the JSON status response into the page as HTML. An unauthenticated attacker can place markup in a worker's scoreboard entry with an ordinary request and have it executed in the browser of an operator who later loads status data in that page. The attacker does not need access to the status endpoint or to the page.
+
+### Details
+
+PHP-FPM installs `status.html` in its data directory, and the default pool configuration refers to it as a real-time status monitoring sample web page. An operator who uses it serves the file from a web server and loads data with its Manual Refresh or Play button. By default the page then requests `/status?json&full` from its own origin and builds the pool and per-process tables from the response.
+
+The page assigned every value from the response with `innerHTML`. The status endpoint encodes the values correctly for JSON, but `JSON.parse()` returns the original strings, and JSON encoding is not meant to neutralise HTML markup. A value such as `<img src onerror=...>` therefore became an element whose event handler ran in the page. The fixes for [CVE-2026-6735](https://github.com/php/php-src/security/advisories/GHSA-7qg2-v9fj-4mwv) and [CVE-2026-129292](https://github.com/php/php-src/security/advisories/GHSA-3mg3-cr28-46gc) escape the values for each output format of the status endpoint. They do not prevent this issue, because the JSON output is correct and the problem is in how the page uses it.
+
+The request URI column, which includes the query string, is the most direct route. FPM keeps the query string of the last request handled by each worker, up to 511 bytes, and the value remains in the worker's scoreboard entry until it is replaced by a later request. A single request to any PHP script in the pool with markup in its query string is enough, and repeating it plants the payload on several workers. The request method, user and script columns were written to the page in the same way.
+
+The page also inserted the whole response as HTML when it could not be parsed as JSON. In releases without the fix for CVE-2026-129292, a quote in the Basic authentication username makes the JSON response invalid, so an attacker could reach this path as well.
+
+The fix writes all status data to the page as text, including the response that is shown after a parsing error. The status endpoint itself is not changed.
+
+### Impact
+
+Exploitation requires an enabled PHP-FPM status endpoint, an operator who uses the bundled `status.html` page, and a request path through which the attacker's request reaches the monitored pool. The page is not served by default. It has to be placed on a web server by the operator, and the payload runs when the operator loads status data in it. Restricting access to the status endpoint and to the page does not prevent an attacker from planting the payload through a separate application request.
+
+Successful exploitation runs JavaScript in the origin that serves the page. It can expose the access-controlled status data, including request URIs and query strings of other clients. If the page shares an origin with the application, the script can also act with the operator's session and read data available to that origin, including cookies that are not protected by `HttpOnly`.
+
+### Affected versions
+
+The status page was added in PHP 5.3.9 and has inserted the status values as HTML since then. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. A copy of `status.html` that was placed in a document root is not replaced by the upgrade and has to be updated from the fixed release. Until then, do not use the bundled page, or change it to assign the status values with `textContent` instead of `innerHTML`. Serving the page from an origin that is not shared with an application limits what an injected script can reach. Other consumers of the JSON status output should likewise treat all field values as untrusted text.
+
+## GHSA-m3cq-rxj5-32q9 — SOAP WSDL schema attribute that refers to itself can crash PHP
+- CVE: CVE-2026-151055 | Severity: medium | CVSS: None `None` | CWE: CWE-674
+- Published: 2026-12-17T14:13:43Z | URL: https://github.com/php/php-src/security/advisories/GHSA-m3cq-rxj5-32q9
+- Affected other/ext-soap: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-soap: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-soap: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-soap: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-soap: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: kloylab, alexandre-daubois, patapik, scofaild23, bukka
+
+### Summary
+
+PHP's SOAP extension can exhaust the native stack while loading a WSDL document. A schema attribute that is declared at the top level with a `ref` instead of a `name` is resolved against itself without end, and the PHP process is terminated. An attacker who controls a WSDL that an application loads with `SoapClient` or `SoapServer` can crash the process handling that request.
+
+### Details
+
+XML Schema lets a type reuse a globally declared attribute through `<xsd:attribute ref="..."/>`. The SOAP extension records global attribute declarations while it reads the schema and resolves the references in a second pass, copying the name, type and default from the declaration that a reference points to. Before it copies them, it resolves the target declaration first.
+
+XML Schema does not allow `ref` on a top-level attribute declaration, but the extension accepts it and treats the referenced name as the name of the declaration:
+
+```xml
+<xsd:schema targetNamespace="urn:example">
+  <xsd:attribute ref="tns:A"/>
+</xsd:schema>
+```
+
+The declaration is therefore stored under the same qualified name that it refers to. When the second pass looks the reference up, it finds the declaration itself and resolves it again. Nothing marks the declaration as being in progress, so the function calls itself until the stack is exhausted and the process receives `SIGSEGV`.
+
+The declaration does not have to be used by any type, message or operation. It is reached in a schema that is embedded in the WSDL and in one that is pulled in through `xsd:import`, `xsd:include`, `xsd:redefine` or a WSDL `import`. A reference with an undeclared or missing prefix behaves the same way. The document is small and only a few levels deep, so the limits on XML nesting depth do not apply.
+
+The fix records the attribute declarations that are being resolved and reports the error `Parsing Schema: recursive attribute 'ref' attribute` when a reference leads back to one of them. `SoapClient` raises it as a `SoapFault` and `SoapServer` answers with a SOAP fault. References from a type to a named global attribute are resolved as before.
+
+### Impact
+
+Exploitation requires an application that loads a WSDL whose content the attacker controls. That is the case for a malicious or compromised SOAP service whose WSDL the application consumes, for an attacker who can modify a WSDL fetched over plain HTTP in transit, and for an application that accepts a WSDL location from its users. The crash happens while the `SoapClient` or `SoapServer` object is constructed, before any SOAP call is made, and needs no credentials for the application itself.
+
+The PHP process that loads the document is terminated and the request it was handling fails. Process managers such as PHP-FPM and Apache start a replacement worker. On thread-based deployments the other requests running in the same process fail as well. A WSDL that fails to load is never stored in the WSDL cache, so every request that loads it crashes for as long as the document is served. No memory corruption, confidentiality impact or integrity impact was observed.
+
+### Affected versions
+
+The self-referencing lookup has been possible since support for attribute references was added to the SOAP extension in PHP 5.0.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, load WSDL documents only from sources you trust and do not pass a WSDL location supplied by users to `SoapClient` or `SoapServer`. Fetch remote WSDL documents and the schemas they import over HTTPS so that they cannot be replaced in transit. Keeping a reviewed local copy of a remote service's WSDL and its imported schemas, and loading that copy, removes the dependency on the remote document.
+
+Non-WSDL mode does not parse a schema and is not affected.
+
+## GHSA-2cjx-4p9f-p5vq — Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service
+- CVE: CVE-2026-150739 | Severity: high | CVSS: None `None` | CWE: CWE-770, CWE-834
+- Published: 2026-12-17T14:13:37Z | URL: https://github.com/php/php-src/security/advisories/GHSA-2cjx-4p9f-p5vq
+- Affected other/ext-date: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-date: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-date: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-date: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-date: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: fereidani, derickr, bukka
+
+### Summary
+
+`DateTimeZone::getTransitions()` and `timezone_transitions_get()` compute the daylight saving transitions of a time zone year by year up to the requested end timestamp, without limiting the number of years. An application that passes a request-controlled timestamp to them allows an unauthenticated attacker to keep a PHP worker at full CPU load for a long time, or to make PHP reach the hard memory limit, which terminates the PHP process.
+
+### Details
+
+Time zone data stores explicit transitions only for a limited period, typically up to 2037. For later dates it carries a rule that describes when daylight saving time starts and ends in each year. When the requested range extends past the last stored transition, PHP applies this rule to every year from that transition up to the year of the end timestamp.
+
+The end timestamp is taken from the caller without any limit. `PHP_INT_MAX` falls in the year 292277026596, so the loop can cover about 2.9e11 years. This has two possible outcomes.
+
+If the start timestamp is also far in the future, every transition computed for the years before it is discarded. Nothing is allocated, so `memory_limit` does not stop the loop, and the loop does not check the execution time limit. On PHP 8.4 and later the loop ends once the whole range has been processed. The report measured about 36 million years per second, which is roughly two hours for the full range. On PHP 8.2 and 8.3 the loop counter is 32 bits wide and can never reach such an end year, so the loop does not end. On non-thread-safe Unix-like builds with a non-zero `max_execution_time`, the hard timeout terminates the process `hard_timeout` seconds after the limit expires, which is after 32 seconds with the default settings of the web SAPIs. On thread-safe builds and on Windows the loop is not interrupted.
+
+If the start timestamp is much earlier than the end, each year adds two entries to the returned array. The loop continues after the request has exceeded `memory_limit` and keeps allocating until it reaches the hard memory limit, which is twice `memory_limit` by default. PHP then terminates the process with exit status 137. On thread-safe builds this ends every thread of the process. Only the end timestamp has to be large for this, because the start defaults to the earliest possible time. With the default `memory_limit` of 128M, an end timestamp of about 5e12 is enough, which is around the year 159000. A current Unix time expressed in microseconds is already beyond that value.
+
+A call without arguments ends at the 32-bit maximum in 2038 and is not affected. Time zones without a daylight saving rule, such as UTC or Asia/Tokyo, are not affected either.
+
+The fix starts the yearly computation at the year of the start timestamp when that is later than the last stored transition, so years that cannot contribute to the result are no longer processed. The loop also stops as soon as the request has exceeded `memory_limit`, so an overly long range ends with the ordinary memory limit error instead of reaching the hard limit.
+
+### Impact
+
+Exploitation requires an application that passes request-influenced values as the timestamp arguments of `DateTimeZone::getTransitions()` or `timezone_transitions_get()` for a time zone with a daylight saving rule. Applications that call them without arguments, or only with values they compute themselves, are not exposed. No authentication is needed beyond what the application requires to reach that call.
+
+A large end timestamp alone terminates the PHP process in less than a second. With FPM this costs one worker per request. In thread-safe deployments, all requests served by the same process are terminated with it.
+
+With both timestamps far in the future, each request occupies one worker at full CPU load. On non-thread-safe Unix-like builds the worker is terminated after `max_execution_time` plus `hard_timeout` seconds, so the attacker has to keep sending requests to hold the pool busy. On other builds, or when `max_execution_time` is 0, the worker stays busy for hours or indefinitely, and as many requests as there are workers make the application unavailable until PHP is restarted.
+
+Only availability is affected. No data is disclosed or modified.
+
+### Affected versions
+
+The yearly computation was added to `DateTimeZone::getTransitions()` in PHP 8.1.0. Since PHP 8.1.6 and 8.2.0, transitions before the start timestamp are skipped, which made the loop without memory use possible. Termination by the hard memory limit applies from PHP 8.2.35, 8.3.36, 8.4.27 and 8.5.12, where that limit was added, and in 8.6.0. Earlier releases end such a request with the ordinary memory limit error. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, validate timestamps that originate from a request before passing them to `DateTimeZone::getTransitions()` or `timezone_transitions_get()`, and reject values outside the range the application needs, for example anything beyond the year 2100. A non-zero `max_execution_time` bounds the CPU use only on non-thread-safe Unix-like builds.
+
+After the upgrade, a very long range still uses memory up to `memory_limit` before the request fails, so validating such input remains advisable.
+
+## GHSA-6mvj-rw88-vq2q — PHP Apache module use-after-free during internal redirects
+- CVE: CVE-2026-151113 | Severity: critical | CVSS: None `None` | CWE: CWE-416, CWE-1265
+- Published: 2026-12-17T14:13:34Z | URL: https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q
+- Affected other/sapi-apache2handler: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/sapi-apache2handler: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/sapi-apache2handler: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/sapi-apache2handler: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/sapi-apache2handler: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: notr1ch, bukka, arnaud-lb, n132, aquat1ca
+
+### Summary
+
+PHP running as an Apache module can start and shut down a second PHP request while an earlier request is still active. The nested shutdown frees memory and request state that the first request continues to use. An unauthenticated attacker who can trigger this reentry can cause denial of service and potentially execute arbitrary code with the worker's privileges.
+
+The demonstrated command-execution path uses a malformed multipart request and a local PHP-backed `ErrorDocument 400`. This issue affects the `apache2handler` SAPI, commonly called `mod_php`. PHP-FPM and PHP-CGI do not use the affected in-process Apache request lifecycle.
+
+### Details
+
+Apache can internally redirect a request to another handler while a module is reading the request body or sending its response. PHP's Apache handler did not consistently distinguish an ordinary include-style subrequest from a redirect that would start a new PHP request lifecycle.
+
+For the most direct demonstrated trigger, Apache is configured with a local error document handled by PHP, for example:
+
+```apache
+ErrorDocument 400 /err.php
+```
+
+An attacker sends a chunked `multipart/form-data` POST to a reachable PHP script. An invalid chunk-size line makes Apache generate HTTP 400 while PHP is still parsing the multipart body during request startup. Apache's internal redirect enters the PHP handler again. The second request's shutdown frees the request heap and clears shared SAPI state, including `SG(server_context)`. Control then returns to the first multipart parser, which reads and writes through stale pointers to its buffers, strings and hash tables.
+
+Further investigation demonstrated command execution through attacker-controlled reuse of the freed multipart state. The application does not need to provide any code-execution functionality.
+
+The underlying lifecycle problem is broader than malformed uploads or status 400. A PHP-backed `ErrorDocument 500` can reenter PHP when Apache rejects an invalid response header while the original script is running. An application that copies attacker-controlled bytes into a response header can expose that path. Memory corruption was also reproduced when the rejection occurs during `virtual()`. Apache modules can issue other internal redirects while PHP is active, including a `mod_cache` retry of an uncacheable 304 response. These paths require their own reachable trigger. Merely configuring a PHP error document for an arbitrary status does not establish exploitability. The historical handling of 413 is different, and no code-execution chain through 413 was demonstrated.
+
+The fix tracks the complete lifetime of the active PHP request and never starts another PHP request inside it. When reading the request body fails before the response has started, PHP discards the output of the failed request and returns the error to Apache after the request has shut down, so that Apache runs the error document at that point. Other redirects that reach PHP while a request is active are deferred, the output belonging to the replaced response is discarded, and the redirected handler runs after the active request has shut down. If reading the request body fails after the response has started, Apache ends the response and PHP discards the output written after it. Ordinary PHP subrequests continue to run as includes and retain the outer request's bailout target. Successful redirects, including cache retries, do not falsely mark the connection aborted.
+
+### Impact
+
+The multipart attack requires Apache to run PHP in-process, a reachable PHP URL with multipart parsing enabled, and an effective local `ErrorDocument 400` that reaches PHP. The malformed framing must reach Apache while PHP is reading the body. A front end that rejects or normalises that framing prevents this particular trigger. No authenticated session, upload form, attacker-controlled PHP script, or application call to `virtual()` is required.
+
+One unauthenticated request can terminate the worker. Repeated crashes can disrupt service, and interrupted uploads can leave temporary files behind. Command execution has been demonstrated with known runtime addresses. The multipart chain is one way to exploit the underlying memory corruption, and other exploitation paths are likely to exist. A complete remote exploit is considered feasible. The demonstrated approach still needs a suitable ASLR bypass, while a different exploitation chain may have different requirements. Exploitation details can vary with the PHP build and server configuration.
+
+### Affected versions
+
+The handler has started a second request for redirects that carry an error status since PHP 4.4.1 and PHP 5.0.5. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a temporary workaround for the demonstrated ErrorDocument paths, use Apache's built-in or static error responses instead of PHP-backed local handlers, for example `ErrorDocument 400 default` and `ErrorDocument 500 default`. Check inherited configuration and rewrites so that the selected error response does not reach `mod_php`. See Apache's [ErrorDocument documentation](https://httpd.apache.org/docs/2.4/mod/core.html#errordocument).
+
+This workaround does not address every possible internal redirect from an Apache module. Moving PHP execution to PHP-FPM removes the affected in-process lifecycle. Process hardening may make exploitation harder, but does not correct the request-lifecycle flaw.
+
+
+## GHSA-8mvj-9vcm-2r68 — Session files handler leaks path existence in strict mode
+- CVE: CVE-2026-150728 | Severity: medium | CVSS: None `None` | CWE: CWE-23, CWE-204
+- Published: 2026-12-17T14:13:31Z | URL: https://github.com/php/php-src/security/advisories/GHSA-8mvj-9vcm-2r68
+- Affected other/ext-session: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-session: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-session: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-session: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-session: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: thg2k, alexandre-daubois, arnaud-lb, bukka
+
+### Summary
+
+When PHP uses the built-in files session handler with `session.use_strict_mode` enabled, an unauthenticated remote attacker can use a crafted session ID to determine whether a path outside the session directory exists. Exploitation requires a known, traversable directory whose name begins with `sess_` in the session storage location.
+
+### Details
+
+Strict mode checks whether a supplied session ID already exists before accepting it. The files handler builds a filename from `session.save_path`, the `sess_` prefix, and the supplied ID. It checks that path before validating the characters in the ID, so a value containing directory traversal sequences can make the existence check reach outside the configured session directory.
+
+When the probed path exists, PHP keeps the supplied ID and subsequently rejects it while opening the session file. When the path does not exist, PHP creates a new session ID. An attacker can distinguish these cases through the response, including whether PHP sends a new session cookie. The ordinary session-file open operation already rejects traversal characters, so this route does not expose file contents.
+
+The fix validates the ID before the files handler builds a path. Invalid IDs are rejected consistently, regardless of whether the attacker-selected path exists.
+
+### Impact
+
+An attacker can test for the existence of files or directories accessible to the PHP process without authentication or interaction by another user. The application must start a session using the native files handler with `session.use_strict_mode=1`. On POSIX systems, the directory needed to traverse past the `sess_` prefix must already exist and be known to the attacker. Strict mode is not enabled by default, although enabling it is recommended for session security.
+
+The demonstrated remote impact is limited to path-existence disclosure. It does not disclose file contents or directly modify the probed files.
+
+### Affected versions
+
+The vulnerable strict-mode existence check was introduced in PHP 5.5.2. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, reject incoming session IDs that contain characters other than ASCII letters, digits, commas, and hyphens before calling `session_start()`. Apply the same validation to any other untrusted value passed to `session_id()`. Keep the session storage directory dedicated to session data and prevent untrusted users from creating directories in it. Disabling strict mode removes this particular existence check but weakens protection against session fixation and is not recommended as a general workaround.
+
+
+## GHSA-q3c8-9r63-7m6r — PHP Apache module memory corruption after an included script is aborted
+- CVE: CVE-2026-150630 | Severity: critical | CVSS: None `None` | CWE: CWE-416, CWE-460
+- Published: 2026-12-17T14:13:28Z | URL: https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r
+- Affected other/sapi-apache2handler: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/sapi-apache2handler: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/sapi-apache2handler: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/sapi-apache2handler: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/sapi-apache2handler: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: arnaud-lb, bukka
+
+### Summary
+
+PHP running as an Apache module can continue executing a script after a PHP script that it included through `virtual()` or SSI was aborted. The aborted include leaves shared variables and the VM stack in an invalid state. An attacker who can trigger this through a reachable application path may cause memory corruption, disclose process memory, or execute arbitrary code with the Apache worker's privileges.
+
+This issue affects the `apache2handler` SAPI, commonly called `mod_php`. PHP-FPM and PHP-CGI do not use this in-process Apache include mechanism.
+
+### Details
+
+PHP subrequests invoked through `virtual()` or an SSI output filter can run inside an already active PHP request and share its variables. If the included script is aborted while executing, the Apache handler returns to its caller without completing the normal cleanup and restoration of that shared state. Continued execution can access freed values or write outside a VM-stack allocation.
+
+An included script is aborted in this way by a fatal error that is not an uncaught exception, such as `trigger_error()` with `E_USER_ERROR` or an exceeded execution time limit. It is also aborted when the client closes the connection while the included script is sending output and `ignore_user_abort` is not enabled. The closed connection needs no error in the application.
+
+The fix prevents the affected PHP execution from continuing after an unfinished include. Apache finishes handling the subrequest before PHP terminates the owning execution. The including script still continues when the included script exits, ends with an uncaught exception or exceeds the memory limit, because the included script has unwound normally in those cases.
+
+### Impact
+
+Exploitation requires an application that runs a PHP include-style subrequest while PHP is active. The attacker has to abort the included script, either by triggering a fatal error in it or by closing the connection while it is sending output. In the second case the attacker does not receive the rest of the response. The resulting impact depends on how the application subsequently uses its variables and execution state. A PHP-backed ErrorDocument is not required.
+
+Worker crashes, process-memory disclosure, and attacker-influenced writes have been reproduced. Native command execution has also been demonstrated in a controlled application with the normal allocator, ASLR, and Full RELRO enabled. The demonstrated chain depends on suitable application behavior and knowledge of the deployed binaries. It is not a universal exploit for every use of `virtual()`.
+
+### Affected versions
+
+The Apache handler has caught the abort of an included script and returned to the including script since PHP 4.3.4. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a temporary workaround, avoid application paths that include PHP through `virtual()` or SSI while another PHP script is executing. Disabling `virtual()` alone does not prevent PHP-backed SSI includes. Enabling `ignore_user_abort` removes only the closed connection trigger. Moving PHP execution to PHP-FPM avoids the affected Apache module path.
+
+
+## GHSA-72xx-jh52-448m — JIT memory corruption after a process is terminated during a compilation
+- CVE: CVE-2026-150691 | Severity: critical | CVSS: None `None` | CWE: CWE-459, CWE-825
+- Published: 2026-12-17T14:13:25Z | URL: https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m
+- Affected other/ext-opcache: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-opcache: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-opcache: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-opcache: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-opcache: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: dunglas, arnaud-lb, bukka
+
+### Summary
+
+While the OPcache JIT compiles a function or a trace at run time, it stores pointers to memory of the compiling process in function data that is kept in shared memory. If that process is terminated before the compilation finishes, the pointers stay there and other PHP processes use them in their own compilations as if they pointed to their own memory. The affected processes crash, and their replacements keep crashing on the same code until PHP is restarted. Where the stale pointers meet data of the current process instead of unmapped memory, the result is memory corruption that could potentially lead to remote code execution.
+
+The issue requires the JIT to be enabled, which is not the default, and a server where several PHP processes share one OPcache instance. This is the case for PHP-FPM and for the Apache module, including Apache with a threaded MPM and a thread-safe PHP module. One of those processes has to be terminated in the middle of a compilation, which an attacker cannot cause directly.
+
+### Details
+
+When the JIT compiles at run time, which includes the tracing JIT, each cached function has a structure in shared memory for the results of its analysis. During a compilation the JIT fills it with the control-flow graph, the SSA form, the type information and the call information of the function. This data is allocated in the private memory of the compiling process, and the structure is cleared again when the compilation ends.
+
+A process that is terminated in between leaves the structure filled. The tracing JIT treats a function whose structure is already filled as analysed and reuses the data when a trace enters that function or returns to it. The function JIT adds the calls it finds to the lists that are already present and then walks them. In both cases a later compilation, in any process, follows pointers that were only meaningful in the process that no longer exists. They refer to unmapped memory or to unrelated data of the current process. Nothing clears the structure afterwards, so every process that compiles code involving the function is affected.
+
+The processes that share an OPcache instance are started from the same parent and lay out their memory in a similar way. The stale pointers therefore often fall into the memory that the current process uses for the request it is handling, which can hold data sent by a client. The JIT takes the types of values from the data it finds there and generates machine code that relies on them. With wrong type information that code treats a value as a different type than it has.
+
+The fix keeps a list in shared memory of the structures that the running compilation writes to. A structure is added to the list before it is filled, and every compilation first clears the structures that the list still names from a compilation that did not finish.
+
+### Impact
+
+An attacker has to get a process terminated while it is compiling and has no direct way to do that.
+
+The most practical route is a threaded server, such as Apache with the worker or event MPM and a thread-safe PHP module. There a crash in one thread ends the whole process, including any thread that is inside a compilation at that moment. An attacker who can crash PHP through an unrelated bug chooses the moment of the crash and can repeat it while other requests make the JIT compile code. The shared memory belongs to the parent process of the server, so the process that replaces the crashed one and the other server processes use the data that was left behind. A server that consists of a single process loses the shared memory together with that process and is not affected in this way.
+
+Without threads, a crash from an unrelated bug does not fall into a compilation of the same process, so the termination has to come from outside. The most likely case is PHP-FPM, which kills a worker with SIGTERM when `request_terminate_timeout` expires. That setting is not set by default. A remote client that can send requests running longer than the timeout gets a worker killed each time but cannot choose the moment of the kill, and compiling a function or a trace takes a short time, mostly while the JIT is warming up after a start. This makes a deliberate trigger very difficult. Any other termination of a process during a compilation has the same impact, for example by the out-of-memory killer of the operating system.
+
+Once it has happened, a request that makes a process compile code involving the affected function usually terminates that process with a segmentation fault. The SAPI replaces the worker and the replacement fails in the same way, so the affected part of the application can stay unavailable until PHP is restarted.
+
+A client whose request data ends up where the stale pointers point can go further than a crash. In a test setup a worker was terminated at a chosen point of a compilation, and the memory layout of the workers had been measured beforehand on the same build. With address space layout randomisation enabled, requests from a second client disclosed an address in the memory of the worker, read a value from that memory that the application does not output, and made the worker jump to an address chosen by the client. Command execution was not demonstrated, but it has to be considered possible from that point. Such an attack needs knowledge of the PHP build and of the application code that gets compiled.
+
+The JIT is disabled by default because `opcache.jit_buffer_size` is 0, and since PHP 8.5 also because `opcache.jit` is `disable`. Installations that have not enabled it are not affected.
+
+### Affected versions
+
+The JIT has stored this data in shared memory since it was added in PHP 8.0.0. This is based on code inspection.
+
+Versions before PHP 8.2.35, 8.3.36, 8.4.27 and 8.5.12 can also get into this state without a terminated process, when a request exceeds `memory_limit` during a compilation.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, restarting or reloading PHP clears the stale data once workers start crashing. In PHP-FPM, `emergency_restart_threshold` and `emergency_restart_interval` can do this automatically. `opcache_reset()` is not sufficient when preloading is used, because preloaded functions keep their data. Disabling the JIT with `opcache.jit=disable` or `opcache.jit_buffer_size=0` removes the issue.
+
+
+
+## GHSA-846w-7xwm-8x7c — OPcache shared cache type confusion can crash PHP workers
+- CVE: CVE-2026-150690 | Severity: medium | CVSS: None `None` | CWE: CWE-362, CWE-843
+- Published: 2026-12-17T14:13:22Z | URL: https://github.com/php/php-src/security/advisories/GHSA-846w-7xwm-8x7c
+- Affected other/ext-opcache: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-opcache: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-opcache: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-opcache: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-opcache: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: iloveleon19, bukka, arnaud-lb
+
+### Summary
+
+PHP applications using OPcache can crash when requests look up cached scripts while other requests add or change entries in the shared script cache. An unauthenticated remote attacker can increase the chance of hitting the issue by sending concurrent requests that cause previously uncached scripts to be loaded, for example during deployment, worker reloads, or application cache generation.
+
+### Details
+
+OPcache allows several processes or threads to read its shared script cache while another execution context updates it. A new entry can become visible before all of its fields are ready. Updating an existing entry to refer to another cached script also changes its data pointer and the flag describing that pointer separately. A reader can consequently treat a cache entry as a compiled script and access invalid memory.
+
+A related case occurs when an existing alias points to an entry that is later changed into another alias. The old lookup code does not fully resolve the resulting chain. This can leave a cached path that continues to fail after the original request has ended.
+
+The issue has been observed in production on ARM64 and reproduced on x86-64. It affects shared OPcache use by concurrent processes or threads and is not limited to thread-safe PHP builds. The fix publishes entries atomically, stores an entry's pointer and its type together, and makes readers resolve alias chains consistently.
+
+### Impact
+
+Successful exploitation can terminate a PHP worker and fail the requests it was handling. Repeated failures can temporarily reduce service availability while workers are replaced. An invalid alias chain can cause further requests to fail until the affected shared cache is cleared.
+
+Exploitation through HTTP depends on a reachable application path that loads scripts while the relevant cache entries are being created or changed. A deployment, cache reset, or feature that generates PHP cache files can supply that condition. Repeating requests to an unchanged, fully cached script does not by itself create new cache transitions. The assessed remote impact is denial of service through process crashes.
+
+### Affected versions
+
+The affected shared-cache design was present when OPcache was bundled with PHP 5.5.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Disabling OPcache with `opcache.enable=0` in the server configuration avoids the affected shared-cache path. Restarting the PHP service clears an existing invalid shared-cache state. Draining traffic during deployment and warming the cache before restoring normal concurrency can reduce exposure, but does not prevent later application-driven cache insertions or updates.
+
+
+## GHSA-2pc2-jj6q-5rph — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection
+- CVE: CVE-2026-151070 | Severity: critical | CVSS: None `None` | CWE: CWE-89, CWE-116
+- Published: 2026-12-17T14:13:20Z | URL: https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph
+- Affected other/ext-mysqlnd: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-mysqlnd: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-mysqlnd: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-mysqlnd: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-mysqlnd: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: KentarouTakeda, kahsein, br1p4v3s1, schubertnico, yutljp, voidfnc, arnaud-lb, bukka, XMRhapsody0807
+
+### Summary
+
+PHP's MySQL native driver (mysqlnd) can fail to escape a string correctly when the connection uses the `gb18030` character set. A byte that starts a multibyte character but is not followed by a valid continuation is left unescaped, and the MySQL server combines it with the backslash that PHP adds in front of the following quote. Applications that rely on `mysqli_real_escape_string()`, `PDO::quote()` or PDO emulated prepared statements on such a connection may allow an unauthenticated attacker to inject SQL.
+
+### Details
+
+In `gb18030`, a byte in the range 0x81 to 0xFE starts a two-byte or four-byte character, and the backslash (0x5C) is a valid second byte of a two-byte character. When PHP escapes a string for a multibyte connection character set, it copies complete characters unchanged. A lead byte that does not start a complete character is supposed to get a backslash of its own, so that the server cannot join it with the byte that follows. For `gb18030` this check never matched and such a lead byte was copied as it is.
+
+For example, the input bytes `0x81 0x27`, a lead byte followed by a single quote, are escaped to `0x81 0x5C 0x27`. The server reads `0x81 0x5C` as one character, so the quote ends the string literal and the rest of the input is parsed as SQL. A four-byte character that is cut short has the same effect, because its third byte is a lead byte as well.
+
+The affected escaping is used by `mysqli_real_escape_string()`, `mysqli::real_escape_string()` and their aliases, by `PDO::quote()`, and by PDO_MySQL when it emulates prepared statements, which is its default. With emulation, PHP quotes the bound parameters itself and sends the complete statement as text. Statements prepared on the server, such as those created with `mysqli_prepare()` or with `PDO::ATTR_EMULATE_PREPARES` disabled, send their parameters separately from the SQL text and are not affected.
+
+A connection uses `gb18030` when the application selects it, for example with `mysqli_set_charset()` or the `charset` option of the PDO DSN. It also uses `gb18030` when no character set is selected and `gb18030` is the default character set of the server, because the driver then adopts the server default. The other multibyte character sets in which the backslash can be a trail byte, `gbk`, `big5`, `sjis` and `cp932`, are escaped correctly.
+
+The fix escapes every `gb18030` lead byte that does not start a complete character, as is already done for the other multibyte character sets. The escaped form of valid `gb18030` text does not change.
+
+PDO_MySQL can also be built against the MySQL client library instead of the native driver. It then uses the escaping of that library, which is not part of PHP and is not changed by this fix. MySQL addressed the same problem in its client library as Bug#40155372.
+
+### Impact
+
+Exploitation requires an application that uses `gb18030` as the connection character set and places request-controlled strings into SQL statements through the affected escaping functions or through emulated prepared statements. The attacker only has to send a value containing a byte sequence that is not valid `gb18030`. No authentication or interaction by another user is required unless the application itself demands it. Applications that use PDO prepared statements with the default settings are exposed without any unsafe coding on their part.
+
+Successful exploitation lets the attacker change the SQL statement that the application runs. Depending on the statement and the privileges of the database account, the attacker can read or modify data in the database and bypass checks that are implemented in SQL, such as a login query.
+
+Only the connection character set matters. Connections that use `utf8mb4` or any character set other than `gb18030` are not affected, even when the tables store their data in `gb18030`.
+
+### Affected versions
+
+Support for `gb18030` was added to the MySQL native driver in PHP 5.6.0 and the issue has been present since then. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, use `utf8mb4` as the connection character set where possible. The server converts between the connection character set and the character set of the tables, so data stored in `gb18030` remains usable. If `gb18030` is the default character set of the server, select the connection character set explicitly.
+
+Where the connection has to stay on `gb18030`, use statements prepared on the server by setting `PDO::ATTR_EMULATE_PREPARES` to `false` or by using `mysqli_prepare()` instead of escaping. Alternatively, reject input that is not valid `gb18030` before it is used in a statement, for example with `mb_check_encoding($value, 'GB18030')`.
+
+Installations where PDO_MySQL is built against the MySQL client library need an updated version of that library.
+
+
+## GHSA-2j6r-mvv5-p6pf — SOAP WSDL schema group references resolved without a depth limit can crash PHP
+- CVE: CVE-2026-151056 | Severity: medium | CVSS: None `None` | CWE: CWE-674
+- Published: 2026-12-17T14:13:16Z | URL: https://github.com/php/php-src/security/advisories/GHSA-2j6r-mvv5-p6pf
+- Affected other/ext-soap: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-soap: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-soap: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-soap: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-soap: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: bukka, alexandre-daubois, iliaal, Saku0512
+
+### Summary
+
+PHP's SOAP extension follows `xsd:group` and `xsd:attributeGroup` references in the schema of a WSDL document without a depth limit. A group that refers back to itself, or a sufficiently long chain of groups that refer to one another, makes the extension recurse until the native stack is exhausted and the PHP process is terminated. An attacker who controls a WSDL that an application loads with `SoapClient` or `SoapServer` can crash the process handling that request.
+
+### Details
+
+XML Schema lets a named group of elements or attributes be reused by reference. The SOAP extension reads the schema first and resolves these references in a second pass. To resolve a reference to an `xsd:group` it resolves the referenced group, which in turn resolves every reference that group contains. References to an `xsd:attributeGroup` are followed in the same recursive way. The depth of this recursion is not limited.
+
+A group that refers to itself, directly or through other groups, is followed without end. PHP 8.4.26, 8.5.11 and 8.6.0 detect such a cycle and reject the schema. PHP 8.2 and 8.3 did not receive that change and still crash.
+
+A chain of distinct groups, each referring to the next one, contains no cycle and is followed to its end on every version. With the default 8 MiB stack a chain of some tens of thousands of groups is enough, and fewer are needed where threads have smaller stacks. Every group in the chain can be declared at the top level of the schema, so the document stays only a few levels deep and the limits on XML nesting depth do not apply.
+
+The order of the declarations can move the crash. If each group is declared before the one that refers to it, every reference is already resolved when it is followed and loading succeeds, but the resulting content model is as deep as the chain. Code that walks this model recursively then overflows the stack later, for example in `SoapClient::__getTypes()`.
+
+The fix adds the cycle check to PHP 8.2 and 8.3. On all branches it limits both the recursion that resolves group and attribute group references and the depth of the resulting content model to 2048 levels. A schema that exceeds the limit is rejected with the error `Parsing Schema: nesting level too deep`, which `SoapClient` raises as a `SoapFault` and `SoapServer` returns as a SOAP fault. As a compatibility consequence, schemas with more than roughly 500 chained group references or 2000 chained attribute group references no longer load. Ordinary WSDL documents are far below these numbers.
+
+A top-level attribute declaration that refers to itself is a separate issue tracked as GHSA-m3cq-rxj5-32q9.
+
+### Impact
+
+Exploitation requires an application that loads a WSDL whose content the attacker controls. That is the case for a malicious or compromised SOAP service whose WSDL the application consumes, for an attacker who can modify a WSDL fetched over plain HTTP in transit, and for an application that accepts a WSDL location from its users. In most cases the crash happens while the `SoapClient` or `SoapServer` object is constructed, before any SOAP call is made. It needs no credentials for the application itself.
+
+The PHP process that loads the document is terminated and the request it was handling fails. Process managers such as PHP-FPM and Apache start a replacement worker. On thread-based deployments the other requests running in the same process fail as well. A WSDL that fails to load is never stored in the WSDL cache, so every request that loads it crashes for as long as the document is served. No memory corruption, confidentiality impact or integrity impact was observed.
+
+### Affected versions
+
+The unbounded recursion has been present since support for group and attribute group references was added to the SOAP extension in PHP 5.0.0. This is based on code inspection. PHP 8.4.26 and later, 8.5.11 and later, and 8.6.0 already reject cyclic references and are affected only by long chains.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, load WSDL documents only from sources you trust and do not pass a WSDL location supplied by users to `SoapClient` or `SoapServer`. Fetch remote WSDL documents and the schemas they import over HTTPS so that they cannot be replaced in transit. Keeping a reviewed local copy of a remote service's WSDL and its imported schemas, and loading that copy, removes the dependency on the remote document.
+
+Non-WSDL mode does not parse a schema and is not affected.
+
+## GHSA-588p-2r25-9crr — Mysqlnd over-reads in greeting and column definition packets
+- CVE: CVE-2026-151083 | Severity: medium | CVSS: None `None` | CWE: CWE-125, CWE-130
+- Published: 2026-12-17T14:13:13Z | URL: https://github.com/php/php-src/security/advisories/GHSA-588p-2r25-9crr
+- Affected other/ext-mysqlnd: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-mysqlnd: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-mysqlnd: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-mysqlnd: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-mysqlnd: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: kamil-tekiela, arnaud-lb, bukka, jungmingi-lab, m0x41nos, fattylin0110, wtatarski
+
+### Summary
+
+PHP's MySQL native driver (mysqlnd) reads past the end of the server greeting when the packet ends inside the second part of the authentication scramble. The 1 to 11 bytes that are read become part of the scramble, and a malicious or compromised MySQL server can recover them from the `mysql_native_password` response of the client. This discloses stale memory of the PHP process to the server.
+
+A second and much smaller disclosure exists in the parsing of result set column definitions. A column definition that is one byte short makes the driver read past the end of the packet, and the server can learn whether one of the bytes found there has one specific value.
+
+Both mysqli and PDO MySQL are affected because they use mysqlnd. This advisory is limited to these two reads.
+
+### Details
+
+The server greeting carries the 20-byte scramble in two parts, and the second part is 12 bytes long. The driver copied all 12 bytes as soon as the packet contained at least one byte of that part. When the server sends fewer than 12 bytes and ends the packet there, the missing 1 to 11 bytes are taken from the memory that follows the packet.
+
+A column definition packet contains six strings followed by a length byte and 12 bytes of fixed-length fields. The driver checked for 12 remaining bytes although it consumes 13. A packet that is one byte short leaves the parser one byte past the end of the packet, where it decodes a length-encoded integer from the bytes that follow. On 64-bit builds the packet is accepted only when the first of those bytes is `0xFB`, which is the encoding of NULL. With any other value the driver rejects the packet. The driver also read the length byte without checking that the packet still contained it, but that byte only decides whether a warning is raised.
+
+The greeting is received into a 2048-byte buffer on the stack in PHP 8.2 and into the command buffer of the connection in PHP 8.3 and later. Column definitions are received into the command buffer, which is allocated on the heap and is 4096 bytes long by default (`mysqlnd.net_cmd_buffer_size`). Neither buffer is cleared before use. A read past a packet stays inside the buffer and sees what the buffer held before, unless the packet ends at the end of the buffer. In that case the read goes past the buffer.
+
+The fix rejects a greeting that contains only a part of the second scramble part. It checks that a column definition contains the length byte and all 13 bytes before reading them. It also changes the copy of an OK packet message, which looked at the byte after the message before it checked the remaining length. That byte was never copied and did not change the result, so this part of the fix is a correction and does not address a disclosure.
+
+### Impact
+
+The attacker has to control or impersonate the MySQL server that the application connects to.
+
+The client uses the scramble to compute its authentication response. With `mysql_native_password`, a party that knows the password of the account or the password hash stored by the server can test guesses for the unknown scramble bytes against that response. This was confirmed for one and two bytes per connection. The server chooses how many bytes are missing, and the length of the version string in the greeting decides where in the buffer the packet ends, so repeated connections can read different offsets. The disclosed bytes are stale stack contents in PHP 8.2 and stale heap contents in PHP 8.3 and later. They can include pointers and data from earlier use of that memory. Nothing is disclosed when the account has an empty password, because no response is computed from the scramble.
+
+The column definition read discloses far less. The server learns only whether the byte that is tested has the value `0xFB`. When it has, the query succeeds and the client keeps using the connection. When it has not, the query fails and later commands on that connection fail without being sent, which the server can observe. The length of the packet decides which byte is tested.
+
+No memory is written, and no crash was observed outside of memory checking tools such as AddressSanitizer or Valgrind.
+
+### Affected versions
+
+The greeting read has been present since mysqlnd was added in PHP 5.3.0. The column definition check has been one byte short since it was added in PHP 7.3.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, connect only to trusted MySQL servers. Using TLS with certificate verification prevents an attacker on the network path from reading the authentication response and from sending column definitions. It does not protect against a malicious or compromised server.
+
+## GHSA-m3cg-vcm6-v2vc — Stale multibyte state in shell escaping can hang requests on ZTS builds
+- CVE: CVE-2026-150185 | Severity: high | CVSS: None `None` | CWE: CWE-459, CWE-835
+- Published: 2026-12-17T14:13:06Z | URL: https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc
+- Affected other/ext-standard: vulnerable < 8.2.37 patched 8.2.37
+- Affected other/ext-standard: vulnerable >= 8.3.0, < 8.3.38 patched 8.3.38
+- Affected other/ext-standard: vulnerable >= 8.4.0, < 8.4.29 patched 8.4.29
+- Affected other/ext-standard: vulnerable >= 8.5.0, < 8.5.14 patched 8.5.14
+- Affected other/ext-standard: vulnerable >= 8.6.0, < 8.6.1 patched 8.6.1
+- Credits: ArtUkrainskiy, bukka, arnaud-lb
+
+### Summary
+
+On thread-safe (ZTS) builds, `escapeshellarg()` and `escapeshellcmd()` keep the multibyte conversion state of the worker thread between calls and between requests. An argument that ends in an incomplete multibyte character leaves that state pending. After the locale is restored at the end of the request, the next request on the same thread that calls either function can hang in `mbrlen()`. An unauthenticated attacker who can supply such an argument can take worker threads out of service one by one.
+
+This is a denial of service issue. It is separate from the shell escaping bypass in CVE-2026-128988 (GHSA-8w5p-3fr7-83xp) and is fixed by the same change.
+
+### Details
+
+When PHP is built thread-safe, `php_mblen()` calls `mbrlen()` with a conversion state that is stored in the basic globals of the thread. Windows builds use the same shared state. The state is initialised when the thread is created and not at the start of each request. Other users such as `fgetcsv()` reset it before use, but the escaping loops in `escapeshellarg()` and `escapeshellcmd()` did not reset it before scanning a new string or after `mbrlen()` reported an invalid or incomplete sequence.
+
+An input that ends in a lead byte, such as `escapeshellarg("photo\xB5")` after `setlocale(LC_CTYPE, 'zh_CN.gbk')`, leaves a partial character in the state. At request shutdown PHP restores the locale and keeps the state. The next call to either function on that thread, for example `escapeshellarg('hello')` in another request, passes a state created for the previous charset to `mbrlen()`, and glibc does not return from that call.
+
+Without a locale change the pending state does not hang the next call. It makes that call misread its input, so that `escapeshellarg()` can return an empty argument for a valid string.
+
+Non-thread-safe builds with glibc use `mblen()`, which starts from a fresh state on every call, and are not affected. The fix resets the conversion state before each string and after an invalid or incomplete sequence in both functions. On Windows the functions no longer use this state.
+
+### Impact
+
+Exploitation requires a thread-safe build whose threads serve more than one request, an application that passes request-influenced bytes to `escapeshellarg()` or `escapeshellcmd()`, and a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS that the application selects with `setlocale()` in the first request. A later request on the same thread that calls either function does not complete. By repeating the sequence an attacker can hang every worker thread and make the application unavailable until the server is restarted.
+
+The hang was reproduced with glibc. Windows builds share the conversion state in the same way, but the hang has not been confirmed there.
+
+### Affected versions
+
+The affected code has been present since PHP 5.2.6. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, on thread-safe builds avoid selecting a legacy multibyte locale with `setlocale()` in applications that pass request data to `escapeshellarg()` or `escapeshellcmd()`, or reject request data that is not valid in that charset before it is escaped. Non-thread-safe builds with glibc, such as PHP-FPM on most Linux distributions, are not affected.
+
+
+## GHSA-qc49-hpvq-g2w6 — PHP-FPM request smuggling through an unread HTTP request body
+- CVE: CVE-2026-129289 | Severity: critical | CVSS: None `None` | CWE: CWE-444, CWE-670
+- Published: 2026-11-19T14:08:40Z | URL: https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6
+- Affected php/sapi-fpm: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/sapi-fpm: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/sapi-fpm: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/sapi-fpm: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: sphl, DavidKorczynski, Aviral2642, bukka, oerdnj, arnaud-lb
+
+### Summary
+
+PHP can fail to discard unread bytes from an HTTP request body before reusing a persistent PHP-FPM or LSAPI connection. In PHP-FPM, an unauthenticated attacker can make those bytes form a separate FastCGI request, bypass front-end routing and execute attacker-controlled PHP code with the privileges of the worker.
+
+### Details
+
+FastCGI and LSAPI connections can carry more than one request. Before accepting another request on the same connection, PHP must either consume the previous request body or close the connection.
+
+Opening `php://input` creates a request-body stream, but PHP reads its contents lazily. During request shutdown, PHP incorrectly treated the existence of this stream as evidence that the body had already been handled and skipped the normal cleanup that discards unread input.
+
+An attacker can combine this behaviour with a malformed `multipart/form-data` body that makes PHP's multipart parser stop at a predictable position. If the application then opens `php://input` without reading it to the end, attacker-controlled body bytes remain in the current backend request. This can occur in request frameworks that create an input stream before routing or authentication, even when the selected endpoint does not use the body.
+
+When `FCGI_KEEP_CONN` is enabled, PHP-FPM preserves the connection and starts parsing another FastCGI request. The vulnerable implementation discarded its knowledge that it was still inside an `FCGI_STDIN` record, so a FastCGI message placed at the appropriate body offset was accepted as a new request. The front end never created or authorised this request.
+
+The forged request controls FastCGI parameters including `SCRIPT_FILENAME`, `REMOTE_ADDR` and `PHP_ADMIN_VALUE`. If the attacker knows the path of an existing PHP script, they can set `allow_url_include=1` and `auto_prepend_file=php://input`, causing the forged request's own input to be executed as PHP. The changed administrator settings can also remain active for later requests served by the same worker. The shared request-cleanup error also affects LSAPI's persistent request lifecycle, but LSAPI does not use this FastCGI parameter mechanism.
+
+The issue was introduced with lazy `php://input` handling in PHP 5.6.0. The fix drains input according to whether the body was fully consumed, independently of whether a `php://input` stream exists. PHP-FPM additionally closes a connection instead of accepting another request when the previous FastCGI input record is incomplete.
+
+### Impact
+
+Exploitation requires a front end that enables persistent backend connections and an application path that opens `php://input` without reading it fully. Relevant configurations include nginx with `fastcgi_keep_conn on`, Apache `mod_proxy_fcgi` with `enablereuse=on`, HAProxy FastCGI applications that retain backend connections, and LSAPI. Standard nginx and Apache configurations that close the FastCGI connection after each request are not affected by the demonstrated PHP-FPM attack.
+
+For PHP-FPM, successful exploitation can execute attacker-controlled PHP code as the worker without another user's interaction or a non-default PHP configuration. It can also dispatch an existing PHP script outside the routes exposed by the front end, supply a forged client address to application access controls, or change administrator-level PHP settings for subsequent requests. The attack crosses the HTTP-to-PHP backend trust boundary using a single request. It does not require memory corruption, knowledge of memory addresses or a race condition.
+
+For LSAPI, the shared cleanup error can leave body bytes on a persistent backend connection, desynchronising the request stream and disrupting subsequent requests. The `PHP_ADMIN_VALUE` chain used for PHP-FPM is not an LSAPI parameter path, so this advisory does not establish arbitrary code execution through LSAPI.
+
+### Affected versions
+
+The affected code has been present since PHP 5.6.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, disable backend connection reuse on the affected front end: leave nginx `fastcgi_keep_conn` disabled, leave Apache `enablereuse` disabled, or configure another FastCGI front end to close its backend connection after every request.
+
+Reading `php://input` to the end before completing every request prevents the demonstrated unread-body condition, but error paths, resource exhaustion and application shutdown can make this unreliable as the sole mitigation. Do not expose PHP-FPM or LSAPI listeners directly to untrusted networks.
+
+
+## GHSA-658j-r8rw-q6mx — Session serializer mismatch can lead to remote code execution
+- CVE: CVE-2026-115560 | Severity: critical | CVSS: None `None` | CWE: CWE-20, CWE-502
+- Published: 2026-11-19T14:08:31Z | URL: https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx
+- Affected php/ext-session: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-session: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-session: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-session: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: Dviros, oOSH4rpZOo, Haruka-Kaya, nvr0x5, h1-mrz, JacksonTai2007, Crain99, arnaud-lb, bukka, iluuu1994
+
+### Summary
+
+PHP's session upload progress feature can write attacker-controlled data using one session serialization format and later read it using another. A mismatched decoder can interpret part of a session key as serialized object data. An application with a suitable object gadget chain can then execute code with the privileges of the PHP worker.
+
+This is a configuration-dependent deserialization issue, separate from the stale global state vulnerability in CVE-2026-109619 (GHSA-6wmf-4rv5-p3rp). Session upload progress was introduced in PHP 5.4.0, so older unsupported releases may also be affected.
+
+### Details
+
+The affected setup has the following conditions:
+
+- Session upload progress is enabled, and an attacker can submit a multipart upload to a context using `php_binary` or `php_serialize` as its session serializer.
+- A later or concurrent operation can access the same stored session, using the same session ID and the `php` serializer.
+- For code execution, the reading application has a suitable deserialization gadget chain available.
+
+The mismatch can arise when an application changes `session.serialize_handler` to `php` before calling `session_start()`. It can also arise between separate applications, pools, virtual hosts, or command-line processes with different fixed INI settings. With the `files` handler, this requires the same session storage directory, the same session ID, and permissions allowing both sides to access that file. Separate FPM pools do not automatically provide separate session storage. A runtime configuration change is not required, but workers using the same serializer do not create this mismatch.
+
+During multipart processing, PHP appends the submitted `PHP_SESSION_UPLOAD_PROGRESS` value to an upload-progress session key and persists it. The `php` format separates each key from its serialized value with `|`. The other formats represent keys differently. If their output is read as `php`, an attacker-supplied delimiter can cause bytes inside the key to be passed to PHP's unserialization machinery.
+
+Objects may be created and their deserialization or destruction callbacks invoked before trailing data causes the session decoder to reject the record. The 127-byte key limit in `php_binary` does not prevent payloads that span multiple session records.
+
+### Impact
+
+Successful exploitation can cause remote code execution, file modification, session corruption, or denial of service. The report includes command execution using a Guzzle object gadget on PHP 8.2.35, 8.3.36, 8.4.27, and 8.5.12. Command execution was also reproduced with a Monolog 2.11.1 gadget using a `php_serialize` writer and a `php` reader. Exploitability depends on the shared session configuration, access to the writing and reading paths, and the classes available to the reader.
+
+An application that never changes its serializer at runtime can still be affected if another application or process writes incompatible data into the same session store.
+
+### Affected versions
+
+Session upload progress has been affected since it was introduced in PHP 5.4.0. The variant that uses a `php_serialize` writer requires PHP 5.5.4 or later. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. The fix disables session upload progress by default and rejects runtime changes to session settings, including `session.serialize_handler`, while upload progress is enabled. Keeping the feature disabled removes the upload-progress attack path described in this advisory. Check for existing configuration that explicitly enables it, because an explicit setting overrides the new default.
+
+**If session upload progress is explicitly enabled in any application or pool, all readers and writers of the session data it can access must use the same `session.serialize_handler`, even after the update.** The fix does not enforce matching serializers across separate configurations.
+
+For installations that need the feature, check the effective settings in php.ini, FPM pools, virtual hosts, application overrides, and command-line jobs. Isolate session storage when applications require different formats. When changing an existing store's format, migrate or expire its old records instead of reading them with the new serializer.
+
+Otherwise, keep `session.upload_progress.enabled=0` in every configuration that can write to the affected session store. Set this administratively before request input is processed. Calling `ini_set()` from the application is too late. Do not rely on upload-progress cleanup to prevent a concurrent read.
+
+## GHSA-4646-p932-gw34 — SOAP use-after-free when processing DTD entity references
+- CVE: CVE-2026-129506 | Severity: medium | CVSS: None `None` | CWE: CWE-416
+- Published: 2026-11-19T14:08:23Z | URL: https://github.com/php/php-src/security/advisories/GHSA-4646-p932-gw34
+- Affected php/ext-soap: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-soap: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-soap: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-soap: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: NetKingJ, bukka
+
+### Summary
+
+PHP's SOAP extension can read freed memory while processing XML containing a document type definition (DTD) and an entity reference in an attribute value. An unauthenticated attacker who can send a crafted request to an exposed SOAP endpoint can crash the PHP process handling it. Applications that load attacker-controlled WSDL or imported schema documents can also be affected.
+
+### Details
+
+While cleaning up a parsed XML document, PHP frees the DTD even though attribute values can still refer to content it owns. Processing those attributes can then access freed memory. Removing the DTD also bypasses the SOAP server's normal rejection of documents containing a DTD.
+
+The fix keeps the DTD alive for as long as the XML document needs it and restores the existing SOAP DTD check. The issue predates the changes made for [CVE-2026-91765](https://github.com/php/php-src/security/advisories/GHSA-rgrp-mwpx-f6rm) and affects earlier releases in all supported PHP branches.
+
+### Impact
+
+Exploitation requires the SOAP extension and an application that processes attacker-controlled SOAP XML, WSDL or schema content. Authentication does not protect an endpoint if the application parses the SOAP request before authenticating it.
+
+A crafted document can crash the PHP worker or process, and repeated requests can disrupt service. The original report also described corrupted type information after freed memory was reused. Disclosure of sensitive process memory and arbitrary code execution have not been confirmed.
+
+### Affected versions
+
+SOAP server requests have been affected since PHP 5.6.0. The same cleanup has applied to WSDL and schema documents since PHP 5.0.0, but loading an untrusted WSDL or schema is not considered a security issue. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, restrict access to affected SOAP endpoints or disable them where practical. Load WSDL and imported schemas only from trusted, controlled sources.
+
+If untrusted SOAP requests must be accepted, reject documents containing a DTD before they reach the SOAP extension. Any such filter must correctly handle the XML encodings and request-body transformations accepted by the application. A simple text search is not a complete mitigation.
+
+
+## GHSA-x8r7-mg3g-74hg — Double free during DOM XML serialization
+- CVE: CVE-2026-129501 | Severity: medium | CVSS: None `None` | CWE: CWE-415, CWE-416
+- Published: 2026-11-19T14:08:18Z | URL: https://github.com/php/php-src/security/advisories/GHSA-x8r7-mg3g-74hg
+- Affected php/ext-dom: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-dom: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: EliseZeroTwo, VincentCassiau, christos-cantina-security, ndossche, devnexen, bukka
+
+### Summary
+
+PHP's modern DOM XML serializer can incorrectly share ownership of a generated namespace prefix between an element and its descendant. An application that calls `saveXml()` on attacker-controlled XML or HTML can consequently use and free the same allocation more than once, which can crash the PHP process.
+
+### Details
+
+`Dom\XMLDocument` and `Dom\HTMLDocument` maintain a namespace-prefix map while serializing a document as XML. The serializer can generate a prefix for an attribute whose namespace has no usable prefix. Descendants initially share the ancestor's map and use copy-on-write when adding another candidate prefix for an existing namespace URI.
+
+The vulnerable copy-on-write path duplicates the candidate list but leaves the copied pointers marked as owned. Destroying the descendant's map therefore frees a generated prefix that remains referenced by the ancestor. A later sibling can access that freed value, and destroying the ancestor's map frees the same allocation again. The fix marks generated-prefix pointers copied into descendant lists as borrowed.
+
+Valid input can establish this state by combining namespaced attributes, nested namespace declarations and a later sibling. The input does not need to be malformed. The HTML path requires only a crafted document followed by `Dom\HTMLDocument::saveXml()`. For `Dom\XMLDocument`, the same state can arise when ordinary application code adds a namespaced attribute and the supplied document declares another prefix for that namespace.
+
+### Impact
+
+A remote attack requires an application to parse attacker-controlled XML or HTML using the modern DOM API and then serialize it with `saveXml()`. Applications that do not XML-serialize untrusted documents are not affected by that attack path.
+
+The demonstrated impact is memory corruption and denial of service through a PHP process crash. Corrupting ZendMM's free list may allow later allocations in the same request to alias, but turning that into type confusion or code execution requires application-specific allocation control and has not been demonstrated through realistic application code. No confidentiality or integrity impact has been established.
+
+Repeated requests can terminate PHP workers and reduce or exhaust an application's worker pool.
+
+### Affected versions
+
+The affected code was introduced in PHP 8.4.0 together with the `Dom\XMLDocument` and `Dom\HTMLDocument` classes and their XML serializer. The legacy `DOMDocument` class does not use this serializer. PHP 8.3 and earlier are not affected.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, avoid calling `saveXml()` on attacker-controlled `Dom\XMLDocument` or `Dom\HTMLDocument` instances. For HTML documents where XML output is not required, `saveHtml()` avoids the affected XML serializer. Process isolation and worker restart limits can contain individual crashes but do not remove the vulnerable behavior.
+
+
+## GHSA-q23r-hr55-xmpg — SOAP information disclosure through malformed array dimensions
+- CVE: CVE-2026-15353 | Severity: medium | CVSS: None `None` | CWE: CWE-125, CWE-908
+- Published: 2026-11-19T14:08:10Z | URL: https://github.com/php/php-src/security/advisories/GHSA-q23r-hr55-xmpg
+- Affected php/ext-soap: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-soap: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-soap: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-soap: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: ExPatch-LLC, alexandre-daubois, LukasReschke, bukka, kodareef5
+
+### Summary
+
+PHP's SOAP extension can expose a small amount of uninitialized heap memory when processing an encoded array with an invalid `arraySize` value. An attacker can supply a crafted SOAP request or response that causes the decoded array to contain an unexpected integer key. The value reaches the attacker if the application returns or otherwise exposes that array.
+
+### Details
+
+An empty, whitespace-only or non-numeric `arraySize` can describe no dimensions. PHP nevertheless reads the first array position, which has not been initialized. With PHP's default memory allocator, the read falls within a small allocated block and can return four bytes of unrelated heap data. That value is then used as an array key. When the default allocator is disabled, AddressSanitizer reports an out-of-bounds heap read.
+
+The fix treats a size containing no dimensions as a one-dimensional array. It also covers array dimensions read from WSDL definitions. The vulnerable behaviour is present in all supported PHP branches.
+
+### Impact
+
+An unauthenticated client can trigger the issue through a SOAP endpoint that accepts the crafted input. A malicious or compromised SOAP server can also supply an affected response to `SoapClient`.
+
+The demonstrated impact is limited information disclosure when the application exposes the decoded array. Simply accepting the request does not guarantee that the value is returned to the attacker. The demonstrated case does not crash or corrupt memory with PHP's default allocator. Arbitrary code execution has not been demonstrated.
+
+### Affected versions
+
+The affected code has been present since PHP 5.0.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, restrict access to affected SOAP endpoints and use trusted SOAP services and WSDL definitions.
+
+Where requests or responses can be validated before they reach the SOAP extension, reject encoded arrays whose `arraySize` contains no valid dimension. Avoid returning unvalidated decoded arrays to untrusted clients. These measures reduce exposure but do not replace the parser fix.
+
+
+## GHSA-68fq-fh7h-f8gr — PHAR OpenSSL signature bypass via algorithm downgrade
+- CVE: CVE-2026-128090 | Severity: high | CVSS: None `None` | CWE: CWE-347, CWE-757
+- Published: 2026-11-19T14:08:01Z | URL: https://github.com/php/php-src/security/advisories/GHSA-68fq-fh7h-f8gr
+- Affected php/ext-phar: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-phar: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-phar: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-phar: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: iliaal, alexandre-daubois, bukka
+
+### Summary
+
+An attacker who can modify an OpenSSL-signed Phar archive without changing its trusted public key can make PHP accept arbitrary archive contents. The attacker changes the archive's signature type to a keyless hash such as SHA-256 and replaces the OpenSSL signature with a matching digest. Applications that execute the archive may then run attacker-controlled PHP code.
+
+### Details
+
+PHP stores an OpenSSL signature in the Phar archive, but obtains the verification key from a separate `<archive>.pubkey` file. For the native phar format, the archive controls the signature type through the four bytes before the `GBMB` magic. Tar- and zip-based phars control it through the first four bytes of `.phar/signature.bin`.
+
+The verifier treats this type as authoritative when selecting the verification method. Only the OpenSSL signature types read and use `<archive>.pubkey`. MD5, SHA-1, SHA-256 and SHA-512 compare a digest that anyone can recompute. An attacker can therefore replace the archive contents and OpenSSL signature, select SHA-256 and satisfy `phar.require_hash=1` without possession of the private key. The trusted public key is not consulted.
+
+Native, tar- and zip-based executable phars are affected. Explicitly signed tar- and zip-based `PharData` archives use the same verification path. This behaviour has been present since OpenSSL Phar signatures were introduced in PHP 5.3.0. The fix rejects a non-OpenSSL signature when an adjacent `.pubkey` file indicates that OpenSSL verification is expected. Archives without such a sidecar retain their existing signature behaviour.
+
+### Impact
+
+Exploitation requires the application to rely on an OpenSSL-signed Phar with a public key installed through a trusted channel, an attacker able to alter or replace the archive but not that public key, and the application subsequently loading the archive. Executing the modified archive can run attacker-controlled PHP code with the privileges of the affected process, compromising its data and availability.
+
+The `.pubkey` file is PHP's external trust anchor and is not embedded or pinned in the Phar. If an attacker can also remove or replace it, they can already provide an archive signed with their own OpenSSL key. the fix does not protect that deployment. `phar.require_hash` alone provides corruption detection and does not authenticate keyless signatures.
+
+### Affected versions
+
+The affected code has been present since PHP 5.3.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Obtain the publisher's public key through an authenticated channel and install it as `<archive>.pubkey` with permissions that prevent the archive update or download path from removing or replacing it. If the key cannot be protected independently, verify the archive using another mechanism that pins a trusted key before PHP loads it.
+
+
+## GHSA-5j3f-64r7-f564 — PHP-CGI out-of-bounds read and write during PATH_INFO correction
+- CVE: CVE-2026-129538 | Severity: medium | CVSS: None `None` | CWE: CWE-125, CWE-787, CWE-823
+- Published: 2026-11-19T14:07:53Z | URL: https://github.com/php/php-src/security/advisories/GHSA-5j3f-64r7-f564
+- Affected php/sapi-cgi: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/sapi-cgi: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/sapi-cgi: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/sapi-cgi: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: DylanBeMe, kmm2003, iliaal, bukka, h1ei1, cx-joao-cunhadasilva
+
+### Summary
+
+The PHP CGI binary (`php-cgi`) can access memory outside the supplied path information when a web server passes inconsistent script and path values. Depending on the request and configuration, an unauthenticated attacker may be able to crash the PHP process, expose process memory, or corrupt memory.
+
+This affects `php-cgi` in both CGI and FastCGI mode when `cgi.fix_pathinfo=1`, the default. PHP-FPM and PHP running as an Apache module are not affected.
+
+### Details
+
+The problem occurs when PHP removes a trailing path from `SCRIPT_FILENAME`, or from `PATH_TRANSLATED` in a redirected CGI request, but the supplied `PATH_INFO` is shorter than the path being removed. A present but empty `PATH_INFO` can also trigger the problem. This requires particular web server mappings; using CGI, FastCGI, or URL rewriting alone is not enough.
+
+In `init_request_info()`, PHP calculates the replacement `PATH_INFO` by subtracting the length of the removed suffix from the end of the supplied value. If the suffix is longer, the resulting pointer lies before the `PATH_INFO` buffer. Subsequent path correction can read, write and copy memory through this invalid pointer. The fix checks the lengths before deriving the pointer and skips the rewrite when no valid replacement exists.
+
+#### Apache CGI example
+
+A legitimate configuration that can produce these values is a legacy Apache CGI installation using `Action`, combined with a rewrite to an absolute filesystem path. For example, this virtual-host configuration routes a short public URL to a longer route handled by an existing `/srv/site/index.php`:
+
+```apache
+DocumentRoot "/srv/site"
+ScriptAlias /cgi-bin/php "/usr/local/bin/php-cgi"
+
+AddHandler php-script .php
+Action php-script /cgi-bin/php
+
+<Directory "/srv/site">
+    AcceptPathInfo On
+</Directory>
+
+RewriteEngine On
+RewriteRule "^/news/(.*)$" "/srv/site/index.php/content/articles/$1" [L]
+```
+
+This fragment assumes an otherwise working Apache CGI installation with the required modules and access permissions. The `Action` arrangement is described in the [PHP CGI installation documentation](https://www.php.net/manual/en/security.cgi-bin.force-redirect.php).
+
+A request for `/news/x` can then reach PHP with:
+
+```text
+PATH_INFO       = /news/x
+PATH_TRANSLATED = /srv/site/index.php/content/articles/x
+REDIRECT_URL    = /news/x
+```
+
+PHP finds the existing `index.php`, but the remaining `/content/articles/x` is longer than the original `/news/x`. Attempting to reconcile these values triggers the invalid memory access. This was reproduced through an actual HTTP request with Apache 2.4.58 and an unmodified PHP CGI binary. An `Alias` that maps `/news` to `/srv/site/index.php/content/articles` produced the same result.
+
+The ordinary `Action` setup, a conventional rewrite to `index.php`, and a rewrite to the URL `/index.php/content/articles/x` did not trigger the issue in these tests. The vulnerable example is a valid routing configuration, but it does not imply that typical Apache PHP installations are affected.
+
+#### Other FastCGI front ends
+
+A front end can also expose the issue if it builds `SCRIPT_FILENAME` from an unsplit request path while supplying a shorter or empty `PATH_INFO`. Review custom FastCGI parameter mappings and configurations that forward requests without checking that the selected script exists. For nginx, this includes checking how [`fastcgi_split_path_info`](https://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_split_path_info), `SCRIPT_FILENAME`, `PATH_INFO`, and any `try_files` check work together. A correctly split and validated script path avoids this form of the issue.
+
+An exposed `php-cgi` FastCGI listener also allows an untrusted client to supply these parameters directly. PHP-FPM remains unaffected.
+
+### Impact
+
+- **Denial of service:** a single unauthenticated request can crash the `php-cgi` process handling it. Crashes were reproduced on default, non-debug builds of PHP 8.2.35, 8.3.36, 8.4.27, and 8.5.12.
+- **Information disclosure:** unrelated memory can appear in `$_SERVER['PATH_INFO']` or `PATH_TRANSLATED`. This may include other request parameters or values added by the front end. Disclosure to the attacker depends on the application returning these values or making them available through logs or other output.
+- **Memory corruption:** PHP can overwrite memory during path correction. Code execution has been claimed, but has not been confirmed.
+
+### Affected versions
+
+The out-of-bounds read has been present since PHP 4.3.0 and the out-of-bounds write since PHP 5.2.4. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a workaround, set `cgi.fix_pathinfo=0` in the configuration used by `php-cgi`, and check that the application's routing still works.
+
+Alternatively, correct the web server mapping so that the path PHP uses identifies the existing script and any additional path information is consistent. For the Apache example above, rewriting to the URL instead of the absolute filesystem path avoided the issue:
+
+```apache
+RewriteRule "^/news/(.*)$" "/index.php/content/articles/$1" [PT,L]
+```
+
+See Apache's documentation for the [`PT` rewrite flag](https://httpd.apache.org/docs/2.4/rewrite/flags.html#flag_pt). Other rewrites and aliases can affect the result, so verify the complete configuration. Direct access to a FastCGI listener should also be restricted to trusted front ends.
+
+## GHSA-3mg3-cr28-46gc — PHP-FPM status endpoint XSS via unescaped user and script fields
+- CVE: CVE-2026-129292 | Severity: medium | CVSS: None `None` | CWE: CWE-79
+- Published: 2026-11-19T14:07:47Z | URL: https://github.com/php/php-src/security/advisories/GHSA-3mg3-cr28-46gc
+- Affected php/sapi-fpm: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/sapi-fpm: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/sapi-fpm: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/sapi-fpm: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: nicksvv, l8BL, 4n86rakam1, scadastrangelove, thesecguy45, geek-repo, August829, alimony, kloylab, bukka, arnaud-lb, rekter0, notr1ch, chongfujun, cx-joao-cunhadasilva
+
+### Summary
+
+PHP-FPM can include attacker-controlled request metadata without escaping it in the full status response. An unauthenticated attacker can place HTML or JavaScript in a worker's scoreboard entry and execute it in the browser of an operator who later views the full HTML status page. The attacker does not need access to the status endpoint.
+
+### Details
+
+The earlier fix for [CVE-2026-6735](https://github.com/php/php-src/security/advisories/GHSA-7qg2-v9fj-4mwv) escaped the request URI and query string, but left the request method, authentication user and script filename unescaped in the per-process status output. These values are stored in the PHP-FPM scoreboard and later inserted into HTML, XML and JSON responses without the encoding required by each format.
+
+The most direct attack uses the username from an HTTP Basic authentication header. When the front end forwards this header to PHP-FPM, PHP can decode and store the supplied username even if the application does not use Basic authentication. The scoreboard retains up to 31 bytes of the username, which is enough for an HTML element with a JavaScript event handler. A request to an ordinary PHP script in the pool can therefore plant a payload that runs when another user opens the status endpoint with `full&html`. The value remains in that worker's scoreboard entry until it is replaced by a later request.
+
+The script filename provides another injection path when an attacker can influence the filename recorded by FPM, including configurations using `cgi.fix_pathinfo=0`. Ordinary web servers restrict the characters accepted in request methods, so the request-method field does not by itself establish the same HTTP attack path. Unescaped quotes or markup in these fields can also corrupt JSON or XML status responses and interfere with monitoring consumers.
+
+The fix applies a common, format-appropriate escaping helper to the request method, request URI, query string, authentication user and script filename before rendering the full status response. A separate client-side injection issue in the bundled `status.html` dashboard is tracked in [GHSA-q8fm-p8fx-h6r6](https://github.com/php/php-src/security/advisories/GHSA-q8fm-p8fx-h6r6).
+
+### Impact
+
+Exploitation requires an enabled PHP-FPM status endpoint, a request path through which attacker-controlled metadata reaches the affected pool, and a user or tool that renders the full status data as HTML. For the authentication-user attack, the front end must forward the Basic authentication header to FPM. Restricting access to the status endpoint does not prevent an attacker from planting the payload through a separate application request.
+
+Successful exploitation runs JavaScript in the status page's origin. It can expose request URIs, query strings and other information shown on the status page. If the page shares an origin with the application, the script can also act with the viewing user's session and read data available to that origin, including cookies that are not protected by `HttpOnly`. Malformed XML or JSON can additionally disrupt status parsing and monitoring.
+
+### Affected versions
+
+The affected status output has been present since PHP 5.3.9. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a temporary workaround, disable the PHP-FPM status endpoint or prevent use of its full HTML output. If full status data is required, use a consumer that validates the response and treats all field values as untrusted text. Restricting status access to trusted operators remains useful, but is not a complete mitigation because those operators can receive payloads planted by other clients.
+
+
+## GHSA-gr4f-wgx5-jpfv — Timezone cache use-after-free can lead to remote code execution
+- CVE: CVE-2026-129496 | Severity: critical | CVSS: None `None` | CWE: CWE-416, CWE-459
+- Published: 2026-11-19T14:06:44Z | URL: https://github.com/php/php-src/security/advisories/GHSA-gr4f-wgx5-jpfv
+- Affected php/ext-date: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-date: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-date: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-date: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: sebastianbergmann, iluuu1994, bukka, kloylab, mbossard-wm, zeriyoshi
+
+### Summary
+
+PHP can retain a reference to a freed timezone cache when a diagnostic is written to a PHP error log file during process startup. A later diagnostic during early request initialization can access the freed cache before it is reset. On affected configurations, a remote attacker can trigger memory corruption, cause a worker to crash, and potentially execute arbitrary code with the privileges of the PHP worker.
+
+### Details
+
+PHP formats file-based error log timestamps using the configured timezone. In a non-thread-safe build, a diagnostic emitted during module startup can cause PHP to allocate the timezone cache in temporary startup memory. That memory is released at the end of startup, but the internal reference to the cache remains until the date extension initializes the first request. An earlier diagnostic, such as the warning produced when request input exceeds `max_input_vars`, can therefore read or modify a freed hash table. The released memory may already contain attacker-controlled request data.
+
+The startup diagnostic must occur late enough that subsequent initialization does not clear the cached reference. Confirmed examples include an invalid `date.timezone` value and a warning or deprecation caused by session configuration. The diagnostic must actually be written through PHP's file-based `error_log` path. FPM's own error log does not by itself meet this condition.
+
+In FPM and Apache mod_php, workers can inherit the stale reference from the parent process. The vulnerable window lasts until a worker completes its first normal request. Newly created or recycled workers can encounter the same condition. A crafted HTTP request has been shown to crash an FPM worker using the default `max_input_vars` value and ordinary nginx header limits. The issue has also been reproduced with CGI.
+
+A separate local FPM proof demonstrated native command execution with known runtime addresses. It uses early HTTP Basic credential decoding to replace the stale cache, then reuses request-data allocations and triggers their destruction while `$_REQUEST` is constructed. That particular chain requires additional configuration, including `auto_globals_jit=0` and cookies in `request_order`, a suitable heap layout, and an Authorization header larger than nginx's default per-header limit. These are conditions of the demonstrated exploit, not general requirements of the underlying memory-corruption flaw. Other exploitation paths may be possible.
+
+Native command execution has also been demonstrated in Apache mod_php. Besides the same GET/COOKIE chain, Apache has a separate path when request startup fails before the cache is reset. Request cleanup can destroy the forged cache and invoke an attacker-controlled destructor. The demonstrated variant uses a POST that exceeds a configured 2 MB PHP memory limit and requires known runtime addresses, a suitable heap layout, and a larger allowed Authorization header. It does not require cookies or changes to `auto_globals_jit` or `request_order`. ASLR remained enabled during these proofs. A remote ASLR bypass is plausible, although a complete independent bypass has not been demonstrated.
+
+### Impact
+
+An unauthenticated remote attacker may be able to crash PHP workers or execute arbitrary code with their privileges on an affected deployment. The trigger requires a suitable startup diagnostic, PHP error logging to a file, and an early request diagnostic in a fresh worker. Code execution has been demonstrated locally in FPM and Apache mod_php with known addresses and additional configuration assumptions. Successful exploitation does not require application-level code execution or attacker control of `PHP_VALUE` or `PHP_ADMIN_VALUE`.
+
+### Affected versions
+
+The affected code has been present since PHP 5.3.18 and 5.4.8. An earlier form of it was present in PHP 5.2.10, 5.2.12 to 5.2.17 and 5.3.0 to 5.3.8. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to PHP 8.2.36, 8.3.37, 8.4.28, or 8.5.13 when the corresponding release is available. The fix formats error log timestamps in UTC outside a fully initialized active request, avoiding use of request-local timezone state at unsafe points in the lifecycle.
+
+Until an update can be deployed, correct configuration errors and deprecated settings that produce startup diagnostics, then restart the PHP master process and all workers. Sending PHP errors to a suitable logging destination that does not use this file-timestamp path, such as syslog, also avoids the demonstrated trigger. Changing `$_REQUEST` or cookie settings is not a complete mitigation. The demonstrated Apache cleanup path does not require those settings.
+
+
+## GHSA-fm2m-fjf5-v3cp — Partially overwritten session files can lead to remote code execution
+- CVE: CVE-2026-126714 | Severity: critical | CVSS: None `None` | CWE: CWE-367, CWE-662
+- Published: 2026-11-19T14:06:39Z | URL: https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp
+- Affected php/ext-session: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-session: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-session: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-session: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: zplinn, iluuu1994, arnaud-lb
+
+### Summary
+
+PHP's file-based session handler can leave a session file containing parts of two different serialized sessions if a write is interrupted. An attacker who can influence the session contents and interrupt a replacement write may be able to make PHP deserialize attacker-controlled objects when the session is next opened. A suitable object gadget chain in the application can turn this into remote code execution.
+
+This affects the `files` session save handler, which is PHP's default. The issue is not limited to session upload progress or PHP 8.6.
+
+### Details
+
+When updating a session, `ps_files_write()` writes the new serialized data into the existing file. The vulnerable implementation does not clear the existing contents before every write. If the operation stops after replacing only part of the file, the result can contain a prefix of the new session followed by a suffix of the old one. The file lock prevents competing session operations from accessing the file during the write, but does not make an interrupted write atomic.
+
+PHP's session decoders use its unserialization machinery to restore session values. Carefully arranged old and new data can cause the combined file to be interpreted differently from either original session. Bytes that were previously part of an ordinary string can become serialized object data. A later `session_start()` or another session-reading operation can then create those objects and invoke their deserialization behavior.
+
+Session upload progress provides one way for a remote client to influence stored session data through multipart uploads. The same underlying problem can arise when an application stores large user-controlled strings in a session. In threaded PHP builds, a hard memory-limit failure in another thread can terminate the process while the session write is in progress. This provides a way to influence where the write stops.
+
+The fix truncates the session file to zero before writing the replacement data and aborts the write if truncation fails. An interrupted write can still lose session data, but it can no longer retain the old suffix that enables this attack.
+
+### Impact
+
+Successful exploitation can execute code with the privileges of the PHP worker. It requires attacker influence over the session data, an interruption at a useful point in the write, and an application with a suitable deserialization gadget chain. The issue can also corrupt session state. Authentication requirements depend on how the application exposes the affected session operations.
+
+Other session storage implementations are not affected by this specific file-write defect, although their own handling of interrupted updates must be considered separately.
+
+### Affected versions
+
+The affected code has been present since PHP 4.1.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a temporary measure, disable `session.upload_progress.enabled` administratively if the feature is not needed, and limit the amount of untrusted data stored in sessions. Disabling upload progress removes that input path but does not fix applications that independently store attacker-controlled session data.
+
+A session storage backend that replaces records atomically can avoid this file-write defect. The PHP update remains the recommended fix for applications using the built-in `files` handler.
+
+
+## GHSA-8mjj-2r7p-4hg2 — Use-after-free in magic method backtraces can lead to remote code execution
+- CVE: CVE-2026-129474 | Severity: critical | CVSS: None `None` | CWE: CWE-416
+- Published: 2026-11-19T14:06:20Z | URL: https://github.com/php/php-src/security/advisories/GHSA-8mjj-2r7p-4hg2
+- Affected php/engine: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: AdamKorcz, arnaud-lb, bukka
+
+### Summary
+
+PHP can access freed memory when collecting the arguments of a method handled by `__call()` or `__callStatic()` for a backtrace. On PHP 8.5 and later, an unauthenticated attacker may be able to trigger this through a crafted request that causes a fatal error while the application enters such a method. Successful exploitation can execute arbitrary code with the privileges of the PHP worker.
+
+The demonstrated remote attack requires `fatal_error_backtraces=1` and `zend.exception_ignore_args=0`. Fatal error backtraces are enabled by default in PHP 8.5. PHP's built-in default also includes arguments, but `php.ini-production` sets `zend.exception_ignore_args=1` and prevents this attack path.
+
+### Details
+
+Applications and frameworks commonly use `__call()` and `__callStatic()` to forward method calls to another object, including logging facades, database interfaces and service proxies. Before PHP enters the actual magic method, it briefly represents the requested method as a separate call. A backtrace taken during this interval can collect values left behind by an earlier call instead of the current arguments. Some of those values can refer to memory that has already been freed.
+
+The demonstrated attack submits crafted JSON to an import endpoint that processes the body and then logs it through a magic static method. The request is sized so that constructing a logging argument crosses `memory_limit`. PHP 8.5.12 introduced delayed handling of this allocation failure, allowing the fatal error to be reported while the magic method call is being entered. If fatal error backtraces include arguments, PHP can then treat request-controlled bytes in reused memory as live values. Processing or releasing the backtrace can corrupt memory or transfer control to an attacker-chosen address.
+
+Fatal error backtraces were introduced in PHP 8.5.0. An execution time limit expiring during the same interval is another possible trigger. PHP 8.2–8.4 contain the underlying backtrace error, but reaching it requires a PCNTL signal handler or another component to inspect an interrupted call. No attacker-controlled remote trigger has been established for those branches. They are therefore outside this advisory’s affected version range.
+
+### Impact
+
+Remote code execution has been confirmed on PHP 8.5 and later. Exploitation depends on the application and requires control over enough request data to influence memory allocation, a reachable magic method call, and a fatal error at the relevant point. The demonstrated code execution chain also requires knowledge of usable memory addresses despite address space randomisation. Other attempts can crash the worker or produce an ordinary resource limit error.
+
+Potentially relevant paths include [Laravel facades](https://github.com/laravel/framework/blob/v13.40.0/src/Illuminate/Support/Facades/Facade.php#L356) and [Magento guest shipping estimation](https://github.com/magento/magento2/blob/2.4.9/app/code/Magento/Quote/etc/webapi.xml#L169). These examples establish that existing applications reach magic method calls, but exploitation of a complete Laravel or Magento installation has not been demonstrated.
+
+The presence of a framework, a magic method, or a large request body alone does not establish exploitability. The attacker does not need to upload PHP code or invoke a method name of their choosing if the application's existing request path reaches a suitable call. Authentication requirements depend on that path.
+
+### Affected versions
+
+The attack path was introduced in PHP 8.5.0 by fatal error backtraces, which collect the arguments of every active call whenever a fatal error is reported. PHP 8.2 to 8.4 contain the underlying backtrace error but have no known remote trigger and are outside the affected range.
+
+### Mitigation
+
+Upgrade to PHP 8.5.13 when it becomes available. As an immediate workaround for the fatal error attack, set `zend.exception_ignore_args=1` in the configuration used by the affected PHP workers and restart them. On PHP 8.5 and later, setting `fatal_error_backtraces=0` also prevents this attack path. Check the effective configuration, including FPM pool settings and application overrides. Changing only the CLI configuration is insufficient.
+
+Setting `display_errors=0` does not prevent PHP from constructing the backtrace. Request-size limits and avoiding expensive processing or logging of untrusted bodies can reduce exposure, but are not a complete substitute for the configuration workaround or update. Extensions that independently inspect interrupted calls should also be reviewed.
+
+
+## GHSA-mg3p-mxj9-g2mm — Incorrect RFC 3986 URI serialization for oversized input
+- CVE: CVE-2026-129438 | Severity: medium | CVSS: None `None` | CWE: CWE-190, CWE-252
+- Published: 2026-11-19T14:06:16Z | URL: https://github.com/php/php-src/security/advisories/GHSA-mg3p-mxj9-g2mm
+- Affected php/ext-uri: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: Sahan-Chathumina-25, TimWolla, alexandre-daubois, HEXER365
+
+### Summary
+
+PHP's RFC 3986 URI implementation can return an incorrect string when a very large URI is converted back to text. An application that accepts attacker-controlled URI data and has enough memory to process it may receive a truncated or invalid URI instead of an error. Processing these inputs can also exhaust memory or terminate the PHP process.
+
+This affects the `Uri\Rfc3986\Uri` class introduced in PHP 8.5.0. The legacy `parse_url()` function and the separate `Uri\WhatWg\Url` implementation are not affected by this issue.
+
+### Details
+
+PHP uses the uriparser library to convert an RFC 3986 URI back to text. The vulnerable implementation does not correctly handle the library's output-size limit or errors returned while calculating or writing the result.
+
+For a URI whose string representation is exactly 2,147,483,647 bytes, PHP overflows the size calculation when it reserves space for the terminating byte. The conversion then fails, but PHP can still return the allocated string as a successful result. With longer URIs, PHP can use an incomplete length calculation and return only part of the URI.
+
+Testing on a normal, non-debug PHP build confirmed that `toString()` and `toRawString()` could return a 2,147,483,647-byte string containing zeroes. A URI one byte longer returned only its `a://b/` prefix. Other operations that convert an RFC 3986 URI to text can reach the same implementation.
+
+The defect is in PHP's handling of uriparser's size limit and return values. Updating uriparser alone does not correct it. Correct handling requires PHP to reject a representation that cannot fit the library's supported output size and report a conversion error instead of returning an invalid string.
+
+### Impact
+
+Exploitation requires an application to pass attacker-controlled URI data large enough to reach the approximately 2 GiB boundary to an affected operation. The PHP process must also have enough memory to construct and process the URI. Normal application-level URI length limits prevent the demonstrated inputs from reaching this condition.
+
+An application that trusts the resulting string may make an incorrect comparison, validation or routing decision, or store an incomplete URI. The large allocations can also exhaust the request's memory allowance. In the tested development build, exceeding the soft memory limit produced a memory-exhaustion error; exceeding the hard limit immediately terminated the PHP process. This can temporarily reduce service capacity.
+
+The allocations remain subject to PHP's memory-limit checks. A memory-limit bypass was not observed. The tests also did not establish disclosure of data from other requests: the large result allocation used fresh operating-system memory and contained zeroes. Arbitrary code execution and broader confidentiality or integrity impact have not been demonstrated.
+
+### Affected versions
+
+The affected code was introduced in PHP 8.5.0 together with the `Uri\Rfc3986\Uri` class. PHP 8.4 and earlier do not contain the URI extension and are not affected.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, enforce an appropriate byte-length limit on untrusted URI input before passing it to the affected APIs. Keep the limit well below 2 GiB and account for operations that build or resolve a URI from multiple components. Retain an appropriate PHP memory limit, but do not rely on memory exhaustion as a substitute for validating URI lengths.
+
+
+## GHSA-f6gg-rchx-xw8j — Mixed-case HTTPS and FTPS URLs can expose data in plaintext
+- CVE: CVE-2026-128064 | Severity: high | CVSS: None `None` | CWE: CWE-319
+- Published: 2026-11-19T14:06:12Z | URL: https://github.com/php/php-src/security/advisories/GHSA-f6gg-rchx-xw8j
+- Affected php/ext-standard: vulnerable < 8.2.36 patched 8.2.36
+- Affected php/ext-standard: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-standard: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-standard: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: Kushalkhemka, skigeek16, Shalistera, offset7, bukka
+
+### Summary
+
+PHP's HTTP and FTP stream wrappers can send data without encryption when an HTTPS or FTPS URL has an uppercase `S` in its scheme, for example `HTTPS://`, `httpS://` or `FTPS://`. Applications using `file_get_contents()`, `fopen()` or other stream functions may therefore expose passwords, authentication tokens, request bodies or transferred files to an attacker able to observe the network traffic.
+
+### Details
+
+The stream wrappers recognise URL schemes without regard to case, but the decision to enable TLS checks for a lowercase `s` at a fixed position. A URL that passes an application's case-insensitive HTTPS or FTPS validation can consequently use the unencrypted HTTP or FTP transport.
+
+The HTTP issue also applies to redirect targets. For example, a `307` redirect from a valid HTTPS connection to an uppercase `HTTPS://` URL can cause the preserved POST body and any retained authentication headers to be sent in cleartext. A request can disclose data even if the destination rejects the unexpected plaintext connection.
+
+The fix determines whether TLS is required by comparing the complete scheme case-insensitively. It covers both the HTTP and FTP stream wrappers.
+
+### Impact
+
+An attacker who can observe an affected connection can read the data that the application expected TLS to protect. This can include Basic authentication credentials, bearer tokens, cookies, sensitive POST data, FTP login credentials and file contents. Exploitation requires an affected URL to reach a stream wrapper, either directly or through a redirect, and access to the resulting network traffic. The impact depends on the data being transferred. disclosure of credentials or other highly sensitive data can have a serious confidentiality impact.
+
+### Affected versions
+
+Mixed-case URLs passed by an application have been affected since PHP 5.2.0, and redirects to a mixed-case URL since PHP 4.3.0. This is based on code inspection.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a temporary workaround, ensure that HTTPS and FTPS URL schemes are written in lowercase before passing them to a stream function. If HTTP redirects are allowed, disable automatic redirects and validate and normalise every redirect target before following it. Normalising only the initial URL does not protect requests that follow redirects automatically.
+
+
+## GHSA-mmf9-xm3v-hg2x — Denial of service through folded HTTP response headers
+- CVE: CVE-2026-127960 | Severity: high | CVSS: None `None` | CWE: CWE-400, CWE-407
+- Published: 2026-11-19T14:06:08Z | URL: https://github.com/php/php-src/security/advisories/GHSA-mmf9-xm3v-hg2x
+- Affected php/ext-standard: vulnerable >= 8.1.32, <= 8.1.34 patched None
+- Affected php/ext-standard: vulnerable >= 8.2.28, < 8.2.36 patched 8.2.36
+- Affected php/ext-standard: vulnerable >= 8.3.18, < 8.3.37 patched 8.3.37
+- Affected php/ext-standard: vulnerable >= 8.4.5, < 8.4.28 patched 8.4.28
+- Affected php/ext-standard: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: benzdeus, sphl, bukka, arnaud-lb
+
+### Summary
+
+A malicious HTTP server can cause PHP's built-in HTTP stream wrapper to consume excessive CPU while reading a response. Applications using `file_get_contents()`, `fopen()` or other stream functions to fetch an HTTP or HTTPS URL may become slow or unavailable if the response contains a header split across a large number of continuation lines.
+
+### Details
+
+When PHP receives a folded response header, it joins each continuation line to the accumulated header value. The vulnerable implementation allocates a new string and copies the entire value for every line. A response containing many short continuation lines therefore takes disproportionately more time to process as its size grows. PHP performs this work before returning the response body to the application.
+
+This behaviour was introduced by the fix for GHSA-v8xr-gpvj-cx9g (CVE-2025-1217). The new fix accumulates the header in a growing buffer, avoiding a full copy for every continuation line while preserving the existing handling of folded headers.
+
+### Impact
+
+An attacker must control an HTTP response fetched by the application through PHP's built-in HTTP or HTTPS stream wrapper. Enabling `allow_url_fopen` alone does not make an application vulnerable to a remote attack. the attacker must also be able to trigger a suitable outbound request or influence a server that the application already contacts.
+
+Repeated or concurrent requests can keep PHP workers busy and deny service to other users. Testing confirmed that two malicious responses could occupy both workers in a two-worker PHP-FPM pool and temporarily prevent an unrelated request from completing. The demonstrated impact is denial of service through excessive CPU consumption. No confidentiality or integrity impact was observed.
+
+### Affected versions
+
+The affected code was introduced by the fix for GHSA-v8xr-gpvj-cx9g, first released in PHP 8.1.32, 8.2.28, 8.3.19 and 8.4.5. Earlier versions are not affected.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. Until then, restrict outbound requests to trusted destinations, including redirect targets. An egress proxy that enforces response-header size and count limits can reject malicious responses before PHP processes them. Request execution limits and PHP-FPM's `request_terminate_timeout` can limit how long workers remain occupied, but do not remove the vulnerable parsing behaviour.
+
+
+## GHSA-2fjv-p558-g82m — Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown
+- CVE: CVE-2026-129182 | Severity: critical | CVSS: None `None` | CWE: CWE-416, CWE-459
+- Published: 2026-11-19T14:06:04Z | URL: https://github.com/php/php-src/security/advisories/GHSA-2fjv-p558-g82m
+- Affected php/engine: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: alexandre-daubois, n132, zeriyoshi, arnaud-lb, bukka, iluuu1994
+
+### Summary
+
+As part of CVE-2026-109619 (GHSA-6wmf-4rv5-p3rp), PHP 8.5.12 fixes a generic use-after-free of the `last_fatal_error_backtrace` global by clearing it during executor shutdown. Further scenarios have been discovered in which a fatal diagnostic during later shutdown work repopulates the global. The request heap is then released, and an early diagnostic in a subsequent request handled by the same worker can access the stale backtrace before normal executor initialization.
+
+### Details
+
+The backtrace can be recreated while PHP restores modified INI settings after executor cleanup:
+
+- When `max_memory_limit` is specified in both the global and a path-specific configuration, restoring the global limit can fail if memory consumption still exceeds that limit. The resulting fatal error recreates the backtrace.
+- When the global configuration specifies `zlib.output_compression=1`, and a path-specific configuration specifies `zlib.output_compression=0` and `output_handler=ob_gzhandler` (or another handler), restoring compression before restoring `output_handler` can raise a fatal configuration error because the two settings conflict.
+
+Both shutdown cases are possible with PHP-FPM and mod_php. The `max_memory_limit` override requires administrative configuration. `.user.ini` can supply the zlib settings but cannot change `max_memory_limit`.
+
+Exploitation also requires a diagnostic before executor initialization in a later request handled by the same worker. Apache per-directory configuration can provide this. FPM is conditionally exposed when the frontend sends a diagnostic-producing `PHP_VALUE` or `PHP_ADMIN_VALUE` FastCGI parameter. Ordinary FPM pool settings and `.user.ini` do not provide this early diagnostic.
+
+The fix is generic: PHP no longer creates or consumes the fatal-error backtrace while the executor is inactive. This also covers other shutdown diagnostics that might recreate the same state.
+
+### Impact
+
+Successful exploitation can result in memory corruption and potentially full remote code execution (RCE), as in CVE-2026-109619 (GHSA-6wmf-4rv5-p3rp). The two restoration cases demonstrate heap use-after-free and worker crashes. RCE through these specific entry points has not been demonstrated.
+
+### Affected versions
+
+The affected global was introduced in PHP 8.5.0 by fatal error backtraces. The fix for CVE-2026-109619 in PHP 8.5.12 cleared it during executor shutdown but did not stop later shutdown work from setting it again, so every PHP 8.5 release before 8.5.13 is affected. PHP 8.4 and earlier do not contain the global and are not affected.
+
+### Mitigation
+
+Upgrade to PHP 8.5.13 when it becomes available. As a temporary workaround, disable fatal-error backtraces administratively with `fatal_error_backtraces=0` and restart all workers. Ensure that request-specific configuration cannot re-enable the setting.
+
+
+## GHSA-g3vh-838c-65v7 — Use-after-free after interrupted session shutdown
+- CVE: CVE-2026-129481 | Severity: critical | CVSS: None `None` | CWE: CWE-416, CWE-459
+- Published: 2026-11-19T14:06:00Z | URL: https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7
+- Affected php/ext-session: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/ext-session: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/ext-session: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: TarPeg007, bryans3c, arnaud-lb, bukka, iluuu1994
+
+### Summary
+
+PHP can retain a pointer to a script filename after session shutdown is interrupted and the request memory has been released. A later request handled by the same worker can then release the stale string, causing a heap use-after-free.
+
+This is an incomplete fix for CVE-2026-109619 (GHSA-6wmf-4rv5-p3rp). It affects PHP 8.3 and later. PHP 8.2 does not contain the affected session filename field.
+
+### Details
+
+When a session starts, PHP records the executing script's filename in an internal global variable. Session shutdown normally releases this string, but it destroys the session variables first. That destruction can invoke application callbacks, including a user-defined stream wrapper's `stream_close()` method.
+
+A fatal error in such a callback can abort session shutdown before the filename is released or cleared. PHP catches the bailout and continues shutting down the request. The request heap is then freed while the worker still retains the filename pointer.
+
+The next request's session initialization does not reset this field. Starting another session can release the stale string, and ordinary session-module shutdown can also reach it even when the next script does not call any session functions. The requests must reach the same worker, but they do not need to belong to the same user or session.
+
+The reported reproducer uses PHP-FPM with OPcache disabled and a stream resource held in the session. Its close callback raises a fatal error during cleanup. A subsequent request then reaches the freed filename. The report confirms the use-after-free on PHP 8.4.27 and 8.5.12. PHP 8.3.36 contains the same vulnerable code.
+
+Unlike the early-error and upload-progress cases in the original advisory, this path does not require a diagnostic-producing FastCGI parameter or session upload progress.
+
+### Impact
+
+An attacker who can cause an application's session cleanup to fail in this way may corrupt memory or crash a reused PHP worker. The use-after-free could potentially lead to remote code execution, but code execution through this specific field has not been demonstrated. Authentication requirements depend on the application path that reaches the failing cleanup.
+
+The demonstrated configuration has OPcache disabled, so the recorded filename belongs to the request heap. A filename retained in persistent OPcache memory does not produce the same dangling pointer. Exploitability depends on how the affected script was loaded and whether its filename is request-owned.
+
+### Affected versions
+
+The affected field was introduced in PHP 8.3.0, when `session_start()` began recording the file and line where a session was started in order to report them in the notice about an already active session. PHP 8.2 and earlier do not contain the field and are not affected.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. The fix clears the recorded session filename and line number during session initialization. It also terminates the PHP process if a module's request-shutdown handler bails out, preventing the process from handling another request with only partially cleaned-up state.
+
+Until the update is available, avoid fatal errors in callbacks reached during session cleanup. For PHP-FPM, setting `pm.max_requests=1` and restarting the workers prevents the demonstrated sequence from reaching a second request in the same worker, at a performance cost.
+
+Disabling session upload progress does not address this path. Enabling OPcache alone is not a reliable mitigation because scripts can still execute without being cached.
+
+
+## GHSA-jm4m-qfqx-967m — PHP-FPM epoll use-after-free can lead to local privilege escalation
+- CVE: CVE-2026-129291 | Severity: high | CVSS: None `None` | CWE: CWE-416
+- Published: 2026-11-19T14:05:55Z | URL: https://github.com/php/php-src/security/advisories/GHSA-jm4m-qfqx-967m
+- Affected php/sapi-fpm: vulnerable >= 8.1.20, <= 8.1.34 patched None
+- Affected php/sapi-fpm: vulnerable >= 8.2.7, < 8.2.36 patched 8.2.36
+- Affected php/sapi-fpm: vulnerable >= 8.3.0, < 8.3.37 patched 8.3.37
+- Affected php/sapi-fpm: vulnerable >= 8.4.0, < 8.4.28 patched 8.4.28
+- Affected php/sapi-fpm: vulnerable >= 8.5.0, < 8.5.13 patched 8.5.13
+- Credits: thomas-chauchefoin-tob, ndossche, bukka
+
+### Summary
+
+PHP-FPM can dispatch an epoll event that refers to a freed worker record when worker output capture is enabled. An attacker who can execute PHP code in an unprivileged FPM worker can exploit this use-after-free to execute commands with the privileges of the FPM master, which commonly runs as root.
+
+### Details
+
+When `catch_workers_output` is enabled, the FPM master monitors pipes connected to worker stdout and stderr. The epoll registrations store pointers to event structures embedded in the corresponding worker record.
+
+When a worker exits, `fpm_child_close()` attempts to drain its output pipes. If a helper process still holds a pipe's write end open, the read can return `EAGAIN` instead of reaching EOF. In this case, the master closes the pipe's read descriptor without first removing its event or invalidating the descriptor number stored in the worker record. Cleanup of that record is deferred for one second.
+
+An attacker can stop a newly forked sibling after it drops to the pool user but before it closes inherited descriptors. The stopped sibling retains the original pipe readers and epoll descriptor, keeping the original watch alive after the master closes its own descriptors. The delayed cleanup can then use a descriptor number that has already been reused, removing the wrong watch or failing to remove the original one before freeing the worker record. A subsequent write to the old pipe makes epoll return a pointer into the freed record.
+
+The master passes that pointer to `fpm_event_fire()`, which reads and calls the event callback. The demonstrated exploit uses the stale output callback to write through a freed logging buffer, corrupt the allocator's free list, and replace the callback with a function that executes a command. Root command execution was reproduced from a `www-data` worker against unmodified PHP 8.5.12 Docker images on Linux arm64 and x86-64. The exploit is dependent on memory layout and process timing. Curl and OPcache were used to obtain memory addresses for the demonstrated chain; they are not required to trigger the underlying epoll use-after-free.
+
+The affected delayed-cleanup path was introduced in PHP 8.1.20 and 8.2.7. The fix unregisters each stdio event while its original descriptor is still valid, closes the descriptor, and sets the stored descriptor to `-1` so that delayed cleanup cannot act on it again.
+
+### Impact
+
+Exploitation requires local code execution in an FPM worker, an affected pool with `catch_workers_output` enabled, the epoll event backend, and the ability to manipulate worker lifetimes and retain inherited pipe descriptors. A root FPM master permits escalation from the pool user to root. If the master runs as an unprivileged user, successful exploitation is limited to that user's privileges. In a container, this grants the master's container privileges and does not by itself establish a container escape.
+
+The underlying descriptor-lifetime error can also close another worker's reused descriptor, disrupt logging or request handling, cause repeated worker respawns, or crash the master. Common affected configurations include the official PHP-FPM Docker images, which enable worker output capture. The default PHP-FPM setting outside such configurations is `catch_workers_output = no`.
+
+### Affected versions
+
+The affected delayed-cleanup path was introduced by the fix for GH-10461, first released in PHP 8.1.20 and 8.2.7.
+
+### Mitigation
+
+Upgrade to the fixed release for your PHP branch when it becomes available. As a temporary workaround, disable `catch_workers_output` in affected pools. Running the FPM master without root limits the privileges obtainable through this vulnerability, but does not correct the use-after-free. Disabling Curl or OPcache only removes parts of the demonstrated exploit chain and should not be treated as a complete mitigation.
+
 
 ## GHSA-54hq-v5wp-fqgv — DoS vulnerability when parsing multipart request body
 - CVE: CVE-2023-0662 | Severity: high | CVSS: 7.5 `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H` | CWE: CWE-400, CWE-779

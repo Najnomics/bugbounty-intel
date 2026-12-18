@@ -1,6 +1,593 @@
-# Repository security advisories: WordPress/wordpress-develop (54 published)
+# Repository security advisories: WordPress/wordpress-develop (73 published)
 
-Verbatim from GitHub API `repos/WordPress/wordpress-develop/security-advisories` on 2026-11-12.
+Verbatim from GitHub API `repos/WordPress/wordpress-develop/security-advisories` on 2026-11-12; +19 published advisories appended 2026-12-18 (Africa/Lagos).
+
+## GHSA-2frv-jg59-g699 — A cross-site scripting (XSS) issue in wp_interactivity_data_wp_context() via the store namespace
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:50Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-2frv-jg59-g699
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Credits: jrfnl
+
+`wp_interactivity_data_wp_context()` didn't escape the store namespace for use in an HTML attribute. A plugin or theme that passes an untrusted namespace to the function can allow cross-site scripting.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 6.5.
+
+Discovered and responsibly disclosed by jrfnl.
+
+## GHSA-6955-723v-xvmm — A malformed regular expression that broadened JSON media type matching, fixed as a hardening measure
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:41Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-6955-723v-xvmm
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Credits: mjangda
+
+`wp_is_json_media_type()` used a regular expression with an unescaped hyphen, so it accepted malformed media types such as `application/foo/bar+json` as JSON. That content-type confusion can make it easier for requests to get past upstream firewall filters. There is no direct vulnerability as a result of this, but the issue is being fixed as a hardening measure.
+
+WordPress 7.1.5 has been released containing hardening, and as a courtesy to users on older branches the hardening has been backported to all branches back to 5.6.
+
+Discovered and responsibly disclosed by Mo Jangda.
+
+## GHSA-xc9c-4hg4-h4jg — An SQL injection issue in WP_Meta_Query via nested relation values
+- CVE: None | Severity: medium | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:34Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-xc9c-4hg4-h4jg
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+
+`WP_Meta_Query` didn't sanitize the `relation` value of some nested clauses, so it went directly into the generated SQL. A plugin or theme that passes untrusted nested `meta_query` input can allow read access to the database.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by cswiers.
+
+## GHSA-gm52-6h3w-97v4 — A reflected cross-site scripting (XSS) issue in the legacy media library popup
+- CVE: None | Severity: high | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:27Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-gm52-6h3w-97v4
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+
+An attacker can craft a link to the legacy media library popup that makes a REST API error print their markup into an HTML page. When a logged-in user who can upload files opens the link, the script runs in the admin.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by Anthropic.
+
+## GHSA-mwj7-xhp9-7773 — A multisite privilege escalation issue letting a site Administrator take over a Super Admin account via Customizer menu previews
+- CVE: None | Severity: high | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:19Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-mwj7-xhp9-7773
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+- Credits: YuvalMil
+
+On multisite, a site Administrator could replay a Customizer widget hash as the signature for nav menu selective refresh arguments. That let them run a callback of their choice and take over a Super Admin account. The site needs a classic theme with widgets enabled.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by yuvalmiller.
+
+## GHSA-rcr3-43fx-wqfv — An unauthenticated information disclosure issue exposing private taxonomy terms via the REST API search endpoint
+- CVE: None | Severity: medium | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:11Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-rcr3-43fx-wqfv
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+
+An unauthenticated visitor could pair the term search type with a post subtype in the REST API search endpoint, which returned terms from every taxonomy, including private ones such as navigation menus.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 5.6.
+
+Discovered and responsibly disclosed by Anthropic.
+
+## GHSA-jq8m-j7jq-c53m — An Author+ information disclosure issue exposing user email addresses via the REST API comments endpoint
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:51:04Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-jq8m-j7jq-c53m
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+
+A user with the Author role or above could make an existing user the author of a comment on their own post through the REST API comments endpoint, which exposed that user's email address. On multisite, a site Administrator could do the same for any user on the network.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by Ben Bidner.
+
+## GHSA-h24f-q5c7-c33g — A Contributor+ stored cross-site scripting (XSS) issue in the Comment Date block via its date format
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:57Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-h24f-q5c7-c33g
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Credits: westonruter, jeremyfelt
+
+A user with the Contributor role or above could inject markup through the Comment Date block's date format, because the block output the formatted date without escaping it.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 6.0.
+
+Discovered and responsibly disclosed by Weston Ruter and Jeremy Felt.
+
+## GHSA-pmp8-6cv8-q323 — An unauthenticated privilege escalation issue via Template Part block attributes that could lead to remote code execution
+- CVE: None | Severity: high | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:49Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-pmp8-6cv8-q323
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Credits: LoganCybersec
+
+A Template Part block's theme and slug attributes could make an Administrator's editor send requests to another URL on the same site. A user with the Author role or above could set them in a post, and an unauthenticated attacker could send an Administrator a crafted editor link or redirect them to one. When the Administrator opened it, this could create an Administrator account for the attacker, which allows code execution through plugin upload.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 5.9.
+
+Discovered and responsibly disclosed by logansec.
+
+## GHSA-jmhp-hg7w-w9c5 — A cross-site scripting (XSS) issue in the block editor via Openverse image metadata
+- CVE: None | Severity: high | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:42Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-jmhp-hg7w-w9c5
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Credits: kq5y
+
+The block editor added Openverse creator metadata to an inserted image's caption without escaping it. Someone with no account on the site could set that metadata so a script runs in the browser of a user who inserts their image from the editor's Openverse search.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 6.2.
+
+Discovered and responsibly disclosed by kq5y.
+
+## GHSA-mcv9-c2pg-6m4v — An SQL injection issue via the front page setting in Customizer changeset previews
+- CVE: None | Severity: medium | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:35Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-mcv9-c2pg-6m4v
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+
+A front page value previewed through the Customizer reached the main query without being cast to an integer, which allowed SQL injection. Creating the changeset requires the `manage_options` capability. On multisite, a site Administrator could use it to read the shared database, including network tables such as users.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by Rudy Faile.
+
+## GHSA-86p8-2wq3-x387 — A Contributor+ cross-site scripting (XSS) issue via scripts in oEmbed provider responses
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:27Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-86p8-2wq3-x387
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+
+A user with the Contributor role or higher could embed content from an untrusted oEmbed provider whose response included scripts. Those scripts could run in the editor with the privileges of an Administrator who opened the post.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.8.
+
+Discovered and responsibly disclosed by vvh1te3zz.
+
+## GHSA-cr2m-2j4r-3v3x — An unauthenticated stored cross-site scripting (XSS) issue via shortcode attributes in comments
+- CVE: None | Severity: high | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:20Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-cr2m-2j4r-3v3x
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+- Credits: rafiem
+
+An unauthenticated visitor could post a comment containing a shortcode whose escaped attribute value decoded into HTML after the comment was sanitized. Where a Comments or Latest Comments block was placed in post content, that markup was rendered under the post allowlist, which allowed stored cross-site scripting.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by rafiem.
+
+## GHSA-56j2-5mp6-wr3x — An unauthenticated denial of service issue via batched XML-RPC pingbacks
+- CVE: None | Severity: medium | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:11Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-56j2-5mp6-wr3x
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+- Credits: giovannicintolo
+
+An unauthenticated request could batch many pingback calls through the XML-RPC system.multicall method. Each pingback paused the request for one second and made an outbound HTTP request, so a single request could tie up a PHP worker for a long time.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by giovannicintolo.
+
+## GHSA-v7qc-72mg-wgpc — An Editor+ information disclosure issue via post and template author assignment in the REST API
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:50:04Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-v7qc-72mg-wgpc
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+- Credits: jsnajdr
+
+On a multisite network, a user who could change a post's or template's author through the REST API could assign it to a user who was not a member of the site. That exposed the other user's details to the site's editors.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by Jarda Snajdr.
+
+## GHSA-wx6p-jg9m-c5mj — An Administrator stored cross-site scripting (XSS) issue via Customizer previews
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:49:55Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-wx6p-jg9m-c5mj
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+- Credits: westonruter
+
+Option values changed in the Customizer were not sanitized until the changes were published. A user who could customize the site but lacked the unfiltered_html capability, such as a site Administrator on a multisite network, could save a draft that ran script in the browser of another user who opened its preview.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by Weston Ruter.
+
+## GHSA-qq5q-rw6p-gv4j — An Author+ authorization bypass issue via comment editing in the admin
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:49:43Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-qq5q-rw6p-gv4j
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+
+A user who could edit comments on their own posts, such as an Author, could use the comment editing screen to move a comment to another post they could not read or edit, or to turn an ordinary comment into a note.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by buffer1024.
+
+## GHSA-p9x8-m3q4-9wg6 — A Subscriber+ information disclosure issue via XML-RPC `wp.getComments`
+- CVE: None | Severity: medium | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:49:32Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-p9x8-m3q4-9wg6
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+- Affected other/WordPress: vulnerable 5.8.0 - 5.8.19 patched 5.8.20
+- Affected other/WordPress: vulnerable 5.7.0 - 5.7.21 patched 5.7.22
+- Affected other/WordPress: vulnerable 5.6.0 - 5.6.23 patched 5.6.24
+- Affected other/WordPress: vulnerable 5.5.0 - 5.5.24 patched 5.5.25
+- Affected other/WordPress: vulnerable 5.4.0 - 5.4.25 patched 5.4.26
+- Affected other/WordPress: vulnerable 5.3.0 - 5.3.27 patched 5.3.28
+- Affected other/WordPress: vulnerable 5.2.0 - 5.2.30 patched 5.2.31
+- Affected other/WordPress: vulnerable 5.1.0 - 5.1.28 patched 5.1.29
+- Affected other/WordPress: vulnerable 5.0.0 - 5.0.31 patched 5.0.32
+- Affected other/WordPress: vulnerable 4.9.0 - 4.9.35 patched 4.9.36
+- Affected other/WordPress: vulnerable 4.8.0 - 4.8.34 patched 4.8.35
+- Affected other/WordPress: vulnerable 4.7.0 - 4.7.39 patched 4.7.40
+- Credits: dlwodnr59
+
+The XML-RPC `wp.getComments` method returned approved comments without checking whether the user could read each one. Any logged-in user, such as a Subscriber, could read commenters' email and IP addresses, and comments on private posts, including the post title.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all branches back to 4.7.
+
+Discovered and responsibly disclosed by grze0.
+
+## GHSA-g2r4-3wmg-48f7 — A Contributor+ stored cross-site scripting (XSS) issue in the block editor via media filenames
+- CVE: None | Severity: low | CVSS: None `None` | CWE: 
+- Published: 2026-11-18T23:48:52Z | URL: https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-g2r4-3wmg-48f7
+- Affected other/WordPress: vulnerable 7.1.0 - 7.1.4 patched 7.1.5
+- Affected other/WordPress: vulnerable 7.0.0 - 7.0.8 patched 7.0.9
+- Affected other/WordPress: vulnerable 6.9.0 - 6.9.11 patched 6.9.12
+- Affected other/WordPress: vulnerable 6.8.0 - 6.8.12 patched 6.8.13
+- Affected other/WordPress: vulnerable 6.7.0 - 6.7.11 patched 6.7.12
+- Affected other/WordPress: vulnerable 6.6.0 - 6.6.11 patched 6.6.12
+- Affected other/WordPress: vulnerable 6.5.0 - 6.5.14 patched 6.5.15
+- Affected other/WordPress: vulnerable 6.4.0 - 6.4.14 patched 6.4.15
+- Affected other/WordPress: vulnerable 6.3.0 - 6.3.14 patched 6.3.15
+- Affected other/WordPress: vulnerable 6.2.0 - 6.2.15 patched 6.2.16
+- Affected other/WordPress: vulnerable 6.1.0 - 6.1.16 patched 6.1.17
+- Affected other/WordPress: vulnerable 6.0.0 - 6.0.18 patched 6.0.19
+- Affected other/WordPress: vulnerable 5.9.0 - 5.9.20 patched 5.9.21
+
+Converting an Image, Audio or Video block to a File block used the file name from the media URL as the File block's formatted text. A Contributor could save a post with a crafted media URL. When an Editor or Administrator converted that block to a File block, script ran in their session.
+
+WordPress 7.1.5 has been released containing a fix for the vulnerability, and as a courtesy to users on older branches the fix has been backported to all affected branches back to 5.9.
+
+Discovered and responsibly disclosed by CryptoFox.
 
 ## GHSA-x3wp-h3qx-9w94 — Stored cross-site scripting (XSS) in WordPress block editor
 - CVE: CVE-2019-16780 | Severity: medium | CVSS: None `None` | CWE: 

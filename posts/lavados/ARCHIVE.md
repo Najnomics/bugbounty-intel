@@ -1,11 +1,43 @@
 # @lavados — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 93
-- Conversations/threads: 83
+- Posts in this file: 95
+- Conversations/threads: 84
 - Oldest post captured: 2014-06-13
-- Newest post captured: 2026-12-09
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Thread · What if on a cache miss we cache a random nearby line? :)
+
+
+### Post — @lavados — 2026-12-18 03:45 UTC (2026-12-18 04:45 WAT)
+
+- URL: https://x.com/lavados/status/2133770570919547251
+- Metrics (at fetch): bookmark 6, impression 389, like 5, quote 0, reply 1, retweet 0
+
+> What if on a cache miss we cache a random nearby line? :)
+>
+> Our ObfusCache design makes cache attacks harder and doubles as a prefetcher. More DRAM accesses, yet an 8% higher SciMark2 score than ScatterCache in gem5!
+>
+> https://gruss.cc/files/obfuscache.pdf [pic.x.com/JCbpx9Q5ad]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZysC6fXIAAuueA.png — alt text: "On a read miss for B, a conventional cache stores B. ObfusCache randomly picks A, B or C in this example. Seeing C in the cache leaves the original read ambiguous and a subsequent read of C can hit. More DRAM accesses, but an 8% higher SciMark2 score than ScatterCache in gem5."
+
+**Links in post:** https://gruss.cc/files/obfuscache.pdf
+
+
+### Thread part 2 — @lavados — 2026-12-18 03:45 UTC (2026-12-18 04:45 WAT)
+
+- URL: https://x.com/lavados/status/2133770573670985920
+- Metrics (at fetch): bookmark 0, impression 63, like 0, quote 0, reply 0, retweet 0
+
+> Our DIMVA 2026 paper with Roland Czerny (@_rolicz), Simon Lammer, Lukas Giner (@redrabbyte) and Anirban Chakraborty.
+>
+> @tugraz @tugraz_csbme @isec_tugraz
 
 
 ---

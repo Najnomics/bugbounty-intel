@@ -1,11 +1,423 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 209
-- Conversations/threads: 194
+- Posts in this file: 228
+- Conversations/threads: 203
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @dankrad https://x.com/benediktbuenz/status/2133589471555690927 https://twitter.com/benediktbuenz/st
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @dankrad — 2026-12-17 14:27 UTC (2026-12-17 15:27 WAT)
+
+- URL: https://x.com/dankrad/status/2133569689532105013
+- Metrics (at fetch): bookmark 2, impression 5828, like 38, quote 1, reply 7, repost 2
+
+> Should we have a definition of what galactic actually means? Is 2^128 galactic or does it need to be at least 2^256?
+
+
+### Post — @asanso — 2026-12-17 22:32 UTC (2026-12-17 23:32 WAT)
+
+- URL: https://x.com/asanso/status/2133691713449299990
+- Metrics (at fetch): bookmark 0, impression 116, like 3, quote 0, reply 0, retweet 0
+
+> @dankrad https://x.com/benediktbuenz/status/2133589471555690927 https://twitter.com/benediktbuenz/status/2133589471555690927
+
+**Links in post:** https://x.com/benediktbuenz/status/2133589471555690927, https://twitter.com/benediktbuenz/status/2133589471555690927
+
+**Quoted post (full text):**
+
+    #### Quoted post — @795521517433929728 — 2026-12-17 15:45 UTC (2026-12-17 16:45 WAT)
+    
+    - URL: https://x.com/795521517433929728/status/2133589471555690927
+    - Metrics (at fetch): bookmark 25, impression 14654, like 169, quote 3, reply 11, retweet 12
+    
+    > Galactic algorithms aren't algs that "take a long time". It's algs that are relevant only when the input is humongous (e.g. more than the entire storage of the world). The L[1/2] attack on ECs is NOT galactic. It is relevant for 4000 bit keys or larger. Still not 256 bit keys but it's getting very uncomfortably close.
+    
+
+
+---
+
+## 2026-12-17 · Thread · A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to e
+
+
+### Post — @asanso — 2026-12-17 14:08 UTC (2026-12-17 15:08 WAT)
+
+- URL: https://x.com/asanso/status/2133564920021020885
+- Metrics (at fetch): bookmark 155, impression 126533, like 525, quote 34, reply 33, retweet 66
+
+> A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.
+>
+> So, what happened in the meantime?
+>
+> On December 16, Kaiyi Zhang published a preprint claiming an L[1/2, √12] attack, developed largely by OpenAI Codex. That bound was quickly improved to L[1/2, √6] for a special class of curves (those with low discriminant).
+>
+> Where were we in all of this?
+>
+> By the time Zhang’s preprint appeared, we had been working on our own ECDLP algorithm for quite some time, building it from first principles. As it turned out, an idea in Zhang’s paper allowed us to resolve a step we had been struggling with, bringing the complexity of our algorithm down to L[1/2, 2]. The algorithm is still galactic. For a 256-bit curve, we estimate (for now) a computational cost of 2^(304 + 87) = 2^391 and a memory requirement of 2^53.
+> The decomposition is worth emphasizing. The factor of 2^304 is the cost hidden in the L-notation, and there may still be considerable room for improvement.
+> Our current estimates put the crossover point with Pollard’s rho at around 2,104 bits, already substantially lower than that of previous algorithms.
+> The same asymptotic bound was obtained independently with extensive use of Astra (Eike Kiltz), albeit with a substantially larger hidden factor.
+>
+> A formal statement of our result in Lean 4 will follow.
+
+
+### Thread part 2 — @asanso — 2026-12-17 14:34 UTC (2026-12-17 15:34 WAT)
+
+- URL: https://x.com/asanso/status/2133571434475888865
+- Metrics (at fetch): bookmark 1, impression 8169, like 46, quote 2, reply 9, repost 1
+
+> @rel_zeta_tech number will go down!
+
+
+### Thread part 3 — @asanso — 2026-12-17 21:15 UTC (2026-12-17 22:15 WAT)
+
+- URL: https://x.com/asanso/status/2133672445274206596
+- Metrics (at fetch): bookmark 0, impression 790, like 13, quote 0, reply 2, retweet 0
+
+> @crypterotas @rel_zeta_tech i gave exact figures above , if it helps i can share progress
+
+
+---
+
+## 2026-12-17 · Thread · @StefanoGogioso Stefano ,pardon me, but you speak about things you do not know in a way it implies y
+
+
+### Post — @asanso — 2026-12-17 20:01 UTC (2026-12-17 21:01 WAT)
+
+- URL: https://x.com/asanso/status/2133653833280569771
+- Metrics (at fetch): bookmark 0, impression 162, like 2, quote 0, reply 0, retweet 0
+
+> @StefanoGogioso Stefano ,pardon me, but you speak about things you do not know in a way it implies you do . Weird
+
+
+### Thread part 2 — @asanso — 2026-12-17 20:14 UTC (2026-12-17 21:14 WAT)
+
+- URL: https://x.com/asanso/status/2133657154888577112
+- Metrics (at fetch): bookmark 0, impression 81, like 1, quote 0, reply 0, retweet 0
+
+> @StefanoGogioso No you are not, as said previously you are mixing concerns and assuming wrong things
+
+
+---
+
+## 2026-12-17 · Reply · @benediktbuenz @maurelian_ Thanks!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @795521517433929728 — 2026-12-17 18:27 UTC (2026-12-17 19:27 WAT)
+
+- URL: https://x.com/795521517433929728/status/2133630145957380562
+- Metrics (at fetch): bookmark 0, impression 545, like 17, quote 0, reply 2, retweet 0
+
+> @maurelian_ The algorithm isn’t galactic. Don’t look at the runtime, look at the crossover point. We are at a point where only a few more optimizations and then it beats the previous state of the art. Also not hard to imagine that internal super models can find such improvements
+
+
+### Post — @asanso — 2026-12-17 20:06 UTC (2026-12-17 21:06 WAT)
+
+- URL: https://x.com/asanso/status/2133655051910439386
+- Metrics (at fetch): bookmark 0, impression 97, like 4, quote 0, reply 0, retweet 0
+
+> @benediktbuenz @maurelian_ Thanks!
+
+
+---
+
+## 2026-12-17 · Reply · @matthew_d_green @benediktbuenz @JeremyRubin Not 4000, 2000 and counting down https://twitter.com/as
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @795521517433929728 — 2026-12-17 15:45 UTC (2026-12-17 16:45 WAT)
+
+- URL: https://x.com/795521517433929728/status/2133589471555690927
+- Metrics (at fetch): bookmark 25, impression 14654, like 169, quote 3, reply 11, retweet 12
+
+> Galactic algorithms aren't algs that "take a long time". It's algs that are relevant only when the input is humongous (e.g. more than the entire storage of the world). The L[1/2] attack on ECs is NOT galactic. It is relevant for 4000 bit keys or larger. Still not 256 bit keys but it's getting very uncomfortably close.
+
+
+### Post — @asanso — 2026-12-17 20:03 UTC (2026-12-17 21:03 WAT)
+
+- URL: https://x.com/asanso/status/2133654393161482398
+- Metrics (at fetch): bookmark 0, impression 93, like 2, quote 0, reply 0, retweet 0
+
+> @matthew_d_green @benediktbuenz @JeremyRubin Not 4000, 2000 and counting down https://twitter.com/asanso/status/2133564920021020885
+
+**Links in post:** https://twitter.com/asanso/status/2133564920021020885
+
+**Quoted post (full text):**
+
+    #### Quoted post — @asanso — 2026-12-17 14:08 UTC (2026-12-17 15:08 WAT)
+    
+    - URL: https://x.com/asanso/status/2133564920021020885
+    - Metrics (at fetch): bookmark 155, impression 126533, like 525, quote 34, reply 33, retweet 66
+    
+    > A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.
+    >
+    > So, what happened in the meantime?
+    >
+    > On December 16, Kaiyi Zhang published a preprint claiming an L[1/2, √12] attack, developed largely by OpenAI Codex. That bound was quickly improved to L[1/2, √6] for a special class of curves (those with low discriminant).
+    >
+    > Where were we in all of this?
+    >
+    > By the time Zhang’s preprint appeared, we had been working on our own ECDLP algorithm for quite some time, building it from first principles. As it turned out, an idea in Zhang’s paper allowed us to resolve a step we had been struggling with, bringing the complexity of our algorithm down to L[1/2, 2]. The algorithm is still galactic. For a 256-bit curve, we estimate (for now) a computational cost of 2^(304 + 87) = 2^391 and a memory requirement of 2^53.
+    > The decomposition is worth emphasizing. The factor of 2^304 is the cost hidden in the L-notation, and there may still be considerable room for improvement.
+    > Our current estimates put the crossover point with Pollard’s rho at around 2,104 bits, already substantially lower than that of previous algorithms.
+    > The same asymptotic bound was obtained independently with extensive use of Astra (Eike Kiltz), albeit with a substantially larger hidden factor.
+    >
+    > A formal statement of our result in Lean 4 will follow.
+    
+
+
+---
+
+## 2026-12-17 · Thread · @kaepora @ethereumfndn @drakefjustin Not the end of the story
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @kaepora — 2026-12-17 13:07 UTC (2026-12-17 14:07 WAT)
+
+- URL: https://x.com/kaepora/status/2133549749043421220
+- Metrics (at fetch): bookmark 28, impression 29308, like 587, quote 11, reply 29, repost 44
+
+> Hey @drakefjustin! Have you considered either publishing the paper, or shutting the fuck up? https://twitter.com/CoinDesk/status/2133508801290506701
+
+**Links in post:** https://twitter.com/CoinDesk/status/2133508801290506701
+
+**Quoted post (full text):**
+
+    #### Quoted post — @CoinDesk — 2026-12-17 10:25 UTC (2026-12-17 11:25 WAT)
+    
+    - URL: https://x.com/CoinDesk/status/2133508801290506701
+    - Metrics (at fetch): bookmark 139, impression 127948, like 402, quote 52, reply 132, repost 68
+    
+    > ALERT: @Ethereumfndn researcher Justin Drake says the EF has found an unpublished attack on elliptic curve cryptography, describing it as "much more devastating" than what has already been disclosed.
+    >
+    > He's urging large institutions with exposed public keys to move funds relatively soon.
+    >
+    > "There's no reason to panic. But we do have to take this extremely seriously."
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZu-zE8WkAAUuoX.jpg — no alt text provided by author
+    
+
+
+### Post — @asanso — 2026-12-17 15:31 UTC (2026-12-17 16:31 WAT)
+
+- URL: https://x.com/asanso/status/2133585949921882547
+- Metrics (at fetch): bookmark 0, impression 328, like 1, quote 0, reply 2, repost 0
+
+> @kaepora @ethereumfndn @drakefjustin Not the end of the story
+
+
+### Thread part 2 — @asanso — 2026-12-17 15:36 UTC (2026-12-17 16:36 WAT)
+
+- URL: https://x.com/asanso/status/2133587199052661217
+- Metrics (at fetch): bookmark 0, impression 81, like 2, quote 0, reply 0, repost 0
+
+> @udiWertheimer @kaepora @ethereumfndn @drakefjustin I am neither of the 2. I am a cryptographer
+
+
+### Thread part 3 — @asanso — 2026-12-17 15:40 UTC (2026-12-17 16:40 WAT)
+
+- URL: https://x.com/asanso/status/2133588263294161199
+- Metrics (at fetch): bookmark 0, impression 1278, like 24, quote 0, reply 1, repost 0
+
+> @kaepora @drakefjustin You guys need to chill a bit , honestly
+
+
+### Thread part 4 — @asanso — 2026-12-17 15:47 UTC (2026-12-17 16:47 WAT)
+
+- URL: https://x.com/asanso/status/2133589894866051471
+- Metrics (at fetch): bookmark 0, impression 596, like 1, quote 0, reply 3, repost 0
+
+> @kaepora @drakefjustin You are mixing concerns .
+
+
+### Thread part 5 — @asanso — 2026-12-17 16:05 UTC (2026-12-17 17:05 WAT)
+
+- URL: https://x.com/asanso/status/2133594367998742600
+- Metrics (at fetch): bookmark 2, impression 573, like 2, quote 0, reply 2, repost 0
+
+> @StefanoGogioso @kaepora @drakefjustin If i am not mistaken Justin and me published a blog post  https://blog.ethereum.org/2026/12/06/bn254-security-warning . So it is clear there are multiple concerns
+
+**Links in post:** https://blog.ethereum.org/2026/12/06/bn254-security-warning
+
+
+### Thread part 6 — @asanso — 2026-12-17 16:43 UTC (2026-12-17 17:43 WAT)
+
+- URL: https://x.com/asanso/status/2133604040751648818
+- Metrics (at fetch): bookmark 0, impression 513, like 0, quote 0, reply 1, repost 0
+
+> @kaepora @StefanoGogioso @drakefjustin Nadim already replied
+
+
+---
+
+## 2026-12-17 · Thread · Bel pezzo , ma mi meraviglio dell'ottimo @scinawa , mi sa che vi siete perso l'altra parte della sto
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @lastknight — 2026-12-17 11:21 UTC (2026-12-17 12:21 WAT)
+
+- URL: https://x.com/lastknight/status/2133522880868593874
+- Metrics (at fetch): bookmark 8, impression 1896, like 27, quote 0, reply 1, repost 5
+
+> A fine novembre Anthropic ha pubblicato alcuni risultati trovati da una sua intelligenza artificiale, e uno di questi descrive una crepa, per ora soltanto teorica, nelle serrature crittografiche di nuova generazione, quelle pensate per resistere ai computer quantistici e per proteggere nel tempo messaggi, conti in banca e acquisti online.
+>
+> A "Intelligenze Artificiali, in mezzo a noi" su @MediasetTgcom24  ne ho parlato con Alessandro Luongo, ricercatore in algoritmi quantistici al Centre for Quantum Technologies dell'Università Nazionale di Singapore, per capire perché questa scoperta oggi non mette in pericolo nessuno e perché aziende e istituzioni dovrebbero comunque prepararsi fin da adesso a cambiare rapidamente le proprie serrature, visto che con l'intelligenza artificiale i programmi d'attacco migliorano probabilmente più in fretta dei computer quantistici.
+>
+> Il video completo dell'intervista è disponibile su @MedInfinityIT .
+> 👉  https://link.mgpf.it/147Z4
+>
+> #AI #crittografia
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2133522752870989824/img/8RydHOwHWs5VgeNC.jpg — no alt text provided by author
+
+**Links in post:** https://link.mgpf.it/147Z4
+
+
+### Post — @asanso — 2026-12-17 12:39 UTC (2026-12-17 13:39 WAT)
+
+- URL: https://x.com/asanso/status/2133542503445934172
+- Metrics (at fetch): bookmark 0, impression 316, like 2, quote 0, reply 1, repost 0
+
+> Bel pezzo , ma mi meraviglio dell'ottimo @scinawa , mi sa che vi siete perso l'altra parte della storia. Nel senso che il primo annuncio do Anthropic era un attacco quantistico (nuovo ma galattico sui reticoli). Ma la seconda scia di annunci sono relativi ad attacchi classici su ECC.
+
+
+### Thread part 2 — @asanso — 2026-12-17 12:52 UTC (2026-12-17 13:52 WAT)
+
+- URL: https://x.com/asanso/status/2133545878724223141
+- Metrics (at fetch): bookmark 0, impression 59, like 0, quote 0, reply 1, repost 0
+
+> @scinawa @lastknight infatti. credo sia stato un problema di taglio dello short :) che ci sta !
+
+
+### Thread part 3 — @asanso — 2026-12-17 15:37 UTC (2026-12-17 16:37 WAT)
+
+- URL: https://x.com/asanso/status/2133587405668024677
+- Metrics (at fetch): bookmark 0, impression 30, like 1, quote 0, reply 0, repost 0
+
+> @lastknight @scinawa Come detto ottimo pezzo. Congrats both
+
+
+---
+
+## 2026-12-17 · Reply · @StefanoGogioso This is not the end of the story. Stay tuned
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @StefanoGogioso — 2026-12-17 15:32 UTC (2026-12-17 16:32 WAT)
+
+- URL: https://x.com/StefanoGogioso/status/2133586066812571992
+- Metrics (at fetch): bookmark 0, impression 90, like 2, quote 0, reply 1, repost 0
+
+> I sincerely hope that the FUD storm of the past few weeks does not end up being about a galactic L[1/2, 2] algorithm with 2^391 cost and matching Pollard's rho at 2000+ bits.
+>
+> I sincerely hope that we didn't burn billions of dollars and dramatically curtail the research freedoms of mathematicians and cryptographers around the world for a groundbreaking theoretical attack* with no practical impact in sight and no actual weakening of secp256k1 security.
+>
+> If this is it, then the entire situation was abysmally managed — if not outright exploited, at least by some — and the world is a worse place today than it was when we started.
+>
+> If this is it, a lot of people will rightly lose face and credibility, and the cause for a post-quantum transition may well be permanently damaged.
+>
+> If this is it, a lot more credit should go to @kaiyizhangcs for getting the models to finally spit it out, so we can all take decisions based on something more factual than blind fear and we wild speculation.
+>
+> * PS: Congratulations to @asanso and the team for the incredible research achievement. My beef is not with you.
+
+**Links in post:** https://twitter.com/asanso/status/2133564920021020885
+
+**Quoted post (full text):**
+
+    #### Quoted post — @asanso — 2026-12-17 14:08 UTC (2026-12-17 15:08 WAT)
+    
+    - URL: https://x.com/asanso/status/2133564920021020885
+    - Metrics (at fetch): bookmark 155, impression 126533, like 525, quote 34, reply 33, retweet 66
+    
+    > A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.
+    >
+    > So, what happened in the meantime?
+    >
+    > On December 16, Kaiyi Zhang published a preprint claiming an L[1/2, √12] attack, developed largely by OpenAI Codex. That bound was quickly improved to L[1/2, √6] for a special class of curves (those with low discriminant).
+    >
+    > Where were we in all of this?
+    >
+    > By the time Zhang’s preprint appeared, we had been working on our own ECDLP algorithm for quite some time, building it from first principles. As it turned out, an idea in Zhang’s paper allowed us to resolve a step we had been struggling with, bringing the complexity of our algorithm down to L[1/2, 2]. The algorithm is still galactic. For a 256-bit curve, we estimate (for now) a computational cost of 2^(304 + 87) = 2^391 and a memory requirement of 2^53.
+    > The decomposition is worth emphasizing. The factor of 2^304 is the cost hidden in the L-notation, and there may still be considerable room for improvement.
+    > Our current estimates put the crossover point with Pollard’s rho at around 2,104 bits, already substantially lower than that of previous algorithms.
+    > The same asymptotic bound was obtained independently with extensive use of Astra (Eike Kiltz), albeit with a substantially larger hidden factor.
+    >
+    > A formal statement of our result in Lean 4 will follow.
+    
+
+
+### Post — @asanso — 2026-12-17 15:33 UTC (2026-12-17 16:33 WAT)
+
+- URL: https://x.com/asanso/status/2133586328990425325
+- Metrics (at fetch): bookmark 1, impression 39, like 0, quote 0, reply 0, repost 0
+
+> @StefanoGogioso This is not the end of the story. Stay tuned
+
+
+---
+
+## 2026-12-17 · Reply · @CobraBitcoin Pen an paper :)
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @CobraBitcoin — 2026-12-17 14:45 UTC (2026-12-17 15:45 WAT)
+
+- URL: https://x.com/CobraBitcoin/status/2133574283167219881
+- Metrics (at fetch): bookmark 21, impression 9532, like 147, quote 3, reply 14, repost 3
+
+> This “galactic” algorithm seems to get half as galactic every day. Now at 2^391.
+>
+> Also annoying that Ethereum people have access to unreleased frontier models while Bitcoin’s technical community seems essentially shut out by the labs. https://twitter.com/asanso/status/2133564920021020885
+
+**Links in post:** https://twitter.com/asanso/status/2133564920021020885
+
+**Quoted post (full text):**
+
+    #### Quoted post — @asanso — 2026-12-17 14:08 UTC (2026-12-17 15:08 WAT)
+    
+    - URL: https://x.com/asanso/status/2133564920021020885
+    - Metrics (at fetch): bookmark 155, impression 126533, like 525, quote 34, reply 33, retweet 66
+    
+    > A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.
+    >
+    > So, what happened in the meantime?
+    >
+    > On December 16, Kaiyi Zhang published a preprint claiming an L[1/2, √12] attack, developed largely by OpenAI Codex. That bound was quickly improved to L[1/2, √6] for a special class of curves (those with low discriminant).
+    >
+    > Where were we in all of this?
+    >
+    > By the time Zhang’s preprint appeared, we had been working on our own ECDLP algorithm for quite some time, building it from first principles. As it turned out, an idea in Zhang’s paper allowed us to resolve a step we had been struggling with, bringing the complexity of our algorithm down to L[1/2, 2]. The algorithm is still galactic. For a 256-bit curve, we estimate (for now) a computational cost of 2^(304 + 87) = 2^391 and a memory requirement of 2^53.
+    > The decomposition is worth emphasizing. The factor of 2^304 is the cost hidden in the L-notation, and there may still be considerable room for improvement.
+    > Our current estimates put the crossover point with Pollard’s rho at around 2,104 bits, already substantially lower than that of previous algorithms.
+    > The same asymptotic bound was obtained independently with extensive use of Astra (Eike Kiltz), albeit with a substantially larger hidden factor.
+    >
+    > A formal statement of our result in Lean 4 will follow.
+    
+
+
+### Post — @asanso — 2026-12-17 15:14 UTC (2026-12-17 16:14 WAT)
+
+- URL: https://x.com/asanso/status/2133581620821299556
+- Metrics (at fetch): bookmark 0, impression 948, like 16, quote 0, reply 0, repost 0
+
+> @CobraBitcoin Pen an paper :)
 
 
 ---

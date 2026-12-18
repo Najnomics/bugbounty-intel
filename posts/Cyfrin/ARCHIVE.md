@@ -1,11 +1,41 @@
 # @Cyfrin — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 3
-- Conversations/threads: 3
+- Posts in this file: 4
+- Conversations/threads: 4
 - Oldest post captured: 2025-12-23
-- Newest post captured: 2026-12-07
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Reply · @GreekDotFi @bebop_dex @base Congrats on going live, team! Proud to have been part of the journey 🤝
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @GreekDotFi — 2026-12-16 13:10 UTC (2026-12-16 14:10 WAT)
+
+- URL: https://x.com/GreekDotFi/status/2133188095399034988
+- Metrics (at fetch): bookmark 9, impression 13603, like 87, quote 10, reply 19, repost 16
+
+> Greek Fi public beta built with @bebop_dex RFQ is now live on @base!
+>
+> Get premium on assets you hold by writing options: sell covered calls and cash-secured puts, and collect the premium upfront.
+>
+> Capacity is limited! [pic.x.com/NGFLF7muWr]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZqXxbYXcAAhgjZ.jpg — no alt text provided by author
+
+
+### Post — @cyfrin — 2026-12-17 13:38 UTC (2026-12-17 14:38 WAT)
+
+- URL: https://x.com/cyfrin/status/2133557543507251671
+- Metrics (at fetch): bookmark 0, impression 98, like 3, quote 0, reply 2, repost 0
+
+> @GreekDotFi @bebop_dex @base Congrats on going live, team! Proud to have been part of the journey 🤝
 
 
 ---

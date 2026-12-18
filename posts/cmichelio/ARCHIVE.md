@@ -1,11 +1,32 @@
 # @cmichelio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 247
-- Conversations/threads: 201
+- Posts in this file: 248
+- Conversations/threads: 202
 - Oldest post captured: 2016-07-31
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · "Our data has been backed up by a small number of companies."
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @cmichelio — 2026-12-17 17:31 UTC (2026-12-17 18:31 WAT)
+
+- URL: https://x.com/cmichelio/status/2133616043742416934
+- Metrics (at fetch): bookmark 3, impression 845, like 14, quote 0, reply 1, retweet 1
+
+> "Our data has been backed up by a small number of companies."
+> By the same AI labs and data brokers mentioned in that March 2026 lawsuit? Of course it gets shut down once they're all done downloading.
+> Don't get me wrong, I'm all for open access to knowledge - the cat's out of the bag anyway. I'm just anti companies secretly infringing copyright and pulling up the ladder behind them, while publicly acting all virtuous and having their guardrails lecture me on ethics and what I'm allowed to do.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZwbS3RWAAAU44c.jpg — no alt text provided by author
 
 
 ---

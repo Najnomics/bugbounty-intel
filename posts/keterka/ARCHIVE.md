@@ -1,11 +1,101 @@
 # @keterka — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 62
-- Conversations/threads: 54
+- Posts in this file: 66
+- Conversations/threads: 56
 - Oldest post captured: 2025-10-25
-- Newest post captured: 2026-11-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Thread · Happy to be invited again by @CODESPECT, and finished top-5 between top tier auditors⚡ https://twitt
+
+
+### Post — @keterka — 2026-12-17 12:00 UTC (2026-12-17 13:00 WAT)
+
+- URL: https://x.com/keterka/status/2133532836640522705
+- Metrics (at fetch): bookmark 0, impression 402, like 14, quote 0, reply 3, repost 0
+
+> Happy to be invited again by @CODESPECT, and finished top-5 between top tier auditors⚡ https://twitter.com/CODESPECT/status/2133525802293580045
+
+**Links in post:** https://twitter.com/CODESPECT/status/2133525802293580045
+
+**Quoted post (full text):**
+
+    #### Quoted post — @CODESPECT — 2026-12-17 11:32 UTC (2026-12-17 12:32 WAT)
+    
+    - URL: https://x.com/CODESPECT/status/2133525802293580045
+    - Metrics (at fetch): bookmark 1, impression 1852, like 18, quote 7, reply 3, repost 3
+    
+    > After our audit of the EBSI licence registry from @FiitStu, 32 researchers took a second look in SpecSiege.
+    >
+    > 113 submissions, 4 Low findings. The 1,000 EUR pot is split per finding, then among everyone who found it.
+    >
+    > 🥇 @xxiv_eth, @jesjupyter: 126.38 EUR
+    > 🥈harsh4509: 101.38 EUR
+    > 🥉@jhoex0x: 88.88 EUR
+    
+
+
+### Thread part 2 — @keterka — 2026-12-17 13:09 UTC (2026-12-17 14:09 WAT)
+
+- URL: https://x.com/keterka/status/2133550135514685652
+- Metrics (at fetch): bookmark 0, impression 17, like 1, quote 0, reply 0, repost 0
+
+> @CODESPECT Thanks, as always - service at the highest level⚡
+
+
+### Thread part 3 — @keterka — 2026-12-17 21:32 UTC (2026-12-17 22:32 WAT)
+
+- URL: https://x.com/keterka/status/2133676799749935234
+- Metrics (at fetch): bookmark 0, impression 7, like 1, quote 0, reply 0, retweet 0
+
+> @jecikpo @CODESPECT 🫡
+
+
+---
+
+## 2026-12-17 · Reply · @heavyw8t_ @CODESPECT Congrats bro!🔥
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @heavyw8t_ — 2026-12-17 12:36 UTC (2026-12-17 13:36 WAT)
+
+- URL: https://x.com/heavyw8t_/status/2133541796529737758
+- Metrics (at fetch): bookmark 0, impression 389, like 13, quote 0, reply 4, repost 1
+
+> Another top placement! I ranked 4th place in the EBSI licence registry contest
+>
+> Congrats to the other participants, and great  job organizing the contest  @CODESPECT https://twitter.com/i/status/2133525802293580045
+
+**Links in post:** https://twitter.com/i/status/2133525802293580045
+
+**Quoted post (full text):**
+
+    #### Quoted post — @CODESPECT — 2026-12-17 11:32 UTC (2026-12-17 12:32 WAT)
+    
+    - URL: https://x.com/CODESPECT/status/2133525802293580045
+    - Metrics (at fetch): bookmark 1, impression 1852, like 18, quote 7, reply 3, repost 3
+    
+    > After our audit of the EBSI licence registry from @FiitStu, 32 researchers took a second look in SpecSiege.
+    >
+    > 113 submissions, 4 Low findings. The 1,000 EUR pot is split per finding, then among everyone who found it.
+    >
+    > 🥇 @xxiv_eth, @jesjupyter: 126.38 EUR
+    > 🥈harsh4509: 101.38 EUR
+    > 🥉@jhoex0x: 88.88 EUR
+    
+
+
+### Post — @keterka — 2026-12-17 12:54 UTC (2026-12-17 13:54 WAT)
+
+- URL: https://x.com/keterka/status/2133546387820155006
+- Metrics (at fetch): bookmark 0, impression 32, like 2, quote 0, reply 1, repost 0
+
+> @heavyw8t_ @CODESPECT Congrats bro!🔥
 
 
 ---

@@ -65,3 +65,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 ## 2026-12-17 run additions
 
 - **Crypto-vuln benchmark: DeepSeek V4.1 Flash 1214** — 35/50 bugs (most of 13 models), $6.49/epoch; pass^3 22; recall ZK 59%, MPC 33%, enc/KEX 95%, signatures 73%, side-channel/PQ 25%. Thread: [`2133230783150072280`](../posts/zksecurityXYZ/2026-12-16-2133230783150072280.md) (+3 replies). Saved [zkao public evals](../writeups/zksecurityXYZ/zkao-public-evals-crypto-benchmark-2026-12-16.md).
+
+## 2026-12-18 run additions
+
+- Blog: "Compilers considered harmful unless they come with proofs" — unverified compilers undermine source-level proofs; prefer formal semantics + verified compilers. [post](../posts/zksecurityXYZ/2026-12-17-2133677087970250858.md) · [blog](../writeups/zksecurityXYZ/zksecurity-compilers-considered-harmful-2026-12-17.md)

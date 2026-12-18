@@ -1,11 +1,24 @@
 # @NahamSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1226
-- Conversations/threads: 1038
+- Posts in this file: 1227
+- Conversations/threads: 1039
 - Oldest post captured: 2016-09-01
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
+
+
+---
+
+## 2026-12-17 · Post · I'm hosting a random stream in 40 minutes on YouTube with a bunch of @hackinghub_io  giveaways. Come
+
+
+### Post — @NahamSec — 2026-12-17 19:21 UTC (2026-12-17 20:21 WAT)
+
+- URL: https://x.com/NahamSec/status/2133643773506920541
+- Metrics (at fetch): bookmark 3, impression 5145, like 47, quote 0, reply 2, retweet 2
+
+> I'm hosting a random stream in 40 minutes on YouTube with a bunch of @hackinghub_io  giveaways. Come hang out!
 
 
 ---

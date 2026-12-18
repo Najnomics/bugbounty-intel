@@ -732,66 +732,6 @@ drwxrwxrwx 2 selmelc selmelc  4096 Jun 27 07:11 b
 -rwxr-x--- 1 selmelc selmelc 16608 Jun 27 07:04 rename
 ```
 
-## #3638715 Use-After-Free race condition in url_move_hostname() via shared connection pool — curl — - — Use After Free
-Source: `hackerone/reports/2026/3638715.md` (https://hackerone.com/reports/3638715)
-
-```
-       -I. race_poc.c -o race_tsan \
-       /usr/lib/libcurl.so.4 -Wl,-rpath,/usr/lib
-```
-
-```
-       -I. race_poc.c -o race_asan \
-       /usr/lib/libcurl.so.4 -Wl,-rpath,/usr/lib
-```
-
-## #3645361 Data race in Curl_dnscache_add_negative() corrupts shared DNS cache — heap corruption and double-free when using CURLOPT_SHARE with CURL_LOCK_DATA_DNS — curl — - — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
-Source: `hackerone/reports/2026/3645361.md` (https://hackerone.com/reports/3645361)
-
-```
-CURLcode Curl_dnscache_add_negative(struct Curl_easy *data,
-                                    uint8_t dns_queries,
-                                    const char *host,
-                                    uint16_t port)
-{
-  struct Curl_dnscache *dnscache = dnscache_get(data);
-  // ...
-
-  // BUG: no dnscache_lock() here
-  dns = dnscache_add_addr(data, dnscache, dns_queries, NULL,
-                          host, strlen(host), port, FALSE);
-  //     ^^^^^^^^^^^^^^^^ calls Curl_hash_add() on shared hash table — no lock
-
-  if(dns) {
-    dns->refcount--;   // BUG: unsynchronized refcount decrement — no lock
-    // ...
-  }
-}
-```
-
-```
-CURLcode Curl_dnscache_add(struct Curl_easy *data,
-                           struct Curl_dns_entry *entry)
-{
-  // ...
-  dnscache_lock(data, dnscache);                    // <— LOCKS
-  if(!Curl_hash_add(&dnscache->entries, id, idlen + 1, (void *)entry)) {
-    dnscache_unlock(data, dnscache);
-    return CURLE_OUT_OF_MEMORY;
-  }
-  entry->refcount++;
-  dnscache_unlock(data, dnscache);                  // <— UNLOCKS
-  return CURLE_OK;
-}
-```
-
-```
-Thread A reads  refcount = 1
-Thread B reads  refcount = 1
-Thread A writes refcount = 0 → triggers free
-Thread B writes refcount = 0 → triggers free on already-freed memory
-```
-
 ## #3335085 TOCTOU Race Condition in HTTP/2 Connection Reuse Leads to Certificate Validation Bypass — curl — - — Time-of-check Time-of-use (TOCTOU) Race Condition
 Source: `hackerone/reports/2025/3335085.md` (https://hackerone.com/reports/3335085)
 
@@ -870,6 +810,66 @@ Source: `hackerone/reports/2025/3432833.md` (https://hackerone.com/reports/34328
           It will start sending upload requests.
        3. Let both scripts run for 15-30 seconds. The client will show some "No such file or directory" errors, which
           is expected.
+```
+
+## #3638715 Use-After-Free race condition in url_move_hostname() via shared connection pool — curl — - — Use After Free
+Source: `hackerone/reports/2026/3638715.md` (https://hackerone.com/reports/3638715)
+
+```
+       -I. race_poc.c -o race_tsan \
+       /usr/lib/libcurl.so.4 -Wl,-rpath,/usr/lib
+```
+
+```
+       -I. race_poc.c -o race_asan \
+       /usr/lib/libcurl.so.4 -Wl,-rpath,/usr/lib
+```
+
+## #3645361 Data race in Curl_dnscache_add_negative() corrupts shared DNS cache — heap corruption and double-free when using CURLOPT_SHARE with CURL_LOCK_DATA_DNS — curl — - — Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')
+Source: `hackerone/reports/2026/3645361.md` (https://hackerone.com/reports/3645361)
+
+```
+CURLcode Curl_dnscache_add_negative(struct Curl_easy *data,
+                                    uint8_t dns_queries,
+                                    const char *host,
+                                    uint16_t port)
+{
+  struct Curl_dnscache *dnscache = dnscache_get(data);
+  // ...
+
+  // BUG: no dnscache_lock() here
+  dns = dnscache_add_addr(data, dnscache, dns_queries, NULL,
+                          host, strlen(host), port, FALSE);
+  //     ^^^^^^^^^^^^^^^^ calls Curl_hash_add() on shared hash table — no lock
+
+  if(dns) {
+    dns->refcount--;   // BUG: unsynchronized refcount decrement — no lock
+    // ...
+  }
+}
+```
+
+```
+CURLcode Curl_dnscache_add(struct Curl_easy *data,
+                           struct Curl_dns_entry *entry)
+{
+  // ...
+  dnscache_lock(data, dnscache);                    // <— LOCKS
+  if(!Curl_hash_add(&dnscache->entries, id, idlen + 1, (void *)entry)) {
+    dnscache_unlock(data, dnscache);
+    return CURLE_OUT_OF_MEMORY;
+  }
+  entry->refcount++;
+  dnscache_unlock(data, dnscache);                  // <— UNLOCKS
+  return CURLE_OK;
+}
+```
+
+```
+Thread A reads  refcount = 1
+Thread B reads  refcount = 1
+Thread A writes refcount = 0 → triggers free
+Thread B writes refcount = 0 → triggers free on already-freed memory
 ```
 
 ## #214028 Race condition in GitLab import, giving access to other people their imports due to filename collision — gitlab — - — Information Disclosure

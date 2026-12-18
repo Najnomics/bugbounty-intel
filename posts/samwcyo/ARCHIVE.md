@@ -1,16 +1,16 @@
 # @samwcyo — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-17 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 217
+- Posts in this file: 218
 - Conversations/threads: 201
 - Oldest post captured: 2017-02-12
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-17
 
 
 ---
 
-## 2026-12-16 · Post · I was given early access to Titanium and it was by far the best cybersecurity model that I've ever u
+## 2026-12-16 · Thread · I was given early access to Titanium and it was by far the best cybersecurity model that I've ever u
 
 
 ### Post — @samwcyo — 2026-12-16 18:13 UTC (2026-12-16 19:13 WAT)
@@ -36,6 +36,14 @@ _Generated 2026-12-17 from the X API (full-archive search + timeline). Every pos
     **Media:**
     - photo: https://pbs.twimg.com/media/HZrEy5-WoAA36IN.jpg — no alt text provided by author
     
+
+
+### Thread part 2 — @samwcyo — 2026-12-17 06:17 UTC (2026-12-17 07:17 WAT)
+
+- URL: https://x.com/samwcyo/status/2133446530329907374
+- Metrics (at fetch): bookmark 0, impression 208, like 2, quote 0, reply 0, retweet 0
+
+> @ralucaadapopa Absolutely, thanks for setting this up! I'm really hoping that this model gets in the hands of security researchers and those doing everyday security work. It's hard knowing that it exists, because I don't think that I would reach for anything else if it was made available.
 
 
 ---
