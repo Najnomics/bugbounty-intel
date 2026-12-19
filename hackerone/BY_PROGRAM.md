@@ -5577,7 +5577,7 @@
 - [1454359](reports/2022/1454359.md) Reflected Xss On https://vk.com/search — vkcom — medium — $500 — Cross-site Scripting (XSS) - Reflected
 - [1343528](reports/2022/1343528.md) Уязвимость в приложении для Android — vkcom — high — $3,000 — Improper Authentication - Generic
 
-## weblate (168)
+## weblate (169)
 
 - [223350](reports/2017/223350.md) Web server is vulnerable to Beast Attack — weblate — low —  — Cryptographic Issues - Generic
 - [225100](reports/2017/225100.md) CSRF to Connect third party Account — weblate — medium —  — Cross-Site Request Forgery (CSRF)
@@ -5747,6 +5747,7 @@
 - [4118627](reports/2026/4118627.md) weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners — weblate — medium —  — Improper Access Control - Generic
 - [4162843](reports/2026/4162843.md) Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"` — weblate — medium —  — Improper Access Control - Generic
 - [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
+- [4213266](reports/2026/4213266.md) Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config` — weblate — medium —  — Uncontrolled Resource Consumption
 
 ## automattic (166)
 
@@ -7816,6 +7817,105 @@
 - [3852135](reports/2026/3852135.md) DDP methods getThreadsList / getThreadMessages leaks private thread content to any authenticated low privilege user (unpatched sibling of #1446767) — rocket_chat — high —  — NoSQL Injection
 - [4059370](reports/2026/4059370.md) Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write — rocket_chat — medium —  — Improper Access Control - Generic
 
+## revive_adserver (96)
+
+- [176116](reports/2017/176116.md) Weak Forgot Password implementation — revive_adserver — low —  — Improper Authentication - Generic
+- [173501](reports/2017/173501.md) Stored XSS on Admin Access Page - Email field — revive_adserver — high —  — Cross-site Scripting (XSS) - Generic
+- [178611](reports/2017/178611.md) Reflected XSS on Zones > Invocation Code — revive_adserver — low —  — Cross-site Scripting (XSS) - Generic
+- [170156](reports/2017/170156.md) Reflected XSS in Step 2 of the Installation — revive_adserver — - —  — Cross-site Scripting (XSS) - Generic
+- [390663](reports/2019/390663.md) Open redirect in switch account functionality — revive_adserver — low —  — Open Redirect
+- [542670](reports/2019/542670.md) Deserialization of Untrusted Data in www/delivery/dxmlrpc.php — revive_adserver — critical —  — Deserialization of Untrusted Data
+- [512076](reports/2019/512076.md) Deserialization of Untrusted Data in www/delivery/adxmlrpc.php — revive_adserver — critical —  — Deserialization of Untrusted Data
+- [576504](reports/2019/576504.md) Authentication Bypass by abusing Insecure crypto tokens in /lib/OA/Dal/PasswordRecovery.php: — revive_adserver — high —  — Improper Authentication - Generic
+- [775693](reports/2020/775693.md) Reflected XSS on www/delivery/afr.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [794144](reports/2020/794144.md) Open redirection bypass in /www/admin/campaign-modify.php — revive_adserver — low —  — Open Redirect
+- [792895](reports/2020/792895.md) bypass old password with array in /admin/account-user-email.php — revive_adserver — low —  — Array Index Underflow
+- [986365](reports/2021/986365.md) Reflected XSS on /www/delivery/afr.php (bypass of report #775693) — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [819362](reports/2021/819362.md) Cross Site Scripting and Open Redirect in affiliate-preview.php file  — revive_adserver — low —  — Open Redirect
+- [1081406](reports/2021/1081406.md) Open redirect in ck.php and lg.php — revive_adserver — medium —  — Open Redirect
+- [1083231](reports/2021/1083231.md) Reflected XSS on /admin/userlog-index.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1083376](reports/2021/1083376.md) Reflected XSS on /admin/stats.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1097979](reports/2021/1097979.md) Reflected XSS on /admin/campaign-zone-zones.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1097217](reports/2021/1097217.md) Reflected XSS on /admin/stats.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1187820](reports/2021/1187820.md) Reflected XSS on /admin/stats.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [1306942](reports/2021/1306942.md) Use of a Broken or Risky Cryptographic Algorithm — revive_adserver — medium —  — Use of a Broken or Risky Cryptographic Algorithm
+- [1694171](reports/2023/1694171.md) Multiple cross-site scripting (XSS) vulnerabilities in Revive Adserver — revive_adserver — low —  — Cross-site Scripting (XSS) - Generic
+- [96115](reports/2024/96115.md) Login page password-guessing attack — revive_adserver — - —  — Violation of Secure Design Principles
+- [3091390](reports/2025/3091390.md) Reflected Cross-Site Scripting (XSS) in Revive Adserver 5.5.2 — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3395221](reports/2025/3395221.md) Error-Based & Time-Based SQL Injection in 'keyword' Parameter of admin-search.php Allowing Full Database Access in Revive Adserver v6.0.0 — revive_adserver — high —  — SQL Injection
+- [3398283](reports/2025/3398283.md) Authorization bypass allows changing email address of other users — revive_adserver — high —  — Improper Access Control - Generic
+- [3399191](reports/2025/3399191.md) Reflected XSS in account-preferences-plugin.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3399218](reports/2025/3399218.md) Improper sanitisation of input in the settings could cause DoS — revive_adserver — low —  — Business Logic Errors
+- [3399809](reports/2025/3399809.md) Stored XSS on inventory-retrieve.php — revive_adserver — low —  — Cross-site Scripting (XSS) - Stored
+- [3400506](reports/2025/3400506.md) Stored XSS in Conversion Statistics via Tracker Name — revive_adserver — high —  — Cross-site Scripting (XSS) - Stored
+- [3401464](reports/2025/3401464.md) Information Disclosure via “Add user” lookup in Account Management (User Access) — revive_adserver — medium —  — Exposure of Sensitive Information Due to Incompatible Policies
+- [3401612](reports/2025/3401612.md) IDOR Vulnerability in Banner Deletion  — revive_adserver — high —  — Insecure Direct Object Reference (IDOR)
+- [3403450](reports/2025/3403450.md) Information Disclosure via Verbose Error Messages — revive_adserver — medium —  — Information Exposure Through an Error Message
+- [3403727](reports/2025/3403727.md) Reflected XSS in /admin/banner-zone.php (v6.0.0+) — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3404968](reports/2025/3404968.md) Stored-XSS in Banner Name field  — revive_adserver — low —  — Cross-site Scripting (XSS) - Stored
+- [3411750](reports/2025/3411750.md) Stored-XSS in campaign name displayed in Banners modal — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
+- [3413764](reports/2025/3413764.md) Username normalization missing allows visually indistinguishable accounts (Whitespace-Based Impersonation) — revive_adserver — medium —  — Improper Neutralization of Whitespace
+- [3413890](reports/2025/3413890.md) Unrestricted setPerPage allows huge result sets / resource exhaustion / mass log retrieval — revive_adserver — medium —  — Allocation of Resources Without Limits or Throttling
+- [3434156](reports/2025/3434156.md) Username Validation Bypass — revive_adserver — medium —  — Improper Authentication - Generic
+- [3445332](reports/2026/3445332.md) INI Format string injection in Revive Adserver 6.0.4 settings — revive_adserver — low —  — Use of Externally-Controlled Format String
+- [3445710](reports/2026/3445710.md) Broken Access Control allows advertiser accounts to delete trackers they do not own — revive_adserver — high —  — Improper Access Control - Generic
+- [3468169](reports/2026/3468169.md) Reflected XSS in afr.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3470970](reports/2026/3470970.md) Reflected XSS in banner-acl.php and channel-acl.php via executionorder — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3473696](reports/2026/3473696.md) [revive-adserver] Reflected XSS in Banner Delivery Options via cap parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3744200](reports/2026/3744200.md) PHP code injection via unexpected delivery limitation parameter — revive_adserver — high —  — Code Injection
+- [3680090](reports/2026/3680090.md) Stored XSS via malicious usernames in audit log details + Username validation bypass in XML‑RPC addUser  — revive_adserver — none —  — Cross-site Scripting (XSS) - Stored
+- [3678828](reports/2026/3678828.md) Banner status override by advertiser‑level users — revive_adserver — medium —  — Improper Access Control - Generic
+- [3677576](reports/2026/3677576.md) Missing access control when modifying parent entities via XML‑RPC — revive_adserver — medium —  — Improper Access Control - Generic
+- [3672641](reports/2026/3672641.md) Session ID reuse allowing XML‑RPC API authentication bypass — revive_adserver — medium —  — Improper Authentication - Generic
+- [3669623](reports/2026/3669623.md) Stored XSS via Full Name field in userlog email entries — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
+- [3656781](reports/2026/3656781.md) PHP code injection via delivery limitation logical  — revive_adserver — high —  — Code Injection
+- [3653316](reports/2026/3653316.md) Reflected XSS via clientid parameter in zone‑include.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3653196](reports/2026/3653196.md) Blind SQL injection via clientid parameter in zone‑include.php — revive_adserver — high —  — SQL Injection
+- [3650582](reports/2026/3650582.md) Missing access control when linking trackers to campaigns — revive_adserver — medium —  — Improper Access Control - Generic
+- [3650504](reports/2026/3650504.md) Missing access control when linking banners or campaigns to zones  — revive_adserver — medium —  — Improper Access Control - Generic
+- [3793243](reports/2026/3793243.md) Reflected XSS in stats‑video.php via improperly encoded URL parameters — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3780709](reports/2026/3780709.md) Missing ownership validation allows cross‑manager tracker–campaign linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [3781691](reports/2026/3781691.md) CSRF in zone‑include.php allows unauthorized banner and campaign linking — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
+- [3781311](reports/2026/3781311.md) Stored XSS in maintenance tools via unescaped entity names — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
+- [3780854](reports/2026/3780854.md) PHP code injection in delivery-limitation `logical` validation bypass — revive_adserver — high —  — Code Injection
+- [3780806](reports/2026/3780806.md) Reflected XSS via unsanitised refresh parameter in zone invocation tag — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3783738](reports/2026/3783738.md) XML‑RPC login leak exposes valid session ID enabling unauthorized API access — revive_adserver — medium —  — Improper Access Control - Generic
+- [3781492](reports/2026/3781492.md) PHP code injection in delivery-limitation `logical` validation bypass - XML-RPC setChannelTargeting — revive_adserver — high —  — Code Injection
+- [3896779](reports/2026/3896779.md) Blind SQL injection due to request precedence issue in global input registration — revive_adserver — high —  — SQL Injection
+- [3831102](reports/2026/3831102.md) Access control bypass due to request precedence issue in global input registration — revive_adserver — high —  — Insecure Direct Object Reference (IDOR)
+- [3908050](reports/2026/3908050.md) Reflected XSS via invocation iFrame size fields — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [4075098](reports/2026/4075098.md) Unauthenticated reflected XSS in update history — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [4116433](reports/2026/4116433.md) Stored XSS in report date selection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
+- [3958112](reports/2026/3958112.md) Missing campaign ownership check in zone bulk linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [3971985](reports/2026/3971985.md) Reflected XSS in popup invocation options — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3878649](reports/2026/3878649.md) Reflected XSS via wrong permission check in conversion statistics — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3826207](reports/2026/3826207.md) Stored XSS via unescaped tracker name in append-code check — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
+- [3859000](reports/2026/3859000.md) Formula injection in conversion tracking report export — revive_adserver — medium —  — Code Injection
+- [3942028](reports/2026/3942028.md) Reflected XSS via invocation banner ID field in admin-generate.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3883840](reports/2026/3883840.md) Cross-agency disclosure in website listing — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [3929216](reports/2026/3929216.md) Cross-agency delivery rule set creation — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [3981932](reports/2026/3981932.md) CSRF in tracker invocation page — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
+- [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [4215622](reports/2026/4215622.md) Unauthenticated cross-tracker variable injection can suppress conversions — revive_adserver — medium —  — Improper Access Control - Generic
+- [4204516](reports/2026/4204516.md) Cross-agency campaign and banner name disclosure in zone linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [4206093](reports/2026/4206093.md) Cross-agency advertiser and website name disclosure in XLS reports — revive_adserver — medium —  — Information Disclosure
+- [4193662](reports/2026/4193662.md) Formula injection via entity names in XLS reports — revive_adserver — medium —  — Code Injection
+- [4228805](reports/2026/4228805.md) SQL injection via includebanner array keys in zone-include.php — revive_adserver — medium —  — SQL Injection
+- [4211442](reports/2026/4211442.md) Cross-advertiser tracker association exposes tracker metadata — revive_adserver — medium —  — Improper Access Control - Generic
+- [4209444](reports/2026/4209444.md) VAST XML injection can replace video playback tracking — revive_adserver — medium —  — XML Injection
+- [4207136](reports/2026/4207136.md) Entity deletion can leave agency, advertiser, and publisher accounts active — revive_adserver — low —  — Insufficient Session Expiration
+- [4246200](reports/2026/4246200.md) XML injection in VAST delivery of Inline Network Video Ad banners — revive_adserver — medium —  — XML Injection
+- [4264891](reports/2026/4264891.md) Zone deletion and banner activation permissions not enforced in the API — revive_adserver — medium —  — Improper Access Control - Generic
+- [4247648](reports/2026/4247648.md) Cross-agency tracker access and takeover through tracker-edit.php — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
+- [4249532](reports/2026/4249532.md) Reflected XSS in adlayer invocation colour settings — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
+- [4260588](reports/2026/4260588.md) Report scope field lists all agencies' websites to advertiser users — revive_adserver — medium —  — Information Disclosure
+- [4275437](reports/2026/4275437.md) Cross-agency entity moves through automatic account switching — revive_adserver — medium —  — Improper Access Control - Generic
+- [4250617](reports/2026/4250617.md) Cross-agency channels can be used in banner delivery rules — revive_adserver — low —  — Improper Access Control - Generic
+- [4322580](reports/2026/4322580.md) Managers without the delete items permission can delete trackers — revive_adserver — none —  — Improper Access Control - Generic
+- [4248968](reports/2026/4248968.md) Client IP address spoofing via X-Forwarded-For in delivery — revive_adserver — none —  — Improper Neutralization of HTTP Headers for Scripting Syntax
+- [4324512](reports/2026/4324512.md) Unsigned click logging allows click forgery in delivery — revive_adserver — none —  — Business Logic Errors
+
 ## 8x8-bounty (95)
 
 - [692116](reports/2020/692116.md) Access to ██████████████ due to weak credentials — 8x8-bounty — medium —  — Improper Authentication - Generic
@@ -8010,103 +8110,6 @@
 - [1990443](reports/2023/1990443.md) Federated share permissions can be increased by recipient — owncloud — medium — $500 — 
 - [2041007](reports/2023/2041007.md) Cross-Site Request Forgery  — owncloud — high —  — Cross-Site Request Forgery (CSRF)
 - [2337427](reports/2024/2337427.md) Authentication Bypass with usage of PreSignedURL — owncloud — high — $2,000 — Improper Access Control - Generic
-
-## revive_adserver (94)
-
-- [176116](reports/2017/176116.md) Weak Forgot Password implementation — revive_adserver — low —  — Improper Authentication - Generic
-- [173501](reports/2017/173501.md) Stored XSS on Admin Access Page - Email field — revive_adserver — high —  — Cross-site Scripting (XSS) - Generic
-- [178611](reports/2017/178611.md) Reflected XSS on Zones > Invocation Code — revive_adserver — low —  — Cross-site Scripting (XSS) - Generic
-- [170156](reports/2017/170156.md) Reflected XSS in Step 2 of the Installation — revive_adserver — - —  — Cross-site Scripting (XSS) - Generic
-- [390663](reports/2019/390663.md) Open redirect in switch account functionality — revive_adserver — low —  — Open Redirect
-- [542670](reports/2019/542670.md) Deserialization of Untrusted Data in www/delivery/dxmlrpc.php — revive_adserver — critical —  — Deserialization of Untrusted Data
-- [512076](reports/2019/512076.md) Deserialization of Untrusted Data in www/delivery/adxmlrpc.php — revive_adserver — critical —  — Deserialization of Untrusted Data
-- [576504](reports/2019/576504.md) Authentication Bypass by abusing Insecure crypto tokens in /lib/OA/Dal/PasswordRecovery.php: — revive_adserver — high —  — Improper Authentication - Generic
-- [775693](reports/2020/775693.md) Reflected XSS on www/delivery/afr.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [794144](reports/2020/794144.md) Open redirection bypass in /www/admin/campaign-modify.php — revive_adserver — low —  — Open Redirect
-- [792895](reports/2020/792895.md) bypass old password with array in /admin/account-user-email.php — revive_adserver — low —  — Array Index Underflow
-- [986365](reports/2021/986365.md) Reflected XSS on /www/delivery/afr.php (bypass of report #775693) — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [819362](reports/2021/819362.md) Cross Site Scripting and Open Redirect in affiliate-preview.php file  — revive_adserver — low —  — Open Redirect
-- [1081406](reports/2021/1081406.md) Open redirect in ck.php and lg.php — revive_adserver — medium —  — Open Redirect
-- [1083231](reports/2021/1083231.md) Reflected XSS on /admin/userlog-index.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [1083376](reports/2021/1083376.md) Reflected XSS on /admin/stats.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [1097979](reports/2021/1097979.md) Reflected XSS on /admin/campaign-zone-zones.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [1097217](reports/2021/1097217.md) Reflected XSS on /admin/stats.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [1187820](reports/2021/1187820.md) Reflected XSS on /admin/stats.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [1306942](reports/2021/1306942.md) Use of a Broken or Risky Cryptographic Algorithm — revive_adserver — medium —  — Use of a Broken or Risky Cryptographic Algorithm
-- [1694171](reports/2023/1694171.md) Multiple cross-site scripting (XSS) vulnerabilities in Revive Adserver — revive_adserver — low —  — Cross-site Scripting (XSS) - Generic
-- [96115](reports/2024/96115.md) Login page password-guessing attack — revive_adserver — - —  — Violation of Secure Design Principles
-- [3091390](reports/2025/3091390.md) Reflected Cross-Site Scripting (XSS) in Revive Adserver 5.5.2 — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3395221](reports/2025/3395221.md) Error-Based & Time-Based SQL Injection in 'keyword' Parameter of admin-search.php Allowing Full Database Access in Revive Adserver v6.0.0 — revive_adserver — high —  — SQL Injection
-- [3398283](reports/2025/3398283.md) Authorization bypass allows changing email address of other users — revive_adserver — high —  — Improper Access Control - Generic
-- [3399191](reports/2025/3399191.md) Reflected XSS in account-preferences-plugin.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3399218](reports/2025/3399218.md) Improper sanitisation of input in the settings could cause DoS — revive_adserver — low —  — Business Logic Errors
-- [3399809](reports/2025/3399809.md) Stored XSS on inventory-retrieve.php — revive_adserver — low —  — Cross-site Scripting (XSS) - Stored
-- [3400506](reports/2025/3400506.md) Stored XSS in Conversion Statistics via Tracker Name — revive_adserver — high —  — Cross-site Scripting (XSS) - Stored
-- [3401464](reports/2025/3401464.md) Information Disclosure via “Add user” lookup in Account Management (User Access) — revive_adserver — medium —  — Exposure of Sensitive Information Due to Incompatible Policies
-- [3401612](reports/2025/3401612.md) IDOR Vulnerability in Banner Deletion  — revive_adserver — high —  — Insecure Direct Object Reference (IDOR)
-- [3403450](reports/2025/3403450.md) Information Disclosure via Verbose Error Messages — revive_adserver — medium —  — Information Exposure Through an Error Message
-- [3403727](reports/2025/3403727.md) Reflected XSS in /admin/banner-zone.php (v6.0.0+) — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3404968](reports/2025/3404968.md) Stored-XSS in Banner Name field  — revive_adserver — low —  — Cross-site Scripting (XSS) - Stored
-- [3411750](reports/2025/3411750.md) Stored-XSS in campaign name displayed in Banners modal — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
-- [3413764](reports/2025/3413764.md) Username normalization missing allows visually indistinguishable accounts (Whitespace-Based Impersonation) — revive_adserver — medium —  — Improper Neutralization of Whitespace
-- [3413890](reports/2025/3413890.md) Unrestricted setPerPage allows huge result sets / resource exhaustion / mass log retrieval — revive_adserver — medium —  — Allocation of Resources Without Limits or Throttling
-- [3434156](reports/2025/3434156.md) Username Validation Bypass — revive_adserver — medium —  — Improper Authentication - Generic
-- [3445332](reports/2026/3445332.md) INI Format string injection in Revive Adserver 6.0.4 settings — revive_adserver — low —  — Use of Externally-Controlled Format String
-- [3445710](reports/2026/3445710.md) Broken Access Control allows advertiser accounts to delete trackers they do not own — revive_adserver — high —  — Improper Access Control - Generic
-- [3468169](reports/2026/3468169.md) Reflected XSS in afr.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3470970](reports/2026/3470970.md) Reflected XSS in banner-acl.php and channel-acl.php via executionorder — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3473696](reports/2026/3473696.md) [revive-adserver] Reflected XSS in Banner Delivery Options via cap parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3744200](reports/2026/3744200.md) PHP code injection via unexpected delivery limitation parameter — revive_adserver — high —  — Code Injection
-- [3680090](reports/2026/3680090.md) Stored XSS via malicious usernames in audit log details + Username validation bypass in XML‑RPC addUser  — revive_adserver — none —  — Cross-site Scripting (XSS) - Stored
-- [3678828](reports/2026/3678828.md) Banner status override by advertiser‑level users — revive_adserver — medium —  — Improper Access Control - Generic
-- [3677576](reports/2026/3677576.md) Missing access control when modifying parent entities via XML‑RPC — revive_adserver — medium —  — Improper Access Control - Generic
-- [3672641](reports/2026/3672641.md) Session ID reuse allowing XML‑RPC API authentication bypass — revive_adserver — medium —  — Improper Authentication - Generic
-- [3669623](reports/2026/3669623.md) Stored XSS via Full Name field in userlog email entries — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
-- [3656781](reports/2026/3656781.md) PHP code injection via delivery limitation logical  — revive_adserver — high —  — Code Injection
-- [3653316](reports/2026/3653316.md) Reflected XSS via clientid parameter in zone‑include.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3653196](reports/2026/3653196.md) Blind SQL injection via clientid parameter in zone‑include.php — revive_adserver — high —  — SQL Injection
-- [3650582](reports/2026/3650582.md) Missing access control when linking trackers to campaigns — revive_adserver — medium —  — Improper Access Control - Generic
-- [3650504](reports/2026/3650504.md) Missing access control when linking banners or campaigns to zones  — revive_adserver — medium —  — Improper Access Control - Generic
-- [3793243](reports/2026/3793243.md) Reflected XSS in stats‑video.php via improperly encoded URL parameters — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3780709](reports/2026/3780709.md) Missing ownership validation allows cross‑manager tracker–campaign linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
-- [3781691](reports/2026/3781691.md) CSRF in zone‑include.php allows unauthorized banner and campaign linking — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
-- [3781311](reports/2026/3781311.md) Stored XSS in maintenance tools via unescaped entity names — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
-- [3780854](reports/2026/3780854.md) PHP code injection in delivery-limitation `logical` validation bypass — revive_adserver — high —  — Code Injection
-- [3780806](reports/2026/3780806.md) Reflected XSS via unsanitised refresh parameter in zone invocation tag — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3783738](reports/2026/3783738.md) XML‑RPC login leak exposes valid session ID enabling unauthorized API access — revive_adserver — medium —  — Improper Access Control - Generic
-- [3781492](reports/2026/3781492.md) PHP code injection in delivery-limitation `logical` validation bypass - XML-RPC setChannelTargeting — revive_adserver — high —  — Code Injection
-- [3896779](reports/2026/3896779.md) Blind SQL injection due to request precedence issue in global input registration — revive_adserver — high —  — SQL Injection
-- [3831102](reports/2026/3831102.md) Access control bypass due to request precedence issue in global input registration — revive_adserver — high —  — Insecure Direct Object Reference (IDOR)
-- [3908050](reports/2026/3908050.md) Reflected XSS via invocation iFrame size fields — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [4075098](reports/2026/4075098.md) Unauthenticated reflected XSS in update history — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [4116433](reports/2026/4116433.md) Stored XSS in report date selection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
-- [3958112](reports/2026/3958112.md) Missing campaign ownership check in zone bulk linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
-- [3971985](reports/2026/3971985.md) Reflected XSS in popup invocation options — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3878649](reports/2026/3878649.md) Reflected XSS via wrong permission check in conversion statistics — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3826207](reports/2026/3826207.md) Stored XSS via unescaped tracker name in append-code check — revive_adserver — medium —  — Cross-site Scripting (XSS) - Stored
-- [3859000](reports/2026/3859000.md) Formula injection in conversion tracking report export — revive_adserver — medium —  — Code Injection
-- [3942028](reports/2026/3942028.md) Reflected XSS via invocation banner ID field in admin-generate.php — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3883840](reports/2026/3883840.md) Cross-agency disclosure in website listing — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
-- [3929216](reports/2026/3929216.md) Cross-agency delivery rule set creation — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
-- [3981932](reports/2026/3981932.md) CSRF in tracker invocation page — revive_adserver — medium —  — Cross-Site Request Forgery (CSRF)
-- [4235206](reports/2026/4235206.md) Reflected XSS through the ct0 delivery parameter — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [4195061](reports/2026/4195061.md) Reflected XSS through delivery macro re-injection — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [4215622](reports/2026/4215622.md) Unauthenticated cross-tracker variable injection can suppress conversions — revive_adserver — medium —  — Improper Access Control - Generic
-- [4204516](reports/2026/4204516.md) Cross-agency campaign and banner name disclosure in zone linking — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
-- [4206093](reports/2026/4206093.md) Cross-agency advertiser and website name disclosure in XLS reports — revive_adserver — medium —  — Information Disclosure
-- [4193662](reports/2026/4193662.md) Formula injection via entity names in XLS reports — revive_adserver — medium —  — Code Injection
-- [4228805](reports/2026/4228805.md) SQL injection via includebanner array keys in zone-include.php — revive_adserver — medium —  — SQL Injection
-- [4211442](reports/2026/4211442.md) Cross-advertiser tracker association exposes tracker metadata — revive_adserver — medium —  — Improper Access Control - Generic
-- [4209444](reports/2026/4209444.md) VAST XML injection can replace video playback tracking — revive_adserver — medium —  — XML Injection
-- [4207136](reports/2026/4207136.md) Entity deletion can leave agency, advertiser, and publisher accounts active — revive_adserver — low —  — Insufficient Session Expiration
-- [4246200](reports/2026/4246200.md) XML injection in VAST delivery of Inline Network Video Ad banners — revive_adserver — medium —  — XML Injection
-- [4264891](reports/2026/4264891.md) Zone deletion and banner activation permissions not enforced in the API — revive_adserver — medium —  — Improper Access Control - Generic
-- [4247648](reports/2026/4247648.md) Cross-agency tracker access and takeover through tracker-edit.php — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
-- [4249532](reports/2026/4249532.md) Reflected XSS in adlayer invocation colour settings — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
-- [4260588](reports/2026/4260588.md) Report scope field lists all agencies' websites to advertiser users — revive_adserver — medium —  — Information Disclosure
-- [4275437](reports/2026/4275437.md) Cross-agency entity moves through automatic account switching — revive_adserver — medium —  — Improper Access Control - Generic
-- [4250617](reports/2026/4250617.md) Cross-agency channels can be used in banner delivery rules — revive_adserver — low —  — Improper Access Control - Generic
-- [4322580](reports/2026/4322580.md) Managers without the delete items permission can delete trackers — revive_adserver — none —  — Improper Access Control - Generic
 
 ## concretecms (87)
 
@@ -9516,6 +9519,74 @@
 - [232320](reports/2022/232320.md) [doc.rt.informaticacloud.com] Reflected XSS via Stack Strace — informatica — high —  — Cross-site Scripting (XSS) - Reflected
 - [994612](reports/2022/994612.md) jira discloser information  — informatica — low —  — Information Disclosure
 
+## basecamp (65)
+
+- [982291](reports/2020/982291.md) HEY.com email stored XSS — basecamp — critical — $5,000 — Cross-site Scripting (XSS) - Stored
+- [1010132](reports/2020/1010132.md) Possible DOM XSS on app.hey.com — basecamp — high —  — Cross-site Scripting (XSS) - DOM
+- [867577](reports/2020/867577.md) Unauthenticated request smuggling on launchpad.37signals.com — basecamp — critical —  — HTTP Request Smuggling
+- [919175](reports/2020/919175.md) HTTP request smuggling on Basecamp 2 allows web cache poisoning — basecamp — critical —  — HTTP Request Smuggling
+- [850022](reports/2020/850022.md) CSRF on launchpad.37signals.com OAuth2 authorization endpoint — basecamp — high —  — Cross-Site Request Forgery (CSRF)
+- [988272](reports/2020/988272.md) stored XSS in hey.com message content — basecamp — medium —  — Cross-site Scripting (XSS) - Stored
+- [981796](reports/2020/981796.md) Information Disclosure of Garbage Collection Cycle — basecamp — low —  — Information Disclosure
+- [1018037](reports/2020/1018037.md) a very long name in hey.com can prevent anyone from accessing their contacts and probably can cause denial of service — basecamp — high — $1,000 — Uncontrolled Resource Consumption
+- [1016966](reports/2020/1016966.md) Remote Code Execution in Basecamp Windows Electron App — basecamp — high —  — Code Injection
+- [403602](reports/2020/403602.md) Attachments may be hijacked via AppCache+CookieBombing trick (bc3_production_blobs bucket) — basecamp — high —  — Business Logic Errors
+- [365271](reports/2020/365271.md) Remote code execution on Basecamp.com — basecamp — critical — $5,000 — Command Injection - Generic
+- [1021885](reports/2020/1021885.md) Bypass of image rewriting / tracking blocker via srcset — basecamp — medium — $1,000 — Information Disclosure
+- [1024880](reports/2020/1024880.md) SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.  — basecamp — medium —  — Improper Restriction of Authentication Attempts
+- [963774](reports/2020/963774.md) Premium Email Address Check Bypass - Hey — basecamp — medium —  — Business Logic Errors
+- [1026196](reports/2020/1026196.md) Information Disclosure of Garbage Collection Cycle 'Again'  — basecamp — low — $100 — Information Disclosure
+- [1050656](reports/2020/1050656.md) Bypass Tracking Blocker Protection Using Slashes Without Protocol On The Image Source. — basecamp — medium —  — 
+- [981824](reports/2021/981824.md) DNS Setup allows sending mail on behalf of other customers — basecamp — medium —  — Violation of Secure Design Principles
+- [1020371](reports/2021/1020371.md) User can upload files even after closing his account — basecamp — - —  — Improper Authentication - Generic
+- [1019389](reports/2021/1019389.md) Lack of quarantine macOS attribute(com.apple.quarantine) leads multiple issues including RCE — basecamp — medium — $250 — 
+- [1245051](reports/2021/1245051.md) Error Page Content Spoofing or Text Injection  — basecamp — low — $100 — Violation of Secure Design Principles
+- [1241849](reports/2021/1241849.md) Information Disclosure .htaccess accesible for public — basecamp — low —  — 
+- [1288898](reports/2021/1288898.md) Password reset link not expiring after changing password in settings — basecamp — low — $250 — Improper Authentication - Generic
+- [1104874](reports/2021/1104874.md) Insecure Bundler configuration fetching internal Gems (okra) from Rubygems.org — basecamp — high — $5,000 — Command Injection - Generic
+- [1294231](reports/2021/1294231.md) Login session not expire — basecamp — low — $100 — Insufficient Session Expiration
+- [1253926](reports/2021/1253926.md) Domain Takeover [3737signals.com] — basecamp — low —  — Phishing
+- [1211724](reports/2021/1211724.md) HTTP Request Smuggling via HTTP/2 — basecamp — critical — $7,500 — HTTP Request Smuggling
+- [1342422](reports/2021/1342422.md) Subdomain Takeover due to ████████ NS records at us-east4.37signals.com — basecamp — medium —  — Information Disclosure
+- [1307943](reports/2021/1307943.md) Privilege Escalation leads to trash other users comment without having admin rights. — basecamp — low —  — Privilege Escalation
+- [1485788](reports/2022/1485788.md) Improper Authentication via previous backup code login — basecamp — medium —  — Improper Authentication - Generic
+- [1372667](reports/2022/1372667.md) Able to steal bearer token from deep link — basecamp — high — $6,337 — Improper Authentication - Generic
+- [1456063](reports/2022/1456063.md) RCE via exposed JMX server on jabber.37signals.com/jabber.basecamp.com — basecamp — low — $100 — Deserialization of Untrusted Data
+- [1343300](reports/2022/1343300.md) com.basecamp.bc3 Webview Javascript Injection and JS bridge takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
+- [1710541](reports/2023/1710541.md) Arbitrary write in the application's data folder and arbitrary read of server's replies from 3rd party apps.  — basecamp — high —  — Path Traversal
+- [2107680](reports/2023/2107680.md) AWS keys and user cookie leakage via uninitialized memory leak in outdated librsvg version in Basecamp — basecamp — high — $8,868 — Information Disclosure
+- [2516732](reports/2024/2516732.md) Account takeover via insecure intent handling   — basecamp — medium —  — Deserialization of Untrusted Data
+- [2552879](reports/2024/2552879.md) Navgraph confusion allows any 3p app to send and read requests from the server at app.hey.com — basecamp — medium —  — Deserialization of Untrusted Data
+- [2553411](reports/2024/2553411.md) Path traversal in deeplink query parameter can expose any user's private info to a public directory (one click) — basecamp — medium —  — Path Traversal
+- [2521419](reports/2024/2521419.md) Stored XSS on trix editor version 2.1.1 — basecamp — high — $1,000 — Cross-site Scripting (XSS) - Stored
+- [2686225](reports/2025/2686225.md) Critical Data Breach - Big Data for all domains — basecamp — medium —  — 
+- [2819573](reports/2025/2819573.md) Mutation Based Stored XSS on Trix Editor version latest (2.1.8) — basecamp — critical —  — 
+- [3079738](reports/2025/3079738.md) Two click Account Takeover  — basecamp — high —  — Deserialization of Untrusted Data
+- [3329310](reports/2025/3329310.md) Improper bot-authentication allows to impersonate any user when sending messages in a room — basecamp — high — $2,000 — Improper Authentication - Generic
+- [3445890](reports/2025/3445890.md) Link unfurling calls out to arbitrary URLs and the private-network guard misses link-local addresses — basecamp — medium —  — Server-Side Request Forgery (SSRF)
+- [2012659](reports/2026/2012659.md) Spam & Clearance checks disabled with existing referenced Message-ID — basecamp — low — $250 — Improper Access Control - Generic
+- [3467641](reports/2026/3467641.md) Unauthenticated access to private files on app.fizzy.do via Active Storage URLs leads to information disclosure — basecamp — low — $100 — Insecure Direct Object Reference (IDOR)
+- [3543475](reports/2026/3543475.md) Improper Access Control in `fizzy.do` import flow allows cross-tenant ActionText reference resolution and data disclosure — basecamp — low —  — Improper Access Control - Generic
+- [3608199](reports/2026/3608199.md) DOM XSS in `fizzy.do` import filename preview enables one-click victim account takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
+- [3764217](reports/2026/3764217.md) Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity — basecamp — medium —  — Improper Access Control - Generic
+- [3581911](reports/2026/3581911.md) Stored XSS on Trix Editor version latest (2.1.16) - Sanitizer Bypass  — basecamp — low — $337 — Cross-site Scripting (XSS) - Stored
+- [3943339](reports/2026/3943339.md) One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML — basecamp — high —  — Cross-site Scripting (XSS) - Reflected
+- [3972760](reports/2026/3972760.md) Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow — basecamp — medium —  — Open Redirect
+- [4035023](reports/2026/4035023.md) Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses — basecamp — high —  — Improper Access Control - Generic
+- [3962925](reports/2026/3962925.md) Launchpad file read leaks production keys — basecamp — critical — $9,337 — Path Traversal
+- [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
+- [3999856](reports/2026/3999856.md) A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option — basecamp — high —  — Improper Access Control - Generic
+- [3979217](reports/2026/3979217.md)  Cross-account webhook takeover: PUT and DELETE on /<account>/webhooks/<id>.json reach another account's webhook — basecamp — high —  — Improper Authentication - Generic
+- [3955956](reports/2026/3955956.md) launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API  — basecamp — high —  — Improper Authentication - Generic
+- [4151790](reports/2026/4151790.md) Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev — basecamp — low —  — Information Disclosure
+- [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
+- [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
+- [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
+- [3934748](reports/2026/3934748.md) MagicYUV heap overwrite in video analyzer (Very likely RCE) — basecamp — high —  — Classic Buffer Overflow
+- [3935469](reports/2026/3935469.md) OpenEXR heap overwrite in video poster worker — basecamp — high —  — Heap Overflow
+- [4215040](reports/2026/4215040.md) Client can make a member trash a whole project they have no access to (zero click) — basecamp — low —  — Cross-Site Request Forgery (CSRF)
+- [3939400](reports/2026/3939400.md) HEY PDF preview reaches Type3 glyph heap overwrite — basecamp — high —  — Heap Overflow
+
 ## wakatime (64)
 
 - [244875](reports/2017/244875.md) Session Not Expired On Logout — wakatime — - —  — Improper Authentication - Generic
@@ -9649,73 +9720,6 @@
 - [3849007](reports/2026/3849007.md) MariaDB CLI Utility Issues — mariadb — - —  — SQL Injection
 - [3643157](reports/2026/3643157.md) Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs — mariadb — medium —  — Buffer Over-read
 - [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
-
-## basecamp (64)
-
-- [982291](reports/2020/982291.md) HEY.com email stored XSS — basecamp — critical — $5,000 — Cross-site Scripting (XSS) - Stored
-- [1010132](reports/2020/1010132.md) Possible DOM XSS on app.hey.com — basecamp — high —  — Cross-site Scripting (XSS) - DOM
-- [867577](reports/2020/867577.md) Unauthenticated request smuggling on launchpad.37signals.com — basecamp — critical —  — HTTP Request Smuggling
-- [919175](reports/2020/919175.md) HTTP request smuggling on Basecamp 2 allows web cache poisoning — basecamp — critical —  — HTTP Request Smuggling
-- [850022](reports/2020/850022.md) CSRF on launchpad.37signals.com OAuth2 authorization endpoint — basecamp — high —  — Cross-Site Request Forgery (CSRF)
-- [988272](reports/2020/988272.md) stored XSS in hey.com message content — basecamp — medium —  — Cross-site Scripting (XSS) - Stored
-- [981796](reports/2020/981796.md) Information Disclosure of Garbage Collection Cycle — basecamp — low —  — Information Disclosure
-- [1018037](reports/2020/1018037.md) a very long name in hey.com can prevent anyone from accessing their contacts and probably can cause denial of service — basecamp — high — $1,000 — Uncontrolled Resource Consumption
-- [1016966](reports/2020/1016966.md) Remote Code Execution in Basecamp Windows Electron App — basecamp — high —  — Code Injection
-- [403602](reports/2020/403602.md) Attachments may be hijacked via AppCache+CookieBombing trick (bc3_production_blobs bucket) — basecamp — high —  — Business Logic Errors
-- [365271](reports/2020/365271.md) Remote code execution on Basecamp.com — basecamp — critical — $5,000 — Command Injection - Generic
-- [1021885](reports/2020/1021885.md) Bypass of image rewriting / tracking blocker via srcset — basecamp — medium — $1,000 — Information Disclosure
-- [1024880](reports/2020/1024880.md) SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens.  — basecamp — medium —  — Improper Restriction of Authentication Attempts
-- [963774](reports/2020/963774.md) Premium Email Address Check Bypass - Hey — basecamp — medium —  — Business Logic Errors
-- [1026196](reports/2020/1026196.md) Information Disclosure of Garbage Collection Cycle 'Again'  — basecamp — low — $100 — Information Disclosure
-- [1050656](reports/2020/1050656.md) Bypass Tracking Blocker Protection Using Slashes Without Protocol On The Image Source. — basecamp — medium —  — 
-- [981824](reports/2021/981824.md) DNS Setup allows sending mail on behalf of other customers — basecamp — medium —  — Violation of Secure Design Principles
-- [1020371](reports/2021/1020371.md) User can upload files even after closing his account — basecamp — - —  — Improper Authentication - Generic
-- [1019389](reports/2021/1019389.md) Lack of quarantine macOS attribute(com.apple.quarantine) leads multiple issues including RCE — basecamp — medium — $250 — 
-- [1245051](reports/2021/1245051.md) Error Page Content Spoofing or Text Injection  — basecamp — low — $100 — Violation of Secure Design Principles
-- [1241849](reports/2021/1241849.md) Information Disclosure .htaccess accesible for public — basecamp — low —  — 
-- [1288898](reports/2021/1288898.md) Password reset link not expiring after changing password in settings — basecamp — low — $250 — Improper Authentication - Generic
-- [1104874](reports/2021/1104874.md) Insecure Bundler configuration fetching internal Gems (okra) from Rubygems.org — basecamp — high — $5,000 — Command Injection - Generic
-- [1294231](reports/2021/1294231.md) Login session not expire — basecamp — low — $100 — Insufficient Session Expiration
-- [1253926](reports/2021/1253926.md) Domain Takeover [3737signals.com] — basecamp — low —  — Phishing
-- [1211724](reports/2021/1211724.md) HTTP Request Smuggling via HTTP/2 — basecamp — critical — $7,500 — HTTP Request Smuggling
-- [1342422](reports/2021/1342422.md) Subdomain Takeover due to ████████ NS records at us-east4.37signals.com — basecamp — medium —  — Information Disclosure
-- [1307943](reports/2021/1307943.md) Privilege Escalation leads to trash other users comment without having admin rights. — basecamp — low —  — Privilege Escalation
-- [1485788](reports/2022/1485788.md) Improper Authentication via previous backup code login — basecamp — medium —  — Improper Authentication - Generic
-- [1372667](reports/2022/1372667.md) Able to steal bearer token from deep link — basecamp — high — $6,337 — Improper Authentication - Generic
-- [1456063](reports/2022/1456063.md) RCE via exposed JMX server on jabber.37signals.com/jabber.basecamp.com — basecamp — low — $100 — Deserialization of Untrusted Data
-- [1343300](reports/2022/1343300.md) com.basecamp.bc3 Webview Javascript Injection and JS bridge takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
-- [1710541](reports/2023/1710541.md) Arbitrary write in the application's data folder and arbitrary read of server's replies from 3rd party apps.  — basecamp — high —  — Path Traversal
-- [2107680](reports/2023/2107680.md) AWS keys and user cookie leakage via uninitialized memory leak in outdated librsvg version in Basecamp — basecamp — high — $8,868 — Information Disclosure
-- [2516732](reports/2024/2516732.md) Account takeover via insecure intent handling   — basecamp — medium —  — Deserialization of Untrusted Data
-- [2552879](reports/2024/2552879.md) Navgraph confusion allows any 3p app to send and read requests from the server at app.hey.com — basecamp — medium —  — Deserialization of Untrusted Data
-- [2553411](reports/2024/2553411.md) Path traversal in deeplink query parameter can expose any user's private info to a public directory (one click) — basecamp — medium —  — Path Traversal
-- [2521419](reports/2024/2521419.md) Stored XSS on trix editor version 2.1.1 — basecamp — high — $1,000 — Cross-site Scripting (XSS) - Stored
-- [2686225](reports/2025/2686225.md) Critical Data Breach - Big Data for all domains — basecamp — medium —  — 
-- [2819573](reports/2025/2819573.md) Mutation Based Stored XSS on Trix Editor version latest (2.1.8) — basecamp — critical —  — 
-- [3079738](reports/2025/3079738.md) Two click Account Takeover  — basecamp — high —  — Deserialization of Untrusted Data
-- [3329310](reports/2025/3329310.md) Improper bot-authentication allows to impersonate any user when sending messages in a room — basecamp — high — $2,000 — Improper Authentication - Generic
-- [3445890](reports/2025/3445890.md) Link unfurling calls out to arbitrary URLs and the private-network guard misses link-local addresses — basecamp — medium —  — Server-Side Request Forgery (SSRF)
-- [2012659](reports/2026/2012659.md) Spam & Clearance checks disabled with existing referenced Message-ID — basecamp — low — $250 — Improper Access Control - Generic
-- [3467641](reports/2026/3467641.md) Unauthenticated access to private files on app.fizzy.do via Active Storage URLs leads to information disclosure — basecamp — low — $100 — Insecure Direct Object Reference (IDOR)
-- [3543475](reports/2026/3543475.md) Improper Access Control in `fizzy.do` import flow allows cross-tenant ActionText reference resolution and data disclosure — basecamp — low —  — Improper Access Control - Generic
-- [3608199](reports/2026/3608199.md) DOM XSS in `fizzy.do` import filename preview enables one-click victim account takeover — basecamp — high —  — Cross-site Scripting (XSS) - DOM
-- [3764217](reports/2026/3764217.md) Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity — basecamp — medium —  — Improper Access Control - Generic
-- [3581911](reports/2026/3581911.md) Stored XSS on Trix Editor version latest (2.1.16) - Sanitizer Bypass  — basecamp — low — $337 — Cross-site Scripting (XSS) - Stored
-- [3943339](reports/2026/3943339.md) One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML — basecamp — high —  — Cross-site Scripting (XSS) - Reflected
-- [3972760](reports/2026/3972760.md) Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow — basecamp — medium —  — Open Redirect
-- [4035023](reports/2026/4035023.md) Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses — basecamp — high —  — Improper Access Control - Generic
-- [3962925](reports/2026/3962925.md) Launchpad file read leaks production keys — basecamp — critical — $9,337 — Path Traversal
-- [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
-- [3999856](reports/2026/3999856.md) A third-party Basecamp OAuth token mints a full launchpad web session through GET /my/login_option — basecamp — high —  — Improper Access Control - Generic
-- [3979217](reports/2026/3979217.md)  Cross-account webhook takeover: PUT and DELETE on /<account>/webhooks/<id>.json reach another account's webhook — basecamp — high —  — Improper Authentication - Generic
-- [3955956](reports/2026/3955956.md) launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API  — basecamp — high —  — Improper Authentication - Generic
-- [4151790](reports/2026/4151790.md) Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev — basecamp — low —  — Information Disclosure
-- [4175245](reports/2026/4175245.md) Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover — basecamp — high —  — Cross-site Scripting (XSS) - Stored
-- [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
-- [4211547](reports/2026/4211547.md) 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed) — basecamp — medium —  — Improper Access Control - Generic
-- [3934748](reports/2026/3934748.md) MagicYUV heap overwrite in video analyzer (Very likely RCE) — basecamp — high —  — Classic Buffer Overflow
-- [3935469](reports/2026/3935469.md) OpenEXR heap overwrite in video poster worker — basecamp — high —  — Heap Overflow
-- [4215040](reports/2026/4215040.md) Client can make a member trash a whole project they have no access to (zero click) — basecamp — low —  — Cross-Site Request Forgery (CSRF)
 
 ## aws_vdp (64)
 

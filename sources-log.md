@@ -4,6 +4,14 @@ Everything consulted while building this knowledge base. **Consulted** dates are
 
 X data came from the public-read `x` MCP tools (`get_users_by_usernames`, `get_posts_by_ids`, `get_users_posts`, `search_posts_all`). Web pages were fetched or summarized via WebSearch / WebFetch. No posts were liked, reposted, or replied to.
 
+## 2026-12-19 (Africa/Lagos)
+
+- X full-archive search of all 88 watched researchers since 2026-12-18T05:40Z (+270 new daily posts in 168 root files; 11 linked writeups fetched in full); timeline backfill @mikio815 (`tl_mikio815`, 18 pages, +447 posts -> 2,109, oldest 2024-12-13, cursor still open). mdpsec.com checked (unchanged 677/153).
+- Telegram incremental `t.me/s/defendor_eng` (2476-2479) + `t.me/s/dailybountywriteup` (15053); +200 writeups fetched (9 from new messages + 191 pending batch; 119 failed; pending 5,711 `dailybountywriteup`, 0 `defendor_eng`).
+- CVE: cvelistV5 (+577 -> 450,272), NVD (+498 new / 1,903 updated -> 450,196), KEV (+8 -> 1,861), GHSA (+16 -> 38,660), OSV (+5 -> 24,499), ZDI (+1 -> 17,693/17,693), P0 (+1 -> 261: `2026_12_linux-ip-concurrency.md`), ExploitDB (47,182), Linux kernel CNA (21,703), repo advisories (246). Project security layers (Zcash/Ethereum/Solana/crypto): no new advisories.
+- H1 GraphQL `disclosed_at` incremental (+4 -> 12,868: Basecamp HEY PDF Type3 glyph heap overwrite #3939400, Weblate TransifexConfig CPU DoS #4213266, Revive Adserver #4248968 & #4324512).
+- Harness additions: `harness/bug-classes/2026-12-19-node-json-parse-rce-servicenow-xss-bbhunt-controls-dymension.md` and `techniques.md`.
+
 ## 2026-12-18 (Africa/Lagos)
 
 - X full-archive search of watched researchers since 2026-12-17T05:40Z (+269 new daily posts; 15 linked writeups fetched in full); timeline backfill @mikio815 (`tl_mikio815`, 17 pages, +399 posts -> 1,658, oldest 2025-02-05). mdpsec.com checked (unchanged 677/153/324); HackerOne profile blocked by Cloudflare challenge.

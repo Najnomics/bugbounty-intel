@@ -1,11 +1,37 @@
 # @krishnsec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 220
-- Conversations/threads: 210
+- Posts in this file: 221
+- Conversations/threads: 211
 - Oldest post captured: 2021-08-17
-- Newest post captured: 2026-12-15
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @ReebootToInit5 @_jensec [pic.x.com/gqCWM16AhV]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @_jensec — 2026-12-17 18:43 UTC (2026-12-17 19:43 WAT)
+
+- URL: https://x.com/_jensec/status/2133634276604404066
+- Metrics (at fetch): bookmark 39, impression 12334, like 231, quote 0, reply 17, repost 2
+
+> Kind of awe moment for me to realise  that in pre AI era, bug bounty hunters used to make 300k-500k/year
+
+
+### Post — @krishnsec — 2026-12-18 10:58 UTC (2026-12-18 11:58 WAT)
+
+- URL: https://x.com/krishnsec/status/2133879612035993669
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 0, retweet 0
+
+> @ReebootToInit5 @_jensec [pic.x.com/gqCWM16AhV]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZ0QMYYbgAEMFn_.jpg — no alt text provided by author
 
 
 ---

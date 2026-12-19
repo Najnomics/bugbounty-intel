@@ -67,3 +67,8 @@ _Auto-maintained from `harness/findings.jsonl`. 5 finding(s). Full verbatim post
 ## 2026-12-17 run additions
 
 - **Gemini Titanium launch (Wiz + Google DeepMind):** SOTA WebExploitBench v1.2; 100+ critical risks/0-days by 5 early-access researchers in 48h; Wiz Red Agent Swarm found a complex critical in 15 min vs 400+ agent hours. [post](../posts/galnagli/2026-12-16-2133233775463309771.md); writeups [Wiz](../writeups/galnagli/wiz-gemini-titanium-offensive-security-2026-12-16.md), [Google](../writeups/galnagli/google-gemini-titanium-frontier-cyber-defense-2026-12-16.md).
+
+
+## 2026-12-19 run additions
+
+- **CVE-2026-129922 — 0-click pre-auth stored XSS in ServiceNow AI Platform** (CVSS 4.0 8.7); credited to Wiz / Scan For Good, "Discovered by Gemini Cyber"; hosted instances patched, on-prem patches listed. Bug class: unauthenticated stored XSS rendered to other users. [post](../posts/galnagli/2026-12-18-2133863206976188827.md) · [CVE record](../writeups/galnagli/servicenow-cve-2026-129922-record.md).

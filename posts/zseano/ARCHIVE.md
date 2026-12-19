@@ -1,11 +1,72 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 436
-- Conversations/threads: 379
+- Posts in this file: 439
+- Conversations/threads: 381
 - Oldest post captured: 2015-08-11
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Thread · O_O [pic.x.com/6RCb6EwkUJ]
+
+
+### Post — @zseano — 2026-12-18 22:39 UTC (2026-12-18 23:39 WAT)
+
+- URL: https://x.com/zseano/status/2134056075163013226
+- Metrics (at fetch): bookmark 5, impression 2028, like 34, quote 1, reply 4, retweet 1
+
+> O_O [pic.x.com/6RCb6EwkUJ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ2wq0rXoAARwPr.png — no alt text provided by author
+
+
+### Thread part 2 — @zseano — 2026-12-18 22:40 UTC (2026-12-18 23:40 WAT)
+
+- URL: https://x.com/zseano/status/2134056148919574767
+- Metrics (at fetch): bookmark 0, impression 362, like 2, quote 0, reply 1, retweet 0
+
+> More info: https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+
+**Links in post:** https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+
+
+---
+
+## 2026-12-18 · Post · Now think about how many other critical/high bugs aren’t being reported because of this 🫠 
+
+
+Tags (automatic): Memory corruption / native, Platform: HackerOne
+
+
+### Post — @zseano — 2026-12-18 08:07 UTC (2026-12-18 09:07 WAT)
+
+- URL: https://x.com/zseano/status/2133836617085575582
+- Metrics (at fetch): bookmark 18, impression 8340, like 142, quote 0, reply 6, retweet 4
+
+> Now think about how many other critical/high bugs aren’t being reported because of this 🫠 
+>
+> @Hacker0x01 , time to find a new solution. May I recommend checking @yeswehack’s credit system? 
+>
+> https://helpcenter.yeswehack.io/en/articles/711408-yeswehack-credits https://twitter.com/liveoverflow/status/2133710600622731741
+
+**Links in post:** https://helpcenter.yeswehack.io/en/articles/711408-yeswehack-credits, https://twitter.com/liveoverflow/status/2133710600622731741
+
+**Quoted post (full text):**
+
+    #### Quoted post — @LiveOverflow — 2026-12-17 23:47 UTC (2026-12-18 00:47 WAT)
+    
+    - URL: https://x.com/LiveOverflow/status/2133710600622731741
+    - Metrics (at fetch): bookmark 36, impression 26430, like 254, quote 3, reply 20, retweet 9
+    
+    > Hey @Cloudflare and @Hacker0x01, how do I report a Critical? I have a report ready leaking (sensitive) data from other users and cannot report it... [pic.x.com/Rfu9keSriI]
+    
+    **Media:**
+    - media `3_2133709701061697536` (details not returned by the API)
+    
 
 
 ---

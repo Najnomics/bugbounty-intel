@@ -52,3 +52,8 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 ## 2026-12-17 run additions
 
 - **Bounty evidence:** critical smart-contract direct-theft bug, "owen" paid **$50,000** ([post](../posts/immunefi/2026-12-16-2133184375680573553.md)). intmax v3 audit competition: $21k, closes 2026-12-20 23:00 UTC, runnable PoC required, 880 reports so far ([post](../posts/immunefi/2026-12-16-2133229668497293711.md)). Roundtable clip on Neptune Cash crypto backup plans ([post](../posts/immunefi/2026-12-16-2133151431465324550.md)).
+
+
+## 2026-12-19 run additions
+
+- Avalanche bug bounty reopened (up to $30k, 28 assets incl. ICM contracts): [post](../posts/immunefi/2026-12-18-2133918546128437538.md). Parallel program (max $250K, 69 reports this year): [post](../posts/immunefi/2026-12-18-2133941405353701733.md).

@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: **18 December 2026** (Africa/Lagos).
+Last updated: **19 December 2026** (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,13 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 19 December 2026 highlights
+
+- **X:** +270 new daily verbatim posts + 447 backfill posts (@mikio815 `tl_mikio815` -> 2,109, oldest 2024-12-13; 11 linked writeups fetched in full): [Node.js 26 `JSON.parse` V8 UAF→RCE across Next.js/Express/NestJS/Apollo — CVE-2026-143945 (@S1r1u5_ / Hacktron, 11-post thread)](posts/S1r1u5_/2026-12-18-2133820970611962030.md), [ServiceNow 0-click pre-auth stored XSS CVE-2026-129922 (@galnagli)](posts/galnagli/2026-12-18-2133863206976188827.md), [IIS/.NET `..%20` legacy path bypass follow-up (@irsdl)](posts/irsdl/2026-12-18-2133716892011389035.md), [BBHunt harness controls, APK gateway trust-header extraction & IDOR 5:1 vs XSS (@mdp_sec)](posts/mdp_sec/2026-12-18-2133715736132817083.md).
+- **Telegram:** +5 messages (`defendor_eng` 2476-2479, `dailybountywriteup` 15053) + 200 writeups fetched (9 new + 191 pending batch; 119 failed; pending 5,711 `dailybountywriteup`, 0 `defendor_eng`): Dymension Hub $379K bridged-asset exploit, Auric Network AUSC reset drain, stBNB 99.88 BNB flash-loan price pump, Spark SKC 111 WBNB drain, Google Monorail timing leak, Mozilla WebPageTest RCE chain.
+- **HackerOne:** +4 disclosed -> 12,868 (Basecamp HEY PDF preview Type3 glyph heap overwrite #3939400 [High], Weblate TransifexConfig ~49s CPU DoS #4213266 [Medium], Revive Adserver XFF IP spoofing #4248968 & unsigned click forgery #4324512).
+- **CVEs & advisories:** cvelistV5 +577 -> 450,272; NVD +498 (1,903 updated) -> 450,196; CISA KEV +8 -> 1,861; GHSA +16 -> 38,660; OSV +5 -> 24,499; ZDI +1 -> 17,693/17,693; Project Zero +1 -> 261 ([Linux IP concurrency](cves/google-project-zero/blog/2026_12_linux-ip-concurrency.md)); ExploitDB 47,182; Linux kernel CNA 21,703; repo advisories 246. Project layers (Zcash/Ethereum/Solana/crypto): no new advisories.
 
 ## 18 December 2026 highlights
 

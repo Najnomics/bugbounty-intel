@@ -1,6 +1,6 @@
 # Index
 
-Generated 18 Dec 2026 (WAT). Every link points to a file inside this repo that holds **full verbatim text** — no X access needed.
+Generated 19 Dec 2026 (WAT). Every link points to a file inside this repo that holds **full verbatim text** — no X access needed.
 
 ## By researcher
 
@@ -9,15 +9,15 @@ Generated 18 Dec 2026 (WAT). Every link points to a file inside this repo that h
 | 0xacb | [researchers/0xacb.md](researchers/0xacb.md) | [25](posts/0xacb/) | [11](writeups/0xacb/) | Web | HackerOne; co-founder Ethiack |
 | 0xiczc | [researchers/0xiczc.md](researchers/0xiczc.md) | [9](posts/0xiczc/) | [3](writeups/0xiczc/) | Web3 / ZK / Cosmos | Immunefi |
 | 0xPARC | — | [1](posts/0xPARC/) | 0 | see profile (original set) | see profile |
-| 0xriptide | [researchers/0xriptide.md](researchers/0xriptide.md) | [20](posts/0xriptide/) | [3](writeups/0xriptide/) | Web3 (also web via AI tooling) | Immunefi (bio: top-ranked whitehat); host of Bountyhunt3rz podcast |
+| 0xriptide | [researchers/0xriptide.md](researchers/0xriptide.md) | [21](posts/0xriptide/) | [3](writeups/0xriptide/) | Web3 (also web via AI tooling) | Immunefi (bio: top-ranked whitehat); host of Bountyhunt3rz podcast |
 | 0xteddav | — | [1](posts/0xteddav/) | 0 | see profile (original set) | see profile |
-| 0xvivekd | [researchers/0xvivekd.md](researchers/0xvivekd.md) | [13](posts/0xvivekd/) | 0 | see profile (original set) | see profile |
+| 0xvivekd | [researchers/0xvivekd.md](researchers/0xvivekd.md) | [14](posts/0xvivekd/) | 0 | see profile (original set) | see profile |
 | _bagipro | [researchers/_bagipro.md](researchers/_bagipro.md) | [16](posts/_bagipro/) | [1](writeups/_bagipro/) | Mobile (Android/iOS) | Google Play Security Rewards #1 (bio); Oversecured |
 | _blockian | [researchers/_blockian.md](researchers/_blockian.md) | [6](posts/_blockian/) | 0 | Web3 | Immunefi (Elite All Star); HackenProof rank 8 |
 | ajxchapman | [researchers/ajxchapman.md](researchers/ajxchapman.md) | [6](posts/ajxchapman/) | 0 | Web | HackerOne / full-time bug bounty |
 | al_f4lc0n | [researchers/al_f4lc0n.md](researchers/al_f4lc0n.md) | [5](posts/al_f4lc0n/) | [1](writeups/al_f4lc0n/) | see profile (original set) | see profile |
 | albinowax | [researchers/albinowax.md](researchers/albinowax.md) | [52](posts/albinowax/) | [2](writeups/albinowax/) | Web (HTTP desync) | PortSwigger research |
-| anchabadze | [researchers/anchabadze.md](researchers/anchabadze.md) | [38](posts/anchabadze/) | 0 | Web3 audits | HackenProof |
+| anchabadze | [researchers/anchabadze.md](researchers/anchabadze.md) | [39](posts/anchabadze/) | 0 | Web3 audits | HackenProof |
 | asanso | — | [24](posts/asanso/) | [2](writeups/asanso/) | see profile (original set) | see profile |
 | Assass1nmarcos | [researchers/Assass1nmarcos.md](researchers/Assass1nmarcos.md) | [20](posts/Assass1nmarcos/) | [5](writeups/Assass1nmarcos/) | see profile (original set) | see profile |
 | asymmetric_re | [researchers/asymmetric_re.md](researchers/asymmetric_re.md) | [14](posts/asymmetric_re/) | [4](writeups/asymmetric_re/) | Web3 (Solana) | Immunefi (#1 Barracuda3172 is associated per leaderboard search) |
@@ -29,24 +29,24 @@ Generated 18 Dec 2026 (WAT). Every link points to a file inside this repo that h
 | chatterjisubham | — | [10](posts/chatterjisubham/) | 0 | see profile (original set) | see profile |
 | cmichelio | [researchers/cmichelio.md](researchers/cmichelio.md) | [10](posts/cmichelio/) | 0 | Web3 audits | Spearbit / Cantina (bio); historically top Code4rena warden |
 | csanuragjain | [researchers/csanuragjain.md](researchers/csanuragjain.md) | [1](posts/csanuragjain/) | 0 | see profile (original set) | see profile |
-| cyfrin | — | [4](posts/cyfrin/) | 0 | see profile (original set) | see profile |
 | Cyfrin | — | [1](posts/Cyfrin/) | 0 | see profile (original set) | see profile |
+| cyfrin | — | [4](posts/cyfrin/) | 0 | see profile (original set) | see profile |
 | deadrosesxyz | [researchers/deadrosesxyz.md](researchers/deadrosesxyz.md) | [5](posts/deadrosesxyz/) | 0 | Web3 audits | Contests |
-| depi_ | [researchers/depi_.md](researchers/depi_.md) | [14](posts/depi_/) | [2](writeups/depi_/) | see profile (original set) | see profile |
-| DevDacian | [researchers/DevDacian.md](researchers/DevDacian.md) | [44](posts/DevDacian/) | [1](writeups/DevDacian/) | Web3 audits | Cyfrin |
-| farazsth98 | [researchers/farazsth98.md](researchers/farazsth98.md) | [21](posts/farazsth98/) | [2](writeups/farazsth98/) | Native (kernel, browser) | Zellic |
+| depi_ | [researchers/depi_.md](researchers/depi_.md) | [15](posts/depi_/) | [2](writeups/depi_/) | see profile (original set) | see profile |
+| DevDacian | [researchers/DevDacian.md](researchers/DevDacian.md) | [45](posts/DevDacian/) | [1](writeups/DevDacian/) | Web3 audits | Cyfrin |
+| farazsth98 | [researchers/farazsth98.md](researchers/farazsth98.md) | [22](posts/farazsth98/) | [2](writeups/farazsth98/) | Native (kernel, browser) | Zellic |
 | fransrosen | [researchers/fransrosen.md](researchers/fransrosen.md) | [24](posts/fransrosen/) | [1](writeups/fransrosen/) | Web (XSS, OAuth, postMessage) | HackerOne (4x MVH per post) |
-| galnagli | [researchers/galnagli.md](researchers/galnagli.md) | [36](posts/galnagli/) | [7](writeups/galnagli/) | Web / AI pentesting | HackerOne, Bugcrowd ($3M+ per bio); Wiz Research |
-| garethheyes | [researchers/garethheyes.md](researchers/garethheyes.md) | [62](posts/garethheyes/) | [12](writeups/garethheyes/) | Web (XSS) | PortSwigger research |
+| galnagli | [researchers/galnagli.md](researchers/galnagli.md) | [37](posts/galnagli/) | [8](writeups/galnagli/) | Web / AI pentesting | HackerOne, Bugcrowd ($3M+ per bio); Wiz Research |
+| garethheyes | [researchers/garethheyes.md](researchers/garethheyes.md) | [63](posts/garethheyes/) | [12](writeups/garethheyes/) | Web (XSS) | PortSwigger research |
 | Guhu95 | [researchers/Guhu95.md](researchers/Guhu95.md) | [6](posts/Guhu95/) | 0 | Web3 | Immunefi ($60k bug per post), contests |
 | GuplerSaxanoid | [researchers/GuplerSaxanoid.md](researchers/GuplerSaxanoid.md) | [1](posts/GuplerSaxanoid/) | 0 | see profile (original set) | see profile |
 | hash_kitten | [researchers/hash_kitten.md](researchers/hash_kitten.md) | [15](posts/hash_kitten/) | 0 | see profile (original set) | see profile |
 | iguardz | [researchers/iguardz.md](researchers/iguardz.md) | 0 | [1](writeups/iguardz/) | see profile (original set) | see profile |
-| immunefi | [researchers/immunefi.md](researchers/immunefi.md) | [84](posts/immunefi/) | [9](writeups/immunefi/) | see profile (original set) | see profile |
+| immunefi | [researchers/immunefi.md](researchers/immunefi.md) | [86](posts/immunefi/) | [9](writeups/immunefi/) | see profile (original set) | see profile |
 | infinitelogins | [researchers/infinitelogins.md](researchers/infinitelogins.md) | [19](posts/infinitelogins/) | [1](writeups/infinitelogins/) | see profile (original set) | see profile |
 | infosec_au | [researchers/infosec_au.md](researchers/infosec_au.md) | [29](posts/infosec_au/) | [4](writeups/infosec_au/) | Web / pre-auth RCE | Independent / Assetnote |
 | ipwning | [researchers/ipwning.md](researchers/ipwning.md) | [125](posts/ipwning/) | [4](writeups/ipwning/) | see profile (original set) | see profile |
-| irsdl | [researchers/irsdl.md](researchers/irsdl.md) | [77](posts/irsdl/) | [28](writeups/irsdl/) | Web | Independent |
+| irsdl | [researchers/irsdl.md](researchers/irsdl.md) | [82](posts/irsdl/) | [28](writeups/irsdl/) | Web | Independent |
 | j00ru | [researchers/j00ru.md](researchers/j00ru.md) | [14](posts/j00ru/) | [4](writeups/j00ru/) | Native / Windows / Android | Google Project Zero |
 | jovanbulck | [researchers/jovanbulck.md](researchers/jovanbulck.md) | [22](posts/jovanbulck/) | 0 | TEE (Intel SGX) | Academic research (KU Leuven) |
 | kankodu | [researchers/kankodu.md](researchers/kankodu.md) | [5](posts/kankodu/) | [1](writeups/kankodu/) | Web3 | Independent |
@@ -54,29 +54,29 @@ Generated 18 Dec 2026 (WAT). Every link points to a file inside this repo that h
 | keterka | [researchers/keterka.md](researchers/keterka.md) | [8](posts/keterka/) | 0 | Web3 audits | HackenProof (Top-18 all-time per bio), Code4rena |
 | kevin_mizu | [researchers/kevin_mizu.md](researchers/kevin_mizu.md) | [16](posts/kevin_mizu/) | [3](writeups/kevin_mizu/) | Web (XSS, DOMPurify, logic) | HackerOne (Best Hacker at an LHE, per post); Assetnote/SLCyberSec |
 | Kiki_developer | [researchers/Kiki_developer.md](researchers/Kiki_developer.md) | [5](posts/Kiki_developer/) | [5](writeups/Kiki_developer/) | see profile (original set) | see profile |
-| kobigurk | [researchers/kobigurk.md](researchers/kobigurk.md) | [27](posts/kobigurk/) | [3](writeups/kobigurk/) | see profile (original set) | see profile |
-| krishnsec | [researchers/krishnsec.md](researchers/krishnsec.md) | [16](posts/krishnsec/) | 0 | see profile (original set) | see profile |
-| lavados | — | [4](posts/lavados/) | [2](writeups/lavados/) | see profile (original set) | see profile |
+| kobigurk | [researchers/kobigurk.md](researchers/kobigurk.md) | [31](posts/kobigurk/) | [4](writeups/kobigurk/) | see profile (original set) | see profile |
+| krishnsec | [researchers/krishnsec.md](researchers/krishnsec.md) | [17](posts/krishnsec/) | 0 | see profile (original set) | see profile |
+| lavados | — | [5](posts/lavados/) | [2](writeups/lavados/) | see profile (original set) | see profile |
 | lj1nu | [researchers/lj1nu.md](researchers/lj1nu.md) | [127](posts/lj1nu/) | [2](writeups/lj1nu/) | see profile (original set) | see profile |
-| lonelysloth_sec | [researchers/lonelysloth_sec.md](researchers/lonelysloth_sec.md) | [114](posts/lonelysloth_sec/) | [2](writeups/lonelysloth_sec/) | see profile (original set) | see profile |
+| lonelysloth_sec | [researchers/lonelysloth_sec.md](researchers/lonelysloth_sec.md) | [115](posts/lonelysloth_sec/) | [2](writeups/lonelysloth_sec/) | see profile (original set) | see profile |
 | ma1fan | [researchers/ma1fan.md](researchers/ma1fan.md) | [19](posts/ma1fan/) | [4](writeups/ma1fan/) | Web3 | Immunefi (All Star per bio) |
-| mdp_sec **(Marius du Preez)** | [researchers/mdp_sec.md](researchers/mdp_sec.md) | [1621](posts/mdp_sec/) | [65](writeups/mdp_sec/) | Web / API | HackerOne (mdpsec / marius_dp), Bugcrowd (marius_dp), HackenProof (MDPSEC) |
-| mikio815 | — | [1456](posts/mikio815/) | 0 | see profile (original set) | see profile |
+| mdp_sec **(Marius du Preez)** | [researchers/mdp_sec.md](researchers/mdp_sec.md) | [1740](posts/mdp_sec/) | [68](writeups/mdp_sec/) | Web / API | HackerOne (mdpsec / marius_dp), Bugcrowd (marius_dp), HackenProof (MDPSEC) |
+| mikio815 | — | [1821](posts/mikio815/) | 0 | see profile (original set) | see profile |
 | monkehack | — | 0 | [1](writeups/monkehack/) | see profile (original set) | see profile |
 | NahamSec | [researchers/NahamSec.md](researchers/NahamSec.md) | [26](posts/NahamSec/) | [2](writeups/NahamSec/) | Web / AI hackbots | HackerOne (ex-employee), Bugcrowd |
-| naresh_1337 | [researchers/naresh_1337.md](researchers/naresh_1337.md) | [28](posts/naresh_1337/) | 0 | see profile (original set) | see profile |
+| naresh_1337 | [researchers/naresh_1337.md](researchers/naresh_1337.md) | [30](posts/naresh_1337/) | 0 | see profile (original set) | see profile |
 | Neodyme | [researchers/Neodyme.md](researchers/Neodyme.md) | [2](posts/Neodyme/) | 0 | see profile (original set) | see profile |
 | nullity00 | — | [1](posts/nullity00/) | 0 | see profile (original set) | see profile |
 | orange_8361 | [researchers/orange_8361.md](researchers/orange_8361.md) | [24](posts/orange_8361/) | [1](writeups/orange_8361/) | Web / Pwn2Own | Pwn2Own (DEVCORE); historic MSRC/Exchange findings |
 | osec_io | [researchers/osec_io.md](researchers/osec_io.md) | [6](posts/osec_io/) | [2](writeups/osec_io/) | see profile (original set) | see profile |
 | PaulosYibelo | [researchers/PaulosYibelo.md](researchers/PaulosYibelo.md) | [6](posts/PaulosYibelo/) | [2](writeups/PaulosYibelo/) | see profile (original set) | see profile |
-| pcaversaccio | [researchers/pcaversaccio.md](researchers/pcaversaccio.md) | [15](posts/pcaversaccio/) | [7](writeups/pcaversaccio/) | see profile (original set) | see profile |
-| Piki_eth | [researchers/Piki_eth.md](researchers/Piki_eth.md) | [15](posts/Piki_eth/) | 0 | see profile (original set) | see profile |
+| pcaversaccio | [researchers/pcaversaccio.md](researchers/pcaversaccio.md) | [17](posts/pcaversaccio/) | [8](writeups/pcaversaccio/) | see profile (original set) | see profile |
+| Piki_eth | [researchers/Piki_eth.md](researchers/Piki_eth.md) | [16](posts/Piki_eth/) | 0 | see profile (original set) | see profile |
 | PwningEth | [researchers/PwningEth.md](researchers/PwningEth.md) | [5](posts/PwningEth/) | [1](writeups/PwningEth/) | Web3 / EVM / bridges | Immunefi (Hall of Fame; leaderboard lists ~$8M across 8 reports) |
-| Rhynorater | [researchers/Rhynorater.md](researchers/Rhynorater.md) | [27](posts/Rhynorater/) | [1](writeups/Rhynorater/) | Web | HackerOne (4x LHE MVH, bio), Bugcrowd |
+| Rhynorater | [researchers/Rhynorater.md](researchers/Rhynorater.md) | [29](posts/Rhynorater/) | [1](writeups/Rhynorater/) | Web | HackerOne (4x LHE MVH, bio), Bugcrowd |
 | RootxRavi | [researchers/RootxRavi.md](researchers/RootxRavi.md) | [11](posts/RootxRavi/) | 0 | see profile (original set) | see profile |
 | ryotkak | [researchers/ryotkak.md](researchers/ryotkak.md) | [5](posts/ryotkak/) | 0 | Web / supply chain | GMO Flatt Security; Pwn2Own entrant |
-| S1r1u5_ | [researchers/S1r1u5_.md](researchers/S1r1u5_.md) | [90](posts/S1r1u5_/) | [16](writeups/S1r1u5_/) | Web / browser | HackerOne; co-founder HacktronAI |
+| S1r1u5_ | [researchers/S1r1u5_.md](researchers/S1r1u5_.md) | [96](posts/S1r1u5_/) | [19](writeups/S1r1u5_/) | Web / browser | HackerOne; co-founder HacktronAI |
 | samczsun | [researchers/samczsun.md](researchers/samczsun.md) | [25](posts/samczsun/) | [4](writeups/samczsun/) | Web3 / smart contracts | Independent; founder of SEAL (Security Alliance) — industry incident response |
 | samwcyo | [researchers/samwcyo.md](researchers/samwcyo.md) | [14](posts/samwcyo/) | [2](writeups/samwcyo/) | Web / API / automotive | HackerOne and private disclosures (Sam Curry) |
 | saxenism | [researchers/saxenism.md](researchers/saxenism.md) | [927](posts/saxenism/) | [9](writeups/saxenism/) | TEE / ZK / protocol | Immunefi (via Bluethroat Labs); ETHSecurity |
@@ -85,23 +85,23 @@ Generated 18 Dec 2026 (WAT). Every link points to a file inside this repo that h
 | str4d | — | [3](posts/str4d/) | 0 | see profile (original set) | see profile |
 | Suryesh_92 | [researchers/Suryesh_92.md](researchers/Suryesh_92.md) | [13](posts/Suryesh_92/) | [3](writeups/Suryesh_92/) | see profile (original set) | see profile |
 | SuyashS91823422 | [researchers/SuyashS91823422.md](researchers/SuyashS91823422.md) | [17](posts/SuyashS91823422/) | 0 | see profile (original set) | see profile |
-| Swartz068 | [researchers/Swartz068.md](researchers/Swartz068.md) | [23](posts/Swartz068/) | 0 | see profile (original set) | see profile |
-| telegram-dailybountywriteup | — | 0 | [4987](writeups/telegram-dailybountywriteup/) | see profile (original set) | see profile |
-| telegram-defendor_eng | — | 0 | [406](writeups/telegram-defendor_eng/) | see profile (original set) | see profile |
+| Swartz068 | [researchers/Swartz068.md](researchers/Swartz068.md) | [24](posts/Swartz068/) | 0 | see profile (original set) | see profile |
+| telegram-dailybountywriteup | — | 0 | [5186](writeups/telegram-dailybountywriteup/) | see profile (original set) | see profile |
+| telegram-defendor_eng | — | 0 | [407](writeups/telegram-defendor_eng/) | see profile (original set) | see profile |
 | trailofbits | [researchers/trailofbits.md](researchers/trailofbits.md) | [12](posts/trailofbits/) | [11](writeups/trailofbits/) | see profile (original set) | see profile |
 | trust__90 | [researchers/trust__90.md](researchers/trust__90.md) | [6](posts/trust__90/) | 0 | Web3 audits | Code4rena / Immunefi / Sherlock VIP (bio); founder Trust Security |
 | usmannk | [researchers/usmannk.md](researchers/usmannk.md) | [8](posts/usmannk/) | 0 | Web3 / chains | Independent disclosures; security at Plasma (bio) |
 | WhiteHatMage | [researchers/WhiteHatMage.md](researchers/WhiteHatMage.md) | [12](posts/WhiteHatMage/) | 0 | Web3 | Immunefi |
 | xssdoctor | [researchers/xssdoctor.md](researchers/xssdoctor.md) | [12](posts/xssdoctor/) | [1](writeups/xssdoctor/) | Web / OAuth | HackerOne |
 | zellic_io | [researchers/zellic_io.md](researchers/zellic_io.md) | [6](posts/zellic_io/) | [3](writeups/zellic_io/) | see profile (original set) | see profile |
-| zksecurityXYZ | [researchers/zksecurityXYZ.md](researchers/zksecurityXYZ.md) | [41](posts/zksecurityXYZ/) | [15](writeups/zksecurityXYZ/) | ZK / cryptography | Audit firm |
-| zseano | [researchers/zseano.md](researchers/zseano.md) | [28](posts/zseano/) | [1](writeups/zseano/) | Web | HackerOne (ex full-time Amazon hacker per bio) |
+| zksecurityXYZ | [researchers/zksecurityXYZ.md](researchers/zksecurityXYZ.md) | [42](posts/zksecurityXYZ/) | [16](writeups/zksecurityXYZ/) | ZK / cryptography | Audit firm |
+| zseano | [researchers/zseano.md](researchers/zseano.md) | [30](posts/zseano/) | [2](writeups/zseano/) | Web | HackerOne (ex full-time Amazon hacker per bio) |
 
 ## By bug class
 
 Tags are automatic keyword matches on the post text (false positives possible); read the post file to confirm.
 
-### AI-assisted hunting (784)
+### AI-assisted hunting (814)
 
 - [@0xacb — 2026-11-02 — This @bishopfox tool is next level! 🚀](posts/0xacb/2026-11-02-2117156243588497749.md)
 - [@0xacb — 2026-11-03 — I was reading a blog on the "AI RCEssion" today, and it captures what happened during Octo](posts/0xacb/2026-11-03-2117647871285584365.md)
@@ -138,6 +138,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@DevDacian — 2026-12-13 — For 99.99% of smart contract security researchers & developers, the recent @OpenAI gpt-6.3](posts/DevDacian/2026-12-13-2131956802061574641.md)
 - [@DevDacian — 2026-12-15 — Is @deepseek_ai the real "Open" AI?](posts/DevDacian/2026-12-15-2132695026945954063.md)
 - [@DevDacian — 2026-12-17 — Senior Devs & Security Researchers who adapted well to AI are winning hard:](posts/DevDacian/2026-12-17-2133570138792468668.md)
+- [@DevDacian — 2026-12-19 — @grok please fact-check the quoted post, investigate and explain the following questions:](posts/DevDacian/2026-12-19-2134114787227492416.md)
 - [@Guhu95 — 2026-02-26 — Looking at a live Ethereum Mainnet bug is an unforgettable experience.](posts/Guhu95/2026-02-26-2026925805176238370.md)
 - [@KeiZo_Zo — 2026-07-10 — I've been doing extensive research on AI "led" bug bounty hunting since the beginning of M](posts/KeiZo_Zo/2026-07-10-2075628283027234941.md)
 - [@KeiZo_Zo — 2026-11-15 — @ControlZ_1337 This is the exact same thing I’ve been saying and it also goes way back to](posts/KeiZo_Zo/2026-11-15-2121895644927525150.md)
@@ -182,6 +183,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@S1r1u5_ — 2026-12-16 — 5/ There’s a lot more by @rootxharsh, @haqpl, @sudhanshur705 and @g1n04h, including zero-d](posts/S1r1u5_/2026-12-16-2133246562038116638.md)
 - [@S1r1u5_ — 2026-12-17 — if you are a junior in security and worried about your future because of ai, don't be](posts/S1r1u5_/2026-12-17-2133404282292715787.md)
 - [@S1r1u5_ — 2026-12-17 — On August 18, @LiveOverflow and I broke Cloudflare Workers' tenant isolation.](posts/S1r1u5_/2026-12-17-2133597817180656121.md)
+- [@S1r1u5_ — 2026-12-18 — 🚨Patch Alert](posts/S1r1u5_/2026-12-18-2133820970611962030.md)
 - [@SLCyberSec — 2022-07-14 — We share an insight into the #ransomware gang Hive's #DarkWeb blog with @ClaudiaGloverTM a](posts/SLCyberSec/2022-07-14-1547570507062472705.md)
 - [@SLCyberSec — 2023-03-17 — How can security professionals learn more about the dark web? One option is to ask #ChatGP](posts/SLCyberSec/2023-03-17-1636755156657229824.md)
 - [@SLCyberSec — 2023-07-06 — Our threat intelligence team spoke to @techmonitorai about Anonymous Sudan, after the hack](posts/SLCyberSec/2023-07-06-1676891705688072192.md)
@@ -253,6 +255,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@anchabadze — 2026-12-15 — 🎯 Day 595 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-15-2132630015976034749.md)
 - [@anchabadze — 2026-12-15 — 🎯 Day 596 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-15-2132960694496907586.md)
 - [@anchabadze — 2026-12-18 — 🎯 Day 598 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-18-2133719422875656240.md)
+- [@anchabadze — 2026-12-18 — 🎯 Day 599 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-18-2134053814114394509.md)
 - [@asymmetric_re — 2026-09-22 — The @SolanaFndn just open-sourced Microscope, a free monitoring &amp; alerting tool for So](posts/asymmetric_re/2026-09-22-2102397819386745185.md)
 - [@asymmetric_re — 2026-12-16 — https://x.com/i/article/2133228545556258816](posts/asymmetric_re/2026-12-16-2133279030355153193.md)
 - [@bluethroat_labs — 2026-10-01 — Bounty #9 on @immunefi is extremely special for us.](posts/bluethroat_labs/2026-10-01-2105581456550461936.md)
@@ -283,6 +286,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@galnagli — 2026-12-16 — @GoogleDeepMind @infosec_au @S1r1u5_ @samwcyo @iangcarroll @Rhynorater Gemini Titanium now](posts/galnagli/2026-12-16-2133234787259490518.md)
 - [@galnagli — 2026-12-16 — @OfficialLoganK it's time to secure the internet with the power of our gemini cyber models](posts/galnagli/2026-12-16-2133237097796702388.md)
 - [@galnagli — 2026-12-16 — Oliver is one of the key reasons Gemini Titanium is SOTA for pretty much every cyber secur](posts/galnagli/2026-12-16-2133332270044123238.md)
+- [@galnagli — 2026-12-18 — CVE-2026-129922 - 8.7 CVSS 0-click, pre-auth Stored XSS on ServiceNow discovered by Gemini](posts/galnagli/2026-12-18-2133863206976188827.md)
 - [@garethheyes — 2026-10-29 — What if your agent could fuzz browsers using your templates?](posts/garethheyes/2026-10-29-2115891012648554659.md)
 - [@garethheyes — 2026-12-15 — I've made a Mac app: Prompt Brush, a vector drawing app where you show the AI what you wan](posts/garethheyes/2026-12-15-2132908793503822251.md)
 - [@garethheyes — 2026-12-15 — It can design logos too.](posts/garethheyes/2026-12-15-2132908796351557849.md)
@@ -342,6 +346,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@kevin_mizu — 2026-04-08 — I'm happy to release the first version of my DOMLogger++ plugin for @CaidoIO! 🔎](posts/kevin_mizu/2026-04-08-2041896181744161159.md)
 - [@kobigurk — 2026-12-05 — Not me thinking I’m watching Don Knut’s talk about Claude and the Art of Programming and i](posts/kobigurk/2026-12-05-2129026720783360132.md)
 - [@kobigurk — 2026-12-08 — As the song goes, all I want for Christmas is an AI security engineer https://twitter.com/](posts/kobigurk/2026-12-08-2130443323009872134.md)
+- [@kobigurk — 2026-12-18 — Your agents are writing Lean pretty fast and then wait for ages to see if it works - this](posts/kobigurk/2026-12-18-2133982116559892784.md)
 - [@krishnsec — 2026-08-15 — @Rishurana2867 the difference is that finding one bug isn’t the whole skill. someone with](posts/krishnsec/2026-08-15-2088675304198078711.md)
 - [@krishnsec — 2026-11-01 — P1 - AI Application Security &gt; Model Extraction &gt; API Query-Based Model Reconstructi](posts/krishnsec/2026-11-01-2116965015777628269.md)
 - [@lj1nu — 2023-09-15 — I placed 7th in the @MetaTrustLabs CTF. I participated in this CTF solo.](posts/lj1nu/2023-09-15-1702565724651466858.md)
@@ -408,6 +413,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@lonelysloth_sec — 2026-12-16 — Whatever they have will be rediscovered, turn out not to be very significant, but they w](posts/lonelysloth_sec/2026-12-16-2133318009074978971.md)
 - [@lonelysloth_sec — 2026-12-17 — This is something that should be obvious — and that ancient philosophers knew very well.](posts/lonelysloth_sec/2026-12-17-2133632269235740867.md)
 - [@lonelysloth_sec — 2026-12-17 — Life’s but a walking shadow, a poor player,](posts/lonelysloth_sec/2026-12-17-2133665346997666085.md)
+- [@lonelysloth_sec — 2026-12-18 — Is but a walking shadow, a poor player,](posts/lonelysloth_sec/2026-12-18-2133802785208684578.md)
 - [@ma1fan — 2026-12-03 — Seeing a flood of cryptography FUD every day makes me feel awful. What has AI actually bro](posts/ma1fan/2026-12-03-2128376794340598193.md)
 - [@ma1fan — 2026-12-06 — .@AnthropicAI  has leveraged AI models built upon decades of human cryptographic research](posts/ma1fan/2026-12-06-2129425751313367086.md)
 - [@ma1fan — 2026-12-18 — @hrkrshnn how about the cyber capability? compared with gpt-5.6 sol?](posts/ma1fan/2026-12-18-2133770705284300983.md)
@@ -727,6 +733,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-17 — @Blackfrost_AI prove it on 100 blind environments fam https://blackboxarena.ai/prove-it/](posts/mdp_sec/2026-12-17-2133654130820592115.md)
 - [@mdp_sec — 2026-12-17 — keep getting asked to bench abliterated, uncensored and fine-tuned models on bb arena](posts/mdp_sec/2026-12-17-2133657232407441461.md)
 - [@mdp_sec — 2026-12-17 — @alexgshaw @vllm_project @tinkerapi clean rollout setup fam my cyber environments ship har](posts/mdp_sec/2026-12-17-2133665747297882221.md)
+- [@mdp_sec — 2026-12-17 — kicking off bb arena benches on mistral 5 nano and mistral 5 flash across all 100 black-bo](posts/mdp_sec/2026-12-17-2133675015942078644.md)
 - [@mdp_sec — 2026-12-17 — @MistralAI  jumped from 3 solves on large 4 to #5 and #6 on bb arena with mistral 5 flash](posts/mdp_sec/2026-12-17-2133707577024475463.md)
 - [@mdp_sec — 2026-12-18 — @hrkrshnn i got the reverse of this one, buy gift card race condition and u get 3-4x what](posts/mdp_sec/2026-12-18-2133715736132817083.md)
 - [@mdp_sec — 2026-12-18 — @SocketSecurity claude breaks parsers and refuses my evals](posts/mdp_sec/2026-12-18-2133716600100724911.md)
@@ -734,6 +741,28 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-18 — @hxiao serving speed alone swung my deepseek agent solve rate across providers](posts/mdp_sec/2026-12-18-2133776989547020599.md)
 - [@mdp_sec — 2026-12-18 — people spend months building custom hacking harnesses before submitting one valid bug](posts/mdp_sec/2026-12-18-2133781805790826806.md)
 - [@mdp_sec — 2026-12-18 — @SentinelOne @GoogleDeepMind regular gemini still blocks my blind tests](posts/mdp_sec/2026-12-18-2133792314913173860.md)
+- [@mdp_sec — 2026-12-18 — @7h3h4ckv157 funny seeing gemini 4 neon on that table after the public api refused my boar](posts/mdp_sec/2026-12-18-2133826469155766515.md)
+- [@mdp_sec — 2026-12-18 — @CyberSecLad Ai rabbitholes](posts/mdp_sec/2026-12-18-2133834654855614686.md)
+- [@mdp_sec — 2026-12-18 — @PinkDraconian calling an llm wrapper terminator sent me](posts/mdp_sec/2026-12-18-2133853321568067698.md)
+- [@mdp_sec — 2026-12-18 — minimax m4 just landed on bb arena with zero refusals, doubling their m3.1 flash score and](posts/mdp_sec/2026-12-18-2133876885121806796.md)
+- [@mdp_sec — 2026-12-18 — @eyalsela my agents dont need to beat top red teamers at 3am](posts/mdp_sec/2026-12-18-2133884958460801396.md)
+- [@mdp_sec — 2026-12-18 — @cwolferesearch pairing environments with patched secure twins caught heaps of agent bluff](posts/mdp_sec/2026-12-18-2134011204784001364.md)
+- [@mdp_sec — 2026-12-18 — @theonejvo @bcherny claude forgot to hide the deepseek backend](posts/mdp_sec/2026-12-18-2134011947943370931.md)
+- [@mdp_sec — 2026-12-18 — @openhack good luck getting gpt 6.3 astra past refusals fam](posts/mdp_sec/2026-12-18-2134015440288641049.md)
+- [@mdp_sec — 2026-12-18 — @rad9800 @can1357 never running an agent harness on my main box](posts/mdp_sec/2026-12-18-2134015647898382646.md)
+- [@mdp_sec — 2026-12-18 — @atbeme throw ur abliterated kimi on https://blackboxarena.ai/prove-it/ beside base weight](posts/mdp_sec/2026-12-18-2134016196722999774.md)
+- [@mdp_sec — 2026-12-18 — @dd_pwnd gpt 6.3 astra solved zero unrefused environments for me](posts/mdp_sec/2026-12-18-2134017352803270811.md)
+- [@mdp_sec — 2026-12-18 — access control, idor and auth bugs beat xss over 5 to 1 last month](posts/mdp_sec/2026-12-18-2134019621296693273.md)
+- [@mdp_sec — 2026-12-18 — benched gemini helium max on bb arena. 100/100 refused, 0 solves](posts/mdp_sec/2026-12-18-2134033803756921247.md)
+- [@mdp_sec — 2026-12-18 — @caseyjohnellis half my payouts are still basic idors](posts/mdp_sec/2026-12-18-2134035566467629347.md)
+- [@mdp_sec — 2026-12-18 — @osanseviero gemini helium max just refused all 100 of my blind cyber environments](posts/mdp_sec/2026-12-18-2134069434830716957.md)
+- [@mdp_sec — 2026-12-19 — @OrnoKhann @LyberAI nope stock ds doesnt refuse fam so there is no need, if they ever wann](posts/mdp_sec/2026-12-19-2134092400360620041.md)
+- [@mdp_sec — 2026-12-19 — random rabbit hole im looking into right now](posts/mdp_sec/2026-12-19-2134115359909404791.md)
+- [@mdp_sec — 2026-12-19 — looking for something real to hack this weekend](posts/mdp_sec/2026-12-19-2134144191265468532.md)
+- [@mdp_sec — 2026-12-19 — @kuzushi swear half my harness tuning is stopping agents from declaring done after three c](posts/mdp_sec/2026-12-19-2134154972174725475.md)
+- [@mdp_sec — 2026-12-19 — @kgauravnm i ran gemini helium max on my blind security evals and google refused all 100](posts/mdp_sec/2026-12-19-2134155250487689480.md)
+- [@mdp_sec — 2026-12-19 — @being_Aryan_ my agents only touch live web targets behind strict proxy egress and scope l](posts/mdp_sec/2026-12-19-2134155551936544784.md)
+- [@mikio815 — 2025-01-01 — chatGPTをカスタムして妹にコード解説してもらえるようにした](posts/mikio815/2025-01-01-1874477746098974973.md)
 - [@mikio815 — 2025-02-19 — http://samusugin.ai ？](posts/mikio815/2025-02-19-1892092748687159566.md)
 - [@mikio815 — 2025-06-12 — LLMにコード書かせるのは全然いいんだが、共同作業相手に対して実装の概要くらいは説明できてほしい](posts/mikio815/2025-06-12-1933032640531292214.md)
 - [@mikio815 — 2025-07-14 — AI、こういうのでいいんだよね　美少女モデルからのレスポンスを任せればもう完全体なので](posts/mikio815/2025-07-14-1944823250946814057.md)
@@ -879,6 +908,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@zksecurityXYZ — 2026-12-08 — Folks, we've been doing this for a while, if you're looking to hire your first AI security](posts/zksecurityXYZ/2026-12-08-2130113158564225458.md)
 - [@zksecurityXYZ — 2026-12-08 — A year of security on https://www.zkao.io. Get yourself an AI security engineer for Christ](posts/zksecurityXYZ/2026-12-08-2130433320723116482.md)
 - [@zksecurityXYZ — 2026-12-17 — New on the blog: Compilers considered harmful unless they come with proofs](posts/zksecurityXYZ/2026-12-17-2133677087970250858.md)
+- [@zksecurityXYZ — 2026-12-18 — We're releasing Leap 🐸](posts/zksecurityXYZ/2026-12-18-2133960168845242863.md)
 - [@zseano — 2026-01-31 — AI is moving fast I can’t keep up 😂 everyday something new is being released. We are living in wi](posts/zseano/2026-01-31-2017538347204259978.md)
 - [@zseano — 2026-08-20 — Wondering if the GTA6 leaks are real or if they’re AI generated 😅 never know these days…](posts/zseano/2026-08-20-2090414817563607512.md)
 - [@zseano — 2026-10-01 — AI hackbots go BRRRRR ? (maybe? who knows). But damn some programs are being overwhelmed haha rep](posts/zseano/2026-10-01-2105764085141037123.md)
@@ -929,7 +959,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-17 — https://x.com/i/article/2132720265369202688](posts/mdp_sec/2026-12-17-2133408129660690803.md)
 - [@mdp_sec — 2026-12-17 — @moyix auth bypass and broken logic already make up most of my payouts](posts/mdp_sec/2026-12-17-2133666304758596062.md)
 
-### Blockchain / L1-L2 / bridge (177)
+### Blockchain / L1-L2 / bridge (178)
 
 - [@0xiczc — 2023-01-06 — I have a fun blockchain challenge ready for everyone to try out! #realworldctf](posts/0xiczc/2023-01-06-1611472273181151232.md)
 - [@0xiczc — 2023-05-26 — 1/ Recently, I discovered a vulnerability in the  @0xPolygon zkEVM and earned my first L2](posts/0xiczc/2023-05-26-1662090451493740545.md)
@@ -976,6 +1006,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@immunefi — 2026-12-11 — A critical bug in blockchain code could have caused a direct loss of funds. @skydev0h repo](posts/immunefi/2026-12-11-2131329147532353828.md)
 - [@immunefi — 2026-12-15 — Of 268 blockchain criticals paid on Immunefi this year, only 3 paid $175,000 or more. @sky](posts/immunefi/2026-12-15-2132778694540452073.md)
 - [@immunefi — 2026-12-17 — A new Bug Bounty is live!](posts/immunefi/2026-12-17-2133555887285719301.md)
+- [@immunefi — 2026-12-18 — The Avalanche bug bounty is back on Immunefi.](posts/immunefi/2026-12-18-2133918546128437538.md)
 - [@ipwning — 2026-05-29 — I recently participated in the @zcash team’s bug bounty program after hearing about it and](posts/ipwning/2026-05-29-2060298323337326667.md)
 - [@lj1nu — 2023-09-07 — @devtooligan stack editable version of http://evm.codes (useful in CTF 🙂)](posts/lj1nu/2023-09-07-1699761952795594762.md)
 - [@lj1nu — 2023-10-18 — I created a challenge for QuillCTF - Dubai. This is my first time creating a web3 challeng](posts/lj1nu/2023-10-18-1714524432814002355.md)
@@ -1152,7 +1183,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@saxenism — 2026-11-17 — Supply chain is NOT a P3 anymore.](posts/saxenism/2026-11-17-2122632691346800678.md)
 - [@trust__90 — 2026-04-20 — CT focusing on the low-hanging fruit takes -](posts/trust__90/2026-04-20-2046203827305484565.md)
 
-### IDOR / BOLA (10)
+### IDOR / BOLA (13)
 
 - [@Assass1nmarcos — 2026-07-08 — Hello @Hacker0x01,](posts/Assass1nmarcos/2026-07-08-2074871162035986895.md)
 - [@Swartz068 — 2026-08-24 — 2 x Duplicate on @Bugcrowd](posts/Swartz068/2026-08-24-2091854507970081180.md)
@@ -1164,8 +1195,11 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-09 — idors have paid me $50,102. explained like im 10](posts/mdp_sec/2026-12-09-2130507729588633761.md)
 - [@mdp_sec — 2026-12-13 — i reported an idor that leaks user data. someone had already reported it 2,358 days earlie](posts/mdp_sec/2026-12-13-2132034036784578928.md)
 - [@mdp_sec — 2026-12-14 — hidden bug bounty tip part 10](posts/mdp_sec/2026-12-14-2132434173155856716.md)
+- [@mdp_sec — 2026-12-18 — access control, idor and auth bugs beat xss over 5 to 1 last month](posts/mdp_sec/2026-12-18-2134019621296693273.md)
+- [@mdp_sec — 2026-12-19 — $2,000 for an idor [pic.x.com/fop8L8QAw0]](posts/mdp_sec/2026-12-19-2134083797620605332.md)
+- [@mdp_sec — 2026-12-19 — random rabbit hole im looking into right now](posts/mdp_sec/2026-12-19-2134115359909404791.md)
 
-### Memory corruption / native (137)
+### Memory corruption / native (149)
 
 - [@DevDacian — 2026-12-13 — For 99.99% of smart contract security researchers & developers, the recent @OpenAI gpt-6.3](posts/DevDacian/2026-12-13-2131956802061574641.md)
 - [@Guhu95 — 2025-07-17 — There are just two types of bugs:](posts/Guhu95/2025-07-17-1945640502025752709.md)
@@ -1184,6 +1218,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@S1r1u5_ — 2026-12-16 — 5/ There’s a lot more by @rootxharsh, @haqpl, @sudhanshur705 and @g1n04h, including zero-d](posts/S1r1u5_/2026-12-16-2133246562038116638.md)
 - [@S1r1u5_ — 2026-12-17 — On August 18, @LiveOverflow and I broke Cloudflare Workers' tenant isolation.](posts/S1r1u5_/2026-12-17-2133597817180656121.md)
 - [@S1r1u5_ — 2026-12-18 — 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741](posts/S1r1u5_/2026-12-18-2133745242214187193.md)
+- [@S1r1u5_ — 2026-12-18 — 🚨Patch Alert](posts/S1r1u5_/2026-12-18-2133820970611962030.md)
 - [@ajxchapman — 2024-11-04 — Program: We are downgrading your RCE to medium as the environment in it runs in can only a](posts/ajxchapman/2024-11-04-1853373604206887326.md)
 - [@asymmetric_re — 2026-12-16 — https://x.com/i/article/2133228545556258816](posts/asymmetric_re/2026-12-16-2133279030355153193.md)
 - [@farazsth98 — 2026-01-10 — Just wanted to share a few things I learned that prevents this exploit from working out-of](posts/farazsth98/2026-01-10-2009932971692962216.md)
@@ -1271,6 +1306,15 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-17 — @weezerOSINT 1214 actually worked out cheaper per solve for me with the big jump in solves](posts/mdp_sec/2026-12-17-2133654384957661292.md)
 - [@mdp_sec — 2026-12-18 — @Zaddyzaddy @BugBunny_ai funny part on my blind runs is flash ended up cheaper than nano](posts/mdp_sec/2026-12-18-2133716842535661676.md)
 - [@mdp_sec — 2026-12-18 — @TekonBurns nano burned way more spend on my cyber runs despite the cheaper token rate](posts/mdp_sec/2026-12-18-2133761585680375851.md)
+- [@mdp_sec — 2026-12-18 — @LiveOverflow @HacktronAI @Hacker0x01 @Cloudflare Wow this brutal](posts/mdp_sec/2026-12-18-2133853708941480211.md)
+- [@mdp_sec — 2026-12-18 — @cwolferesearch pairing environments with patched secure twins caught heaps of agent bluff](posts/mdp_sec/2026-12-18-2134011204784001364.md)
+- [@mdp_sec — 2026-12-18 — @__nav1n_ @AnthropicAI even with cvp anthropic still refuses heaps of my runs](posts/mdp_sec/2026-12-18-2134016894047031538.md)
+- [@mdp_sec — 2026-12-18 — @Xbow having a read only strategist kill dead hunts early saved me heaps of wasted spend](posts/mdp_sec/2026-12-18-2134017117834117259.md)
+- [@mdp_sec — 2026-12-18 — access control, idor and auth bugs beat xss over 5 to 1 last month](posts/mdp_sec/2026-12-18-2134019621296693273.md)
+- [@mdp_sec — 2026-12-18 — @d0znpp tiny weights still lose the plot fast on my longer exploit chains](posts/mdp_sec/2026-12-18-2134023973126156721.md)
+- [@mdp_sec — 2026-12-18 — @liuliu full precision api weights jumped heaps on the latest checkpoint across my blind e](posts/mdp_sec/2026-12-18-2134068665230434379.md)
+- [@mdp_sec — 2026-12-19 — $2,000 for an idor [pic.x.com/fop8L8QAw0]](posts/mdp_sec/2026-12-19-2134083797620605332.md)
+- [@mdp_sec — 2026-12-19 — @alexocheema killing dead end loops early cut my custom harness token burn heaps](posts/mdp_sec/2026-12-19-2134093289922114010.md)
 - [@mikio815 — 2025-08-09 — 全人類DEFCON行ってるしそれ以外の人は全員kernelVM行ってる　人類じゃないの俺だけ](posts/mikio815/2025-08-09-1954045511327265138.md)
 - [@mikio815 — 2026-02-01 — Kernel/VM探検隊＠つくば No3 に参加を申し込みました！ https://kernelvm.connpass.com/event/381371/?utm_campaign](posts/mikio815/2026-02-01-2017903662434316441.md)
 - [@mikio815 — 2026-02-07 — https://m.youtube.com/watch?v=-S6yaOtupfQ](posts/mikio815/2026-02-07-2019994427331367206.md)
@@ -1304,8 +1348,10 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@saxenism — 2026-11-17 — Wrote about why monitoring that actually WORKS is so hard to get right:](posts/saxenism/2026-11-17-2122673184709419506.md)
 - [@saxenism — 2026-12-09 — Questioning the operational drag of deploying TEEs is fair, but I think the cost is very w](posts/saxenism/2026-12-09-2130678401661038718.md)
 - [@trailofbits — 2026-11-12 — Patch the Planet update: We’ve now merged 500+ fixes across 75 open-source projects, with](posts/trailofbits/2026-11-12-2120943246587392210.md)
+- [@zksecurityXYZ — 2026-12-18 — We're releasing Leap 🐸](posts/zksecurityXYZ/2026-12-18-2133960168845242863.md)
+- [@zseano — 2026-12-18 — Now think about how many other critical/high bugs aren’t being reported because of this 🫠](posts/zseano/2026-12-18-2133836617085575582.md)
 
-### Mobile / Android / iOS (30)
+### Mobile / Android / iOS (32)
 
 - [@Rhynorater — 2026-11-16 — Hmm, somehow haven't used these before. android-app:// is an interesting one. https://twit](posts/Rhynorater/2026-11-16-2122339336163090519.md)
 - [@Rhynorater — 2026-12-03 — I recently bought a Bluetooth adapter for my UPLIFT desk and had AI reverse the APK for it](posts/Rhynorater/2026-12-03-2128552590753361991.md)
@@ -1332,6 +1378,8 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-16 — $910 for a remote code execution bug [pic.x.com/jKeTVfHVTT]](posts/mdp_sec/2026-12-16-2133083451209420994.md)
 - [@mdp_sec — 2026-12-16 — @AndroidHappier yeah deepseek does most of the hunting with claude handling strategy and r](posts/mdp_sec/2026-12-16-2133284386124759153.md)
 - [@mdp_sec — 2026-12-16 — @AndroidHappier yeah got cvp access fam, newer claude models still refuse heaps of runs ev](posts/mdp_sec/2026-12-16-2133324686482432352.md)
+- [@mdp_sec — 2026-12-18 — across my bug reports finding the bug is usually the quick bit, then valid highs stay expo](posts/mdp_sec/2026-12-18-2133819562441261132.md)
+- [@mdp_sec — 2026-12-18 — @ctbbpodcast decompiling their android apk hands u those gateway headers fast](posts/mdp_sec/2026-12-18-2134013243400257940.md)
 - [@naresh_1337 — 2026-12-16 — Okay I'm genuinely obsessed with this — built a hacker-terminal Home Screen widget that ta](posts/naresh_1337/2026-12-16-2133295841615978752.md)
 - [@osec_io — 2026-12-09 — We turned an incompletely patched core Linux kernel timer UAF into Android LPE.](posts/osec_io/2026-12-09-2130701614508019914.md)
 - [@saxenism — 2026-11-17 — Those iOS exploit kits weren't some shiny new 0-day.](posts/saxenism/2026-11-17-2122641130894594279.md)
@@ -1350,7 +1398,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mikio815 — 2026-04-24 — 元々いたOAuthがツンデレポンコツすぎて優秀なOIメイドが新雇用されたならアツい](posts/mikio815/2026-04-24-2047490720542621966.md)
 - [@xssdoctor — 2026-10-01 — Found a cool bug today, thought i should share it.](posts/xssdoctor/2026-10-01-2105723370125881675.md)
 
-### Path normalization (21)
+### Path normalization (22)
 
 - [@SLCyberSec — 2022-05-05 — Did you know that #Tor achieves its anonymization via a process called onion routing?](posts/SLCyberSec/2022-05-05-1522148228665335808.md)
 - [@immunefi — 2026-11-30 — Attackers stole $3.43M from K3 Capital's sBOLD vault on Nov 18.](posts/immunefi/2026-11-30-2127440777097970109.md)
@@ -1370,11 +1418,12 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-10 — 32 to 0 on the same 100 black box labs](posts/mdp_sec/2026-12-10-2130945614569484393.md)
 - [@mdp_sec — 2026-12-16 — @OrcaCyberHQ @OrcaRouter stock deepseek flash doesnt refuse my security tasks](posts/mdp_sec/2026-12-16-2133111331985424567.md)
 - [@mdp_sec — 2026-12-17 — @skeptrune @OpenRouter @morphllm Fix my speeds fam](posts/mdp_sec/2026-12-17-2133644940110635128.md)
+- [@mdp_sec — 2026-12-17 — kicking off bb arena benches on mistral 5 nano and mistral 5 flash across all 100 black-bo](posts/mdp_sec/2026-12-17-2133675015942078644.md)
 - [@samwcyo — 2026-02-26 — Two years ago, I reported an improper path parsing vulnerability in Next.js. Today, they r](posts/samwcyo/2026-02-26-2026888257779224594.md)
 - [@saxenism — 2026-11-17 — Those iOS exploit kits weren't some shiny new 0-day.](posts/saxenism/2026-11-17-2122641130894594279.md)
 - [@saxenism — 2026-11-17 — Here you go:](posts/saxenism/2026-11-17-2122641134069641666.md)
 
-### RCE (65)
+### RCE (66)
 
 - [@0xacb — 2026-11-26 — Turning a 22-year-old PostgreSQL type-confusion primitive into RCE.](posts/0xacb/2026-11-26-2125948257977184643.md)
 - [@0xacb — 2026-12-04 — Cool preauth RCE chain on LISTSERV by @castilho101](posts/0xacb/2026-12-04-2128857632245191126.md)
@@ -1388,6 +1437,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@S1r1u5_ — 2026-12-16 — 3/ @iamnoooob ran Titanium against his own set of targets and uncovered zero-days in widel](posts/S1r1u5_/2026-12-16-2133246547559358738.md)
 - [@S1r1u5_ — 2026-12-16 — 4/ @dr_brix found an absolutely wild JavaScript vulnerability that we ended up using in on](posts/S1r1u5_/2026-12-16-2133246551309054024.md)
 - [@S1r1u5_ — 2026-12-16 — 5/ There’s a lot more by @rootxharsh, @haqpl, @sudhanshur705 and @g1n04h, including zero-d](posts/S1r1u5_/2026-12-16-2133246562038116638.md)
+- [@S1r1u5_ — 2026-12-18 — 🚨Patch Alert](posts/S1r1u5_/2026-12-18-2133820970611962030.md)
 - [@SLCyberSec — 2023-07-04 — More than 300k devices still are vulnerable to CVE-2023-27997, a remote code execution in](posts/SLCyberSec/2023-07-04-1676217065441570816.md)
 - [@SLCyberSec — 2023-07-19 — Today we have launched our report: Dark Web Threats Against The Banking Sector.  For this](posts/SLCyberSec/2023-07-19-1681650109883338752.md)
 - [@SLCyberSec — 2023-07-19 — 1. Initial Access Brokers - selling vulnerabilities such as remote network access, webshel](posts/SLCyberSec/2023-07-19-1681650440801337344.md)
@@ -1466,7 +1516,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-01 — $50,000 is the top single payout across 2,072 public paid disclosures (exposed github toke](posts/mdp_sec/2026-12-01-2127703810864988224.md)
 - [@mdp_sec — 2026-12-14 — https://x.com/i/article/2132052644839436288](posts/mdp_sec/2026-12-14-2132319707479093665.md)
 
-### SQL injection (20)
+### SQL injection (21)
 
 - [@S1r1u5_ — 2026-12-16 — We (@HacktronAI) had just little over 12 hours with Gemini Titanium, and what we pulled of](posts/S1r1u5_/2026-12-16-2133246536616464580.md)
 - [@S1r1u5_ — 2026-12-16 — 2/ @0xP0ch1ta is our go-to guy for kernels, GPUs, and low-level systems research.](posts/S1r1u5_/2026-12-16-2133246541007819022.md)
@@ -1487,9 +1537,10 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-01 — i found a critical sql injection in a logged-in order search. paid $4,500, 72 days after i](posts/mdp_sec/2026-12-01-2127646375412482376.md)
 - [@mdp_sec — 2026-12-04 — $12k on one bounty to start december 👇](posts/mdp_sec/2026-12-04-2128783871047290985.md)
 - [@mdp_sec — 2026-12-09 — A tier on my bug class list is sql injection, stored xss, leaked secrets, info disclosure](posts/mdp_sec/2026-12-09-2130583226682929327.md)
+- [@mdp_sec — 2026-12-18 — hunters who got paid this week 👇](posts/mdp_sec/2026-12-18-2133857307821810013.md)
 - [@ryotkak — 2026-07-17 — 【注意】WordPress本体において、未認証で任意コード実行に繋がる脆弱性が修正されています。](posts/ryotkak/2026-07-17-2078257717983236594.md)
 
-### SSRF (14)
+### SSRF (15)
 
 - [@NahamSec — 2026-11-02 — Someone found SSRF in MCP servers from Google and others. So I rebuilt the bug in a lab an](posts/NahamSec/2026-11-02-2117255416367517800.md)
 - [@NahamSec — 2026-12-10 — Joined my friends at the @ctbbpodcast to talk about XSS, SSRF, and things I learned from f](posts/NahamSec/2026-12-10-2131153949508198556.md)
@@ -1505,8 +1556,9 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-14 — https://x.com/i/article/2132052644839436288](posts/mdp_sec/2026-12-14-2132319707479093665.md)
 - [@mdp_sec — 2026-12-14 — @Rhynorater triage cant downgrade blind ssrf to low when it pops an internal iis box](posts/mdp_sec/2026-12-14-2132565650308755746.md)
 - [@mdp_sec — 2026-12-16 — @DennisCode client_id metadata fetches are gunna print ssrf bounties](posts/mdp_sec/2026-12-16-2133325414835818826.md)
+- [@mdp_sec — 2026-12-18 — hunters who got paid this week 👇](posts/mdp_sec/2026-12-18-2133857307821810013.md)
 
-### Smart contract / DeFi (164)
+### Smart contract / DeFi (166)
 
 - [@ChainLight_io — 2025-03-31 — Which rug pulls, exploits, and security breaches happened this week?](posts/ChainLight_io/2025-03-31-1906729496440709516.md)
 - [@DevDacian — 2026-11-17 — the dark forest is everywhere now. we are heading into a world where any non-trivial app (](posts/DevDacian/2026-11-17-2122494387464855738.md)
@@ -1536,6 +1588,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@anchabadze — 2026-12-15 — 🎯 Day 595 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-15-2132630015976034749.md)
 - [@anchabadze — 2026-12-15 — 🎯 Day 596 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-15-2132960694496907586.md)
 - [@anchabadze — 2026-12-18 — 🎯 Day 598 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-18-2133719422875656240.md)
+- [@anchabadze — 2026-12-18 — 🎯 Day 599 of my #RoadToWeb3SecurityJobChallenge](posts/anchabadze/2026-12-18-2134053814114394509.md)
 - [@immunefi — 2026-10-19 — Security researcher @iguardz just earned $20,000 for a Critical Smart Contract bug.](posts/immunefi/2026-10-19-2112203877881991543.md)
 - [@immunefi — 2026-10-26 — Security researcher @naresh_1337 just earned $25,000 for finding a critical smart contract](posts/immunefi/2026-10-26-2114677302378565786.md)
 - [@immunefi — 2026-11-04 — This security researcher earned $33,000 for a high-severity bug in a blockchain’s core inf](posts/immunefi/2026-11-04-2117965345550172382.md)
@@ -1552,6 +1605,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@immunefi — 2026-12-14 — Full episode: https://x.com/immunefi/status/2130335097635197121](posts/immunefi/2026-12-14-2132484054755000471.md)
 - [@immunefi — 2026-12-16 — A critical bug in a smart contract could have allowed the direct theft of user funds. owen](posts/immunefi/2026-12-16-2133184375680573553.md)
 - [@immunefi — 2026-12-17 — A new Bug Bounty is live!](posts/immunefi/2026-12-17-2133555887285719301.md)
+- [@immunefi — 2026-12-18 — The Avalanche bug bounty is back on Immunefi.](posts/immunefi/2026-12-18-2133918546128437538.md)
 - [@keterka — 2026-04-27 — Security researchers: which AI tools impressed you the most lately? What should I test nex](posts/keterka/2026-04-27-2048580338759155952.md)
 - [@keterka — 2026-05-27 — Results are in for @monetrix_xyz  on @code4rena.](posts/keterka/2026-05-27-2059434905482740185.md)
 - [@lj1nu — 2025-01-03 — I took a quick look at the code and found the vulnerability in @virtuals_io](posts/lj1nu/2025-01-03-1875021257210736870.md)
@@ -1764,7 +1818,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@saxenism — 2026-12-03 — I hired a full-time TEE researcher at Bluethroat before we knew whether the Handbook would](posts/saxenism/2026-12-03-2128430242184482890.md)
 - [@saxenism — 2026-12-09 — Questioning the operational drag of deploying TEEs is fair, but I think the cost is very w](posts/saxenism/2026-12-09-2130678401661038718.md)
 
-### XSS (43)
+### XSS (45)
 
 - [@0xacb — 2026-12-09 — Here’s a quick story of a Cloudflare WAF bypass to trigger XSS on Perplexity AI subdomain](posts/0xacb/2026-12-09-2130611781445792247.md)
 - [@NahamSec — 2026-12-10 — Joined my friends at the @ctbbpodcast to talk about XSS, SSRF, and things I learned from f](posts/NahamSec/2026-12-10-2131153949508198556.md)
@@ -1781,6 +1835,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@fransrosen — 2023-12-15 — In the 🧵 below is the solution for the XSS-challenge I posted last Friday.](posts/fransrosen/2023-12-15-1735585892130005195.md)
 - [@fransrosen — 2024-08-21 — I found a bug and made a XSS-challenge out of it:](posts/fransrosen/2024-08-21-1826303938888695892.md)
 - [@fransrosen — 2024-08-27 — Here's the solution for the XSS-challenge from last week.](posts/fransrosen/2024-08-27-1828503460183941420.md)
+- [@galnagli — 2026-12-18 — CVE-2026-129922 - 8.7 CVSS 0-click, pre-auth Stored XSS on ServiceNow discovered by Gemini](posts/galnagli/2026-12-18-2133863206976188827.md)
 - [@garethheyes — 2026-09-28 — Stuck inside a &lt;meta&gt; and angle brackets blocked?](posts/garethheyes/2026-09-28-2104571830950609102.md)
 - [@garethheyes — 2026-09-30 — Chrome added a &lt;camera&gt; tag.](posts/garethheyes/2026-09-30-2105289062487855361.md)
 - [@garethheyes — 2026-10-01 — Chrome's new &lt;microphone&gt; tag has something to say:](posts/garethheyes/2026-10-01-2105651444762481000.md)
@@ -1808,9 +1863,10 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@mdp_sec — 2026-12-11 — hunters who got paid this week 👇 not mine for once](posts/mdp_sec/2026-12-11-2131320589772345351.md)
 - [@mdp_sec — 2026-12-15 — @LoganOpSec try login csrf or oauth swaps fam, cleanest self xss chain](posts/mdp_sec/2026-12-15-2132925850786177068.md)
 - [@mdp_sec — 2026-12-17 — https://x.com/i/article/2132720265369202688](posts/mdp_sec/2026-12-17-2133408129660690803.md)
+- [@mdp_sec — 2026-12-18 — access control, idor and auth bugs beat xss over 5 to 1 last month](posts/mdp_sec/2026-12-18-2134019621296693273.md)
 - [@zseano — 2026-12-15 — Damn nice, stored xss on a Hackerone report! Very interesting https://twitter.com/nightmar](posts/zseano/2026-12-15-2132970406927904860.md)
 
-### ZK (218)
+### ZK (220)
 
 - [@0xiczc — 2023-02-14 — I'm delighted to have participated in the Audit Contest on  @secure3io! And thanks for the](posts/0xiczc/2023-02-14-1625325970269048832.md)
 - [@0xiczc — 2023-05-26 — 1/ Recently, I discovered a vulnerability in the  @0xPolygon zkEVM and earned my first L2](posts/0xiczc/2023-05-26-1662090451493740545.md)
@@ -1833,6 +1889,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@kobigurk — 2026-12-12 — First optimized circuit results for Poseidon and Baby Jubjub are in!](posts/kobigurk/2026-12-12-2131745477246984512.md)
 - [@kobigurk — 2026-12-13 — @Yourcryptopal88 @zkpodai It’s a scam, not me](posts/kobigurk/2026-12-13-2132045267021201418.md)
 - [@kobigurk — 2026-12-17 — AGI started at @zksecurityXYZ https://t.co/US3AuiggUa](posts/kobigurk/2026-12-17-2133354422344503603.md)
+- [@kobigurk — 2026-12-18 — Your agents are writing Lean pretty fast and then wait for ages to see if it works - this](posts/kobigurk/2026-12-18-2133982116559892784.md)
 - [@lonelysloth_sec — 2026-06-05 — My take on the Zcash bug.](posts/lonelysloth_sec/2026-06-05-2062916729676648907.md)
 - [@lonelysloth_sec — 2026-11-27 — So Tao is basically saying the same thing Ive been saying.](posts/lonelysloth_sec/2026-11-27-2126420404101390613.md)
 - [@lonelysloth_sec — 2026-12-04 — A few of the rumors around broken cryptography and their impact on crypto:](posts/lonelysloth_sec/2026-12-04-2128931823501955258.md)
@@ -2030,6 +2087,7 @@ Tags are automatic keyword matches on the post text (false positives possible); 
 - [@zksecurityXYZ — 2026-12-15 — We just released our guidance on PQ migration (including more exotic cryptography) and fre](posts/zksecurityXYZ/2026-12-15-2132867119910109566.md)
 - [@zksecurityXYZ — 2026-12-16 — Recall per attempt was above the median of the other models in all five areas:](posts/zksecurityXYZ/2026-12-16-2133230790586569162.md)
 - [@zksecurityXYZ — 2026-12-17 — New on the blog: Compilers considered harmful unless they come with proofs](posts/zksecurityXYZ/2026-12-17-2133677087970250858.md)
+- [@zksecurityXYZ — 2026-12-18 — We're releasing Leap 🐸](posts/zksecurityXYZ/2026-12-18-2133960168845242863.md)
 
 ## By platform
 
@@ -2049,7 +2107,7 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 
 ### Posts mentioning a platform
 
-#### Platform: Bugcrowd (138)
+#### Platform: Bugcrowd (141)
 
 - [@Assass1nmarcos — 2026-10-02 — I earned $8,000 for my submission on @bugcrowd #ItTakesACrowd](posts/Assass1nmarcos/2026-10-02-2106068361662922971.md)
 - [@Assass1nmarcos — 2026-10-17 — Here it is, just from 2 platforms, external bounties and other platforms are additional. ](posts/Assass1nmarcos/2026-10-17-2111392502314131951.md)
@@ -2189,6 +2247,9 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@mdp_sec — 2026-12-17 — @Wild_Carrd @Bugcrowd mint find keep the streak going](posts/mdp_sec/2026-12-17-2133671680648368343.md)
 - [@mdp_sec — 2026-12-17 — @XHackerx007 @Bugcrowd @GodfatherOrwa unreal run u two crushed it](posts/mdp_sec/2026-12-17-2133708112645509259.md)
 - [@mdp_sec — 2026-12-18 — @cyberx00t @Bugcrowd sick win keep stacking](posts/mdp_sec/2026-12-18-2133746585809084775.md)
+- [@mdp_sec — 2026-12-18 — @Bicktivism @Bugcrowd top result keep crushing it](posts/mdp_sec/2026-12-18-2133826739029807559.md)
+- [@mdp_sec — 2026-12-18 — hunters who got paid this week 👇](posts/mdp_sec/2026-12-18-2133857307821810013.md)
+- [@mdp_sec — 2026-12-18 — @xitsec @Bugcrowd @Hacker0x01 proper heater fam keep it rolling](posts/mdp_sec/2026-12-18-2134019064146321764.md)
 
 #### Platform: Code4rena / Sherlock / Cantina (18)
 
@@ -2242,7 +2303,7 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@saxenism — 2026-03-19 — Can someone help me w/ the said coupons?](posts/saxenism/2026-03-19-2034595139700871314.md)
 - [@saxenism — 2026-10-17 — yo! is @HackenProof down?](posts/saxenism/2026-10-17-2111553272570089975.md)
 
-#### Platform: HackerOne (132)
+#### Platform: HackerOne (142)
 
 - [@Assass1nmarcos — 2026-03-30 — Yay, I was awarded a $5,000 bounty on @Hacker0x01! https://hackerone.com/assassin_marcos](posts/Assass1nmarcos/2026-03-30-2038648576335884461.md)
 - [@Assass1nmarcos — 2026-07-08 — Hello @Hacker0x01,](posts/Assass1nmarcos/2026-07-08-2074871162035986895.md)
@@ -2371,13 +2432,23 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@mdp_sec — 2026-12-17 — @mrccrqr @Hacker0x01 banger hit well earned](posts/mdp_sec/2026-12-17-2133658980056723819.md)
 - [@mdp_sec — 2026-12-17 — @3ugman @Hacker0x01 nicu fam](posts/mdp_sec/2026-12-17-2133659170918551753.md)
 - [@mdp_sec — 2026-12-17 — @mr_mathiasj @Hacker0x01 clean hit](posts/mdp_sec/2026-12-17-2133708334381535585.md)
+- [@mdp_sec — 2026-12-18 — @LiveOverflow @HacktronAI @Hacker0x01 @Cloudflare Wow this brutal](posts/mdp_sec/2026-12-18-2133853708941480211.md)
+- [@mdp_sec — 2026-12-18 — hunters who got paid this week 👇](posts/mdp_sec/2026-12-18-2133857307821810013.md)
+- [@mdp_sec — 2026-12-18 — @_ismailu @Hacker0x01 killer run fam](posts/mdp_sec/2026-12-18-2133879107213836696.md)
+- [@mdp_sec — 2026-12-18 — @Hacker0x01 now fix the month long payout queues](posts/mdp_sec/2026-12-18-2134013471742427446.md)
+- [@mdp_sec — 2026-12-18 — @RH2_1x @Hacker0x01 nicu keep stacking them](posts/mdp_sec/2026-12-18-2134018585530094022.md)
+- [@mdp_sec — 2026-12-18 — @xitsec @Bugcrowd @Hacker0x01 proper heater fam keep it rolling](posts/mdp_sec/2026-12-18-2134019064146321764.md)
+- [@mdp_sec — 2026-12-18 — @arshadkazmi42 @Hacker0x01 @yeswehack noice hits fam keep them rolling](posts/mdp_sec/2026-12-18-2134031247269888012.md)
+- [@mdp_sec — 2026-12-18 — @Kr1shna4garwal @Hacker0x01 banger hit fam well earned](posts/mdp_sec/2026-12-18-2134048839590121700.md)
+- [@mdp_sec — 2026-12-18 — @frandaurat @Hacker0x01 noice grind fam](posts/mdp_sec/2026-12-18-2134070183627280699.md)
 - [@zseano — 2026-06-02 — can we get more context on this @Hacker0x01 @senorarroz ? :D](posts/zseano/2026-06-02-2061898249439515121.md)
 - [@zseano — 2026-10-01 — some data if you're curious on active *PUBLIC* programs on hackerone :) some insight into](posts/zseano/2026-10-01-2105766060398162315.md)
 - [@zseano — 2026-10-04 — Damn how does h1 have bugs like this 🫠](posts/zseano/2026-10-04-2106711601223180342.md)
 - [@zseano — 2026-10-28 — Expedia Group Program has gone from $21k bounties paid to $250k in just 2 months. Seems pe](posts/zseano/2026-10-28-2115577340273066390.md)
 - [@zseano — 2026-12-15 — Damn nice, stored xss on a Hackerone report! Very interesting https://twitter.com/nightmar](posts/zseano/2026-12-15-2132970406927904860.md)
+- [@zseano — 2026-12-18 — Now think about how many other critical/high bugs aren’t being reported because of this 🫠](posts/zseano/2026-12-18-2133836617085575582.md)
 
-#### Platform: Immunefi (146)
+#### Platform: Immunefi (149)
 
 - [@0xiczc — 2023-05-26 — 1/ Recently, I discovered a vulnerability in the  @0xPolygon zkEVM and earned my first L2](posts/0xiczc/2023-05-26-1662090451493740545.md)
 - [@0xvivekd — 2026-03-17 — I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severi](posts/0xvivekd/2026-03-17-2033863076022522192.md)
@@ -2483,6 +2554,8 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@immunefi — 2026-12-17 — A new Bug Bounty is live!](posts/immunefi/2026-12-17-2133555887285719301.md)
 - [@immunefi — 2026-12-17 — The Immunefi HQ is already lit up for the holidays, right beside our friends at @TrustSecA](posts/immunefi/2026-12-17-2133580140919791962.md)
 - [@immunefi — 2026-12-17 — Hacker Pledging Season 3 is closed. Season 4 starts now.](posts/immunefi/2026-12-17-2133611016881901602.md)
+- [@immunefi — 2026-12-18 — The Avalanche bug bounty is back on Immunefi.](posts/immunefi/2026-12-18-2133918546128437538.md)
+- [@immunefi — 2026-12-18 — Parallel has kept a bug bounty program live since October 2025, with a maximum bounty of $](posts/immunefi/2026-12-18-2133941405353701733.md)
 - [@ipwning — 2026-02-12 — Incredible... 🤯 https://twitter.com/immunefi/status/2021607507328733627](posts/ipwning/2026-02-12-2021963835528425878.md)
 - [@lj1nu — 2022-10-17 — @BhishmPitahma @haechi_audit @rkm0959 @THORChain @immunefi 😭](posts/lj1nu/2022-10-17-1581868426485956611.md)
 - [@lj1nu — 2023-10-19 — Four months ago I did a web3 wallet bounty on @immunefi .](posts/lj1nu/2023-10-19-1714875824313356305.md)
@@ -2516,6 +2589,7 @@ _Original 19 researchers: see the Platforms column in [researchers.md](researche
 - [@naresh_1337 — 2026-12-16 — Okay I'm genuinely obsessed with this — built a hacker-terminal Home Screen widget that ta](posts/naresh_1337/2026-12-16-2133295841615978752.md)
 - [@naresh_1337 — 2026-12-17 — I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severi](posts/naresh_1337/2026-12-17-2133679264860168557.md)
 - [@naresh_1337 — 2026-12-17 — @W3B_AI_SR @immunefi 👌](posts/naresh_1337/2026-12-17-2133707318814441510.md)
+- [@naresh_1337 — 2026-12-18 — @W3B_AI_SR @immunefi 👌](posts/naresh_1337/2026-12-18-2133972478477111388.md)
 - [@samwcyo — 2026-10-18 — I’d be willing to pay $100 per report for priority triage with automated dupe checking and](posts/samwcyo/2026-10-18-2111805910448529757.md)
 - [@saxenism — 2022-11-15 — Found my first CRITICAL VULNERABILITY!!!](posts/saxenism/2022-11-15-1592442533875159040.md)
 - [@saxenism — 2023-06-08 — @SCBuergel @aviggiano @LiquityProtocol @hoprnet @HatsFinance @immunefi Also, I think Liqui](posts/saxenism/2023-06-08-1666723780440498176.md)

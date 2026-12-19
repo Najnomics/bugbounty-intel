@@ -1,11 +1,43 @@
 # @Swartz068 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 72
-- Conversations/threads: 53
+- Posts in this file: 73
+- Conversations/threads: 54
 - Oldest post captured: 2024-12-30
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @ZarxhNebula [pic.x.com/3Z3EZtnDR8]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ZarxhNebula — 2026-12-18 13:07 UTC (2026-12-18 14:07 WAT)
+
+- URL: https://x.com/ZarxhNebula/status/2133912082466935240
+- Metrics (at fetch): bookmark 1, impression 501, like 10, quote 0, reply 5, retweet 0
+
+> as hackers, we love saying "use unique passwords."
+>
+> great advice for 10 accounts. useless when someone already has 1,000+ reused passwords in a breach dump
+>
+> Nobody talks about how regular people triage 1,000 exposed logins without burning out.
+>
+> poor millennials
+
+
+### Post — @Swartz068 — 2026-12-18 13:15 UTC (2026-12-18 14:15 WAT)
+
+- URL: https://x.com/Swartz068/status/2133914105237164503
+- Metrics (at fetch): bookmark 0, impression 43, like 3, quote 0, reply 0, retweet 0
+
+> @ZarxhNebula [pic.x.com/3Z3EZtnDR8]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZ0viTLaEAAZkVh.jpg — no alt text provided by author
 
 
 ---

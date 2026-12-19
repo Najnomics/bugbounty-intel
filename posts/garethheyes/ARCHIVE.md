@@ -1,11 +1,56 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 612
-- Conversations/threads: 537
+- Posts in this file: 613
+- Conversations/threads: 538
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @TomLefley @Burp_Suite Ah don't worry everyone is choffing their mince pies anyway
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Burp_Suite — 2026-12-18 15:00 UTC (2026-12-18 16:00 WAT)
+
+- URL: https://x.com/Burp_Suite/status/2133940463631528303
+- Metrics (at fetch): bookmark 7, impression 2403, like 19, quote 0, reply 2, repost 0
+
+> On the fourth day of #Swigmas, PortSwigger gave to me ...
+> DOM Invader, rebuilt from A to Z 🐦
+>
+> https://portswigger.net/research/dom-invader-v3?utm_source=X&utm_medium=social&utm_campaign=swigmas&utm_content=day4 https://twitter.com/16879627/status/2132831452274274369
+
+**Links in post:** https://portswigger.net/research/dom-invader-v3?utm_source=X&utm_medium=social&utm_campaign=swigmas&utm_content=day4, https://twitter.com/16879627/status/2132831452274274369
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Burp_Suite — 2026-12-15 13:33 UTC (2026-12-15 14:33 WAT)
+    
+    - URL: https://x.com/Burp_Suite/status/2132831303661683133
+    - Metrics (at fetch): bookmark 52, impression 8945, like 102, quote 1, reply 2, repost 12
+    
+    > Merry #Swigmas. Beat 12 new labs in Burp Suite Professional and win a year of Burp AT. Be quick, you've only got until the 24th Dec. 
+    > Each lab will be harder than the last 👈
+    > https://portswigger.net/burp/swigmas [pic.x.com/spJWb3RJ5L]
+    
+    **Media:**
+    - animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZlWwtFXwAAcGOP.jpg — no alt text provided by author
+    
+    **Links in post:** https://portswigger.net/burp/swigmas
+    
+
+
+### Post — @garethheyes — 2026-12-18 18:20 UTC (2026-12-18 19:20 WAT)
+
+- URL: https://x.com/garethheyes/status/2133990747313414605
+- Metrics (at fetch): bookmark 0, impression 13, like 0, quote 0, reply 0, retweet 0
+
+> @TomLefley @Burp_Suite Ah don't worry everyone is choffing their mince pies anyway
 
 
 ---

@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13279**
+Total distinct URLs: **13289**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13285,3 +13285,13 @@ Total distinct URLs: **13279**
 | [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Hunting Ghost Data | https://medium.com/@boss24ok/hunting-ghost-data-the-story-behind-a-legacy-flag-nobody-noticed-a94df56692f6 |
 | [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Abusing AWS S3 Pre-Signed URLs | https://medium.com/@sebasvargas2/abusing-aws-s3-pre-signed-urls-aa13db770f96 |
 | [15052](https://t.me/dailybountywriteup/15052) | 2026-12-17 11:27:22 | Fuzzing Deeper | https://medium.com/@Mthirup/fuzzing-deeper-uncovering-high-impact-information-disclosure-vulnerabilities-in-practice-5f032c30944c |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | Information Disclosure via Waybackurls — A Bug Bounty Goldmine | https://medium.com/@chetanlakhara0027/information-disclosure-via-waybackurls-a-bug-bounty-goldmine-b2c20a836f41 |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | Google Monorail XS-Search | https://masimshahzad.medium.com/google-monorail-xs-search-9-400-timing-side-channel-cb4d308e6509 |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | Airbnb SSRF | https://masimshahzad.medium.com/airbnb-ssrf-chaining-a-liveperson-open-redirect-e2136c7bdcfe |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | Mozilla AWS RCE | https://masimshahzad.medium.com/mozilla-aws-rce-webpagetest-header-spoof-zip-race-8c65004c3b7b |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | €1,500 Bug Bounty Offer — The Upload That Turned Into Remote Code Execution | https://medium.com/@madhavanrayzz/1-500-bug-bounty-offer-the-upload-that-turned-into-remote-code-execution-c263f45a4f6d |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | How to Start Hacking Delivery Drones | https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/how-to-start-hacking-delivery-drones-finding-your-first-target-and-building-a-cybersecurity-48155205cb4f |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | A Duplicate That Still Taught Me Something — Token Leakage to Ad Trackers | https://medium.com/@buddhbhargav1105/a-duplicate-that-still-taught-me-something-token-leakage-to-ad-trackers-9e80d0c77052 |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | P1 Critical Sensitive Information Disclosure Through AI Chatbot Prompt Injection | https://medium.com/@akashmotkar001/p1-critical-sensitive-information-disclosure-through-ai-chatbot-prompt-injection-83e233fdc56e |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | Introduction to Red Team \| VAPT \| Bug Bounty & Burp Suite \| Hackers & Pentests | https://medium.com/@shettydruthi07/introduction-to-red-team-vapt-bug-bounty-burp-suite-hackers-pentests-30157a78ab6b |
+| [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | 30-Day Linux for Hackers Challenge | https://medium.com/@verylazytech/30-day-linux-for-hackers-challenge-step-by-step-guide-to-master-essential-skills-40988a5ab319 |

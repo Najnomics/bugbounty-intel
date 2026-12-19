@@ -27,3 +27,8 @@ _No single post in this capture describes a specific vulnerability in enough det
 ## Writeups saved (full text)
 
 - None fetched in this pass.
+
+
+## 2026-12-19 run additions
+
+- Day 599 learning log (AI agent for smart contract audits).

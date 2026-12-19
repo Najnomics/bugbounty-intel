@@ -41,3 +41,8 @@ See [RootxRavi](RootxRavi.md). Technical details undisclosed. He replied to the 
 - **25 Oct 2026:** "4.6 can still find P1 criticals — it's all about the harness." Implied: model quality matters less than how you wrap the model for hunting. [post](https://x.com/krishnsec/status/2114270259687661611)
 - **15 Aug 2026:** Finding one bug is not the whole skill; real bounty knowledge is understanding why it exists, validating impact, chaining, spotting edge cases, and knowing when AI is hallucinating. [post](https://x.com/krishnsec/status/2088675304198078711)
 - **21 Aug 2026:** Mentioned some programs paying 4x bonus for P1/P2. [post](https://x.com/krishnsec/status/2090784263096680870)
+
+
+## 2026-12-19 run additions
+
+- Image reply.

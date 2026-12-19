@@ -7,3 +7,8 @@
 ## 2026-12-16 additions
 
 - Trivy blast-radius research (433k dumps, 1,275+ secrets still live; dependency bots as worm launchpads) — [`posts/depi_/2026-12-15-2132875567116542102.md`](../posts/depi_/2026-12-15-2132875567116542102.md); writeup [`writeups/depi_/depi-inside-the-trivy-blast-radius-2026-12-16.md`](../writeups/depi_/depi-inside-the-trivy-blast-radius-2026-12-16.md).
+
+
+## 2026-12-19 run additions
+
+- Non-technical posts/replies.

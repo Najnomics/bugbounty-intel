@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **534**
+Total distinct URLs: **535**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -540,3 +540,4 @@ Total distinct URLs: **534**
 | [2465](https://t.me/defendor_eng/2465) | 2026-12-15 12:32:10 | ⚛️ Can Quantum Computing Crack Bitcoin? No Public Evidence Yet | https://blocksec.com/blog/can-quantum-computing-crack-bitcoin |
 | [2470](https://t.me/defendor_eng/2470) | 2026-12-16 15:47:49 | 🎙 Free live workshop with Arsen on 13 January | https://workshop.arsen.ac/ |
 | [2475](https://t.me/defendor_eng/2475) | 2026-12-17 20:31:36 | 📊 CertiK: Web3 Losses Hit a Record $9.62B in 2026 | https://www.certik.com/certik-report/hack3d/certik-hack3d-2026-report |
+| [2478](https://t.me/defendor_eng/2478) | 2026-12-18 16:11:53 | 🚨 Dymension Hub Exploited for About $379K in Bridged Assets | https://www.certik.com/blog/dymension-hub-incident-analysis |

@@ -38,3 +38,8 @@ His own 2026 share-card posts (bug class undisclosed unless the card severity is
 - 45 valid bugs / 35 protocols since Sep 2025; $1.4M+ in 2026; #2 on Immunefi 2026 leaderboard.
 - **How found:** single-asset targeting, runnable-PoC + no-mocks constraints, full cross-contract tracing, **git-history check for silent regressions** (source of the $1M bug), many clean reruns (a $250k critical took 10+ rounds).
 - Files: [`posts/0xvivekd/2026-12-09-2130670317483995271.md`](../posts/0xvivekd/2026-12-09-2130670317483995271.md) (includes quoted article full text), [`posts/0xvivekd/2026-12-10-2130959506859589884.md`](../posts/0xvivekd/2026-12-10-2130959506859589884.md).
+
+
+## 2026-12-19 run additions
+
+- Reply on model cyber restrictions.

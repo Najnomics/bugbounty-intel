@@ -65,3 +65,8 @@ _Auto-maintained from `harness/findings.jsonl`. 5 finding(s). Full verbatim post
 - **How it was found:** Incident analysis by disco_trooper (reported by The Defiant; article body blocked — partial save at [writeups/0xriptide/thedefiant-safe-wallet-drained-6-4m-roles-module.md](../writeups/0xriptide/thedefiant-safe-wallet-drained-6-4m-roles-module.md)).
 - **Takeaways / harness:** Enumerate Safe modules and Roles scopes; every value-moving allowed function must pin recipient = avatar; fork-simulate as role member.
 
+
+
+## 2026-12-19 run additions
+
+- Replies only (AI-hunting commentary; "based" on banteg Curve twocrypto withdrawal bug).

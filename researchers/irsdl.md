@@ -108,3 +108,9 @@ _Auto-maintained from `harness/findings.jsonl`. 3 finding(s). Full verbatim post
 
 - Reply to @tmrwisunpatched "NemesIIS had an off switch" (sanitization from Microsoft's patch disabled under a specific configuration, restoring the original RCE path; reported, High with preconditions): Microsoft normally does not patch things you can toggle in web.config. [post](../posts/irsdl/2026-12-17-2133613441910702147.md)
 - Local model testing with Strata (speed, accuracy, cyber refusal); quantized models refused at some point in his exploit tests. [post](../posts/irsdl/2026-12-17-2133662908211241295.md)
+
+
+## 2026-12-19 run additions
+
+- **IIS/.NET ..%20 path bypass follow-up:** depends on legacy path handling (_useLegacyPathHandling, targetFramework ≤4.6.2); works only if something downstream decodes/trims trailing spaces after the check. [post](../posts/irsdl/2026-12-18-2133879238679777775.md).
+- Poisoned/abliterated open models supply-chain note: [post](../posts/irsdl/2026-12-18-2133869375392563231.md). Other replies non-technical.

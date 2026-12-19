@@ -1,11 +1,37 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 333
-- Conversations/threads: 233
+- Posts in this file: 334
+- Conversations/threads: 234
 - Oldest post captured: 2020-07-24
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Post · CVE-2026-129922 - 8.7 CVSS 0-click, pre-auth Stored XSS on ServiceNow discovered by Gemini Cyber.
+
+
+Tags (automatic): XSS, AI-assisted hunting
+
+
+### Post — @galnagli — 2026-12-18 09:53 UTC (2026-12-18 10:53 WAT)
+
+- URL: https://x.com/galnagli/status/2133863206976188827
+- Metrics (at fetch): bookmark 50, impression 10329, like 143, quote 0, reply 10, retweet 9
+
+> CVE-2026-129922 - 8.7 CVSS 0-click, pre-auth Stored XSS on ServiceNow discovered by Gemini Cyber.
+>
+> thanks to the team for the quick resolution on cloud instances, patch is now available for on-prem
+>
+> https://www.cve.org/CVERecord?id=CVE-2026-129922 [pic.x.com/DvBML3xoQF]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ0ARElW0AAiRGz.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HZ0BCGFW8AAq-XO.jpg — no alt text provided by author
+
+**Links in post:** https://www.cve.org/CVERecord?id=CVE-2026-129922
 
 
 ---

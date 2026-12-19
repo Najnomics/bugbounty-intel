@@ -37,3 +37,8 @@ No program-named, root-cause-level bounty writeup was found in this pass.
 
 ## 2026-12-11 run additions
 - Liquid sidechain hack attributed to a rushed fix of a non-critical AI-surfaced issue ([post](../posts/lonelysloth_sec/2026-12-10-2131171584400638341.md)) — re-audit hot-fixes. PQ Bitcoin design takes (two-leaf taproot: script vs hash-based sig + script) ([post](../posts/lonelysloth_sec/2026-12-10-2131144423954436529.md)); skepticism on Anthropic/NSA crypto claims ([post](../posts/lonelysloth_sec/2026-12-10-2131090003354861725.md)).
+
+
+## 2026-12-19 run additions
+
+- Quote post (Shakespeare on AI).

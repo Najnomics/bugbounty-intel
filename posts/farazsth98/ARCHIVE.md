@@ -1,11 +1,44 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 179
-- Conversations/threads: 143
+- Posts in this file: 180
+- Conversations/threads: 144
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @can1357 @burkaygur @stencil_labs @_shatterr @fal So happy for you Can, congratulations!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @can1357 — 2026-12-18 00:26 UTC (2026-12-18 01:26 WAT)
+
+- URL: https://x.com/can1357/status/2133720405705683306
+- Metrics (at fetch): bookmark 80, impression 13797, like 383, quote 3, reply 60, retweet 25
+
+> and for my first trick of the day 🎩 (1/n)
+>
+> you guys wanted neon &amp; 🐋 in one place, 
+> @fal wanted omp,
+> happy to report everyone got what they wanted!
+>
+> https://pass.omp.sh https://twitter.com/stencil_labs/status/2133715892114698395
+
+**Links in post:** https://pass.omp.sh, https://twitter.com/stencil_labs/status/2133715892114698395
+
+**Quoted post** 2133715892114698395: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @farazsth98 — 2026-12-18 08:11 UTC (2026-12-18 09:11 WAT)
+
+- URL: https://x.com/farazsth98/status/2133837436602245365
+- Metrics (at fetch): bookmark 0, impression 147, like 0, quote 0, reply 0, retweet 0
+
+> @can1357 @burkaygur @stencil_labs @_shatterr @fal So happy for you Can, congratulations!
 
 
 ---

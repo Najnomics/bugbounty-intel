@@ -1,11 +1,99 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 114
-- Conversations/threads: 70
+- Posts in this file: 117
+- Conversations/threads: 72
 - Oldest post captured: 2026-05-22
 - Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @W3B_AI_SR @immunefi 👌
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @W3B_AI_SR — 2026-12-18 16:45 UTC (2026-12-18 17:45 WAT)
+
+- URL: https://x.com/W3B_AI_SR/status/2133966775943401957
+- Metrics (at fetch): bookmark 1, impression 792, like 33, quote 0, reply 1, retweet 0
+
+> I just found a bug and got paid on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=low&status=paid&gifId=2&programType=bug-bounty&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=low&status=paid&gifId=2&programType=bug-bounty&studio=1
+
+
+### Post — @naresh_1337 — 2026-12-18 17:07 UTC (2026-12-18 18:07 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133972478477111388
+- Metrics (at fetch): bookmark 0, impression 39, like 1, quote 0, reply 0, retweet 0
+
+> @W3B_AI_SR @immunefi 👌
+
+
+---
+
+## 2026-12-18 · Reply · @W3B_AI_SR 👌
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @W3B_AI_SR — 2026-12-18 15:16 UTC (2026-12-18 16:16 WAT)
+
+- URL: https://x.com/W3B_AI_SR/status/2133944571293769814
+- Metrics (at fetch): bookmark 0, impression 658, like 23, quote 0, reply 3, repost 0
+
+> UPGRADE to 64 . Let's get fuzzing [pic.x.com/tCxDoorYNm]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1LRLlXYAAcp8h.jpg — no alt text provided by author
+
+
+### Post — @naresh_1337 — 2026-12-18 16:15 UTC (2026-12-18 17:15 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133959318173077948
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 0, repost 0
+
+> @W3B_AI_SR 👌
+
+
+---
+
+## 2026-12-17 · Thread · I just found a confirmed bug on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=critica
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @naresh_1337 — 2026-12-17 21:42 UTC (2026-12-17 22:42 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133679264860168557
+- Metrics (at fetch): bookmark 0, impression 226, like 10, quote 0, reply 1, retweet 0
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=0&programType=audit-competition&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=0&programType=audit-competition&studio=1
+
+
+### Thread part 2 — @naresh_1337 — 2026-12-17 21:45 UTC (2026-12-17 22:45 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133679999022457074
+- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, retweet 0
+
+> @W3B_AI_SR @immunefi 🤞
+
+
+### Thread part 3 — @naresh_1337 — 2026-12-18 12:36 UTC (2026-12-18 13:36 WAT)
+
+- URL: https://x.com/naresh_1337/status/2133904221162582332
+- Metrics (at fetch): bookmark 0, impression 12, like 1, quote 0, reply 0, repost 0
+
+> @nmobhgwterudray @immunefi Absolutely 💯 good luck 🍀
 
 
 ---
@@ -52,32 +140,6 @@ Tags (automatic): Platform: Immunefi
 - Metrics (at fetch): bookmark 0, impression 14, like 0, quote 0, reply 0, retweet 0
 
 > @W3B_AI_SR @immunefi 👌
-
-
----
-
-## 2026-12-17 · Thread · I just found a confirmed bug on @immunefi immunefitribe https://immunefi.com/s/ss/?severity=critica
-
-
-Tags (automatic): Platform: Immunefi
-
-
-### Post — @naresh_1337 — 2026-12-17 21:42 UTC (2026-12-17 22:42 WAT)
-
-- URL: https://x.com/naresh_1337/status/2133679264860168557
-- Metrics (at fetch): bookmark 0, impression 226, like 10, quote 0, reply 1, retweet 0
-
-> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=0&programType=audit-competition&studio=1
-
-**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=0&programType=audit-competition&studio=1
-
-
-### Thread part 2 — @naresh_1337 — 2026-12-17 21:45 UTC (2026-12-17 22:45 WAT)
-
-- URL: https://x.com/naresh_1337/status/2133679999022457074
-- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, retweet 0
-
-> @W3B_AI_SR @immunefi 🤞
 
 
 ---

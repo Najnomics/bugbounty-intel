@@ -1,11 +1,36 @@
 # @Piki_eth — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 100
-- Conversations/threads: 74
+- Posts in this file: 101
+- Conversations/threads: 75
 - Oldest post captured: 2024-09-21
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @isTsNameAlright 6 months
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @isTsNameAlright — 2026-12-18 13:20 UTC (2026-12-18 14:20 WAT)
+
+- URL: https://x.com/isTsNameAlright/status/2133915311221125618
+- Metrics (at fetch): bookmark 0, impression 1307, like 13, quote 1, reply 9, repost 0
+
+> What is the longest triage time you have personally experienced in a Bug Bounty program? 🐛📝
+>
+> I would like to consider the worst case scenario if I ever submit a bug, so I dont get my hopes to high 😅
+
+
+### Post — @Piki_eth — 2026-12-18 19:54 UTC (2026-12-18 20:54 WAT)
+
+- URL: https://x.com/Piki_eth/status/2134014547539403258
+- Metrics (at fetch): bookmark 0, impression 14, like 0, quote 0, reply 0, repost 0
+
+> @isTsNameAlright 6 months
 
 
 ---

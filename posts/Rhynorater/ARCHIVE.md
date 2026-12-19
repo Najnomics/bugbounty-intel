@@ -1,11 +1,103 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 462
-- Conversations/threads: 356
+- Posts in this file: 465
+- Conversations/threads: 359
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @NathanLands @USTechForce See DMs - I'm interested in working with y'all in someway
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @NathanLands — 2026-12-18 03:09 UTC (2026-12-18 04:09 WAT)
+
+- URL: https://x.com/NathanLands/status/2133761593829978415
+- Metrics (at fetch): bookmark 76, impression 32388, like 510, quote 16, reply 136, retweet 86
+
+> I'm building an army for @USTechForce 🇺🇸
+>
+> Tech Force should be the NASA of our generation. We're going to make it happen.
+>
+> 96 people with 15M+ combined followers have already joined the army to help spread the word.
+>
+> Want in? Reply below. [pic.x.com/8ddGy5HRF2]
+
+**Media:**
+- media `16_2133756164899061760` (details not returned by the API)
+
+
+### Post — @Rhynorater — 2026-12-18 22:52 UTC (2026-12-18 23:52 WAT)
+
+- URL: https://x.com/Rhynorater/status/2134059335529476380
+- Metrics (at fetch): bookmark 0, impression 512, like 3, quote 0, reply 1, retweet 0
+
+> @NathanLands @USTechForce See DMs - I'm interested in working with y'all in someway
+
+
+---
+
+## 2026-12-18 · Post · Yo @thsottiaux the hackers need this fixed. https://twitter.com/Rhynorater/status/213358286728038024
+
+
+### Post — @Rhynorater — 2026-12-18 19:47 UTC (2026-12-18 20:47 WAT)
+
+- URL: https://x.com/Rhynorater/status/2134012810736590899
+- Metrics (at fetch): bookmark 1, impression 2756, like 26, quote 0, reply 2, repost 1
+
+> Yo @thsottiaux the hackers need this fixed. https://twitter.com/Rhynorater/status/2133582867280380249
+
+**Links in post:** https://twitter.com/Rhynorater/status/2133582867280380249
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Rhynorater — 2026-12-17 15:19 UTC (2026-12-17 16:19 WAT)
+    
+    - URL: https://x.com/Rhynorater/status/2133582867280380249
+    - Metrics (at fetch): bookmark 9, impression 4852, like 68, quote 0, reply 7, retweet 2
+    
+    > @thsottiaux Codex feedback from the ethical hacker community:
+    > * since y'all removed the alias for daybreak blue from the model selector, we lost access to /btw for daybreak sessions
+    > * we have to periodically reauth with physical key to prevent frequent cyber security blocks
+    
+
+
+---
+
+## 2026-12-18 · Post · Not good for the industry. Chrome is such a pivotal technology too - if problems in Chrome survive, 
+
+
+### Post — @Rhynorater — 2026-12-18 16:40 UTC (2026-12-18 17:40 WAT)
+
+- URL: https://x.com/Rhynorater/status/2133965564309848448
+- Metrics (at fetch): bookmark 21, impression 11156, like 115, quote 2, reply 11, retweet 4
+
+> Not good for the industry. Chrome is such a pivotal technology too - if problems in Chrome survive, it floods mobile devices, headless technology, IoT devices, etc. 
+>
+> This is very bad not only for bug bounty, but security in general. Chrome is an critical infra software. https://twitter.com/GoogleVRP/status/2133643320714781140
+
+**Links in post:** https://twitter.com/GoogleVRP/status/2133643320714781140
+
+**Quoted post (full text):**
+
+    #### Quoted post — @GoogleVRP — 2026-12-17 19:19 UTC (2026-12-17 20:19 WAT)
+    
+    - URL: https://x.com/GoogleVRP/status/2133643320714781140
+    - Metrics (at fetch): bookmark 108, impression 32818, like 131, quote 21, reply 10, repost 21
+    
+    > 📣📣📣 PSA for Chrome bug hunters 📣📣📣 
+    >
+    > We've updated our rules, with changes to reward tiers, scope, and reporting guidance – designed to ensure we stay focused on the highest-impact issues. For details 👇
+    >
+    > https://bughunters.google.com/blog/changes-to-the-chrome-vrp-as-we-enter-2027
+    
+    **Links in post:** https://bughunters.google.com/blog/changes-to-the-chrome-vrp-as-we-enter-2027
+    
 
 
 ---

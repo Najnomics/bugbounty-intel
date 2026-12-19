@@ -71,3 +71,8 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 ## 2026-12-13 run additions
 
 - Model-choice note for smart-contract auditing: OpenAI models have highest cyber refusal rates; gpt-6-sol outperformed by deepseek-v4.1-flash; recommends Opus-5.5 (CVP), Google Neon, or top open models. [post](../posts/DevDacian/2026-12-13-2131956802061574641.md). Takeaway: measure refusal rate per model on your own audit corpus before routing work.
+
+
+## 2026-12-19 run additions
+
+- Non-security post (politics fact-check request).

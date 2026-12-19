@@ -1,11 +1,154 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 2301
-- Conversations/threads: 2216
+- Posts in this file: 2306
+- Conversations/threads: 2218
 - Oldest post captured: 2022-06-13
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Thread · so i've tried to summarise how we get to a pq-secured account at the existing eoa address (caveat: a
+
+
+### Post — @pcaversaccio — 2026-12-18 12:28 UTC (2026-12-18 13:28 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133902101239738819
+- Metrics (at fetch): bookmark 41, impression 9321, like 109, quote 2, reply 16, repost 13
+
+> so i've tried to summarise how we get to a pq-secured account at the existing eoa address (caveat: a lot of complexity ahead that warrants a discussion for _codeless pq accounts_):
+>
+> 1. migrate with eip-7851 + eip-8141: a single frame tx, authorised by the old ecdsa key _for the last time as sole authority_. the `PROOF` frames carry both the secp256k1 claim for ecdsa authorisation and a leanSPHINCS claim (`LEANSPHINCS_VERIFIER`, `pk`, canonical tx sig hash), proving possession of the new key. the default `VERIFY` frame checks the ecdsa claim and approves execution & payment. an atomic batch of `SENDER` frames then (a) switches the account to `0xef0101 || PQAccountLogic` via the default-code set-delegate operation and (b) has the account call `PQAccountLogic` to register `pk`. registration is callable only by the account itself and can happen only once. the leanSPHINCS claim is checked via `HASCLAIM`. if the batch fails, it rolls back and ecdsa authority stays intact. the nonce bump and gas payment sit outside the batch, so a failed attempt still costs gas but can be retried.
+>
+> 2. use hybrid k1 + leanSPHINCS auth: same address, same assets. the account originates frame txs, with `PQAccountLogic` handling its `VERIFY` frame. each tx carries two `PROOF` frames over the canonical sig hash, and the `VERIFY` frame requires both (AND) before calling `APPROVE`:
+>   - k1: `0x2020 || leftpad32(address) || <32-byte canonical sig hash>` under `SECP256K1_VERIFIER`
+>   - leanSPHINCS (40-byte `pk`, current leanSPHINCS parameters): `0x2828 || stored_pk || <40-byte canonical sig hash>` under `LEANSPHINCS_VERIFIER`
+>
+> k1 is a hedge against a classical break of leanSPHINCS, not a fallback: forging k1 alone gets an attacker nothing. k1 can later be dropped by re-delegating to pq-only logic via `SETSELFDELEGATE`, but leanSPHINCS never can. `LEANSPHINCS_VERIFIER` is a _claim-only_ protocol verifier in the current eip-8141 draft, providing the basis for future proof aggregation. eip-8288 doesn't fit the current claim format yet: its scheme id isn't a verifier address, and its 32-byte key field can't hold the 40-byte `pk`. the formats therefore need to be aligned on one side or the other. eip-8151 makes `ecRecover` return empty for `0xef0101` accounts unless the account explicitly vouches for that exact `(hash, v, r, s)`. this vouch is only usable from `SENDER` frames, never in `VERIFY` (which is static and has empty transient storage). it must only be written after pq authorisation covering the account address and the full input, and consumed within the same frame.
+>
+> end result: same address, same assets, no protocol-level ecdsa authority (7851 + 8151), hybrid k1 AND leanSPHINCS auth, with k1 droppable later.
+>
+> (re the 40-byte `pk`: i base it on this draft pr: https://github.com/ethereum/EIPs/pull/12932)
+>
+> this is a lot of moving parts (several eips, two protocol verifiers, an atomic batch, a hybrid AND, a vouch carve-out), and it is hard to grasp for anyone (i've spent many many hours to understand this), let alone to audit. that complexity warrants IMHO a discussion of _codeless pq accounts_ for ethereum: accounts controlled directly by protocol-verified pq keys w/o executing smart-contract wallet bytecode.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ0kPfNbkAAJnEa.png — no alt text provided by author
+
+**Links in post:** https://github.com/ethereum/EIPs/pull/12932
+
+
+### Thread part 2 — @pcaversaccio — 2026-12-18 12:47 UTC (2026-12-18 13:47 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133906951776199081
+- Metrics (at fetch): bookmark 0, impression 520, like 7, quote 0, reply 0, repost 1
+
+> i'm really concerned that so many people won't provide feedback because too much complexity here tbh
+
+
+### Thread part 3 — @pcaversaccio — 2026-12-18 14:58 UTC (2026-12-18 15:58 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133939878308253889
+- Metrics (at fetch): bookmark 1, impression 287, like 8, quote 0, reply 0, repost 1
+
+> i mean sure, i like this direction, but i'm really concerned that so many people won't provide feedback because of the overall complexity. look this thing is a monster. i'm aware of the time pressure, but still, the amount of complexity we're asking people to digest doesn't sit well with me.
+
+
+### Thread part 4 — @pcaversaccio — 2026-12-18 15:49 UTC (2026-12-18 16:49 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133952718209442231
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 0, repost 0
+
+> @Crypt0Sm1th https://x.com/pcaversaccio/status/2133948011768140182
+
+**Links in post:** https://x.com/pcaversaccio/status/2133948011768140182
+
+**Quoted post (full text):**
+
+    #### Quoted post — @pcaversaccio — 2026-12-18 15:30 UTC (2026-12-18 16:30 WAT)
+    
+    - URL: https://x.com/pcaversaccio/status/2133948011768140182
+    - Metrics (at fetch): bookmark 15, impression 4071, like 88, quote 4, reply 3, repost 8
+    
+    > my personal take is that the migration process introduces a level of complexity i'm simply not comfortable with. tbfh, i'd prefer using "bunker-mode EOAs" than migrate to a more complex account architecture. look, i value simplicity, and i don't think we should underestimate the security benefits of keeping things simple. adding complexity in the name of pq security is not necessarily a net security win. i'd hate for us to mistake the current solution space for the best solution space.
+    
+    **Links in post:** https://twitter.com/pcaversaccio/status/2133902101239738819
+    
+    **Quoted post (full text):**
+    
+        #### Quoted post — @pcaversaccio — 2026-12-18 12:28 UTC (2026-12-18 13:28 WAT)
+        
+        - URL: https://x.com/pcaversaccio/status/2133902101239738819
+        - Metrics (at fetch): bookmark 41, impression 9321, like 109, quote 2, reply 16, repost 13
+        
+        > so i've tried to summarise how we get to a pq-secured account at the existing eoa address (caveat: a lot of complexity ahead that warrants a discussion for _codeless pq accounts_):
+        >
+        > 1. migrate with eip-7851 + eip-8141: a single frame tx, authorised by the old ecdsa key _for the last time as sole authority_. the `PROOF` frames carry both the secp256k1 claim for ecdsa authorisation and a leanSPHINCS claim (`LEANSPHINCS_VERIFIER`, `pk`, canonical tx sig hash), proving possession of the new key. the default `VERIFY` frame checks the ecdsa claim and approves execution & payment. an atomic batch of `SENDER` frames then (a) switches the account to `0xef0101 || PQAccountLogic` via the default-code set-delegate operation and (b) has the account call `PQAccountLogic` to register `pk`. registration is callable only by the account itself and can happen only once. the leanSPHINCS claim is checked via `HASCLAIM`. if the batch fails, it rolls back and ecdsa authority stays intact. the nonce bump and gas payment sit outside the batch, so a failed attempt still costs gas but can be retried.
+        >
+        > 2. use hybrid k1 + leanSPHINCS auth: same address, same assets. the account originates frame txs, with `PQAccountLogic` handling its `VERIFY` frame. each tx carries two `PROOF` frames over the canonical sig hash, and the `VERIFY` frame requires both (AND) before calling `APPROVE`:
+        >   - k1: `0x2020 || leftpad32(address) || <32-byte canonical sig hash>` under `SECP256K1_VERIFIER`
+        >   - leanSPHINCS (40-byte `pk`, current leanSPHINCS parameters): `0x2828 || stored_pk || <40-byte canonical sig hash>` under `LEANSPHINCS_VERIFIER`
+        >
+        > k1 is a hedge against a classical break of leanSPHINCS, not a fallback: forging k1 alone gets an attacker nothing. k1 can later be dropped by re-delegating to pq-only logic via `SETSELFDELEGATE`, but leanSPHINCS never can. `LEANSPHINCS_VERIFIER` is a _claim-only_ protocol verifier in the current eip-8141 draft, providing the basis for future proof aggregation. eip-8288 doesn't fit the current claim format yet: its scheme id isn't a verifier address, and its 32-byte key field can't hold the 40-byte `pk`. the formats therefore need to be aligned on one side or the other. eip-8151 makes `ecRecover` return empty for `0xef0101` accounts unless the account explicitly vouches for that exact `(hash, v, r, s)`. this vouch is only usable from `SENDER` frames, never in `VERIFY` (which is static and has empty transient storage). it must only be written after pq authorisation covering the account address and the full input, and consumed within the same frame.
+        >
+        > end result: same address, same assets, no protocol-level ecdsa authority (7851 + 8151), hybrid k1 AND leanSPHINCS auth, with k1 droppable later.
+        >
+        > (re the 40-byte `pk`: i base it on this draft pr: https://github.com/ethereum/EIPs/pull/12932)
+        >
+        > this is a lot of moving parts (several eips, two protocol verifiers, an atomic batch, a hybrid AND, a vouch carve-out), and it is hard to grasp for anyone (i've spent many many hours to understand this), let alone to audit. that complexity warrants IMHO a discussion of _codeless pq accounts_ for ethereum: accounts controlled directly by protocol-verified pq keys w/o executing smart-contract wallet bytecode.
+        
+        **Media:**
+        - photo: https://pbs.twimg.com/media/HZ0kPfNbkAAJnEa.png — no alt text provided by author
+        
+        **Links in post:** https://github.com/ethereum/EIPs/pull/12932
+        
+    
+
+
+---
+
+## 2026-12-18 · Post · my personal take is that the migration process introduces a level of complexity i'm simply not comfo
+
+
+### Post — @pcaversaccio — 2026-12-18 15:30 UTC (2026-12-18 16:30 WAT)
+
+- URL: https://x.com/pcaversaccio/status/2133948011768140182
+- Metrics (at fetch): bookmark 15, impression 4071, like 88, quote 4, reply 3, repost 8
+
+> my personal take is that the migration process introduces a level of complexity i'm simply not comfortable with. tbfh, i'd prefer using "bunker-mode EOAs" than migrate to a more complex account architecture. look, i value simplicity, and i don't think we should underestimate the security benefits of keeping things simple. adding complexity in the name of pq security is not necessarily a net security win. i'd hate for us to mistake the current solution space for the best solution space.
+
+**Links in post:** https://twitter.com/pcaversaccio/status/2133902101239738819
+
+**Quoted post (full text):**
+
+    #### Quoted post — @pcaversaccio — 2026-12-18 12:28 UTC (2026-12-18 13:28 WAT)
+    
+    - URL: https://x.com/pcaversaccio/status/2133902101239738819
+    - Metrics (at fetch): bookmark 41, impression 9321, like 109, quote 2, reply 16, repost 13
+    
+    > so i've tried to summarise how we get to a pq-secured account at the existing eoa address (caveat: a lot of complexity ahead that warrants a discussion for _codeless pq accounts_):
+    >
+    > 1. migrate with eip-7851 + eip-8141: a single frame tx, authorised by the old ecdsa key _for the last time as sole authority_. the `PROOF` frames carry both the secp256k1 claim for ecdsa authorisation and a leanSPHINCS claim (`LEANSPHINCS_VERIFIER`, `pk`, canonical tx sig hash), proving possession of the new key. the default `VERIFY` frame checks the ecdsa claim and approves execution & payment. an atomic batch of `SENDER` frames then (a) switches the account to `0xef0101 || PQAccountLogic` via the default-code set-delegate operation and (b) has the account call `PQAccountLogic` to register `pk`. registration is callable only by the account itself and can happen only once. the leanSPHINCS claim is checked via `HASCLAIM`. if the batch fails, it rolls back and ecdsa authority stays intact. the nonce bump and gas payment sit outside the batch, so a failed attempt still costs gas but can be retried.
+    >
+    > 2. use hybrid k1 + leanSPHINCS auth: same address, same assets. the account originates frame txs, with `PQAccountLogic` handling its `VERIFY` frame. each tx carries two `PROOF` frames over the canonical sig hash, and the `VERIFY` frame requires both (AND) before calling `APPROVE`:
+    >   - k1: `0x2020 || leftpad32(address) || <32-byte canonical sig hash>` under `SECP256K1_VERIFIER`
+    >   - leanSPHINCS (40-byte `pk`, current leanSPHINCS parameters): `0x2828 || stored_pk || <40-byte canonical sig hash>` under `LEANSPHINCS_VERIFIER`
+    >
+    > k1 is a hedge against a classical break of leanSPHINCS, not a fallback: forging k1 alone gets an attacker nothing. k1 can later be dropped by re-delegating to pq-only logic via `SETSELFDELEGATE`, but leanSPHINCS never can. `LEANSPHINCS_VERIFIER` is a _claim-only_ protocol verifier in the current eip-8141 draft, providing the basis for future proof aggregation. eip-8288 doesn't fit the current claim format yet: its scheme id isn't a verifier address, and its 32-byte key field can't hold the 40-byte `pk`. the formats therefore need to be aligned on one side or the other. eip-8151 makes `ecRecover` return empty for `0xef0101` accounts unless the account explicitly vouches for that exact `(hash, v, r, s)`. this vouch is only usable from `SENDER` frames, never in `VERIFY` (which is static and has empty transient storage). it must only be written after pq authorisation covering the account address and the full input, and consumed within the same frame.
+    >
+    > end result: same address, same assets, no protocol-level ecdsa authority (7851 + 8151), hybrid k1 AND leanSPHINCS auth, with k1 droppable later.
+    >
+    > (re the 40-byte `pk`: i base it on this draft pr: https://github.com/ethereum/EIPs/pull/12932)
+    >
+    > this is a lot of moving parts (several eips, two protocol verifiers, an atomic batch, a hybrid AND, a vouch carve-out), and it is hard to grasp for anyone (i've spent many many hours to understand this), let alone to audit. that complexity warrants IMHO a discussion of _codeless pq accounts_ for ethereum: accounts controlled directly by protocol-verified pq keys w/o executing smart-contract wallet bytecode.
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZ0kPfNbkAAJnEa.png — no alt text provided by author
+    
+    **Links in post:** https://github.com/ethereum/EIPs/pull/12932
+    
 
 
 ---
@@ -17520,9 +17663,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @273288231 — 2023-12-13 23:47 UTC (2023-12-14 00:47 WAT)
+    #### Quoted post — @danrobinson — 2023-12-13 23:47 UTC (2023-12-14 00:47 WAT)
     
-    - URL: https://x.com/273288231/status/1735084011750556047
+    - URL: https://x.com/danrobinson/status/1735084011750556047
     - Metrics (at fetch): bookmark 80, impression 146777, like 266, quote 30, reply 113, retweet 12
     
     > Why do people still launch tokens on Uniswap v2 rather than creating full-range positions on Uniswap v3?
@@ -18068,9 +18211,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @273288231 — 2023-11-26 16:47 UTC (2023-11-26 17:47 WAT)
+    #### Quoted post — @danrobinson — 2023-11-26 16:47 UTC (2023-11-26 17:47 WAT)
     
-    - URL: https://x.com/273288231/status/1728817674543862023
+    - URL: https://x.com/danrobinson/status/1728817674543862023
     - Metrics (at fetch): bookmark 287, impression 1287530, like 1929, quote 356, reply 343, retweet 275
     
     > There are a lot of components of Blast that I’m excited about and would be interested in engaging with people on. That said, we at Paradigm think the announcement this week crossed lines in both messaging and execution. For example, we don’t agree with the decision to launch the bridge before the L2, or not to allow withdrawals for three months, since we think it sets a bad precedent for other projects. We also think much of the marketing cheapens the work of a serious team.

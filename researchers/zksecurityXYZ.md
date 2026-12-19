@@ -69,3 +69,8 @@ _No single post in this capture describes a specific vulnerability in enough det
 ## 2026-12-18 run additions
 
 - Blog: "Compilers considered harmful unless they come with proofs" — unverified compilers undermine source-level proofs; prefer formal semantics + verified compilers. [post](../posts/zksecurityXYZ/2026-12-17-2133677087970250858.md) · [blog](../writeups/zksecurityXYZ/zksecurity-compilers-considered-harmful-2026-12-17.md)
+
+
+## 2026-12-19 run additions
+
+- Released **Leap**, a Rust Lean4 toolchain (lake drop-in, verified kernel), open source: [thread](../posts/zksecurityXYZ/2026-12-18-2133960168845242863.md) · [GitHub README](../writeups/zksecurityXYZ/zksecurity-leap-lean4-toolchain-github.md).

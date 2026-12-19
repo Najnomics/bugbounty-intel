@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12864 reports)
+# HackerOne disclosed reports by weakness (12868 reports)
 
 
 ## Unspecified (1285)
@@ -5898,7 +5898,7 @@
 - [1051395](reports/2026/1051395.md) Reflected XSS in ImpressCMS 1.4.1 — impresscms — medium —  — Cross-site Scripting (XSS) - Reflected
 - [4249532](reports/2026/4249532.md) Reflected XSS in adlayer invocation colour settings — revive_adserver — medium —  — Cross-site Scripting (XSS) - Reflected
 
-## Uncontrolled Resource Consumption (515)
+## Uncontrolled Resource Consumption (516)
 
 - [183356](reports/2016/183356.md) Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
 - [181828](reports/2016/181828.md) Segfault in mruby, mruby_engine and the parent MRI Ruby due to null pointer dereference — shopify-scripts — high — $10,000 — Uncontrolled Resource Consumption
@@ -6415,6 +6415,7 @@
 - [3989292](reports/2026/3989292.md) Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak — security — medium —  — Uncontrolled Resource Consumption
 - [4131267](reports/2026/4131267.md) HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown — nodejs — high —  — Uncontrolled Resource Consumption
 - [4089663](reports/2026/4089663.md) HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams — nodejs — medium —  — Uncontrolled Resource Consumption
+- [4213266](reports/2026/4213266.md) Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config` — weblate — medium —  — Uncontrolled Resource Consumption
 
 ## Cross-site Scripting (XSS) - Stored (478)
 
@@ -7705,7 +7706,7 @@
 - [4081135](reports/2026/4081135.md) Privilege escalation via unfiltered role restoration in project backup import — weblate — critical —  — Privilege Escalation
 - [4004074](reports/2026/4004074.md) Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAccessible() classifies the admin target via IP-gated isAdmin() — nextcloud — medium —  — Privilege Escalation
 
-## Business Logic Errors (359)
+## Business Logic Errors (360)
 
 - [894569](reports/2020/894569.md) An attacker can run pipeline jobs as arbitrary user — gitlab — critical — $12,000 — Business Logic Errors
 - [307239](reports/2018/307239.md) Double Payout via PayPal — coinbase — critical — $10,000 — Business Logic Errors
@@ -8066,6 +8067,7 @@
 - [4004290](reports/2026/4004290.md) Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation — nodejs — low —  — Business Logic Errors
 - [4179257](reports/2026/4179257.md)  Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart — solidus — medium —  — Business Logic Errors
 - [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
+- [4324512](reports/2026/4324512.md) Unsigned click logging allows click forgery in delivery — revive_adserver — none —  — Business Logic Errors
 
 ## Memory Corruption - Generic (308)
 
@@ -11355,6 +11357,67 @@
 - [3633123](reports/2026/3633123.md)  Incomplete Input Sanitization in CodeInterpreter install_packages Allows Command Injection via pip Flags — aws_vdp — high —  — OS Command Injection
 - [4077800](reports/2026/4077800.md) Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection in strands-agents/tools use_computer — RCE — aws_vdp — medium —  — OS Command Injection
 
+## Heap Overflow (58)
+
+- [630462](reports/2019/630462.md) Heap overflow happen when receiving short length key from ssh server using ssh protocol 1 — putty_h1c — high — $3,645.90 — Heap Overflow
+- [237915](reports/2019/237915.md) PHP mbstring / Oniguruma multiple remote heap/stack corruptions — ibb — critical — $1,500 — Heap Overflow
+- [476179](reports/2020/476179.md) Buffer over-write in finfo_open with malformed magic file. — ibb — high — $1,500 — Heap Overflow
+- [476168](reports/2020/476168.md) Heap overflow in utf32be_mbc_to_code — ibb — critical — $1,500 — Heap Overflow
+- [295380](reports/2018/295380.md) heap-buffer-overflow in OP_R_BREAK — shopify-scripts — none — $800 — Heap Overflow
+- [248609](reports/2019/248609.md) PHP OpenSSL zif_openssl_seal() heap overflow (wild memcpy) — ibb — medium — $500 — Heap Overflow
+- [249786](reports/2018/249786.md) Отсутствие flood контроля в ИСТОРИЯХ вк — vkcom — low — $100 — Heap Overflow
+- [214449](reports/2017/214449.md) Content-Length restriction bypass to heap overflow in gip.rocks. — gratipay — high —  — Heap Overflow
+- [221251](reports/2017/221251.md) heap-buffer-overflow (read outside of buffer) in mrb_vm_exec() — shopify-scripts — high —  — Heap Overflow
+- [221788](reports/2017/221788.md) OOB write in BN_bn2dec() (CVE-2016-2182) — ibb — low —  — Heap Overflow
+- [221785](reports/2017/221785.md) OOB write in MDC2_Update() (CVE-2016-6303) — ibb — low —  — Heap Overflow
+- [232150](reports/2017/232150.md) heap-buffer-overflow (READ of size 11) in Perl 5.25.x — ibb — low —  — Heap Overflow
+- [207983](reports/2017/207983.md) read outside of buffer (heap buffer overflow) in S_regmatch - regexec.c:6057 — ibb — medium —  — Heap Overflow
+- [227762](reports/2017/227762.md) Heap Overflow in fiber_switch triggered from Fiber.transfer — shopify-scripts — high —  — Heap Overflow
+- [233440](reports/2017/233440.md) heap-buffer-overflow (READ of size 61) in Perl_re_intuit_start() — ibb — low —  — Heap Overflow
+- [240659](reports/2017/240659.md) heap-buffer-overflow (READ of size 1) in cpptoml::parser::consume_whitespace() — stellar — - —  — Heap Overflow
+- [259555](reports/2018/259555.md) heap-buffer-overflow (WRITE of size 8) in Perl_pp_reverse() — ibb — low —  — Heap Overflow
+- [337986](reports/2018/337986.md) CVE-2018-6797:  A crafted regular expression can cause a heap buffer write overflow in Perl 5 giving a remote attacker control over bytes written — ibb — high —  — Heap Overflow
+- [395531](reports/2018/395531.md) test report — kaspersky — medium —  — Heap Overflow
+- [384214](reports/2018/384214.md) heap-buffer-overflow (READ of size 48) in exif_read_data() — ibb — medium —  — Heap Overflow
+- [550696](reports/2019/550696.md) CVE-2019-5436: Heap Buffer Overflow at lib/tftp.c — curl — low —  — Heap Overflow
+- [510887](reports/2019/510887.md) [CVE-2018-18312] regcomp: heap-buffer-overflow write / reg_node overrun — ibb — critical —  — Heap Overflow
+- [510888](reports/2019/510888.md) [CVE-2018-18313] regcomp: heap-buffer-overflow read in S_grok_bslash_N — ibb — critical —  — Heap Overflow
+- [221163](reports/2019/221163.md) heap-buffer-overflow (read outside of buffer) in Sass::Prelexer::exactly<(char)92>(char const*) - libsass/src/lexer.hpp:92 — libsass — high —  — Heap Overflow
+- [482200](reports/2019/482200.md) puttygen: heap-buffer-overflow in mp_get_decimal() — putty_h1c — low —  — Heap Overflow
+- [751904](reports/2019/751904.md) Zomato Map server going out of memory while resizing map image — eternal — none —  — Heap Overflow
+- [335495](reports/2020/335495.md) Out of order TLS handshake / application data messages lead to segmentation fault — nodejs — high —  — Heap Overflow
+- [888986](reports/2020/888986.md) [CVE-2020-10543] Buffer overflow caused by a crafted regular expression — ibb — medium —  — Heap Overflow
+- [684603](reports/2020/684603.md) CVE-2019-5482: Heap buffer overflow in TFTP when using small blksize — curl — medium —  — Heap Overflow
+- [897606](reports/2020/897606.md) [3DS][SSL][SDK] Unchecked number of audio channels in Mobiclip SDK leads to RCE in eShop movie player — nintendo — none —  — Heap Overflow
+- [518097](reports/2021/518097.md) libcurl: SMTP end-of-response out-of-bounds read - CVE-2019-3823 — curl — high —  — Heap Overflow
+- [765664](reports/2021/765664.md) Heap Buffer Overflow (READ of size 1) in ourWriteOut — curl — low —  — Heap Overflow
+- [923240](reports/2021/923240.md) [3DS][StreetPass] Heap Overflow in Swapnote parser leads to userland StreetPass RCE — nintendo — none —  — Heap Overflow
+- [687887](reports/2021/687887.md) [3DS][StreetPass] Buffer Overflow in Super Mario Maker level decompression — nintendo — none —  — Heap Overflow
+- [1047086](reports/2021/1047086.md) Heap buffer overflow vulnerability while processing a malformed TIFF file. — ibb — high —  — Heap Overflow
+- [816637](reports/2021/816637.md) CVE-2020-10938-buffer overflow/out-of-bounds write in compress.c:HuffmanDecodeImage() — ibb — critical —  — Heap Overflow
+- [641240](reports/2021/641240.md) Basic Authentication Heap Overflow — ibb — high —  — Heap Overflow
+- [1434056](reports/2022/1434056.md) Buffer overflow in req_parsebody method in lua_request.c — ibb — high —  — Heap Overflow
+- [1511619](reports/2022/1511619.md) Read and write beyond bounds in mod_sed — ibb — high —  — Heap Overflow
+- [1350653](reports/2022/1350653.md) Remote kernel heap overflow — playstation — high —  — Heap Overflow
+- [1589847](reports/2022/1589847.md) Heap overflow via HTTP/2 PUSH_PROMISE — curl — low —  — Heap Overflow
+- [1940002](reports/2023/1940002.md) heap-buffer-overflow in gc_writebarrier_incremental — ruby — none —  — Heap Overflow
+- [2187833](reports/2023/2187833.md) CVE-2023-38545: socks5 heap buffer overflow — curl — high —  — Heap Overflow
+- [2298307](reports/2024/2298307.md) Buffer Overflow Vulnerability in WebSocket Handling — curl — high —  — Heap Overflow
+- [2974850](reports/2025/2974850.md) CVE-2025-0725: Heap overflow in curl with Content-Encoding gzip and old libz versions — ibb — low —  — Heap Overflow
+- [3094406](reports/2025/3094406.md) Heap‑based buffer overflow in curl -K <config_file> allows arbitrary write . — curl — high —  — Heap Overflow
+- [3229490](reports/2025/3229490.md) Heap Buffer Overflow in libcurl curl_slist_append via Unterminated String — curl — high —  — Heap Overflow
+- [3156384](reports/2025/3156384.md) Heap buffer overflow vulnerability in conncache.c: incorrect use of pointer arrays resulting in out-of-bounds memory writes. — curl — medium —  — Heap Overflow
+- [3399774](reports/2025/3399774.md) Integer Overflow to Heap Overflow in DoH Response Handling — curl — - —  — Heap Overflow
+- [3395666](reports/2025/3395666.md) libcurl MQTT PUBLISH length overflow (heap overflow) — curl — low —  — Heap Overflow
+- [3404025](reports/2025/3404025.md) SOCKS5 Heap Buffer Overflow via Malicious HTTP Redirect with Oversized Hostname — curl — medium —  — Heap Overflow
+- [3444904](reports/2025/3444904.md) Heap Buffer Overflow in TFTP — curl — critical —  — Heap Overflow
+- [3466896](reports/2025/3466896.md) Heap Overflow in cURL AmigaOS Socket Implementation — curl — medium —  — Heap Overflow
+- [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
+- [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
+- [4164362](reports/2026/4164362.md) Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node — nodejs — medium —  — Heap Overflow
+- [3935469](reports/2026/3935469.md) OpenEXR heap overwrite in video poster worker — basecamp — high —  — Heap Overflow
+- [3939400](reports/2026/3939400.md) HEY PDF preview reaches Type3 glyph heap overwrite — basecamp — high —  — Heap Overflow
+
 ## Classic Buffer Overflow (58)
 
 - [2177925](reports/2024/2177925.md) Remote vulnerabilities in spp — playstation — high — $12,500 — Classic Buffer Overflow
@@ -11476,66 +11539,6 @@
 - [4099194](reports/2026/4099194.md) CVE-2026-107928: info leak uploading over WebSockets with GnuTLS — curl — low —  — Buffer Over-read
 - [3913007](reports/2026/3913007.md) SMTP header injection via C-escape `\r` in the recipient display name — nextcloud — none —  — Buffer Over-read
 - [3643157](reports/2026/3643157.md) Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs — mariadb — medium —  — Buffer Over-read
-
-## Heap Overflow (57)
-
-- [630462](reports/2019/630462.md) Heap overflow happen when receiving short length key from ssh server using ssh protocol 1 — putty_h1c — high — $3,645.90 — Heap Overflow
-- [237915](reports/2019/237915.md) PHP mbstring / Oniguruma multiple remote heap/stack corruptions — ibb — critical — $1,500 — Heap Overflow
-- [476179](reports/2020/476179.md) Buffer over-write in finfo_open with malformed magic file. — ibb — high — $1,500 — Heap Overflow
-- [476168](reports/2020/476168.md) Heap overflow in utf32be_mbc_to_code — ibb — critical — $1,500 — Heap Overflow
-- [295380](reports/2018/295380.md) heap-buffer-overflow in OP_R_BREAK — shopify-scripts — none — $800 — Heap Overflow
-- [248609](reports/2019/248609.md) PHP OpenSSL zif_openssl_seal() heap overflow (wild memcpy) — ibb — medium — $500 — Heap Overflow
-- [249786](reports/2018/249786.md) Отсутствие flood контроля в ИСТОРИЯХ вк — vkcom — low — $100 — Heap Overflow
-- [214449](reports/2017/214449.md) Content-Length restriction bypass to heap overflow in gip.rocks. — gratipay — high —  — Heap Overflow
-- [221251](reports/2017/221251.md) heap-buffer-overflow (read outside of buffer) in mrb_vm_exec() — shopify-scripts — high —  — Heap Overflow
-- [221788](reports/2017/221788.md) OOB write in BN_bn2dec() (CVE-2016-2182) — ibb — low —  — Heap Overflow
-- [221785](reports/2017/221785.md) OOB write in MDC2_Update() (CVE-2016-6303) — ibb — low —  — Heap Overflow
-- [232150](reports/2017/232150.md) heap-buffer-overflow (READ of size 11) in Perl 5.25.x — ibb — low —  — Heap Overflow
-- [207983](reports/2017/207983.md) read outside of buffer (heap buffer overflow) in S_regmatch - regexec.c:6057 — ibb — medium —  — Heap Overflow
-- [227762](reports/2017/227762.md) Heap Overflow in fiber_switch triggered from Fiber.transfer — shopify-scripts — high —  — Heap Overflow
-- [233440](reports/2017/233440.md) heap-buffer-overflow (READ of size 61) in Perl_re_intuit_start() — ibb — low —  — Heap Overflow
-- [240659](reports/2017/240659.md) heap-buffer-overflow (READ of size 1) in cpptoml::parser::consume_whitespace() — stellar — - —  — Heap Overflow
-- [259555](reports/2018/259555.md) heap-buffer-overflow (WRITE of size 8) in Perl_pp_reverse() — ibb — low —  — Heap Overflow
-- [337986](reports/2018/337986.md) CVE-2018-6797:  A crafted regular expression can cause a heap buffer write overflow in Perl 5 giving a remote attacker control over bytes written — ibb — high —  — Heap Overflow
-- [395531](reports/2018/395531.md) test report — kaspersky — medium —  — Heap Overflow
-- [384214](reports/2018/384214.md) heap-buffer-overflow (READ of size 48) in exif_read_data() — ibb — medium —  — Heap Overflow
-- [550696](reports/2019/550696.md) CVE-2019-5436: Heap Buffer Overflow at lib/tftp.c — curl — low —  — Heap Overflow
-- [510887](reports/2019/510887.md) [CVE-2018-18312] regcomp: heap-buffer-overflow write / reg_node overrun — ibb — critical —  — Heap Overflow
-- [510888](reports/2019/510888.md) [CVE-2018-18313] regcomp: heap-buffer-overflow read in S_grok_bslash_N — ibb — critical —  — Heap Overflow
-- [221163](reports/2019/221163.md) heap-buffer-overflow (read outside of buffer) in Sass::Prelexer::exactly<(char)92>(char const*) - libsass/src/lexer.hpp:92 — libsass — high —  — Heap Overflow
-- [482200](reports/2019/482200.md) puttygen: heap-buffer-overflow in mp_get_decimal() — putty_h1c — low —  — Heap Overflow
-- [751904](reports/2019/751904.md) Zomato Map server going out of memory while resizing map image — eternal — none —  — Heap Overflow
-- [335495](reports/2020/335495.md) Out of order TLS handshake / application data messages lead to segmentation fault — nodejs — high —  — Heap Overflow
-- [888986](reports/2020/888986.md) [CVE-2020-10543] Buffer overflow caused by a crafted regular expression — ibb — medium —  — Heap Overflow
-- [684603](reports/2020/684603.md) CVE-2019-5482: Heap buffer overflow in TFTP when using small blksize — curl — medium —  — Heap Overflow
-- [897606](reports/2020/897606.md) [3DS][SSL][SDK] Unchecked number of audio channels in Mobiclip SDK leads to RCE in eShop movie player — nintendo — none —  — Heap Overflow
-- [518097](reports/2021/518097.md) libcurl: SMTP end-of-response out-of-bounds read - CVE-2019-3823 — curl — high —  — Heap Overflow
-- [765664](reports/2021/765664.md) Heap Buffer Overflow (READ of size 1) in ourWriteOut — curl — low —  — Heap Overflow
-- [923240](reports/2021/923240.md) [3DS][StreetPass] Heap Overflow in Swapnote parser leads to userland StreetPass RCE — nintendo — none —  — Heap Overflow
-- [687887](reports/2021/687887.md) [3DS][StreetPass] Buffer Overflow in Super Mario Maker level decompression — nintendo — none —  — Heap Overflow
-- [1047086](reports/2021/1047086.md) Heap buffer overflow vulnerability while processing a malformed TIFF file. — ibb — high —  — Heap Overflow
-- [816637](reports/2021/816637.md) CVE-2020-10938-buffer overflow/out-of-bounds write in compress.c:HuffmanDecodeImage() — ibb — critical —  — Heap Overflow
-- [641240](reports/2021/641240.md) Basic Authentication Heap Overflow — ibb — high —  — Heap Overflow
-- [1434056](reports/2022/1434056.md) Buffer overflow in req_parsebody method in lua_request.c — ibb — high —  — Heap Overflow
-- [1511619](reports/2022/1511619.md) Read and write beyond bounds in mod_sed — ibb — high —  — Heap Overflow
-- [1350653](reports/2022/1350653.md) Remote kernel heap overflow — playstation — high —  — Heap Overflow
-- [1589847](reports/2022/1589847.md) Heap overflow via HTTP/2 PUSH_PROMISE — curl — low —  — Heap Overflow
-- [1940002](reports/2023/1940002.md) heap-buffer-overflow in gc_writebarrier_incremental — ruby — none —  — Heap Overflow
-- [2187833](reports/2023/2187833.md) CVE-2023-38545: socks5 heap buffer overflow — curl — high —  — Heap Overflow
-- [2298307](reports/2024/2298307.md) Buffer Overflow Vulnerability in WebSocket Handling — curl — high —  — Heap Overflow
-- [2974850](reports/2025/2974850.md) CVE-2025-0725: Heap overflow in curl with Content-Encoding gzip and old libz versions — ibb — low —  — Heap Overflow
-- [3094406](reports/2025/3094406.md) Heap‑based buffer overflow in curl -K <config_file> allows arbitrary write . — curl — high —  — Heap Overflow
-- [3229490](reports/2025/3229490.md) Heap Buffer Overflow in libcurl curl_slist_append via Unterminated String — curl — high —  — Heap Overflow
-- [3156384](reports/2025/3156384.md) Heap buffer overflow vulnerability in conncache.c: incorrect use of pointer arrays resulting in out-of-bounds memory writes. — curl — medium —  — Heap Overflow
-- [3399774](reports/2025/3399774.md) Integer Overflow to Heap Overflow in DoH Response Handling — curl — - —  — Heap Overflow
-- [3395666](reports/2025/3395666.md) libcurl MQTT PUBLISH length overflow (heap overflow) — curl — low —  — Heap Overflow
-- [3404025](reports/2025/3404025.md) SOCKS5 Heap Buffer Overflow via Malicious HTTP Redirect with Oversized Hostname — curl — medium —  — Heap Overflow
-- [3444904](reports/2025/3444904.md) Heap Buffer Overflow in TFTP — curl — critical —  — Heap Overflow
-- [3466896](reports/2025/3466896.md) Heap Overflow in cURL AmigaOS Socket Implementation — curl — medium —  — Heap Overflow
-- [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
-- [3938691](reports/2026/3938691.md) Image upload reaches TIFF/JPEG heap overwrite (potential RCE) — basecamp — critical —  — Heap Overflow
-- [4164362](reports/2026/4164362.md) Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node — nodejs — medium —  — Heap Overflow
-- [3935469](reports/2026/3935469.md) OpenEXR heap overwrite in video poster worker — basecamp — high —  — Heap Overflow
 
 ## Deserialization of Untrusted Data (49)
 
@@ -12941,6 +12944,14 @@
 - [3523349](reports/2026/3523349.md) Integer Underflow in src/var.c — curl — medium —  — Integer Underflow
 - [3781201](reports/2026/3781201.md) Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP — mariadb — medium —  — Integer Underflow
 
+## Improper Neutralization of HTTP Headers for Scripting Syntax (5)
+
+- [977851](reports/2020/977851.md) Cache poisoning via X-Forwarded-Host in www.shopify.com/partners/blog — shopify — low — $1,000 — Improper Neutralization of HTTP Headers for Scripting Syntax
+- [296632](reports/2018/296632.md) Audit log validation — weblate — none —  — Improper Neutralization of HTTP Headers for Scripting Syntax
+- [888176](reports/2021/888176.md) HTTP Host injection in redirect_to function — rails — - —  — Improper Neutralization of HTTP Headers for Scripting Syntax
+- [1623672](reports/2024/1623672.md) Host header injection leads to account takeover — enjin — high —  — Improper Neutralization of HTTP Headers for Scripting Syntax
+- [4248968](reports/2026/4248968.md) Client IP address spoofing via X-Forwarded-For in delivery — revive_adserver — none —  — Improper Neutralization of HTTP Headers for Scripting Syntax
+
 ## Unverified Password Change (5)
 
 - [242846](reports/2019/242846.md) Password Change not notified when changed from settings — starbucks — medium —  — Unverified Password Change
@@ -13017,13 +13028,6 @@
 - [1304490](reports/2021/1304490.md) i can join without user and pass in this website  https://argocd.upchieve.org/settings/accounts — upchieve — high —  — Reusing a Nonce, Key Pair in Encryption
 - [3330839](reports/2025/3330839.md) CVE-2025-10148: predictable WebSocket mask — curl — low —  — Reusing a Nonce, Key Pair in Encryption
 - [3751712](reports/2026/3751712.md) CVE-2026-9547: SSH improper host validation — curl — - —  — Reusing a Nonce, Key Pair in Encryption
-
-## Improper Neutralization of HTTP Headers for Scripting Syntax (4)
-
-- [977851](reports/2020/977851.md) Cache poisoning via X-Forwarded-Host in www.shopify.com/partners/blog — shopify — low — $1,000 — Improper Neutralization of HTTP Headers for Scripting Syntax
-- [296632](reports/2018/296632.md) Audit log validation — weblate — none —  — Improper Neutralization of HTTP Headers for Scripting Syntax
-- [888176](reports/2021/888176.md) HTTP Host injection in redirect_to function — rails — - —  — Improper Neutralization of HTTP Headers for Scripting Syntax
-- [1623672](reports/2024/1623672.md) Host header injection leads to account takeover — enjin — high —  — Improper Neutralization of HTTP Headers for Scripting Syntax
 
 ## Improper Neutralization of Escape, Meta, or Control Sequences (4)
 

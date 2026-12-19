@@ -1,75 +1,295 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 647
-- Conversations/threads: 486
+- Posts in this file: 666
+- Conversations/threads: 492
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
 
 
 ---
 
-## 2026-12-18 · Reply · @can1357 @fal congrats!!!
+## 2026-12-19 · Post · hmm... @rootxharsh? https://twitter.com/neembu_paani31/status/2133614278641152488
+
+
+### Post — @S1r1u5_ — 2026-12-19 03:15 UTC (2026-12-19 04:15 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134125523358118089
+- Metrics (at fetch): bookmark 3, impression 1723, like 33, quote 0, reply 1, repost 0
+
+> hmm... @rootxharsh? https://twitter.com/neembu_paani31/status/2133614278641152488
+
+**Links in post:** https://twitter.com/neembu_paani31/status/2133614278641152488
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1277424389730918400 — 2026-12-17 17:24 UTC (2026-12-17 18:24 WAT)
+    
+    - URL: https://x.com/1277424389730918400/status/2133614278641152488
+    - Metrics (at fetch): bookmark 2140, impression 1052426, like 33944, quote 72, reply 128, retweet 1192
+    
+    > best resume i’ve ever seen [pic.x.com/g27sJGsKQE]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZvfTcEWcAA9gTo.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-18 · Reply · @OfficialLoganK wow
 
 
 **Context — conversation root by another account:**
 
-#### Root post — @can1357 — 2026-12-18 00:26 UTC (2026-12-18 01:26 WAT)
+#### Root post — @OfficialLoganK — 2026-12-18 16:35 UTC (2026-12-18 17:35 WAT)
 
-- URL: https://x.com/can1357/status/2133720405705683306
-- Metrics (at fetch): bookmark 80, impression 13797, like 383, quote 3, reply 60, retweet 25
+- URL: https://x.com/OfficialLoganK/status/2133964274292982215
+- Metrics (at fetch): bookmark 1566, impression 931869, like 17859, quote 489, reply 1007, retweet 987
 
-> and for my first trick of the day 🎩 (1/n)
+> Introducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.
 >
-> you guys wanted neon &amp; 🐋 in one place, 
-> @fal wanted omp,
-> happy to report everyone got what they wanted!
->
-> https://pass.omp.sh https://twitter.com/stencil_labs/status/2133715892114698395
+> Available in the API, AI Studio, Antigravity, Gemini App, etc! [pic.x.com/14TqG9rg9y]
 
-**Links in post:** https://pass.omp.sh, https://twitter.com/stencil_labs/status/2133715892114698395
-
-**Quoted post** 2133715892114698395: not readable via the API (deleted, private, or withheld).
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1V4_3boAAxwnQ.png — no alt text provided by author
 
 
-### Post — @S1r1u5_ — 2026-12-18 03:50 UTC (2026-12-18 04:50 WAT)
+### Post — @S1r1u5_ — 2026-12-18 17:01 UTC (2026-12-18 18:01 WAT)
 
-- URL: https://x.com/S1r1u5_/status/2133771800471613667
-- Metrics (at fetch): bookmark 0, impression 176, like 1, quote 0, reply 0, retweet 0
+- URL: https://x.com/S1r1u5_/status/2133970917298769949
+- Metrics (at fetch): bookmark 0, impression 541, like 2, quote 0, reply 0, retweet 0
 
-> @can1357 @fal congrats!!!
+> @OfficialLoganK wow
 
 
 ---
 
-## 2026-12-18 · Post · 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741
+## 2026-12-18 · Thread · 🚨Patch Alert
 
 
-Tags (automatic): Memory corruption / native
+Tags (automatic): RCE, Memory corruption / native, AI-assisted hunting
 
 
-### Post — @S1r1u5_ — 2026-12-18 02:04 UTC (2026-12-18 03:04 WAT)
+### Post — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
 
-- URL: https://x.com/S1r1u5_/status/2133745242214187193
-- Metrics (at fetch): bookmark 5, impression 2430, like 26, quote 0, reply 1, retweet 0
+- URL: https://x.com/S1r1u5_/status/2133820970611962030
+- Metrics (at fetch): bookmark 95, impression 19790, like 274, quote 5, reply 18, retweet 27
 
-> 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741
+> 🚨Patch Alert
+>
+> JSON.parse to RCE: Exploiting Node.js 26 Across Next.js, Express, etc.
+>
+> We found this with Gemini Titanium during a red team. Anthropic independently reported the same bug, and unfortunately, Node.js released the advisory before we could finish disclosure.
+>
+> 1/🧵 [pic.x.com/352WSrbOIN]
 
-**Links in post:** https://twitter.com/liveoverflow/status/2133710600622731741
+**Media:**
+- photo: https://pbs.twimg.com/media/HZzUMBab0AEx_Wp.jpg — no alt text provided by author
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820974852366828
+- Metrics (at fetch): bookmark 5, impression 2675, like 16, quote 0, reply 1, retweet 1
+
+> 2/ CVE-2026-143945:
+>
+> First of all, if you're running Node.js 26, PLEASE PATCH ASAP.
+>
+> Upgrade to 26.15.1 or later and restart all affected processes. Node.js 22 and 24 are unaffected.
+>
+> Here's a quick guide to understanding your exposure.
+>
+> https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability [pic.x.com/YvStqUUXF3]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZzUuepaYAAM-mF.jpg — no alt text provided by author
+
+**Links in post:** https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability
+
+
+### Thread part 3 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820978040127863
+- Metrics (at fetch): bookmark 1, impression 1838, like 15, quote 0, reply 1, retweet 0
+
+> 3/ Some important context on exploitability: this isn't like React2Shell or NemesIIS.
+>
+> Our RCE chains required heap grooming and target-specific tuning, making exploitation at scale harder. However, deployments with similar builds and configurations could be vulnerable to the same exploit.
+>
+> We were able to exploit the vulnerable live servers we tested. Given how capable open/frontier models have become at V8 exploitation, I wouldn't rely on exploitation complexity as a defense.
+>
+> Please patch ASAP.
+
+
+### Thread part 4 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820981898879258
+- Metrics (at fetch): bookmark 1, impression 1632, like 10, quote 0, reply 2, retweet 0
+
+> 4/ How we found it:
+>
+> We map out our clients' dependencies during red teaming engagements. With early access to Gemini Titanium, we started looking for bugs in them.
+>
+> On Dec 12, @dr_brix dropped an RCE against a minimal Express app in our Slack.
+>
+> This is the hash I posted the other day:
+>
+> printf 'JsonParserDrBRIX\n' | shasum -a 256
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZzVbNUbkAAnLuH.jpg — no alt text provided by author
+
+
+### Thread part 5 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820984910377219
+- Metrics (at fetch): bookmark 3, impression 1236, like 10, quote 0, reply 1, retweet 0
+
+> 5/ Turns out JSON.parse() was broken because an upstream V8 patch from October 1 never made it into the affected Node.js releases. 🤦‍♂️
+>
+> A zero-day in Node.js, but not in upstream V8. 
+>
+> https://github.com/v8/v8/commit/c00d450dc6098c50b94569ec8ae8a5c0ca77cb7f
+
+**Links in post:** https://github.com/v8/v8/commit/c00d450dc6098c50b94569ec8ae8a5c0ca77cb7f
+
+
+### Thread part 6 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820987439489371
+- Metrics (at fetch): bookmark 0, impression 1063, like 7, quote 0, reply 1, retweet 0
+
+> 6/ Two days later, we used the same bug to reach our customer's crown jewels.
+>
+> We achieved unauthenticated RCE on a live Node.js server behind a reverse proxy and confirmed that several other customers were vulnerable too.
+
+
+### Thread part 7 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820991050846593
+- Metrics (at fetch): bookmark 3, impression 1044, like 10, quote 0, reply 1, retweet 0
+
+> 7/ We went on to reproduce RCE across Express, NestJS, Next.js and Apollo Server.
+>
+> Note, your application doesn't even need to explicitly call JSON.parse(). The framework might already be doing it for you.
+>
+> Here's what we've confirmed so far. [pic.x.com/ZStrlBP3WG]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZzWiiVbgAA8Jv7.jpg — no alt text provided by author
+
+
+### Thread part 8 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820995899379874
+- Metrics (at fetch): bookmark 0, impression 1259, like 3, quote 0, reply 1, retweet 0
+
+> 8/ We started coordinating with affected teams, including Node.js, and wanted to validate the impact across frameworks before going public.
+>
+> Meanwhile, Anthropic independently reported the same bug, and Node.js issued and security advisory.
+>
+> Unfortunately, this leaves many deployments exposed before the affected teams have had time to prepare, which is why we're putting out this emergency post.
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZzXp0jaQAAURTq.jpg — no alt text provided by author
+
+
+### Thread part 9 — @S1r1u5_ — 2026-12-18 07:05 UTC (2026-12-18 08:05 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133820998642471014
+- Metrics (at fetch): bookmark 2, impression 1204, like 6, quote 0, reply 0, retweet 0
+
+> Read more details about it here
+>
+> https://www.hacktron.ai/blog/node-json-parse-to-rce
+
+**Links in post:** https://www.hacktron.ai/blog/node-json-parse-to-rce
+
+
+### Thread part 10 — @S1r1u5_ — 2026-12-18 16:28 UTC (2026-12-18 17:28 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133962567550992856
+- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 1, repost 0
+
+> @portbuster1337 wow! did you got rce eventually?
+
+
+### Thread part 11 — @S1r1u5_ — 2026-12-18 16:37 UTC (2026-12-18 17:37 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133964851349520851
+- Metrics (at fetch): bookmark 0, impression 26, like 0, quote 0, reply 1, repost 0
+
+> @portbuster1337 yea, crazy, probably they thought its just DoS?
+
+
+---
+
+## 2026-12-18 · Reply · @AkshayNarisetti yo! congrats
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @AkshayNarisetti — 2026-12-17 16:58 UTC (2026-12-17 17:58 WAT)
+
+- URL: https://x.com/AkshayNarisetti/status/2133607658112667649
+- Metrics (at fetch): bookmark 431, impression 1831221, like 2912, quote 77, reply 209, repost 130
+
+> Pocket just crossed $200M in Annualized Run Rate.
+>
+> It took us 7 months to go from $1M → $100M. 
+> It only took us 4 months to get to $200M.
+>
+> There are now 600,000+ Pocket devices out in the world. [pic.x.com/oBC2Y2x1iR]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2133599468348186624/img/lzda6uhPvoxAlOaG.jpg — no alt text provided by author
+
+
+### Post — @S1r1u5_ — 2026-12-18 16:19 UTC (2026-12-18 17:19 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133960414228881657
+- Metrics (at fetch): bookmark 0, impression 183, like 1, quote 0, reply 0, repost 0
+
+> @AkshayNarisetti yo! congrats
+
+
+---
+
+## 2026-12-18 · Thread · about time we started taking s1r1us seriously [pic.x.com/2H0qjTfqbc] https://twitter.com/MattLenhard
+
+
+### Post — @S1r1u5_ — 2026-12-18 15:00 UTC (2026-12-18 16:00 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133940438679920961
+- Metrics (at fetch): bookmark 41, impression 6283, like 143, quote 1, reply 4, repost 5
+
+> about time we started taking s1r1us seriously [pic.x.com/2H0qjTfqbc] https://twitter.com/MattLenhard/status/2133591472360640745
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1Hg7-bUAAn_6o.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/MattLenhard/status/2133591472360640745
 
 **Quoted post (full text):**
 
-    #### Quoted post — @LiveOverflow — 2026-12-17 23:47 UTC (2026-12-18 00:47 WAT)
+    #### Quoted post — @MattLenhard — 2026-12-17 15:53 UTC (2026-12-17 16:53 WAT)
     
-    - URL: https://x.com/LiveOverflow/status/2133710600622731741
-    - Metrics (at fetch): bookmark 36, impression 26430, like 254, quote 3, reply 20, retweet 9
+    - URL: https://x.com/MattLenhard/status/2133591472360640745
+    - Metrics (at fetch): bookmark 115, impression 126833, like 537, quote 31, reply 90, retweet 30
     
-    > Hey @Cloudflare and @Hacker0x01, how do I report a Critical? I have a report ready leaking (sensitive) data from other users and cannot report it... [pic.x.com/Rfu9keSriI]
+    > Heard through the grapevine about a CISO at a publicly traded company who got fired because he was directly or indirectly (as an LP) invested in half of the company's cybersecurity tools.
     
-    **Media:**
-    - media `3_2133709701061697536` (details not returned by the API)
-    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-18 15:06 UTC (2026-12-18 16:06 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133941915729183134
+- Metrics (at fetch): bookmark 0, impression 161, like 0, quote 0, reply 0, repost 0
+
+> @MattLenhard yea!
 
 
 ---
@@ -218,6 +438,142 @@ Tags (automatic): Memory corruption / native, AI-assisted hunting
 - Metrics (at fetch): bookmark 0, impression 1463, like 9, quote 0, reply 0, retweet 0
 
 > @jimfutsu @LiveOverflow i think  even few hours is bad
+
+
+### Thread part 11 — @S1r1u5_ — 2026-12-18 14:34 UTC (2026-12-18 15:34 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133933904939860003
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, repost 0
+
+> @badlogicgames indeed!
+>
+> also, hi, big fan of earendil/pi
+
+
+---
+
+## 2026-12-18 · Reply · @dinodaizovi there are clubs for ciso investors, you need to be part of a certain class to even talk
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @dinodaizovi — 2026-12-18 12:21 UTC (2026-12-18 13:21 WAT)
+
+- URL: https://x.com/dinodaizovi/status/2133900509199077730
+- Metrics (at fetch): bookmark 17, impression 6336, like 90, quote 0, reply 12, repost 3
+
+> A CISO who is a member of a cybersecurity product investment syndicate is a huge red flag to me, personally. https://twitter.com/MattLenhard/status/2133591472360640745
+
+**Links in post:** https://twitter.com/MattLenhard/status/2133591472360640745
+
+**Quoted post (full text):**
+
+    #### Quoted post — @MattLenhard — 2026-12-17 15:53 UTC (2026-12-17 16:53 WAT)
+    
+    - URL: https://x.com/MattLenhard/status/2133591472360640745
+    - Metrics (at fetch): bookmark 115, impression 126833, like 537, quote 31, reply 90, retweet 30
+    
+    > Heard through the grapevine about a CISO at a publicly traded company who got fired because he was directly or indirectly (as an LP) invested in half of the company's cybersecurity tools.
+    
+
+
+### Post — @S1r1u5_ — 2026-12-18 12:25 UTC (2026-12-18 13:25 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133901464632533018
+- Metrics (at fetch): bookmark 0, impression 807, like 3, quote 0, reply 2, repost 0
+
+> @dinodaizovi there are clubs for ciso investors, you need to be part of a certain class to even talk to them
+
+
+---
+
+## 2026-12-18 · Thread · 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @S1r1u5_ — 2026-12-18 02:04 UTC (2026-12-18 03:04 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133745242214187193
+- Metrics (at fetch): bookmark 5, impression 2430, like 26, quote 0, reply 1, retweet 0
+
+> 👀👀👀 https://twitter.com/liveoverflow/status/2133710600622731741
+
+**Links in post:** https://twitter.com/liveoverflow/status/2133710600622731741
+
+**Quoted post (full text):**
+
+    #### Quoted post — @LiveOverflow — 2026-12-17 23:47 UTC (2026-12-18 00:47 WAT)
+    
+    - URL: https://x.com/LiveOverflow/status/2133710600622731741
+    - Metrics (at fetch): bookmark 36, impression 26430, like 254, quote 3, reply 20, retweet 9
+    
+    > Hey @Cloudflare and @Hacker0x01, how do I report a Critical? I have a report ready leaking (sensitive) data from other users and cannot report it... [pic.x.com/Rfu9keSriI]
+    
+    **Media:**
+    - media `3_2133709701061697536` (details not returned by the API)
+    
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-18 09:36 UTC (2026-12-18 10:36 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133858884947447894
+- Metrics (at fetch): bookmark 0, impression 69, like 0, quote 0, reply 1, retweet 0
+
+> @amiateapot https://x.com/s1r1u5_/status/2133597817180656121 https://twitter.com/s1r1u5_/status/2133597817180656121
+
+**Links in post:** https://x.com/s1r1u5_/status/2133597817180656121, https://twitter.com/s1r1u5_/status/2133597817180656121
+
+**Quoted post (full text):**
+
+    #### Quoted post — @S1r1u5_ — 2026-12-17 16:18 UTC (2026-12-17 17:18 WAT)
+    
+    - URL: https://x.com/S1r1u5_/status/2133597817180656121
+    - Metrics (at fetch): bookmark 236, impression 33415, like 590, quote 9, reply 19, retweet 62
+    
+    > On August 18, @LiveOverflow and I broke Cloudflare Workers' tenant isolation.
+    >
+    > Two vulnerabilities gave us access to other customers' memory, including Stripe secrets, internal Cloudflare API tokens, and deployment metadata.
+    >
+    > 1/🧵 [pic.x.com/3tf9hfEJJS]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZwNRkRbIAAbttQ.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-18 · Reply · @can1357 @fal congrats!!!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @can1357 — 2026-12-18 00:26 UTC (2026-12-18 01:26 WAT)
+
+- URL: https://x.com/can1357/status/2133720405705683306
+- Metrics (at fetch): bookmark 80, impression 13797, like 383, quote 3, reply 60, retweet 25
+
+> and for my first trick of the day 🎩 (1/n)
+>
+> you guys wanted neon &amp; 🐋 in one place, 
+> @fal wanted omp,
+> happy to report everyone got what they wanted!
+>
+> https://pass.omp.sh https://twitter.com/stencil_labs/status/2133715892114698395
+
+**Links in post:** https://pass.omp.sh, https://twitter.com/stencil_labs/status/2133715892114698395
+
+**Quoted post** 2133715892114698395: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @S1r1u5_ — 2026-12-18 03:50 UTC (2026-12-18 04:50 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2133771800471613667
+- Metrics (at fetch): bookmark 0, impression 176, like 1, quote 0, reply 0, retweet 0
+
+> @can1357 @fal congrats!!!
 
 
 ---

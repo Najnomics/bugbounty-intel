@@ -1,11 +1,77 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 176
-- Conversations/threads: 130
+- Posts in this file: 180
+- Conversations/threads: 132
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Thread · Parallel has kept a bug bounty program live since October 2025, with a maximum bounty of $250K.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-18 15:04 UTC (2026-12-18 16:04 WAT)
+
+- URL: https://x.com/immunefi/status/2133941405353701733
+- Metrics (at fetch): bookmark 11, impression 2724, like 36, quote 1, reply 4, retweet 2
+
+> Parallel has kept a bug bounty program live since October 2025, with a maximum bounty of $250K.
+>
+> Parallel's USDp reached $4M in circulation at its 2026 peak, on April 17, and the bug bounty program keeps researchers looking at it day after day, with 69 reports so far this year. [pic.x.com/RmLByKr7dR]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1IZlYbYAAA4qz.jpg — no alt text provided by author
+
+
+### Thread part 2 — @immunefi — 2026-12-18 15:04 UTC (2026-12-18 16:04 WAT)
+
+- URL: https://x.com/immunefi/status/2133941417387110530
+- Metrics (at fetch): bookmark 0, impression 368, like 1, quote 0, reply 0, retweet 0
+
+> Parallel's program: https://immunefi.com/bug-bounty/parallel/information/
+
+**Links in post:** https://immunefi.com/bug-bounty/parallel/information/
+
+
+---
+
+## 2026-12-18 · Thread · The Avalanche bug bounty is back on Immunefi.
+
+
+Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-18 13:33 UTC (2026-12-18 14:33 WAT)
+
+- URL: https://x.com/immunefi/status/2133918546128437538
+- Metrics (at fetch): bookmark 13, impression 3293, like 47, quote 2, reply 8, retweet 3
+
+> The Avalanche bug bounty is back on Immunefi.
+>
+> Ava Labs has reopened the @avax program, with rewards of up to $30,000.
+>
+> Scope: 28 assets across the Avalanche L1 and its smart contracts, including the ICM Contracts. New rules and impacts apply.
+>
+> The hunt is on ↓ [pic.x.com/FgxtO4XFdB]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ0znARaoAAqP8X.jpg — alt text: "Immunefi card: reopened Avalanche bug bounty, up to $30,000. A hooded researcher in a fur-lined snow parka stands in front of a dark mountain silhouette."
+
+
+### Thread part 2 — @immunefi — 2026-12-18 13:33 UTC (2026-12-18 14:33 WAT)
+
+- URL: https://x.com/immunefi/status/2133918558359003549
+- Metrics (at fetch): bookmark 0, impression 476, like 1, quote 0, reply 0, retweet 0
+
+> Start here: https://immunefi.com/bug-bounty/avalanche
+
+**Links in post:** https://immunefi.com/bug-bounty/avalanche
 
 
 ---

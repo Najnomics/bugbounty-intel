@@ -1,16 +1,40 @@
 # @depi_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 21
-- Conversations/threads: 16
+- Posts in this file: 24
+- Conversations/threads: 17
 - Oldest post captured: 2026-11-11
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
 
 
 ---
 
-## 2026-12-17 · Post · Supply chain hackers when they briefly step away from their terminals. (Surprisingly normal. Mostly.
+## 2026-12-18 · Thread · It's Friday evening. Happy holidays! 😰🎄 [pic.x.com/46LbnqxhlO]
+
+
+### Post — @depi_ — 2026-12-18 17:57 UTC (2026-12-18 18:57 WAT)
+
+- URL: https://x.com/depi_/status/2133985087498981630
+- Metrics (at fetch): bookmark 1, impression 348, like 5, quote 0, reply 1, retweet 2
+
+> It's Friday evening. Happy holidays! 😰🎄 [pic.x.com/46LbnqxhlO]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1wE2eWMAAy2f8.jpg — no alt text provided by author
+
+
+### Thread part 2 — @depi_ — 2026-12-18 18:00 UTC (2026-12-18 19:00 WAT)
+
+- URL: https://x.com/depi_/status/2133985845111669206
+- Metrics (at fetch): bookmark 0, impression 15, like 0, quote 0, reply 0, retweet 0
+
+> @vm00z 🤐
+
+
+---
+
+## 2026-12-17 · Thread · Supply chain hackers when they briefly step away from their terminals. (Surprisingly normal. Mostly.
 
 
 Tags (automatic): Dependency confusion / supply chain
@@ -29,6 +53,16 @@ Tags (automatic): Dependency confusion / supply chain
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HZv-uHfXsAE42mX.jpg — no alt text provided by author
+
+
+### Thread part 2 — @depi_ — 2026-12-18 11:03 UTC (2026-12-18 12:03 WAT)
+
+- URL: https://x.com/depi_/status/2133880948827598927
+- Metrics (at fetch): bookmark 0, impression 42, like 2, quote 0, reply 1, retweet 1
+
+> @Tedsig42 @0xLupin @0xMadder @idnamaa @carl_quivron @adrienf_ @_Worty @Endo42sh We were hoping someone would mention it so we could casually drop this here: https://depi.security/blog/20261111-backdooring-codex/ 🤭🩵
+
+**Links in post:** https://depi.security/blog/20261111-backdooring-codex/
 
 
 ---

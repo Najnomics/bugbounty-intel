@@ -1,11 +1,161 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 690
-- Conversations/threads: 591
+- Posts in this file: 695
+- Conversations/threads: 596
 - Oldest post captured: 2010-05-25
 - Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @sasan_ah [pic.x.com/TUAKtTm2DY]
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @sasan_ah — 2026-12-18 20:01 UTC (2026-12-18 21:01 WAT)
+
+- URL: https://x.com/sasan_ah/status/2134016259918373072
+- Metrics (at fetch): bookmark 0, impression 297, like 15, quote 1, reply 2, retweet 0
+
+> این بچه ها هم کم کم دارن آماده پرواز می‌شن🥲 [pic.x.com/6IYtztzklW] https://twitter.com/sasan_ah/status/2122641490442617072
+
+**Media:**
+- media `3_2134016022457864193` (details not returned by the API)
+- media `3_2134016242625265664` (details not returned by the API)
+
+**Links in post:** https://twitter.com/sasan_ah/status/2122641490442617072
+
+**Quoted post** 2122641490442617072: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @irsdl — 2026-12-18 22:12 UTC (2026-12-18 23:12 WAT)
+
+- URL: https://x.com/irsdl/status/2134049170411651310
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
+
+> @sasan_ah [pic.x.com/TUAKtTm2DY]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZ2qaRmXkAAoVW7.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-18 · Reply · @PortSwigger It has been broken for me since day 1 of this challenge (using US as the region). Burp 
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @PortSwigger — 2026-12-09 19:28 UTC (2026-12-09 20:28 WAT)
+
+- URL: https://x.com/PortSwigger/status/2130746321552167178
+- Metrics (at fetch): bookmark 3, impression 2948, like 23, quote 0, reply 4, retweet 1
+
+> Swigmas is coming soon. 🎁 [pic.x.com/u0oLNLoWck]
+
+**Media:**
+- media `13_2130746306595311616` (details not returned by the API)
+
+
+### Post — @irsdl — 2026-12-18 11:58 UTC (2026-12-18 12:58 WAT)
+
+- URL: https://x.com/irsdl/status/2133894785631191054
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> @PortSwigger It has been broken for me since day 1 of this challenge (using US as the region). Burp AT cannot even connect to its server. I am not the only one so you probably know that already. I have tried with 2 different licenses I have and both were the same.
+
+
+---
+
+## 2026-12-18 · Reply · @ellishlomo Oh I see, I didn't try the config changes to see if that would work. It needs to be usin
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ellishlomo — 2026-12-16 04:51 UTC (2026-12-16 05:51 WAT)
+
+- URL: https://x.com/ellishlomo/status/2133062427012960536
+- Metrics (at fetch): bookmark 56, impression 9123, like 61, quote 0, reply 3, repost 10
+
+> IIS Armageddon, the NemesIIS crew now patches the boxes it owns, a second request uses reflection (binding flags 40) to write -1 into the private static _useLegacyPathHandling in System.AppContextSwitches, so w3wp.exe drops the legacy path handling the "..." traversal depends on and nobody else gets in.
+>
+> The flip is memory only, so a hidden PowerShell loop re-checks every five minutes after any recycle, and your outside scan reports not vulnerable on a server that's already owned, which is why I'd hunt the guard and rebuild rather than kill it and reopen the hole:
+>
+> - nemesiis-local-guard user agent from the server's own IPs or 127.0.0.1
+> - URIs carrying _useLegacyPathHandling or AppContextSwitches
+> - hidden powershell.exe with NEMGUARD, NEMESIIS-EXEC or GzipStream
+> - NEMGUARD-<12 hex> and NEMGUARD-<12 hex>-PREFLIGHT mutexes
+> - C:\Windows\Temp\Chrome-2.exe
+
+
+### Post — @irsdl — 2026-12-18 10:57 UTC (2026-12-18 11:57 WAT)
+
+- URL: https://x.com/irsdl/status/2133879238679777775
+- Metrics (at fetch): bookmark 0, impression 19, like 0, quote 0, reply 0, retweet 0
+
+> @ellishlomo Oh I see, I didn't try the config changes to see if that would work. It needs to be using legacy path as even setting framework to higher than 4.6.2 in web config stopped it. The ..%20 worked on the original issue.
+
+
+---
+
+## 2026-12-18 · Reply · @_xpn_ But will that bring them more votes and create fake affordability hype in a few years?
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @_xpn_ — 2026-12-18 09:41 UTC (2026-12-18 10:41 WAT)
+
+- URL: https://x.com/_xpn_/status/2133860105661616212
+- Metrics (at fetch): bookmark 2, impression 2929, like 31, quote 0, reply 9, retweet 0
+
+> Honestly, with the shit hitting the CNI in the UK where we’re being warned to gather food and water.. why isn’t the UK gov pulling in the private sector to help the NCSC? Lots of us would volunteer our free time for sure! [pic.x.com/DMELbIJh7r]
+
+**Media:**
+- media `16_2133860098141261824` (details not returned by the API)
+
+
+### Post — @irsdl — 2026-12-18 10:29 UTC (2026-12-18 11:29 WAT)
+
+- URL: https://x.com/irsdl/status/2133872240206958657
+- Metrics (at fetch): bookmark 0, impression 288, like 0, quote 0, reply 0, retweet 0
+
+> @_xpn_ But will that bring them more votes and create fake affordability hype in a few years?
+> They could also get some fund for their bug bounty so they could pay those who are willing to report vulns even with a low price (include many hunters outside wealthy countires).
+
+
+---
+
+## 2026-12-18 · Reply · @pdiscoveryio People are talking about trusted sources but supplied chain attacks can also be a thin
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @pdiscoveryio — 2026-12-18 10:10 UTC (2026-12-18 11:10 WAT)
+
+- URL: https://x.com/pdiscoveryio/status/2133867507610267879
+- Metrics (at fetch): bookmark 13, impression 2182, like 21, quote 0, reply 4, retweet 3
+
+> We showed a few months ago how a poisoned open model can hijack an agent and steal your credentials.
+>
+> Now attackers are actually doing it on Hugging Face.
+>
+> https://x.com/MagNornsX/status/2133771310711066881 https://twitter.com/i/status/2107522665951227970
+
+**Links in post:** https://x.com/MagNornsX/status/2133771310711066881, https://twitter.com/i/status/2107522665951227970
+
+**Quoted post** 2107522665951227970: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @irsdl — 2026-12-18 10:17 UTC (2026-12-18 11:17 WAT)
+
+- URL: https://x.com/irsdl/status/2133869375392563231
+- Metrics (at fetch): bookmark 0, impression 224, like 0, quote 0, reply 0, retweet 0
+
+> @pdiscoveryio People are talking about trusted sources but supplied chain attacks can also be a thing when they are ablitrating a model.
+> +Do we trust to run a free closed-source hacktool on our machine without any isolation? I guess most of us might have done that when we were desperate :(
 
 
 ---

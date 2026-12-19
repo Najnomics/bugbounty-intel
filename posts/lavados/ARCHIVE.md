@@ -1,11 +1,35 @@
 # @lavados — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 95
-- Conversations/threads: 84
+- Posts in this file: 96
+- Conversations/threads: 85
 - Oldest post captured: 2014-06-13
 - Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Post · Coming to uASC '27 in Amsterdam on January 25-26? :)
+
+
+### Post — @lavados — 2026-12-18 18:03 UTC (2026-12-18 19:03 WAT)
+
+- URL: https://x.com/lavados/status/2133986432486154437
+- Metrics (at fetch): bookmark 1, impression 307, like 2, quote 0, reply 0, retweet 2
+
+> Coming to uASC '27 in Amsterdam on January 25-26? :)
+>
+> We're organizing the Microarchitecture Security Conference for the third time already!
+>
+> It's free to attend. Please register now at https://uasc.cc/
+>
+> #microarchitecture #security #conference #uasc27 [pic.x.com/7V9QkujNO3]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1xISDWgAEOr-Y.jpg — alt text: "Registration is open for uASC '27 in Amsterdam, January 25-26, 2027. Free to attend at uasc.cc. Photos from uASC 2026 in Leuven show a packed lecture hall and people chatting during a break."
+
+**Links in post:** https://uasc.cc/
 
 
 ---

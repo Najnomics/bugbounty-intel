@@ -134,3 +134,8 @@ _Auto-maintained from `harness/findings.jsonl`. 6 finding(s). Full verbatim post
 
 - **Response header injection research (PortSwigger, 2026-12-17):** bare `\n` header splitting in Firefox; `Link: <data:text/css…>` CSS injection (Firefox); `Clear-Site-Data` + `Set-Cookie` session fixation (Safari); `No-Vary-Search: params` turns reflected XSS stored in Chrome's disk cache; report-only CSP / Trusted Types / Connection-Allowlist reporting as data exfil; persistent NEL logger (max_age 2147483647 ≈ 68 years, success_fraction 1.0). [post + blog link](../posts/garethheyes/2026-12-17-2133562065881337993.md) · https://x.com/garethheyes/status/2133562065881337993 · [writeup](../writeups/garethheyes/portswigger-response-header-injection-2026-12-17.md).
 - DOM Invader HTML-attribute attack to find CSP gadgets: [post](../posts/garethheyes/2026-12-17-2133527670080045524.md). Frag CLI + agent skill, and Cloudflare Quick Tunnels support: [post](../posts/garethheyes/2026-12-17-2133590489299562888.md), [post](../posts/garethheyes/2026-12-17-2133687876055712109.md).
+
+
+## 2026-12-19 run additions
+
+- Non-technical reply.

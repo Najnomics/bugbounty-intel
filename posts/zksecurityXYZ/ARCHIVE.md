@@ -1,11 +1,92 @@
 # @zksecurityXYZ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 493
-- Conversations/threads: 402
+- Posts in this file: 497
+- Conversations/threads: 403
 - Oldest post captured: 2023-05-16
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Thread · We're releasing Leap 🐸
+
+
+Tags (automatic): ZK, Memory corruption / native, AI-assisted hunting
+
+
+### Post — @zksecurityXYZ — 2026-12-18 16:18 UTC (2026-12-18 17:18 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133960168845242863
+- Metrics (at fetch): bookmark 91, impression 9616, like 168, quote 8, reply 7, retweet 31
+
+> We're releasing Leap 🐸
+>
+> A fast toolchain for Lean4, written from scratch in Rust.
+>
+> Compatible with most Lean code today (4.35 + 4.36)
+>
+> Formally verified kernel.
+>
+> Moving at agent speed.
+> 1/4 [pic.x.com/yAkM2HVxX0]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZ1RKT1WUAAvx-T.jpg — no alt text provided by author
+
+
+### Thread part 2 — @zksecurityXYZ — 2026-12-18 16:18 UTC (2026-12-18 17:18 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133960172603343166
+- Metrics (at fetch): bookmark 5, impression 599, like 16, quote 0, reply 1, retweet 0
+
+> Leap is a drop-in replacement of lake!
+>
+> leap build compiles Mathlib 2x faster using half the memory (cold build; we're still slower on cache download + build)
+>
+> We're working hard to make these numbers better!
+> 2/4 [pic.x.com/lvMtF89lvr]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZ1S3InXEAA-OYx.jpg — no alt text provided by author
+
+
+### Thread part 3 — @zksecurityXYZ — 2026-12-18 16:18 UTC (2026-12-18 17:18 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133960175400714635
+- Metrics (at fetch): bookmark 3, impression 582, like 8, quote 0, reply 1, retweet 0
+
+> Leap's kernel is its crown jewel!
+>
+> 36k lines of Rust, verified in 1.5M lines of Lean
+> against Jeremy Chen's metalean typing rules.
+>
+> Typing has a model in set theory, extending Chen's proof.
+>
+> &gt;5x faster than other verified checkers
+> &gt;50x faster than the official Lean kernel
+>
+> 3/4 [pic.x.com/TjgAvbBnCp]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ1VhYxW0AARpvX.jpg — no alt text provided by author
+
+
+### Thread part 4 — @zksecurityXYZ — 2026-12-18 16:18 UTC (2026-12-18 17:18 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2133960178403852478
+- Metrics (at fetch): bookmark 7, impression 496, like 13, quote 0, reply 0, retweet 2
+
+> Leap will be @zksecurityXYZ's lab for scaling formal verification to the world of software 🌍
+>
+> We got a ton of weird ideas for innovating on what a Lean toolchain could do.
+>
+> And it's open source!
+> https://github.com/zksecurity/leap
+> 4/4
+
+**Links in post:** https://github.com/zksecurity/leap
 
 
 ---

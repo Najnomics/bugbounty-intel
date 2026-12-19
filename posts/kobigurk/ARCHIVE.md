@@ -1,11 +1,140 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 171
-- Conversations/threads: 150
+- Posts in this file: 176
+- Conversations/threads: 154
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Thread · @danrobinson @paradigm Super interesting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @danrobinson — 2026-12-18 22:56 UTC (2026-12-18 23:56 WAT)
+
+- URL: https://x.com/danrobinson/status/2134060291562561814
+- Metrics (at fetch): bookmark 760, impression 46599, like 626, quote 21, reply 34, retweet 56
+
+> New @paradigm research: Swarm Scaling Laws
+>
+> We've been studying how swarms perform on automated research problems
+>
+> We discovered more efficient ways to run swarms, built a new open-source automated research harness, and developed a scaling law for swarms
+>
+> 🧵 [pic.x.com/KHb59eUgUr]
+
+**Media:**
+- media `3_2134056296978739200` (details not returned by the API)
+
+
+### Post — @kobigurk — 2026-12-19 00:18 UTC (2026-12-19 01:18 WAT)
+
+- URL: https://x.com/kobigurk/status/2134080889000731125
+- Metrics (at fetch): bookmark 0, impression 283, like 0, quote 0, reply 1, retweet 0
+
+> @danrobinson @paradigm Super interesting
+>
+> Have you guys tried to compare to https://arxiv.org/html/2610.07447v1? They have a similar concept to relay that passes only the best scoring solution across parallel forks
+>
+> I’m not sure it flushes as deeply as you, so curious to hear
+
+**Links in post:** https://arxiv.org/html/2610.07447v1
+
+
+### Thread part 2 — @kobigurk — 2026-12-19 00:20 UTC (2026-12-19 01:20 WAT)
+
+- URL: https://x.com/kobigurk/status/2134081424781144395
+- Metrics (at fetch): bookmark 0, impression 114, like 0, quote 0, reply 1, retweet 0
+
+> @danrobinson @paradigm Ok maybe not fair calling them swarm scaling either, just a similar method of escaping the idea basins
+
+
+---
+
+## 2026-12-18 · Post · 😳
+
+
+### Post — @kobigurk — 2026-12-18 18:54 UTC (2026-12-18 19:54 WAT)
+
+- URL: https://x.com/kobigurk/status/2133999317308367181
+- Metrics (at fetch): bookmark 2, impression 1054, like 10, quote 0, reply 1, retweet 0
+
+> 😳
+>
+> @sys0ut is this you?? [pic.x.com/l3uqQIduZL]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ19EepWQAAhdmG.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-18 · Reply · @grittygrease Move to cartography
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @grittygrease — 2026-12-18 16:45 UTC (2026-12-18 17:45 WAT)
+
+- URL: https://x.com/grittygrease/status/2133966952196677865
+- Metrics (at fetch): bookmark 6, impression 5216, like 86, quote 1, reply 15, retweet 2
+
+> I'm expecting a calm and uneventful weekend leading into the holiday season with no cryptography news at all. :)
+
+
+### Post — @kobigurk — 2026-12-18 17:49 UTC (2026-12-18 18:49 WAT)
+
+- URL: https://x.com/kobigurk/status/2133983021225414708
+- Metrics (at fetch): bookmark 0, impression 131, like 1, quote 0, reply 0, retweet 0
+
+> @grittygrease Move to cartography
+
+
+---
+
+## 2026-12-18 · Post · Your agents are writing Lean pretty fast and then wait for ages to see if it works - this is what th
+
+
+Tags (automatic): ZK, AI-assisted hunting
+
+
+### Post — @kobigurk — 2026-12-18 17:45 UTC (2026-12-18 18:45 WAT)
+
+- URL: https://x.com/kobigurk/status/2133982116559892784
+- Metrics (at fetch): bookmark 8, impression 834, like 21, quote 0, reply 0, retweet 1
+
+> Your agents are writing Lean pretty fast and then wait for ages to see if it works - this is what this solves
+>
+> Autoresearch supercharged https://twitter.com/zksecurityxyz/status/2133960168845242863
+
+**Links in post:** https://twitter.com/zksecurityxyz/status/2133960168845242863
+
+**Quoted post (full text):**
+
+    #### Quoted post — @zksecurityXYZ — 2026-12-18 16:18 UTC (2026-12-18 17:18 WAT)
+    
+    - URL: https://x.com/zksecurityXYZ/status/2133960168845242863
+    - Metrics (at fetch): bookmark 91, impression 9616, like 168, quote 8, reply 7, retweet 31
+    
+    > We're releasing Leap 🐸
+    >
+    > A fast toolchain for Lean4, written from scratch in Rust.
+    >
+    > Compatible with most Lean code today (4.35 + 4.36)
+    >
+    > Formally verified kernel.
+    >
+    > Moving at agent speed.
+    > 1/4 [pic.x.com/yAkM2HVxX0]
+    
+    **Media:**
+    - animated_gif: https://pbs.twimg.com/tweet_video_thumb/HZ1RKT1WUAAvx-T.jpg — no alt text provided by author
+    
 
 
 ---

@@ -1,11 +1,34 @@
 # @0xvivekd — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 43
-- Conversations/threads: 25
+- Posts in this file: 44
+- Conversations/threads: 26
 - Oldest post captured: 2025-11-11
-- Newest post captured: 2026-12-10
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @thsottiaux No cyber restrictions for daybreak blue users
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @thsottiaux — 2026-12-18 19:31 UTC (2026-12-18 20:31 WAT)
+
+- URL: https://x.com/thsottiaux/status/2134008577266188647
+- Metrics (at fetch): bookmark 319, impression 967377, like 5716, quote 156, reply 5302, retweet 97
+
+> What would make your team or company insta switch to GPT-6.3 Astra?
+
+
+### Post — @0xvivekd — 2026-12-18 20:22 UTC (2026-12-18 21:22 WAT)
+
+- URL: https://x.com/0xvivekd/status/2134021600081334478
+- Metrics (at fetch): bookmark 0, impression 4073, like 21, quote 0, reply 0, retweet 0
+
+> @thsottiaux No cyber restrictions for daybreak blue users
 
 
 ---

@@ -43,3 +43,8 @@ _Auto-maintained from `harness/findings.jsonl`. 2 finding(s). Full verbatim post
 ## 2026-12-16 additions
 
 - Quoted/commented HackerOne Mermaid stored XSS #4266784 ($7k) — [`posts/zseano/2026-12-15-2132970406927904860.md`](../posts/zseano/2026-12-15-2132970406927904860.md); report [`hackerone/reports/2026/4266784.md`](../hackerone/reports/2026/4266784.md).
+
+
+## 2026-12-19 run additions
+
+- Commentary on HackerOne report-signal barrier (quoting LiveOverflow): [post](../posts/zseano/2026-12-18-2133836617085575582.md); UK tax agency breach news link: [post](../posts/zseano/2026-12-18-2134056075163013226.md) ([article](../writeups/zseano/therecord-british-tax-agency-hacked.md)).

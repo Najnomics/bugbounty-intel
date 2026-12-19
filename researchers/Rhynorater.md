@@ -68,3 +68,8 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 ## 2026-12-17 run additions
 
 - Gemini Titanium early-access testimony ("printed exploits… chaining together like 5 primitives"), no technique details — [post](../posts/Rhynorater/2026-12-16-2133247011868811485.md), [post](../posts/Rhynorater/2026-12-16-2133272736936210743.md). Cognition acquires Zellic + V12 — [post](../posts/Rhynorater/2026-12-16-2133276001933341077.md).
+
+
+## 2026-12-19 run additions
+
+- Codex/daybreak feedback to OpenAI: [post](../posts/Rhynorater/2026-12-18-2134012810736590899.md); other reply non-technical.

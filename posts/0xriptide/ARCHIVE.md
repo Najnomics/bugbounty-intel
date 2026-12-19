@@ -1,11 +1,45 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-18 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 244
-- Conversations/threads: 235
+- Posts in this file: 246
+- Conversations/threads: 236
 - Oldest post captured: 2014-07-21
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-18
+
+
+---
+
+## 2026-12-18 · Reply · @banteg based
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @banteg — 2026-12-18 07:55 UTC (2026-12-18 08:55 WAT)
+
+- URL: https://x.com/banteg/status/2133833599317152077
+- Metrics (at fetch): bookmark 135, impression 32722, like 510, quote 19, reply 22, retweet 39
+
+> on november 5 i reported a critical withdrawal bug in curve’s twocrypto. i found it while trying to formally verify the math.
+>
+> the affected pools couldn’t be upgraded, so we mitigated the bug by changing their parameters. i found no evidence that anyone lost funds to it.
+>
+> thanks to @newmichwill @heswithme @trooocher @agureevroman @wavey0x @dudesahn and @0xtutti for working through this with me.
+>
+> https://banteg.xyz/posts/twocrypto/
+
+**Media:**
+- media `3_2133833555021033473` (details not returned by the API)
+
+**Links in post:** https://banteg.xyz/posts/twocrypto/
+
+
+### Post — @0xriptide — 2026-12-18 09:10 UTC (2026-12-18 10:10 WAT)
+
+- URL: https://x.com/0xriptide/status/2133852438822060274
+- Metrics (at fetch): bookmark 0, impression 382, like 4, quote 0, reply 0, retweet 0
+
+> @banteg based
 
 
 ---
@@ -48,6 +82,14 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 - Metrics (at fetch): bookmark 0, impression 70, like 0, quote 0, reply 1, retweet 0
 
 > @TheBlockChainer that is where human expertise comes in
+
+
+### Thread part 4 — @0xriptide — 2026-12-18 07:48 UTC (2026-12-18 08:48 WAT)
+
+- URL: https://x.com/0xriptide/status/2133831846945534100
+- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 1, retweet 0
+
+> @TheBlockChainer i take notes, but time to hunt manually is limited now unfortunately
 
 
 ---

@@ -16,3 +16,8 @@ Compiled 23 Nov 2026 (WAT). Watched for the ZK / cryptography layer; full verbat
 ## 2026-12-13 run additions
 
 - First optimized zkGolf circuit results for non-native Poseidon and Baby Jubjub on BLS12-381/Flock ("practical though heavy" — migration-only), plus follow-up progress image. Bug class: ZK curve migration (BN254 deprecation). [post](../posts/kobigurk/2026-12-12-2131744906943021513.md), [repost](../posts/kobigurk/2026-12-12-2131745477246984512.md), [progress](../posts/kobigurk/2026-12-13-2131926127040168162.md). Takeaway: flag BN254-pinned verifiers; audit non-native field gadgets (limb range checks/carries) in migrated circuits.
+
+
+## 2026-12-19 run additions
+
+- Non-technical / commentary (Leap quote, Paradigm swarm scaling laws reply). Linked arXiv 2610.07447 saved: [arxiv](../writeups/kobigurk/arxiv-2610.07447.md).
