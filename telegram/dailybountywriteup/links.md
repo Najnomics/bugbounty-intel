@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13289**
+Total distinct URLs: **13299**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13295,3 +13295,13 @@ Total distinct URLs: **13289**
 | [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | P1 Critical Sensitive Information Disclosure Through AI Chatbot Prompt Injection | https://medium.com/@akashmotkar001/p1-critical-sensitive-information-disclosure-through-ai-chatbot-prompt-injection-83e233fdc56e |
 | [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | Introduction to Red Team \| VAPT \| Bug Bounty & Burp Suite \| Hackers & Pentests | https://medium.com/@shettydruthi07/introduction-to-red-team-vapt-bug-bounty-burp-suite-hackers-pentests-30157a78ab6b |
 | [15053](https://t.me/dailybountywriteup/15053) | 2026-12-18 10:59:18 | 30-Day Linux for Hackers Challenge | https://medium.com/@verylazytech/30-day-linux-for-hackers-challenge-step-by-step-guide-to-master-essential-skills-40988a5ab319 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | The 4-Letter Command Quietly Running the Entire Internet — Here’s the Keys | https://medium.com/@dntaskmehow/the-4-letter-command-quietly-running-the-entire-internet-heres-the-keys-b459b5c71dc3 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | Bypassing Cloudflare’s Challenge Page During a Pentest | https://medium.com/@abdulwasay.yousufzai/bypassing-cloudflares-challenge-page-during-pentesting-using-flaresolverr-with-ffuf-and-nuclei-0d14943eea33 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | LDAP Injection | https://samadhanshimple.medium.com/ldap-injection-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-d2267c918c93 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | How to Start Bug Bounty Hunting in 2027 | https://nitingavhane.medium.com/how-to-start-bug-bounty-hunting-in-2027-a-practical-roadmap-for-beginners-71d6625fc213 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | How to Start Bug Bounty Hunting | https://medium.com/@reblinecybersec/how-to-start-bug-bounty-hunting-a-practical-roadmap-4e8c300abf47 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | The Bounty Platform That Keeps Your Rejected Reports | https://meetcyber.net/the-bounty-platform-that-keeps-your-rejected-reports-433959988160 |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | Finding Hidden Assets | https://medium.com/@reblinecybersec/finding-hidden-assets-advanced-reconnaissance-techniques-3f813b6b7d9d |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | Subdomain Takeover | https://medium.com/@reblinecybersec/subdomain-takeover-discovery-validation-and-prevention-af5b0fe35cce |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | P2 Cross-User Sensitive Data Disclosure Through Insecure AI Chatbot Conversation Context Isolation | https://medium.com/@akashmotkar001/p2-cross-user-sensitive-data-disclosure-through-insecure-ai-chatbot-conversation-context-isolation-1bd5c5cec78a |
+| [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | Inside Drone Communications | https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/inside-drone-communications-understanding-how-drones-talk-and-where-security-weaknesses-can-hide-6a9827abaac8 |

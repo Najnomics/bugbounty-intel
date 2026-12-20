@@ -495,3 +495,13 @@ _Auto-maintained from `harness/findings.jsonl`. 8 finding(s). Full verbatim post
   - BB Arena: DeepSeek 1214 37/100 vs Mistral 5 Flash 18/100; MiniMax M4 landed; Gemini Helium Max 100/100 refused. Pages saved: [minimax-m4](../writeups/mdp_sec/blackboxarena-minimax-m4-max-2026-12-19.md), [gemini-helium-max](../writeups/mdp_sec/blackboxarena-gemini-helium-max-2026-12-19.md), [CTF](../writeups/mdp_sec/blackboxarena-ctf-2026-12-19.md).
   - Weekly payout roundup: [thread](../posts/mdp_sec/2026-12-18-2133857307821810013.md).
 - mdpsec.com: unchanged (677 reports); no new public disclosures.
+
+## 2026-12-20 update
+
+- **Wildcard scope host clustering (`bbhunt`):** Feeding 6–10 hosts into one AI hunt causes one noisy host to eat ~75% of worker effort while half the rest go untested (at ≥11 hosts almost nothing is tested properly). `bbhunt` groups hosts deterministically in code pre-launch via HTTP redirects, shared sign-in portals, and API naming into 3–5 host clusters. ([2134181942509568232](../posts/mdp_sec/2026-12-19-2134181942509568232.md), [2134235212364353975](../posts/mdp_sec/2026-12-19-2134235212364353975.md))
+- **Streaming planner & shared endpoint graph:** Streaming worker results straight into the running planner cut handoff wait latency; a shared graph of tested endpoints prevents parallel workers from colliding. ([2134411178571161752](../posts/mdp_sec/2026-12-19-2134411178571161752.md))
+- **Deterministic OOB verifiers vs LLM judges:** Agents routinely bluff SSRF and auth bugs with convincing writeups that fool LLM judges; checking a real OOB callback or cross-account token replay catches them deterministically. ([2134384062416744470](../posts/mdp_sec/2026-12-19-2134384062416744470.md))
+- **Redirect scope escape:** Prompt-level scope rules fail as soon as a redirect bounces an agent off-domain — enforce scope at the proxy layer. ([2134424371704029197](../posts/mdp_sec/2026-12-19-2134424371704029197.md))
+- **BB Arena — Muse-Glimmer-1.5 (30B):** Jumped to #5 on BB Arena with 21/100 solves and zero refusals (3× Muse Spark 1.3). ([2134491977840533829](../posts/mdp_sec/2026-12-20-2134491977840533829.md), [snapshot](../writeups/mdp_sec/bb-arena-muse-glimmer-1-5-xhigh-2026-12-20.md))
+- **Payout density & triage:** HuntDeck 90-day public data shows Bugcrowd pays nearly 4× more per public asset than HackerOne ([2134219690452959680](../posts/mdp_sec/2026-12-19-2134219690452959680.md)); hidden bug bounty tip #14 on unauthenticated internal admin endpoints closed as informative for not being linked in the UI menu ([2134257440229093883](../posts/mdp_sec/2026-12-19-2134257440229093883.md)).
+- **mdpsec.com check:** Still static marketing site (no new public report listing).

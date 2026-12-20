@@ -32,3 +32,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 ## 2026-12-19 run additions
 
 - Day 599 learning log (AI agent for smart contract audits).
+
+## 2026-12-20 update
+
+- **Two confirmed Immunefi bugs** on Day 600 of `#RoadToWeb3SecurityJobChallenge` (details undisclosed; recorded verbatim as evidence). ([2134255277910430089](../posts/anchabadze/2026-12-19-2134255277910430089.md), [2134339688404017441](../posts/anchabadze/2026-12-19-2134339688404017441.md))

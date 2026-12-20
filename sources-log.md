@@ -4,6 +4,13 @@ Everything consulted while building this knowledge base. **Consulted** dates are
 
 X data came from the public-read `x` MCP tools (`get_users_by_usernames`, `get_posts_by_ids`, `get_users_posts`, `search_posts_all`). Web pages were fetched or summarized via WebSearch / WebFetch. No posts were liked, reposted, or replied to.
 
+## 2026-12-20 (Africa/Lagos)
+
+- X full-archive search of all 88 watched researchers since 2026-12-19T05:00Z (+186 new daily posts across 155 root files; 1 linked BB Arena snapshot fetched into `writeups/mdp_sec/`); timeline backfill @mikio815 (`tl_mikio815`, 18 pages, +448 new posts -> 2,302 total in cursor, oldest 2024-11-07, cursor still open). `mdpsec.com` checked (unchanged static marketing site).
+- Telegram public web previews: @defendor_eng +4 messages (2480–2483: Gala bridge $647.57K, Panoptic V2 $59.4K, Gala/Fusionist attribution, EVAA TON $1.21M); @dailybountywriteup +1 message (15054, 10 links). Writeups fetched: +195 (3 live RSS + 192 Wayback), 48 failed, pending now 5,478 (@dailybountywriteup) and 0 (@defendor_eng).
+- HackerOne Hacktivity incremental: +3 disclosed reports (12,868 → 12,871; body 10,072, summary 2,799): #3957761 Basecamp Launchpad libwmf UAF, #3909099 phpBB MCP `topic_view` restricted forum read, #4145567 Weblate project-backup revision option injection RCE (CVSS 9.9). `h1_harness.py` added 13 entries to `harness/findings.jsonl` (3 new H1 + 10 Dec 19 KEVs).
+- CVE / Advisory incremental: cvelistV5 +338 → 450,610; NVD +8 → 450,204; OSV non-GHSA +6 → 24,505; CISA KEV 1,861 (unchanged); GHSA reviewed 38,660 (unchanged); Exploit-DB 47,182 (901 upstream edits); Linux kernel CNA 21,703; Project Zero blog 261; ZDI 17,693 indexed / 17,693 full text; repo advisories php-src 98 / electron 75 / wordpress-develop 73. Project layers (Zcash, Ethereum, Solana): no new advisories.
+
 ## 2026-12-19 (Africa/Lagos)
 
 - X full-archive search of all 88 watched researchers since 2026-12-18T05:40Z (+270 new daily posts in 168 root files; 11 linked writeups fetched in full); timeline backfill @mikio815 (`tl_mikio815`, 18 pages, +447 posts -> 2,109, oldest 2024-12-13, cursor still open). mdpsec.com checked (unchanged 677/153).

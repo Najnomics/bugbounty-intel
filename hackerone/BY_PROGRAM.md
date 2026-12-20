@@ -5577,7 +5577,7 @@
 - [1454359](reports/2022/1454359.md) Reflected Xss On https://vk.com/search — vkcom — medium — $500 — Cross-site Scripting (XSS) - Reflected
 - [1343528](reports/2022/1343528.md) Уязвимость в приложении для Android — vkcom — high — $3,000 — Improper Authentication - Generic
 
-## weblate (169)
+## weblate (170)
 
 - [223350](reports/2017/223350.md) Web server is vulnerable to Beast Attack — weblate — low —  — Cryptographic Issues - Generic
 - [225100](reports/2017/225100.md) CSRF to Connect third party Account — weblate — medium —  — Cross-Site Request Forgery (CSRF)
@@ -5748,6 +5748,7 @@
 - [4162843](reports/2026/4162843.md) Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"` — weblate — medium —  — Improper Access Control - Generic
 - [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
 - [4213266](reports/2026/4213266.md) Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config` — weblate — medium —  — Uncontrolled Resource Consumption
+- [4145567](reports/2026/4145567.md) Project backup revision option injection enables remote code execution as the Weblate service user — weblate — critical —  — OS Command Injection
 
 ## automattic (166)
 
@@ -9519,7 +9520,7 @@
 - [232320](reports/2022/232320.md) [doc.rt.informaticacloud.com] Reflected XSS via Stack Strace — informatica — high —  — Cross-site Scripting (XSS) - Reflected
 - [994612](reports/2022/994612.md) jira discloser information  — informatica — low —  — Information Disclosure
 
-## basecamp (65)
+## basecamp (66)
 
 - [982291](reports/2020/982291.md) HEY.com email stored XSS — basecamp — critical — $5,000 — Cross-site Scripting (XSS) - Stored
 - [1010132](reports/2020/1010132.md) Possible DOM XSS on app.hey.com — basecamp — high —  — Cross-site Scripting (XSS) - DOM
@@ -9586,6 +9587,7 @@
 - [3935469](reports/2026/3935469.md) OpenEXR heap overwrite in video poster worker — basecamp — high —  — Heap Overflow
 - [4215040](reports/2026/4215040.md) Client can make a member trash a whole project they have no access to (zero click) — basecamp — low —  — Cross-Site Request Forgery (CSRF)
 - [3939400](reports/2026/3939400.md) HEY PDF preview reaches Type3 glyph heap overwrite — basecamp — high —  — Heap Overflow
+- [3957761](reports/2026/3957761.md) Avatar upload reaches libwmf command-execution primitive — basecamp — high —  — Use After Free
 
 ## wakatime (64)
 
@@ -12973,6 +12975,16 @@
 - [1818172](reports/2023/1818172.md) reflected XSS in [www.equifax.com] — equifax — medium —  — Cross-site Scripting (XSS) - Reflected
 - [1818163](reports/2023/1818163.md) reflected XSS in [www.equifax.com] — equifax — medium —  — Cross-site Scripting (XSS) - Reflected
 
+## phpbb (7)
+
+- [587727](reports/2019/587727.md) CSS injection via BB code tag "█████" — phpbb — medium —  — Resource Injection
+- [1018568](reports/2020/1018568.md) Server Side Request Forgery in 'Jabber settings' in Admin Control Panel — phpbb — low —  — Server-Side Request Forgery (SSRF)
+- [2168002](reports/2023/2168002.md) Authenticated path traversal to Stored XSS and Denial-of-Service — phpbb — - —  — Cross-site Scripting (XSS) - Stored
+- [3608558](reports/2026/3608558.md) Blind POST SSRF via Web Push Notification Endpoint — phpbb — medium —  — Server-Side Request Forgery (SSRF)
+- [3606773](reports/2026/3606773.md) Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm) — phpbb — medium —  — Cross-site Scripting (XSS) - Stored
+- [3894647](reports/2026/3894647.md) Tokenless GET request releases held private messages and applies mailbox rules — phpbb — medium —  — Cross-Site Request Forgery (CSRF)
+- [3909099](reports/2026/3909099.md) MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums — phpbb — high —  — Improper Access Control - Generic
+
 ## endless_group (7)
 
 - [791893](reports/2020/791893.md) CVE-2017-8779 exploit on open rpcbind port could lead to remote DoS — endless_group — medium —  — Uncontrolled Resource Consumption
@@ -13104,15 +13116,6 @@
 - [481532](reports/2019/481532.md) heap-use-after-free (READ of size 8) in main() — putty_h1c — low —  — Use After Free
 - [482200](reports/2019/482200.md) puttygen: heap-buffer-overflow in mp_get_decimal() — putty_h1c — low —  — Heap Overflow
 - [484930](reports/2019/484930.md) puttygen: 160MB memory leak while trying to extract openssh public key from crafted key file — putty_h1c — low —  — Memory Corruption - Generic
-
-## phpbb (6)
-
-- [587727](reports/2019/587727.md) CSS injection via BB code tag "█████" — phpbb — medium —  — Resource Injection
-- [1018568](reports/2020/1018568.md) Server Side Request Forgery in 'Jabber settings' in Admin Control Panel — phpbb — low —  — Server-Side Request Forgery (SSRF)
-- [2168002](reports/2023/2168002.md) Authenticated path traversal to Stored XSS and Denial-of-Service — phpbb — - —  — Cross-site Scripting (XSS) - Stored
-- [3608558](reports/2026/3608558.md) Blind POST SSRF via Web Push Notification Endpoint — phpbb — medium —  — Server-Side Request Forgery (SSRF)
-- [3606773](reports/2026/3606773.md) Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm) — phpbb — medium —  — Cross-site Scripting (XSS) - Stored
-- [3894647](reports/2026/3894647.md) Tokenless GET request releases held private messages and applies mailbox rules — phpbb — medium —  — Cross-Site Request Forgery (CSRF)
 
 ## localizejs (6)
 

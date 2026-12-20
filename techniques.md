@@ -2,9 +2,17 @@
 
 High-level methodology, recon tips, and bug patterns pulled from the public sources in this repo. Each item is linked to its source. This is a workflow aid, not an exploit guide: reproduction steps and payloads stay in the original writeups.
 
-Last updated: 18 December 2026 (Africa/Lagos).
+Last updated: 20 December 2026 (Africa/Lagos).
 
 ---
+
+## 20 December 2026 (new)
+
+- **Deterministic wildcard host clustering + proxy scope enforcement + OOB verifiers (`bbhunt`):** Split wildcard scopes into 3–5 host clusters deterministically pre-launch (by redirect target, shared SSO, API namespace) so noisy hosts don't starve quiet ones; enforce scope at the proxy layer to stop redirect escapes; gate LLM agent SSRF/auth claims with deterministic OOB callbacks and cross-account token replay. Sources: [posts/mdp_sec/2026-12-19-2134181942509568232.md](posts/mdp_sec/2026-12-19-2134181942509568232.md), [2134384062416744470](posts/mdp_sec/2026-12-19-2134384062416744470.md), [2134424371704029197](posts/mdp_sec/2026-12-19-2134424371704029197.md), [harness note](harness/2026-12-20-bbhunt-clustering-oob-verifiers-weblate-rce-panoptic-evaa.md).
+- **Split race-condition discovery from deterministic exploitation:** Let models identify shared-state TOCTOU windows, then hand exploitation to a bounded deterministic concurrency script (HTTP/2 single-packet / synchronized async burst) instead of letting an LLM loop indefinitely on timing. Source: [posts/S1r1u5_/2026-12-19-2134297564740571547.md](posts/S1r1u5_/2026-12-19-2134297564740571547.md).
+- **VCS revision option injection → RCE (Weblate H1 #4145567, CVSS 9.9):** Pass leading `-` flags in git/VCS revision parameters to project-backup/sync endpoints lacking `--` terminators.
+- **DeFi collateral accounting underflow & LST deposit inflation (Panoptic V2 $59.4K, EVAA TON $1.21M):** Check post-settlement premium-delta subtractions for unchecked sign flips into fake collateral, and LST collateral deposit accounting for unit/share inflation. Sources: [telegram/defendor_eng/](telegram/defendor_eng/) (#2481, #2483).
+- **Auth0 open `/dbconnections/signup` 0-click ATO & RFC 3966 phone `;postd=` XSS:** Probe Auth0 tenants using email-OTP login for residual open `/dbconnections/signup`; test RFC 3966 phone parameters (`;postd=<script>...`) for unescaped reflection. Sources: [Auth0 writeup](writeups/telegram-dailybountywriteup/a7med.ctf-0click-account-take-over-via-auth0-3a39cbe080cc-251ad35b.md), [RFC 3966 writeup](writeups/telegram-dailybountywriteup/horamah.71-from-a-phone-number-tweak-to-total-account-takeover-how-an-rfc-3966-compliant-p-4adf9ff0.md).
 
 ## 18 December 2026 (new)
 

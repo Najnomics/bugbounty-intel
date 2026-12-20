@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12868 reports)
+# HackerOne disclosed reports by weakness (12871 reports)
 
 
 ## Unspecified (1285)
@@ -3238,7 +3238,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (726)
+## Improper Access Control - Generic (727)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3966,6 +3966,7 @@
 - [4250617](reports/2026/4250617.md) Cross-agency channels can be used in banner delivery rules — revive_adserver — low —  — Improper Access Control - Generic
 - [4322580](reports/2026/4322580.md) Managers without the delete items permission can delete trackers — revive_adserver — none —  — Improper Access Control - Generic
 - [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
+- [3909099](reports/2026/3909099.md) MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums — phpbb — high —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -10587,7 +10588,7 @@
 - [1584034](reports/2023/1584034.md) Clickjacking at open.rocket.chat — rocket_chat — medium —  — UI Redressing (Clickjacking)
 - [1031525](reports/2024/1031525.md) User Impersonation through sendMessage options — rocket_chat — medium —  — UI Redressing (Clickjacking)
 
-## Use After Free (93)
+## Use After Free (94)
 
 - [826026](reports/2020/826026.md) Use-After-Free In IPV6_2292PKTOPTIONS leading To Arbitrary Kernel R/W Primitives — playstation — high — $10,000 — Use After Free
 - [1441103](reports/2022/1441103.md) Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457) — playstation — high — $10,000 — Use After Free
@@ -10682,6 +10683,7 @@
 - [4265852](reports/2026/4265852.md) heap-use-after-free in HSTS cache save via reentrant HSTS write callback — curl — low —  — Use After Free
 - [4150886](reports/2026/4150886.md) HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body — nodejs — high —  — Use After Free
 - [4150891](reports/2026/4150891.md) HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write — nodejs — high —  — Use After Free
+- [3957761](reports/2026/3957761.md) Avatar upload reaches libwmf command-execution primitive — basecamp — high —  — Use After Free
 
 ## Improper Restriction of Authentication Attempts (89)
 
@@ -11292,7 +11294,7 @@
 - [4124486](reports/2026/4124486.md) RTSP ANNOUNCE/SET_PARAMETER upload with --use-ascii / CURLOPT_TRANSFERTEXT sends more body bytes than the declared Content-Length (incomplete fix of e — curl — low —  — CRLF Injection
 - [4123654](reports/2026/4123654.md) SCP upload with --crlf sends more bytes than the size declared to the server (same class curl refused for IMAP CVE-2026-87864 and RTSP) — curl — low —  — CRLF Injection
 
-## OS Command Injection (62)
+## OS Command Injection (63)
 
 - [455645](reports/2021/455645.md) Exposed Kubernetes API - RCE/Exposed Creds — snapchat — critical — $25,000 — OS Command Injection
 - [591295](reports/2019/591295.md) Potential pre-auth RCE on Twitter VPN — x — critical — $20,160 — OS Command Injection
@@ -11356,6 +11358,7 @@
 - [3874004](reports/2026/3874004.md)  Incomplete fix for CVE-2022-23915: Mercurial argument injection in HgRepository.get_file() leads to command execution — weblate — high —  — OS Command Injection
 - [3633123](reports/2026/3633123.md)  Incomplete Input Sanitization in CodeInterpreter install_packages Allows Command Injection via pip Flags — aws_vdp — high —  — OS Command Injection
 - [4077800](reports/2026/4077800.md) Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection in strands-agents/tools use_computer — RCE — aws_vdp — medium —  — OS Command Injection
+- [4145567](reports/2026/4145567.md) Project backup revision option injection enables remote code execution as the Weblate service user — weblate — critical —  — OS Command Injection
 
 ## Heap Overflow (58)
 

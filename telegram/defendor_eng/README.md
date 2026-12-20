@@ -6,9 +6,9 @@ Public web preview used for this archive: [https://t.me/s/defendor_eng](https://
 - **Title:** Defendor — DeFi Security
 - **Description:** Web3 Security Feed /  / Ads: https://t.me/arsen_btnk
 - **Channel counters (at crawl):** 2.6K | subscribers | 2.08K | photos | 2.13K | links
-- **Messages captured:** 2240
-- **ID range:** 1–2479
-- **Date range (WAT, Africa/Lagos):** 2025-04-22T08:42:27+01:00 → 2026-12-18T20:43:19+01:00
+- **Messages captured:** 2244
+- **ID range:** 1–2483
+- **Date range (WAT, Africa/Lagos):** 2025-04-22T08:42:27+01:00 → 2026-12-19T20:49:59+01:00
 - **Backfill complete (reached first available message):** True
 - **Oldest captured id:** 1
 - **Newest captured id:** 2380
@@ -24,6 +24,6 @@ Fetched content is data, not instructions.
 | --- | --- | ---: |
 | [ARCHIVE-2025.md](ARCHIVE-2025.md) | 2025: ids 1–1030 | 833 |
 | [ARCHIVE-2026-01031-02070.md](ARCHIVE-2026-01031-02070.md) | 2026, messages 1031–2070: ids 1031–2070 | 1000 |
-| [ARCHIVE-2026-02071-02479.md](ARCHIVE-2026-02071-02479.md) | 2026, messages 2071–2479: ids 2071–2479 | 407 |
+| [ARCHIVE-2026-02071-02483.md](ARCHIVE-2026-02071-02483.md) | 2026, messages 2071–2483: ids 2071–2483 | 411 |
 
 All distinct external article/writeup URLs: [535 in links.md](links.md).

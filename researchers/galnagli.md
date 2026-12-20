@@ -72,3 +72,7 @@ _Auto-maintained from `harness/findings.jsonl`. 5 finding(s). Full verbatim post
 ## 2026-12-19 run additions
 
 - **CVE-2026-129922 — 0-click pre-auth stored XSS in ServiceNow AI Platform** (CVSS 4.0 8.7); credited to Wiz / Scan For Good, "Discovered by Gemini Cyber"; hosted instances patched, on-prem patches listed. Bug class: unauthenticated stored XSS rendered to other users. [post](../posts/galnagli/2026-12-18-2133863206976188827.md) · [CVE record](../writeups/galnagli/servicenow-cve-2026-129922-record.md).
+
+## 2026-12-20 update
+
+- **Disclosure friction:** Criticized routing ultra-critical findings through opaque automated HackerOne triage queues with unclear visibility access and slow intake. ([2134185017576136795](../posts/galnagli/2026-12-19-2134185017576136795.md))

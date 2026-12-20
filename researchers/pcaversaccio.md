@@ -33,3 +33,7 @@ Index of captured posts and analysis (already-watched handle; index file created
 ## 2026-12-19 run additions
 
 - PQ account migration design for existing EOAs (EIP-7851/8141/8151, hybrid k1 AND leanSPHINCS): [post](../posts/pcaversaccio/2026-12-18-2133902101239738819.md); follow-up preferring simpler "bunker-mode EOAs": [post](../posts/pcaversaccio/2026-12-18-2133948011768140182.md). Linked [EIP PR 12932](../writeups/pcaversaccio/eip-pull-12932.md).
+
+## 2026-12-20 update
+
+- **Ethereum PQ migration complexity:** 5-post thread warning that post-quantum migration complexity is becoming a fundamental security risk for ordinary users, not merely an implementation detail. ([2134255990963138963](../posts/pcaversaccio/2026-12-19-2134255990963138963.md))
