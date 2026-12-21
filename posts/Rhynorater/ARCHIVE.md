@@ -1,11 +1,58 @@
 # @Rhynorater — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 465
-- Conversations/threads: 359
+- Posts in this file: 467
+- Conversations/threads: 360
 - Oldest post captured: 2017-06-13
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-19 · Thread · US Hackers got some work to do. Let's get after it https://twitter.com/USTechForce/status/2134000747
+
+
+### Post — @Rhynorater — 2026-12-19 15:08 UTC (2026-12-19 16:08 WAT)
+
+- URL: https://x.com/Rhynorater/status/2134304809456902549
+- Metrics (at fetch): bookmark 27, impression 7481, like 80, quote 0, reply 8, retweet 3
+
+> US Hackers got some work to do. Let's get after it https://twitter.com/USTechForce/status/2134000747498938702
+
+**Links in post:** https://twitter.com/USTechForce/status/2134000747498938702
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1998779058835042305 — 2026-12-18 19:00 UTC (2026-12-18 20:00 WAT)
+    
+    - URL: https://x.com/1998779058835042305/status/2134000747498938702
+    - Metrics (at fetch): bookmark 1330, impression 506750, like 2441, quote 163, reply 235, retweet 504
+    
+    > Tech Force is hiring hackers.
+    >
+    > No degree required. 
+    > @USWREMichael has a message for America's cyber engineers.
+    >
+    > Find vulnerabilities. Build next-gen defenses. Defend America.
+    >
+    > You in?
+    >
+    > Apply by Dec 28: https://www.usajobs.gov/job/895914700 [pic.x.com/79BHtjnu32]
+    
+    **Media:**
+    - media `13_2133706395455471617` (details not returned by the API)
+    
+    **Links in post:** https://www.usajobs.gov/job/895914700
+    
+
+
+### Thread part 2 — @Rhynorater — 2026-12-20 20:36 UTC (2026-12-20 21:36 WAT)
+
+- URL: https://x.com/Rhynorater/status/2134749899812110351
+- Metrics (at fetch): bookmark 0, impression 204, like 3, quote 1, reply 1, retweet 0
+
+> @Hogarth45_ Every job is remote if they want you enough
 
 
 ---

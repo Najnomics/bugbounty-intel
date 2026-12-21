@@ -4,6 +4,13 @@ Everything consulted while building this knowledge base. **Consulted** dates are
 
 X data came from the public-read `x` MCP tools (`get_users_by_usernames`, `get_posts_by_ids`, `get_users_posts`, `search_posts_all`). Web pages were fetched or summarized via WebSearch / WebFetch. No posts were liked, reposted, or replied to.
 
+## 2026-12-21 (Africa/Lagos)
+
+- X full-archive search of all 88 watched researchers since 2026-12-20T05:30Z (+197 new daily posts across 170 root files; 2 linked writeups fetched: `writeups/mdp_sec/bb-arena-why-not-benched-2026-12-21.md` and `writeups/zksecurityXYZ/zkao-cryptography-vulnerability-evals-2026-12-21.md`); timeline backfill @mikio815 (`tl_mikio815`, 15 pages, +366 new watched posts / 415 raw, oldest 2024-08-30, cursor **DONE**). `mdpsec.com` updated to 760 reports submitted / 160 critical findings.
+- Telegram public web previews: @defendor_eng +4 messages (2484–2487: Lavarage $260K post-mortem, B612 AI harness self-talk-out, Doge Token Bridge $2.08M, MYTH Vault $777K BNB Chain); @dailybountywriteup +1 message (15055, 9 links). Writeups fetched: +201 (5 live/RSS + 4 retries + 192 Wayback), 58 failed, pending now 5,228 (@dailybountywriteup) and 0 (@defendor_eng).
+- HackerOne Hacktivity incremental: +1 newly disclosed report (#3803830 Discourse MCP DNS rebinding, Critical 9.6) → 12,872 total (10,073 full body / 2,799 summary); `h1_build.py` and `h1_harness.py` updated.
+- CVE / Advisory incremental: cvelistV5 +356 new / 99 updated → 450,966 (max_dateUpdated 2026-12-21T05:00:17Z); NVD +518 new / 279 updated → 450,722 (max_lastModified 2026-12-20T23:27:24); OSV +7 → 24,512; CISA KEV unchanged (1,861, catalog 2026.12.18); GHSA unchanged (38,660); ExploitDB unchanged (47,182); Linux kernel CNA unchanged (21,703, head `581926d8`); ZDI unchanged (17,693); Project Zero blog_posts synced to 262 (0 new); repo-advisories unchanged (246); Zcash/Ethereum/Solana project advisories 0 new.
+
 ## 2026-12-20 (Africa/Lagos)
 
 - X full-archive search of all 88 watched researchers since 2026-12-19T05:00Z (+186 new daily posts across 155 root files; 1 linked BB Arena snapshot fetched into `writeups/mdp_sec/`); timeline backfill @mikio815 (`tl_mikio815`, 18 pages, +448 new posts -> 2,302 total in cursor, oldest 2024-11-07, cursor still open). `mdpsec.com` checked (unchanged static marketing site).

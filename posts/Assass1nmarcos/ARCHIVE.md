@@ -1,11 +1,68 @@
 # @Assass1nmarcos — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 151
-- Conversations/threads: 115
+- Posts in this file: 153
+- Conversations/threads: 117
 - Oldest post captured: 2018-11-24
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @TitsecOP @ThisIsDK999 https://t.co/jGIukHYmlP
+
+
+**Context — post being replied to:**
+
+#### Parent post — @TitsecOP — 2026-12-20 20:00 UTC (2026-12-20 21:00 WAT)
+
+- URL: https://x.com/TitsecOP/status/2134740775586152866
+- Metrics (at fetch): bookmark 0, impression 8, like 0, quote 0, reply 0, retweet 0
+
+> @Assass1nmarcos @ThisIsDK999 Titsec needs information
+
+
+### Post — @Assass1nmarcos — 2026-12-21 03:50 UTC (2026-12-21 04:50 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2134858932434669970
+- Metrics (at fetch): bookmark 0, impression 8, like 0, quote 0, reply 0, retweet 0
+
+> @TitsecOP @ThisIsDK999 https://t.co/jGIukHYmlP
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HaCK26NbUAEtz3u.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-21 · Reply · @bishtsec Teach me https://t.co/9EeUiVrrlj
+
+
+**Context — post being replied to:**
+
+#### Parent post — @bishtsec — 2026-12-20 19:00 UTC (2026-12-20 20:00 WAT)
+
+- URL: https://x.com/bishtsec/status/2134725574996402304
+- Metrics (at fetch): bookmark 16, impression 2079, like 98, quote 0, reply 5, retweet 0
+
+> 25+ high/critical bugs triaged this month....
+> Google paid me once more.... https://t.co/3gjhMr7aqo
+
+**Media:**
+- media `3_2134724995196891136` (details not returned by the API)
+- media `3_2134725277251239936` (details not returned by the API)
+
+
+### Post — @Assass1nmarcos — 2026-12-21 03:45 UTC (2026-12-21 04:45 WAT)
+
+- URL: https://x.com/Assass1nmarcos/status/2134857767295037514
+- Metrics (at fetch): bookmark 0, impression 73, like 3, quote 0, reply 1, retweet 0
+
+> @bishtsec Teach me https://t.co/9EeUiVrrlj
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HaCJzk1bAAAxG-k.jpg — no alt text provided by author
 
 
 ---
@@ -135,9 +192,9 @@ Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
 
 **Context — conversation root by another account:**
 
-#### Root post — @2039042944267628544 — 2026-12-15 12:20 UTC (2026-12-15 13:20 WAT)
+#### Root post — @bishtsec — 2026-12-15 12:20 UTC (2026-12-15 13:20 WAT)
 
-- URL: https://x.com/2039042944267628544/status/2132813043272999008
+- URL: https://x.com/bishtsec/status/2132813043272999008
 - Metrics (at fetch): bookmark 32, impression 4503, like 243, quote 0, reply 11, retweet 4
 
 > Stored XSS 🗯️

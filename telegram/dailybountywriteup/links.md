@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13299**
+Total distinct URLs: **13308**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13305,3 +13305,12 @@ Total distinct URLs: **13299**
 | [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | Subdomain Takeover | https://medium.com/@reblinecybersec/subdomain-takeover-discovery-validation-and-prevention-af5b0fe35cce |
 | [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | P2 Cross-User Sensitive Data Disclosure Through Insecure AI Chatbot Conversation Context Isolation | https://medium.com/@akashmotkar001/p2-cross-user-sensitive-data-disclosure-through-insecure-ai-chatbot-conversation-context-isolation-1bd5c5cec78a |
 | [15054](https://t.me/dailybountywriteup/15054) | 2026-12-19 10:36:00 | Inside Drone Communications | https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/inside-drone-communications-understanding-how-drones-talk-and-where-security-weaknesses-can-hide-6a9827abaac8 |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | How Five US Treasury Subdomains Were Taken Over for Three Dollars Each | https://medium.com/@l4zz3rj0d/how-five-us-treasury-subdomains-were-taken-over-for-three-dollars-each-c2b977db1638 |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | Why does every single one of your bugs turn out to be a duplicate? | https://medium.com/@viratavi1223/why-does-every-single-one-of-your-bugs-turn-out-to-be-a-duplicate-23c1d4324371 |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | From Zero to AI-Assisted Bug Bounty | https://medium.com/@rahultandale024/from-zero-to-ai-assisted-bug-bounty-my-2026-2027-research-journey-9cbfb5255389 |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | Docker For Hackers — What Docker Is and Why Hackers Should Use It — Part 1 | https://medium.com/@cybersecplayground/docker-for-hackers-what-docker-is-and-why-hackers-should-use-it-part-1-9035ef9202fa |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | Hooking React Native JS Code with Frida by Modifying the Hermes Engine | https://medium.com/@Ano_F_/hooking-react-native-js-code-with-frida-by-modifying-the-hermes-engine-2ab403492cde |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | Recon Automation | https://medium.com/@reblinecybersec/recon-automation-building-your-own-security-research-workflow-2dc4855f9209 |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | Server-Side Includes (SSI) Injection | https://samadhanshimple.medium.com/server-side-includes-ssi-injection-a-complete-guide-to-understanding-testing-and-preventing-it-427dfee2dfff |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | From Vulnerability Discovery to Responsible Disclosure | https://medium.com/@reblinecybersec/from-vulnerability-discovery-to-responsible-disclosure-13df3aa9e97b |
+| [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | OWASP Top 10 Explained With Real Attack Examples Every Tester Should Know | https://nitingavhane.medium.com/owasp-top-10-explained-with-real-attack-examples-every-tester-should-know-88571586d4e0 |

@@ -2,9 +2,17 @@
 
 High-level methodology, recon tips, and bug patterns pulled from the public sources in this repo. Each item is linked to its source. This is a workflow aid, not an exploit guide: reproduction steps and payloads stay in the original writeups.
 
-Last updated: 20 December 2026 (Africa/Lagos).
+Last updated: 21 December 2026 (Africa/Lagos).
 
 ---
+
+## 21 December 2026 (new)
+
+- **Unauthenticated & localhost DNS-rebound MCP servers:** Probe external hosts and default bridge ports (`3001`, `3000`, `8000`) for unauthenticated MCP JSON-RPC endpoints (`/mcp`, `/sse`, `/messages`) via `initialize` + `tools/list`; in source audits of localhost MCP HTTP transports, flag missing `Host`/`Origin` allowlists enabling DNS rebinding to server-held API keys (Discourse MCP H1 #3803830 Critical 9.6; CVE-2026-59726 ruflo MCP bridge CVSS 10.0). Sources: [posts/mdp_sec/2026-12-20-2134748475359412388.md](posts/mdp_sec/2026-12-20-2134748475359412388.md), [harness note](harness/2026-12-21-mcp-unauth-dns-rebinding-streaming-watchdog-crypto-evals-lending-regressions.md).
+- **Streaming LLM inter-chunk watchdog & end-of-stream sentinel (`bbhunt`):** Standard connect timeouts miss mid-generation SSE stalls (12m planner hang) and premature EOFs without end markers; enforce a 3-minute inter-byte idle watchdog and require the explicit stream-end marker before accepting an agent turn. Source: [posts/mdp_sec/2026-12-20-2134544331596083581.md](posts/mdp_sec/2026-12-20-2134544331596083581.md).
+- **Selective per-target playbook injection & empirical refusal routing:** Keep bug-class guides short and inject only guides matching the active target's tech stack; keep stock weights for standard web/appsec hunting (0 hard refusals across 260 live hunts / 2.58M rows) and reserve abliterated fallbacks for verified refusal domains (captcha bypasses, click/ad fraud). Sources: [posts/mdp_sec/2026-12-20-2134756962151887215.md](posts/mdp_sec/2026-12-20-2134756962151887215.md), [2134783577225392619](posts/mdp_sec/2026-12-20-2134783577225392619.md), [2134788194856292717](posts/mdp_sec/2026-12-20-2134788194856292717.md).
+- **Low-cost multi-model ensembling for ZK & cryptography audits:** On zkao's 50-bug cryptography benchmark (ZK circuits, MPC, signatures, encryption, side channels, PQ), Mistral 5 Flash hit 33/50 ($41.51, tying Grok 4.6 at $354.55) and Mistral 5 Nano hit 31/50 ($37.92) with a 33% vs 13% lead on side channels/PQ/privacy and 1 unique bug; ensembling cheap diverse models boosts recall to 84% (42/50). Sources: [posts/zksecurityXYZ/2026-12-20-2134791428299440390.md](posts/zksecurityXYZ/2026-12-20-2134791428299440390.md), [zkao evals](writeups/zksecurityXYZ/zkao-cryptography-vulnerability-evals-2026-12-21.md).
+- **Cross-chain DeFi lending regressions + React Native Hermes hooking:** Replay historical EVM lending-pool bugs (e.g., Silo Finance $100k → EVAA TON $1.21M) on non-EVM ports; for React Native mobile targets, patch the Hermes engine with Frida to hook compiled JS bytecode directly. Sources: [posts/kankodu/2026-12-20-2134565118860218377.md](posts/kankodu/2026-12-20-2134565118860218377.md), [Hermes Frida writeup](writeups/telegram-dailybountywriteup/ano_f_-hooking-react-native-js-code-with-frida-by-modifying-the-hermes-engine-2ab403492cde-e41ade90.md).
 
 ## 20 December 2026 (new)
 

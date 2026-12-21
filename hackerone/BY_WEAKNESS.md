@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12871 reports)
+# HackerOne disclosed reports by weakness (12872 reports)
 
 
 ## Unspecified (1285)
@@ -4688,7 +4688,7 @@
 - [3829030](reports/2026/3829030.md) Debug Deep Link Abuse Allows Repeated Forced Logout and Application Disruption — yelp — low —  — Violation of Secure Design Principles
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
 
-## Improper Authentication - Generic (678)
+## Improper Authentication - Generic (679)
 
 - [1328546](reports/2022/1328546.md) Incorrect authorization to the intelbot service leading to ticket information — tiktok — critical — $15,000 — Improper Authentication - Generic
 - [976603](reports/2021/976603.md) Ability to DOS any organization's SSO and open up the door to account takeovers — superhuman — high — $10,500 — Improper Authentication - Generic
@@ -5368,6 +5368,7 @@
 - [3883762](reports/2026/3883762.md) DNS rebinding vulnerability allows browser-based control of database management tools — ibm — critical —  — Improper Authentication - Generic
 - [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
 - [3896425](reports/2026/3896425.md) TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication — nodejs — high —  — Improper Authentication - Generic
+- [3803830](reports/2026/3803830.md) DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges — discourse — critical —  — Improper Authentication - Generic
 
 ## Cross-site Scripting (XSS) - Reflected (527)
 

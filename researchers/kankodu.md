@@ -50,3 +50,7 @@ _Auto-maintained from `harness/findings.jsonl`. 2 finding(s). Full verbatim post
 
 - **Lending-protocol rounding CTF (live until 25 Nov 2026)** — https://x.com/kankodu/status/2123077748591849882 — [`posts/kankodu/2026-11-18-2123077748591849882.md`](../posts/kankodu/2026-11-18-2123077748591849882.md); README [`writeups/kankodu/lending-protocol-ctf-README.md`](../writeups/kankodu/lending-protocol-ctf-README.md).
   - Bug class: 1-wei rounding in favour of the user in a long-lived pool; lesson: dust-level rounding is dismissed as a known issue unless weaponised (single tx, flash loan, amplification loop) into real profit.
+
+### 2026-12-21 — EVAA Main Pool $1.21M exploit shares root cause with 2023 Silo Finance $100k bug
+- **Post ([2134565118860218377](../posts/kankodu/2026-12-20-2134565118860218377.md)):** Notes that the Dec 19, 2026 EVAA Main Pool $1.21M exploit on TON had the exact same root cause as his $100k Silo Finance bug from 2023 (`1669833829203476480`).
+- **Takeaway:** Classic EVM lending-pool vulnerabilities systematically recur in non-EVM ports (TON/Move/Solana); replay historical DeFi lending regression checks on every new lending deployment.

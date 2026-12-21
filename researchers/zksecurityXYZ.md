@@ -74,3 +74,7 @@ _No single post in this capture describes a specific vulnerability in enough det
 ## 2026-12-19 run additions
 
 - Released **Leap**, a Rust Lean4 toolchain (lake drop-in, verified kernel), open source: [thread](../posts/zksecurityXYZ/2026-12-18-2133960168845242863.md) · [GitHub README](../writeups/zksecurityXYZ/zksecurity-leap-lean4-toolchain-github.md).
+
+### 2026-12-21 — Mistral 5 Flash & Nano Cryptography Vulnerability Evals (50 real bugs)
+- **Thread ([2134791428299440390](../posts/zksecurityXYZ/2026-12-20-2134791428299440390.md)) & Writeup ([zkao-cryptography-vulnerability-evals-2026-12-21.md](../writeups/zksecurityXYZ/zkao-cryptography-vulnerability-evals-2026-12-21.md)):** Benchmarked Mistral 5 Flash (33/50 bugs, $41.51 for 3 epochs, tying Grok 4.6 at $354.55; 62% ZK, 73% signatures, 86% encryption) and Mistral 5 Nano (31/50, $37.92, 1 unique bug, 33% vs 13% lead in side channels/PQ/privacy).
+- **Takeaway:** Low-cost diverse model ensembles (DeepSeek V4.1 Flash + Mistral 5 Flash + Mistral 5 Nano) maximize cryptography/ZK audit recall per dollar.

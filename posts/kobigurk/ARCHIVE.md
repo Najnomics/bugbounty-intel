@@ -1,11 +1,64 @@
 # @kobigurk — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 176
-- Conversations/threads: 154
+- Posts in this file: 179
+- Conversations/threads: 157
 - Oldest post captured: 2014-01-16
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Reply · @wolfram’s computationally bounded observers for physics :: arithmetic tensor geometry for number th
+
+
+### Post — @kobigurk — 2026-12-20 23:26 UTC (2026-12-21 00:26 WAT)
+
+- URL: https://x.com/kobigurk/status/2134792661894897703
+- Metrics (at fetch): bookmark 0, impression 329, like 1, quote 0, reply 0, retweet 0
+
+> @wolfram’s computationally bounded observers for physics :: arithmetic tensor geometry for number theory?
+
+
+---
+
+## 2026-12-20 · Reply · @nico_mnbl Weights!
+
+
+**Context — post being replied to:**
+
+#### Parent post — @nico_mnbl — 2026-12-20 08:02 UTC (2026-12-20 09:02 WAT)
+
+- URL: https://x.com/nico_mnbl/status/2134560010382545405
+- Metrics (at fetch): bookmark 0, impression 200, like 1, quote 0, reply 1, retweet 0
+
+> @kobigurk what's spice for?
+
+
+### Post — @kobigurk — 2026-12-20 13:32 UTC (2026-12-20 14:32 WAT)
+
+- URL: https://x.com/kobigurk/status/2134642980892086383
+- Metrics (at fetch): bookmark 0, impression 113, like 2, quote 0, reply 0, retweet 0
+
+> @nico_mnbl Weights!
+>
+> He who controls the spice controls the universe
+
+
+---
+
+## 2026-12-20 · Post · more compute -&gt; we require more vespene gas
+
+
+### Post — @kobigurk — 2026-12-20 04:01 UTC (2026-12-20 05:01 WAT)
+
+- URL: https://x.com/kobigurk/status/2134499363346948126
+- Metrics (at fetch): bookmark 0, impression 406, like 6, quote 0, reply 2, retweet 0
+
+> more compute -&gt; we require more vespene gas
+>
+> more tokens -&gt; not enough mana
 
 
 ---

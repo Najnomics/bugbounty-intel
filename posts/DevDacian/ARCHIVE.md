@@ -1,11 +1,75 @@
 # @DevDacian — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 465
-- Conversations/threads: 405
+- Posts in this file: 467
+- Conversations/threads: 407
 - Oldest post captured: 2023-02-23
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Post · KYC is boomer; subsequent generations must use zk-based systems for certification of identity withou
+
+
+Tags (automatic): ZK
+
+
+### Post — @DevDacian — 2026-12-20 10:56 UTC (2026-12-20 11:56 WAT)
+
+- URL: https://x.com/DevDacian/status/2134603885209878904
+- Metrics (at fetch): bookmark 2, impression 1016, like 26, quote 0, reply 1, retweet 1
+
+> KYC is boomer; subsequent generations must use zk-based systems for certification of identity without creating huge honeypots for hackers to steal.
+>
+> We're in phase of waiting for old people to die so they can be replaced by new blood who have better understanding of modern world.
+
+
+---
+
+## 2026-12-19 · Post · tl;dr - Our models discovered new algorithms/optimizations which improve AI training without additio
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @DevDacian — 2026-12-19 12:38 UTC (2026-12-19 13:38 WAT)
+
+- URL: https://x.com/DevDacian/status/2134267122390090238
+- Metrics (at fetch): bookmark 4, impression 1050, like 30, quote 0, reply 1, retweet 0
+
+> tl;dr - Our models discovered new algorithms/optimizations which improve AI training without additional hardware requirements, so we're preventing the world from using our models to make the same discoveries.
+>
+> Keeping you in the dark keeps you safe 🫡 https://t.co/oeMMHq7Quu
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+    
+    - URL: https://x.com/2118413905093607424/status/2134118897267728668
+    - Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+    
+    > We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+    >
+    > Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+    >
+    > I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+    >
+    > In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+    >
+    > If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+    >
+    > To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+    >
+    > Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+    >
+    > In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+    >
+    > I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+    **Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
 
 
 ---

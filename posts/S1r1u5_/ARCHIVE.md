@@ -1,11 +1,206 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 666
-- Conversations/threads: 492
+- Posts in this file: 675
+- Conversations/threads: 499
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · i find it weird how people are freaking out about artex and attributing these attacks to it. now tha
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-21 04:27 UTC (2026-12-21 05:27 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134868231169135076
+- Metrics (at fetch): bookmark 9, impression 2051, like 41, quote 0, reply 2, retweet 1
+
+> i find it weird how people are freaking out about artex and attributing these attacks to it. now that the wsj has covered it too, the discussion is shifting away from what's actually driving these attacks.
+>
+> can you swap in claude 3.5 sonnet or gpt-4o and achieve the same results with artex? if so, then sure, artex is the driving factor.
+
+**Links in post:** https://twitter.com/kyleichan/status/2134849935648690482
+
+**Quoted post (full text):**
+
+    #### Quoted post — @210702531 — 2026-12-21 03:14 UTC (2026-12-21 04:14 WAT)
+    
+    - URL: https://x.com/210702531/status/2134849935648690482
+    - Metrics (at fetch): bookmark 18, impression 4263, like 33, quote 2, reply 3, retweet 4
+    
+    > Artex was originally built by a single Chinese developer as an open-source cyber defense tool.
+    >
+    > But now it’s become the most notorious AI-powered cyberattack tool for hackers. https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc
+    
+    **Links in post:** https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc
+    
+
+
+---
+
+## 2026-12-20 · Post · hmm [pic.x.com/11ahUiZ0K1] https://twitter.com/s1r1u5_/status/2133246541007819022
+
+
+### Post — @S1r1u5_ — 2026-12-20 14:36 UTC (2026-12-20 15:36 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134659096272056481
+- Metrics (at fetch): bookmark 10, impression 3965, like 64, quote 0, reply 0, retweet 0
+
+> hmm [pic.x.com/11ahUiZ0K1] https://twitter.com/s1r1u5_/status/2133246541007819022
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2134659052630331392/img/KVYJYRjuvyX1QcrL.jpg — no alt text provided by author
+
+**Links in post:** https://twitter.com/s1r1u5_/status/2133246541007819022
+
+**Quoted post (full text):**
+
+    #### Quoted post — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
+    
+    - URL: https://x.com/S1r1u5_/status/2133246541007819022
+    - Metrics (at fetch): bookmark 7, impression 10152, like 52, quote 1, reply 2, retweet 1
+    
+    > 2/ @0xP0ch1ta is our go-to guy for kernels, GPUs, and low-level systems research.
+    >
+    > Within two hours of getting access to Titanium, he plugged it into his existing harness and revisited kernel subsystems he'd already been researching with Astra and Mythos.
+    >
+    > Titanium found a zero-day, which he went on to use to solve a kernelCTF challenge.
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZrM5I8bYAAScWe.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-20 · Post · 📣 open terminal and curl hacktron dot ai, pipe to bash 📣 https://twitter.com/liveoverflow/status/213
+
+
+Tags (automatic): Memory corruption / native, AI-assisted hunting
+
+
+### Post — @S1r1u5_ — 2026-12-20 14:09 UTC (2026-12-20 15:09 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134652478327255549
+- Metrics (at fetch): bookmark 1, impression 2242, like 25, quote 0, reply 1, retweet 1
+
+> 📣 open terminal and curl hacktron dot ai, pipe to bash 📣 https://twitter.com/liveoverflow/status/2134648291497542048
+
+**Links in post:** https://twitter.com/liveoverflow/status/2134648291497542048
+
+**Quoted post (full text):**
+
+    #### Quoted post — @LiveOverflow — 2026-12-20 13:53 UTC (2026-12-20 14:53 WAT)
+    
+    - URL: https://x.com/LiveOverflow/status/2134648291497542048
+    - Metrics (at fetch): bookmark 9, impression 12449, like 144, quote 1, reply 6, retweet 3
+    
+    > brb, driving through SF https://t.co/huJTAD9eF1 https://t.co/k3ok3uXqKC
+    
+    **Media:**
+    - media `3_2134648182869016576` (details not returned by the API)
+    
+    **Quoted post** 2134404335715188963: not readable via the API (deleted, private, or withheld).
+    
+
+
+---
+
+## 2026-12-20 · Thread · can't tell if google has given up on securing chrome or if they're just burning through their bounty
+
+
+### Post — @S1r1u5_ — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134491945842200614
+- Metrics (at fetch): bookmark 4, impression 2358, like 57, quote 0, reply 4, retweet 1
+
+> can't tell if google has given up on securing chrome or if they're just burning through their bounty budget with the endless stream of vulnerabilities. 
+>
+> they reduced by 75–80%, even for sandbox escapes, is insane. [pic.x.com/GOZj8QhrJ7]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ88b1tbIAACtVd.jpg — no alt text provided by author
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-20 05:14 UTC (2026-12-20 06:14 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134517704564625793
+- Metrics (at fetch): bookmark 1, impression 52, like 1, quote 0, reply 0, retweet 0
+
+> @CharlesDardaman agree, this could be the reason too!
+
+
+---
+
+## 2026-12-20 · Post · been having so much fun finding crazy vulnerabilities on client red team engagements lately. 
+
+
+### Post — @S1r1u5_ — 2026-12-20 05:11 UTC (2026-12-20 06:11 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134517045081620575
+- Metrics (at fetch): bookmark 4, impression 819, like 26, quote 0, reply 0, retweet 0
+
+> been having so much fun finding crazy vulnerabilities on client red team engagements lately. 
+>
+> the only downside is not being able to talk about them, ughhhh
+
+
+---
+
+## 2026-12-19 · Thread · it's interesting how good models are at finding complex race conditions, yet exploiting them is stil
+
+
+Tags (automatic): Race condition
+
+
+### Post — @S1r1u5_ — 2026-12-19 14:39 UTC (2026-12-19 15:39 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134297564740571547
+- Metrics (at fetch): bookmark 23, impression 4846, like 112, quote 0, reply 6, retweet 0
+
+> it's interesting how good models are at finding complex race conditions, yet exploiting them is still a pain. 
+>
+> they'll burn through tons of tokens without giving up, and unless you understand the race yourself, it's hard to tell whether they're making progress or just going in circles.
+
+
+### Thread part 2 — @S1r1u5_ — 2026-12-19 14:44 UTC (2026-12-19 15:44 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134298900639134066
+- Metrics (at fetch): bookmark 2, impression 737, like 9, quote 0, reply 1, retweet 1
+
+> also exploitation seems like pretty good benchmark, it almost feels like finding race condition is shallow reasoning problem, but if the model wants to exploit it, it needs to model the whole system, figure out non-determinism and use feedback, then only it can write a working reliable exploit.
+
+
+---
+
+## 2026-12-19 · Post · @justalexoki @NotDeGhost shots fired
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1768708221764616192 — 2026-12-18 18:57 UTC (2026-12-18 19:57 WAT)
+
+- URL: https://x.com/1768708221764616192/status/2134000233981817257
+- Metrics (at fetch): bookmark 36, impression 13134, like 192, quote 0, reply 11, retweet 5
+
+> my salty king [pic.x.com/l7q34ilmQb]
+
+**Media:**
+- media `13_2133685061165756416` (details not returned by the API)
+
+
+### Post — @S1r1u5_ — 2026-12-19 10:58 UTC (2026-12-19 11:58 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2134242024232796252
+- Metrics (at fetch): bookmark 0, impression 466, like 2, quote 0, reply 0, retweet 0
+
+> @justalexoki @NotDeGhost shots fired
 
 
 ---
@@ -729,7 +924,7 @@ Tags (automatic): SQL injection, RCE, Memory corruption / native, AI-assisted hu
 ### Thread part 2 — @S1r1u5_ — 2026-12-16 17:03 UTC (2026-12-16 18:03 WAT)
 
 - URL: https://x.com/S1r1u5_/status/2133246541007819022
-- Metrics (at fetch): bookmark 5, impression 4381, like 38, quote 0, reply 2, repost 1
+- Metrics (at fetch): bookmark 7, impression 10152, like 52, quote 1, reply 2, retweet 1
 
 > 2/ @0xP0ch1ta is our go-to guy for kernels, GPUs, and low-level systems research.
 >

@@ -1,11 +1,59 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 334
-- Conversations/threads: 234
+- Posts in this file: 337
+- Conversations/threads: 236
 - Oldest post captured: 2020-07-24
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Post · What cyber models do you use today for bug bounty / penetration testing tasks and why?
+
+
+### Post — @galnagli — 2026-12-19 15:10 UTC (2026-12-19 16:10 WAT)
+
+- URL: https://x.com/galnagli/status/2134305333879156832
+- Metrics (at fetch): bookmark 76, impression 16104, like 97, quote 6, reply 33, retweet 6
+
+> What cyber models do you use today for bug bounty / penetration testing tasks and why?
+>
+> With access to a more capable frontier cyber model what would be the first use-case you’d do with it? (targeted testing on a complex app / surface, wide sweep on many assets)
+
+
+---
+
+## 2026-12-19 · Thread · not sure I'm in love with the process of responsible disclosure these days. I feel findings are way 
+
+
+Tags (automatic): Platform: HackerOne
+
+
+### Post — @galnagli — 2026-12-19 07:12 UTC (2026-12-19 08:12 WAT)
+
+- URL: https://x.com/galnagli/status/2134185017576136795
+- Metrics (at fetch): bookmark 19, impression 8531, like 130, quote 0, reply 8, retweet 2
+
+> not sure I'm in love with the process of responsible disclosure these days. I feel findings are way too critical and sensitive, routing those to an automated hackerone queue where it's unclear who has visibility access along triage intake that could take ages.
+>
+> well, onward...🪐 [pic.x.com/IFY7MT7KkC]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ4lN1UWsAAyi7_.png — no alt text provided by author
+
+
+### Thread part 2 — @galnagli — 2026-12-19 07:20 UTC (2026-12-19 08:20 WAT)
+
+- URL: https://x.com/galnagli/status/2134187127617237391
+- Metrics (at fetch): bookmark 0, impression 1510, like 5, quote 0, reply 0, retweet 0
+
+> weekend theme song
+>
+> https://www.youtube.com/watch?v=JRfuAukYTKg
+
+**Links in post:** https://www.youtube.com/watch?v=JRfuAukYTKg
 
 
 ---

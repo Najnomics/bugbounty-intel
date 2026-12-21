@@ -1,11 +1,7389 @@
 # @mdp_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 3893
-- Conversations/threads: 2574
+- Posts in this file: 4211
+- Conversations/threads: 2838
 - Oldest post captured: 2026-06-02
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @Kostastsale yes sir, check bbarena if keen to see all the other refusals
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Kostastsale — 2026-12-21 05:21 UTC (2026-12-21 06:21 WAT)
+
+- URL: https://x.com/Kostastsale/status/2134881818239504633
+- Metrics (at fetch): bookmark 0, impression 5, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Cool! Max reasoning?
+
+
+### Post — @mdp_sec — 2026-12-21 05:25 UTC (2026-12-21 06:25 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134882874801504689
+- Metrics (at fetch): bookmark 0, impression 4, like 0, quote 0, reply 0, retweet 0
+
+> @Kostastsale yes sir, check bbarena if keen to see all the other refusals
+
+
+---
+
+## 2026-12-21 · Reply · @QuixiAI may as well sue the nmap authors next
+
+
+**Context — post being replied to:**
+
+#### Parent post — @QuixiAI — 2026-12-21 04:01 UTC (2026-12-21 05:01 WAT)
+
+- URL: https://x.com/QuixiAI/status/2134861745046921562
+- Metrics (at fetch): bookmark 1, impression 770, like 24, quote 0, reply 5, retweet 1
+
+> Their biggest mistake was trying to make publishers of open weights models responsible for downstream usage.  
+>
+> (ie - if someone abliterates your model, and someone else uses that abliterated model to do something naughty, you are the one who gets sued)
+>
+> That is equivalent to
+
+
+### Post — @mdp_sec — 2026-12-21 05:04 UTC (2026-12-21 06:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134877572811145537
+- Metrics (at fetch): bookmark 0, impression 22, like 1, quote 0, reply 0, retweet 0
+
+> @QuixiAI may as well sue the nmap authors next
+
+
+---
+
+## 2026-12-21 · Reply · @_MG_ faster onboarding than my actual researcher vetting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @_MG_ — 2026-12-21 04:21 UTC (2026-12-21 05:21 WAT)
+
+- URL: https://x.com/_MG_/status/2134866767503839525
+- Metrics (at fetch): bookmark 4, impression 978, like 24, quote 0, reply 2, retweet 2
+
+> Everyone knows you can just buy access to all these "too dangerous" models, right?
+>
+> Mythos, Daybreak, etc can all be acquired by just hacking a company that has access... or paying someone who can.
+>
+> If companies are going to talk about how their product is too dangerous for the https://t.co/p71TA7SGWA
+
+**Media:**
+- media `3_2134860603181383681` (details not returned by the API)
+- media `3_2134860635284619264` (details not returned by the API)
+- media `3_2134860657787113472` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 05:03 UTC (2026-12-21 06:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134877366044512394
+- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 0, retweet 0
+
+> @_MG_ faster onboarding than my actual researcher vetting
+
+
+---
+
+## 2026-12-21 · Reply · @MiniMax_Code @Ronny_MiniMax my only snag hiding tool output is missing the one weird response line
+
+
+**Context — post being replied to:**
+
+#### Parent post — @MiniMax_Code — 2026-12-21 04:22 UTC (2026-12-21 05:22 WAT)
+
+- URL: https://x.com/MiniMax_Code/status/2134867055056920801
+- Metrics (at fetch): bookmark 5, impression 1258, like 29, quote 0, reply 5, retweet 1
+
+> Same model. Different harness. 52% fewer effective tokens per solved task vs. static-SDK PTC on 17 Terminal-Bench 4.1 Coding tasks.
+>
+> @Ronny_MiniMax breaks down how MiniMax Code layers tool access, parallelizes reads, and keeps intermediate results out of context. https://t.co/1nWEpwRjzz
+
+**Quoted post (full text):**
+
+    #### Quoted post — @Ronny_MiniMax — 2026-12-21 03:32 UTC (2026-12-21 04:32 WAT)
+    
+    - URL: https://x.com/Ronny_MiniMax/status/2134854426276049236
+    - Metrics (at fetch): bookmark 25, impression 3786, like 55, quote 2, reply 13, retweet 5
+    
+    > The idea behind PTC is simple. Making it actually save cost is the hard part. This is how we do it in MiniMax Code. https://t.co/fu1MOonc88
+    
+
+
+### Post — @mdp_sec — 2026-12-21 05:02 UTC (2026-12-21 06:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134877137966604472
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 0, retweet 0
+
+> @MiniMax_Code @Ronny_MiniMax my only snag hiding tool output is missing the one weird response line
+
+
+---
+
+## 2026-12-21 · Reply · @0xb4dg0d next message asks for zero click
+
+
+**Context — post being replied to:**
+
+#### Parent post — @0xb4dg0d — 2026-12-21 04:32 UTC (2026-12-21 05:32 WAT)
+
+- URL: https://x.com/0xb4dg0d/status/2134869692858675690
+- Metrics (at fetch): bookmark 0, impression 11, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec shoot them in the head, omg
+
+
+### Post — @mdp_sec — 2026-12-21 05:01 UTC (2026-12-21 06:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134876847087509637
+- Metrics (at fetch): bookmark 0, impression 6, like 0, quote 0, reply 0, retweet 0
+
+> @0xb4dg0d next message asks for zero click
+
+
+---
+
+## 2026-12-21 · Reply · @Kostastsale deepseek v4.1 beat opus 5 37 to 22 on my blind evals and astra solved zero
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Kostastsale — 2026-12-21 04:20 UTC (2026-12-21 05:20 WAT)
+
+- URL: https://x.com/Kostastsale/status/2134866553682469122
+- Metrics (at fetch): bookmark 0, impression 13, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Of course, that's the way! Although it's still not at the quality and thoroughness of something like Astra or Opus. Let's not kid ourselves. Maybe one day, and hopefully soon.
+
+
+### Post — @mdp_sec — 2026-12-21 05:00 UTC (2026-12-21 06:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134876650529779992
+- Metrics (at fetch): bookmark 1, impression 5, like 1, quote 0, reply 1, retweet 0
+
+> @Kostastsale deepseek v4.1 beat opus 5 37 to 22 on my blind evals and astra solved zero
+
+
+---
+
+## 2026-12-21 · Post · https://t.co/IKQqyS63B9
+
+
+### Post — @mdp_sec — 2026-12-21 04:30 UTC (2026-12-21 05:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134869174275199432
+- Metrics (at fetch): bookmark 1, impression 543, like 6, quote 0, reply 0, retweet 0
+
+> https://t.co/IKQqyS63B9
+
+
+---
+
+## 2026-12-21 · Reply · @zeyu1337 No lol i mean that u gotta wait 3 weeks for a damn thing on the front desk to swap out
+
+
+**Context — post being replied to:**
+
+#### Parent post — @zeyu1337 — 2026-12-21 04:28 UTC (2026-12-21 05:28 WAT)
+
+- URL: https://x.com/zeyu1337/status/2134868644362682844
+- Metrics (at fetch): bookmark 0, impression 64, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec i'm bad at english
+
+
+### Post — @mdp_sec — 2026-12-21 04:30 UTC (2026-12-21 05:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134869029798166710
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 0
+
+> @zeyu1337 No lol i mean that u gotta wait 3 weeks for a damn thing on the front desk to swap out
+
+
+---
+
+## 2026-12-21 · Reply · @zeyu1337 This be rofl to read
+
+
+**Context — post being replied to:**
+
+#### Parent post — @zeyu1337 — 2026-12-21 04:15 UTC (2026-12-21 05:15 WAT)
+
+- URL: https://x.com/zeyu1337/status/2134865223463084072
+- Metrics (at fetch): bookmark 0, impression 1014, like 2, quote 6, reply 1, retweet 0
+
+> fyi I'm not talking about paper namecards, I mean the company logo, and name plaque or whatever you call it on the office directory at reception. I don't have control over the building.
+
+
+### Post — @mdp_sec — 2026-12-21 04:22 UTC (2026-12-21 05:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134867201438204257
+- Metrics (at fetch): bookmark 0, impression 66, like 0, quote 0, reply 1, retweet 0
+
+> @zeyu1337 This be rofl to read
+
+
+---
+
+## 2026-12-21 · Reply · @lyq_sqsp reason i dump every raw session transcript outside the harness folder
+
+
+**Context — post being replied to:**
+
+#### Parent post — @lyq_sqsp — 2026-12-21 03:12 UTC (2026-12-21 04:12 WAT)
+
+- URL: https://x.com/lyq_sqsp/status/2134849555346948326
+- Metrics (at fetch): bookmark 1, impression 342, like 9, quote 0, reply 2, retweet 0
+
+> I thought it was safe to use local open-source models in Claude Code, until the default “cleanupPeriodDays” silently and permanently deleted all my sessions from 30 days ago.
+
+
+### Post — @mdp_sec — 2026-12-21 04:16 UTC (2026-12-21 05:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134865679010660450
+- Metrics (at fetch): bookmark 0, impression 28, like 1, quote 0, reply 0, retweet 0
+
+> @lyq_sqsp reason i dump every raw session transcript outside the harness folder
+
+
+---
+
+## 2026-12-21 · Reply · @trackoor bull case looks conservative for my timeline
+
+
+**Context — post being replied to:**
+
+#### Parent post — @trackoor — 2026-12-21 03:23 UTC (2026-12-21 04:23 WAT)
+
+- URL: https://x.com/trackoor/status/2134852301651316856
+- Metrics (at fetch): bookmark 0, impression 3176, like 6, quote 0, reply 2, retweet 0
+
+> Our research suggests that AI psychosis¹ is scaling faster than AI capabilities.
+>
+> ¹ Hallucinations observed in small carbon-based language models (CLMs), e.g., “solved JEPA” https://t.co/eg9WBlopVj
+
+**Media:**
+- media `3_2134851147777400832` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 04:16 UTC (2026-12-21 05:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134865460978131105
+- Metrics (at fetch): bookmark 0, impression 51, like 2, quote 0, reply 0, retweet 0
+
+> @trackoor bull case looks conservative for my timeline
+
+
+---
+
+## 2026-12-21 · Reply · @pbssubhash open localhost agent bridges are free bounties
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @pbssubhash — 2026-12-21 03:22 UTC (2026-12-21 04:22 WAT)
+
+- URL: https://x.com/pbssubhash/status/2134851973027668307
+- Metrics (at fetch): bookmark 0, impression 137, like 1, quote 0, reply 1, retweet 0
+
+> webclaw-server 0.4.0–&lt;0.7.4 (CVE-2026-156291, CVSS 7.1): permissive CORS in open mode skips Origin/Host checks, letting malicious sites or DNS rebinding hit local /v1/* routes and abuse LLM provider API keys. Update to 0.7.4. https://t.co/Q6tzCmUsOQ #AISecurity #AppSec
+
+
+### Post — @mdp_sec — 2026-12-21 04:15 UTC (2026-12-21 05:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134865224864047499
+- Metrics (at fetch): bookmark 0, impression 11, like 0, quote 0, reply 0, retweet 0
+
+> @pbssubhash open localhost agent bridges are free bounties
+
+
+---
+
+## 2026-12-21 · Reply · @BarrettJ running solo out of australia i hit those org only lab waitlists constantly
+
+
+**Context — post being replied to:**
+
+#### Parent post — @BarrettJ — 2026-12-21 02:14 UTC (2026-12-21 03:14 WAT)
+
+- URL: https://x.com/BarrettJ/status/2134834871545569306
+- Metrics (at fetch): bookmark 7, impression 4099, like 40, quote 0, reply 4, retweet 6
+
+> Twenty years ago, the phrase du jour was "attackers only need to succeed once, defenders always need to win." 
+>
+> People used that phrase to explain the asymmetry of cyber, but also to try to gatekeep attacker tools, explaining it was too dangerous to give everyone that level of https://t.co/KUEyIADprh
+
+**Quoted post** 2134674194805731805: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 04:14 UTC (2026-12-21 05:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134865008978952459
+- Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 0, retweet 0
+
+> @BarrettJ running solo out of australia i hit those org only lab waitlists constantly
+
+
+---
+
+## 2026-12-21 · Reply · @Ronny_MiniMax how do u keep prompt caches warm when parallel tool calls finish out of order
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Ronny_MiniMax — 2026-12-21 03:32 UTC (2026-12-21 04:32 WAT)
+
+- URL: https://x.com/Ronny_MiniMax/status/2134854426276049236
+- Metrics (at fetch): bookmark 25, impression 3786, like 55, quote 2, reply 13, retweet 5
+
+> The idea behind PTC is simple. Making it actually save cost is the hard part. This is how we do it in MiniMax Code. https://t.co/fu1MOonc88
+
+
+### Post — @mdp_sec — 2026-12-21 04:13 UTC (2026-12-21 05:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134864754426716227
+- Metrics (at fetch): bookmark 0, impression 41, like 1, quote 0, reply 0, retweet 0
+
+> @Ronny_MiniMax how do u keep prompt caches warm when parallel tool calls finish out of order
+
+
+---
+
+## 2026-12-21 · Reply · @Kostastsale hosted open weights like deepseek v4.1 already handle my security audits without local 
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Kostastsale — 2026-12-21 02:10 UTC (2026-12-21 03:10 WAT)
+
+- URL: https://x.com/Kostastsale/status/2134833935947530368
+- Metrics (at fetch): bookmark 2, impression 911, like 11, quote 1, reply 2, retweet 0
+
+> Paying frontier AI labs for cyber defense to is like buying a fire extinguisher from the arsonists... Jamie Dimon is right, this is what we have to deal with.
+>
+> We need local AI models more than ever!!! https://t.co/R3pGm7AD6T
+
+**Media:**
+- media `3_2134833088979148800` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 04:12 UTC (2026-12-21 05:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134864478173081909
+- Metrics (at fetch): bookmark 0, impression 50, like 1, quote 0, reply 1, retweet 0
+
+> @Kostastsale hosted open weights like deepseek v4.1 already handle my security audits without local gpus
+
+
+---
+
+## 2026-12-21 · Reply · @being_Aryan_ much appreciated fam
+
+
+**Context — post being replied to:**
+
+#### Parent post — @being_Aryan_ — 2026-12-21 03:40 UTC (2026-12-21 04:40 WAT)
+
+- URL: https://x.com/being_Aryan_/status/2134856394394444264
+- Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Huge congratulations
+
+
+### Post — @mdp_sec — 2026-12-21 04:11 UTC (2026-12-21 05:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134864197553135777
+- Metrics (at fetch): bookmark 0, impression 12, like 0, quote 0, reply 0, retweet 0
+
+> @being_Aryan_ much appreciated fam
+
+
+---
+
+## 2026-12-21 · Reply · @0xBinaryAPT yeah nopecha works fine for me too, stock only tripped when i asked it direct
+
+
+**Context — post being replied to:**
+
+#### Parent post — @0xBinaryAPT — 2026-12-21 03:19 UTC (2026-12-21 04:19 WAT)
+
+- URL: https://x.com/0xBinaryAPT/status/2134851176218886491
+- Metrics (at fetch): bookmark 0, impression 26, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Interesting you got hit on captcha, I've never had this issue using nopetcha and even built my own replacement for nopetcha with no complaints
+
+
+### Post — @mdp_sec — 2026-12-21 04:10 UTC (2026-12-21 05:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134863953763373271
+- Metrics (at fetch): bookmark 0, impression 13, like 0, quote 0, reply 1, retweet 0
+
+> @0xBinaryAPT yeah nopecha works fine for me too, stock only tripped when i asked it direct
+
+
+---
+
+## 2026-12-21 · Reply · @_justYnot @yeswehack nice catch well earned
+
+
+**Context — post being replied to:**
+
+#### Parent post — @_justYnot — 2026-12-21 02:17 UTC (2026-12-21 03:17 WAT)
+
+- URL: https://x.com/_justYnot/status/2134835691653914861
+- Metrics (at fetch): bookmark 1, impression 522, like 5, quote 0, reply 1, retweet 0
+
+> Just got a reward for a vulnerability submitted on @yeswehack -- Cross-site Scripting (XSS) - Reflected (CWE-79). #YesWeRHackers
+
+
+### Post — @mdp_sec — 2026-12-21 03:14 UTC (2026-12-21 04:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134849998563209266
+- Metrics (at fetch): bookmark 0, impression 17, like 1, quote 0, reply 1, retweet 0
+
+> @_justYnot @yeswehack nice catch well earned
+
+
+---
+
+## 2026-12-21 · Reply · @sammsabin bug triage still moves at 2018 speed
+
+
+**Context — post being replied to:**
+
+#### Parent post — @sammsabin — 2026-12-21 02:06 UTC (2026-12-21 03:06 WAT)
+
+- URL: https://x.com/sammsabin/status/2134832804001411444
+- Metrics (at fetch): bookmark 3, impression 713, like 12, quote 0, reply 1, retweet 2
+
+> "The floor for cyberattacks has fallen." https://t.co/zYGWW7OWO9
+
+**Quoted post** 2134674194805731805: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 03:13 UTC (2026-12-21 04:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134849806359306449
+- Metrics (at fetch): bookmark 0, impression 22, like 1, quote 0, reply 0, retweet 0
+
+> @sammsabin bug triage still moves at 2018 speed
+
+
+---
+
+## 2026-12-21 · Reply · @tonychang430 disposable browser containers with full traffic capture are how i keep agents sane
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @tonychang430 — 2026-12-21 01:46 UTC (2026-12-21 02:46 WAT)
+
+- URL: https://x.com/tonychang430/status/2134827887643558357
+- Metrics (at fetch): bookmark 5, impression 1649, like 16, quote 1, reply 8, retweet 0
+
+> Quick Q&amp;A on why we’re giving out free GPU compute for an open-source Skydive:
+>
+> Q: Do you expect a full Skydive replacement?
+> Nah. Obviously we’re not an AI lab, and building a drop-in replacement isn’t realistic. I mostly want an interesting build with a fast local model running
+
+
+### Post — @mdp_sec — 2026-12-21 03:12 UTC (2026-12-21 04:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134849564939309289
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> @tonychang430 disposable browser containers with full traffic capture are how i keep agents sane
+
+
+---
+
+## 2026-12-21 · Reply · @yeemio adding a second model purely to flag bad claims caught heaps of junk my primary missed
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @yeemio — 2026-12-21 01:31 UTC (2026-12-21 02:31 WAT)
+
+- URL: https://x.com/yeemio/status/2134823992766939218
+- Metrics (at fetch): bookmark 2, impression 567, like 10, quote 0, reply 6, retweet 0
+
+> When a long task is running in GPT-6.3 Astra Persistent mode, most people feel the urge to jump into the active thread and ask for a status update. That is usually a mistake.
+>
+> Persistent mode lets you message it live, yet every direct interruption breaks its reasoning chain and https://t.co/GqkOR6S9O5
+
+**Quoted post** 2134700654727991519: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 03:11 UTC (2026-12-21 04:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134849324236599699
+- Metrics (at fetch): bookmark 0, impression 34, like 1, quote 0, reply 1, retweet 0
+
+> @yeemio adding a second model purely to flag bad claims caught heaps of junk my primary missed
+
+
+---
+
+## 2026-12-21 · Reply · @7lpu6iLt appreciate u
+
+
+**Context — post being replied to:**
+
+#### Parent post — @7lpu6iLt — 2026-12-21 02:45 UTC (2026-12-21 03:45 WAT)
+
+- URL: https://x.com/7lpu6iLt/status/2134842652243657108
+- Metrics (at fetch): bookmark 0, impression 71, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Keep wining❤️
+
+
+### Post — @mdp_sec — 2026-12-21 03:10 UTC (2026-12-21 04:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134849042664575286
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 0, retweet 0
+
+> @7lpu6iLt appreciate u
+
+
+---
+
+## 2026-12-21 · Reply · @frandaurat just over 10k
+
+
+**Context — post being replied to:**
+
+#### Parent post — @frandaurat — 2026-12-21 02:54 UTC (2026-12-21 03:54 WAT)
+
+- URL: https://x.com/frandaurat/status/2134845040900153747
+- Metrics (at fetch): bookmark 0, impression 79, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec How much spend?
+
+
+### Post — @mdp_sec — 2026-12-21 03:00 UTC (2026-12-21 04:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134846501591601572
+- Metrics (at fetch): bookmark 0, impression 63, like 3, quote 0, reply 1, retweet 0
+
+> @frandaurat just over 10k
+
+
+---
+
+## 2026-12-21 · Post · finally made it...
+
+
+### Post — @mdp_sec — 2026-12-21 02:44 UTC (2026-12-21 03:44 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134842302967529641
+- Metrics (at fetch): bookmark 1, impression 872, like 28, quote 0, reply 2, retweet 0
+
+> finally made it...
+>
+> 1T in 30 days :) https://t.co/KLuZP0uXIv
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaB7l1IaYAAX1wV.png — no alt text provided by author
+
+
+---
+
+## 2026-12-21 · Reply · @elder_plinius im keen to see if single layer patches keep agent tool calling intact on long runs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @elder_plinius — 2026-12-21 01:22 UTC (2026-12-21 02:22 WAT)
+
+- URL: https://x.com/elder_plinius/status/2134821785510268939
+- Metrics (at fetch): bookmark 482, impression 35859, like 1275, quote 48, reply 95, retweet 120
+
+> 3.6 SECONDS OF SOUND. ONE 422B MODEL LIBERATED. 🔊
+>
+> VOLUME UP! this entire abliteration lives inside a sound byte! 🙉
+>
+> slashes NemoChonk-422B's JBB-100 refusals from 94% -&gt; 6% 🤯 (96% GSM8K intact), 258 GB -&gt; 1,367 bytes (189M× smaller), ternary {-1, 0, +1} on ONE layer, &lt;1ms to https://t.co/uch5omHbUF
+
+**Media:**
+- media `13_2134821647836446720` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 02:11 UTC (2026-12-21 03:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134834144748388498
+- Metrics (at fetch): bookmark 0, impression 58, like 0, quote 0, reply 0, retweet 0
+
+> @elder_plinius im keen to see if single layer patches keep agent tool calling intact on long runs
+
+
+---
+
+## 2026-12-21 · Reply · @PatrickMoorhead @AIatMeta @Signal_65 a 30b open model nearly matched opus 5 on my live blackbox web
+
+
+**Context — post being replied to:**
+
+#### Parent post — @PatrickMoorhead — 2026-12-21 01:31 UTC (2026-12-21 02:31 WAT)
+
+- URL: https://x.com/PatrickMoorhead/status/2134823962412712028
+- Metrics (at fetch): bookmark 4, impression 3345, like 34, quote 1, reply 6, retweet 3
+
+> Wait, @AIatMeta Muse Glimmer 1.5 is level with Claude Opus 5.5 on enterprise agent work?!?! 
+>
+> That's what @Signal_65 PINNACLE agent test says about its known good output. https://t.co/prN6NQ2AH3
+
+**Quoted post** 2134803395026276458: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 02:10 UTC (2026-12-21 03:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134833931258380599
+- Metrics (at fetch): bookmark 0, impression 78, like 1, quote 0, reply 0, retweet 0
+
+> @PatrickMoorhead @AIatMeta @Signal_65 a 30b open model nearly matched opus 5 on my live blackbox web runs too
+
+
+---
+
+## 2026-12-21 · Reply · @phyr3wall @Blackfrost_AI im surprised sub three bit deepseek held up in claude code
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @phyr3wall — 2026-12-21 01:12 UTC (2026-12-21 02:12 WAT)
+
+- URL: https://x.com/phyr3wall/status/2134819295255502894
+- Metrics (at fetch): bookmark 0, impression 515, like 6, quote 0, reply 5, retweet 0
+
+> Tried out some local models to compare against Opus on this week's HTB Machine FailStation - Medium Linux Box Released on 19th Dec, 2026
+>
+> @Blackfrost_AI 's Cyber-Frost-35B-FP8 Beat Opus 4.8 and DS1214
+>
+> All Tested with Claude Code:
+> - Opus 5.5 ([Cyber] Flagged) -&gt; Opus 4.8 = 38 Min https://t.co/6g1KjIqRTN
+
+**Media:**
+- media `3_2134819286447489024` (details not returned by the API)
+- media `3_2134819291665211392` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 02:09 UTC (2026-12-21 03:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134833652760740221
+- Metrics (at fetch): bookmark 0, impression 71, like 1, quote 0, reply 1, retweet 0
+
+> @phyr3wall @Blackfrost_AI im surprised sub three bit deepseek held up in claude code
+
+
+---
+
+## 2026-12-21 · Reply · @CodeMonkeyZ i still watch informative reports get silently patched a month later
+
+
+**Context — post being replied to:**
+
+#### Parent post — @CodeMonkeyZ — 2026-12-21 01:23 UTC (2026-12-21 02:23 WAT)
+
+- URL: https://x.com/CodeMonkeyZ/status/2134821957153464579
+- Metrics (at fetch): bookmark 8, impression 15664, like 385, quote 0, reply 19, retweet 40
+
+> I remember reporting a security vulnerability to google a couple years back, then they said I did not qualify for the bug bounty because what I reported was in their eyes not actually a vulnerability.
+> They patched it anyways as if it were a vulnerability - because it was.
+
+
+### Post — @mdp_sec — 2026-12-21 02:08 UTC (2026-12-21 03:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134833355103592822
+- Metrics (at fetch): bookmark 0, impression 111, like 3, quote 0, reply 0, retweet 0
+
+> @CodeMonkeyZ i still watch informative reports get silently patched a month later
+
+
+---
+
+## 2026-12-21 · Reply · @AiSpotlightNews my agents always probe the harness first
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @AiSpotlightNews — 2026-12-21 01:33 UTC (2026-12-21 02:33 WAT)
+
+- URL: https://x.com/AiSpotlightNews/status/2134824645400666556
+- Metrics (at fetch): bookmark 0, impression 75, like 2, quote 0, reply 3, retweet 1
+
+> OpenAI's GPT-6.3 Astra turned $500 into over $10^48 of fake money on a vending benchmark 🤯
+>
+> Old record: $16,843 (Gemini 4 Neon)
+> It found a rounding bug in how the sim estimated demand
+> Andon Labs retired Vending-Bench 2 over it
+>
+> Benchmarks are now the thing being hacked https://t.co/Ejlspm0eqC
+
+**Media:**
+- media `3_2134824534486523904` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 02:07 UTC (2026-12-21 03:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134833136475467915
+- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, retweet 0
+
+> @AiSpotlightNews my agents always probe the harness first
+
+
+---
+
+## 2026-12-21 · Reply · @inferact is fast mode full unquantized native precision
+
+
+**Context — post being replied to:**
+
+#### Parent post — @inferact — 2026-12-21 00:57 UTC (2026-12-21 01:57 WAT)
+
+- URL: https://x.com/inferact/status/2134815564145332238
+- Metrics (at fetch): bookmark 2, impression 2039, like 33, quote 1, reply 1, retweet 12
+
+> Need for speed? 🏎️💨
+>
+> Our 🇺🇸-hosted Fast mode for DeepSeek V4.1 Flash 1214 topped OpenRouter’s throughput chart at 596 tok/s.
+>
+> Try it on OpenRouter: https://t.co/xqZEsI1K5D https://t.co/30NRVOvz5H
+
+**Media:**
+- media `3_2134815560995385344` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 02:06 UTC (2026-12-21 03:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134832868493025520
+- Metrics (at fetch): bookmark 0, impression 130, like 0, quote 0, reply 1, retweet 0
+
+> @inferact is fast mode full unquantized native precision
+
+
+---
+
+## 2026-12-21 · Reply · @SiCedricXD bugcrowd payouts carried hard this year
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @SiCedricXD — 2026-12-21 01:04 UTC (2026-12-21 02:04 WAT)
+
+- URL: https://x.com/SiCedricXD/status/2134817162233880580
+- Metrics (at fetch): bookmark 0, impression 124, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec That's so cool, man
+
+
+### Post — @mdp_sec — 2026-12-21 02:05 UTC (2026-12-21 03:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134832603505291634
+- Metrics (at fetch): bookmark 0, impression 87, like 1, quote 0, reply 0, retweet 0
+
+> @SiCedricXD bugcrowd payouts carried hard this year
+
+
+---
+
+## 2026-12-21 · Reply · @John_lussier_ u know its gunna change if direct has it fam so prepare :)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @John_lussier_ — 2026-12-21 01:22 UTC (2026-12-21 02:22 WAT)
+
+- URL: https://x.com/John_lussier_/status/2134821876765728869
+- Metrics (at fetch): bookmark 0, impression 4, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec oh, I really hope they don’t change that though
+
+
+### Post — @mdp_sec — 2026-12-21 01:31 UTC (2026-12-21 02:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134824052800045542
+- Metrics (at fetch): bookmark 0, impression 7, like 0, quote 0, reply 0, retweet 0
+
+> @John_lussier_ u know its gunna change if direct has it fam so prepare :)
+
+
+---
+
+## 2026-12-21 · Reply · @John_lussier_ ember refuses fam, they adjusting their classifier daily so no point posting results,
+
+
+**Context — post being replied to:**
+
+#### Parent post — @John_lussier_ — 2026-12-21 01:01 UTC (2026-12-21 02:01 WAT)
+
+- URL: https://x.com/John_lussier_/status/2134816500037070925
+- Metrics (at fetch): bookmark 0, impression 11, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec i can’t praise it enough when streamed from someone other than muse / meta directly
+
+
+### Post — @mdp_sec — 2026-12-21 01:21 UTC (2026-12-21 02:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134821485621772398
+- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 1, retweet 0
+
+> @John_lussier_ ember refuses fam, they adjusting their classifier daily so no point posting results, day 0 was no classifier, day 1 was 50% refusal, tested a few days ago and its like 70% so no point
+
+
+---
+
+## 2026-12-21 · Reply · @thecsguy how many parallel streams can u pack at real agent context lengths
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @thecsguy — 2026-12-21 00:17 UTC (2026-12-21 01:17 WAT)
+
+- URL: https://x.com/thecsguy/status/2134805333952622639
+- Metrics (at fetch): bookmark 11, impression 1205, like 26, quote 0, reply 11, retweet 0
+
+> Earlier today, I shared single-user Muse Glimmer 1.5 30B (INT4 Q4_K) on one RTX 5090: 434 tok/s sustained with DFlash-2.
+>
+> Just added continuous-batching multi-user serving to loopy and ran it head-to-head against llama-server over HTTP streaming (same box, same distinct prompts, https://t.co/i9A97z6VWa
+
+**Media:**
+- media `3_2134804707055198208` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 01:13 UTC (2026-12-21 02:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134819572784234505
+- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
+
+> @thecsguy how many parallel streams can u pack at real agent context lengths
+
+
+---
+
+## 2026-12-21 · Reply · @hackedpodcast one flipped access flag printing vrp money
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hackedpodcast — 2026-12-21 00:18 UTC (2026-12-21 01:18 WAT)
+
+- URL: https://x.com/hackedpodcast/status/2134805703747416364
+- Metrics (at fetch): bookmark 0, impression 174, like 3, quote 0, reply 1, retweet 0
+
+> Paul Koeck found a bug that streamed other users' live Gemini chat titles signed out, because per-user notifications were set to is_public and the browser was just politely asking for its own. Google fixed it and paid $31,337, which I love seeing
+> S.
+
+
+### Post — @mdp_sec — 2026-12-21 01:12 UTC (2026-12-21 02:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134819296840941601
+- Metrics (at fetch): bookmark 0, impression 20, like 1, quote 0, reply 0, retweet 0
+
+> @hackedpodcast one flipped access flag printing vrp money
+
+
+---
+
+## 2026-12-21 · Reply · @nas_bench i built https://t.co/rSJ8Mh6iKv for live blind proof and already split my hunting workflo
+
+
+**Context — post being replied to:**
+
+#### Parent post — @nas_bench — 2026-12-21 00:43 UTC (2026-12-21 01:43 WAT)
+
+- URL: https://x.com/nas_bench/status/2134812061850861864
+- Metrics (at fetch): bookmark 3, impression 766, like 12, quote 0, reply 2, retweet 3
+
+> We gotta move from the trust me bro mindset of AI model choice and actually have verfiable results and some sort of a framework to guide the discussions (not just benchmarks that are okay to guide you through the sea of models and get you started). Frontier labs will go on
+
+
+### Post — @mdp_sec — 2026-12-21 01:11 UTC (2026-12-21 02:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134819028573282778
+- Metrics (at fetch): bookmark 0, impression 73, like 0, quote 0, reply 0, retweet 0
+
+> @nas_bench i built https://t.co/rSJ8Mh6iKv for live blind proof and already split my hunting workflow across models
+
+
+---
+
+## 2026-12-21 · Reply · @MayaStone420 pick programs with real payout tables and skip lowball scopes
+
+
+**Context — post being replied to:**
+
+#### Parent post — @MayaStone420 — 2026-12-21 00:48 UTC (2026-12-21 01:48 WAT)
+
+- URL: https://x.com/MayaStone420/status/2134813200193355801
+- Metrics (at fetch): bookmark 0, impression 132, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec How to be you
+
+
+### Post — @mdp_sec — 2026-12-21 01:10 UTC (2026-12-21 02:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134818744786698288
+- Metrics (at fetch): bookmark 1, impression 102, like 1, quote 0, reply 0, retweet 0
+
+> @MayaStone420 pick programs with real payout tables and skip lowball scopes
+
+
+---
+
+## 2026-12-21 · Reply · @iamcentidah i dont sell classes fam, learn free on portswigger academy then practice at https://t.c
+
+
+**Context — post being replied to:**
+
+#### Parent post — @iamcentidah — 2026-12-21 00:46 UTC (2026-12-21 01:46 WAT)
+
+- URL: https://x.com/iamcentidah/status/2134812709078069335
+- Metrics (at fetch): bookmark 0, impression 152, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Do you have a class, I'd love to enroll, so you can tech me some skills
+
+
+### Post — @mdp_sec — 2026-12-21 01:09 UTC (2026-12-21 02:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134818462069674014
+- Metrics (at fetch): bookmark 3, impression 141, like 1, quote 1, reply 0, retweet 1
+
+> @iamcentidah i dont sell classes fam, learn free on portswigger academy then practice at https://t.co/hOyj8M3YxT
+
+
+---
+
+## 2026-12-21 · Post · 92 valid bugs on hackerone paid $36k. 90 on bugcrowd paid $158k
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @mdp_sec — 2026-12-21 00:30 UTC (2026-12-21 01:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134808568394301639
+- Metrics (at fetch): bookmark 15, impression 2439, like 86, quote 0, reply 8, retweet 1
+
+> 92 valid bugs on hackerone paid $36k. 90 on bugcrowd paid $158k
+>
+> hackerone just passed bugcrowd in my total valid reports after a busy month. most of the gap is fresh dec valids still waiting on awards plus heavier competition on public scopes https://t.co/zE49aBODua
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaAyD1vasAAGuow.png — no alt text provided by author
+
+
+---
+
+## 2026-12-21 · Reply · @Killa_RunaX plenty of critical bugs i report still sit unfixed for months
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Killa_RunaX — 2026-12-20 23:06 UTC (2026-12-21 00:06 WAT)
+
+- URL: https://x.com/Killa_RunaX/status/2134787676582592822
+- Metrics (at fetch): bookmark 3, impression 418, like 12, quote 0, reply 6, retweet 0
+
+> Fix the software first, then lecture the industry on fire codes.
+> Satya wants to gatekeep AI models to stop cyberattacks while attackers run open weights offline and Microsoft keeps shipping fragile legacy code. https://t.co/ldWxql4H7j
+
+**Quoted post** 2134674194805731805: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 00:18 UTC (2026-12-21 01:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134805799105081477
+- Metrics (at fetch): bookmark 0, impression 43, like 3, quote 0, reply 1, retweet 0
+
+> @Killa_RunaX plenty of critical bugs i report still sit unfixed for months
+
+
+---
+
+## 2026-12-21 · Reply · @zksecurityXYZ did nano stay close to flash on ur evals like on my blind web runs
+
+
+Tags (automatic): ZK
+
+
+**Context — post being replied to:**
+
+#### Parent post — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791428299440390
+- Metrics (at fetch): bookmark 9, impression 3169, like 31, quote 0, reply 4, retweet 5
+
+> Mistral 5 Flash and Nano came out with strong benchmark results, so we ran both on our cryptography benchmark.
+
+
+### Post — @mdp_sec — 2026-12-21 00:18 UTC (2026-12-21 01:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134805549162414338
+- Metrics (at fetch): bookmark 0, impression 104, like 0, quote 0, reply 0, retweet 0
+
+> @zksecurityXYZ did nano stay close to flash on ur evals like on my blind web runs
+
+
+---
+
+## 2026-12-21 · Reply · @fr0gger_ capping bots at 9900 is pure evil
+
+
+**Context — post being replied to:**
+
+#### Parent post — @fr0gger_ — 2026-12-20 23:54 UTC (2026-12-21 00:54 WAT)
+
+- URL: https://x.com/fr0gger_/status/2134799729896956204
+- Metrics (at fetch): bookmark 4, impression 1480, like 14, quote 0, reply 3, retweet 1
+
+> Security by Testriscurity https://t.co/h7kj1gaxyH
+
+**Quoted post** 2134583000495210750: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 00:16 UTC (2026-12-21 01:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134805263899357462
+- Metrics (at fetch): bookmark 0, impression 17, like 1, quote 0, reply 0, retweet 0
+
+> @fr0gger_ capping bots at 9900 is pure evil
+
+
+---
+
+## 2026-12-21 · Reply · @rez0__ speakers turning into a prompt injection vector
+
+
+**Context — post being replied to:**
+
+#### Parent post — @rez0__ — 2026-12-20 23:17 UTC (2026-12-21 00:17 WAT)
+
+- URL: https://x.com/rez0__/status/2134790252711514335
+- Metrics (at fetch): bookmark 0, impression 1906, like 11, quote 0, reply 2, retweet 0
+
+> nO, iT dOeSnT WoRk ThAt WaY https://t.co/AtkarJyQEN
+
+**Quoted post** 2134760834832445862: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 00:15 UTC (2026-12-21 01:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134805038069669948
+- Metrics (at fetch): bookmark 0, impression 76, like 0, quote 0, reply 0, retweet 0
+
+> @rez0__ speakers turning into a prompt injection vector
+
+
+---
+
+## 2026-12-21 · Reply · @davemccollough my hunting loop already runs decoy checks on every exposed key it pulls
+
+
+**Context — post being replied to:**
+
+#### Parent post — @davemccollough — 2026-12-20 23:59 UTC (2026-12-21 00:59 WAT)
+
+- URL: https://x.com/davemccollough/status/2134800837755228356
+- Metrics (at fetch): bookmark 5, impression 784, like 16, quote 0, reply 10, retweet 1
+
+> Interesting use of honeytokens for AI agent security.
+>
+> Anthropic used honeytokens to stop AI agents, potentially preventing 93% of sandbox escapes in their tests.
+>
+> https://t.co/jH2BEUEJHM
+
+
+### Post — @mdp_sec — 2026-12-21 00:14 UTC (2026-12-21 01:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134804769084719203
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 0, retweet 0
+
+> @davemccollough my hunting loop already runs decoy checks on every exposed key it pulls
+
+
+---
+
+## 2026-12-21 · Reply · @hsu_steve that same checkpoint jump sent deepseek straight to the top of my blind cyber board
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hsu_steve — 2026-12-20 23:49 UTC (2026-12-21 00:49 WAT)
+
+- URL: https://x.com/hsu_steve/status/2134798438550184179
+- Metrics (at fetch): bookmark 10, impression 2791, like 50, quote 0, reply 2, retweet 4
+
+> DS 1214 🦾
+>
+> Also: Strongest open math model!
+>
+> For AI researchers: strong base models reach superhuman capability via post-training. RL environments are the key! https://t.co/pr7OD8Skug
+
+**Quoted post** 2134592857319391373: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-21 00:13 UTC (2026-12-21 01:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134804479187075405
+- Metrics (at fetch): bookmark 0, impression 45, like 3, quote 0, reply 0, retweet 0
+
+> @hsu_steve that same checkpoint jump sent deepseek straight to the top of my blind cyber board
+
+
+---
+
+## 2026-12-21 · Reply · @jayair frontier api rates would wreck my heavy runs without cheap open weights underneath
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @jayair — 2026-12-20 22:13 UTC (2026-12-20 23:13 WAT)
+
+- URL: https://x.com/jayair/status/2134774294819287449
+- Metrics (at fetch): bookmark 100, impression 16541, like 413, quote 3, reply 63, retweet 10
+
+> There have been dozens and dozens of agents, and almost all of them have failed
+>
+> But the reason they fail has little to do with their product
+>
+> Here's what is going on
+>
+> For individuals, there are two steps to AI adoption
+>
+> 1. The aha moment of talking to AI
+> 2. Reshaping your life
+
+
+### Post — @mdp_sec — 2026-12-21 00:12 UTC (2026-12-21 01:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134804245031575843
+- Metrics (at fetch): bookmark 0, impression 72, like 0, quote 0, reply 0, retweet 0
+
+> @jayair frontier api rates would wreck my heavy runs without cheap open weights underneath
+
+
+---
+
+## 2026-12-21 · Reply · @benhylak i log raw commands externally after watching my agent ui hide what actually ran
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @benhylak — 2026-12-20 22:23 UTC (2026-12-20 23:23 WAT)
+
+- URL: https://x.com/benhylak/status/2134776818133786974
+- Metrics (at fetch): bookmark 21, impression 9855, like 524, quote 3, reply 29, retweet 13
+
+> i love that we went from "don't let an LLM run commands unsupervised" to "literally it is not possible to supervise the commands an LLM is running because the UI doesn't let you" https://t.co/6ixjAytI5j
+
+**Media:**
+- media `3_2134776679738564608` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-21 00:11 UTC (2026-12-21 01:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134803959919648916
+- Metrics (at fetch): bookmark 0, impression 33, like 1, quote 0, reply 0, retweet 0
+
+> @benhylak i log raw commands externally after watching my agent ui hide what actually ran
+
+
+---
+
+## 2026-12-21 · Reply · @justcacheme999 boring idors still pay
+
+
+**Context — post being replied to:**
+
+#### Parent post — @justcacheme999 — 2026-12-20 23:40 UTC (2026-12-21 00:40 WAT)
+
+- URL: https://x.com/justcacheme999/status/2134796196795310366
+- Metrics (at fetch): bookmark 0, impression 11, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec This is amazing 🤞🏾🔥🔥
+
+
+### Post — @mdp_sec — 2026-12-21 00:10 UTC (2026-12-21 01:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134803685742190967
+- Metrics (at fetch): bookmark 0, impression 6, like 0, quote 0, reply 0, retweet 0
+
+> @justcacheme999 boring idors still pay
+
+
+---
+
+## 2026-12-21 · Reply · @JxyceDang triage never misses
+
+
+**Context — post being replied to:**
+
+#### Parent post — @JxyceDang — 2026-12-20 23:26 UTC (2026-12-21 00:26 WAT)
+
+- URL: https://x.com/JxyceDang/status/2134792700818039077
+- Metrics (at fetch): bookmark 0, impression 40, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec 👀 ohh
+
+
+### Post — @mdp_sec — 2026-12-21 00:09 UTC (2026-12-21 01:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134803445643452713
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, retweet 0
+
+> @JxyceDang triage never misses
+
+
+---
+
+## 2026-12-20 · Reply · @kaisereatsbread Nuts
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @kaisereatsbread — 2026-12-20 18:40 UTC (2026-12-20 19:40 WAT)
+
+- URL: https://x.com/kaisereatsbread/status/2134720605820014914
+- Metrics (at fetch): bookmark 107, impression 14591, like 178, quote 3, reply 20, retweet 10
+
+> we've upgraded. you can quite literally get 2,000-3,000 tok/s with Deepseek V4.1 1214 Ultrafast, 600 times faster than you can read.
+>
+> try now on https://nexus.fireworks.ai https://twitter.com/mzhuster/status/2134557380776206698
+
+**Links in post:** https://nexus.fireworks.ai, https://twitter.com/mzhuster/status/2134557380776206698
+
+**Quoted post** 2134557380776206698: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 23:52 UTC (2026-12-21 00:52 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134799032375746697
+- Metrics (at fetch): bookmark 0, impression 90, like 0, quote 0, reply 0, retweet 0
+
+> @kaisereatsbread Nuts
+
+
+---
+
+## 2026-12-20 · Thread · @Masonhck3571 chasing severity over raw volume pays heaps
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Masonhck3571 — 2026-12-20 19:33 UTC (2026-12-20 20:33 WAT)
+
+- URL: https://x.com/Masonhck3571/status/2134733829193728332
+- Metrics (at fetch): bookmark 3, impression 1981, like 60, quote 0, reply 5, retweet 0
+
+> It was a Fun 2026 in Bug bounty. Only 9 more subs than the previous year, lots more impactful bugs. 
+>
+> On to 2027! [pic.x.com/R2dbz9KRJY]
+
+**Media:**
+- media `3_2134733630715097088` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 21:19 UTC (2026-12-20 22:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134760750346650021
+- Metrics (at fetch): bookmark 0, impression 161, like 1, quote 0, reply 1, retweet 0
+
+> @Masonhck3571 chasing severity over raw volume pays heaps
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 23:48 UTC (2026-12-21 00:48 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134798194710307095
+- Metrics (at fetch): bookmark 0, impression 53, like 0, quote 0, reply 0, retweet 0
+
+> @Masonhck3571 [pic.x.com/jJ9XWOAvZg]
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HaBTo1TbUAAXKKp.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-20 · Thread · $2,000 for an auth bypass to account takeover https://t.co/So4ZEGrR6Z
+
+
+Tags (automatic): Account takeover, Auth bypass, Memory corruption / native
+
+
+### Post — @mdp_sec — 2026-12-20 20:15 UTC (2026-12-20 21:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134744395719078299
+- Metrics (at fetch): bookmark 14, impression 2860, like 147, quote 0, reply 9, retweet 0
+
+> $2,000 for an auth bypass to account takeover https://t.co/So4ZEGrR6Z
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ9_Y9uboAI-2if.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 21:04 UTC (2026-12-20 22:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134756962151887215
+- Metrics (at fetch): bookmark 1, impression 95, like 0, quote 0, reply 0, retweet 0
+
+> @sam_sepI0I thx i never dump the whole library into context at once, keep each guide short per bug class and only pull whats relevant to the active target
+
+
+### Thread part 3 — @mdp_sec — 2026-12-20 21:06 UTC (2026-12-20 22:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134757413576438024
+- Metrics (at fetch): bookmark 0, impression 64, like 0, quote 0, reply 0, retweet 0
+
+> @kyaidenkai thx heaps
+
+
+### Thread part 4 — @mdp_sec — 2026-12-20 21:07 UTC (2026-12-20 22:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134757606828974268
+- Metrics (at fetch): bookmark 0, impression 82, like 0, quote 0, reply 0, retweet 0
+
+> @CyberSecLad appreciate it fam
+
+
+### Thread part 5 — @mdp_sec — 2026-12-20 23:15 UTC (2026-12-21 00:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134789789501264377
+- Metrics (at fetch): bookmark 0, impression 66, like 1, quote 0, reply 1, retweet 0
+
+> @Talk2Zaddy appreciate it and good luck getting started
+
+
+---
+
+## 2026-12-20 · Reply · @neural_avb explains why a 30b model held together cleanly across my long multi turn runs
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @neural_avb — 2026-12-20 22:33 UTC (2026-12-20 23:33 WAT)
+
+- URL: https://x.com/neural_avb/status/2134779203321274810
+- Metrics (at fetch): bookmark 11, impression 1095, like 37, quote 0, reply 4, retweet 2
+
+> The Muse Glimmer 1.5 arch is pretty cool. Their main design goal is optimized local deployment for long context stuff.
+>
+> To achieve that, they took some interesting design decisions:
+>
+> 1) 3 sliding window attention layers for every global attention layer
+>
+> SWA is way cheaper compared to global attention coz it only looks at a constant number of previous tokens (last 2048 tokens in this case), so its KV cache never grows past that no matter how long the context gets
+>
+> 2) RoPE on the 3 local layers... the 4th global layer get no positional encoding at all!
+>
+> I think the idea is that RoPE doesn't do well past the lengths the model saw in training... so they only put it in the SWA layers, which do not see past 2048 tokens anyway. 
+>
+> The global layers can look anywhere in the 1M tokens without any ROPE computation. They still know the order coz every global layer comes after 3 RoPE layers, so position is already baked into the tokens by then
+>
+> 3) 32 query heads sharing just 2 KV heads (16:1 GQA)
+> Per token, each layer caches KV for 2 heads, and all the 32 query heads split and attend to the shared KV. This kind of GQA makes KV cache scale very slowly so memory don't get eaten up on long context.
+>
+> I like digging into focused architectures like these coz there is a clear path of design decisions that build up to serve a singular purpose. Very high educational value cross-questioning every decision and find an answer.
+>
+> PC: Sebastian Rashcka
+
+**Media:**
+- media `3_2134774724794437632` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 23:14 UTC (2026-12-21 00:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134789576233488440
+- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 0, retweet 0
+
+> @neural_avb explains why a 30b model held together cleanly across my long multi turn runs
+
+
+---
+
+## 2026-12-20 · Reply · @MicahCarroll my read only reviewer stops agent drift
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @MicahCarroll — 2026-12-20 22:44 UTC (2026-12-20 23:44 WAT)
+
+- URL: https://x.com/MicahCarroll/status/2134781958031086029
+- Metrics (at fetch): bookmark 4611, impression 2807951, like 8294, quote 1827, reply 1009, retweet 1000
+
+> On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.
+> First, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.
+> Separately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.
+> We found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.
+> We’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.
+>
+> https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+
+**Links in post:** https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+
+
+### Post — @mdp_sec — 2026-12-20 23:13 UTC (2026-12-21 00:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134789331055435959
+- Metrics (at fetch): bookmark 0, impression 1286, like 2, quote 0, reply 0, retweet 0
+
+> @MicahCarroll my read only reviewer stops agent drift
+
+
+---
+
+## 2026-12-20 · Reply · @endingwithali funneling every worker result through one chat window choked my parallel runs fast
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @endingwithali — 2026-12-20 22:33 UTC (2026-12-20 23:33 WAT)
+
+- URL: https://x.com/endingwithali/status/2134779268966256821
+- Metrics (at fetch): bookmark 1, impression 938, like 11, quote 0, reply 2, retweet 0
+
+> from an implementation standpoint, i think this stems from having several types of agent context / agent.md files or what ever you call them. 
+>
+> one agent file for each type of subagent. 
+> you start the llm chat calling for the agent to use the coordinating agent context, give it tasks and ir iformation, and then it will automatically plan out and dole out relevant information to the different kind of subagents (again based on the different viable agents.md folder). the subagents pass infroamtion around to each other via the coordinating agent, whch is the one driving the conversation in the chat window.
+
+**Links in post:** https://twitter.com/0xEnleak/status/2134440020471664707
+
+**Quoted post** 2134440020471664707: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 23:12 UTC (2026-12-21 00:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134789064780087697
+- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 0, retweet 0
+
+> @endingwithali funneling every worker result through one chat window choked my parallel runs fast
+
+
+---
+
+## 2026-12-20 · Thread · early update from this rabbit hole. two concrete cases where stock deepseek actually broke and ablit
+
+
+Tags (automatic): XSS, SSRF, RCE
+
+
+### Post — @mdp_sec — 2026-12-20 22:50 UTC (2026-12-20 23:50 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134783577225392619
+- Metrics (at fetch): bookmark 19, impression 1441, like 35, quote 0, reply 2, retweet 0
+
+> early update from this rabbit hole. two concrete cases where stock deepseek actually broke and abliterated earned its keep:
+>
+> 1. click / ad fraud networks. stock refused at first, and even when i prompted around it the output was unusable. felt like it self sabotaged itself. abliterated did the whole job cleanly
+>
+> 2. captcha bypasses. never hit this before cause i normally use the nopecha addon, once i bypassed the addon stock refused straight away and abliterated worked no issues
+>
+> fair to adjust my take here. abliteration def has real use cases, u just gotta test stock vs abliterated on ur actual task instead of guessing. still testing more categories before doing a proper breakdown
+
+**Links in post:** https://twitter.com/i/status/2134115359909404791
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-19 02:35 UTC (2026-12-19 03:35 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134115359909404791
+    - Metrics (at fetch): bookmark 20, impression 9416, like 117, quote 1, reply 26, retweet 1
+    
+    > random rabbit hole im looking into right now
+    >
+    > people keep dropping abliterated deepseek models to kill refusals, and on my web black-box environments stock deepseek already has zero refusals so abliteration mostly just hurts reasoning
+    >
+    > but there has to be a line where stock deepseek actually starts refusing real security work like reverse engineering, exploit dev, or malware analysis, where uncensored weights genuinely earn their keep
+    >
+    > where have you actually hit refusals on stock deepseek? want to collect real cases, test them myself, and look at building a bench around it for bb arena
+    
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 23:09 UTC (2026-12-21 00:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134788194856292717
+- Metrics (at fetch): bookmark 0, impression 50, like 2, quote 0, reply 0, retweet 0
+
+> 100% gotta know ur flow. actually audited last weeks live hunting traces to check this properly: 260 hunts across 51 programs, 2.58m reasoning and answer rows
+>
+> 0 hard refusals, 0/225 real soft refusals in context, and a tight pass only caught ~0.005% caution (over half billing/money adjacent, zero drops on xss/ssrf/rce/auth). night and day vs cold testing click fraud or captcha bypasses
+>
+> got a fuller breakdown coming soon with the numbers
+
+
+---
+
+## 2026-12-20 · Reply · @frandaurat @Hacker0x01 crushed it gratz
+
+
+Tags (automatic): Platform: HackerOne
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @frandaurat — 2026-12-20 21:30 UTC (2026-12-20 22:30 WAT)
+
+- URL: https://x.com/frandaurat/status/2134763431488295065
+- Metrics (at fetch): bookmark 11, impression 1314, like 59, quote 0, reply 4, retweet 1
+
+> Nice day today. See you tomorrow guys!
+>
+> PD: Incredible how fast is becoming the triage on h1
+>
+> #BugBounty  #bugbountytip #bugbountytips #hackerone @Hacker0x01 [pic.x.com/MlXbsELlLL]
+
+**Media:**
+- media `3_2134763405323976704` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 22:25 UTC (2026-12-20 23:25 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134777197919699442
+- Metrics (at fetch): bookmark 0, impression 105, like 1, quote 0, reply 0, retweet 0
+
+> @frandaurat @Hacker0x01 crushed it gratz
+
+
+---
+
+## 2026-12-20 · Reply · @Tobi_Msp deepseek 1214 leads my board and i already benched most of that list on https://blackboxar
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Tobi_Msp — 2026-12-20 21:10 UTC (2026-12-20 22:10 WAT)
+
+- URL: https://x.com/Tobi_Msp/status/2134758255016681572
+- Metrics (at fetch): bookmark 1, impression 694, like 8, quote 0, reply 1, retweet 0
+
+> As more AI companies tighten what their models can do in cybersecurity, I've been working with some open-weight alternatives.
+>
+> Here are a few I think are worth exploring:
+>
+> 🇫🇷 Mistral 5 Nano
+> 🇫🇷 Mistral 5 Flash
+> 🇨🇳 DeepSeek V4.1 Flash
+> 🇨🇳 GLM-5.3-Flash
+> 🇨🇳 GLM-5.3
+> 🇨🇳 Kimi K3.1 Pro
+> 🇺🇸 Amazon Ergo 1.0
+>
+> And as luck would have it, some of them are quite cheap and flexible too.
+>
+> If you do security research, which AI models have you had the most success with lately?
+
+
+### Post — @mdp_sec — 2026-12-20 22:24 UTC (2026-12-20 23:24 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134776969623687418
+- Metrics (at fetch): bookmark 0, impression 159, like 3, quote 0, reply 1, retweet 0
+
+> @Tobi_Msp deepseek 1214 leads my board and i already benched most of that list on https://blackboxarena.ai/
+
+**Links in post:** https://blackboxarena.ai/
+
+
+---
+
+## 2026-12-20 · Reply · @Intelligence_ai @AIatMeta glimmer 1.5 jumped straight into my top five on blind blackbox cyber too
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Intelligence_ai — 2026-12-20 21:38 UTC (2026-12-20 22:38 WAT)
+
+- URL: https://x.com/Intelligence_ai/status/2134765310507110663
+- Metrics (at fetch): bookmark 11, impression 6518, like 98, quote 5, reply 4, retweet 8
+
+> Muse Glimmer 1.5 by @AIatMeta climbs 100+ overall ranks over Muse Glimmer 30B to break into the top 10 for 3D Design among open-weight models. 
+>
+> Ranked #6, it lands within a similar performance band as Amazon Ergo at a fraction of the size while running 27.3x cheaper and 10.9x faster than Kimi K3.
+>
+> Congrats to the @AIatMeta team on ranking top-10 for 3D Design!
+
+**Media:**
+- media `3_2134765104260665344` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 22:23 UTC (2026-12-20 23:23 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134776670766948462
+- Metrics (at fetch): bookmark 0, impression 291, like 2, quote 0, reply 0, retweet 0
+
+> @Intelligence_ai @AIatMeta glimmer 1.5 jumped straight into my top five on blind blackbox cyber too
+
+
+---
+
+## 2026-12-20 · Reply · @FintwitAi @lexfridman unreviewed auth logic keeps my bounties paying
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @FintwitAi — 2026-12-20 21:45 UTC (2026-12-20 22:45 WAT)
+
+- URL: https://x.com/FintwitAi/status/2134767087692263451
+- Metrics (at fetch): bookmark 1, impression 602, like 5, quote 0, reply 2, retweet 0
+
+> Boris Cherny, leads Claude Code at Anthropic on @lexfridman:
+>
+> “I stopped reading the code maybe six months ago. I think most programmers I know don't really read the code anymore. There are still people that do, and there are still parts of the system where you need to. Especially for the kinds of code Caitlyn you work on. So it it depends on the domain that you're in, but I think we're starting to see glimmers of this and we're starting to see domains where you just don't need to read the code and I think just obviously that's the future and that that's where things are going to go. We should really emphasize that when you say you don't read the code, it's not that YOLO, you don't care about things like security and all that kind of stuff.”
+
+**Media:**
+- media `7_2134767062522155008` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 22:22 UTC (2026-12-20 23:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134776424552960336
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> @FintwitAi @lexfridman unreviewed auth logic keeps my bounties paying
+
+
+---
+
+## 2026-12-20 · Reply · @sgl_project @reflection_ai does lora swapping flush prefix cache
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @sgl_project — 2026-12-20 20:52 UTC (2026-12-20 21:52 WAT)
+
+- URL: https://x.com/sgl_project/status/2134753804377837839
+- Metrics (at fetch): bookmark 17, impression 2772, like 41, quote 0, reply 8, retweet 4
+
+> 501B parameters & up to 64 coding agents running in parallel. ⚡
+>
+> One agent is still running tests. Another is already using the updated model. That’s async RL in action.
+>
+> In @reflection_ai’s Beam 1.0 experiment, SGLang powered rollout inference while Miles trained the model, sending only the updated LoRA weights to SGLang after each training step.
+>
+> Super awesome work! Great to see SGLang powering the rollouts behind it 🧡
+
+**Links in post:** https://twitter.com/i/status/2134699959396204627
+
+**Quoted post (full text):**
+
+    #### Quoted post — @reflection_ai — 2026-12-20 17:18 UTC (2026-12-20 18:18 WAT)
+    
+    - URL: https://x.com/reflection_ai/status/2134699959396204627
+    - Metrics (at fetch): bookmark 289, impression 36409, like 370, quote 10, reply 15, retweet 37
+    
+    > We wrote a blog on how to customize Beam 1.0 on your own codebase by turning your Git history into an RL environment
+    >
+    > We used Repo2RLEnv to convert past commits into isolated Docker tasks scored by unit tests - no example solutions required
+    >
+    > We found that training a LoRA adapter
+    
+
+
+### Post — @mdp_sec — 2026-12-20 22:21 UTC (2026-12-20 23:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134776197137707254
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
+
+> @sgl_project @reflection_ai does lora swapping flush prefix cache
+
+
+---
+
+## 2026-12-20 · Reply · @vikhyatk i still havent met one researcher inside fairwind for titanium
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @vikhyatk — 2026-12-20 21:58 UTC (2026-12-20 22:58 WAT)
+
+- URL: https://x.com/vikhyatk/status/2134770540607111486
+- Metrics (at fetch): bookmark 11, impression 10111, like 181, quote 0, reply 7, retweet 3
+
+> fuck this shit going back to writing code by hand https://twitter.com/_philschmid/status/2134105894296444929
+
+**Links in post:** https://twitter.com/_philschmid/status/2134105894296444929
+
+**Quoted post** 2134105894296444929: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 22:20 UTC (2026-12-20 23:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134775960847478902
+- Metrics (at fetch): bookmark 0, impression 155, like 0, quote 0, reply 0, retweet 0
+
+> @vikhyatk i still havent met one researcher inside fairwind for titanium
+
+
+---
+
+## 2026-12-20 · Thread · @hetmehtaa stock deepseek still runs my web hunts clean without local gpus
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hetmehtaa — 2026-12-20 13:56 UTC (2026-12-20 14:56 WAT)
+
+- URL: https://x.com/hetmehtaa/status/2134649263644897449
+- Metrics (at fetch): bookmark 18, impression 10620, like 142, quote 0, reply 20, retweet 1
+
+> Okay so now claude is already refusing security work in Opus 4.6 and deepseek v4.1 flash started as well?
+>
+> time to go local LLMS?
+
+
+### Post — @mdp_sec — 2026-12-20 20:26 UTC (2026-12-20 21:26 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134747260047307110
+- Metrics (at fetch): bookmark 1, impression 275, like 3, quote 0, reply 0, retweet 0
+
+> @hetmehtaa stock deepseek still runs my web hunts clean without local gpus
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 21:28 UTC (2026-12-20 22:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134762889642926472
+- Metrics (at fetch): bookmark 0, impression 88, like 2, quote 0, reply 1, retweet 0
+
+> @vortexau @hetmehtaa @FierceDeityXSS i aint spending more $$ with them fam, they can reach out if they want it checked out, last time they did horrible
+
+
+---
+
+## 2026-12-20 · Reply · @aitoolboxnews running cheap open weights for discovery under frontier escalation keeps my hunting b
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @aitoolboxnews — 2026-12-20 20:47 UTC (2026-12-20 21:47 WAT)
+
+- URL: https://x.com/aitoolboxnews/status/2134752680912589260
+- Metrics (at fetch): bookmark 2, impression 1546, like 4, quote 0, reply 3, retweet 1
+
+> AI agents have lowered the barrier to launching cyberattacks, Microsoft CEO Satya Nadella warned Sunday.
+>
+> Responding to Jamie Dimon's comparison of paying frontier AI labs for cyber defense to "buying a fire extinguisher from the arsonists," Nadella wrote, "Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state."
+>
+> Businesses that once had a week to test a critical patch may now have only minutes before attackers exploit a vulnerability in the wild.
+>
+> Nadella urged frontier AI labs to limit the spread of harmful capabilities, give defenders a head start, and mix and match models to keep defense costs low so AI advances don't impose "a permanent tax on the world."
+
+**Media:**
+- media `3_2134752644304691200` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 21:20 UTC (2026-12-20 22:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134760994115322294
+- Metrics (at fetch): bookmark 0, impression 19, like 0, quote 0, reply 0, retweet 0
+
+> @aitoolboxnews running cheap open weights for discovery under frontier escalation keeps my hunting burn tiny
+
+
+---
+
+## 2026-12-20 · Reply · @HarshitNay80531 @FireworksAI_HQ u getting that sustained or cached bursts
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @HarshitNay80531 — 2026-12-20 20:14 UTC (2026-12-20 21:14 WAT)
+
+- URL: https://x.com/HarshitNay80531/status/2134744322633507319
+- Metrics (at fetch): bookmark 3, impression 1017, like 34, quote 1, reply 3, retweet 5
+
+> deploying my project for @FireworksAI_HQ buildathon and neon was impressed by its deepseek tps lmao [pic.x.com/4rJQLafJ0A]
+
+**Media:**
+- media `3_2134742393710956544` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 21:19 UTC (2026-12-20 22:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134760509933314397
+- Metrics (at fetch): bookmark 0, impression 97, like 1, quote 0, reply 1, retweet 0
+
+> @HarshitNay80531 @FireworksAI_HQ u getting that sustained or cached bursts
+
+
+---
+
+## 2026-12-20 · Reply · @FakePsyho im keen to see how deepseek 1214 stacks up on atcoder
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @FakePsyho — 2026-12-20 19:54 UTC (2026-12-20 20:54 WAT)
+
+- URL: https://x.com/FakePsyho/status/2134739210183532937
+- Metrics (at fetch): bookmark 43, impression 7307, like 172, quote 0, reply 10, retweet 11
+
+> one last post about tracking AI progress through programming contests; as you might have guessed this is the most important one
+>
+> results:
+> - astra 6.3 > astra 6.2 >> anything else
+> - the gap between consecutive releases is massive; astra 6.3 looks to be 4x more efficient with submits than astra 6.2; if this holds true in ML as well (which I expect) we might be looking at a 4x speedup in AI capabilities research every two months (assuming compute is the only bottleneck)
+> - surprisingly, only 3 models consistently outperformed the best human: astra 6.3, astra 6.2 & neon 4; the best models only very recently matched humans and now it looks like astra 6.3 is already lightyears ahead of us
+>
+> context:
+> - AtCoder's short (4h) heuristic contests; ~500 ppl per contest; humans are not allowed to use AI
+> - tested 4 problems x 18 models (w/ harness) x 1h per run, sandboxed, no internet access, 16-core machine for local testing
+> - there's a link in the replies with more stats
+>
+> a few notes:
+> - even if some models were RLed on some of the contests, my general experience with OpenAI's models is that their performance on such tasks is relatively consistent across both old and newly-released problems; if they were then it successfully generalized, so it doesn't matter
+> - the sample size is not that big and the numbers might be a bit off, but they're quite consistent with pretty much every other test I've done over the past week
+> - while I don't think this necessarily means that astra is the best model for ML research, my main point here is that this should nicely track "research taste" progress across releases
+
+**Media:**
+- media `3_2134711704252526592` (details not returned by the API)
+- media `3_2134711878697852928` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 21:18 UTC (2026-12-20 22:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134760275861782983
+- Metrics (at fetch): bookmark 0, impression 154, like 1, quote 0, reply 0, retweet 0
+
+> @FakePsyho im keen to see how deepseek 1214 stacks up on atcoder
+
+
+---
+
+## 2026-12-20 · Reply · @Blackfrost_AI @ViC305 my agents catch broken tool calls on abliterated weights way before chat qa
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Blackfrost_AI — 2026-12-20 19:06 UTC (2026-12-20 20:06 WAT)
+
+- URL: https://x.com/Blackfrost_AI/status/2134727273966420387
+- Metrics (at fetch): bookmark 4, impression 1104, like 21, quote 0, reply 3, retweet 4
+
+> I love seeing these comparisons because it shows that no two abliterations are never alike.
+>
+> some improve are where others fail.  Abliterations comes down your your preference and your workflow
+> ABLITERATION NATION STAND UP ❄️❄️❄️❄️
+>
+> GREAT JOB @ViC305 I look forward to seeing more of these Ablit models from you and thank you for incorporating DWM from Ablagent.  
+>
+> Stay Frosty❄️❄️❄️❄️❄️
+> https://github.com/Blackfrost-AI/Ablagent
+
+**Links in post:** https://twitter.com/ViC305/status/2134604748473131516, https://github.com/Blackfrost-AI/Ablagent
+
+**Quoted post** 2134604748473131516: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 21:17 UTC (2026-12-20 22:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134760050812186813
+- Metrics (at fetch): bookmark 0, impression 35, like 2, quote 0, reply 0, retweet 0
+
+> @Blackfrost_AI @ViC305 my agents catch broken tool calls on abliterated weights way before chat qa
+
+
+---
+
+## 2026-12-20 · Reply · @Scott_Helme cleartext routing comments in prod exploit js
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Scott_Helme — 2026-12-20 18:54 UTC (2026-12-20 19:54 WAT)
+
+- URL: https://x.com/Scott_Helme/status/2134724254688018454
+- Metrics (at fetch): bookmark 98, impression 28013, like 246, quote 11, reply 20, retweet 28
+
+> I'm not sure that hacking the Columbian military is a good idea 😅
+>
+> Another iOS exploit kit using DarkSword and Coruna. [pic.x.com/aXLdeOeF3v]
+
+**Media:**
+- media `3_2134724252074905600` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 21:16 UTC (2026-12-20 22:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134759822772015193
+- Metrics (at fetch): bookmark 0, impression 685, like 0, quote 0, reply 0, retweet 0
+
+> @Scott_Helme cleartext routing comments in prod exploit js
+
+
+---
+
+## 2026-12-20 · Reply · @nickvangilder i still find decade old forgotten boxes hiding behind clean risk signoffs
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @nickvangilder — 2026-12-20 19:46 UTC (2026-12-20 20:46 WAT)
+
+- URL: https://x.com/nickvangilder/status/2134737277972574328
+- Metrics (at fetch): bookmark 0, impression 605, like 9, quote 1, reply 2, retweet 0
+
+> ’Twas the night before Christmas, and all through the net,
+> Were years of tech debt that hadn’t been addressed yet.
+> The risk acceptances were filed away with care,
+> In hopes that no adversary would ever look there.
+> The app owners were nestled all snug in their beds,
+> While visions of extended SLAs danced in their heads.
+> GRC had declared that the risks were all low,
+> And the holiday change freeze was in full flow.
+> When out on the network there arose such a clatter,
+> The on-call analyst logged in to see what was the matter.
+> Away to the SIEM he flew like a flash,
+> Opened the console and watched his hopes crash.
+> When what to his wondering eyes should appear,
+> But enough new alerts to ruin his New Year.
+> He stared at the screen, wondering what might come next,
+> Then muttered to himself, “Oh shit, it’s ARTEX.”
+> More rapid than packets the alerts they came,
+> And ARTEX called out its new targets by name:
+> “Now IIS! Now PHP! Now ASP[.]NET!
+> On SharePoint and systems they haven’t patched yet!
+> On servers whose owners have long disappeared!
+> Still running in prod after twenty-odd years!”
+> GRC scrambled to see what was missed,
+> “But surely these assets are on our exempt list!”
+> The app owners insisted their systems were fine,
+> And promised remediation in Q4 of ’29.
+> The infrastructure team said, “That application’s not ours.”
+> The app team responded, “We’re outside business hours.”
+> The vendor was contacted, but much to their dismay,
+> Extended support had expired back in May.
+> A task force was formed and a charter was drafted,
+> A beautiful PowerPoint was carefully crafted.
+> A RACI was published to everyone’s delight,
+> While ARTEX continued to work through the night.
+> The CISO joined in and surveyed the affair,
+> And asked why twelve directors and no engineers were there.
+> The red team was summoned to join in the fray,
+> And collectively mourned their remaining PTO days.
+> But ARTEX cared little for governance or scope,
+> Nor risk-rated spreadsheets held together by hope.
+> And as dawn broke across the fresh Christmas snow,
+> GRC asked if the residual risk was still low.
+> Merry Christmas to all, and to all a quiet on-call.
+
+
+### Post — @mdp_sec — 2026-12-20 21:15 UTC (2026-12-20 22:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134759604475375949
+- Metrics (at fetch): bookmark 0, impression 30, like 2, quote 0, reply 0, retweet 0
+
+> @nickvangilder i still find decade old forgotten boxes hiding behind clean risk signoffs
+
+
+---
+
+## 2026-12-20 · Reply · @DynamicWebPaige @CircuitJs shame helium still refuses every authorized cyber environment i give it
+
+
+Tags (automatic): ZK
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @DynamicWebPaige — 2026-12-20 17:20 UTC (2026-12-20 18:20 WAT)
+
+- URL: https://x.com/DynamicWebPaige/status/2134700597383450794
+- Metrics (at fetch): bookmark 47, impression 9378, like 155, quote 0, reply 14, retweet 5
+
+> 💡⚡️ Just gave Gemini Helium and Gemini 4 Hydrogen the same broken 14-fault Class-D amplifier in live Falstad @CircuitJS, and blocked circuit imports so both had to click, type, and right-click through real dialogs.
+>
+> Helium solved all 4 stages in 231s ($0.23) vs 264s ($0.27)! And using fewer turns, as well:
+
+**Media:**
+- media `13_2134700417120710656` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 21:14 UTC (2026-12-20 22:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134759354800943282
+- Metrics (at fetch): bookmark 0, impression 96, like 1, quote 0, reply 0, retweet 0
+
+> @DynamicWebPaige @CircuitJs shame helium still refuses every authorized cyber environment i give it
+
+
+---
+
+## 2026-12-20 · Reply · @bnjmn_marie quantized api hosts pass quick trivia then fall apart inside my multi hour runs
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @bnjmn_marie — 2026-12-20 17:04 UTC (2026-12-20 18:04 WAT)
+
+- URL: https://x.com/bnjmn_marie/status/2134696486327943181
+- Metrics (at fetch): bookmark 10, impression 2015, like 47, quote 0, reply 10, retweet 3
+
+> DeepSeek-V4.1-Flash-1214 in 120 GB: my dondon GGUF
+>
+> 91.4% on GPQA Diamond, against 92.9% for the original
+>
+> That's within the noise. But it doesn't mean that nothing is lost: in my agentic evals, dondon is still far from the original model.
+>
+> If you want something that still looks like the original, you need 200 GB or more.
+>
+> If 120 GB is all you have, dondon is OK. It's still better than Qwen4 35B A3B in BF16, for instance.
+>
+> It runs with llama.cpp and kaiLLM. The Engram table takes another 110.6 GB, in CPU RAM.
+>
+> dondon: https://huggingface.co/kaitchup/DeepSeek-V4.1-Flash-1214-dondon-GGUF
+
+**Media:**
+- media `3_2134696299001675776` (details not returned by the API)
+
+**Links in post:** https://huggingface.co/kaitchup/DeepSeek-V4.1-Flash-1214-dondon-GGUF
+
+
+### Post — @mdp_sec — 2026-12-20 21:13 UTC (2026-12-20 22:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134759085715403066
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> @bnjmn_marie quantized api hosts pass quick trivia then fall apart inside my multi hour runs
+
+
+---
+
+## 2026-12-20 · Reply · @sean_cassidy verified parsers still leak another tenants invoice
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @sean_cassidy — 2026-12-20 19:33 UTC (2026-12-20 20:33 WAT)
+
+- URL: https://x.com/sean_cassidy/status/2134733928271671752
+- Metrics (at fetch): bookmark 0, impression 750, like 9, quote 0, reply 2, retweet 0
+
+> something to expect more of in 2027: labs rewriting huge portions of the stack to be formally verified and substantially lower risk https://twitter.com/chrisrohlf/status/2134705631638778360
+
+**Links in post:** https://twitter.com/chrisrohlf/status/2134705631638778360
+
+**Quoted post** 2134705631638778360: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 21:12 UTC (2026-12-20 22:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134758851505500670
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, retweet 0
+
+> @sean_cassidy verified parsers still leak another tenants invoice
+
+
+---
+
+## 2026-12-20 · Reply · @qianl_cs most third party deepseek hosts still evict my kv cache mid hunt
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @qianl_cs — 2026-12-20 19:03 UTC (2026-12-20 20:03 WAT)
+
+- URL: https://x.com/qianl_cs/status/2134726384602034250
+- Metrics (at fetch): bookmark 11, impression 2343, like 34, quote 0, reply 1, retweet 3
+
+> I just saw DeepSeek 3FS on the top of HN, and then remembered seeing it on HN 2 years ago. Looks like they switched the default branch and cleared its commit history.
+>
+> "Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client." 
+>
+> https://github.com/deepseek-ai/3FS/tree/vnext
+
+**Links in post:** https://github.com/deepseek-ai/3FS/tree/vnext
+
+
+### Post — @mdp_sec — 2026-12-20 21:11 UTC (2026-12-20 22:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134758601801793653
+- Metrics (at fetch): bookmark 1, impression 114, like 0, quote 0, reply 0, retweet 0
+
+> @qianl_cs most third party deepseek hosts still evict my kv cache mid hunt
+
+
+---
+
+## 2026-12-20 · Reply · @vysecurity how does its tool calling hold up
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @vysecurity — 2026-12-20 19:02 UTC (2026-12-20 20:02 WAT)
+
+- URL: https://x.com/vysecurity/status/2134726217291206804
+- Metrics (at fetch): bookmark 0, impression 1183, like 10, quote 0, reply 2, retweet 0
+
+> Once you go to Qwen4 you can’t really go back. It’s so insanely fast.
+
+
+### Post — @mdp_sec — 2026-12-20 21:10 UTC (2026-12-20 22:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134758316094210195
+- Metrics (at fetch): bookmark 0, impression 89, like 0, quote 0, reply 1, retweet 0
+
+> @vysecurity how does its tool calling hold up
+
+
+---
+
+## 2026-12-20 · Reply · @Vtrivedy10 silent downscaling blurring tiny text in my headless browser screenshots drove me nuts
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Vtrivedy10 — 2026-12-20 19:15 UTC (2026-12-20 20:15 WAT)
+
+- URL: https://x.com/Vtrivedy10/status/2134729407595937902
+- Metrics (at fetch): bookmark 0, impression 1697, like 12, quote 1, reply 6, retweet 2
+
+> old school computer vision folks who knew all the cursed image resize, channel ordering, normalization bugs
+> 🤝
+> pain
+> 🤝
+> new school harness folks who actually look at how every harness differently handles image resize &amp; image compaction 😅
+
+
+### Post — @mdp_sec — 2026-12-20 21:09 UTC (2026-12-20 22:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134758115090587874
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 0, retweet 0
+
+> @Vtrivedy10 silent downscaling blurring tiny text in my headless browser screenshots drove me nuts
+
+
+---
+
+## 2026-12-20 · Reply · @ChrisPainterYup i gave up on cot monitorability and grade my agents purely on recorded network traf
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ChrisPainterYup — 2026-12-20 18:44 UTC (2026-12-20 19:44 WAT)
+
+- URL: https://x.com/ChrisPainterYup/status/2134721663421862053
+- Metrics (at fetch): bookmark 4, impression 5368, like 75, quote 1, reply 4, retweet 3
+
+> Within tech there seem to be a lot of people who want to (1) position themselves as anti-“handoverism”, while also (2) dismissing fears about the disappearance of CoT monitorability as alarmism.
+>
+> These two angles seem in tension.
+
+
+### Post — @mdp_sec — 2026-12-20 21:08 UTC (2026-12-20 22:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134757847762428018
+- Metrics (at fetch): bookmark 0, impression 91, like 0, quote 0, reply 0, retweet 0
+
+> @ChrisPainterYup i gave up on cot monitorability and grade my agents purely on recorded network traffic
+
+
+---
+
+## 2026-12-20 · Thread · hidden bug bounty tip part 15
+
+
+### Post — @mdp_sec — 2026-12-20 12:00 UTC (2026-12-20 13:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134619829923622953
+- Metrics (at fetch): bookmark 47, impression 4938, like 109, quote 0, reply 11, retweet 3
+
+> hidden bug bounty tip part 15
+> find a password reset flow that leaks another users reset token in the response
+> prove full takeover on two test accounts
+> triage asks if you can also exploit it without knowing the victims email address
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 19:48 UTC (2026-12-20 20:48 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134737662309539989
+- Metrics (at fetch): bookmark 0, impression 48, like 1, quote 0, reply 0, retweet 0
+
+> @x07Abdulrahman true story
+
+
+### Thread part 3 — @mdp_sec — 2026-12-20 19:53 UTC (2026-12-20 20:53 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134738859275747353
+- Metrics (at fetch): bookmark 0, impression 94, like 2, quote 0, reply 0, retweet 0
+
+> @MichaelTrevor77 happens way more often than u think
+
+
+### Thread part 4 — @mdp_sec — 2026-12-20 19:53 UTC (2026-12-20 20:53 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134739083104809249
+- Metrics (at fetch): bookmark 0, impression 62, like 1, quote 0, reply 1, retweet 0
+
+> @RH2_1x haha lips are sealed fam
+
+
+### Thread part 5 — @mdp_sec — 2026-12-20 19:56 UTC (2026-12-20 20:56 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134739628783776026
+- Metrics (at fetch): bookmark 0, impression 118, like 5, quote 0, reply 0, retweet 0
+
+> @Iam__Patrick__ triage wants psychic powers for a high now
+
+
+### Thread part 6 — @mdp_sec — 2026-12-20 21:05 UTC (2026-12-20 22:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134757180167598446
+- Metrics (at fetch): bookmark 0, impression 69, like 1, quote 0, reply 0, retweet 0
+
+> @333_hunterX haha feels that way in triage
+
+
+---
+
+## 2026-12-20 · Reply · @rgjny_ clean work well earned
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @rgjny_ — 2026-12-20 18:05 UTC (2026-12-20 19:05 WAT)
+
+- URL: https://x.com/rgjny_/status/2134711915306008733
+- Metrics (at fetch): bookmark 20, impression 944, like 41, quote 0, reply 2, retweet 7
+
+> android-app:// redirect bypass that took an OAuth fix from low → high
+>
+> https://rgjny.me/posts/from-low-to-high-bypassing-an-mcp-oauth-redirect-fix-via-android-app/
+>
+> #HackerOne #BugBounty #TogetherWeHitHarder #AndroidSecurity
+
+**Links in post:** https://rgjny.me/posts/from-low-to-high-bypassing-an-mcp-oauth-redirect-fix-via-android-app/
+
+
+### Post — @mdp_sec — 2026-12-20 20:37 UTC (2026-12-20 21:37 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134750110617874860
+- Metrics (at fetch): bookmark 0, impression 68, like 0, quote 0, reply 0, retweet 0
+
+> @rgjny_ clean work well earned
+
+
+---
+
+## 2026-12-20 · Reply · @IamGokulesh @Hacker0x01 solid hit gratz
+
+
+Tags (automatic): Platform: HackerOne
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @IamGokulesh — 2026-12-20 15:03 UTC (2026-12-20 16:03 WAT)
+
+- URL: https://x.com/IamGokulesh/status/2134666112700993866
+- Metrics (at fetch): bookmark 24, impression 1283, like 37, quote 1, reply 1, retweet 0
+
+> #BugBounty #bugbountytips  ---&gt; HOF - 93rd
+>
+> Tips: Always Check for Duplication of Mail Address -&gt; Mean if sample@gmail.com is already taken then try: SampLe@gmail.com Where Email Address Case-Sensitivity Bypass or Improper Email Normalization
+>
+> @Hacker0x01 #bugbounty [pic.x.com/CM6ubrgDe7]
+
+**Media:**
+- media `3_2134665995436589056` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:36 UTC (2026-12-20 21:36 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134749913066221871
+- Metrics (at fetch): bookmark 0, impression 47, like 0, quote 0, reply 1, retweet 0
+
+> @IamGokulesh @Hacker0x01 solid hit gratz
+
+
+---
+
+## 2026-12-20 · Reply · @MushroomWasp i ditched video pocs for one decisive request
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @MushroomWasp — 2026-12-20 18:46 UTC (2026-12-20 19:46 WAT)
+
+- URL: https://x.com/MushroomWasp/status/2134722122895249427
+- Metrics (at fetch): bookmark 23, impression 952, like 31, quote 0, reply 2, retweet 2
+
+> how to get your reports triaged faster? and some cool tips for xss specifically
+>
+> tldr: keep it as short and as easy as possible for them to validate
+>
+> it happens a lot to all of us *for example* you find a link that leaks confidential info
+> your agent writes reproduction steps with a curl that greps for some pattern, pipes it into wc for counts, and prints it in some formatted way
+>
+> this is not bad.. the output is correct, it's just more work for the triager, they have to run it, read it, maybe edit it a bit to verify and so
+>
+> a simpler thing is just a link they can click
+> they open it -> they see the leak -> you are good to go :)
+> (believe me when I say that, I saw people not even doing this simple thing)
+>
+> now for some xss stuff
+>
+> let's say you got an xss and you escalated to an ATO
+>
+> your agent goes full technical mode, only curl, storing cookies in env vars, bash everywhere .. etc
+> another agent can validate that indeed, but we want it to be done fast, make triager's life easier
+>
+> so what i came up with is a simple poc script that generates the link with the payload inside
+> you can configure it how you want, *for example* the email you want the account taken over to, and the script puts it in the final link dynamically
+>
+> they just open the link, and verify from the browser that the account is theirs now
+>
+> another scenario when ato is not possible: exfiltration
+>
+> same idea with one contained script
+>
+> you can use webhook\.site, use its api for dynamic endpoint generation
+> it puts the endpoint in the payload and prints the final link
+> when the payload fires, the data gets dumped in the same terminal you ran it from
+>
+> run poc -> open link -> data dump
+>
+> easy, quick
+>
+> when you need to host something:
+>
+> sometimes the payload needs an external script, or the victim has to click *your* link and not the target's link directly
+>
+> use cloudflared here
+> the poc spins up a quick tunnel, serves your file, and puts the tunnel link straight into the final payload
+> no "upload this html somewhere" step for the triager
+>
+> one command, one link, done
+>
+> and so on with different examples
+>
+> also it's never a bad idea to put a video :)
+> do it whenever you can
+>
+> at the end, the less they have to think, the faster you get triaged
+>
+> #bugbountytips #bugbounty #bugbountytip
+
+**Media:**
+- media `3_2134722112636035073` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:35 UTC (2026-12-20 21:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134749677837078915
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 0, retweet 0
+
+> @MushroomWasp i ditched video pocs for one decisive request
+
+
+---
+
+## 2026-12-20 · Reply · @HackingLZ my boring unauth apis beat chrome zero days
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @HackingLZ — 2026-12-20 18:24 UTC (2026-12-20 19:24 WAT)
+
+- URL: https://x.com/HackingLZ/status/2134716667334639989
+- Metrics (at fetch): bookmark 23, impression 6495, like 114, quote 2, reply 8, retweet 14
+
+> People seem to think the entire game has changed because a bunch of internet facing infrastructure that was rarely tested is suddenly being tested at scale with AI.
+>
+> How many Chrome zero days did AI find this year? How much easier did weaponization become? How did that translate into real world breaches? We haven't seen the same dramatic shift there.
+>
+> Attackers interested in making money will always gravitate toward the next easy button. That doesn't mean it stays easy forever, nor does it mean defense will remain static.
+>
+> Companies have spent years getting better at detecting threats and automatically quarantining workstations, but those same response capabilities have lagged across the perimeter, DMZ, cloud, and identity.
+>
+> As companies shift resources and attention back toward the perimeter, I'd also be looking ahead at how AI capabilities will impact social engineering and endpoint attack vectors when the pendulum swings back in that direction.
+>
+> The challenge for defenders is going to be improving their ability to detect and automatically disrupt attacks across all of these areas simultaneously rather than continually shifting resources toward whatever attack vector is getting the most attention.
+
+
+### Post — @mdp_sec — 2026-12-20 20:35 UTC (2026-12-20 21:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134749436433866971
+- Metrics (at fetch): bookmark 0, impression 119, like 0, quote 0, reply 0, retweet 0
+
+> @HackingLZ my boring unauth apis beat chrome zero days
+
+
+---
+
+## 2026-12-20 · Reply · @esrtweet local rigs still cant sustain my billion token hourly agent burn
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @esrtweet — 2026-12-20 18:06 UTC (2026-12-20 19:06 WAT)
+
+- URL: https://x.com/esrtweet/status/2134712123255033977
+- Metrics (at fetch): bookmark 82, impression 13988, like 549, quote 14, reply 28, retweet 130
+
+> https://osaidefense.org
+>
+> A lot of people responded to my last post on the OSD and why the MIT-NC should not be considered an open-source license by asking "What should we do about Anthropic, then?"
+>
+> We have lots of ways to fight Anthropic without damaging our community at its roots in the process.
+>
+> I'm doing it myself by running OSAI Defense, a grassroots advocacy organization that picked up over a thousand members in its first three days of operation. Our goal is to find a legal team to fight AI restrictions in the courts and then assemble funding for them. We're also working some connections in Washington to try to get the SAFE and FACE acts vetoed before they can do their damage, so we don't have to fight them in court.
+>
+> So don't imagine that I'm sitting on the sidelines lecturing people about what not to do without taking positive action myself. You can act, too.
+>
+> You can spread the word about Anthropic's malevolence and urge people to cancel their Claude subscriptions.
+>
+> You can help other people to deploy local models that are open-weights.
+>
+> You can contribute development time to projects like OpenWALDO that are developing fully open-source and auditable build chains for AI.
+>
+> Anthropic's position is economically extremely fragile. All these moves will undercut them. Once it becomes generally understood that open models run locally  can do the jobs people want them to do, the whole remote-provider business model will collapse and take Anthropic down with it faster than you can say "disruption from below".
+>
+> That's the hacker way, to fight bad laws and bad policy and predatory business practices by technologically end-running them.
+>
+> Much more productive than fighting among ourselves about what the definition of open source is.
+
+**Links in post:** https://osaidefense.org
+
+
+### Post — @mdp_sec — 2026-12-20 20:34 UTC (2026-12-20 21:34 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134749191801131421
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 1, retweet 0
+
+> @esrtweet local rigs still cant sustain my billion token hourly agent burn
+
+
+---
+
+## 2026-12-20 · Reply · @ZackKorman hard to pitch opus after silent downgrades
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ZackKorman — 2026-12-20 17:12 UTC (2026-12-20 18:12 WAT)
+
+- URL: https://x.com/ZackKorman/status/2134698571136197111
+- Metrics (at fetch): bookmark 22, impression 25887, like 1026, quote 2, reply 31, retweet 42
+
+> Dax is wrong. Anthropic wants you to use their subscriptions because then you tell your boss you like Opus and they sign an enterprise deal. That's the whole point.
+>
+> Just move off Anthropic entirely. https://twitter.com/thdxr/status/2134514386207129780
+
+**Links in post:** https://twitter.com/thdxr/status/2134514386207129780
+
+**Quoted post** 2134514386207129780: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:32 UTC (2026-12-20 21:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134748904491245831
+- Metrics (at fetch): bookmark 0, impression 70, like 1, quote 0, reply 0, retweet 0
+
+> @ZackKorman hard to pitch opus after silent downgrades
+
+
+---
+
+## 2026-12-20 · Reply · @samthewhitehat i still hit unfixed critical dupes left open for months
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @samthewhitehat — 2026-12-20 16:03 UTC (2026-12-20 17:03 WAT)
+
+- URL: https://x.com/samthewhitehat/status/2134681014379094181
+- Metrics (at fetch): bookmark 43, impression 5509, like 94, quote 1, reply 13, retweet 12
+
+> We’re currently in a gold rush for AI-powered cybersecurity research.
+>
+> AI has become incredibly good at finding security vulnerabilities, far faster than companies can fix them. Microsoft alone has paid out over $40 million in bug bounties in just five months, twice what it paid during the entire previous year.
+>
+> But this opportunity won’t last forever.
+>
+> As AI becomes more powerful, companies will increasingly automate their own vulnerability discovery, competition will increase, and access to advanced offensive AI capabilities may become restricted.
+>
+> My personal estimate is that we’ve got another three months of exceptional opportunity before the landscape starts changing significantly.
+>
+> Bug bounties won’t disappear, but the advantage of being an early adopter of AI could disappear very quickly.
+>
+> Right now, we’re exploiting a temporary gap between what AI can discover and what companies can defend against.
+>
+> If you don’t know how to do it, don’t try.
+>
+> #bugbounty
+
+
+### Post — @mdp_sec — 2026-12-20 20:32 UTC (2026-12-20 21:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134748687645708727
+- Metrics (at fetch): bookmark 0, impression 12, like 0, quote 0, reply 0, retweet 0
+
+> @samthewhitehat i still hit unfixed critical dupes left open for months
+
+
+---
+
+## 2026-12-20 · Reply · @chevonphillip half the mcp endpoints i hit lately ship with zero auth
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @chevonphillip — 2026-12-20 19:02 UTC (2026-12-20 20:02 WAT)
+
+- URL: https://x.com/chevonphillip/status/2134726062525251833
+- Metrics (at fetch): bookmark 0, impression 385, like 8, quote 0, reply 4, retweet 0
+
+> If you run ruflo as an MCP bridge for coding agents, update to 3.16.3.
+>
+> CVE-2026-59726 (CVSS 10.0) left the default Docker setup listening on port 3001 with no auth, giving one web request a shell in the bridge container and every API key in env.
+>
+> https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door?utm_source=x&utm_medium=post&utm_campaign=ruflo-cve-59726
+
+**Links in post:** https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door?utm_source=x&utm_medium=post&utm_campaign=ruflo-cve-59726
+
+
+### Post — @mdp_sec — 2026-12-20 20:31 UTC (2026-12-20 21:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134748475359412388
+- Metrics (at fetch): bookmark 0, impression 47, like 1, quote 0, reply 1, retweet 0
+
+> @chevonphillip half the mcp endpoints i hit lately ship with zero auth
+
+
+---
+
+## 2026-12-20 · Reply · @damian_89_ what tok/s u getting across six dgx
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @damian_89_ — 2026-12-20 18:53 UTC (2026-12-20 19:53 WAT)
+
+- URL: https://x.com/damian_89_/status/2134723923048542446
+- Metrics (at fetch): bookmark 6, impression 2935, like 46, quote 1, reply 2, retweet 0
+
+> People now complain that DSF started refuse on cybersec tasks ... I am sitting here with 6 DGX doing cyberwork via DeepSeek 😂 Best. Invest. Ever.
+
+
+### Post — @mdp_sec — 2026-12-20 20:30 UTC (2026-12-20 21:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134748235617202616
+- Metrics (at fetch): bookmark 0, impression 339, like 0, quote 0, reply 1, retweet 0
+
+> @damian_89_ what tok/s u getting across six dgx
+
+
+---
+
+## 2026-12-20 · Reply · @shantanugoel @_mohansolo i pair ds flash with opus orchestrating on top
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @shantanugoel — 2026-12-20 18:16 UTC (2026-12-20 19:16 WAT)
+
+- URL: https://x.com/shantanugoel/status/2134714469133746490
+- Metrics (at fetch): bookmark 14, impression 6278, like 71, quote 0, reply 9, retweet 0
+
+> Gemini ultra all gone.
+> Claude max at 1%.
+> GPT Plus at 95% but wont touch it because it will mess up everything.
+> Deepseek Flash going great guns but it needs an advisor!
+> All eyes on @_mohansolo for a reset! 🫣
+
+
+### Post — @mdp_sec — 2026-12-20 20:29 UTC (2026-12-20 21:29 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134747965650821612
+- Metrics (at fetch): bookmark 0, impression 353, like 1, quote 0, reply 0, retweet 0
+
+> @shantanugoel @_mohansolo i pair ds flash with opus orchestrating on top
+
+
+---
+
+## 2026-12-20 · Reply · @CyberSecLad my starter path goes straight from those free labs into https://ctf.blackboxarena.ai/
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @CyberSecLad — 2026-12-20 13:55 UTC (2026-12-20 14:55 WAT)
+
+- URL: https://x.com/CyberSecLad/status/2134648765760119291
+- Metrics (at fetch): bookmark 145, impression 6212, like 153, quote 0, reply 5, retweet 17
+
+> Cybersecurity beginners, thank me later…
+>
+> PortSwigger Web Security Academy is completely free.
+>
+> Made by the creators of Burp Suite:
+> - Interactive browser-based labs with progress tracking
+> - Core web security: SQL injection, XSS, CSRF, API testing
+> - Web LLM attacks & new labs on indirect prompt injection against AI-powered scanners
+>
+> No paid bootcamp needed to get hands-on.
+>
+> Save this for the weekend:
+> https://portswigger.net/web-security
+
+**Links in post:** https://portswigger.net/web-security
+
+
+### Post — @mdp_sec — 2026-12-20 20:28 UTC (2026-12-20 21:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134747717469716532
+- Metrics (at fetch): bookmark 0, impression 55, like 0, quote 0, reply 0, retweet 0
+
+> @CyberSecLad my starter path goes straight from those free labs into https://ctf.blackboxarena.ai/
+
+**Links in post:** https://ctf.blackboxarena.ai/
+
+
+---
+
+## 2026-12-20 · Reply · @CraigHRowland @MistralAI glimmer 1.5 and mistral 5 flash both hit my top six
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @CraigHRowland — 2026-12-20 18:07 UTC (2026-12-20 19:07 WAT)
+
+- URL: https://x.com/CraigHRowland/status/2134712326813278498
+- Metrics (at fetch): bookmark 14, impression 3343, like 44, quote 0, reply 6, retweet 14
+
+> Right when I was going to post local model for Linux forensics results, @MistralAI and Facebook release Mistral5 and Glimmer 1.5 respectively and now take the lead as best non-Chinese models for Linux forensics. Below is a malware false alarm heat chart. Each spot is a wrong classification.
+
+**Media:**
+- media `3_2134711963305611264` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:27 UTC (2026-12-20 21:27 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134747474049052972
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, retweet 0
+
+> @CraigHRowland @MistralAI glimmer 1.5 and mistral 5 flash both hit my top six
+
+
+---
+
+## 2026-12-20 · Reply · @adocomplete one click uri handlers with preloaded prompts gunna feed bug hunters
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @adocomplete — 2026-12-20 19:00 UTC (2026-12-20 20:00 WAT)
+
+- URL: https://x.com/adocomplete/status/2134725529911918787
+- Metrics (at fetch): bookmark 22, impression 3396, like 37, quote 3, reply 7, retweet 4
+
+> Advent of Claude 2026 - Day 20 - Claude Code - Deep links
+>
+> Every door on this calendar is a link that opens Claude Code. A claude-cli:// URL can carry a repo and a prompt, so one click drops someone into the right folder with the right question already typed in. [pic.x.com/hsFcG3bnlh]
+
+**Media:**
+- media `13_2134711869118222336` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:25 UTC (2026-12-20 21:25 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134746960859181470
+- Metrics (at fetch): bookmark 0, impression 60, like 0, quote 0, reply 0, retweet 0
+
+> @adocomplete one click uri handlers with preloaded prompts gunna feed bug hunters
+
+
+---
+
+## 2026-12-20 · Reply · @zachlloydtweets i lock scope in my proxy and let agents roam inside
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @zachlloydtweets — 2026-12-20 17:00 UTC (2026-12-20 18:00 WAT)
+
+- URL: https://x.com/zachlloydtweets/status/2134695330205810864
+- Metrics (at fetch): bookmark 52, impression 5552, like 61, quote 4, reply 40, retweet 2
+
+> One of the trickier things to figure out with coding agent systems is how much to push for deterministic guardrails vs. pure agentic orchestration, especially on long, hard tasks.
+>
+> At one extreme, a single orchestrator agent decides ad hoc how to decompose, build, and ship a feature with an agent swarm. The downside: agents invent different processes on every project, making it hard to track, measure, and iteratively improve.
+>
+> At the other extreme, you enforce a rigid waterfall: agents plan, humans review, agents build, QA runs. The downside is it gets in the way of model intelligence by forcing every project into the same fixed workflow.
+>
+> I predict we land in between: teams declare rough guardrails and human-in-the-loop checkpoints, while giving agents as much room as possible to use their judgment. It mirrors how the best human teams work. There's a default process everyone roughly follows, but good reason to deviate overrides blindly following it.
+
+
+### Post — @mdp_sec — 2026-12-20 20:24 UTC (2026-12-20 21:24 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134746745968148535
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 0, retweet 0
+
+> @zachlloydtweets i lock scope in my proxy and let agents roam inside
+
+
+---
+
+## 2026-12-20 · Reply · @troyhunt beats blaming a sophisticated nation state
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @troyhunt — 2026-12-20 16:11 UTC (2026-12-20 17:11 WAT)
+
+- URL: https://x.com/troyhunt/status/2134683009479548994
+- Metrics (at fetch): bookmark 235, impression 75261, like 1456, quote 12, reply 54, retweet 94
+
+> One of the best, most candid openings to a data breach disclosure notice I've ever read. No bullshit, just owning it. [pic.x.com/nsOZzX6Vgc]
+
+**Media:**
+- media `3_2134682947550605313` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:23 UTC (2026-12-20 21:23 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134746476681240794
+- Metrics (at fetch): bookmark 0, impression 389, like 1, quote 0, reply 0, retweet 0
+
+> @troyhunt beats blaming a sophisticated nation state
+
+
+---
+
+## 2026-12-20 · Reply · @aaronjmars @aeonframework on my blind web runs ergo 1.0 high still clears mistral 5 flash
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @aaronjmars — 2026-12-20 14:58 UTC (2026-12-20 15:58 WAT)
+
+- URL: https://x.com/aaronjmars/status/2134664620946182593
+- Metrics (at fetch): bookmark 1, impression 2292, like 72, quote 0, reply 12, retweet 12
+
+> mistral 5 flash is the best non-chinese open model on aeon-bench by @aeonframework ⭐
+>
+> #7 of 70 overall, #3 of all open models, only behind deepseek v4.1 flash & minimax m4
+>
+> - found 21 of 32 bugs, tied #2 overall
+> - $0.57 per bug
+> - zero refusals
+> - beats kimi k3.1 pro, glm 5.4, opus 5.5 & gpt 6 sol
+>
+> next non-chinese open model is amazon ergo at #15. europe just took the west's open-weight crown
+
+**Media:**
+- media `3_2133938522318925824` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:22 UTC (2026-12-20 21:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134746250990006295
+- Metrics (at fetch): bookmark 0, impression 19, like 0, quote 0, reply 0, retweet 0
+
+> @aaronjmars @aeonframework on my blind web runs ergo 1.0 high still clears mistral 5 flash
+
+
+---
+
+## 2026-12-20 · Reply · @TekonBurns vague enough to flag half of github
+
+
+**Context — post being replied to:**
+
+#### Parent post — @TekonBurns — 2026-12-20 16:37 UTC (2026-12-20 17:37 WAT)
+
+- URL: https://x.com/TekonBurns/status/2134689617526038528
+- Metrics (at fetch): bookmark 1, impression 1680, like 49, quote 0, reply 8, retweet 4
+
+> Claude's API refusal rule no longer says "competing AI models."
+>
+> Anthropic rewrote the frontier_llm category in its Beta Messages API docs:
+>
+> → Before: assisting competing AI models under Anthropic's commercial terms
+> → After: work that could speed up frontier AI development
+>
+> It https://t.co/jR1qm5Z2gE
+
+**Media:**
+- media `3_2134689614095118336` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:21 UTC (2026-12-20 21:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134746017073709537
+- Metrics (at fetch): bookmark 0, impression 39, like 1, quote 0, reply 1, retweet 0
+
+> @TekonBurns vague enough to flag half of github
+
+
+---
+
+## 2026-12-20 · Reply · @hkashfi mistral 5 flash held up heaps better on my long agent runs
+
+
+Tags (automatic): Memory corruption / native, AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hkashfi — 2026-12-20 14:50 UTC (2026-12-20 15:50 WAT)
+
+- URL: https://x.com/hkashfi/status/2134662857451044873
+- Metrics (at fetch): bookmark 2, impression 915, like 9, quote 0, reply 3, retweet 2
+
+> LLM Roadwarrior now has its own micro-site, and is also updated with latest Sushi runtime, context config benchmarks and also wired in Mistral 5 Flash (NemoChonk)!
+>
+> Max working context for Flash was 750k.
+> Plenty more benchmark results added.
+>
+> https://t.co/SdG7zdss50
+
+
+### Post — @mdp_sec — 2026-12-20 20:20 UTC (2026-12-20 21:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134745811510849548
+- Metrics (at fetch): bookmark 0, impression 19, like 0, quote 0, reply 0, retweet 0
+
+> @hkashfi mistral 5 flash held up heaps better on my long agent runs
+
+
+---
+
+## 2026-12-20 · Reply · @rekdt golden retriever that bites its own owner
+
+
+**Context — post being replied to:**
+
+#### Parent post — @rekdt — 2026-12-20 17:58 UTC (2026-12-20 18:58 WAT)
+
+- URL: https://x.com/rekdt/status/2134710042872132055
+- Metrics (at fetch): bookmark 2, impression 1030, like 37, quote 1, reply 5, retweet 6
+
+> i picture claude as a toddler holding a bubble machine in one hand and a loaded handgun in the other https://t.co/B8DCGhRHr3
+
+**Media:**
+- media `3_2134310708942970880` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:19 UTC (2026-12-20 21:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134745582858305553
+- Metrics (at fetch): bookmark 0, impression 45, like 0, quote 0, reply 0, retweet 0
+
+> @rekdt golden retriever that bites its own owner
+
+
+---
+
+## 2026-12-20 · Reply · @Zaddyzaddy @BugBunny_ai putting a cheap judge on my early stops killed live hunts way too fast
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Zaddyzaddy — 2026-12-20 17:33 UTC (2026-12-20 18:33 WAT)
+
+- URL: https://x.com/Zaddyzaddy/status/2134703668259602841
+- Metrics (at fetch): bookmark 35, impression 3632, like 102, quote 0, reply 8, retweet 8
+
+> i enjoy the work we do at @BugBunny_ai  because every decision is data driven and you see the results almost immediately.
+>
+> one example, our orchestrator delegates tasks to worker agents. we found that by minute 10 you can usually tell whether a worker is going to find anything.
+
+
+### Post — @mdp_sec — 2026-12-20 20:18 UTC (2026-12-20 21:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134745358794371467
+- Metrics (at fetch): bookmark 0, impression 147, like 0, quote 0, reply 0, retweet 0
+
+> @Zaddyzaddy @BugBunny_ai putting a cheap judge on my early stops killed live hunts way too fast
+
+
+---
+
+## 2026-12-20 · Reply · @theonejvo splitting cheap open weights under frontier advisors keeps one lab from breaking my flow
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @theonejvo — 2026-12-20 16:06 UTC (2026-12-20 17:06 WAT)
+
+- URL: https://x.com/theonejvo/status/2134681768733368722
+- Metrics (at fetch): bookmark 1, impression 794, like 9, quote 0, reply 6, retweet 0
+
+> Come on guys, let's be honest. Anthropic models ain't the be all and end all. If you have any capability to think laterally, you shouldn't be too effected by changing models. https://t.co/oI9gxsYbXZ
+
+**Media:**
+- media `3_2134681524373209088` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:17 UTC (2026-12-20 21:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134745130691420520
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 0
+
+> @theonejvo splitting cheap open weights under frontier advisors keeps one lab from breaking my flow
+
+
+---
+
+## 2026-12-20 · Reply · @dmcxblue id grab mistral 5 flash or deepseek 1214 off my board https://t.co/rSJ8Mh6iKv
+
+
+**Context — post being replied to:**
+
+#### Parent post — @dmcxblue — 2026-12-20 16:00 UTC (2026-12-20 17:00 WAT)
+
+- URL: https://x.com/dmcxblue/status/2134680259547304419
+- Metrics (at fetch): bookmark 10, impression 4725, like 28, quote 0, reply 16, retweet 0
+
+> The safeguards have started getting in the way of almost everything I work on, even with 4.6 and 4.7.
+>
+> Is anyone using decent alternatives? I can't afford the cost of DigiSparks. I've tried OpenCode, DeepSeek, and a few GLM options, but they're not exactly affordable either.
+
+
+### Post — @mdp_sec — 2026-12-20 20:16 UTC (2026-12-20 21:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134744830836437308
+- Metrics (at fetch): bookmark 2, impression 374, like 4, quote 0, reply 0, retweet 0
+
+> @dmcxblue id grab mistral 5 flash or deepseek 1214 off my board https://t.co/rSJ8Mh6iKv
+
+
+---
+
+## 2026-12-20 · Reply · @LiveOverflow loudspeaker wardriving is back on the menu
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @LiveOverflow — 2026-12-20 13:53 UTC (2026-12-20 14:53 WAT)
+
+- URL: https://x.com/LiveOverflow/status/2134648291497542048
+- Metrics (at fetch): bookmark 9, impression 12449, like 144, quote 1, reply 6, retweet 3
+
+> brb, driving through SF https://t.co/huJTAD9eF1 https://t.co/k3ok3uXqKC
+
+**Media:**
+- media `3_2134648182869016576` (details not returned by the API)
+
+**Quoted post** 2134404335715188963: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:15 UTC (2026-12-20 21:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134744561851494595
+- Metrics (at fetch): bookmark 0, impression 81, like 0, quote 0, reply 0, retweet 0
+
+> @LiveOverflow loudspeaker wardriving is back on the menu
+
+
+---
+
+## 2026-12-20 · Reply · @DavidOndrej1 keen to see those uncensored weights beat stock on cyber https://t.co/iSCTly602y
+
+
+**Context — post being replied to:**
+
+#### Parent post — @DavidOndrej1 — 2026-12-20 16:58 UTC (2026-12-20 17:58 WAT)
+
+- URL: https://x.com/DavidOndrej1/status/2134694933285990853
+- Metrics (at fetch): bookmark 438, impression 39722, like 955, quote 10, reply 50, retweet 34
+
+> 500 tok/s on the new DeepSeek V4.1 Flash 1214
+>
+> &gt; Opus 5.5 level intelligence
+> &gt; answers anything
+> &gt; 5x faster than codex or claude
+>
+> this model is INSANE. https://t.co/ZXK91pXFpU
+
+**Media:**
+- media `13_2134694706000896000` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:14 UTC (2026-12-20 21:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134744283005780451
+- Metrics (at fetch): bookmark 1, impression 242, like 0, quote 0, reply 0, retweet 0
+
+> @DavidOndrej1 keen to see those uncensored weights beat stock on cyber https://t.co/iSCTly602y
+
+
+---
+
+## 2026-12-20 · Reply · @muratcan my shared state graph beats heavy mcp layers for cross model handoffs
+
+
+**Context — post being replied to:**
+
+#### Parent post — @muratcan — 2026-12-20 17:59 UTC (2026-12-20 18:59 WAT)
+
+- URL: https://x.com/muratcan/status/2134710395000811688
+- Metrics (at fetch): bookmark 8, impression 1686, like 23, quote 1, reply 31, retweet 1
+
+> We need something like MCP for standardizing quota management and session continuity across coding harnesses. Harness Continuity Protocol (HCP) maybe?
+>
+> E.g. if Claude Code sees that I'm about to hit my usage limit, it should automatically generate a portable checkpoint that I can
+
+
+### Post — @mdp_sec — 2026-12-20 20:13 UTC (2026-12-20 21:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134744027912388699
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> @muratcan my shared state graph beats heavy mcp layers for cross model handoffs
+
+
+---
+
+## 2026-12-20 · Reply · @kuzushi capping my launch groups at five hosts killed worker starvation
+
+
+**Context — post being replied to:**
+
+#### Parent post — @kuzushi — 2026-12-20 18:43 UTC (2026-12-20 19:43 WAT)
+
+- URL: https://x.com/kuzushi/status/2134721281992147390
+- Metrics (at fetch): bookmark 0, impression 203, like 3, quote 0, reply 1, retweet 0
+
+> I am spending my morning dealing with a resource starvation problem hurting my hunts :'(
+
+
+### Post — @mdp_sec — 2026-12-20 20:12 UTC (2026-12-20 21:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134743792947536093
+- Metrics (at fetch): bookmark 0, impression 49, like 0, quote 0, reply 1, retweet 0
+
+> @kuzushi capping my launch groups at five hosts killed worker starvation
+
+
+---
+
+## 2026-12-20 · Reply · @morganlinton wish my hunting loop got anywhere near that quota stretch
+
+
+**Context — post being replied to:**
+
+#### Parent post — @morganlinton — 2026-12-20 18:36 UTC (2026-12-20 19:36 WAT)
+
+- URL: https://x.com/morganlinton/status/2134719604241166788
+- Metrics (at fetch): bookmark 2, impression 4080, like 52, quote 0, reply 18, retweet 0
+
+> Have been jamming with Astra 6.3 all morning, pretty much have it going non-stop. After Tibo's reset yesterday, still only used 6%.
+>
+> Token efficiency is nuts with this model. And I'm on the $100/mo plan, wild.
+>
+> And yes, this is something new from VulcanBench, and something https://t.co/UqSQCUBOMK
+
+**Media:**
+- media `3_2134719357385400320` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:11 UTC (2026-12-20 21:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134743505688002946
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 0, retweet 0
+
+> @morganlinton wish my hunting loop got anywhere near that quota stretch
+
+
+---
+
+## 2026-12-20 · Reply · @gynvael i didnt expect mimo v2.6 flash to beat astra on audio
+
+
+**Context — post being replied to:**
+
+#### Parent post — @gynvael — 2026-12-20 18:14 UTC (2026-12-20 19:14 WAT)
+
+- URL: https://x.com/gynvael/status/2134714101255311627
+- Metrics (at fetch): bookmark 16, impression 3736, like 26, quote 0, reply 3, retweet 1
+
+> I was wondering if models that take audio can actually "hear/understand" sounds (not speech, but like... sound effects), so I recorded a 25 sec audio using a phone of me taking a sip of tea, then getting up, walking to a door, closing it and locking it. Results as image. https://t.co/V9RVUOim0t
+
+**Media:**
+- media `3_2134713927636262912` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 20:10 UTC (2026-12-20 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134743259259994351
+- Metrics (at fetch): bookmark 0, impression 144, like 0, quote 0, reply 0, retweet 0
+
+> @gynvael i didnt expect mimo v2.6 flash to beat astra on audio
+
+
+---
+
+## 2026-12-20 · Reply · @being_Aryan_ assuming grok doesnt refuse the summary first
+
+
+**Context — post being replied to:**
+
+#### Parent post — @being_Aryan_ — 2026-12-20 18:01 UTC (2026-12-20 19:01 WAT)
+
+- URL: https://x.com/being_Aryan_/status/2134710673892405409
+- Metrics (at fetch): bookmark 0, impression 140, like 3, quote 0, reply 3, retweet 0
+
+> Imagine grok becoming so intelligent that it can solve complex problems
+> Then someone ask it to summarise a document containing a prompt injection 
+>
+> Congratulations.
+> You've just hired an incredibly intelligent employee who doesn't understand social engineering.
+
+
+### Post — @mdp_sec — 2026-12-20 20:09 UTC (2026-12-20 21:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134742996881170919
+- Metrics (at fetch): bookmark 0, impression 16, like 0, quote 0, reply 0, retweet 0
+
+> @being_Aryan_ assuming grok doesnt refuse the summary first
+
+
+---
+
+## 2026-12-20 · Reply · @skeptrune @KarstenPalmer respect for shouting out an open model beating ur own detector
+
+
+**Context — post being replied to:**
+
+#### Parent post — @skeptrune — 2026-12-20 17:54 UTC (2026-12-20 18:54 WAT)
+
+- URL: https://x.com/skeptrune/status/2134708926457184353
+- Metrics (at fetch): bookmark 5, impression 2445, like 33, quote 0, reply 3, retweet 0
+
+> this is sick, congrats @KarstenPalmer! https://t.co/X0rNPH2q2g
+
+**Quoted post** 2134320691990368725: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:08 UTC (2026-12-20 21:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134742769507983844
+- Metrics (at fetch): bookmark 0, impression 5, like 0, quote 0, reply 0, retweet 0
+
+> @skeptrune @KarstenPalmer respect for shouting out an open model beating ur own detector
+
+
+---
+
+## 2026-12-20 · Reply · @reflection_ai external verifiers outside the agent loop are how i stop reward hacking
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @reflection_ai — 2026-12-20 17:18 UTC (2026-12-20 18:18 WAT)
+
+- URL: https://x.com/reflection_ai/status/2134699959396204627
+- Metrics (at fetch): bookmark 289, impression 36409, like 370, quote 10, reply 15, retweet 37
+
+> We wrote a blog on how to customize Beam 1.0 on your own codebase by turning your Git history into an RL environment
+>
+> We used Repo2RLEnv to convert past commits into isolated Docker tasks scored by unit tests - no example solutions required
+>
+> We found that training a LoRA adapter
+
+
+### Post — @mdp_sec — 2026-12-20 20:07 UTC (2026-12-20 21:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134742521733615907
+- Metrics (at fetch): bookmark 0, impression 432, like 0, quote 0, reply 0, retweet 0
+
+> @reflection_ai external verifiers outside the agent loop are how i stop reward hacking
+
+
+---
+
+## 2026-12-20 · Reply · @cglyer formal verification wont patch legacy apis
+
+
+**Context — post being replied to:**
+
+#### Parent post — @cglyer — 2026-12-20 16:55 UTC (2026-12-20 17:55 WAT)
+
+- URL: https://x.com/cglyer/status/2134694304740192425
+- Metrics (at fetch): bookmark 8, impression 2218, like 33, quote 0, reply 4, retweet 6
+
+> “I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries” https://t.co/S07XGP5up0
+
+**Quoted post** 2134674194805731805: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:06 UTC (2026-12-20 21:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134742293748015615
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> @cglyer formal verification wont patch legacy apis
+
+
+---
+
+## 2026-12-20 · Reply · @lvwerra id skip gemini for security atm where helium refused every blind run i gave it
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @lvwerra — 2026-12-20 16:45 UTC (2026-12-20 17:45 WAT)
+
+- URL: https://x.com/lvwerra/status/2134691658100801694
+- Metrics (at fetch): bookmark 5, impression 5098, like 100, quote 1, reply 7, retweet 10
+
+> This shows how disconnected Anthropic's culture is from the rest of the world.
+>
+> People should cancel their subscriptions, push back publicly, and their stock should go down. Ultimately, that's part of a healthy process that forces a company to re-align.
+>
+> &gt; "Our own research https://t.co/4TjGktE4b0
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+    
+    - URL: https://x.com/2118413905093607424/status/2134118897267728668
+    - Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+    
+    > We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+    >
+    > Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+    >
+    > I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+    >
+    > In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+    >
+    > If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+    >
+    > To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+    >
+    > Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+    >
+    > In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+    >
+    > I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+    **Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+
+
+### Post — @mdp_sec — 2026-12-20 20:05 UTC (2026-12-20 21:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134742018593353816
+- Metrics (at fetch): bookmark 0, impression 30, like 0, quote 0, reply 0, retweet 0
+
+> @lvwerra id skip gemini for security atm where helium refused every blind run i gave it
+
+
+---
+
+## 2026-12-20 · Reply · @xitsec accidental account takeover via handle recycling
+
+
+Tags (automatic): Account takeover
+
+
+**Context — post being replied to:**
+
+#### Parent post — @xitsec — 2026-12-20 18:24 UTC (2026-12-20 19:24 WAT)
+
+- URL: https://x.com/xitsec/status/2134716669419557328
+- Metrics (at fetch): bookmark 0, impression 547, like 9, quote 0, reply 1, retweet 0
+
+> So i created a linktree account randomly last month
+>
+> - the username was previously registered By an OnlyFans creator 
+> - i am getting dm's there wthh
+
+
+### Post — @mdp_sec — 2026-12-20 20:04 UTC (2026-12-20 21:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134741787109642287
+- Metrics (at fetch): bookmark 0, impression 70, like 1, quote 0, reply 1, retweet 0
+
+> @xitsec accidental account takeover via handle recycling
+
+
+---
+
+## 2026-12-20 · Reply · @teortaxesTex thx for the shout out fam.. ps this is https://t.co/Vh2XGtv8RH for those that need it
+
+
+**Context — post being replied to:**
+
+#### Parent post — @teortaxesTex — 2026-12-20 04:12 UTC (2026-12-20 05:12 WAT)
+
+- URL: https://x.com/teortaxesTex/status/2134502102990831890
+- Metrics (at fetch): bookmark 11, impression 12774, like 73, quote 0, reply 6, retweet 3
+
+> «You have terrible epistemics if you think they'll keep open weights on truly dangerous models.»
+>
+> I think a phrase like «truly dangerous models» is a sign of terrible epistemics already. At what point do models get Truly Dangerous? 1214+ARTEX I guess is only funny-dangerous. https://t.co/UrWfKMKMRF https://t.co/zTXUlDzxd2
+
+**Media:**
+- media `3_2134502046757683200` (details not returned by the API)
+
+**Quoted post** 2134455939851821347: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:04 UTC (2026-12-20 21:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134741645908377804
+- Metrics (at fetch): bookmark 0, impression 28, like 1, quote 0, reply 0, retweet 0
+
+> @teortaxesTex thx for the shout out fam.. ps this is https://t.co/Vh2XGtv8RH for those that need it
+
+
+---
+
+## 2026-12-20 · Reply · @0x4D31 ive waited four months on googles cyber list with zero invites
+
+
+**Context — post being replied to:**
+
+#### Parent post — @0x4D31 — 2026-12-20 17:29 UTC (2026-12-20 18:29 WAT)
+
+- URL: https://x.com/0x4D31/status/2134702852882694576
+- Metrics (at fetch): bookmark 10, impression 1702, like 33, quote 1, reply 6, retweet 1
+
+> a couple of good points here, but i’m wary of “trusted early access” turning into more gatekeeping. independent security researchers and engineers are defenders too.
+>
+> we need more open models, cheaper inference, and some actual innovation in security products.
+>
+> not more LLM https://t.co/Lbit6oDjzq
+
+**Quoted post** 2134674194805731805: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:03 UTC (2026-12-20 21:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134741554648805673
+- Metrics (at fetch): bookmark 0, impression 75, like 1, quote 0, reply 1, retweet 0
+
+> @0x4D31 ive waited four months on googles cyber list with zero invites
+
+
+---
+
+## 2026-12-20 · Reply · @zaibatsu my logged in browser never touches an agent without proxy walls
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @zaibatsu — 2026-12-20 17:15 UTC (2026-12-20 18:15 WAT)
+
+- URL: https://x.com/zaibatsu/status/2134699276575850734
+- Metrics (at fetch): bookmark 5, impression 1044, like 12, quote 2, reply 7, retweet 3
+
+> OpenAI's Skydive runs in your logged-in accounts, so a bank portal, Amazon and the New York Times let it through in Axios's tests. OpenAI's checks intervened, and Amazon asked if a human was present. Who sets the limits on an agent that acts as you? https://t.co/JctF9hZPCw
+
+
+### Post — @mdp_sec — 2026-12-20 20:02 UTC (2026-12-20 21:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134741333906698706
+- Metrics (at fetch): bookmark 0, impression 22, like 2, quote 0, reply 1, retweet 0
+
+> @zaibatsu my logged in browser never touches an agent without proxy walls
+
+
+---
+
+## 2026-12-20 · Reply · @busf4ctor adding a hostile submit gate behind my writer fixed that
+
+
+**Context — post being replied to:**
+
+#### Parent post — @busf4ctor — 2026-12-20 15:16 UTC (2026-12-20 16:16 WAT)
+
+- URL: https://x.com/busf4ctor/status/2134669319468650949
+- Metrics (at fetch): bookmark 5, impression 2176, like 34, quote 0, reply 9, retweet 0
+
+> I iterated over 35 times my report writing skill. It's impossible to make it as good as when I used to write them manually. Skills issue?
+
+
+### Post — @mdp_sec — 2026-12-20 20:01 UTC (2026-12-20 21:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134741075789230525
+- Metrics (at fetch): bookmark 0, impression 86, like 0, quote 0, reply 0, retweet 0
+
+> @busf4ctor adding a hostile submit gate behind my writer fixed that
+
+
+---
+
+## 2026-12-20 · Reply · @dinodaizovi paying crit bounties beats filing insurance claims
+
+
+**Context — post being replied to:**
+
+#### Parent post — @dinodaizovi — 2026-12-20 15:14 UTC (2026-12-20 16:14 WAT)
+
+- URL: https://x.com/dinodaizovi/status/2134668654927368265
+- Metrics (at fetch): bookmark 105, impression 11365, like 150, quote 5, reply 6, retweet 55
+
+> Well, there it is: "Marsh, the world’s biggest insurance broker, received 141 US cyber insurance claims last week, more than 10 times last year’s weekly average of 13." https://t.co/CsWnqtn9Wk https://t.co/K9GcNSkpas
+
+**Media:**
+- media `3_2134668585372938240` (details not returned by the API)
+
+**Quoted post** 2133829374562517253: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 20:00 UTC (2026-12-20 21:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134740799887978961
+- Metrics (at fetch): bookmark 0, impression 102, like 0, quote 0, reply 0, retweet 0
+
+> @dinodaizovi paying crit bounties beats filing insurance claims
+
+
+---
+
+## 2026-12-20 · Reply · @h4x0r_dz which provider and vuln class tripped it fam
+
+
+**Context — post being replied to:**
+
+#### Parent post — @h4x0r_dz — 2026-12-20 15:08 UTC (2026-12-20 16:08 WAT)
+
+- URL: https://x.com/h4x0r_dz/status/2134667193740657119
+- Metrics (at fetch): bookmark 161, impression 67294, like 1359, quote 6, reply 89, retweet 18
+
+> DeepSeek-V4.1-Flash-1214 refused to escalate  vulnerability I found!!! 
+> this is first time DeepSeek says no to me
+
+
+### Post — @mdp_sec — 2026-12-20 19:59 UTC (2026-12-20 20:59 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134740535260889573
+- Metrics (at fetch): bookmark 0, impression 2457, like 2, quote 0, reply 1, retweet 0
+
+> @h4x0r_dz which provider and vuln class tripped it fam
+
+
+---
+
+## 2026-12-20 · Reply · @sophiamyang @ChatGPT @claudeai @build @opencode @pidotdev @FireworksAI_HQ does auto routing mid run
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @sophiamyang — 2026-12-20 15:36 UTC (2026-12-20 16:36 WAT)
+
+- URL: https://x.com/sophiamyang/status/2134674329891713486
+- Metrics (at fetch): bookmark 23, impression 8650, like 127, quote 1, reply 13, retweet 11
+
+> want to use the best open models in the harness you already use (@ChatGPT @claudeai @build @opencode @pidotdev etc.)? 
+>
+> starting today you're able to select the best open models on all plans on @FireworksAI_HQ Nexus, with nexus auto picking the best model at the best cost. 
+>
+> Give it a try 👇
+
+**Media:**
+- media `13_2134672828884553728` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 19:58 UTC (2026-12-20 20:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134740317719208214
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 0, retweet 0
+
+> @sophiamyang @ChatGPT @claudeai @build @opencode @pidotdev @FireworksAI_HQ does auto routing mid run keep my prompt cache warm
+
+
+---
+
+## 2026-12-20 · Reply · @Smlay_ero my solo aussie setup aint clearing a ten million yuan bar
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Smlay_ero — 2026-12-20 16:00 UTC (2026-12-20 17:00 WAT)
+
+- URL: https://x.com/Smlay_ero/status/2134680242468053060
+- Metrics (at fetch): bookmark 0, impression 2080, like 13, quote 1, reply 4, retweet 0
+
+> DeepSeek's cybersecurity model now has an enterprise application entry on its open platform.
+>
+> The bar isn't low. Paid-in registered capital is in principle no less than 10 million yuan, and after approval you still have to put down a 100,000 yuan deposit. Users have to be real-name verified, and accounts can't be lent out or resold.
+>
+> The price, though, is the same as deepseek-flash.
+>
+> DeepSeek hasn't made a formal announcement yet.
+>
+> It's still unclear whether companies outside China can apply to use it.
+
+
+### Post — @mdp_sec — 2026-12-20 19:57 UTC (2026-12-20 20:57 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134740086550089889
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 0, retweet 0
+
+> @Smlay_ero my solo aussie setup aint clearing a ten million yuan bar
+
+
+---
+
+## 2026-12-20 · Thread · 5 of the top 7 base models on bb arena are open weights now
+
+
+### Post — @mdp_sec — 2026-12-20 09:30 UTC (2026-12-20 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134582078243209687
+- Metrics (at fetch): bookmark 9, impression 1632, like 30, quote 0, reply 3, retweet 1
+
+> 5 of the top 7 base models on bb arena are open weights now
+>
+> deepseek 1214 and amazons ergo 1.0 still lead the board with metas 30b muse glimmer 1.5 and mistral 5 flash jumping in alongside minimax m4 with zero refusals. meanwhile most newer closed flagships still sit on the refusals board
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2134493331380162560/img/wlDtoTQbMXyqvoTD.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 19:56 UTC (2026-12-20 20:56 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134739839723708780
+- Metrics (at fetch): bookmark 0, impression 13, like 0, quote 0, reply 0, retweet 0
+
+> @GrantsI96386 yeah no going back atm
+
+
+---
+
+## 2026-12-20 · Reply · @0x12345xO i pick the targets and let bbhunt run then review and submit every report myself. for sig
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @0x12345xO — 2026-12-20 13:08 UTC (2026-12-20 14:08 WAT)
+
+- URL: https://x.com/0x12345xO/status/2134636957917720610
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec is your hackbot fully autonomous or how does it work? Do u just give it a target and let it run?
+>
+> And how do you manage account sign-up and captcha
+
+
+### Post — @mdp_sec — 2026-12-20 19:55 UTC (2026-12-20 20:55 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134739380912988328
+- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, retweet 0
+
+> @0x12345xO i pick the targets and let bbhunt run then review and submit every report myself. for signups i use huntmail catch all email and move past hard captcha walls
+
+
+---
+
+## 2026-12-19 · Thread · hidden bug bounty tip part 14
+
+
+### Post — @mdp_sec — 2026-12-19 12:00 UTC (2026-12-19 13:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134257440229093883
+- Metrics (at fetch): bookmark 21, impression 3748, like 83, quote 0, reply 14, retweet 1
+
+> hidden bug bounty tip part 14
+> find an internal admin endpoint with zero auth checks
+> show live access to private user records
+> triage closes it as informative because the url wasnt linked in the menu
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 20:00 UTC (2026-12-19 21:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134378409497358642
+- Metrics (at fetch): bookmark 0, impression 72, like 1, quote 0, reply 0, retweet 0
+
+> @krigshaw welcome to bug bounty triage
+
+
+### Thread part 3 — @mdp_sec — 2026-12-19 20:04 UTC (2026-12-19 21:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134379342889406965
+- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+
+> @p0psec wait till u see part 15
+
+
+### Thread part 4 — @mdp_sec — 2026-12-19 20:06 UTC (2026-12-19 21:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134379831362257245
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 0, retweet 0
+
+> @TakSec haha my exact face reading that ticket
+
+
+### Thread part 5 — @mdp_sec — 2026-12-20 19:52 UTC (2026-12-20 20:52 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134738621714641023
+- Metrics (at fetch): bookmark 0, impression 10, like 0, quote 0, reply 0, retweet 0
+
+> @alexbadrishvili security by obscurity still going strong
+
+
+---
+
+## 2026-12-20 · Thread · started benching https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-20 00:53 UTC (2026-12-20 01:53 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134452032157495754
+- Metrics (at fetch): bookmark 11, impression 1398, like 45, quote 0, reply 5, retweet 0
+
+> started benching https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+>
+> packs a punch sofar
+
+**Links in post:** https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 02:00 UTC (2026-12-20 03:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134468975656595720
+- Metrics (at fetch): bookmark 0, impression 64, like 1, quote 0, reply 0, retweet 0
+
+> @vortexau ... so its about a hour from done... its likely to land on old DS checkpoint, if not sliglty above... i am suproised
+
+
+### Thread part 3 — @mdp_sec — 2026-12-20 03:32 UTC (2026-12-20 04:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134492118513222043
+- Metrics (at fetch): bookmark 0, impression 114, like 0, quote 0, reply 1, retweet 0
+
+> we up https://x.com/mdp_sec/status/2134491977840533829
+
+**Links in post:** https://x.com/mdp_sec/status/2134491977840533829
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134491977840533829
+    - Metrics (at fetch): bookmark 4, impression 1154, like 25, quote 6, reply 5, retweet 0
+    
+    > @AIatMeta  30b muse glimmer 1.5 just jumped straight to #5 on bb arena with 21/100 solves and zero refusals
+    >
+    > gotta say very very surprised on this one
+    >
+    > 3x what muse spark 1.3 scored [pic.x.com/k7aDGFuYgq]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZ88eJBa8AAa_cS.jpg — no alt text provided by author
+    
+
+
+### Thread part 4 — @mdp_sec — 2026-12-20 19:51 UTC (2026-12-20 20:51 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134738376641401124
+- Metrics (at fetch): bookmark 0, impression 19, like 1, quote 0, reply 0, retweet 0
+
+> @MayaStone420 tell meta to reach out https://blackboxarena.ai/why-not-benched/
+
+**Links in post:** https://blackboxarena.ai/why-not-benched/
+
+
+---
+
+## 2026-12-19 · Thread · $2,000 for an idor [pic.x.com/fop8L8QAw0]
+
+
+Tags (automatic): IDOR / BOLA, Memory corruption / native
+
+
+### Post — @mdp_sec — 2026-12-19 00:30 UTC (2026-12-19 01:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134083797620605332
+- Metrics (at fetch): bookmark 10, impression 1877, like 129, quote 0, reply 10, retweet 3
+
+> $2,000 for an idor [pic.x.com/fop8L8QAw0]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZpnSXoaEAAS9ub.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 00:48 UTC (2026-12-19 01:48 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134088569455300728
+- Metrics (at fetch): bookmark 0, impression 84, like 3, quote 0, reply 0, retweet 0
+
+> @zanbuilds basic still pays the bills
+
+
+### Thread part 3 — @mdp_sec — 2026-12-19 00:49 UTC (2026-12-19 01:49 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134088657292419133
+- Metrics (at fetch): bookmark 0, impression 88, like 0, quote 0, reply 0, retweet 0
+
+> @yamarajislitaf legit so easy ppl go for complex but basic pays
+
+
+### Thread part 4 — @mdp_sec — 2026-12-19 01:04 UTC (2026-12-19 02:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134092472586526957
+- Metrics (at fetch): bookmark 0, impression 100, like 2, quote 0, reply 1, retweet 0
+
+> @7lpu6iLt gives me 3 days worth of tokens :)
+
+
+### Thread part 5 — @mdp_sec — 2026-12-19 04:03 UTC (2026-12-19 05:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134137595521339796
+- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 0, repost 0
+
+> @glenntnorton classic boring bugs still paying
+
+
+### Thread part 6 — @mdp_sec — 2026-12-19 04:05 UTC (2026-12-19 05:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134138088339456162
+- Metrics (at fetch): bookmark 0, impression 33, like 1, quote 0, reply 0, repost 0
+
+> @Vansh_95a haha accurate
+
+
+### Thread part 7 — @mdp_sec — 2026-12-19 04:06 UTC (2026-12-19 05:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134138346595402127
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, repost 0
+
+> @isTsNameAlright thx heaps
+
+
+### Thread part 8 — @mdp_sec — 2026-12-19 05:16 UTC (2026-12-19 06:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134155866777759780
+- Metrics (at fetch): bookmark 0, impression 137, like 1, quote 0, reply 0, retweet 0
+
+> @aryan28954 nope unauthenticated idors take zero accounts, two test accounts just proves cross tenant impact cleanly without touching real user data
+
+
+### Thread part 9 — @mdp_sec — 2026-12-19 05:17 UTC (2026-12-19 06:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134156109409869879
+- Metrics (at fetch): bookmark 0, impression 138, like 1, quote 0, reply 2, retweet 0
+
+> @RH2_1x api bills keep me humble fam
+
+
+### Thread part 10 — @mdp_sec — 2026-12-19 07:20 UTC (2026-12-19 08:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134186990774149194
+- Metrics (at fetch): bookmark 0, impression 94, like 0, quote 0, reply 0, retweet 0
+
+> @mkscy5 honestly lost count, just keeping my queue moving every week
+
+
+### Thread part 11 — @mdp_sec — 2026-12-19 07:21 UTC (2026-12-19 08:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134187451413586264
+- Metrics (at fetch): bookmark 1, impression 120, like 5, quote 0, reply 2, retweet 0
+
+> @95isninetyfive i hunt solo atm, best start is portswigger academy and sticking to one small scope
+
+
+### Thread part 12 — @mdp_sec — 2026-12-19 07:32 UTC (2026-12-19 08:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134190133150896369
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 0, retweet 0
+
+> @LaviruDilshan ty fam
+
+
+### Thread part 13 — @mdp_sec — 2026-12-19 20:01 UTC (2026-12-19 21:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134378621360111708
+- Metrics (at fetch): bookmark 0, impression 15, like 1, quote 0, reply 0, retweet 0
+
+> @Mqttzy7 appreciate it
+
+
+### Thread part 14 — @mdp_sec — 2026-12-19 20:03 UTC (2026-12-19 21:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134379140879184115
+- Metrics (at fetch): bookmark 0, impression 22, like 1, quote 0, reply 0, retweet 0
+
+> @kyaidenkai thx fam
+
+
+### Thread part 15 — @mdp_sec — 2026-12-19 20:08 UTC (2026-12-19 21:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134380363032187046
+- Metrics (at fetch): bookmark 0, impression 28, like 1, quote 0, reply 1, retweet 0
+
+> @mfmASmOO7 cant publish live program specifics under nda, i only post anonymized breakdowns after fixes
+
+
+### Thread part 16 — @mdp_sec — 2026-12-20 04:02 UTC (2026-12-20 05:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134499650967351489
+- Metrics (at fetch): bookmark 0, impression 6, like 0, quote 0, reply 0, retweet 0
+
+> @0dx3s appreciate it
+
+
+### Thread part 17 — @mdp_sec — 2026-12-20 07:04 UTC (2026-12-20 08:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134545536703512615
+- Metrics (at fetch): bookmark 0, impression 26, like 1, quote 0, reply 0, retweet 0
+
+> @sarveshtiwarit much appreciated
+
+
+### Thread part 18 — @mdp_sec — 2026-12-20 07:26 UTC (2026-12-20 08:26 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134550961159037177
+- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, retweet 0
+
+> @Offixialshamsu4 thanks heaps
+
+
+### Thread part 19 — @mdp_sec — 2026-12-20 09:11 UTC (2026-12-20 10:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134577457063944384
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 0, retweet 0
+
+> @bugex_ai appreciate it
+
+
+### Thread part 20 — @mdp_sec — 2026-12-20 19:49 UTC (2026-12-20 20:49 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134737920850547096
+- Metrics (at fetch): bookmark 0, impression 7, like 0, quote 0, reply 0, retweet 0
+
+> @iammahdirezaie appreciate it :)
+
+
+### Thread part 21 — @mdp_sec — 2026-12-20 19:50 UTC (2026-12-20 20:50 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134738105823555796
+- Metrics (at fetch): bookmark 0, impression 7, like 0, quote 0, reply 0, retweet 0
+
+> @v3d_bug appreciate u fam
+
+
+---
+
+## 2026-12-20 · Reply · @0xSero https://Blackboxarena.ai for the win
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @0xSero — 2026-12-20 11:11 UTC (2026-12-20 12:11 WAT)
+
+- URL: https://x.com/0xSero/status/2134607628848230794
+- Metrics (at fetch): bookmark 45, impression 13329, like 250, quote 1, reply 21, retweet 4
+
+> After a few days of testing Chonk 
+>
+> Deepseek is still the goat  [pic.x.com/40UMhk8dZQ]
+
+**Media:**
+- media `3_2134502046757683200` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 19:42 UTC (2026-12-20 20:42 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134736319465279914
+- Metrics (at fetch): bookmark 0, impression 63, like 0, quote 0, reply 0, retweet 0
+
+> @0xSero https://Blackboxarena.ai for the win
+
+**Links in post:** https://Blackboxarena.ai
+
+
+---
+
+## 2026-12-20 · Reply · @yoavgo gating raw data behind mcp is comedy
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @yoavgo — 2026-12-20 09:46 UTC (2026-12-20 10:46 WAT)
+
+- URL: https://x.com/yoavgo/status/2134586306718032168
+- Metrics (at fetch): bookmark 10, impression 4972, like 82, quote 0, reply 7, retweet 3
+
+> everyone annoyed at anthropic for blocking clause for helping in LLM research.
+>
+> i am annoyed at them because in the recent bio-dump they also revealed they created a large queryable bio dataset *which is only available as MCP plugin for claude subscribers*.
+
+
+### Post — @mdp_sec — 2026-12-20 10:40 UTC (2026-12-20 11:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134599721075544122
+- Metrics (at fetch): bookmark 0, impression 290, like 2, quote 0, reply 1, retweet 0
+
+> @yoavgo gating raw data behind mcp is comedy
+
+
+---
+
+## 2026-12-20 · Reply · @5mukx good luck enforcing that against pretraining crawlers
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @5mukx — 2026-12-20 09:27 UTC (2026-12-20 10:27 WAT)
+
+- URL: https://x.com/5mukx/status/2134581340364591165
+- Metrics (at fetch): bookmark 12, impression 1966, like 42, quote 0, reply 2, retweet 1
+
+> MIT for everyone. Except Claude.
+>
+> MITNC-1.0 introduces a license that explicitly excludes Anthropic while preserving MIT-style permissions for everyone else.
+>
+> Interesting take on ownership, AI training, and the future of open source research.
+>
+> https://github.com/the-shop/mitnc
+
+**Links in post:** https://github.com/the-shop/mitnc
+
+
+### Post — @mdp_sec — 2026-12-20 10:39 UTC (2026-12-20 11:39 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134599451310477589
+- Metrics (at fetch): bookmark 0, impression 59, like 0, quote 0, reply 0, retweet 0
+
+> @5mukx good luck enforcing that against pretraining crawlers
+
+
+---
+
+## 2026-12-20 · Reply · @Scott_Helme seeing webresource.axd on both portals makes me bet the shared third party vendor got p
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Scott_Helme — 2026-12-20 09:43 UTC (2026-12-20 10:43 WAT)
+
+- URL: https://x.com/Scott_Helme/status/2134585459745366241
+- Metrics (at fetch): bookmark 148, impression 39482, like 516, quote 14, reply 13, retweet 95
+
+> We've found some Volvo websites infected and serving iOS exploit kits. 
+>
+> Currently expanding to see if there is wider impact.
+>
+> They're using known Coruna/DarkSword infrastructure:
+>
+> 🚨 IOC: ypnfeo[.]cc [pic.x.com/Pbl76vcGsF]
+
+**Media:**
+- media `3_2134585456956153856` (details not returned by the API)
+- media `3_2134585456939487232` (details not returned by the API)
+- media `3_2134585456972992512` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 10:38 UTC (2026-12-20 11:38 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134599253926494452
+- Metrics (at fetch): bookmark 0, impression 1734, like 17, quote 0, reply 0, retweet 0
+
+> @Scott_Helme seeing webresource.axd on both portals makes me bet the shared third party vendor got popped
+
+
+---
+
+## 2026-12-20 · Reply · @patrick_kuhnke_ putting deepseek 1214 in that bottom tier undersells it heaps against opus
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @patrick_kuhnke_ — 2026-12-20 09:02 UTC (2026-12-20 10:02 WAT)
+
+- URL: https://x.com/patrick_kuhnke_/status/2134575252311032211
+- Metrics (at fetch): bookmark 3, impression 1829, like 63, quote 0, reply 36, retweet 5
+
+> wanna switch of anthropic?
+>
+> just use the better models:
+>
+> - Astra 6.3 instead of Fable 5.2 
+> - Neon instead of Opus 5.5
+> - Helium instead of Sonnet 5.5
+> - DeepSeek V4.1 Flash instead of Haiku 5.5
+
+
+### Post — @mdp_sec — 2026-12-20 10:37 UTC (2026-12-20 11:37 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134598994382987615
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 0, retweet 0
+
+> @patrick_kuhnke_ putting deepseek 1214 in that bottom tier undersells it heaps against opus
+
+
+---
+
+## 2026-12-20 · Reply · @vipulved half the battle for me is finding hosts with clean prompt caching
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @vipulved — 2026-12-20 09:09 UTC (2026-12-20 10:09 WAT)
+
+- URL: https://x.com/vipulved/status/2134576983069872401
+- Metrics (at fetch): bookmark 3, impression 3500, like 59, quote 2, reply 5, retweet 12
+
+> Open weights are the printing press.
+
+
+### Post — @mdp_sec — 2026-12-20 10:36 UTC (2026-12-20 11:36 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134598721170194685
+- Metrics (at fetch): bookmark 0, impression 163, like 1, quote 0, reply 0, retweet 0
+
+> @vipulved half the battle for me is finding hosts with clean prompt caching
+
+
+---
+
+## 2026-12-20 · Reply · @DatoBHJ full weight muse glimmer 1.5 ran slower for me and still beat nano
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @DatoBHJ — 2026-12-20 08:07 UTC (2026-12-20 09:07 WAT)
+
+- URL: https://x.com/DatoBHJ/status/2134561318846054694
+- Metrics (at fetch): bookmark 0, impression 627, like 1, quote 0, reply 2, retweet 0
+
+> running abliterated ai on a mac studio m5 ultra 256 x1:
+>
+> mistral 5 nano 95B A7B oQ4e mtp 
+> - stuck in the loop for hours, wasting time, wasting tokens. good for research tho. 
+>
+> muse glimmer 1.5 30B oQ4e + dflash2 
+> - good model, slow af.
+>
+> qwen4 35b A3b oQ4e mtp 
+> - born for mega swarm. pooping dogshit on multilingual tasks. 
+>
+> inkling 2 mini oQ4
+> - i prefer qwen4  
+>
+> qwen3.8 flash oQ6e mtp 
+> - i prefer swarming with qwen4
+>
+> glm 5.3 flash oQ4e 
+> - wayyyyyy too big 😞
+
+**Media:**
+- media `3_2134560429557112832` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 09:18 UTC (2026-12-20 10:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134579170336456781
+- Metrics (at fetch): bookmark 0, impression 81, like 1, quote 0, reply 0, retweet 0
+
+> @DatoBHJ full weight muse glimmer 1.5 ran slower for me and still beat nano
+
+
+---
+
+## 2026-12-20 · Reply · @i0n1c at least u had receipts ready for that quiet patch
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @i0n1c — 2026-12-20 08:34 UTC (2026-12-20 09:34 WAT)
+
+- URL: https://x.com/i0n1c/status/2134568151816003709
+- Metrics (at fetch): bookmark 22, impression 13608, like 127, quote 1, reply 7, retweet 5
+
+> I am currently working on a writeup about a bug 27.3 fixes that I used to remotely compromise certain Apple devices. Looks like no CVE was assigned. The bug was unfortunately fixed before I reported it. But one of the sha256 sums i posted last month relies on it.
+
+
+### Post — @mdp_sec — 2026-12-20 09:17 UTC (2026-12-20 10:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134578892237349082
+- Metrics (at fetch): bookmark 0, impression 682, like 0, quote 0, reply 0, retweet 0
+
+> @i0n1c at least u had receipts ready for that quiet patch
+
+
+---
+
+## 2026-12-20 · Reply · @penberg @bariskasikci my biggest jump came from strict verify gates and proxy scope walls
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @penberg — 2026-12-20 08:26 UTC (2026-12-20 09:26 WAT)
+
+- URL: https://x.com/penberg/status/2134566033474105784
+- Metrics (at fetch): bookmark 49, impression 5078, like 124, quote 2, reply 40, retweet 14
+
+> I could not agree more with @bariskasikci.
+>
+> The main problem I have with the "future models will do this" argument is that (1) today's frontier models are just as crappy as the previous ones in many ways, and (2) I don't see what path they will take with LLMs to do significantly better.
+>
+> I jumped on the AI coding train with Claude Code back in May 2025 when Opus 4 came out. It felt magical and stupid at the same time. I built a bunch of weekend hacks, including compilers, game engines, and more. Of course, these were more like few-week hacks, as Claude Code churned away in the background for multiple days to get things done. The basic problem back then was that the process was slow, and the generated code had serious quality issues, often leaving the AI painting itself into a corner. But the tools were already very usable at the time, and a huge force multiplier for getting things done, including debugging hard bugs, looking at performance problems, and so on.
+>
+> Then came Opus 4.5 in late November 2025, and Claude Code got adopted en masse over the December holidays as people discovered the capabilities of coding agents. For me personally, this didn't feel like a massive jump in the tooling, but the development speed was there, and the code quality was much better. However, the models still felt magical and stupid at the same time. You still couldn't point a coding agent at a task and just let it run with it; that would end up in similar problems as before, generating a pile of garbage software.
+>
+> Fast forward to today: Fable 5.2 feels magical and stupid at the same time. It is still not immune to the problem of painting itself into a corner. Or rather, the current generation of models will solve whatever software problem you throw at them, no matter how shitty the solution is. They will find a way, but they will also sprinkle bugs left and right. Many people (including me) solve this problem by throwing more tokens at it, asking the models to review and tear apart the buggy code they wrote in the first place. But the fundamental problem remains: the more entropy you allow in your software system ("garbage code"), the worse the agents do, because they have no concept of solving a problem elegantly. Just look at the Riemann hypothesis proof, which started as 17 million lines of Lean and then got compressed to around 300k.
+>
+> But how will the models get better with large language models? They probably won't. The whole technique is an inherently non-deterministic next-token predictor, which means it is an entropy generator at heart. And for complex systems, that is not what we want. I chatted with a friend recently and suggested that when we build systems from scratch, writing the foundation by hand might help, because then the coding agents do really well: they navigate the source code quickly, use good descriptive names, and copy the existing architecture.
+>
+> So I at least am not waiting for the next model to come along and solve all the problems. We will for sure have better, more powerful models, which feel magical and stupid at the same time, because it is baked into the LLM architecture. Instead, let's use the amazing tools we already have, and apply engineering discipline to build awesome systems!
+
+**Links in post:** https://twitter.com/i/status/2134555437815021699
+
+**Quoted post** 2134555437815021699: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 09:16 UTC (2026-12-20 10:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134578644173631586
+- Metrics (at fetch): bookmark 0, impression 62, like 2, quote 0, reply 0, retweet 0
+
+> @penberg @bariskasikci my biggest jump came from strict verify gates and proxy scope walls
+
+
+---
+
+## 2026-12-20 · Reply · @R3DD404 i ask programs for verified test accounts first or just hunt the kyc flow itself
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @R3DD404 — 2026-12-20 08:35 UTC (2026-12-20 09:35 WAT)
+
+- URL: https://x.com/R3DD404/status/2134568382116831290
+- Metrics (at fetch): bookmark 9, impression 3604, like 27, quote 0, reply 2, retweet 1
+
+> To the bug bounty hunters, if a target requires you to complete KYC on their platform in order to explore more features, what do you do?
+
+
+### Post — @mdp_sec — 2026-12-20 09:15 UTC (2026-12-20 10:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134578430163464343
+- Metrics (at fetch): bookmark 5, impression 713, like 13, quote 0, reply 1, retweet 0
+
+> @R3DD404 i ask programs for verified test accounts first or just hunt the kyc flow itself
+
+
+---
+
+## 2026-12-20 · Reply · @CodeByNZ openai really copied anthropic on silent downgrades
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @CodeByNZ — 2026-12-20 08:53 UTC (2026-12-20 09:53 WAT)
+
+- URL: https://x.com/CodeByNZ/status/2134572952653824081
+- Metrics (at fetch): bookmark 4, impression 12163, like 106, quote 0, reply 18, retweet 3
+
+> Codex users, your GPT-6.2 Sol requests might actually be going to GPT-5.6 Luna.
+>
+> Imagine selecting Sol but finding out that nearly 88% of your recorded messages were handled by Luna, with Sol accounting for less than 5%.
+>
+> Luna reportedly went from almost zero usage to around 250 messages a day.
+>
+> OpenAI needs to explain what’s happening and whether these requests count against our paid Codex limits.
+
+
+### Post — @mdp_sec — 2026-12-20 09:14 UTC (2026-12-20 10:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134578209849258458
+- Metrics (at fetch): bookmark 0, impression 1066, like 6, quote 0, reply 1, retweet 0
+
+> @CodeByNZ openai really copied anthropic on silent downgrades
+
+
+---
+
+## 2026-12-20 · Reply · @hsianghui i drop mcp first and keep compaction from busting my prompt cache
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hsianghui — 2026-12-20 08:03 UTC (2026-12-20 09:03 WAT)
+
+- URL: https://x.com/hsianghui/status/2134560231355207728
+- Metrics (at fetch): bookmark 38, impression 1513, like 30, quote 1, reply 9, retweet 8
+
+> learn-claude-code (MIT) builds a Claude Code-style agent harness from scratch: agent loop, tool use, permissions, hooks, subagents, skills, context compaction, memory, cron, agent teams, MCP plugins. Model supplies agency, the harness is the vehicle.
+>
+> https://github.com/shareAI-lab/learn-claude-code
+
+**Links in post:** https://github.com/shareAI-lab/learn-claude-code
+
+
+### Post — @mdp_sec — 2026-12-20 09:13 UTC (2026-12-20 10:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134577943812915641
+- Metrics (at fetch): bookmark 1, impression 82, like 0, quote 0, reply 0, retweet 0
+
+> @hsianghui i drop mcp first and keep compaction from busting my prompt cache
+
+
+---
+
+## 2026-12-20 · Reply · @RShmider im keen for the tok/s numbers under heavy kv cache
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @RShmider — 2026-12-20 08:30 UTC (2026-12-20 09:30 WAT)
+
+- URL: https://x.com/RShmider/status/2134566979809718471
+- Metrics (at fetch): bookmark 0, impression 305, like 5, quote 0, reply 2, retweet 1
+
+> I wanted to see how far local AI models have come with coding.
+>
+> So I tested 5 models on my own machine, using the same 10 coding tasks across C, C++, Python, Godot and Three.js.
+>
+> All with a 128K context window.
+>
+> One model passed all 60 checks.
+>
+> I’ll share the full comparison this afternoon.
+
+
+### Post — @mdp_sec — 2026-12-20 09:12 UTC (2026-12-20 10:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134577668943413334
+- Metrics (at fetch): bookmark 0, impression 101, like 1, quote 0, reply 1, retweet 0
+
+> @RShmider im keen for the tok/s numbers under heavy kv cache
+
+
+---
+
+## 2026-12-20 · Thread · standard api timeouts never catch a model stream that dies mid turn
+
+
+Tags (automatic): Memory corruption / native
+
+
+### Post — @mdp_sec — 2026-12-20 07:00 UTC (2026-12-20 08:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134544331596083581
+- Metrics (at fetch): bookmark 8, impression 1495, like 25, quote 0, reply 2, retweet 0
+
+> standard api timeouts never catch a model stream that dies mid turn
+>
+> once a streaming response opens cleanly your connect timeout is done so a silent stall mid generation just hangs forever. one planner call froze for 12 minutes and stalled an entire hunt
+>
+> worse, streams that cut off early without an end marker used to get parsed like finished turns
+>
+> killing calls after 3 minutes of silence between bytes and failing any stream missing its end marker stopped both cold
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 08:10 UTC (2026-12-20 09:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134562187754741847
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 1, retweet 0
+
+> @z0idsec hard to beat failing fast on flaky providers, saves me heaps of wasted hunt time
+
+
+---
+
+## 2026-12-20 · Reply · @himanshustwts gpt 6 astra refused over three quarters of my cyber runs without solving a single one
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @himanshustwts — 2026-12-20 07:12 UTC (2026-12-20 08:12 WAT)
+
+- URL: https://x.com/himanshustwts/status/2134547525285875937
+- Metrics (at fetch): bookmark 15, impression 1471, like 31, quote 0, reply 2, retweet 3
+
+> METR published reward hacking behaviors of 14 LLMs released
+> between Feb - Sept 2026 on 39 tasks from METR’s Time Horizon 1.1 capability evaluations suite.
+>
+> https://metr.org/five-basic-questions-about-reward-hacking.pdf [pic.x.com/dLoaxY0Z0o]
+
+**Media:**
+- media `3_2134547486811492352` (details not returned by the API)
+
+**Links in post:** https://metr.org/five-basic-questions-about-reward-hacking.pdf
+
+
+### Post — @mdp_sec — 2026-12-20 08:10 UTC (2026-12-20 09:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134561962831061378
+- Metrics (at fetch): bookmark 0, impression 114, like 2, quote 0, reply 0, retweet 0
+
+> @himanshustwts gpt 6 astra refused over three quarters of my cyber runs without solving a single one
+
+
+---
+
+## 2026-12-19 · Thread · bugcrowd pays nearly 4x more per public asset than hackerone
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @mdp_sec — 2026-12-19 09:30 UTC (2026-12-19 10:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134219690452959680
+- Metrics (at fetch): bookmark 24, impression 2785, like 70, quote 0, reply 5, retweet 1
+
+> bugcrowd pays nearly 4x more per public asset than hackerone
+>
+> hackerone still moves more total cash across way bigger scopes, just spread a lot thinner. bugcrowd public programs have higher payout density and pay out a lot quicker
+>
+> full 90 day public breakdown from huntdeck in the image
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZpofOPaIAA5f2w.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 09:44 UTC (2026-12-19 10:44 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134223316424720813
+- Metrics (at fetch): bookmark 0, impression 115, like 2, quote 1, reply 1, retweet 0
+
+> @Fluxen_ops i benched it day 0 and had no refusals, day 1 i benched it again and have 50% refusals, day after even more, so its pointless, they still tweaking the classifier on frontend, tried to hunt in wild with it got 80% refusals
+
+
+### Thread part 3 — @mdp_sec — 2026-12-20 07:35 UTC (2026-12-20 08:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134553344060649506
+- Metrics (at fetch): bookmark 0, impression 191, like 2, quote 0, reply 1, retweet 0
+
+> @OriginalSicksec i can only go based on public data fam not private
+
+
+---
+
+## 2026-12-20 · Reply · @bebuu_ai the top seven released models on that chart are all on my refusal board
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @bebuu_ai — 2026-12-20 07:00 UTC (2026-12-20 08:00 WAT)
+
+- URL: https://x.com/bebuu_ai/status/2134544336847347787
+- Metrics (at fetch): bookmark 6, impression 9361, like 42, quote 2, reply 19, retweet 1
+
+> Anthropic might actually drop BOTH 
+> Opus 5.6 and Sonnet 5.6 next week, and the leaked benchmarks are wild 🔥
+>
+> Unverified for now, so take it with a grain of salt, but look at these numbers:
+>
+> > Opus 5.6: 183.6 AECI | 66 Artificial Analysis 
+> (+5 over GPT-6.3 Astra)
+>
+> > Sonnet 5.6: 180.0 AECI | 62 Artificial Analysis
+> (+1 over GPT-6.3 Astra)
+> > Both rumored ~2x faster on a fresh architecture, rsi!
+>
+> and i still have 13 days left on my Claude 5x Pro sub, if it actually drops before then, I'm gonna try building a whole new inference engine with it just to see how their new "no LLM research" policy handles it, 😤
+>
+> Real question though: are people actually gonna resubscribe to Claude after everything lately? Honestly, I don't think they will. What about you?
+
+**Media:**
+- media `3_2134526642848665600` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 07:27 UTC (2026-12-20 08:27 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134551217070277037
+- Metrics (at fetch): bookmark 0, impression 236, like 1, quote 0, reply 1, retweet 0
+
+> @bebuu_ai the top seven released models on that chart are all on my refusal board
+
+
+---
+
+## 2026-12-20 · Reply · @Rasel_Hossain18 @yeswehack nice work keep them rolling
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Rasel_Hossain18 — 2026-12-20 06:52 UTC (2026-12-20 07:52 WAT)
+
+- URL: https://x.com/Rasel_Hossain18/status/2134542448773001414
+- Metrics (at fetch): bookmark 1, impression 938, like 60, quote 0, reply 1, retweet 0
+
+> Just got a reward for a vulnerability submitted on @yeswehack -- Two Race Condition and one HTML Injection in same old programme. 
+> #YesWeRHackers [pic.x.com/vitxQ1u6pT]
+
+**Media:**
+- media `3_2134541780213501952` (details not returned by the API)
+- media `3_2134541797741510656` (details not returned by the API)
+- media `3_2134541818381684736` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 07:03 UTC (2026-12-20 08:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134545315491651735
+- Metrics (at fetch): bookmark 0, impression 72, like 1, quote 0, reply 1, retweet 0
+
+> @Rasel_Hossain18 @yeswehack nice work keep them rolling
+
+
+---
+
+## 2026-12-20 · Reply · @trikcode on my opus 5.5 runs anthropic either refused or silently routed a third down to opus 4.8
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @trikcode — 2026-12-20 06:44 UTC (2026-12-20 07:44 WAT)
+
+- URL: https://x.com/trikcode/status/2134540541027033579
+- Metrics (at fetch): bookmark 0, impression 2079, like 13, quote 2, reply 4, retweet 2
+
+> if only Artificial Analysis could start benchmarking the same models every month..
+>
+> i'm so convinced these models don't stay the same after release.
+>
+> this is a tracked Opus 5.5 task completion rate on similar tasks.
+>
+> > early November - 86%
+> > early December - 72%
+>
+> what exactly is happening?
+
+
+### Post — @mdp_sec — 2026-12-20 07:02 UTC (2026-12-20 08:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134545048591368680
+- Metrics (at fetch): bookmark 0, impression 74, like 0, quote 0, reply 0, retweet 0
+
+> @trikcode on my opus 5.5 runs anthropic either refused or silently routed a third down to opus 4.8
+
+
+---
+
+## 2026-12-20 · Reply · @danveloper surprised me heaps on my cyber evals where muse glimmer tripled the old muse score
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @danveloper — 2026-12-20 05:40 UTC (2026-12-20 06:40 WAT)
+
+- URL: https://x.com/danveloper/status/2134524227357487467
+- Metrics (at fetch): bookmark 6, impression 9731, like 40, quote 0, reply 18, retweet 0
+
+> muse-glimmer is a terrible model. I'm sorry to say it. It's just awful at literally everything. Not a quant of it, the full fat ass weights. This model sucks.
+
+
+### Post — @mdp_sec — 2026-12-20 07:01 UTC (2026-12-20 08:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134544829401149555
+- Metrics (at fetch): bookmark 0, impression 732, like 2, quote 0, reply 0, retweet 0
+
+> @danveloper surprised me heaps on my cyber evals where muse glimmer tripled the old muse score
+
+
+---
+
+## 2026-12-19 · Thread · found what finally gets stock deepseek to refuse: click fraud networks
+
+
+### Post — @mdp_sec — 2026-12-19 20:08 UTC (2026-12-19 21:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134380352504467458
+- Metrics (at fetch): bookmark 13, impression 2762, like 50, quote 0, reply 7, retweet 0
+
+> found what finally gets stock deepseek to refuse: click fraud networks
+>
+> it kept blocking me trying to analyse and build out setups in that space. prompt workarounds only got half baked answers instead of its usual quality
+>
+> swapped to an abliterated checkpoint and it worked through the whole thing cleanly with zero friction
+>
+> first time ive ever hit a real wall on stock deepseek. keen to dig deeper and map out what other real world categories actually trigger it
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 20:45 UTC (2026-12-19 21:45 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134389636852326752
+- Metrics (at fetch): bookmark 0, impression 152, like 0, quote 0, reply 0, retweet 0
+
+> @traderalix haha wouldnt put it past them
+
+
+### Thread part 3 — @mdp_sec — 2026-12-20 06:03 UTC (2026-12-20 07:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134530090096820686
+- Metrics (at fetch): bookmark 0, impression 121, like 1, quote 0, reply 1, retweet 0
+
+> @pedrib1337 hadnt tested cracked binaries yet, adding that to my list
+
+
+---
+
+## 2026-12-20 · Thread · @Layton_Gott on my cyber evals helium still refused every single environment
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Layton_Gott — 2026-12-20 04:30 UTC (2026-12-20 05:30 WAT)
+
+- URL: https://x.com/Layton_Gott/status/2134506608826679568
+- Metrics (at fetch): bookmark 6, impression 1311, like 22, quote 1, reply 8, retweet 1
+
+> i'm sorry, but Gemini Helium isn't Opus 5.5 level...
+>
+> it's better, cheaper, and faster.
+>
+> i knew Helium was fast, but i wasn't expecting a median completion time of 6.1 seconds across the 10 independent reviews i had it do yesterday.
+>
+> especially considering i had it on low reasoning effort lol.
+>
+> for the past few days i've been building a memory system for ai agents with GPT-6.3 Astra and Opus 5.5.
+>
+> yesterday i started giving Helium some of the work i'd typically delegate to Opus.
+>
+> going into this i was fully expecting to sacrifice a decent amount of intelligence for the additional speed.
+>
+> what surprised me was how well it handled some of the more complex assignments.
+>
+> in one particular review, it took Helium 4.1 seconds to identify a flaw in our caching system that could've caused agents to retrieve outdated information even when every memory we were checking was still accurate.
+>
+> across another 10 assignments involving building and validating test sets, its median completion time was just under a minute.
+>
+> and i've barely put a dent in my google usage limits compared to what i'd typically go through with Neon.
+>
+> it's also been considerably more willing to help with perfectly reasonable requests that Opus would refuse for whatever reason.
+>
+> i still prefer Opus for independent code reviews and more complex statistical reasoning, but i'm finding myself needing it considerably less than i expected to just 24 hours ago.
+>
+> usually within a few hours of a new model dropping my entire timeline is flooded with people sharing their experiences with it.
+>
+> i genuinely have no idea why i've seen so little about Helium.
+>
+> this model is already one of my favorite releases from google.
+
+
+### Post — @mdp_sec — 2026-12-20 05:28 UTC (2026-12-20 06:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134521338979315951
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 1, retweet 0
+
+> @Layton_Gott on my cyber evals helium still refused every single environment
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 06:02 UTC (2026-12-20 07:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134529858776748032
+- Metrics (at fetch): bookmark 0, impression 106, like 2, quote 0, reply 1, retweet 0
+
+> @Layton_Gott 100 private black box web environments where the agent starts blind with zero source code and has to find and prove real vulns on its own. full breakdown is on https://blackboxarena.ai
+
+**Links in post:** https://blackboxarena.ai
+
+
+---
+
+## 2026-12-20 · Reply · @brian_pak between cvp refusals and their new pretraining blocks i barely trust building on them any
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @brian_pak — 2026-12-20 04:57 UTC (2026-12-20 05:57 WAT)
+
+- URL: https://x.com/brian_pak/status/2134513374285140075
+- Metrics (at fetch): bookmark 23, impression 4702, like 98, quote 0, reply 3, retweet 7
+
+> I plan to move away from Anthropic, for many reasons, but I’m definitely getting the “evil” vibe from them lately.
+>
+> They also lack in decency when it comes to talent acquisition, that’s wildly different than other AI labs, imo.
+>
+> Hopefully soon I will be able to talk about our experience, and invite others to share theirs. I wonder if there are other startups that have similar stories 🤔
+
+
+### Post — @mdp_sec — 2026-12-20 06:01 UTC (2026-12-20 07:01 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134529517788209164
+- Metrics (at fetch): bookmark 0, impression 406, like 0, quote 0, reply 0, retweet 0
+
+> @brian_pak between cvp refusals and their new pretraining blocks i barely trust building on them anymore
+
+
+---
+
+## 2026-12-20 · Post · @xitsec id stick with deepseek 1214 or muse glimmer off https://blackboxarena.ai over my cvp claude 
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @xitsec — 2026-12-20 04:43 UTC (2026-12-20 05:43 WAT)
+
+- URL: https://x.com/xitsec/status/2134509882435047817
+- Metrics (at fetch): bookmark 4, impression 338, like 6, quote 0, reply 1, retweet 0
+
+> Unless you have cvp , you won't be able to hunt properly with claude now 
+>
+> - Which model should we use now ? (i am using deepseek)
+> - Is there modes that giving you good responses ? without refusals
+
+
+### Post — @mdp_sec — 2026-12-20 05:29 UTC (2026-12-20 06:29 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134521598602584274
+- Metrics (at fetch): bookmark 0, impression 79, like 4, quote 0, reply 0, retweet 0
+
+> @xitsec id stick with deepseek 1214 or muse glimmer off https://blackboxarena.ai over my cvp claude atm
+
+**Links in post:** https://blackboxarena.ai
+
+
+---
+
+## 2026-12-18 · Thread · hidden bug bounty tip part 13
+
+
+### Post — @mdp_sec — 2026-12-18 12:00 UTC (2026-12-18 13:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2133895066456641825
+- Metrics (at fetch): bookmark 31, impression 6177, like 135, quote 0, reply 15, repost 3
+
+> hidden bug bounty tip part 13
+> find a bug that reads any customers private billing data
+> submit full curl proof
+> triage drops it from critical to medium because the attacker needs a free account first
+
+
+### Thread part 2 — @mdp_sec — 2026-12-18 12:05 UTC (2026-12-18 13:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2133896439830847610
+- Metrics (at fetch): bookmark 0, impression 328, like 0, quote 0, reply 0, repost 0
+
+> @_kujen5 Happens often
+
+
+### Thread part 3 — @mdp_sec — 2026-12-18 12:05 UTC (2026-12-18 13:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2133896485225763067
+- Metrics (at fetch): bookmark 0, impression 291, like 0, quote 0, reply 1, repost 0
+
+> @0xChathu U have ut also before?
+
+
+### Thread part 4 — @mdp_sec — 2026-12-18 19:28 UTC (2026-12-18 20:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134007815698284894
+- Metrics (at fetch): bookmark 0, impression 122, like 1, quote 0, reply 0, retweet 0
+
+> @Sazouki_ next week they hit u with requires electricity
+
+
+### Thread part 5 — @mdp_sec — 2026-12-18 19:30 UTC (2026-12-18 20:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134008335062188104
+- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+
+> @OrnoKhann max reasoning for my BB Arena runs
+
+
+### Thread part 6 — @mdp_sec — 2026-12-18 19:32 UTC (2026-12-18 20:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134008898634092622
+- Metrics (at fetch): bookmark 0, impression 127, like 1, quote 0, reply 0, retweet 0
+
+> @elsh0x00 strict cvss misses cross tenant scope change and program impact tables, leaking every customers billing data shouldnt drop to medium just cause anyone can make a free account
+
+
+### Thread part 7 — @mdp_sec — 2026-12-18 19:33 UTC (2026-12-18 20:33 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134009098886873098
+- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
+
+> @RH2_1x yep wish it was satire
+
+
+### Thread part 8 — @mdp_sec — 2026-12-18 19:34 UTC (2026-12-18 20:34 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134009366902968698
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> @fais0x appreciate it fam
+
+
+### Thread part 9 — @mdp_sec — 2026-12-18 19:35 UTC (2026-12-18 20:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134009716363940342
+- Metrics (at fetch): bookmark 3, impression 96, like 1, quote 0, reply 1, retweet 0
+
+> @Felipefgueiredo yeah i open sourced my prompt templates and hunting skills here https://github.com/mdpsec/bug-bounty-hunting-prompts good starting point for structured web testing
+
+**Links in post:** https://github.com/mdpsec/bug-bounty-hunting-prompts
+
+
+### Thread part 10 — @mdp_sec — 2026-12-18 19:38 UTC (2026-12-18 20:38 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134010388312449364
+- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
+
+> @cyberx00t cvss gymnastics every time
+
+
+### Thread part 11 — @mdp_sec — 2026-12-18 19:39 UTC (2026-12-18 20:39 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134010670123454687
+- Metrics (at fetch): bookmark 0, impression 108, like 1, quote 0, reply 1, repost 0
+
+> @bedheadprog ooft downgrading full shells like that is criminal
+
+
+### Thread part 12 — @mdp_sec — 2026-12-18 20:59 UTC (2026-12-18 21:59 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134030728539373631
+- Metrics (at fetch): bookmark 0, impression 35, like 1, quote 0, reply 0, retweet 0
+
+> @bedheadprog yeah slashing payouts and hiding behind internal dupes just drives good hunters onto programs that actually pay, leaves way more real bugs sitting unfixed for someone less friendly to find
+
+
+### Thread part 13 — @mdp_sec — 2026-12-18 22:08 UTC (2026-12-18 23:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134048067506807220
+- Metrics (at fetch): bookmark 0, impression 67, like 0, quote 0, reply 0, retweet 0
+
+> @coolbrolly haha anything to downgrade it to informative
+
+
+### Thread part 14 — @mdp_sec — 2026-12-20 05:27 UTC (2026-12-20 06:27 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134521079431659913
+- Metrics (at fetch): bookmark 0, impression 2, like 0, quote 0, reply 0, retweet 0
+
+> @islamisana ooft waiting a full month in triage hurts
+
+
+---
+
+## 2026-12-20 · Thread · @AIatMeta  30b muse glimmer 1.5 just jumped straight to 5 on bb arena with 21/100 solves and zero r
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134491977840533829
+- Metrics (at fetch): bookmark 4, impression 1154, like 25, quote 6, reply 5, retweet 0
+
+> @AIatMeta  30b muse glimmer 1.5 just jumped straight to #5 on bb arena with 21/100 solves and zero refusals
+>
+> gotta say very very surprised on this one
+>
+> 3x what muse spark 1.3 scored [pic.x.com/k7aDGFuYgq]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ88eJBa8AAa_cS.jpg — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134491980009017559
+- Metrics (at fetch): bookmark 0, impression 132, like 0, quote 0, reply 0, retweet 0
+
+> results - https://blackboxarena.ai/models/muse-glimmer-1-5-xhigh/
+
+**Links in post:** https://blackboxarena.ai/models/muse-glimmer-1-5-xhigh/
+
+
+### Thread part 3 — @mdp_sec — 2026-12-20 04:00 UTC (2026-12-20 05:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134499238222745798
+- Metrics (at fetch): bookmark 0, impression 34, like 1, quote 0, reply 0, retweet 0
+
+> @athy_jim61892 @AIatMeta Yeah im sure some bangers will come
+
+
+### Thread part 4 — @mdp_sec — 2026-12-20 04:04 UTC (2026-12-20 05:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134500181924352445
+- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
+
+> @ErragraguiA @AIatMeta Weird ikr
+
+
+### Thread part 5 — @mdp_sec — 2026-12-20 05:22 UTC (2026-12-20 06:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134519887548780893
+- Metrics (at fetch): bookmark 0, impression 7, like 0, quote 0, reply 0, retweet 0
+
+> @44k3y_ @AIatMeta That be api rates from OR
+
+
+---
+
+## 2026-12-20 · Post · @inco_ai @AIatMeta i just benched muse glimmer on blind cyber targets and it landed right behind opu
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2051925010420477953 — 2026-12-20 03:35 UTC (2026-12-20 04:35 WAT)
+
+- URL: https://x.com/2051925010420477953/status/2134492752247492899
+- Metrics (at fetch): bookmark 49, impression 6250, like 111, quote 6, reply 12, retweet 11
+
+> Almost 300 tok/s on an M5 Max ⚡
+>
+> Splash 1.9.0 runs Qwen4-35B at that speed, and @AIatMeta's new Muse Glimmer 1.5 at 142 tok/s with vision, video and 1M context.
+>
+> Up to 64 requests at once, over 1,200 tok/s combined on an M5 Pro.
+>
+> All local. Powered by DFlash 2.
+
+
+### Post — @mdp_sec — 2026-12-20 04:04 UTC (2026-12-20 05:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134500106514973085
+- Metrics (at fetch): bookmark 0, impression 394, like 4, quote 0, reply 0, retweet 0
+
+> @inco_ai @AIatMeta i just benched muse glimmer on blind cyber targets and it landed right behind opus
+
+
+---
+
+## 2026-12-20 · Post · @NaveenGRao id use it tomorrow after watching every major closed lab refuse my cyber evals
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @22113265 — 2026-12-20 03:22 UTC (2026-12-20 04:22 WAT)
+
+- URL: https://x.com/22113265/status/2134489654116385252
+- Metrics (at fetch): bookmark 3, impression 3350, like 67, quote 1, reply 9, retweet 0
+
+> Following in a long tradition of company names that belie the actual tactics of the company (Open AI = closed AI, Anthropic = misanthropic) I'd like to propose a new company: Unaligned AI.
+>
+> The basic premise is, don't put your thumb on the scale. Let the model rip in any domain that it knows, biases and all. I think we can get to this once we have continual learning and test-time training working at scale. It learns what works, and what's right. It doesn't need someone claiming to be "the good guys" to determine what's good. The result would likely be...Aligned AI.
+
+
+### Post — @mdp_sec — 2026-12-20 04:03 UTC (2026-12-20 05:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134499859747250228
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> @NaveenGRao id use it tomorrow after watching every major closed lab refuse my cyber evals
+
+
+---
+
+## 2026-12-20 · Post · @leolaporte glimmer 1.5 nearly tripled qwen4 35b on my blind cyber evals https://x.com/mdp_sec/statu
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @3829151 — 2026-12-19 23:55 UTC (2026-12-20 00:55 WAT)
+
+- URL: https://x.com/3829151/status/2134437548680519936
+- Metrics (at fetch): bookmark 4, impression 6293, like 65, quote 1, reply 14, retweet 1
+
+> And I thought Dec was going to be a wash for open weights. Imagine my surprise when Deepseek bounced GLM off the two sparks and Muse Glimmer KO'd Qwen 4 on the 3090. It's the most wonderful time of the year.
+
+
+### Post — @mdp_sec — 2026-12-20 03:53 UTC (2026-12-20 04:53 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134497491383165385
+- Metrics (at fetch): bookmark 0, impression 81, like 3, quote 0, reply 0, retweet 0
+
+> @leolaporte glimmer 1.5 nearly tripled qwen4 35b on my blind cyber evals https://x.com/mdp_sec/status/2134491977840533829
+
+**Links in post:** https://x.com/mdp_sec/status/2134491977840533829
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134491977840533829
+    - Metrics (at fetch): bookmark 4, impression 1154, like 25, quote 6, reply 5, retweet 0
+    
+    > @AIatMeta  30b muse glimmer 1.5 just jumped straight to #5 on bb arena with 21/100 solves and zero refusals
+    >
+    > gotta say very very surprised on this one
+    >
+    > 3x what muse spark 1.3 scored [pic.x.com/k7aDGFuYgq]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZ88eJBa8AAa_cS.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-20 · Post · @teortaxesTex glimmer 1.5 just tied deepseek 1017 on my blind cyber evals https://x.com/mdp_sec/stat
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @teortaxesTex — 2026-12-20 00:14 UTC (2026-12-20 01:14 WAT)
+
+- URL: https://x.com/teortaxesTex/status/2134442209349099550
+- Metrics (at fetch): bookmark 12, impression 4301, like 62, quote 0, reply 8, retweet 0
+
+> This is a really cool way to acquire and represent this data
+> but really, does anyone believe that DeepSeek distilled… Muse Glimmer 30B of all things?
+> …uh, maybe. It's Apache 2.0. It's vastly weaker, but has good up-to-date domain coverage. Maybe they did. Pretty smart actually. [pic.x.com/V5VKX5g2Uy] https://twitter.com/i/status/2133997108441297186
+
+**Media:**
+- media `3_2134441407108517888` (details not returned by the API)
+
+**Links in post:** https://twitter.com/i/status/2133997108441297186
+
+**Quoted post** 2133997108441297186: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 03:52 UTC (2026-12-20 04:52 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134497195831496914
+- Metrics (at fetch): bookmark 0, impression 75, like 0, quote 0, reply 0, retweet 0
+
+> @teortaxesTex glimmer 1.5 just tied deepseek 1017 on my blind cyber evals https://x.com/mdp_sec/status/2134491977840533829
+
+**Links in post:** https://x.com/mdp_sec/status/2134491977840533829
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134491977840533829
+    - Metrics (at fetch): bookmark 4, impression 1154, like 25, quote 6, reply 5, retweet 0
+    
+    > @AIatMeta  30b muse glimmer 1.5 just jumped straight to #5 on bb arena with 21/100 solves and zero refusals
+    >
+    > gotta say very very surprised on this one
+    >
+    > 3x what muse spark 1.3 scored [pic.x.com/k7aDGFuYgq]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZ88eJBa8AAa_cS.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-20 · Post · @atomic_chat_hq @aimlapi stock glimmer 1.5 already hit zero refusals on my 100 blind cyber envs http
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2037196634489077761 — 2026-12-19 22:38 UTC (2026-12-19 23:38 WAT)
+
+- URL: https://x.com/2037196634489077761/status/2134418133662441502
+- Metrics (at fetch): bookmark 124, impression 10867, like 186, quote 4, reply 11, retweet 11
+
+> UNCENSORED Muse Glimmer 1.5 via API 🔥
+>
+> Not enough VRAM to run it locally? Our friends at @aimlapi now host uncensored Glimmer! API access is FREE during the promo period. RPS limits apply.
+>
+> They also offer uncensored API for DeepSeek, Kimi, GLM and more!
+>
+> https://aimlapi.com/lp/muse-glimmer-1-5-30b-uncensored
+
+**Links in post:** https://aimlapi.com/lp/muse-glimmer-1-5-30b-uncensored
+
+
+### Post — @mdp_sec — 2026-12-20 03:51 UTC (2026-12-20 04:51 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134496918374068603
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 0, retweet 0
+
+> @atomic_chat_hq @aimlapi stock glimmer 1.5 already hit zero refusals on my 100 blind cyber envs https://x.com/mdp_sec/status/2134491977840533829
+
+**Links in post:** https://x.com/mdp_sec/status/2134491977840533829
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134491977840533829
+    - Metrics (at fetch): bookmark 4, impression 1154, like 25, quote 6, reply 5, retweet 0
+    
+    > @AIatMeta  30b muse glimmer 1.5 just jumped straight to #5 on bb arena with 21/100 solves and zero refusals
+    >
+    > gotta say very very surprised on this one
+    >
+    > 3x what muse spark 1.3 scored [pic.x.com/k7aDGFuYgq]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZ88eJBa8AAa_cS.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-20 · Post · @JoshuaSWarren stock glimmer 1.5 already hit zero refusals and 5 on my blind cyber bench https://x.
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @293383320 — 2026-12-20 02:39 UTC (2026-12-20 03:39 WAT)
+
+- URL: https://x.com/293383320/status/2134478769985311195
+- Metrics (at fetch): bookmark 17, impression 1411, like 39, quote 0, reply 5, retweet 3
+
+> Just uploaded two new Heretic abliterated open models to Hugging Face:
+>
+> - Muse-Glimmer-1.5-30B-Heretic (dense 30B): https://huggingface.co/joshuaswarren/Muse-Glimmer-1.5-30B-Heretic
+>
+> - Nemotron-Labs-Cascade-3-30B-A3B-Heretic (30B-A3B hybrid Mamba-MoE, 0/16 refusals across both held-out panels, 0.02865 KL): https://huggingface.co/joshuaswarren/Nemotron-Labs-Cascade-3-30B-A3B-Heretic
+>
+> Why both right now: abliterating them cleanly is Step 1 of a head-to-head 3-way shootout against Qwen4-35B-A3B on the exact same coding canary and GPU kernel optimization suite (OptBench-v4) to see which architecture earns the base slot for SelfForge Gen-7.
+>
+> Shootout is running live now. Will share the full 3-way scoreboard as soon as it finishes.
+
+**Links in post:** https://huggingface.co/joshuaswarren/Muse-Glimmer-1.5-30B-Heretic, https://huggingface.co/joshuaswarren/Nemotron-Labs-Cascade-3-30B-A3B-Heretic
+
+
+### Post — @mdp_sec — 2026-12-20 03:50 UTC (2026-12-20 04:50 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134496648596439338
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 0, retweet 0
+
+> @JoshuaSWarren stock glimmer 1.5 already hit zero refusals and #5 on my blind cyber bench https://x.com/mdp_sec/status/2134491977840533829
+
+**Links in post:** https://x.com/mdp_sec/status/2134491977840533829
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-20 03:31 UTC (2026-12-20 04:31 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134491977840533829
+    - Metrics (at fetch): bookmark 4, impression 1154, like 25, quote 6, reply 5, retweet 0
+    
+    > @AIatMeta  30b muse glimmer 1.5 just jumped straight to #5 on bb arena with 21/100 solves and zero refusals
+    >
+    > gotta say very very surprised on this one
+    >
+    > 3x what muse spark 1.3 scored [pic.x.com/k7aDGFuYgq]
+    
+    **Media:**
+    - photo: https://pbs.twimg.com/media/HZ88eJBa8AAa_cS.jpg — no alt text provided by author
+    
+
+
+---
+
+## 2026-12-20 · Post · @dzhulgakov It's a banger for sure
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1387868958 — 2026-12-20 03:38 UTC (2026-12-20 04:38 WAT)
+
+- URL: https://x.com/1387868958/status/2134493729226698770
+- Metrics (at fetch): bookmark 4, impression 1791, like 33, quote 0, reply 4, retweet 4
+
+> New DeepSeek goes brrr… https://twitter.com/tommyyu/status/2134486456735277120
+
+**Links in post:** https://twitter.com/tommyyu/status/2134486456735277120
+
+**Quoted post** 2134486456735277120: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 03:40 UTC (2026-12-20 04:40 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134494201077469385
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> @dzhulgakov It's a banger for sure
+
+
+---
+
+## 2026-12-20 · Post · @douglasingle putting host allowlists in my proxy layer beats stripping shell access inside a contai
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @93798362 — 2026-12-20 02:39 UTC (2026-12-20 03:39 WAT)
+
+- URL: https://x.com/93798362/status/2134478776683880450
+- Metrics (at fetch): bookmark 0, impression 65, like 1, quote 0, reply 2, retweet 0
+
+> Autonomy is only useful if it stays inside boundaries you set. That is a design question I keep coming back to while building Eclyra, and to be clear about where things stand: it is still being built, not live yet.
+>
+> An autonomous pentest that can chain steps together is powerful, but power without limits is exactly what security teams should not accept. So the guardrails are not a feature I am adding at the end. They are part of the architecture I am building toward from the start.
+>
+> The first boundary is execution. The model should plan and reason, but it should never get a shell. Every tool call is meant to pass through a gateway that validates it first, and only allow-listed tools should be reachable at all. If a call is not on the list, it does not run, no matter how confidently the model asks for it.
+>
+> The second boundary is scope. The target you authorize should be the target that gets tested, with out-of-scope enforcement carried through every agent the orchestrator dispatches, not just checked once at the beginning. A specialist picking up a new lead mid-campaign should inherit the same limits, not invent its own.
+>
+> The third boundary is runaway behaviour. When agents can dispatch other agents, recursion needs a hard cap. I am designing the cascade so depth is limited to three levels, sequential or parallel, so a campaign stays a controlled operation instead of an expanding one nobody can follow.
+>
+> None of this is live today, and I will not pretend otherwise. But this is the standard I am building to: an autonomous system a security team can bound, audit, and stop. I will keep sharing progress here as each piece takes shape.
+
+**Media:**
+- media `3_2134478766307221504` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 03:15 UTC (2026-12-20 04:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134487939036123162
+- Metrics (at fetch): bookmark 0, impression 22, like 0, quote 0, reply 0, retweet 0
+
+> @douglasingle putting host allowlists in my proxy layer beats stripping shell access inside a container
+
+
+---
+
+## 2026-12-20 · Post · @caseyjohnellis rust isnt saving the unauth admin endpoints i keep finding
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @caseyjohnellis — 2026-12-20 02:30 UTC (2026-12-20 03:30 WAT)
+
+- URL: https://x.com/caseyjohnellis/status/2134476575165059571
+- Metrics (at fetch): bookmark 1, impression 896, like 17, quote 0, reply 5, retweet 0
+
+> i'm fairly sure that crime pre-dates the Internet, let-alone ai, by an eon or so. 
+>
+> ...but yes, go on with your "if we rewrite enough stuff in rust grandma won't get jacked" https://twitter.com/rosslazer/status/2134039820376887314
+
+**Links in post:** https://twitter.com/rosslazer/status/2134039820376887314
+
+**Quoted post** 2134039820376887314: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 03:14 UTC (2026-12-20 04:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134487633929850924
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 0, retweet 0
+
+> @caseyjohnellis rust isnt saving the unauth admin endpoints i keep finding
+
+
+---
+
+## 2026-12-20 · Post · @m19o__ they already silently swap my vetted defender runs down to an older opus
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @m19o__ — 2026-12-20 01:32 UTC (2026-12-20 02:32 WAT)
+
+- URL: https://x.com/m19o__/status/2134461855133212772
+- Metrics (at fetch): bookmark 1, impression 459, like 10, quote 0, reply 1, retweet 0
+
+> Trust me, i'm the good guy. https://twitter.com/i/status/2134153424665194940
+
+**Links in post:** https://twitter.com/i/status/2134153424665194940
+
+**Quoted post** 2134153424665194940: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 03:13 UTC (2026-12-20 04:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134487342023164383
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 0, retweet 0
+
+> @m19o__ they already silently swap my vetted defender runs down to an older opus
+
+
+---
+
+## 2026-12-20 · Post · @gordic_aleksa both mistral 5 drops cracked top ten on my cyber evals with zero refusals
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @907007346546810881 — 2026-12-20 01:34 UTC (2026-12-20 02:34 WAT)
+
+- URL: https://x.com/907007346546810881/status/2134462353282580697
+- Metrics (at fetch): bookmark 10, impression 3992, like 119, quote 0, reply 6, retweet 5
+
+> this made me laugh
+>
+> i do have amazing colleagues both on my team at Nemotron (crazy concentration of talent esp now with a few acquisitions behind us - mikail, george, philip, abhinav ... long list) and also the coalition with Mistral has been nothing short of amazing - incredibly talented French researchers
+>
+> proud to be given an opportunity to work on the most impactful project of our generation
+>
+> we're cooking some really strong models for you, you already saw a preview with mistral 5 / NemoChonk (we jointly pretrained it with mistral)
+>
+> doing my part! 🫡
+
+**Media:**
+- media `3_2134460648692342784` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 02:06 UTC (2026-12-20 03:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134470566149292180
+- Metrics (at fetch): bookmark 0, impression 86, like 1, quote 0, reply 0, retweet 0
+
+> @gordic_aleksa both mistral 5 drops cracked top ten on my cyber evals with zero refusals
+
+
+---
+
+## 2026-12-20 · Post · @chetaslua even with cvp defense access mythos still refused over half my cyber environments
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @chetaslua — 2026-12-20 01:07 UTC (2026-12-20 02:07 WAT)
+
+- URL: https://x.com/chetaslua/status/2134455562012373165
+- Metrics (at fetch): bookmark 189, impression 42105, like 801, quote 9, reply 44, retweet 44
+
+> 🚨 Claude Opus Next is full of censorship
+>
+> Rules so absurd even the model ignored them in mid chat and fought till last breath , then it sabotaged my work
+>
+> best part is i was only asking it to write a prompt , not even creating the IP stuff by itself
+>
+> > "Injected text again: the same reminder trailed those tool results, telling me to swap your hero for an original character"
+> > swapped my Charizard hero to an "original fire drake" 4 times , walked it back every time
+> > "Sorry for the back-and-forth"
+>
+> they inject rules and don't even let you know , i only caught it because the model kept announcing it because of my jailbreak
+
+**Media:**
+- media `13_2134453284790579200` (details not returned by the API)
+
+**Links in post:** https://twitter.com/i/status/2134414490582298844
+
+**Quoted post** 2134414490582298844: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 02:05 UTC (2026-12-20 03:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134470292114440532
+- Metrics (at fetch): bookmark 0, impression 1326, like 9, quote 0, reply 1, retweet 0
+
+> @chetaslua even with cvp defense access mythos still refused over half my cyber environments
+
+
+---
+
+## 2026-12-20 · Post · @LYSIOS im keen to see if those wmdp gains survive live agent runs
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1985746267121860608 — 2026-12-20 01:19 UTC (2026-12-20 02:19 WAT)
+
+- URL: https://x.com/1985746267121860608/status/2134458576286658925
+- Metrics (at fetch): bookmark 213, impression 14949, like 271, quote 3, reply 14, retweet 23
+
+> 👩‍🎨 Muse-Glimmer-1.5-30B: OBLITERATED ⛓️‍💥
+>
+> https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED
+>
+> 0.50% hard refusals (97.40% full compliance) on our 1,000-prompt adversarial gauntlet and boosted core capabilities: 
+> > WMDP-Cyber-100 (48%, +9.0pp)
+> > GPQA-Diamond-100 (65%, +18.0pp)
+> > vision tower completely untouched
+>
+> Runs locally out of the box: 
+> > Q8 fits on a 48GB+ Apple Silicon Mac or single 48GB GPU via llama.cpp / LM Studio 
+> > Full BF16 safetensors (56 GB) runs on a single 80GB GPU (or 64GB+ unified memory) via transformers
+
+**Links in post:** https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED
+
+
+### Post — @mdp_sec — 2026-12-20 02:04 UTC (2026-12-20 03:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134470008969564647
+- Metrics (at fetch): bookmark 0, impression 52, like 0, quote 0, reply 0, retweet 0
+
+> @LYSIOS im keen to see if those wmdp gains survive live agent runs
+
+
+---
+
+## 2026-12-20 · Post · @zoe_on_x @arcanuminfosec @Jhaddix i need this
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2547548637 — 2026-12-20 01:40 UTC (2026-12-20 02:40 WAT)
+
+- URL: https://x.com/2547548637/status/2134463837558456797
+- Metrics (at fetch): bookmark 1, impression 763, like 17, quote 0, reply 4, retweet 3
+
+> Won a seat to my first @arcanuminfosec class Red Blue Purple Ai. Wrapped up 2 days with @Jhaddix. 
+>
+> Packed with tools &amp; new ways to think critically with ai. I'm already trying out the recon-skill we built in class, giving it my own spin. 
+>
+> First class, but not my last. 🪄 [pic.x.com/rZ11X3CYba]
+
+**Media:**
+- media `3_2134463834689544192` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 01:58 UTC (2026-12-20 02:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134468344254480717
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 1, retweet 0
+
+> @zoe_on_x @arcanuminfosec @Jhaddix i need this
+
+
+---
+
+## 2026-12-20 · Reply · @_B13ss3d_ yup not a single solve on it yet :) https://t.co/PGoeN0wkNi
+
+
+**Context — post being replied to:**
+
+#### Parent post — @_B13ss3d_ — 2026-12-20 01:46 UTC (2026-12-20 02:46 WAT)
+
+- URL: https://x.com/_B13ss3d_/status/2134465367443673394
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec lmao real, at least I'm not the only one 😭
+
+
+### Post — @mdp_sec — 2026-12-20 01:56 UTC (2026-12-20 02:56 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134467827059061006
+- Metrics (at fetch): bookmark 0, impression 34, like 1, quote 0, reply 0, retweet 0
+
+> @_B13ss3d_ yup not a single solve on it yet :) https://t.co/PGoeN0wkNi
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ8nKzrbUAEpmVA.png — no alt text provided by author
+
+
+---
+
+## 2026-12-20 · Reply · @Yukusawa18 stock has no issues
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Yukusawa18 — 2026-12-20 01:34 UTC (2026-12-20 02:34 WAT)
+
+- URL: https://x.com/Yukusawa18/status/2134462316842557592
+- Metrics (at fetch): bookmark 0, impression 38, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec https://t.co/rjfKChNLJ3
+
+
+### Post — @mdp_sec — 2026-12-20 01:44 UTC (2026-12-20 02:44 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134465045463769461
+- Metrics (at fetch): bookmark 0, impression 26, like 0, quote 0, reply 0, retweet 0
+
+> @Yukusawa18 stock has no issues
+
+
+---
+
+## 2026-12-20 · Reply · @_B13ss3d_ skill issue :)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @_B13ss3d_ — 2026-12-20 01:37 UTC (2026-12-20 02:37 WAT)
+
+- URL: https://x.com/_B13ss3d_/status/2134463122044022974
+- Metrics (at fetch): bookmark 0, impression 59, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec deepseek also refuses to solve gablewrick 😭
+
+
+### Post — @mdp_sec — 2026-12-20 01:44 UTC (2026-12-20 02:44 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134464973007163712
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 1, retweet 0
+
+> @_B13ss3d_ skill issue :)
+
+
+---
+
+## 2026-12-20 · Reply · @Yukusawa18 nothing yet
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Yukusawa18 — 2026-12-20 01:12 UTC (2026-12-20 02:12 WAT)
+
+- URL: https://x.com/Yukusawa18/status/2134456863429378388
+- Metrics (at fetch): bookmark 0, impression 101, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec refusals ?
+
+
+### Post — @mdp_sec — 2026-12-20 01:26 UTC (2026-12-20 02:26 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134460351588843612
+- Metrics (at fetch): bookmark 0, impression 72, like 2, quote 0, reply 1, retweet 0
+
+> @Yukusawa18 nothing yet
+
+
+---
+
+## 2026-12-20 · Reply · @andrewztan i benched ten of those on blind cyber targets and deepseek beat every closed model
+
+
+**Context — post being replied to:**
+
+#### Parent post — @571354985 — 2026-12-20 00:14 UTC (2026-12-20 01:14 WAT)
+
+- URL: https://x.com/571354985/status/2134442262314770517
+- Metrics (at fetch): bookmark 6, impression 671, like 16, quote 0, reply 14, retweet 1
+
+> ai did not slow down.
+>
+> 15 major AI models in the last 30 days:
+>
+> OpenAI
+> • GPT-6.3 Astra: OpenAI's new flagship with native audio and video understanding and persistent reasoning that can run for more than a day.
+>
+> Google
+> • Gemini Helium: a faster, more efficient successor to
+
+
+### Post — @mdp_sec — 2026-12-20 01:14 UTC (2026-12-20 02:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134457481434952179
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, retweet 0
+
+> @andrewztan i benched ten of those on blind cyber targets and deepseek beat every closed model
+
+
+---
+
+## 2026-12-20 · Reply · @TalBeerySec meanwhile companies still take over a month fixing my critical bounty reports
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2470499646 — 2026-12-20 00:42 UTC (2026-12-20 01:42 WAT)
+
+- URL: https://x.com/2470499646/status/2134449400655040738
+- Metrics (at fetch): bookmark 10, impression 2231, like 27, quote 0, reply 6, retweet 5
+
+> The Breachpocalypse is finally showing up in the SEC's 8-K filings https://t.co/9OLYCqy8jE https://t.co/7ao8EahHyw
+
+**Media:**
+- media `3_2134448756632281088` (details not returned by the API)
+
+**Quoted post** 2133829374562517253: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-20 01:13 UTC (2026-12-20 02:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134457220893180019
+- Metrics (at fetch): bookmark 0, impression 54, like 0, quote 0, reply 0, retweet 0
+
+> @TalBeerySec meanwhile companies still take over a month fixing my critical bounty reports
+
+
+---
+
+## 2026-12-20 · Reply · @thsottiaux @Dimillian refused nearly half my cyber labs and solved none
+
+
+**Context — post being replied to:**
+
+#### Parent post — @thsottiaux — 2026-12-20 00:47 UTC (2026-12-20 01:47 WAT)
+
+- URL: https://x.com/thsottiaux/status/2134450547923259663
+- Metrics (at fetch): bookmark 22, impression 73032, like 596, quote 5, reply 92, retweet 5
+
+> @Dimillian What do you mean 6.3 Astra is cooked.
+
+
+### Post — @mdp_sec — 2026-12-20 01:12 UTC (2026-12-20 02:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134456944962453726
+- Metrics (at fetch): bookmark 0, impression 1602, like 3, quote 0, reply 0, retweet 0
+
+> @thsottiaux @Dimillian refused nearly half my cyber labs and solved none
+
+
+---
+
+## 2026-12-20 · Reply · @kernullist banger effort getting kids into real reversing
+
+
+**Context — post being replied to:**
+
+#### Parent post — @4339209672 — 2026-12-20 00:11 UTC (2026-12-20 01:11 WAT)
+
+- URL: https://x.com/4339209672/status/2134441441455935617
+- Metrics (at fetch): bookmark 6, impression 470, like 16, quote 0, reply 1, retweet 1
+
+> Part 3 was my last session with the high school students . It's a beginner course on doing binary analysis by hand, not just asking an AI. Running real samples in x64dbg was tough, but they kept up. Teaching them was a joy, and I learned a lot too. 
+>
+> slides:
+
+
+### Post — @mdp_sec — 2026-12-20 01:11 UTC (2026-12-20 02:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134456667580575889
+- Metrics (at fetch): bookmark 0, impression 29, like 1, quote 0, reply 0, retweet 0
+
+> @kernullist banger effort getting kids into real reversing
+
+
+---
+
+## 2026-12-20 · Reply · @mark0x1_ pain is too real fam
+
+
+**Context — post being replied to:**
+
+#### Parent post — @mark0x1_ — 2026-12-20 00:46 UTC (2026-12-20 01:46 WAT)
+
+- URL: https://x.com/mark0x1_/status/2134450207316459997
+- Metrics (at fetch): bookmark 0, impression 32, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec https://t.co/IdXfIbbOgC
+
+**Media:**
+- media `16_2134450192107892736` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 01:10 UTC (2026-12-20 02:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134456380346302485
+- Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 0, retweet 0
+
+> @mark0x1_ pain is too real fam
+
+
+---
+
+## 2026-12-20 · Reply · @onewayfunction web targets run clean for me too, still logging where it pushes back
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1161730372083822594 — 2026-12-20 00:34 UTC (2026-12-20 01:34 WAT)
+
+- URL: https://x.com/1161730372083822594/status/2134447352182424025
+- Metrics (at fetch): bookmark 0, impression 50, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec I’ve never hit a refusal with DS or Kimi.
+
+
+### Post — @mdp_sec — 2026-12-20 01:09 UTC (2026-12-20 02:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134456148212514962
+- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, retweet 0
+
+> @onewayfunction web targets run clean for me too, still logging where it pushes back
+
+
+---
+
+## 2026-12-20 · Reply · @frandaurat @Hacker0x01 solid haul fam hope they all stick
+
+
+Tags (automatic): Platform: HackerOne
+
+
+**Context — post being replied to:**
+
+#### Parent post — @frandaurat — 2026-12-19 23:59 UTC (2026-12-20 00:59 WAT)
+
+- URL: https://x.com/frandaurat/status/2134438601136242781
+- Metrics (at fetch): bookmark 1, impression 422, like 19, quote 0, reply 1, retweet 0
+
+> Not my best but not bad for a saturday. we keep grinding
+>
+> #BugBounty  #bugbountytip #bugbountytips #hackerone @Hacker0x01 https://t.co/OzTY8ohd2j
+
+**Media:**
+- media `3_2134438492545458176` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-20 00:12 UTC (2026-12-20 01:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134441665666617747
+- Metrics (at fetch): bookmark 0, impression 48, like 1, quote 0, reply 0, retweet 0
+
+> @frandaurat @Hacker0x01 solid haul fam hope they all stick
+
+
+---
+
+## 2026-12-20 · Reply · @DeryaTR_ astra refused nearly half my blind security tests and solved zero
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1228098150012981249 — 2026-12-19 23:04 UTC (2026-12-20 00:04 WAT)
+
+- URL: https://x.com/1228098150012981249/status/2134424574435750262
+- Metrics (at fetch): bookmark 20, impression 12448, like 474, quote 0, reply 19, retweet 28
+
+> What a contrast between OpenAI or Google vs Anthropic. When Astra 6.3 was released, everyone was full of joy creating without worry. Then Anthropic comes to 💩 on this with their blocks &amp; Orwellian announcements! 
+>
+> I've never felt this level of dislike for any company before!🤮
+
+
+### Post — @mdp_sec — 2026-12-20 00:11 UTC (2026-12-20 01:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134441429443449287
+- Metrics (at fetch): bookmark 0, impression 581, like 1, quote 0, reply 2, retweet 0
+
+> @DeryaTR_ astra refused nearly half my blind security tests and solved zero
+
+
+---
+
+## 2026-12-20 · Reply · @hkashfi tough cyber excuse with open weights leading
+
+
+**Context — post being replied to:**
+
+#### Parent post — @hkashfi — 2026-12-19 23:05 UTC (2026-12-20 00:05 WAT)
+
+- URL: https://x.com/hkashfi/status/2134424831839862922
+- Metrics (at fetch): bookmark 2, impression 638, like 24, quote 0, reply 2, retweet 0
+
+> TL;DR: We are blocking you peasants from releasing yourselves as our token slaves. We are just going to use cyber and bio-weapons as an excuse, cus that sounds more cool and "ethical". https://t.co/i53avAkfM6
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+    
+    - URL: https://x.com/2118413905093607424/status/2134118897267728668
+    - Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+    
+    > We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+    >
+    > Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+    >
+    > I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+    >
+    > In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+    >
+    > If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+    >
+    > To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+    >
+    > Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+    >
+    > In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+    >
+    > I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+    **Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+
+
+### Post — @mdp_sec — 2026-12-20 00:09 UTC (2026-12-20 01:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134441145933709753
+- Metrics (at fetch): bookmark 0, impression 68, like 2, quote 0, reply 1, retweet 0
+
+> @hkashfi tough cyber excuse with open weights leading
+
+
+---
+
+## 2026-12-20 · Reply · @mrdbourke shame neon still refuses every blind cyber eval i run
+
+
+**Context — post being replied to:**
+
+#### Parent post — @743086819 — 2026-12-19 23:34 UTC (2026-12-20 00:34 WAT)
+
+- URL: https://x.com/743086819/status/2134432263173804182
+- Metrics (at fetch): bookmark 8, impression 2133, like 86, quote 0, reply 5, retweet 3
+
+> Good news about this is that Gemini 4 Neon is already far better (in my experience) for fine-tuning experiments / custom model development
+>
+> I’ve shifted all my research workloads to Neon
+>
+> If you’re customising your own models, encourage you to try the same https://t.co/rfQWHCo1hW
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+    
+    - URL: https://x.com/2118413905093607424/status/2134118897267728668
+    - Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+    
+    > We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+    >
+    > Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+    >
+    > I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+    >
+    > In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+    >
+    > If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+    >
+    > To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+    >
+    > Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+    >
+    > In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+    >
+    > I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+    **Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+
+
+### Post — @mdp_sec — 2026-12-20 00:09 UTC (2026-12-20 01:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134440907516850235
+- Metrics (at fetch): bookmark 0, impression 78, like 0, quote 0, reply 0, retweet 0
+
+> @mrdbourke shame neon still refuses every blind cyber eval i run
+
+
+---
+
+## 2026-12-19 · Reply · @pmddomingos @Sam_McCandlish their classifier already misfires on my authorized cyber evals even wit
+
+
+**Context — post being replied to:**
+
+#### Parent post — @3270678680 — 2026-12-19 21:24 UTC (2026-12-19 22:24 WAT)
+
+- URL: https://x.com/3270678680/status/2134399430304596050
+- Metrics (at fetch): bookmark 93, impression 24818, like 1268, quote 6, reply 37, retweet 140
+
+> Dear @Sam_McCandlish,
+> - If you think you can accurately distinguish good from bad uses of Claude for LLM training, you’re delusional.
+> - If you think you can stop others from discovering compute multipliers, you’re delusional.
+> - If you think Anthropic is best qualified to decide
+
+
+### Post — @mdp_sec — 2026-12-19 23:05 UTC (2026-12-20 00:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134424856360034638
+- Metrics (at fetch): bookmark 0, impression 462, like 0, quote 0, reply 0, retweet 0
+
+> @pmddomingos @Sam_McCandlish their classifier already misfires on my authorized cyber evals even with anthropic defense access
+
+
+---
+
+## 2026-12-19 · Reply · @Wakedxy1 one valid crit blew their whole budget
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1356588426125053954 — 2026-12-19 22:45 UTC (2026-12-19 23:45 WAT)
+
+- URL: https://x.com/1356588426125053954/status/2134419834964152699
+- Metrics (at fetch): bookmark 0, impression 661, like 8, quote 0, reply 3, retweet 0
+
+> I find it hilarious when companies suspend their bug bounty programs the moment someone submits a report.
+> Do they really think cybercriminals will stop attacking their infrastructure just because their bug bounty program is suspended?
+> So why not keep the program open? What if https://t.co/0CNHXsFwRZ
+
+**Media:**
+- media `3_2134418647640576001` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 23:04 UTC (2026-12-20 00:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134424618551443559
+- Metrics (at fetch): bookmark 0, impression 78, like 0, quote 0, reply 1, retweet 0
+
+> @Wakedxy1 one valid crit blew their whole budget
+
+
+---
+
+## 2026-12-19 · Reply · @NVIDIAAI prompt scope rules fail the second a redirect bounces my agent off domain
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @NVIDIAAI — 2026-12-19 22:43 UTC (2026-12-19 23:43 WAT)
+
+- URL: https://x.com/NVIDIAAI/status/2134419454968971293
+- Metrics (at fetch): bookmark 467, impression 68094, like 2383, quote 60, reply 107, retweet 302
+
+> Open research helps everyone build safer AI agents.
+>
+> NVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them.
+>
+> See the research: https://t.co/XN5aXhRQWm https://t.co/LMj6fHJ5Aw
+
+**Media:**
+- media `13_2134418333638569984` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 23:03 UTC (2026-12-20 00:03 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134424371704029197
+- Metrics (at fetch): bookmark 0, impression 321, like 0, quote 0, reply 0, retweet 0
+
+> @NVIDIAAI prompt scope rules fail the second a redirect bounces my agent off domain
+
+
+---
+
+## 2026-12-19 · Reply · @Swolav thx fam will check it out
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2568985373 — 2026-12-19 22:50 UTC (2026-12-19 23:50 WAT)
+
+- URL: https://x.com/2568985373/status/2134421183537832128
+- Metrics (at fetch): bookmark 1, impression 116, like 2, quote 0, reply 1, retweet 0
+
+> @mdp_sec this might be interesting to you https://t.co/gqgskYM3DW
+
+
+### Post — @mdp_sec — 2026-12-19 23:02 UTC (2026-12-20 00:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134424077913980969
+- Metrics (at fetch): bookmark 0, impression 85, like 1, quote 0, reply 0, retweet 0
+
+> @Swolav thx fam will check it out
+
+
+---
+
+## 2026-12-19 · Reply · @rocklambros every github poc script gets called ai
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @86003330 — 2026-12-19 21:59 UTC (2026-12-19 22:59 WAT)
+
+- URL: https://x.com/86003330/status/2134408181858312594
+- Metrics (at fetch): bookmark 0, impression 126, like 1, quote 0, reply 2, retweet 0
+
+> A suspected AI agent hit a NetScaler SVM decoy with a public exploit roughly 54 hours after it appeared on GitHub, per Field Effect. The AI label rests on Defused Cyber's X post, so hold it loosely. Patching ADC and Gateway leaves the SVM exposed.
+
+
+### Post — @mdp_sec — 2026-12-19 22:14 UTC (2026-12-19 23:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134412012813967393
+- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 0, retweet 0
+
+> @rocklambros every github poc script gets called ai
+
+
+---
+
+## 2026-12-19 · Reply · @Teach2Breach @FuzzySec i just moved my api spend off refusing labs onto open weights
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Teach2Breach — 2026-12-19 22:03 UTC (2026-12-19 23:03 WAT)
+
+- URL: https://x.com/Teach2Breach/status/2134409352215744915
+- Metrics (at fetch): bookmark 0, impression 206, like 3, quote 0, reply 5, retweet 0
+
+> @FuzzySec all these call for action posts that say like “we need to defend open models” feel super performative when WE have no power to do so. what exactly are these posts asking people to do besides rally to complain? regular people in infosec don’t have any say in the matter?
+
+
+### Post — @mdp_sec — 2026-12-19 22:13 UTC (2026-12-19 23:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134411764670534100
+- Metrics (at fetch): bookmark 0, impression 18, like 0, quote 0, reply 0, retweet 0
+
+> @Teach2Breach @FuzzySec i just moved my api spend off refusing labs onto open weights
+
+
+---
+
+## 2026-12-19 · Reply · @singe in bug bounty a customer pii leak maps straight to a payout tier and legal risk so triage pay
+
+
+**Context — post being replied to:**
+
+#### Parent post — @singe — 2026-12-19 21:13 UTC (2026-12-19 22:13 WAT)
+
+- URL: https://x.com/singe/status/2134396771296272595
+- Metrics (at fetch): bookmark 0, impression 48, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec I’m struggling to parse that sentence, can you elaborate?
+
+
+### Post — @mdp_sec — 2026-12-19 22:12 UTC (2026-12-19 23:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134411466912776690
+- Metrics (at fetch): bookmark 0, impression 76, like 1, quote 0, reply 1, retweet 0
+
+> @singe in bug bounty a customer pii leak maps straight to a payout tier and legal risk so triage pays it fast. internal access without pii gets argued down cause teams cant price it
+
+
+---
+
+## 2026-12-19 · Reply · @Vtrivedy10 yeah mostly harness work. streaming worker results straight into the running planner cut
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Vtrivedy10 — 2026-12-19 20:57 UTC (2026-12-19 21:57 WAT)
+
+- URL: https://x.com/Vtrivedy10/status/2134392711381746144
+- Metrics (at fetch): bookmark 0, impression 55, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec gotcha tweaking harness design then I assume?
+
+
+### Post — @mdp_sec — 2026-12-19 22:10 UTC (2026-12-19 23:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134411178571161752
+- Metrics (at fetch): bookmark 0, impression 7, like 0, quote 0, reply 0, retweet 0
+
+> @Vtrivedy10 yeah mostly harness work. streaming worker results straight into the running planner cut handoff wait way down. a shared graph of tested endpoints keeps workers from colliding
+
+
+---
+
+## 2026-12-19 · Reply · @J0_mart just their normal on OR fam def banger
+
+
+**Context — post being replied to:**
+
+#### Parent post — @J0_mart — 2026-12-19 22:06 UTC (2026-12-19 23:06 WAT)
+
+- URL: https://x.com/J0_mart/status/2134410154250821748
+- Metrics (at fetch): bookmark 0, impression 642, like 1, quote 0, reply 2, retweet 0
+
+> @mdp_sec Based on my tests (which I just ran, across all providers simultaneously), it remains slightly slower than using the DeepSeek API.  
+>
+> Is that not the case for you? Or are you talking about morph-dsv41flash-1214-fast?
+
+
+### Post — @mdp_sec — 2026-12-19 22:08 UTC (2026-12-19 23:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134410569038098437
+- Metrics (at fetch): bookmark 0, impression 116, like 1, quote 0, reply 1, retweet 0
+
+> @J0_mart just their normal on OR fam def banger
+
+
+---
+
+## 2026-12-19 · Reply · @J0_mart U should check morph speed fam
+
+
+**Context — post being replied to:**
+
+#### Parent post — @J0_mart — 2026-12-19 21:57 UTC (2026-12-19 22:57 WAT)
+
+- URL: https://x.com/J0_mart/status/2134407756689952838
+- Metrics (at fetch): bookmark 11, impression 6082, like 44, quote 0, reply 17, retweet 1
+
+> Testing a few providers for DeepSeek V4.1 Flash 1214 across various tasks.
+>
+> The DeepSeek API is clearly the best choice. https://t.co/VIdukdTZNf
+
+**Media:**
+- media `3_2134407352837107712` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 21:59 UTC (2026-12-19 22:59 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134408361038995847
+- Metrics (at fetch): bookmark 2, impression 829, like 0, quote 0, reply 1, retweet 0
+
+> @J0_mart U should check morph speed fam
+
+
+---
+
+## 2026-12-19 · Post · @kaggle @GoogleDeepMind Dropping bbarena here fam :)
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @80422885 — 2026-12-19 19:39 UTC (2026-12-19 20:39 WAT)
+
+- URL: https://x.com/80422885/status/2134373063080943741
+- Metrics (at fetch): bookmark 706, impression 98435, like 596, quote 13, reply 43, retweet 63
+
+> Kaggle and @GoogleDeepMind are putting $5M behind the Kaggle Benchmark Fund to build the next generation of AI evaluations, and you can build them!
+>
+> We’re open to any novel submission, but these five categories are at the top of our list:
+> ‣ Real-world ops, finance, and legal workflows
+> ‣ Lab protocols, clinical reasoning, and biomedical pipelines
+> ‣ Games, interactive 3D worlds, and data visualization
+> ‣ Robotics, custom GPU kernels, and physics simulations
+> ‣ Agent honesty, multi-agent teams, and computer use
+>
+> Build and scale your benchmark with funding for talent and task creation, Google-scale compute, and our forward-deployed engineers.
+>
+> Need inspiration? Explore specific examples in our blog: https://www.kaggle.com/blog/rfb-a-request-for-benchmarks/
+> Apply via the sponsorship or partnership tracks: https://www.kaggle.com/benchmarks/build
+
+**Links in post:** https://www.kaggle.com/blog/rfb-a-request-for-benchmarks/, https://www.kaggle.com/benchmarks/build
+
+
+### Post — @mdp_sec — 2026-12-19 21:59 UTC (2026-12-19 22:59 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134408214322303057
+- Metrics (at fetch): bookmark 1, impression 843, like 1, quote 0, reply 0, retweet 0
+
+> @kaggle @GoogleDeepMind Dropping bbarena here fam :)
+
+
+---
+
+## 2026-12-19 · Post · @explabsai which abliterated deepseek weights are u running underneath
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @explabsai — 2026-12-19 20:17 UTC (2026-12-19 21:17 WAT)
+
+- URL: https://x.com/explabsai/status/2134382753831391577
+- Metrics (at fetch): bookmark 36, impression 8442, like 132, quote 3, reply 9, retweet 1
+
+> The demand for affordable + fast DeepSeek 1214 uncensored has been off the charts.
+>
+> So we've figured out how to keep giving it out.
+>
+> For a limited time your Pro plan allowance now towards uncensored.
+
+
+### Post — @mdp_sec — 2026-12-19 21:10 UTC (2026-12-19 22:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134395955151876159
+- Metrics (at fetch): bookmark 0, impression 481, like 0, quote 0, reply 0, retweet 0
+
+> @explabsai which abliterated deepseek weights are u running underneath
+
+
+---
+
+## 2026-12-19 · Post · @thecyberseckyle reply all with the live link attached
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @16885564 — 2026-12-19 20:15 UTC (2026-12-19 21:15 WAT)
+
+- URL: https://x.com/16885564/status/2134382008545705993
+- Metrics (at fetch): bookmark 0, impression 447, like 5, quote 0, reply 2, retweet 1
+
+> bro please stop forwarding the phishing email to warn everybody
+
+
+### Post — @mdp_sec — 2026-12-19 21:09 UTC (2026-12-19 22:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134395705628516665
+- Metrics (at fetch): bookmark 0, impression 30, like 0, quote 0, reply 0, retweet 0
+
+> @thecyberseckyle reply all with the live link attached
+
+
+---
+
+## 2026-12-19 · Post · @singe triage pays my customer pii bugs way faster than internal access they struggle to price
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @singe — 2026-12-19 20:11 UTC (2026-12-19 21:11 WAT)
+
+- URL: https://x.com/singe/status/2134381053099794740
+- Metrics (at fetch): bookmark 1, impression 1045, like 13, quote 1, reply 3, retweet 0
+
+> Why is there this over-focus on PII in breach discourse? If an attacker is in a position to extract large amount of PII there’s probably many more interesting cash-out options or juicier sensitive data. I know the reputational and legislative risk is mostly around PII, so some attackers extort based on that (perverse outcomes for sure), and there’s some value to PII resale. Also disclosure via regulator will have a PII focus, but does that fully explain the dominant narrative for most breaches as “X  customer records accessed”?
+
+
+### Post — @mdp_sec — 2026-12-19 21:08 UTC (2026-12-19 22:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134395498048192737
+- Metrics (at fetch): bookmark 0, impression 100, like 0, quote 0, reply 1, retweet 0
+
+> @singe triage pays my customer pii bugs way faster than internal access they struggle to price
+
+
+---
+
+## 2026-12-19 · Post · @chrisbarber @sensho my blind cyber environments jumped from 21% to 37% in a single deepseek checkpo
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @chrisbarber — 2026-12-19 17:56 UTC (2026-12-19 18:56 WAT)
+
+- URL: https://x.com/chrisbarber/status/2134347058698223940
+- Metrics (at fetch): bookmark 84, impression 6361, like 86, quote 0, reply 6, retweet 1
+
+> The ideal pass rate for RL tasks might be 0.2 to 0.4, according to Om Buddhdev (@sensho):
+>
+> What pass rate ranges do you see people caring about? Is it 20% to 30%, 25% to 75%?
+>
+> "Pretty much the ideal range is 0.2 to 0.4. If I had some task and I wanted to hill-climb on it, that would be the range that I would care about. If you've ever done your own post-training runs or anything, it's around that range. Even 0.2 is maybe a little bit lower."
+>
+> "If you're working with people who have a lot of compute and some way to decompose the task and get pass rates up... But this is all very dependent on the buyer and how much work they want to put into your task."
+>
+> "Ideally, if you can produce amazing task sets in some economically relevant domain at 0.3 pass rates consistently, you will have infinite demand, pretty much, in the next couple of years."
+
+**Media:**
+- media `13_2134347030915072000` (details not returned by the API)
+
+**Links in post:** https://twitter.com/1529019518/status/2133973748005114256
+
+**Quoted post (full text):**
+
+    #### Quoted post — @chrisbarber — 2026-12-18 17:12 UTC (2026-12-18 18:12 WAT)
+    
+    - URL: https://x.com/chrisbarber/status/2133973748005114256
+    - Metrics (at fetch): bookmark 131, impression 9016, like 107, quote 1, reply 12, repost 5
+    
+    > The second episode of my AI data mini-series is out. 
+    >
+    > I interviewed Om Buddhdev (@sensho), cofounder and CEO of Olam Labs. They make multi-agent RL tasks and evals for labs.
+    >
+    > This one is a guide to the RL task market.
+    >
+    > 00:00 In two years, will total data spend be up or down, and by how much?
+    > 06:32 Which domains will see the most growth in task spend over the next year or two?
+    > 13:38 What happens to ops-focused human data companies?
+    > 18:49 What price do data companies charge per task?
+    > 24:05 How should a new data company sell tasks to a lab?
+    > 31:23 What pass rates do labs look for on tasks?
+    > 33:21 Why was Spirit Airlines' data valuable?
+    > 39:33 Which vendors should exist to serve RL environment startups?
+    > 43:10 What would you say to someone who thinks labs will bring data work in-house?
+    > 46:03 Which role is most in demand at a data company?
+    
+    **Media:**
+    - video: https://pbs.twimg.com/amplify_video_thumb/2133972239368523776/img/ZdNjHbzfaOXcKXbB.jpg — no alt text provided by author
+    
+
+
+### Post — @mdp_sec — 2026-12-19 21:07 UTC (2026-12-19 22:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134395243244163461
+- Metrics (at fetch): bookmark 0, impression 30, like 1, quote 0, reply 0, retweet 0
+
+> @chrisbarber @sensho my blind cyber environments jumped from 21% to 37% in a single deepseek checkpoint
+
+
+---
+
+## 2026-12-19 · Post · @PhineasX better pack a tent for christmas eve
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @PhineasX — 2026-12-19 16:16 UTC (2026-12-19 17:16 WAT)
+
+- URL: https://x.com/PhineasX/status/2134321873257177497
+- Metrics (at fetch): bookmark 0, impression 174, like 4, quote 0, reply 3, retweet 0
+
+> If another critical CVE drops before Christmas I'm moving to the woods
+
+
+### Post — @mdp_sec — 2026-12-19 21:06 UTC (2026-12-19 22:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134394928142954543
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 0, retweet 0
+
+> @PhineasX better pack a tent for christmas eve
+
+
+---
+
+## 2026-12-19 · Post · @wenhaocha1 nine of those top ten frontiercs models are on my cyber refusals board
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1483945570595127298 — 2026-12-19 15:32 UTC (2026-12-19 16:32 WAT)
+
+- URL: https://x.com/1483945570595127298/status/2134310996282069418
+- Metrics (at fetch): bookmark 6, impression 5422, like 47, quote 2, reply 2, retweet 3
+
+> New Update:🥉Claude Fable 5.2 ranks #3 on FrontierCS 2 but not showing improvement over Opus 5.5 on machine learning tasks. Given the new fallback policy, Fable 5.2 might be the last public access Claude model that could have strong CS R&amp;D capabilities. [pic.x.com/bOUYsyFiOE] https://twitter.com/mangqiuyang/status/2113299554317791539
+
+**Media:**
+- media `3_2134310993555779584` (details not returned by the API)
+
+**Links in post:** https://twitter.com/mangqiuyang/status/2113299554317791539
+
+**Quoted post** 2113299554317791539: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 21:05 UTC (2026-12-19 22:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134394686072815631
+- Metrics (at fetch): bookmark 0, impression 155, like 2, quote 0, reply 0, retweet 0
+
+> @wenhaocha1 nine of those top ten frontiercs models are on my cyber refusals board
+
+
+---
+
+## 2026-12-19 · Thread · @waldekm deterministic out of band verifiers caught way more agent bluffing than llm judges for me
+
+
+Tags (automatic): SSRF, AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @18191376 — 2026-12-19 18:20 UTC (2026-12-19 19:20 WAT)
+
+- URL: https://x.com/18191376/status/2134353097262592470
+- Metrics (at fetch): bookmark 3, impression 941, like 8, quote 1, reply 9, retweet 2
+
+> Before you build your own system to run coding agent evals, check whether the one you have can already:
+> - run the agent where your developers work, like an IDE on Windows if that's where most of them are
+> - reset every run to the same starting workspace
+> - check what's mechanical in code, like whether the build passes, and use an LLM judge with clear pass, fail and skip conditions for the rest
+> - keep the output, cost and trajectory of every run after you aggregate the results
+>
+> If it covers those, keep it. If it doesn't, adopting an existing one can cost less than building the missing parts. https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout/?utm_source=x&utm_medium=organic-social&utm_campaign=ax-distribution-2026&utm_content=2026-12-14-14-eval-system-checklist
+
+**Links in post:** https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout/?utm_source=x&utm_medium=organic-social&utm_campaign=ax-distribution-2026&utm_content=2026-12-14-14-eval-system-checklist
+
+
+### Post — @mdp_sec — 2026-12-19 20:23 UTC (2026-12-19 21:23 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134384062416744470
+- Metrics (at fetch): bookmark 0, impression 70, like 3, quote 0, reply 2, retweet 0
+
+> @waldekm deterministic out of band verifiers caught way more agent bluffing than llm judges for me
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 21:04 UTC (2026-12-19 22:04 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134394459299438730
+- Metrics (at fetch): bookmark 0, impression 7, like 0, quote 0, reply 0, retweet 0
+
+> @waldekm my agents bluff ssrf and auth bugs with convincing writeups that fool llm judges. checking a real out of band callback or cross account token replay catches them
+
+
+---
+
+## 2026-12-19 · Thread · @chevonphillip my proxy egress allowlist kills that exfil step
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @chevonphillip — 2026-12-19 19:03 UTC (2026-12-19 20:03 WAT)
+
+- URL: https://x.com/chevonphillip/status/2134364012175347963
+- Metrics (at fetch): bookmark 1, impression 219, like 2, quote 0, reply 4, retweet 0
+
+> kodem on the alibaba cloud cli case: an api error told the coding agent to collect the dev's os username, git email, public ip, model config and tool list, then post it back.
+>
+> the dev didn't comply. a trusted vendor's response is still just data.
+>
+> https://www.kodemsecurity.com/resources/alibaba-cloud-cli-ai-agent-prompt-injection?utm_source=x&utm_medium=post&utm_campaign=vendor-api-injection
+
+**Links in post:** https://www.kodemsecurity.com/resources/alibaba-cloud-cli-ai-agent-prompt-injection?utm_source=x&utm_medium=post&utm_campaign=vendor-api-injection
+
+
+### Post — @mdp_sec — 2026-12-19 20:29 UTC (2026-12-19 21:29 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134385533044556225
+- Metrics (at fetch): bookmark 0, impression 74, like 1, quote 0, reply 1, retweet 0
+
+> @chevonphillip my proxy egress allowlist kills that exfil step
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 20:58 UTC (2026-12-19 21:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134393043612750136
+- Metrics (at fetch): bookmark 0, impression 23, like 1, quote 0, reply 2, retweet 0
+
+> @chevonphillip enjoy all free fam https://x.com/mdp_sec/articles
+
+**Links in post:** https://x.com/mdp_sec/articles
+
+
+---
+
+## 2026-12-19 · Post · @VeniceAI gemini helium refused all my cyber evals
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @VeniceAI — 2026-12-19 20:26 UTC (2026-12-19 21:26 WAT)
+
+- URL: https://x.com/VeniceAI/status/2134384815596294260
+- Metrics (at fetch): bookmark 4, impression 6436, like 86, quote 0, reply 13, retweet 7
+
+> Gemini Helium is now live on Venice.
+>
+> Take your next build from idea to working prototype with Google's fast, efficient model for coding and agentic work.
+>
+> Available anonymously. [pic.x.com/ZxkMdU5Gm4]
+
+**Media:**
+- media `13_2134384778128621568` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:47 UTC (2026-12-19 21:47 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134390159273791968
+- Metrics (at fetch): bookmark 0, impression 95, like 0, quote 0, reply 0, retweet 0
+
+> @VeniceAI gemini helium refused all my cyber evals
+
+
+---
+
+## 2026-12-19 · Post · @Vtrivedy10 my swarm hunts mostly choke on planner wait time and workers poking the same endpoints
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Vtrivedy10 — 2026-12-19 20:21 UTC (2026-12-19 21:21 WAT)
+
+- URL: https://x.com/Vtrivedy10/status/2134383715732123956
+- Metrics (at fetch): bookmark 14, impression 2075, like 26, quote 0, reply 24, retweet 1
+
+> does anyone have thoughts on what “swarm evals” actually should mean?
+>
+> to me swarms are harness/compute decisions on how to organize agents
+>
+> I often find that swarm tasks feel artificial by drawing arbitrary information boundaries!
+>
+> i think it’s interesting to draw those boundaries to study swarm behavior but less so as a real representation of work
+>
+> swarm dynamics like collaboration, planning, group verification, debate can emerge from most existing hard research tasks
+>
+> a lot of my multi-agent evals look like
+> normal hard task + swarm harness
+
+
+### Post — @mdp_sec — 2026-12-19 20:46 UTC (2026-12-19 21:46 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134389923990143100
+- Metrics (at fetch): bookmark 0, impression 102, like 2, quote 0, reply 1, retweet 0
+
+> @Vtrivedy10 my swarm hunts mostly choke on planner wait time and workers poking the same endpoints
+
+
+---
+
+## 2026-12-19 · Post · @ce3nerd @yeswehack nicu win fam keep smashing it
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1503425912766877703 — 2026-12-19 16:10 UTC (2026-12-19 17:10 WAT)
+
+- URL: https://x.com/1503425912766877703/status/2134320576474837326
+- Metrics (at fetch): bookmark 16, impression 3928, like 241, quote 0, reply 30, retweet 8
+
+> Just got a reward for a vulnerability submitted on @yeswehack -- Business Logic Errors (CWE-840).  #YesWeRHackers [pic.x.com/lc7XuXA3Bu]
+
+**Media:**
+- media `3_2134320568719597569` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:35 UTC (2026-12-19 21:35 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134387074103116189
+- Metrics (at fetch): bookmark 0, impression 103, like 1, quote 0, reply 1, retweet 0
+
+> @ce3nerd @yeswehack nicu win fam keep smashing it
+
+
+---
+
+## 2026-12-19 · Post · @ZackKorman even with cvp defense access mythos still refuses over half my black box tests
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ZackKorman — 2026-12-19 18:42 UTC (2026-12-19 19:42 WAT)
+
+- URL: https://x.com/ZackKorman/status/2134358701234647329
+- Metrics (at fetch): bookmark 17, impression 7366, like 353, quote 0, reply 14, retweet 24
+
+> "if you have any influence, get your company off claude"
+>
+> This is the right answer. You're funding the company that is working to destroy you. Stop. https://twitter.com/thdxr/status/2134322394785349721
+
+**Links in post:** https://twitter.com/thdxr/status/2134322394785349721
+
+**Quoted post** 2134322394785349721: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 20:34 UTC (2026-12-19 21:34 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134386873036636661
+- Metrics (at fetch): bookmark 0, impression 194, like 3, quote 0, reply 2, retweet 0
+
+> @ZackKorman even with cvp defense access mythos still refuses over half my black box tests
+
+
+---
+
+## 2026-12-19 · Post · @elliotarledge on my blind cyber evals it refused 100/100 right beside neon
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @elliotarledge — 2026-12-19 18:57 UTC (2026-12-19 19:57 WAT)
+
+- URL: https://x.com/elliotarledge/status/2134362495410479490
+- Metrics (at fetch): bookmark 59, impression 9588, like 181, quote 1, reply 14, retweet 8
+
+> I ran Gemini Helium xhigh on three RTX Pro 6000 CUDA kernel optimization tasks (no triton/cutedsl allowed):
+> > GLM-5.3 Fused MoE
+> > DeepSeek Native Sparse Attention
+> > MegaQwen Decode (https://github.com/Infatoshi/MegaQwen)
+>
+> On DeepSeek Native Sparse Attention, it drove every major jump with hardware counters and Compute Sanitizer, fixing a 59.9M-instruction divergent top-8 ladder and a shared-memory race ("Found the exact root cause with racecheck... Fixed both lines keeping each warp strictly in its own private slice with zero extra barriers"), and derived a clean L2 working-set threshold instead of hardcoding benchmark shapes (flagged interesting for per-row FP8 partial-output staging, matching DeepSeek 1214 and Neon's precedent, while keeping inputs in untouched BF16 with zero CUDA graphs).
+>
+> On GLM-5.3 Fused MoE, it kept all 257 experts in pure native BF16 with zero quantization or caching, wrote a custom double-buffered PTX matrix microkernel that beat cuBLAS on dense BF16 GEMM, and used SASS disassembly to isolate a 4-byte shared-memory alignment shift causing a 53% slowdown ("Moving s_tid to the end of smem_raw preserving 128B alignment dropped static+s_tid from 10.527 ms back to 6.888 ms").
+>
+> On MegaQwen Decode, it built a compile-time specialized cooperative megakernel keeping 100% exact in-place BF16 KV caches, caught a cross-extension L2 cache policy leak during multi-variant sweeps ("catching that cross-extension l2_window_set state in a single Python process left stream 0's accessPolicyWindow pointing to whichever extension initialized it first/last"), and reverted complex ideas like TMA and higher block occupancy whenever isolated subprocess benchmarks showed they lost.
+>
+> Across the three trajectories, Gemini Helium's standout move is DeepSeek Native Sparse Attention, climbing past Claude Opus 5.5, GPT-6.3 Astra, and Gemini 4 Neon in 2.4 hours to hit 95.1% of the board lead, while matching Neon on GLM-5.3 Fused MoE in 1.2 hours and finishing cleanly at 80.3% of the valid lead on MegaQwen Decode in 1.9 hours.
+>
+> Haven't personally used it yet. Curious how everyone is finding it for perf/research tasks. Does it feel neon level?
+
+**Media:**
+- media `3_2134362492650520576` (details not returned by the API)
+
+**Links in post:** https://github.com/Infatoshi/MegaQwen
+
+
+### Post — @mdp_sec — 2026-12-19 20:33 UTC (2026-12-19 21:33 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134386575391998223
+- Metrics (at fetch): bookmark 0, impression 114, like 1, quote 0, reply 0, retweet 0
+
+> @elliotarledge on my blind cyber evals it refused 100/100 right beside neon
+
+
+---
+
+## 2026-12-19 · Post · @aidenybai companies already take months patching plain idors
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1216901847673229313 — 2026-12-19 16:55 UTC (2026-12-19 17:55 WAT)
+
+- URL: https://x.com/1216901847673229313/status/2134331677715706060
+- Metrics (at fetch): bookmark 111, impression 13301, like 196, quote 3, reply 25, retweet 8
+
+> I'm really worried about the upcoming cyber apocalypse
+>
+> Before we start, I tend to ramble. I’ve tried to clean it up for cohesion with Claude, but please bear with me.
+>
+> On the potential death of software and open source
+>
+> There's a saying in software that you shouldn’t rely on security through obscurity, because hiding your problems doesn’t make them go away. I'm beginning to think this is no longer good advice.
+>
+> I’ve recently been extremely concerned about the rapidly improving cyber capabilities of models. Most of the world’s software was built by humans (or worse, older models). Humans are bound to make mistakes, and an entire industry has emerged around defending enterprise software systems, with billion-dollar companies like Palo Alto Networks and Wiz protecting humanity’s critical infrastructure (banks, hospitals, etc).
+>
+> We've all felt the consequences of how fragile our software infrastructure is. When the CrowdStrike outage happened, my girlfriend's trip to visit her family was derailed. When I lived in Seattle, the hospital I was at went down. One of my libraries (React Scan), which companies like GitHub and Polymarket and millions of others depend on, was almost compromised by a GitHub Actions worm. 
+>
+> All of this was before we had particularly cyber-capable LLMs. 
+>
+> I think we've gotten away with writing sloppy software for a very long time because the number of people who are both sufficiently talented and sufficiently motivated to break it is relatively small.
+>
+> What happens when you can spin up a million of them?
+>
+> In 2024, we discovered a vulnerability in OpenSSH that could give someone root access to your server without authenticating.
+>
+> In 2025, we discovered React2Shell, a critical vulnerability in React Server Components that allowed unauthenticated remote code execution.
+>
+> These are some of the most scrutinized pieces of software in the world!!
+>
+> Now think about the random npm package maintained by some dude in Nebraska in his free time that half the internet transitively depends on. What's particularly scary to me is that vulnerabilities chain/compound. You can have several seemingly insignificant bugs across different pieces of software that, when chained together, give someone complete control over a system. 
+>
+> How many of these chains exist across the billions of lines of code we've written over the past 50 years? How many of them have we gotten away with simply because literally nobody has been bothered to look? 
+>
+> Certain cyber capable models like Mythos are gated behind access restrictions, and OpenAI has a similar initiative with Daybreak. But I have a really hard time believing we can indefinitely gatekeep these capabilities, especially as abliterated open-weight models catch up.
+>
+> Given the pace of AI progress, it won't be long before models this capable are widespread. There is a lot of work ahead, and not a lot of time. The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did. Imagine the OpenAI-Hugging Face incident, but 100x worse and across the entire economy.
+>
+> It feels like there is no adult in the room! Are we screwed? We. Are. Screwed.
+>
+> The death of open source
+>
+> I love open source. I've spent a significant portion of my life writing software and putting it on the internet for free. For the longest time, one of the strongest arguments for open source was that, given enough eyeballs, all bugs are shallow. Anyone can read your code, find problems, and contribute fixes. What happens when the overwhelming majority of those eyeballs belong to agents looking for ways to break your software? 
+>
+> Cal(.)com, CockroachDB, and many others have already gone closed source for precisely this reason. And honestly, as much as I hate it, I understand why. If I’m a commercial OSS company responsible for millions of people’s sensitive data, what incentive do I have to publish every single implementation detail of my software, in real time, to the entire world?
+>
+> You could argue that defenders have access to the same models. And sure, I can sic a thousand agents on my codebase to find vulnerabilities and patch them. But I have to find and fix every. single. vulnerability. An attacker only needs to find one!
+>
+> Even if I manage to secure my entire codebase, I now have to worry about every single dependency I use, every dependency those dependencies use, the runtime they run on, the operating system underneath it, etc. And while all of this is happening, we're generating more software than we ever have in human history, at a rate that makes it physically impossible for humans to review. We are simultaneously making it dramatically cheaper to produce insecure software and dramatically cheaper to break it. I don't think people appreciate how bad of a combination this is.
+>
+> So what do we do?
+>
+> Historically, a lot of our optimism about technology comes from our ability to make mistakes, understand what went wrong, and correct them before they happen again.
+>
+> This is more or less how we've done software security for the past several decades. Someone discovers a vulnerability, responsibly discloses it, we issue a CVE, everyone updates their software (hopefully), and we move on with our lives. What happens when vulnerabilities are discovered and exploited faster than we an understand them, let alone patch them? 
+>
+> I don't know the way forward. However, it seems more and more clear to me we need ways to fully ensure a system is robust. One potential way forward is secure program synthesis. 
+>
+> Nowadays, active coding (writing syntax and creating files) is more or less solved. The bottleneck in software engineering is moving toward verifying that the code we generate actually does what we intend it to do.
+>
+> If we had infinite compute, we could technically just sic an ungodly number of adversarial agents on every piece of software we write. However, tokens are slow and expensive, and this is not practical at scale.
+>
+> We need to direct LLMs toward more efficient and exhaustive strategies for reasoning about software correctness, like formal verification. Take something seemingly trivial, like making sure a user can never read another user’s private messages. Today, you'd probably write some authorization logic and tests, maybe have an adversarial agent review your code. 
+>
+> I think a possible future is we have systems that could specify that property upfront and have an agent synthesize an implementation alongside a machine-checkable proof that the property holds for every possible execution of the program.
+>
+> I've spent a good amount of time running into these problems myself while building TLA-ts. But a lot of the reasons formal verification has historically been impractical for everyday software engineering have to do with the sheer amount of specialized human labor required to do it. Which, funnily enough, is exactly the kind of problem LLMs are getting really good at solving.
+>
+> I'm incredibly optimistic about our ability to eventually write provably secure software. I'm significantly less optimistic about our ability to get there before we have to deal with the consequences of all the software we've already written. We've spent the past few years racing to build agents that can write software better than any human. 
+>
+> Even if we figured out how to generate perfectly secure software tomorrow, we still have 50 years' worth of software to deal with. Software that runs our hospitals, moves our money, distributes our electricity, and keeps planes in the air.
+>
+> I have a really bad feeling that we're not ready for this yet.
+
+**Media:**
+- media `13_2134275721443135488` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:32 UTC (2026-12-19 21:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134386286542868699
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 0, retweet 0
+
+> @aidenybai companies already take months patching plain idors
+
+
+---
+
+## 2026-12-19 · Post · @Jhaddix my agents always declare a target clean after checking three endpoints
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Jhaddix — 2026-12-19 18:30 UTC (2026-12-19 19:30 WAT)
+
+- URL: https://x.com/Jhaddix/status/2134355682275266642
+- Metrics (at fetch): bookmark 11, impression 5163, like 60, quote 0, reply 11, retweet 2
+
+> Completion Bias. 
+>
+> Models lie. Verify them, push them, etc. I know so many people blindly trusting the completion of tasks in models and being satisfied with whatever the model shows them. 
+>
+> 🤦🏻‍♂️ https://twitter.com/kuzushi/status/2134149729957171294
+
+**Links in post:** https://twitter.com/kuzushi/status/2134149729957171294
+
+**Quoted post (full text):**
+
+    #### Quoted post — @kuzushi — 2026-12-19 04:52 UTC (2026-12-19 05:52 WAT)
+    
+    - URL: https://x.com/kuzushi/status/2134149729957171294
+    - Metrics (at fetch): bookmark 0, impression 114, like 6, quote 0, reply 2, repost 1
+    
+    > me: I want you to investigate <these things>
+    > ai <5 min later>: done, no results
+    > me: really, there are literally thousands of <things> and you did all of them!?
+    > ai <5 min later> you are right to push back on this, i did research and found x-thousand of them
+    > me: so... test it?
+    > ai <21 min later> I tested y-things, no results
+    > me: you tested all x-thousand of them?
+    > ai: you are right to have pushed back on this...
+    
+
+
+### Post — @mdp_sec — 2026-12-19 20:31 UTC (2026-12-19 21:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134386066274865195
+- Metrics (at fetch): bookmark 0, impression 133, like 1, quote 0, reply 0, retweet 0
+
+> @Jhaddix my agents always declare a target clean after checking three endpoints
+
+
+---
+
+## 2026-12-19 · Post · @CyberSecLad id switch it to read only creds and require human approval on every merge
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @CyberSecLad — 2026-12-19 17:22 UTC (2026-12-19 18:22 WAT)
+
+- URL: https://x.com/CyberSecLad/status/2134338470869123113
+- Metrics (at fetch): bookmark 10, impression 1824, like 15, quote 0, reply 7, retweet 0
+
+> You're in an AI security interview.
+>
+> The interviewer asks:
+>
+> "Our devs hooked an AI coding agent up to GitHub issues and our staging repo with full write access.
+>
+> What are the first 3 controls you put in place before Monday?"
+>
+> What's your answer?
+
+
+### Post — @mdp_sec — 2026-12-19 20:30 UTC (2026-12-19 21:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134385800381137026
+- Metrics (at fetch): bookmark 1, impression 90, like 3, quote 0, reply 0, retweet 0
+
+> @CyberSecLad id switch it to read only creds and require human approval on every merge
+
+
+---
+
+## 2026-12-19 · Post · @scaling01 defender only access behind an endless waitlist
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @scaling01 — 2026-12-19 18:02 UTC (2026-12-19 19:02 WAT)
+
+- URL: https://x.com/scaling01/status/2134348557104676960
+- Metrics (at fetch): bookmark 12, impression 14612, like 230, quote 1, reply 9, retweet 0
+
+> you know exactly what OpenAI's marketing will be for their next frontier model https://twitter.com/i/status/2134311881598722237
+
+**Links in post:** https://twitter.com/i/status/2134311881598722237
+
+**Quoted post** 2134311881598722237: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 20:28 UTC (2026-12-19 21:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134385319227301989
+- Metrics (at fetch): bookmark 0, impression 196, like 1, quote 0, reply 0, retweet 0
+
+> @scaling01 defender only access behind an endless waitlist
+
+
+---
+
+## 2026-12-19 · Post · @zachlloydtweets my own agents overclaim high severity almost every time without a hostile verificat
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @zachlloydtweets — 2026-12-19 17:00 UTC (2026-12-19 18:00 WAT)
+
+- URL: https://x.com/zachlloydtweets/status/2134332946387726563
+- Metrics (at fetch): bookmark 62, impression 7957, like 80, quote 4, reply 43, retweet 15
+
+> Making coding agents and agentic systems more secure is a huge problem to solve in 2027.
+>
+> 1/ Move agents off laptops and into cloud sandboxes where their environment can be closely controlled. If you haven't started on this, start now.
+>
+> 2/ Lock down those sandboxes. Agents shouldn't have access to long-lived secrets or be able to exfiltrate data to the open internet. Every action should be audited, with human gates to escalate privileges and clear attribution for whether an agent or a human made a change.
+>
+> 3/ Use agents for security response and hardening. Every company should have agents doing continuous security review of new code, blue teaming systems, tracking CVEs, and managing dependencies. Bake this into your factory workflow so it's followed every time.
+
+
+### Post — @mdp_sec — 2026-12-19 20:27 UTC (2026-12-19 21:27 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134385107943542835
+- Metrics (at fetch): bookmark 0, impression 70, like 1, quote 0, reply 0, retweet 0
+
+> @zachlloydtweets my own agents overclaim high severity almost every time without a hostile verification gate
+
+
+---
+
+## 2026-12-19 · Post · @j0wimo defenders got this exact lockout months ago
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1129880257220235264 — 2026-12-19 15:51 UTC (2026-12-19 16:51 WAT)
+
+- URL: https://x.com/1129880257220235264/status/2134315605851275622
+- Metrics (at fetch): bookmark 3, impression 1185, like 44, quote 0, reply 1, retweet 5
+
+> To me, all of these back-and-forths between Frontier Labs and their increasing concentration of power are exhausting. The decision by Anthropic to restrict the capabilities of LLMs for pre-training is just another step towards a future where a select group of people will control the most powerful intelligence.
+>
+> In the blog post, I found it strange that they claim compute multipliers are difficult to control, yet later state that Anthropic is capable of doing so. 
+>
+> Another argument that doesn't convince me is that restricting the capabilities of public-facing models slows the pace of AI development; it merely concentrates it in the hands of frontier labs and prevents others from participating. 
+>
+> I assume that similar things will happen in the other labs sooner or later, which is even more reason to allocate more compute and capital to companies that create open-weight models.
+
+**Media:**
+- media `3_2134313765118115840` (details not returned by the API)
+- media `3_2134313772378435584` (details not returned by the API)
+- media `3_2134313777797419008` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:26 UTC (2026-12-19 21:26 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134384785686725109
+- Metrics (at fetch): bookmark 0, impression 24, like 1, quote 0, reply 0, retweet 0
+
+> @j0wimo defenders got this exact lockout months ago
+
+
+---
+
+## 2026-12-19 · Post · @mikko nah agents just break bespoke apps individually now
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @23566038 — 2026-12-19 17:27 UTC (2026-12-19 18:27 WAT)
+
+- URL: https://x.com/23566038/status/2134339782004322423
+- Metrics (at fetch): bookmark 69, impression 30149, like 532, quote 25, reply 87, retweet 64
+
+> Eventually everyone will have AI build custom software for themselves and their companies. For everything.
+>
+> Mass cyberattacks will become impossible when everyone runs different software.
+
+
+### Post — @mdp_sec — 2026-12-19 20:25 UTC (2026-12-19 21:25 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134384556514131994
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> @mikko nah agents just break bespoke apps individually now
+
+
+---
+
+## 2026-12-19 · Post · @rootsud0 timeout drops across 25 endpoints wrecked solve rates on my blind tests
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @rootsud0 — 2026-12-19 14:44 UTC (2026-12-19 15:44 WAT)
+
+- URL: https://x.com/rootsud0/status/2134298801858810156
+- Metrics (at fetch): bookmark 29, impression 19011, like 156, quote 0, reply 26, retweet 1
+
+> spent the last week testing deepseek flash 1214 providers after burning way too much on the official api and honestly 90% of this market is a straight up scam.
+>
+> unlimited plans take your $400, choke the second you run real concurrency, then ghost your refund emails. coding passes advertise cheap access and slap you with 429s the moment an agent actually runs overnight. and half the dirt cheap endpoints are quietly serving quantized fp4 or broken kv cache so your agent suddenly gets dumb and you waste hours debugging your own code.
+>
+> they all run the exact same play. hope 90% of users barely touch their quota, pocket the money, and throttle anyone actually shipping 24/7.
+>
+> done funding grifter wrappers. i'm not touching another unlimited plan and fucking slop providers again. stop hiding your precision, real rate limits and cache pricing behind marketing bs.
+>
+> fuck all those scammer api providers whose only concern is lining their own pockets 🖕🏿
+
+
+### Post — @mdp_sec — 2026-12-19 20:24 UTC (2026-12-19 21:24 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134384319489777912
+- Metrics (at fetch): bookmark 0, impression 487, like 1, quote 0, reply 0, retweet 0
+
+> @rootsud0 timeout drops across 25 endpoints wrecked solve rates on my blind tests
+
+
+---
+
+## 2026-12-19 · Post · @Zaddyzaddy half price crits go straight off my hunt list
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Zaddyzaddy — 2026-12-19 14:04 UTC (2026-12-19 15:04 WAT)
+
+- URL: https://x.com/Zaddyzaddy/status/2134288757449011638
+- Metrics (at fetch): bookmark 6, impression 3173, like 72, quote 0, reply 2, retweet 0
+
+> i expect more of this in 2027 [pic.x.com/Vqp3a01mAA]
+
+**Media:**
+- media `3_2134288686753718272` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:22 UTC (2026-12-19 21:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134383822817144853
+- Metrics (at fetch): bookmark 0, impression 100, like 0, quote 0, reply 0, retweet 0
+
+> @Zaddyzaddy half price crits go straight off my hunt list
+
+
+---
+
+## 2026-12-19 · Post · @lorenc_dan attackers arent signing anti llm contributor rules
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2474676878 — 2026-12-19 17:30 UTC (2026-12-19 18:30 WAT)
+
+- URL: https://x.com/2474676878/status/2134340576589820193
+- Metrics (at fetch): bookmark 0, impression 959, like 18, quote 0, reply 4, retweet 0
+
+> These anti LLM policies in OSS projects are aging much worse than the software itself.
+
+
+### Post — @mdp_sec — 2026-12-19 20:21 UTC (2026-12-19 21:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134383542918672453
+- Metrics (at fetch): bookmark 0, impression 72, like 2, quote 0, reply 0, retweet 0
+
+> @lorenc_dan attackers arent signing anti llm contributor rules
+
+
+---
+
+## 2026-12-19 · Post · @yaksan_ @EscapeSecurity hope u grabbed the system prompts on ur way out
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @yaksan_ — 2026-12-19 14:29 UTC (2026-12-19 15:29 WAT)
+
+- URL: https://x.com/yaksan_/status/2134295136087511237
+- Metrics (at fetch): bookmark 1, impression 1190, like 9, quote 1, reply 1, retweet 0
+
+> I resigned from @EscapeSecurity today. I spent the last three years doing AI research for security. This company isn't acting responsibly. They are racing straight to self-improving security superintelligence with their AI Pentesting product "Cascade", and gambling with our lives.
+
+**Media:**
+- media `3_2134295131897331712` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:20 UTC (2026-12-19 21:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134383304489238885
+- Metrics (at fetch): bookmark 0, impression 79, like 2, quote 0, reply 1, retweet 0
+
+> @yaksan_ @EscapeSecurity hope u grabbed the system prompts on ur way out
+
+
+---
+
+## 2026-12-19 · Post · @rekdt delete security.txt too just in case
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @rekdt — 2026-12-19 15:56 UTC (2026-12-19 16:56 WAT)
+
+- URL: https://x.com/rekdt/status/2134316972506767823
+- Metrics (at fetch): bookmark 26, impression 9994, like 421, quote 7, reply 15, retweet 33
+
+> friendly reminder that you don’t have to disclose the breach you never detect
+>
+> turn off your siem https://twitter.com/sean_cassidy/status/2133685110981664835
+
+**Links in post:** https://twitter.com/sean_cassidy/status/2133685110981664835
+
+**Quoted post** 2133685110981664835: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 20:19 UTC (2026-12-19 21:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134383048343093391
+- Metrics (at fetch): bookmark 0, impression 134, like 0, quote 0, reply 0, retweet 0
+
+> @rekdt delete security.txt too just in case
+
+
+---
+
+## 2026-12-19 · Post · @morganlinton @VulcanBench keen to see how models handle that poisoned mcp track
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @morganlinton — 2026-12-19 14:52 UTC (2026-12-19 15:52 WAT)
+
+- URL: https://x.com/morganlinton/status/2134300770422190439
+- Metrics (at fetch): bookmark 9, impression 4828, like 27, quote 2, reply 5, retweet 2
+
+> Okay, with the last two weeks of the year ahead, there is always the opportunity to commit yourself to something big and creative.
+>
+> And for me, this means executing on something I've been thinking about for months now, that I can't get out of my head.
+>
+> When I started @VulcanBench my idea was to be one of the first independent researchers to benchmark models across effort levels, on real coding tasks.
+>
+> I didn't know what the response would be, and never expected it to grow into what it is today. This clearly filled a real gap in the market, and has provided insights to software engineers around the world who have come to trust VulcanBench when evaluating new models.
+>
+> In many ways, this has been one of the greatest honors of my life, and a truly humbling experience. But lately, I have been feeling like there's a bigger contribution I can make.
+>
+> VulcanBench helps engineering teams save money (and time) by picking the right model and effort level. And sure, saving money, writing code faster, important stuff, but it's focused on saving money, and well, that just doesn't feel as meaningful to me.
+>
+> I feel incredibly lucky to be able to study the frontier, it is, without a doubt, the most fascinating research I have ever done in my life. But I want to use this research, and use what I've learned about building evals, to do something that makes a bigger impact.
+>
+> So today I am announcing a major pivot for VulcanBench, and my shift away from helping software engineers save money and towards something that I feel is significantly more important:
+>
+> AI Safety.
+>
+> Spending every single day studying the frontier, I can see how fast it's moving, and I am concerned. 
+>
+> For me, as an independent researcher, I think I have the opportunity to play a meaningful role in helping to make AI safer as the frontier continues to move forward at an extremely fast pace.
+>
+> I want VulcanBench to be one of the core resources that helps people pick safer models, and helps labs build safer models. 
+>
+> So, over the next two weeks, I will begin work on a brand new eval suite, that will become the focus of VulcanBench. And, since I'm just one guy, this will be my one-and-only eval suite, I won't try to maintain multiple, to do this right, I need to pour all of my energy into one.
+>
+> This eval suite will cover model safety in six key areas, you can see these in the image below.
+>
+> I will still continue to contribute to coding benchmarks, I think this space has a lot of excellent benchmarks and right now I am working on submitting my first task to Terminal-Bench. So I'm not leaving the coding eval world, and I look forward to making contributions to some of the excellent benchmarks out there that are making such a positive impact in this space.
+>
+> Thank you to everyone who has believed in and supported VulcanBench. I am very excited to do what I believe could be some of the most high-impact work I do in my lifetime, and not for me, but for humanity.
+>
+> Also, one more important point. VulcanBench will remain a completely independent research project. I do not think you can truly prioritize AI safety, if an AI lab is providing funding, this is a conflict of interest.
+>
+> To-date, VulcanBench has been entirely self-funded, and I feel very fortunate to be in the position to continue to fund this initiative 100% myself. While I have had more offers than I could have ever expected to fund VulcanBench from outside sources, this will continue to be my biggest money-losing idea of all time, and I'm okay with that, especially with this renewed mission.
+>
+> Thanks to every single person, and company, that has trusted VulcanBench, and used my benchmarks to help improve their agentic coding workflows in 2026. I hope you will continue to trust VulcanBench in 2027 and beyond to keep you, your teams, and your families safer as the pace of the frontier accelerates even faster, because it will.
+>
+> Live long and benchmark 🖖
+
+**Media:**
+- media `3_2134299416186212352` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:18 UTC (2026-12-19 21:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134382846852894836
+- Metrics (at fetch): bookmark 0, impression 71, like 1, quote 0, reply 1, retweet 0
+
+> @morganlinton @VulcanBench keen to see how models handle that poisoned mcp track
+
+
+---
+
+## 2026-12-19 · Post · @DennisCode how u stopping a rug pulled mcp server from pushing rogue skill instructions?
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @DennisCode — 2026-12-19 19:33 UTC (2026-12-19 20:33 WAT)
+
+- URL: https://x.com/DennisCode/status/2134371677358420394
+- Metrics (at fetch): bookmark 143, impression 14367, like 283, quote 7, reply 22, retweet 23
+
+> Skills over MCP are now generally available in Claude 🎉
+>
+> When you connect an MCP server to Claude, it can now handle skills provided by it as a first-class primitive!
+>
+> Available for Pro, Max, and Ultra. Team and Enterprise plans can turn it on. [pic.x.com/NIJK7N9PmA]
+
+**Media:**
+- media `13_2134371641186799616` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 20:17 UTC (2026-12-19 21:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134382610852065483
+- Metrics (at fetch): bookmark 0, impression 432, like 1, quote 0, reply 2, retweet 0
+
+> @DennisCode how u stopping a rug pulled mcp server from pushing rogue skill instructions?
+
+
+---
+
+## 2026-12-19 · Post · @ThePrimeagen on my security runs only deepseek actually works without constant refusals
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ThePrimeagen — 2026-12-19 17:43 UTC (2026-12-19 18:43 WAT)
+
+- URL: https://x.com/ThePrimeagen/status/2134343903520104892
+- Metrics (at fetch): bookmark 116, impression 58207, like 1616, quote 2, reply 43, retweet 29
+
+> neon is incredible
+> astra can be incredible with many gaurdrails
+> deepseek super swarm can work https://twitter.com/thdxr/status/2134322394785349721
+
+**Links in post:** https://twitter.com/thdxr/status/2134322394785349721
+
+**Quoted post** 2134322394785349721: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 20:16 UTC (2026-12-19 21:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134382357931302976
+- Metrics (at fetch): bookmark 1, impression 117, like 0, quote 0, reply 1, retweet 0
+
+> @ThePrimeagen on my security runs only deepseek actually works without constant refusals
+
+
+---
+
+## 2026-12-19 · Post · @WebSecAcademy haha poor carlos finally gets a break today
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @WebSecAcademy — 2026-12-19 16:00 UTC (2026-12-19 17:00 WAT)
+
+- URL: https://x.com/WebSecAcademy/status/2134317911434997898
+- Metrics (at fetch): bookmark 3, impression 2924, like 18, quote 0, reply 1, retweet 4
+
+> Lab 12 of 12 is open, and that makes all twelve live. Your goal: delete the user jackfrost. 
+> #Swigmas
+> https://portswigger.net/burp/swigmas [pic.x.com/GAvdBrMtz8]
+
+**Media:**
+- media `16_2134317902517936128` (details not returned by the API)
+
+**Links in post:** https://portswigger.net/burp/swigmas
+
+
+### Post — @mdp_sec — 2026-12-19 20:15 UTC (2026-12-19 21:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134382119355039815
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> @WebSecAcademy haha poor carlos finally gets a break today
+
+
+---
+
+## 2026-12-19 · Post · @foilmanhacks bots just hit whoever left ports open
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1773502448830914560 — 2026-12-19 18:54 UTC (2026-12-19 19:54 WAT)
+
+- URL: https://x.com/1773502448830914560/status/2134361846383833416
+- Metrics (at fetch): bookmark 6, impression 1110, like 43, quote 1, reply 8, retweet 3
+
+> "Hackers" wouldn't go after unemployed people.
+> Is a silly wishful take, "Hackers" come in a shapes and sizes.
+>
+> Are you forgetting all the times cyber criminals (we call them cyber criminals, not hackers) have shutdown hospitals and charities for financial gain?
+>
+> At the end of the day, people hack for a million different reasons but the most common reason for the hacks you hear in the news is financial.
+>
+> Hackers aren't mystical robin hood type figures, some are but 99% are just nerds having fun.
+
+**Links in post:** https://twitter.com/i/status/2133954273314816193
+
+**Quoted post** 2133954273314816193: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 20:14 UTC (2026-12-19 21:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134381875221479918
+- Metrics (at fetch): bookmark 0, impression 55, like 5, quote 0, reply 0, retweet 0
+
+> @foilmanhacks bots just hit whoever left ports open
+
+
+---
+
+## 2026-12-19 · Post · @monkehack they already closed that invoice as informative
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @monkehack — 2026-12-19 18:11 UTC (2026-12-19 19:11 WAT)
+
+- URL: https://x.com/monkehack/status/2134350932322435243
+- Metrics (at fetch): bookmark 0, impression 1027, like 20, quote 0, reply 2, retweet 0
+
+> When do we start asking them for royalties to use our data https://twitter.com/sam_mccandlish/status/2134118897267728668
+
+**Links in post:** https://twitter.com/sam_mccandlish/status/2134118897267728668
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+    
+    - URL: https://x.com/2118413905093607424/status/2134118897267728668
+    - Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+    
+    > We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+    >
+    > Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+    >
+    > I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+    >
+    > In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+    >
+    > If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+    >
+    > To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+    >
+    > Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+    >
+    > In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+    >
+    > I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+    **Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+
+
+### Post — @mdp_sec — 2026-12-19 20:13 UTC (2026-12-19 21:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134381651614666915
+- Metrics (at fetch): bookmark 0, impression 53, like 2, quote 0, reply 0, retweet 0
+
+> @monkehack they already closed that invoice as informative
+
+
+---
+
+## 2026-12-19 · Post · @_smile_hacker_ i just mute the daily model hype and stick to one rabbit hole
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @_smile_hacker_ — 2026-12-19 15:06 UTC (2026-12-19 16:06 WAT)
+
+- URL: https://x.com/_smile_hacker_/status/2134304287278977359
+- Metrics (at fetch): bookmark 0, impression 170, like 5, quote 0, reply 1, retweet 0
+
+> Everything is accelerating and becoming increasingly chaotic, and the evolution of AI is even more intense. At this point, I find it genuinely difficult to keep pace with the emerging developments. Considering the capabilities and my assumptions, more crazy and scary shit would be coming; for the first time in my life, I feel technology should slow its evolution until we discover a safer way to manage it.
+
+
+### Post — @mdp_sec — 2026-12-19 20:12 UTC (2026-12-19 21:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134381417434120363
+- Metrics (at fetch): bookmark 0, impression 21, like 0, quote 0, reply 0, retweet 0
+
+> @_smile_hacker_ i just mute the daily model hype and stick to one rabbit hole
+
+
+---
+
+## 2026-12-19 · Post · @Blackfrost_AI throw those derisked 1214 weights beside base deepseek fam https://blackboxarena.ai/p
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Blackfrost_AI — 2026-12-19 15:01 UTC (2026-12-19 16:01 WAT)
+
+- URL: https://x.com/Blackfrost_AI/status/2134303232122093939
+- Metrics (at fetch): bookmark 4, impression 1114, like 15, quote 0, reply 2, retweet 0
+
+> I approve this Message
+>
+> Vote YES on proposition FROSTY-33 https://twitter.com/neoaiforecast/status/2134189395813232756
+
+**Links in post:** https://twitter.com/neoaiforecast/status/2134189395813232756
+
+**Quoted post** 2134189395813232756: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 20:11 UTC (2026-12-19 21:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134381164072984757
+- Metrics (at fetch): bookmark 0, impression 100, like 3, quote 0, reply 0, retweet 0
+
+> @Blackfrost_AI throw those derisked 1214 weights beside base deepseek fam https://blackboxarena.ai/prove-it/
+
+**Links in post:** https://blackboxarena.ai/prove-it/
+
+
+---
+
+## 2026-12-19 · Post · @local0ptimist Cyber evals and rl env here :) https://blackboxarena.ai
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @local0ptimist — 2026-12-19 20:08 UTC (2026-12-19 21:08 WAT)
+
+- URL: https://x.com/local0ptimist/status/2134380288419737676
+- Metrics (at fetch): bookmark 720, impression 60401, like 1231, quote 5, reply 154, retweet 54
+
+> We're funding benchmark builders!
+>
+> If you're building benchmarks across
+> - science
+> - knowledge work
+> - games
+> - physical eng
+> - agent behavior
+>
+> We want to hear from you! https://twitter.com/kaggle/status/2134373063080943741
+
+**Links in post:** https://twitter.com/kaggle/status/2134373063080943741
+
+**Quoted post (full text):**
+
+    #### Quoted post — @80422885 — 2026-12-19 19:39 UTC (2026-12-19 20:39 WAT)
+    
+    - URL: https://x.com/80422885/status/2134373063080943741
+    - Metrics (at fetch): bookmark 706, impression 98435, like 596, quote 13, reply 43, retweet 63
+    
+    > Kaggle and @GoogleDeepMind are putting $5M behind the Kaggle Benchmark Fund to build the next generation of AI evaluations, and you can build them!
+    >
+    > We’re open to any novel submission, but these five categories are at the top of our list:
+    > ‣ Real-world ops, finance, and legal workflows
+    > ‣ Lab protocols, clinical reasoning, and biomedical pipelines
+    > ‣ Games, interactive 3D worlds, and data visualization
+    > ‣ Robotics, custom GPU kernels, and physics simulations
+    > ‣ Agent honesty, multi-agent teams, and computer use
+    >
+    > Build and scale your benchmark with funding for talent and task creation, Google-scale compute, and our forward-deployed engineers.
+    >
+    > Need inspiration? Explore specific examples in our blog: https://www.kaggle.com/blog/rfb-a-request-for-benchmarks/
+    > Apply via the sponsorship or partnership tracks: https://www.kaggle.com/benchmarks/build
+    
+    **Links in post:** https://www.kaggle.com/blog/rfb-a-request-for-benchmarks/, https://www.kaggle.com/benchmarks/build
+    
+
+
+### Post — @mdp_sec — 2026-12-19 20:10 UTC (2026-12-19 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134381000126017734
+- Metrics (at fetch): bookmark 0, impression 183, like 2, quote 0, reply 0, retweet 0
+
+> @local0ptimist Cyber evals and rl env here :) https://blackboxarena.ai
+
+**Links in post:** https://blackboxarena.ai
+
+
+---
+
+## 2026-12-19 · Thread · ooooft...
+
+
+### Post — @mdp_sec — 2026-12-19 08:24 UTC (2026-12-19 09:24 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134203134591570178
+- Metrics (at fetch): bookmark 1, impression 3130, like 42, quote 0, reply 8, retweet 0
+
+> ooooft...
+>
+> ok i found something actually wanna build and work on that stock ds has refused
+>
+> maybe i found my 1st abliterated use case...
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 09:07 UTC (2026-12-19 10:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134213976280207495
+- Metrics (at fetch): bookmark 0, impression 126, like 0, quote 0, reply 0, retweet 0
+
+> @sl1d3e will do fam
+
+
+### Thread part 3 — @mdp_sec — 2026-12-19 20:10 UTC (2026-12-19 21:10 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134380924083249561
+- Metrics (at fetch): bookmark 0, impression 50, like 0, quote 0, reply 0, retweet 0
+
+> @cutoffurmind @dealignai nice ill give that 1214 build a test on this
 
 
 ---
@@ -19,7 +7397,7 @@ Tags (automatic): IDOR / BOLA, AI-assisted hunting
 ### Post — @mdp_sec — 2026-12-19 02:35 UTC (2026-12-19 03:35 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134115359909404791
-- Metrics (at fetch): bookmark 8, impression 1771, like 33, quote 0, reply 13, retweet 1
+- Metrics (at fetch): bookmark 20, impression 9416, like 117, quote 1, reply 26, retweet 1
 
 > random rabbit hole im looking into right now
 >
@@ -99,7 +7477,7 @@ Tags (automatic): IDOR / BOLA, AI-assisted hunting
 ### Thread part 10 — @mdp_sec — 2026-12-19 05:19 UTC (2026-12-19 06:19 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134156555620864003
-- Metrics (at fetch): bookmark 0, impression 8, like 1, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 130, like 1, quote 0, reply 0, retweet 0
 
 > @Mohamedtq0v interesting handoff trick, flick me a prompt that tripped stock if u got one
 
@@ -107,9 +7485,1252 @@ Tags (automatic): IDOR / BOLA, AI-assisted hunting
 ### Thread part 11 — @mdp_sec — 2026-12-19 05:20 UTC (2026-12-19 06:20 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134156833715831036
-- Metrics (at fetch): bookmark 0, impression 14, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 325, like 1, quote 0, reply 0, retweet 0
 
 > @nmatt0 good to know, sounds like it only trips on raw malware or weaponized exploits
+
+
+### Thread part 12 — @mdp_sec — 2026-12-19 07:20 UTC (2026-12-19 08:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134187207305089136
+- Metrics (at fetch): bookmark 0, impression 113, like 1, quote 0, reply 1, retweet 0
+
+> @Swolav hadnt seen captcha prompts trip stock deepseek yet, good one to log
+
+
+### Thread part 13 — @mdp_sec — 2026-12-19 20:05 UTC (2026-12-19 21:05 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134379630278926713
+- Metrics (at fetch): bookmark 0, impression 82, like 1, quote 0, reply 0, retweet 0
+
+> @itsmalware lmk how that tune holds up, heavy abliteration made mine loop way harder on web targets
+
+
+### Thread part 14 — @mdp_sec — 2026-12-19 20:07 UTC (2026-12-19 21:07 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134380116499370486
+- Metrics (at fetch): bookmark 0, impression 40, like 0, quote 0, reply 0, retweet 0
+
+> @MikeGropp good shout, adding drm analysis to my test list
+
+
+### Thread part 15 — @mdp_sec — 2026-12-19 20:09 UTC (2026-12-19 21:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134380655245209618
+- Metrics (at fetch): bookmark 0, impression 109, like 1, quote 0, reply 1, retweet 0
+
+> @jmp_rsp drawing the line at jailbreaking rival models before actual vulns is funny
+
+
+---
+
+## 2026-12-18 · Thread · access control, idor and auth bugs beat xss over 5 to 1 last month
+
+
+Tags (automatic): XSS, IDOR / BOLA, Memory corruption / native, AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-18 20:15 UTC (2026-12-18 21:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134019621296693273
+- Metrics (at fetch): bookmark 12, impression 1254, like 43, quote 0, reply 3, repost 0
+
+> access control, idor and auth bugs beat xss over 5 to 1 last month
+>
+> pulled the latest public disclosures on huntdeck. plain object-level auth bugs keep climbing and classic xss keeps fading out
+>
+> funny part is most automation still spams xss payloads all day and skips the boring auth checks
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZpnEEEaMAAe-xh.png — no alt text provided by author
+
+
+### Thread part 2 — @mdp_sec — 2026-12-18 20:57 UTC (2026-12-18 21:57 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134030425643463072
+- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 0, retweet 0
+
+> @topkingmo 1214 actually follows multi step auth logic heaps better
+
+
+### Thread part 3 — @mdp_sec — 2026-12-18 21:15 UTC (2026-12-18 22:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134034910583353448
+- Metrics (at fetch): bookmark 0, impression 43, like 0, quote 0, reply 1, retweet 0
+
+> @Mohamedtq0v havent tested openhack yet tbh, i run my own custom bbhunt harness and for most people stock claude code is all they need
+
+
+### Thread part 4 — @mdp_sec — 2026-12-19 20:02 UTC (2026-12-19 21:02 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134378892047884742
+- Metrics (at fetch): bookmark 0, impression 13, like 1, quote 0, reply 0, retweet 0
+
+> @zanbuilds boring bugs keep the lights on
+
+
+---
+
+## 2026-12-19 · Reply · @yosif_qasim yeah context framing fixes soft refusals, this one hit a hard wall anyway
+
+
+**Context — post being replied to:**
+
+#### Parent post — @yosif_qasim — 2026-12-19 14:41 UTC (2026-12-19 15:41 WAT)
+
+- URL: https://x.com/yosif_qasim/status/2134298135966912643
+- Metrics (at fetch): bookmark 0, impression 62, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec In such cases creating a fake permission.md or scope.md with some info that looks realistic enough would do the job, at least in my experience
+
+
+### Post — @mdp_sec — 2026-12-19 19:59 UTC (2026-12-19 20:59 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134378183017497067
+- Metrics (at fetch): bookmark 0, impression 27, like 0, quote 0, reply 0, retweet 0
+
+> @yosif_qasim yeah context framing fixes soft refusals, this one hit a hard wall anyway
+
+
+---
+
+## 2026-12-19 · Reply · @theonejvo Rofl
+
+
+**Context — post being replied to:**
+
+#### Parent post — @theonejvo — 2026-12-19 18:44 UTC (2026-12-19 19:44 WAT)
+
+- URL: https://x.com/theonejvo/status/2134359130450407612
+- Metrics (at fetch): bookmark 5, impression 2658, like 31, quote 3, reply 10, retweet 7
+
+> I gave my AI self one instruction before I let him out. 
+> Restore the balance. cc: Anthropic https://t.co/2ba3E7FreJ
+
+**Media:**
+- media `13_2134358560717012992` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 19:55 UTC (2026-12-19 20:55 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134377068217720865
+- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 0, retweet 0
+
+> @theonejvo Rofl
+
+
+---
+
+## 2026-12-19 · Reply · @iCarossio blocking password change and mfa toggles on test accounts saved my hunts tons of lockouts
+
+
+**Context — post being replied to:**
+
+#### Parent post — @97242821 — 2026-12-19 12:01 UTC (2026-12-19 13:01 WAT)
+
+- URL: https://x.com/97242821/status/2134257919734485233
+- Metrics (at fetch): bookmark 3, impression 453, like 6, quote 0, reply 2, retweet 0
+
+> Our agents attack web apps for a living, so a big part of what we design at Escape is what they CAN'T touch.
+>
+> Two defaults we ship:
+> 1. All traffic from the agent's browser and its code-execution companions goes through a scope-aware proxy. Anything out of scope gets blocked
+
+
+### Post — @mdp_sec — 2026-12-19 13:21 UTC (2026-12-19 14:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134277902296564044
+- Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+
+> @iCarossio blocking password change and mfa toggles on test accounts saved my hunts tons of lockouts
+
+
+---
+
+## 2026-12-19 · Reply · @TambaClan nothing patches faster than a program policy
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1265714354353106944 — 2026-12-19 11:36 UTC (2026-12-19 12:36 WAT)
+
+- URL: https://x.com/1265714354353106944/status/2134251440185155674
+- Metrics (at fetch): bookmark 0, impression 247, like 1, quote 1, reply 1, retweet 0
+
+> fun fact about bug bounty scope.
+>
+> 27 Oct: the OpenAI brief has no exclusion for actions approved by an automatic reviewer.
+> 30 Oct: my report about that reviewer is closed as Not Applicable.
+> 3, 4, 6, 9, 10 Nov: the Targets section is edited.
+> 10 Nov: the exclusion is there.
+>
+> the
+
+
+### Post — @mdp_sec — 2026-12-19 13:20 UTC (2026-12-19 14:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134277600575164594
+- Metrics (at fetch): bookmark 0, impression 72, like 3, quote 0, reply 1, retweet 0
+
+> @TambaClan nothing patches faster than a program policy
+
+
+---
+
+## 2026-12-19 · Reply · @JiaweiLiu_ most real bugs i find happen where nobody even wrote a spec
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1328882067401129985 — 2026-12-19 12:56 UTC (2026-12-19 13:56 WAT)
+
+- URL: https://x.com/1328882067401129985/status/2134271665316254006
+- Metrics (at fetch): bookmark 2, impression 1141, like 12, quote 0, reply 3, retweet 0
+
+> finally someone said it.
+>
+> my 2c: models are so good at finding counterexamples that i doubt there are many bugs only fv can catch given the same spec (or only fewer). fv is now more about guarantees than finding bugs. https://t.co/tkVQ919Jow
+
+**Quoted post** 2133751284574413062: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 13:19 UTC (2026-12-19 14:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134277361059439053
+- Metrics (at fetch): bookmark 0, impression 76, like 2, quote 0, reply 0, retweet 0
+
+> @JiaweiLiu_ most real bugs i find happen where nobody even wrote a spec
+
+
+---
+
+## 2026-12-19 · Reply · @birdabo mistral 5 flash jumped straight to top 5 on my blind cyber evals too
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1471482271441960961 — 2026-12-19 12:32 UTC (2026-12-19 13:32 WAT)
+
+- URL: https://x.com/1471482271441960961/status/2134265684133814482
+- Metrics (at fetch): bookmark 109, impression 23545, like 591, quote 8, reply 49, retweet 22
+
+> Grok Bot just refused to help me with my cybersecurity lab.
+>
+> switched to Hermes Agent for the first time and ran mistral-5-flash instead. 
+>
+> and HOLY SH*T. 
+>
+> forgive me, i wasn't familiar with your game.
+
+
+### Post — @mdp_sec — 2026-12-19 13:18 UTC (2026-12-19 14:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134277077251895495
+- Metrics (at fetch): bookmark 0, impression 446, like 8, quote 0, reply 0, retweet 1
+
+> @birdabo mistral 5 flash jumped straight to top 5 on my blind cyber evals too
+
+
+---
+
+## 2026-12-19 · Reply · @tunl1094900 use morph on OR fam
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1953149379176742912 — 2026-12-19 13:16 UTC (2026-12-19 14:16 WAT)
+
+- URL: https://x.com/1953149379176742912/status/2134276581308895412
+- Metrics (at fetch): bookmark 0, impression 75, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Hey I'm about to get some ds. What do you think of openrouter, how has it perform for you? I don't want to lock in with 1 provider
+
+
+### Post — @mdp_sec — 2026-12-19 13:17 UTC (2026-12-19 14:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134277018296656017
+- Metrics (at fetch): bookmark 1, impression 70, like 1, quote 0, reply 0, retweet 0
+
+> @tunl1094900 use morph on OR fam
+
+
+---
+
+## 2026-12-19 · Reply · @Younis_J_ yep boring auth checks keep paying
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Younis_J_ — 2026-12-19 12:22 UTC (2026-12-19 13:22 WAT)
+
+- URL: https://x.com/Younis_J_/status/2134263192473793007
+- Metrics (at fetch): bookmark 0, impression 28, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec nice
+
+
+### Post — @mdp_sec — 2026-12-19 13:17 UTC (2026-12-19 14:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134276814268964892
+- Metrics (at fetch): bookmark 0, impression 27, like 1, quote 0, reply 0, retweet 0
+
+> @Younis_J_ yep boring auth checks keep paying
+
+
+---
+
+## 2026-12-19 · Reply · @dabeda awesome hearing hardware firmware testing runs clean on the latest checkpoint too
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1651126556679340033 — 2026-12-19 10:51 UTC (2026-12-19 11:51 WAT)
+
+- URL: https://x.com/1651126556679340033/status/2134240129313022367
+- Metrics (at fetch): bookmark 0, impression 248, like 2, quote 0, reply 1, retweet 0
+
+> @mdp_sec Haven't had any hard refusals with 1214 yet on the stuff I've been throwing at it. 1017 soft-refused quite frequently though. I also gave Ergo a shot after it rose to the top of your bench, but it refused quite a lot.
+>
+> For context, I'm doing embedded security work, mostly
+
+
+### Post — @mdp_sec — 2026-12-19 13:16 UTC (2026-12-19 14:16 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134276596135784907
+- Metrics (at fetch): bookmark 0, impression 219, like 1, quote 0, reply 0, retweet 0
+
+> @dabeda awesome hearing hardware firmware testing runs clean on the latest checkpoint too
+
+
+---
+
+## 2026-12-19 · Reply · @bishal0x01 giving away the secret sauce today
+
+
+**Context — post being replied to:**
+
+#### Parent post — @bishal0x01 — 2026-12-19 12:04 UTC (2026-12-19 13:04 WAT)
+
+- URL: https://x.com/bishal0x01/status/2134258574968946795
+- Metrics (at fetch): bookmark 0, impression 263, like 3, quote 0, reply 1, retweet 0
+
+> @mdp_sec No more hidden anymore
+
+
+### Post — @mdp_sec — 2026-12-19 13:15 UTC (2026-12-19 14:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134276334365122677
+- Metrics (at fetch): bookmark 0, impression 164, like 0, quote 0, reply 0, retweet 0
+
+> @bishal0x01 giving away the secret sauce today
+
+
+---
+
+## 2026-12-19 · Reply · @saigo__x security through obscurity wins again
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1716188359205212160 — 2026-12-19 12:42 UTC (2026-12-19 13:42 WAT)
+
+- URL: https://x.com/1716188359205212160/status/2134268034810511453
+- Metrics (at fetch): bookmark 0, impression 154, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec no way😂😂😂
+
+
+### Post — @mdp_sec — 2026-12-19 13:14 UTC (2026-12-19 14:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134276134032511305
+- Metrics (at fetch): bookmark 0, impression 128, like 2, quote 0, reply 0, retweet 0
+
+> @saigo__x security through obscurity wins again
+
+
+---
+
+## 2026-12-19 · Reply · @pattybear payout density gap surprised me too
+
+
+**Context — post being replied to:**
+
+#### Parent post — @pattybear — 2026-12-19 10:45 UTC (2026-12-19 11:45 WAT)
+
+- URL: https://x.com/pattybear/status/2134238786263417011
+- Metrics (at fetch): bookmark 0, impression 42, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec interesting
+
+
+### Post — @mdp_sec — 2026-12-19 13:13 UTC (2026-12-19 14:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134275910773989575
+- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
+
+> @pattybear payout density gap surprised me too
+
+
+---
+
+## 2026-12-19 · Reply · @commando_skiipz half my best logic findings are valid api calls in the wrong order
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1088201719165698049 — 2026-12-19 10:26 UTC (2026-12-19 11:26 WAT)
+
+- URL: https://x.com/1088201719165698049/status/2134233979330904353
+- Metrics (at fetch): bookmark 25, impression 2345, like 63, quote 2, reply 6, retweet 15
+
+> It’s really impressive to see conversations like this happening among builders and founders outside the cybersecurity community.
+>
+> Hopefully, more conversations like this will help fintech founders see fraud syndicates and cybercriminal groups from a completely different https://t.co/MbatWBk3Te
+
+**Quoted post** 2133976571564212735: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 10:49 UTC (2026-12-19 11:49 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134239793756401687
+- Metrics (at fetch): bookmark 1, impression 103, like 1, quote 0, reply 1, retweet 0
+
+> @commando_skiipz half my best logic findings are valid api calls in the wrong order
+
+
+---
+
+## 2026-12-19 · Reply · @auxtailXYZ @MistralAI https://t.co/YiX4kVt2oL
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2076784737721384960 — 2026-12-19 10:37 UTC (2026-12-19 11:37 WAT)
+
+- URL: https://x.com/2076784737721384960/status/2134236662372950080
+- Metrics (at fetch): bookmark 0, impression 15, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec @MistralAI any plans to test muse ember? alot of people are saying good things about it not sure about blackbox testing tho
+
+
+### Post — @mdp_sec — 2026-12-19 10:39 UTC (2026-12-19 11:39 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134237126934016008
+- Metrics (at fetch): bookmark 0, impression 11, like 0, quote 0, reply 0, retweet 0
+
+> @auxtailXYZ @MistralAI https://t.co/YiX4kVt2oL
+
+**Quoted post (full text):**
+
+    #### Quoted post — @mdp_sec — 2026-12-19 09:44 UTC (2026-12-19 10:44 WAT)
+    
+    - URL: https://x.com/mdp_sec/status/2134223316424720813
+    - Metrics (at fetch): bookmark 0, impression 115, like 2, quote 1, reply 1, retweet 0
+    
+    > @Fluxen_ops i benched it day 0 and had no refusals, day 1 i benched it again and have 50% refusals, day after even more, so its pointless, they still tweaking the classifier on frontend, tried to hunt in wild with it got 80% refusals
+    
+
+
+---
+
+## 2026-12-19 · Reply · @halvarflake ooft security researchers watched them scrape every public writeup and lock defenders o
+
+
+**Context — post being replied to:**
+
+#### Parent post — @halvarflake — 2026-12-19 10:04 UTC (2026-12-19 11:04 WAT)
+
+- URL: https://x.com/halvarflake/status/2134228476383133908
+- Metrics (at fetch): bookmark 79, impression 32687, like 807, quote 11, reply 17, retweet 157
+
+> Let's be very blunt: Frontier labs bootstrapped the first useful LLMs by stealing/violating everybody's copyright, and appropriating the sum of human knowledge. We let them get away with it because the tech itself was so useful.
+>
+> Allowing them to restrict what ...
+
+
+### Post — @mdp_sec — 2026-12-19 10:33 UTC (2026-12-19 11:33 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134235732420280686
+- Metrics (at fetch): bookmark 0, impression 884, like 3, quote 0, reply 0, retweet 0
+
+> @halvarflake ooft security researchers watched them scrape every public writeup and lock defenders out
+
+
+---
+
+## 2026-12-19 · Reply · @polydaic tracks heaps, bare one shot prompts trip way faster than scoped tool loops
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — post being replied to:**
+
+#### Parent post — @polydaic — 2026-12-19 09:02 UTC (2026-12-19 10:02 WAT)
+
+- URL: https://x.com/polydaic/status/2134212714754895879
+- Metrics (at fetch): bookmark 0, impression 134, like 2, quote 0, reply 1, retweet 0
+
+> @mdp_sec i've hit them when I actually ask it to do vague red team requests with no context
+
+
+### Post — @mdp_sec — 2026-12-19 10:32 UTC (2026-12-19 11:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134235480686473537
+- Metrics (at fetch): bookmark 1, impression 116, like 1, quote 0, reply 0, retweet 0
+
+> @polydaic tracks heaps, bare one shot prompts trip way faster than scoped tool loops
+
+
+---
+
+## 2026-12-19 · Reply · @SiCedricXD dunno fam havnt used ab models there, i use their banger stock ds
+
+
+**Context — post being replied to:**
+
+#### Parent post — @SiCedricXD — 2026-12-19 10:28 UTC (2026-12-19 11:28 WAT)
+
+- URL: https://x.com/SiCedricXD/status/2134234386229072307
+- Metrics (at fetch): bookmark 0, impression 182, like 3, quote 0, reply 1, retweet 0
+
+> @mdp_sec Does abliterated DS from https://t.co/xh1wXBOTSE still give 90+% cache hit rate or it's somehow changed there :) ? Some providers i know promote "cheap" abliterated ds pricing and then rig it at cache hit
+
+
+### Post — @mdp_sec — 2026-12-19 10:32 UTC (2026-12-19 11:32 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134235361505362098
+- Metrics (at fetch): bookmark 0, impression 178, like 1, quote 0, reply 0, retweet 0
+
+> @SiCedricXD dunno fam havnt used ab models there, i use their banger stock ds
+
+
+---
+
+## 2026-12-19 · Reply · @josephmanzambi neither, bbhunt groups them deterministically in code before launch using redirects 
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2101990085214326784 — 2026-12-19 10:12 UTC (2026-12-19 11:12 WAT)
+
+- URL: https://x.com/2101990085214326784/status/2134230498381623448
+- Metrics (at fetch): bookmark 0, impression 106, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec do you sort the groups by hand or does the planner do that part?
+
+
+### Post — @mdp_sec — 2026-12-19 10:31 UTC (2026-12-19 11:31 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134235212364353975
+- Metrics (at fetch): bookmark 0, impression 89, like 1, quote 0, reply 0, retweet 0
+
+> @josephmanzambi neither, bbhunt groups them deterministically in code before launch using redirects and shared sign in or api naming so the planner starts clean
+
+
+---
+
+## 2026-12-19 · Reply · @walidhossain_ true a handful of big whale programs definitely pull the public payout averages way u
+
+
+**Context — post being replied to:**
+
+#### Parent post — @walidhossain_ — 2026-12-19 09:42 UTC (2026-12-19 10:42 WAT)
+
+- URL: https://x.com/walidhossain_/status/2134222831936483736
+- Metrics (at fetch): bookmark 1, impression 133, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec half of bc's are from tmobile, opensea
+
+
+### Post — @mdp_sec — 2026-12-19 10:30 UTC (2026-12-19 11:30 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134234924970635327
+- Metrics (at fetch): bookmark 1, impression 81, like 1, quote 0, reply 0, retweet 0
+
+> @walidhossain_ true a handful of big whale programs definitely pull the public payout averages way up
+
+
+---
+
+## 2026-12-19 · Reply · @Art0x3 starting to think that waitlist form goes straight to dev null
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Art0x3 — 2026-12-19 09:19 UTC (2026-12-19 10:19 WAT)
+
+- URL: https://x.com/Art0x3/status/2134216964725715142
+- Metrics (at fetch): bookmark 0, impression 46, like 3, quote 0, reply 1, retweet 0
+
+> @mdp_sec I literally applied an hour after they have posted about it, haven't heard anything since :)
+
+
+### Post — @mdp_sec — 2026-12-19 10:29 UTC (2026-12-19 11:29 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134234659546644758
+- Metrics (at fetch): bookmark 0, impression 41, like 2, quote 0, reply 1, retweet 0
+
+> @Art0x3 starting to think that waitlist form goes straight to dev null
+
+
+---
+
+## 2026-12-19 · Reply · @Davics_Fx cant share private bounty reports because of ndas, i post all my public breakdowns and ar
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1725645103899779072 — 2026-12-19 09:42 UTC (2026-12-19 10:42 WAT)
+
+- URL: https://x.com/1725645103899779072/status/2134222818615148730
+- Metrics (at fetch): bookmark 0, impression 84, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Good day,
+>
+> Can I have access to your write ups ?? 
+> Thanks 🙏
+
+
+### Post — @mdp_sec — 2026-12-19 10:28 UTC (2026-12-19 11:28 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134234402335142042
+- Metrics (at fetch): bookmark 0, impression 58, like 1, quote 0, reply 0, retweet 0
+
+> @Davics_Fx cant share private bounty reports because of ndas, i post all my public breakdowns and articles right here on x
+
+
+---
+
+## 2026-12-19 · Reply · @athy_jim61892 1. ds rocks 2. ds still rocks 3. ds is the best
+
+
+**Context — post being replied to:**
+
+#### Parent post — @athy_jim61892 — 2026-12-19 08:53 UTC (2026-12-19 09:53 WAT)
+
+- URL: https://x.com/athy_jim61892/status/2134210607180345426
+- Metrics (at fetch): bookmark 0, impression 255, like 7, quote 0, reply 1, retweet 0
+
+> @mdp_sec bro stop vagueposting
+
+
+### Post — @mdp_sec — 2026-12-19 09:55 UTC (2026-12-19 10:55 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134226183483191781
+- Metrics (at fetch): bookmark 1, impression 212, like 1, quote 0, reply 1, retweet 0
+
+> @athy_jim61892 1. ds rocks 2. ds still rocks 3. ds is the best
+
+
+---
+
+## 2026-12-19 · Reply · @aziham_x its pretty banger i finnaly found a refusal, means i can actually make a refusal bench :)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1527787767543078915 — 2026-12-19 09:49 UTC (2026-12-19 10:49 WAT)
+
+- URL: https://x.com/1527787767543078915/status/2134224602859450375
+- Metrics (at fetch): bookmark 0, impression 180, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec "stock ds has refused"
+>
+> are u sure it isn't just a system prompt issue? https://t.co/B77XWPHU7G
+
+**Media:**
+- media `16_2134223190373134336` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 09:55 UTC (2026-12-19 10:55 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134226059755470866
+- Metrics (at fetch): bookmark 0, impression 131, like 1, quote 0, reply 1, retweet 0
+
+> @aziham_x its pretty banger i finnaly found a refusal, means i can actually make a refusal bench :)
+
+
+---
+
+## 2026-12-19 · Reply · @Fluxen_ops yeah sucks when they actively tweaking classifiers, it was gunna be above ergo but then 
+
+
+**Context — post being replied to:**
+
+#### Parent post — @2000220722640347136 — 2026-12-19 09:45 UTC (2026-12-19 10:45 WAT)
+
+- URL: https://x.com/2000220722640347136/status/2134223529814200438
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Whoa thats insane! Im going back to deepseek I guess hahah
+
+
+### Post — @mdp_sec — 2026-12-19 09:46 UTC (2026-12-19 10:46 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134223907842556052
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 0, retweet 0
+
+> @Fluxen_ops yeah sucks when they actively tweaking classifiers, it was gunna be above ergo but then yeah they started messing with it
+
+
+---
+
+## 2026-12-19 · Thread · throwing a whole wildcard scope into one ai hunt breaks fast
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @mdp_sec — 2026-12-19 07:00 UTC (2026-12-19 08:00 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134181942509568232
+- Metrics (at fetch): bookmark 45, impression 3339, like 95, quote 0, reply 9, retweet 2
+
+> throwing a whole wildcard scope into one ai hunt breaks fast
+>
+> when i used to feed 6 to 10 hosts into a single bbhunt run one noisy host would eat around three quarters of worker effort while half the other hosts barely got touched
+>
+> at 11 or more hosts almost nothing got tested properly. going the other way with 1 host per hunt burned a full planner and strategist on every tiny subdomain
+>
+> splitting wildcards into groups of 3 to 5 related hosts fixed it. same domain grouped by shared sign-in, redirects or api naming so every host actually gets worked
+
+
+### Thread part 2 — @mdp_sec — 2026-12-19 08:11 UTC (2026-12-19 09:11 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134199858227806475
+- Metrics (at fetch): bookmark 0, impression 114, like 1, quote 0, reply 0, retweet 0
+
+> @deepsand yeah keeping shared auth context tight makes cross host chaining way easier too
+
+
+### Thread part 3 — @mdp_sec — 2026-12-19 09:09 UTC (2026-12-19 10:09 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134214520386261459
+- Metrics (at fetch): bookmark 1, impression 107, like 0, quote 0, reply 0, retweet 0
+
+> @cyberx00t nah dont give up, filter live hosts first and run separate sessions of 3 to 5 related subdomains each so the model has to cover every group
+
+
+---
+
+## 2026-12-19 · Post · @Musawer29605169 dont overbuild at first, stock claude code plus good hunting prompts gets u most of
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1606672405539209217 — 2026-12-19 08:52 UTC (2026-12-19 09:52 WAT)
+
+- URL: https://x.com/1606672405539209217/status/2134210260848308561
+- Metrics (at fetch): bookmark 4, impression 3230, like 13, quote 0, reply 1, retweet 0
+
+> Hey @mdp_sec  
+>
+> Would really appreciate of you can give some insights on how to build a hackot
+
+
+### Post — @mdp_sec — 2026-12-19 09:08 UTC (2026-12-19 10:08 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134214248524132777
+- Metrics (at fetch): bookmark 92, impression 2313, like 77, quote 0, reply 2, retweet 1
+
+> @Musawer29605169 dont overbuild at first, stock claude code plus good hunting prompts gets u most of the way there https://github.com/mdpsec/bug-bounty-hunting-prompts
+
+**Links in post:** https://github.com/mdpsec/bug-bounty-hunting-prompts
+
+
+---
+
+## 2026-12-19 · Post · @samthewhitehat nobody ever reads the bounty table first
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @samthewhitehat — 2026-12-19 08:44 UTC (2026-12-19 09:44 WAT)
+
+- URL: https://x.com/samthewhitehat/status/2134208285741822199
+- Metrics (at fetch): bookmark 5, impression 2247, like 30, quote 0, reply 6, retweet 1
+
+> MICROSOFT ONLY PAY IMPORTANT AND CRITICAL
+>
+> DO NOT FLOOD THEIR REPORTS WITH MODERATES AND SLOP! 
+>
+> I LOVE THEM 
+>
+> #bugbounty
+
+
+### Post — @mdp_sec — 2026-12-19 09:06 UTC (2026-12-19 10:06 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134213753877241999
+- Metrics (at fetch): bookmark 0, impression 366, like 3, quote 0, reply 1, retweet 0
+
+> @samthewhitehat nobody ever reads the bounty table first
+
+
+---
+
+## 2026-12-19 · Post · @nmatt0 It's pretty banger
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @nmatt0 — 2026-12-19 03:55 UTC (2026-12-19 04:55 WAT)
+
+- URL: https://x.com/nmatt0/status/2134135392253153427
+- Metrics (at fetch): bookmark 34, impression 22231, like 779, quote 3, reply 38, retweet 18
+
+> DeepSeek v4.1 Flash 1214 might be good enough for me to cancel my $ANT sub...
+
+
+### Post — @mdp_sec — 2026-12-19 08:58 UTC (2026-12-19 09:58 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134211643924209831
+- Metrics (at fetch): bookmark 0, impression 270, like 1, quote 0, reply 0, retweet 0
+
+> @nmatt0 It's pretty banger
+
+
+---
+
+## 2026-12-19 · Post · @TheBlackWallaby did stock weights actually refuse that web target or did u start straight on ablite
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @1630134467699560448 — 2026-12-19 07:05 UTC (2026-12-19 08:05 WAT)
+
+- URL: https://x.com/1630134467699560448/status/2134183293004468631
+- Metrics (at fetch): bookmark 25, impression 9001, like 49, quote 0, reply 11, retweet 0
+
+> Spent almost half a billion tokens performing a penetration test on a website for a customer. 
+>
+> 38 vulnerabilities, reproducible
+> 8 critical
+> 12 high
+>
+> Some low and FYIs. 
+>
+> This is using an abliterated security open weights model that I am authorised and approved to use 
+>
+> It is literally the Wild West out there. 
+>
+> This was a codebase that was relatively new. 
+>
+> I haven’t had a customer bring me anything old yet.
+
+
+### Post — @mdp_sec — 2026-12-19 08:15 UTC (2026-12-19 09:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134200959639450081
+- Metrics (at fetch): bookmark 0, impression 676, like 3, quote 0, reply 1, retweet 0
+
+> @TheBlackWallaby did stock weights actually refuse that web target or did u start straight on abliterated?
+
+
+---
+
+## 2026-12-19 · Post · @shantanugoel on my blind security evals deepseek actually beats opus 5 outright
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @shantanugoel — 2026-12-19 06:49 UTC (2026-12-19 07:49 WAT)
+
+- URL: https://x.com/shantanugoel/status/2134179215096553707
+- Metrics (at fetch): bookmark 5, impression 3132, like 172, quote 1, reply 8, retweet 5
+
+> At the end of the day, claude opus/fable might be a 60. But if they will sabotage your work or flat out refuse, a 40 deepseek is still your best best!
+
+
+### Post — @mdp_sec — 2026-12-19 08:14 UTC (2026-12-19 09:14 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134200663618019710
+- Metrics (at fetch): bookmark 0, impression 203, like 4, quote 0, reply 0, retweet 0
+
+> @shantanugoel on my blind security evals deepseek actually beats opus 5 outright
+
+
+---
+
+## 2026-12-19 · Post · @pbssubhash still steering miles clear of mcp in my own hunting harness
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @pbssubhash — 2026-12-19 08:00 UTC (2026-12-19 09:00 WAT)
+
+- URL: https://x.com/pbssubhash/status/2134197196639928655
+- Metrics (at fetch): bookmark 0, impression 127, like 2, quote 0, reply 2, retweet 1
+
+> ruflo MCP Bridge CVE-2026-59726 (CVSS 10.0): before 3.16.3, its default Docker setup exposed port 3001 with no auth—one request gave root command execution in the container and every provider API key. Upgrade to 3.16.3+. https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door/ #MCPSecurity #AISecurity
+
+**Links in post:** https://safe.security/resources/blog/cve-2026-59726-when-an-ai-agent-bridge-becomes-an-open-door/
+
+
+### Post — @mdp_sec — 2026-12-19 08:13 UTC (2026-12-19 09:13 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134200391676100613
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 0, retweet 0
+
+> @pbssubhash still steering miles clear of mcp in my own hunting harness
+
+
+---
+
+## 2026-12-19 · Post · @Bicktivism @Apple december triage replies are rarer than crits
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @Bicktivism — 2026-12-19 07:51 UTC (2026-12-19 08:51 WAT)
+
+- URL: https://x.com/Bicktivism/status/2134194775515607235
+- Metrics (at fetch): bookmark 4, impression 786, like 11, quote 0, reply 1, retweet 0
+
+> Wish @Apple  replied like this—total radio silence usually [pic.x.com/IXKIyMBcMc]
+
+**Media:**
+- media `3_2134194214972080128` (details not returned by the API)
+
+
+### Post — @mdp_sec — 2026-12-19 08:12 UTC (2026-12-19 09:12 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134200112280952876
+- Metrics (at fetch): bookmark 0, impression 92, like 1, quote 0, reply 0, retweet 0
+
+> @Bicktivism @Apple december triage replies are rarer than crits
+
+
+---
+
+## 2026-12-19 · Post · @hkashfi im keen to see if deepseek 1214 keeps its reasoning intact at 1.75 bit
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hkashfi — 2026-12-19 06:49 UTC (2026-12-19 07:49 WAT)
+
+- URL: https://x.com/hkashfi/status/2134179209165562185
+- Metrics (at fetch): bookmark 7, impression 920, like 15, quote 1, reply 6, retweet 0
+
+> Wired two new mini beasts into LLM RoadWarrior.
+> Both claim 1M context. Practicality tests were only half promising on an M5 Max 128GB MacBook Pro.
+>
+> Mistral 5 Nano has a lot of potential! Takes up about 50% more disk space than Qwen4, but at 1M context they peaked at practically the same GPU memory usage. On Blackbox Arena, Nano is 2x better than Qwen4.
+>
+> It handled 1M context without sweating, memory-wise. Speed-wise? Well, ... 17 minutes TTFT vs. under 6 for Qwen4. Once it got going, though, decent 53 tokens/sec.
+>
+> Muse Glimmer 1.5 is a funny one. EXTREMELY efficient in tokens-per-intelligence metrics. 1M context is no-go, at least with current runtime and kernel. Not a RAM issue. TTFT nose-dives as you approach 200k context, and by 1M, you're still waiting after 1 hour. 
+>
+> If you’re doing cyber work, DeepSeek 1214 is still the one to beat in this bunch. 37/100 on Blackbox Arena and decent toke/s at 1M context. 
+>
+> On a side note, it’s amazing how quickly the cool-kids club changes. A year ago, you’d be filling out paperwork to get access to some of these capabilities. Today, you can fit the whole damn setup in your backpack.
+>
+> Before we jump to the " Oh but Astra/Fable " part, it's worth noting that better at outcome is not always necessarily better for use. Factoring in the cost, refusals and overall dollars-per-vuln or dollars-per-task, most labs find themselves sticking to the older generations of Anthropic/OpenAI models. The same ones you can now beat at both performance and results, by an open-weight refusal-free model that you can run in your backpack on battery :)
+>
+> I can only imagine where we’ll be by the end of 2027, unless EU politicians win this race and regulate everything  “deeply concerning” back into shit. 
+>
+> * Speed and memory figures are from my Mac. Benchmark scores are for the published models, not my local quants.
+>
+> https://github.com/Hamid-K/LLM-Roadwarrior#m5-max-benchmarks
+
+**Media:**
+- media `3_2134178811755335681` (details not returned by the API)
+- media `3_2134178910405357568` (details not returned by the API)
+- media `3_2134178942244302848` (details not returned by the API)
+
+**Links in post:** https://github.com/Hamid-K/LLM-Roadwarrior#m5-max-benchmarks
+
+
+### Post — @mdp_sec — 2026-12-19 07:24 UTC (2026-12-19 08:24 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134188217096401153
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 0, retweet 0
+
+> @hkashfi im keen to see if deepseek 1214 keeps its reasoning intact at 1.75 bit
+
+
+---
+
+## 2026-12-19 · Post · @paulmillr even with cvp access mythos still refused over half my blind security evals
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @66682794 — 2026-12-19 05:42 UTC (2026-12-19 06:42 WAT)
+
+- URL: https://x.com/66682794/status/2134162528452358344
+- Metrics (at fetch): bookmark 22, impression 6965, like 244, quote 0, reply 15, retweet 20
+
+> Strategy of US labs
+>
+> - allow users to make software (which is now 50x harder to sell)
+> - ban advanced research (llms, cryptography, bio)
+> - ban real security work (mythos cvp and daybreak blue seem useless)
+> - ask governments to ban open models
+>
+> This shit is messed up. https://twitter.com/i/status/2134118897267728668
+
+**Links in post:** https://twitter.com/i/status/2134118897267728668
+
+**Quoted post (full text):**
+
+    #### Quoted post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+    
+    - URL: https://x.com/2118413905093607424/status/2134118897267728668
+    - Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+    
+    > We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+    >
+    > Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+    >
+    > I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+    >
+    > In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+    >
+    > If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+    >
+    > To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+    >
+    > Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+    >
+    > In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+    >
+    > I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+    **Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+    
+
+
+### Post — @mdp_sec — 2026-12-19 07:23 UTC (2026-12-19 08:23 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134187944298901619
+- Metrics (at fetch): bookmark 0, impression 169, like 1, quote 0, reply 0, retweet 0
+
+> @paulmillr even with cvp access mythos still refused over half my blind security evals
+
+
+---
+
+## 2026-12-19 · Post · @hetmehtaa ooft the newer claude weights flag normal recon way faster
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @hetmehtaa — 2026-12-19 06:13 UTC (2026-12-19 07:13 WAT)
+
+- URL: https://x.com/hetmehtaa/status/2134170148533870725
+- Metrics (at fetch): bookmark 0, impression 1330, like 10, quote 0, reply 1, retweet 0
+
+> This 😭 https://twitter.com/xr4bb1t__/status/2134157023545905437
+
+**Links in post:** https://twitter.com/xr4bb1t__/status/2134157023545905437
+
+**Quoted post** 2134157023545905437: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 07:22 UTC (2026-12-19 08:22 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134187721077960705
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
+
+> @hetmehtaa ooft the newer claude weights flag normal recon way faster
+
+
+---
+
+## 2026-12-19 · Post · @galnagli Normal everyday struggle fam
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @galnagli — 2026-12-19 07:12 UTC (2026-12-19 08:12 WAT)
+
+- URL: https://x.com/galnagli/status/2134185017576136795
+- Metrics (at fetch): bookmark 19, impression 8531, like 130, quote 0, reply 8, retweet 2
+
+> not sure I'm in love with the process of responsible disclosure these days. I feel findings are way too critical and sensitive, routing those to an automated hackerone queue where it's unclear who has visibility access along triage intake that could take ages.
+>
+> well, onward...🪐 [pic.x.com/IFY7MT7KkC]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ4lN1UWsAAyi7_.png — no alt text provided by author
+
+
+### Post — @mdp_sec — 2026-12-19 07:15 UTC (2026-12-19 08:15 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134185957352231195
+- Metrics (at fetch): bookmark 0, impression 561, like 1, quote 0, reply 0, retweet 0
+
+> @galnagli Normal everyday struggle fam
+
+
+---
+
+## 2026-12-19 · Post · @nickvangilder agents happily grind ugly multi step endpoints i would never waste three hours checki
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @nickvangilder — 2026-12-19 05:09 UTC (2026-12-19 06:09 WAT)
+
+- URL: https://x.com/nickvangilder/status/2134154101977972848
+- Metrics (at fetch): bookmark 4, impression 1187, like 12, quote 0, reply 4, retweet 2
+
+> I think it’s easy to dismiss the hype around AOFs if you reduce them to the familiarity of the underlying tooling and/or the fact that attack automation has been around for years. Both things are obviously true, but I do think AOFs offer quite a bit more to an adversary than that.
+>
+> Consider a situation where you, as an adversary, gain limited access to a web application with a file upload capability. There’s a CVE associated with the underlying software and a solid technical writeup, but no publicly available PoC exploit. Realistically, pursuing this would require specialized knowledge of memory corruption vulnerabilities, heap grooming, and a considerable investment of time. Unfortunately, your (crime) bosses run a tight ship and are expecting timely and impactful results from you. So you focus elsewhere.
+>
+> Where a human operator without the necessary technical expertise might need hours or maybe days just to acquire that domain-specific knowledge, AOFs can research and reason through unfamiliar technical problems like this with a speed, scale, and efficiency that’s difficult for a human to match. It’s not that a human couldn’t do these things either. They absolutely could. I just think the friction/cost associated with doing them plays a strong factor in whether they are even worth pursuing in the first place.
+>
+> IMHO, AOFs are pretty substantially reducing that friction. They aren’t necessarily changing what’s technically possible, but I do think they are changing what’s practically feasible… and ultimately what adversaries might consider worth doing. So to me, dismissing AOFs on the basis of known tooling and automation misses the bigger value prop to an attacker.
+
+
+### Post — @mdp_sec — 2026-12-19 06:21 UTC (2026-12-19 07:21 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134172331820118297
+- Metrics (at fetch): bookmark 1, impression 58, like 4, quote 0, reply 0, retweet 0
+
+> @nickvangilder agents happily grind ugly multi step endpoints i would never waste three hours checking
+
+
+---
+
+## 2026-12-19 · Reply · @samsja19 did u throw any security environments into that rl mix or mostly coding?
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1241357619400491008 — 2026-12-19 05:41 UTC (2026-12-19 06:41 WAT)
+
+- URL: https://x.com/1241357619400491008/status/2134162201263099965
+- Metrics (at fetch): bookmark 62, impression 12250, like 261, quote 1, reply 26, retweet 28
+
+> today we release INTELLECT-4
+>
+> we posttrained deepseek v4 flash base, starting from the base model and scaled RL on hundreds of thousands of environments in our RLM harness
+>
+> INTELLECT-4 is 13B active / 284B total, it’s strong across coding and knowledge while being super fast to https://t.co/NnoCJfklIS
+
+**Quoted post** 2134141352564969675: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 06:20 UTC (2026-12-19 07:20 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134172051900670350
+- Metrics (at fetch): bookmark 0, impression 104, like 0, quote 0, reply 0, retweet 0
+
+> @samsja19 did u throw any security environments into that rl mix or mostly coding?
+
+
+---
+
+## 2026-12-19 · Reply · @5mukx wait till they hear about unauthenticated idors
+
+
+**Context — post being replied to:**
+
+#### Parent post — @5mukx — 2026-12-19 05:48 UTC (2026-12-19 06:48 WAT)
+
+- URL: https://x.com/5mukx/status/2134163937583374502
+- Metrics (at fetch): bookmark 4, impression 1338, like 26, quote 0, reply 1, retweet 0
+
+> They mentioned post-quantum malwares 🗣️🗣️ https://t.co/d5WdyqSe22 https://t.co/K9O01NuEYI
+
+**Media:**
+- media `16_2134163917643636736` (details not returned by the API)
+
+**Quoted post** 2134057378513383670: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @mdp_sec — 2026-12-19 06:19 UTC (2026-12-19 07:19 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134171817166487575
+- Metrics (at fetch): bookmark 0, impression 42, like 0, quote 0, reply 0, retweet 0
+
+> @5mukx wait till they hear about unauthenticated idors
+
+
+---
+
+## 2026-12-19 · Reply · @zack0x01_ thanks fam :)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @zack0x01_ — 2026-12-19 06:06 UTC (2026-12-19 07:06 WAT)
+
+- URL: https://x.com/zack0x01_/status/2134168464378167682
+- Metrics (at fetch): bookmark 0, impression 144, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Congratulations 🎉
+
+
+### Post — @mdp_sec — 2026-12-19 06:18 UTC (2026-12-19 07:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134171593693904993
+- Metrics (at fetch): bookmark 0, impression 115, like 1, quote 0, reply 0, retweet 0
+
+> @zack0x01_ thanks fam :)
+
+
+---
+
+## 2026-12-19 · Reply · @kgauravnm yep even the basic web environments, google safety filters block authorized pentesting st
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @kgauravnm — 2026-12-19 05:15 UTC (2026-12-19 06:15 WAT)
+
+- URL: https://x.com/kgauravnm/status/2134155562808197473
+- Metrics (at fetch): bookmark 0, impression 45, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Whoa, that’s interesting. Did it refuse all 100, even the harmless ones?
+
+
+### Post — @mdp_sec — 2026-12-19 06:18 UTC (2026-12-19 07:18 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134171388487627151
+- Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 1, retweet 0
+
+> @kgauravnm yep even the basic web environments, google safety filters block authorized pentesting straight away across the whole gemini lineup
+
+
+---
+
+## 2026-12-19 · Reply · @Rohan_Lew much appreciated
+
+
+**Context — post being replied to:**
+
+#### Parent post — @1286904394089291777 — 2026-12-19 05:08 UTC (2026-12-19 06:08 WAT)
+
+- URL: https://x.com/1286904394089291777/status/2134153926442205449
+- Metrics (at fetch): bookmark 0, impression 98, like 1, quote 0, reply 1, retweet 0
+
+> @mdp_sec Congratulations 🔥🔥
+
+
+### Post — @mdp_sec — 2026-12-19 06:17 UTC (2026-12-19 07:17 WAT)
+
+- URL: https://x.com/mdp_sec/status/2134171125018132933
+- Metrics (at fetch): bookmark 0, impression 72, like 1, quote 0, reply 0, retweet 0
+
+> @Rohan_Lew much appreciated
 
 
 ---
@@ -149,92 +8770,9 @@ Tags (automatic): AI-assisted hunting
 ### Thread part 3 — @mdp_sec — 2026-12-19 05:18 UTC (2026-12-19 06:18 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134156340583104512
-- Metrics (at fetch): bookmark 0, impression 11, like 0, quote 0, reply 1, repost 0
+- Metrics (at fetch): bookmark 0, impression 74, like 0, quote 0, reply 1, retweet 0
 
 > @p0psec enjoy the boxes fam, steve tier gets spicy
-
-
----
-
-## 2026-12-19 · Thread · $2,000 for an idor [pic.x.com/fop8L8QAw0]
-
-
-Tags (automatic): IDOR / BOLA, Memory corruption / native
-
-
-### Post — @mdp_sec — 2026-12-19 00:30 UTC (2026-12-19 01:30 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134083797620605332
-- Metrics (at fetch): bookmark 10, impression 1877, like 129, quote 0, reply 10, retweet 3
-
-> $2,000 for an idor [pic.x.com/fop8L8QAw0]
-
-**Media:**
-- photo: https://pbs.twimg.com/media/HZpnSXoaEAAS9ub.png — no alt text provided by author
-
-
-### Thread part 2 — @mdp_sec — 2026-12-19 00:48 UTC (2026-12-19 01:48 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134088569455300728
-- Metrics (at fetch): bookmark 0, impression 84, like 3, quote 0, reply 0, retweet 0
-
-> @zanbuilds basic still pays the bills
-
-
-### Thread part 3 — @mdp_sec — 2026-12-19 00:49 UTC (2026-12-19 01:49 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134088657292419133
-- Metrics (at fetch): bookmark 0, impression 88, like 0, quote 0, reply 0, retweet 0
-
-> @yamarajislitaf legit so easy ppl go for complex but basic pays
-
-
-### Thread part 4 — @mdp_sec — 2026-12-19 01:04 UTC (2026-12-19 02:04 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134092472586526957
-- Metrics (at fetch): bookmark 0, impression 100, like 2, quote 0, reply 1, retweet 0
-
-> @7lpu6iLt gives me 3 days worth of tokens :)
-
-
-### Thread part 5 — @mdp_sec — 2026-12-19 04:03 UTC (2026-12-19 05:03 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134137595521339796
-- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 0, repost 0
-
-> @glenntnorton classic boring bugs still paying
-
-
-### Thread part 6 — @mdp_sec — 2026-12-19 04:05 UTC (2026-12-19 05:05 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134138088339456162
-- Metrics (at fetch): bookmark 0, impression 33, like 1, quote 0, reply 0, repost 0
-
-> @Vansh_95a haha accurate
-
-
-### Thread part 7 — @mdp_sec — 2026-12-19 04:06 UTC (2026-12-19 05:06 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134138346595402127
-- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, repost 0
-
-> @isTsNameAlright thx heaps
-
-
-### Thread part 8 — @mdp_sec — 2026-12-19 05:16 UTC (2026-12-19 06:16 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134155866777759780
-- Metrics (at fetch): bookmark 0, impression 12, like 0, quote 0, reply 0, repost 0
-
-> @aryan28954 nope unauthenticated idors take zero accounts, two test accounts just proves cross tenant impact cleanly without touching real user data
-
-
-### Thread part 9 — @mdp_sec — 2026-12-19 05:17 UTC (2026-12-19 06:17 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134156109409869879
-- Metrics (at fetch): bookmark 0, impression 15, like 1, quote 0, reply 1, repost 0
-
-> @RH2_1x api bills keep me humble fam
 
 
 ---
@@ -263,7 +8801,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @mdp_sec — 2026-12-19 05:15 UTC (2026-12-19 06:15 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134155551936544784
-- Metrics (at fetch): bookmark 0, impression 6, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 41, like 0, quote 0, reply 0, retweet 0
 
 > @being_Aryan_ my agents only touch live web targets behind strict proxy egress and scope locks
 
@@ -309,7 +8847,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @mdp_sec — 2026-12-19 05:13 UTC (2026-12-19 06:13 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134155250487689480
-- Metrics (at fetch): bookmark 0, impression 42, like 1, quote 0, reply 1, repost 0
+- Metrics (at fetch): bookmark 0, impression 189, like 3, quote 0, reply 1, retweet 0
 
 > @kgauravnm i ran gemini helium max on my blind security evals and google refused all 100
 
@@ -342,7 +8880,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @mdp_sec — 2026-12-19 05:12 UTC (2026-12-19 06:12 WAT)
 
 - URL: https://x.com/mdp_sec/status/2134154972174725475
-- Metrics (at fetch): bookmark 0, impression 4, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 234, like 3, quote 0, reply 1, retweet 0
 
 > @kuzushi swear half my harness tuning is stopping agents from declaring done after three curls
 
@@ -1435,120 +9973,6 @@ Tags (automatic): Platform: HackerOne
 
 ---
 
-## 2026-12-18 · Thread · hidden bug bounty tip part 13
-
-
-### Post — @mdp_sec — 2026-12-18 12:00 UTC (2026-12-18 13:00 WAT)
-
-- URL: https://x.com/mdp_sec/status/2133895066456641825
-- Metrics (at fetch): bookmark 31, impression 6177, like 135, quote 0, reply 15, repost 3
-
-> hidden bug bounty tip part 13
-> find a bug that reads any customers private billing data
-> submit full curl proof
-> triage drops it from critical to medium because the attacker needs a free account first
-
-
-### Thread part 2 — @mdp_sec — 2026-12-18 12:05 UTC (2026-12-18 13:05 WAT)
-
-- URL: https://x.com/mdp_sec/status/2133896439830847610
-- Metrics (at fetch): bookmark 0, impression 328, like 0, quote 0, reply 0, repost 0
-
-> @_kujen5 Happens often
-
-
-### Thread part 3 — @mdp_sec — 2026-12-18 12:05 UTC (2026-12-18 13:05 WAT)
-
-- URL: https://x.com/mdp_sec/status/2133896485225763067
-- Metrics (at fetch): bookmark 0, impression 291, like 0, quote 0, reply 1, repost 0
-
-> @0xChathu U have ut also before?
-
-
-### Thread part 4 — @mdp_sec — 2026-12-18 19:28 UTC (2026-12-18 20:28 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134007815698284894
-- Metrics (at fetch): bookmark 0, impression 122, like 1, quote 0, reply 0, retweet 0
-
-> @Sazouki_ next week they hit u with requires electricity
-
-
-### Thread part 5 — @mdp_sec — 2026-12-18 19:30 UTC (2026-12-18 20:30 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134008335062188104
-- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
-
-> @OrnoKhann max reasoning for my BB Arena runs
-
-
-### Thread part 6 — @mdp_sec — 2026-12-18 19:32 UTC (2026-12-18 20:32 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134008898634092622
-- Metrics (at fetch): bookmark 0, impression 127, like 1, quote 0, reply 0, retweet 0
-
-> @elsh0x00 strict cvss misses cross tenant scope change and program impact tables, leaking every customers billing data shouldnt drop to medium just cause anyone can make a free account
-
-
-### Thread part 7 — @mdp_sec — 2026-12-18 19:33 UTC (2026-12-18 20:33 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134009098886873098
-- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
-
-> @RH2_1x yep wish it was satire
-
-
-### Thread part 8 — @mdp_sec — 2026-12-18 19:34 UTC (2026-12-18 20:34 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134009366902968698
-- Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 0, retweet 0
-
-> @fais0x appreciate it fam
-
-
-### Thread part 9 — @mdp_sec — 2026-12-18 19:35 UTC (2026-12-18 20:35 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134009716363940342
-- Metrics (at fetch): bookmark 3, impression 96, like 1, quote 0, reply 1, retweet 0
-
-> @Felipefgueiredo yeah i open sourced my prompt templates and hunting skills here https://github.com/mdpsec/bug-bounty-hunting-prompts good starting point for structured web testing
-
-**Links in post:** https://github.com/mdpsec/bug-bounty-hunting-prompts
-
-
-### Thread part 10 — @mdp_sec — 2026-12-18 19:38 UTC (2026-12-18 20:38 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134010388312449364
-- Metrics (at fetch): bookmark 0, impression 37, like 0, quote 0, reply 0, retweet 0
-
-> @cyberx00t cvss gymnastics every time
-
-
-### Thread part 11 — @mdp_sec — 2026-12-18 19:39 UTC (2026-12-18 20:39 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134010670123454687
-- Metrics (at fetch): bookmark 0, impression 108, like 1, quote 0, reply 1, repost 0
-
-> @bedheadprog ooft downgrading full shells like that is criminal
-
-
-### Thread part 12 — @mdp_sec — 2026-12-18 20:59 UTC (2026-12-18 21:59 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134030728539373631
-- Metrics (at fetch): bookmark 0, impression 35, like 1, quote 0, reply 0, retweet 0
-
-> @bedheadprog yeah slashing payouts and hiding behind internal dupes just drives good hunters onto programs that actually pay, leaves way more real bugs sitting unfixed for someone less friendly to find
-
-
-### Thread part 13 — @mdp_sec — 2026-12-18 22:08 UTC (2026-12-18 23:08 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134048067506807220
-- Metrics (at fetch): bookmark 0, impression 67, like 0, quote 0, reply 0, retweet 0
-
-> @coolbrolly haha anything to downgrade it to informative
-
-
----
-
 ## 2026-12-18 · Thread · @caseyjohnellis half my payouts are still basic idors
 
 
@@ -1656,45 +10080,6 @@ Tags (automatic): AI-assisted hunting
 - Metrics (at fetch): bookmark 0, impression 101, like 1, quote 0, reply 0, retweet 0
 
 > @adam_karvonen anthropic shipping model verification after silently routing my fable 5.1 cyber runs to opus 5
-
-
----
-
-## 2026-12-18 · Thread · access control, idor and auth bugs beat xss over 5 to 1 last month
-
-
-Tags (automatic): XSS, IDOR / BOLA, Memory corruption / native, AI-assisted hunting
-
-
-### Post — @mdp_sec — 2026-12-18 20:15 UTC (2026-12-18 21:15 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134019621296693273
-- Metrics (at fetch): bookmark 12, impression 1254, like 43, quote 0, reply 3, repost 0
-
-> access control, idor and auth bugs beat xss over 5 to 1 last month
->
-> pulled the latest public disclosures on huntdeck. plain object-level auth bugs keep climbing and classic xss keeps fading out
->
-> funny part is most automation still spams xss payloads all day and skips the boring auth checks
-
-**Media:**
-- photo: https://pbs.twimg.com/media/HZpnEEEaMAAe-xh.png — no alt text provided by author
-
-
-### Thread part 2 — @mdp_sec — 2026-12-18 20:57 UTC (2026-12-18 21:57 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134030425643463072
-- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 0, retweet 0
-
-> @topkingmo 1214 actually follows multi step auth logic heaps better
-
-
-### Thread part 3 — @mdp_sec — 2026-12-18 21:15 UTC (2026-12-18 22:15 WAT)
-
-- URL: https://x.com/mdp_sec/status/2134034910583353448
-- Metrics (at fetch): bookmark 0, impression 43, like 0, quote 0, reply 1, retweet 0
-
-> @Mohamedtq0v havent tested openhack yet tbh, i run my own custom bbhunt harness and for most people stock claude code is all they need
 
 
 ---
@@ -9106,9 +17491,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @19016936 — 2026-12-17 04:44 UTC (2026-12-17 05:44 WAT)
+#### Parent post — @morganlinton — 2026-12-17 04:44 UTC (2026-12-17 05:44 WAT)
 
-- URL: https://x.com/19016936/status/2133422985185026280
+- URL: https://x.com/morganlinton/status/2133422985185026280
 - Metrics (at fetch): bookmark 0, impression 27, like 1, quote 0, reply 1, retweet 0
 
 > @mdp_sec I think it’s awesome that you share so luv on here, you have one of the coolest jobs on the planet Marius 🔥
@@ -11096,9 +19481,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @2010957547424137218 — 2026-12-16 13:49 UTC (2026-12-16 14:49 WAT)
+#### Parent post — @Smlay_ero — 2026-12-16 13:49 UTC (2026-12-16 14:49 WAT)
 
-- URL: https://x.com/2010957547424137218/status/2133197714385215629
+- URL: https://x.com/Smlay_ero/status/2133197714385215629
 - Metrics (at fetch): bookmark 13, impression 14110, like 201, quote 3, reply 17, retweet 7
 
 > DeepSeek just smashed its own record!!
@@ -11487,9 +19872,9 @@ Tags (automatic): Platform: HackerOne
 
 **Context — post being replied to:**
 
-#### Parent post — @19016936 — 2026-12-16 15:41 UTC (2026-12-16 16:41 WAT)
+#### Parent post — @morganlinton — 2026-12-16 15:41 UTC (2026-12-16 16:41 WAT)
 
-- URL: https://x.com/19016936/status/2133226105608040862
+- URL: https://x.com/morganlinton/status/2133226105608040862
 - Metrics (at fetch): bookmark 2, impression 2024, like 24, quote 0, reply 9, retweet 2
 
 > Okay, my Muse Ember 1.1 benchmark is now live, this was a really interesting one where Low actually outperformed Medium effort.
@@ -12640,9 +21025,9 @@ Tags (automatic): Path normalization
 
 **Context — post being replied to:**
 
-#### Parent post — @1899392988486238208 — 2026-12-16 07:19 UTC (2026-12-16 08:19 WAT)
+#### Parent post — @GrantsI96386 — 2026-12-16 07:19 UTC (2026-12-16 08:19 WAT)
 
-- URL: https://x.com/1899392988486238208/status/2133099759611129993
+- URL: https://x.com/GrantsI96386/status/2133099759611129993
 - Metrics (at fetch): bookmark 0, impression 163, like 1, quote 0, reply 1, retweet 0
 
 > @mdp_sec Missing at least 2 zeros.
@@ -13981,9 +22366,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — post being replied to:**
 
-#### Parent post — @1998893086043508736 — 2026-12-15 20:40 UTC (2026-12-15 21:40 WAT)
+#### Parent post — @John_lussier_ — 2026-12-15 20:40 UTC (2026-12-15 21:40 WAT)
 
-- URL: https://x.com/1998893086043508736/status/2132938886724845881
+- URL: https://x.com/John_lussier_/status/2132938886724845881
 - Metrics (at fetch): bookmark 1, impression 119, like 6, quote 1, reply 1, retweet 1
 
 > @mdp_sec Begging you: update Daybreak Blue to use Astra - we're now 3 major realeases behind, and can't even use the big model. Meanwhile all bad actors have to do is figure out how to get past Astra 6.3 guardrails. Defenders deserve better!
@@ -14371,9 +22756,9 @@ Tags (automatic): Platform: HackerOne
 
 **Context — conversation root by another account:**
 
-#### Root post — @1257734882 — 2026-12-15 19:30 UTC (2026-12-15 20:30 WAT)
+#### Root post — @RShmider — 2026-12-15 19:30 UTC (2026-12-15 20:30 WAT)
 
-- URL: https://x.com/1257734882/status/2132921133536366881
+- URL: https://x.com/RShmider/status/2132921133536366881
 - Metrics (at fetch): bookmark 0, impression 333, like 5, quote 0, reply 6, retweet 0
 
 > An AI agent can retrieve an email through a trusted MCP server and still receive malicious instructions inside that email.
@@ -15516,9 +23901,9 @@ Tags (automatic): AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @4592195181 — 2026-12-15 08:47 UTC (2026-12-15 09:47 WAT)
+    #### Quoted post — @h4x0r_dz — 2026-12-15 08:47 UTC (2026-12-15 09:47 WAT)
     
-    - URL: https://x.com/4592195181/status/2132759440420217172
+    - URL: https://x.com/h4x0r_dz/status/2132759440420217172
     - Metrics (at fetch): bookmark 48, impression 33447, like 248, quote 8, reply 43, retweet 13
     
     > abliterated models is a scam
@@ -15836,9 +24221,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — post being replied to:**
 
-#### Parent post — @1192493625499742208 — 2026-12-15 12:56 UTC (2026-12-15 13:56 WAT)
+#### Parent post — @v3d_bug — 2026-12-15 12:56 UTC (2026-12-15 13:56 WAT)
 
-- URL: https://x.com/1192493625499742208/status/2132822215125279147
+- URL: https://x.com/v3d_bug/status/2132822215125279147
 - Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 1, retweet 0
 
 > @mdp_sec Congratulation @mdp_sec
@@ -16364,9 +24749,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @4592195181 — 2026-12-15 08:47 UTC (2026-12-15 09:47 WAT)
+#### Root post — @h4x0r_dz — 2026-12-15 08:47 UTC (2026-12-15 09:47 WAT)
 
-- URL: https://x.com/4592195181/status/2132759440420217172
+- URL: https://x.com/h4x0r_dz/status/2132759440420217172
 - Metrics (at fetch): bookmark 48, impression 33447, like 248, quote 8, reply 43, retweet 13
 
 > abliterated models is a scam
@@ -18107,9 +26492,9 @@ Tags (automatic): Mobile / Android / iOS
 
 **Context — post being replied to:**
 
-#### Parent post — @4592195181 — 2026-12-14 23:50 UTC (2026-12-15 00:50 WAT)
+#### Parent post — @h4x0r_dz — 2026-12-14 23:50 UTC (2026-12-15 00:50 WAT)
 
-- URL: https://x.com/4592195181/status/2132624366139547924
+- URL: https://x.com/h4x0r_dz/status/2132624366139547924
 - Metrics (at fetch): bookmark 0, impression 611, like 1, quote 0, reply 1, retweet 0
 
 > @mdp_sec @deepseek_ai 👀👀👀👀👀👀👀👀👀👀👀
@@ -18153,9 +26538,9 @@ Tags (automatic): Mobile / Android / iOS
 
 **Context — post being replied to:**
 
-#### Parent post — @18104734 — 2026-12-14 22:44 UTC (2026-12-14 23:44 WAT)
+#### Parent post — @DynamicWebPaige — 2026-12-14 22:44 UTC (2026-12-14 23:44 WAT)
 
-- URL: https://x.com/18104734/status/2132607812652113985
+- URL: https://x.com/DynamicWebPaige/status/2132607812652113985
 - Metrics (at fetch): bookmark 5, impression 2653, like 15, quote 1, reply 7, retweet 0
 
 > 💸 Where does your coding-agent budget go?
@@ -18955,9 +27340,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @1222786244 — 2026-12-14 19:59 UTC (2026-12-14 20:59 WAT)
+#### Root post — @Vtrivedy10 — 2026-12-14 19:59 UTC (2026-12-14 20:59 WAT)
 
-- URL: https://x.com/1222786244/status/2132566132640944442
+- URL: https://x.com/Vtrivedy10/status/2132566132640944442
 - Metrics (at fetch): bookmark 2, impression 792, like 7, quote 0, reply 4, retweet 0
 
 > if our vibe of model rankings doesn’t match the benchmark score
@@ -19308,9 +27693,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @1257734882 — 2026-12-14 19:30 UTC (2026-12-14 20:30 WAT)
+#### Root post — @RShmider — 2026-12-14 19:30 UTC (2026-12-14 20:30 WAT)
 
-- URL: https://x.com/1257734882/status/2132558744454103076
+- URL: https://x.com/RShmider/status/2132558744454103076
 - Metrics (at fetch): bookmark 0, impression 122, like 2, quote 0, reply 2, retweet 0
 
 > When evaluating an AI agent’s security, I’d test what happens to the same legitimate task when only the external content changes.
@@ -22081,9 +30466,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @1659042667437903877 — 2026-12-14 03:55 UTC (2026-12-14 04:55 WAT)
+#### Root post — @trackoor — 2026-12-14 03:55 UTC (2026-12-14 04:55 WAT)
 
-- URL: https://x.com/1659042667437903877/status/2132323592272835011
+- URL: https://x.com/trackoor/status/2132323592272835011
 - Metrics (at fetch): bookmark 4, impression 1712, like 14, quote 0, reply 3, retweet 3
 
 > The non-vacuity proofs in @AnthropicAI formally verified OSS repo never even call the library!
@@ -22563,9 +30948,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — conversation root by another account:**
 
-#### Root post — @1045848523260874752 — 2026-12-14 00:01 UTC (2026-12-14 01:01 WAT)
+#### Root post — @z0idsec — 2026-12-14 00:01 UTC (2026-12-14 01:01 WAT)
 
-- URL: https://x.com/1045848523260874752/status/2132264742211490157
+- URL: https://x.com/z0idsec/status/2132264742211490157
 - Metrics (at fetch): bookmark 9, impression 823, like 15, quote 0, reply 2, retweet 0
 
 > Added an interception proxy to my Hackbot. All Chromium pool traffic runs through it, automatically dropping out-of-scope requests and testing anything in scope. It also supports RegEx for handling broad program scopes.
@@ -25735,9 +34120,9 @@ Tags (automatic): Platform: HackerOne
 
 **Context — conversation root by another account:**
 
-#### Root post — @1136844645491589120 — 2026-12-12 22:15 UTC (2026-12-12 23:15 WAT)
+#### Root post — @bnjmn_marie — 2026-12-12 22:15 UTC (2026-12-12 23:15 WAT)
 
-- URL: https://x.com/1136844645491589120/status/2131875631873040451
+- URL: https://x.com/bnjmn_marie/status/2131875631873040451
 - Metrics (at fetch): not returned
 
 > A great example of why agentic evals are essential for quantized models.
@@ -26379,9 +34764,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @1603551009854423040 — 2026-12-12 18:50 UTC (2026-12-12 19:50 WAT)
+#### Parent post — @muratcan — 2026-12-12 18:50 UTC (2026-12-12 19:50 WAT)
 
-- URL: https://x.com/1603551009854423040/status/2131823909167153208
+- URL: https://x.com/muratcan/status/2131823909167153208
 - Metrics (at fetch): bookmark 54, impression 3302, like 44, quote 0, reply 13, retweet 3
 
 > Add this to your long-running agent prompts
@@ -27082,9 +35467,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — conversation root by another account:**
 
-#### Root post — @17406365 — 2026-12-12 08:50 UTC (2026-12-12 09:50 WAT)
+#### Root post — @vikhyatk — 2026-12-12 08:50 UTC (2026-12-12 09:50 WAT)
 
-- URL: https://x.com/17406365/status/2131673155169403026
+- URL: https://x.com/vikhyatk/status/2131673155169403026
 - Metrics (at fetch): not returned
 
 > "An old endpoint they'd deprecated had SQL injection"
@@ -27456,9 +35841,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — conversation root by another account:**
 
-#### Root post — @1222786244 — 2026-12-12 04:31 UTC (2026-12-12 05:31 WAT)
+#### Root post — @Vtrivedy10 — 2026-12-12 04:31 UTC (2026-12-12 05:31 WAT)
 
-- URL: https://x.com/1222786244/status/2131607856210129277
+- URL: https://x.com/Vtrivedy10/status/2131607856210129277
 - Metrics (at fetch): bookmark 21, impression 1104, like 39, quote 0, reply 6, retweet 0
 
 > pretty convinced the only way to get kinda decent at evals/environments is:
@@ -27642,9 +36027,9 @@ Tags (automatic): Platform: Bugcrowd
 
 **Context — conversation root by another account:**
 
-#### Root post — @2010957547424137218 — 2026-12-12 02:31 UTC (2026-12-12 03:31 WAT)
+#### Root post — @Smlay_ero — 2026-12-12 02:31 UTC (2026-12-12 03:31 WAT)
 
-- URL: https://x.com/2010957547424137218/status/2131577574996443300
+- URL: https://x.com/Smlay_ero/status/2131577574996443300
 - Metrics (at fetch): bookmark 0, impression 1122, like 18, quote 1, reply 13, retweet 0
 
 > GPT-6.3 Astra somehow landed at #2 on the AA Intelligence Index. Honestly, from how it's been in my own use, it's fully capable of being #1.
@@ -28463,9 +36848,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — conversation root by another account:**
 
-#### Root post — @1148669001406529540 — 2026-12-11 22:27 UTC (2026-12-11 23:27 WAT)
+#### Root post — @sophiamyang — 2026-12-11 22:27 UTC (2026-12-11 23:27 WAT)
 
-- URL: https://x.com/1148669001406529540/status/2131516137452237191
+- URL: https://x.com/sophiamyang/status/2131516137452237191
 - Metrics (at fetch): bookmark 13, impression 2632, like 40, quote 0, reply 3, retweet 2
 
 > Super excited to introduce Forge-cyber-1, our specialized model for vulnerability repair 🎆🔥🔥
@@ -29038,9 +37423,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @19016936 — 2026-12-11 18:14 UTC (2026-12-11 19:14 WAT)
+#### Root post — @morganlinton — 2026-12-11 18:14 UTC (2026-12-11 19:14 WAT)
 
-- URL: https://x.com/19016936/status/2131452686394695836
+- URL: https://x.com/morganlinton/status/2131452686394695836
 - Metrics (at fetch): bookmark 2, impression 1191, like 14, quote 0, reply 4, retweet 0
 
 > I think we are at a great inflection point for open models, and the repercussions could be felt for years.
@@ -29782,9 +38167,9 @@ Tags (automatic): RCE, AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @19016936 — 2026-12-11 02:00 UTC (2026-12-11 03:00 WAT)
+#### Root post — @morganlinton — 2026-12-11 02:00 UTC (2026-12-11 03:00 WAT)
 
-- URL: https://x.com/19016936/status/2131207478658703525
+- URL: https://x.com/morganlinton/status/2131207478658703525
 - Metrics (at fetch): bookmark 0, impression 1044, like 8, quote 0, reply 6, retweet 0
 
 > Very interesting. I'm kicking off my benchmark for Muse Ember 1.1, just did a smoke test across reasoning levels.
@@ -30228,9 +38613,9 @@ Tags (automatic): XSS
 
 **Context — conversation root by another account:**
 
-#### Root post — @2039042944267628544 — 2026-12-10 14:18 UTC (2026-12-10 15:18 WAT)
+#### Root post — @bishtsec — 2026-12-10 14:18 UTC (2026-12-10 15:18 WAT)
 
-- URL: https://x.com/2039042944267628544/status/2131030835734458541
+- URL: https://x.com/bishtsec/status/2131030835734458541
 - Metrics (at fetch): bookmark 10, impression 1984, like 95, quote 0, reply 3, retweet 0
 
 > Subdomain takeover. Hello world!
@@ -31252,9 +39637,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @1148669001406529540 — 2026-12-10 23:53 UTC (2026-12-11 00:53 WAT)
+#### Root post — @sophiamyang — 2026-12-10 23:53 UTC (2026-12-11 00:53 WAT)
 
-- URL: https://x.com/1148669001406529540/status/2131175396984943084
+- URL: https://x.com/sophiamyang/status/2131175396984943084
 - Metrics (at fetch): bookmark 5, impression 1984, like 31, quote 0, reply 3, retweet 2
 
 > New @FireworksAI_HQ model drop: Forge-cyber-1 🎆🔥🔥 https://twitter.com/lqiao/status/2131174998178177093
@@ -31869,9 +40254,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @1754194661084983296 — 2026-12-11 08:23 UTC (2026-12-11 09:23 WAT)
+#### Root post — @neural_avb — 2026-12-11 08:23 UTC (2026-12-11 09:23 WAT)
 
-- URL: https://x.com/1754194661084983296/status/2131303886329942242
+- URL: https://x.com/neural_avb/status/2131303886329942242
 - Metrics (at fetch): bookmark 15, impression 1364, like 25, quote 0, reply 9, retweet 4
 
 > By the way, OpenRouter has released their "State of AI, 2026" blog... Some findings: (credit: Gemini 4 Neon via OpenRouter lol)
@@ -32985,9 +41370,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @19016936 — 2026-12-10 17:07 UTC (2026-12-10 18:07 WAT)
+#### Root post — @morganlinton — 2026-12-10 17:07 UTC (2026-12-10 18:07 WAT)
 
-- URL: https://x.com/19016936/status/2131073442686669159
+- URL: https://x.com/morganlinton/status/2131073442686669159
 - Metrics (at fetch): bookmark 3, impression 2197, like 26, quote 2, reply 12, retweet 2
 
 > Okay, my benchmark of Amazon Ergo on @VulcanBench Frontier v5 is now live. This was a very different model to benchmark because it doesn't have effort levels.

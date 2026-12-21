@@ -1,11 +1,116 @@
 # @zksecurityXYZ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 497
-- Conversations/threads: 403
+- Posts in this file: 507
+- Conversations/threads: 404
 - Oldest post captured: 2023-05-16
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Thread · Mistral 5 Flash and Nano came out with strong benchmark results, so we ran both on our cryptography 
+
+
+Tags (automatic): ZK
+
+
+### Post — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791428299440390
+- Metrics (at fetch): bookmark 9, impression 3169, like 31, quote 0, reply 4, retweet 5
+
+> Mistral 5 Flash and Nano came out with strong benchmark results, so we ran both on our cryptography benchmark.
+
+
+### Thread part 2 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791429754888404
+- Metrics (at fetch): bookmark 0, impression 400, like 10, quote 0, reply 1, retweet 0
+
+> Flash found 33 of the 50 bugs, 13 more than Mistral Large 4, for about a third of the cost: $41.51 vs $117.19 for 3 epochs. Nano found 31 for $37.92. [pic.x.com/POUNXWuyJv]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaBNH-9WkAE_Iu_.jpg — no alt text provided by author
+
+
+### Thread part 3 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791432632447170
+- Metrics (at fetch): bookmark 0, impression 330, like 0, quote 0, reply 1, retweet 0
+
+> One caveat: Flash found 17 of its 33 bugs in all 3 epochs. Grok 4.6 also found 33, with 23 in all 3, for $354.55.
+
+
+### Thread part 4 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791433970164196
+- Metrics (at fetch): bookmark 0, impression 273, like 1, quote 0, reply 1, retweet 0
+
+> Among the 15 models here, Flash ties Grok 4.6 and Ergo for 3rd on bugs found, behind DeepSeek V4.1 Flash 1214 (35) and Grok 4.7 (34).
+
+
+### Thread part 5 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791435501412745
+- Metrics (at fetch): bookmark 0, impression 260, like 2, quote 0, reply 1, retweet 0
+
+> Nano ties Kimi K3.1 Pro for 7th with 31, and found one bug no other model here found. [pic.x.com/IOUhDUDqbk]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaBNLHWXEAAKf32.jpg — no alt text provided by author
+
+
+### Thread part 6 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791438345044084
+- Metrics (at fetch): bookmark 0, impression 203, like 0, quote 0, reply 1, retweet 0
+
+> Flash was correct on 76 of 150 attempts and Nano on 67. Nano hit the one-hour limit 11 times, Flash twice.
+
+
+### Thread part 7 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791440052158842
+- Metrics (at fetch): bookmark 0, impression 194, like 0, quote 0, reply 1, retweet 0
+
+> 7 of the bugs Flash found turned up in only one epoch, 10 for Nano. [pic.x.com/aFIQVwhZ3V]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaBNNROX0AAYy2p.jpg — no alt text provided by author
+
+
+### Thread part 8 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791442799247628
+- Metrics (at fetch): bookmark 0, impression 152, like 0, quote 0, reply 1, retweet 0
+
+> By area, Flash was above the other models' median in zero-knowledge proofs (62% vs 49%), signatures (73% vs 63%) and encryption (86% vs 81%), and below it in MPC and side channels.
+
+
+### Thread part 9 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791445118849304
+- Metrics (at fetch): bookmark 0, impression 182, like 2, quote 0, reply 1, retweet 0
+
+> Nano's widest lead was in side channels, post-quantum and privacy: 33% vs 13%. [pic.x.com/5WNJBbMDqQ]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaBNRNMWgAAM_uv.jpg — no alt text provided by author
+- photo: https://pbs.twimg.com/media/HaBNSFyW0AEirJq.jpg — no alt text provided by author
+
+
+### Thread part 10 — @zksecurityXYZ — 2026-12-20 23:21 UTC (2026-12-21 00:21 WAT)
+
+- URL: https://x.com/zksecurityXYZ/status/2134791447824027672
+- Metrics (at fetch): bookmark 0, impression 170, like 2, quote 0, reply 0, retweet 0
+
+> The benchmark: 50 real bugs in ZK circuits, MPC, signatures and encryption, 3 epochs, one hour per attempt. Every model got a simple prompt. Both Mistral 5 models ran at high effort.
+>
+> Results for every model: https://zkao.io/public/evals
+
+**Links in post:** https://zkao.io/public/evals
 
 
 ---

@@ -1,11 +1,50 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 613
-- Conversations/threads: 538
+- Posts in this file: 616
+- Conversations/threads: 540
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Thread · I did a demo of how iso repeat/extrude work in Prompt Brush, you can easily create isometric logos. 
+
+
+### Post — @garethheyes — 2026-12-19 13:00 UTC (2026-12-19 14:00 WAT)
+
+- URL: https://x.com/garethheyes/status/2134272561231933552
+- Metrics (at fetch): bookmark 0, impression 1094, like 5, quote 0, reply 1, retweet 0
+
+> I did a demo of how iso repeat/extrude work in Prompt Brush, you can easily create isometric logos. [pic.x.com/att299pUca]
+
+**Media:**
+- video: https://pbs.twimg.com/amplify_video_thumb/2134272165541212160/img/5Et33tCzzjvxsISb.jpg — no alt text provided by author
+
+
+### Thread part 2 — @garethheyes — 2026-12-19 13:00 UTC (2026-12-19 14:00 WAT)
+
+- URL: https://x.com/garethheyes/status/2134272562876096819
+- Metrics (at fetch): bookmark 0, impression 301, like 0, quote 0, reply 0, retweet 0
+
+> https://promptbrush.co.uk/#:~:text=Six%20isometric%20marks%2C%20from%20flat%20shapes
+
+**Links in post:** https://promptbrush.co.uk/#:~:text=Six%20isometric%20marks%2C%20from%20flat%20shapes
+
+
+---
+
+## 2026-12-19 · Post · The appstore on Apple is so ridiculous you can't even search for the name of your app. If you search
+
+
+### Post — @garethheyes — 2026-12-19 10:59 UTC (2026-12-19 11:59 WAT)
+
+- URL: https://x.com/garethheyes/status/2134242249286524987
+- Metrics (at fetch): bookmark 0, impression 1115, like 3, quote 0, reply 0, retweet 0
+
+> The appstore on Apple is so ridiculous you can't even search for the name of your app. If you search for "Prompt Brush" the actual name of the app you find nothing. You have to order by release date to find it 🤦‍♂️
 
 
 ---

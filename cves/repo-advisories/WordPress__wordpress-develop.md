@@ -1,6 +1,6 @@
 # Repository security advisories: WordPress/wordpress-develop (73 published)
 
-Verbatim from GitHub API `repos/WordPress/wordpress-develop/security-advisories` on 2026-11-12; +19 published advisories appended 2026-12-18 (Africa/Lagos).
+Verbatim from GitHub API `repos/WordPress/wordpress-develop/security-advisories` on 2026-11-12; +0 published advisories appended 2026-12-20 (Africa/Lagos).
 
 ## GHSA-2frv-jg59-g699 — A cross-site scripting (XSS) issue in wp_interactivity_data_wp_context() via the store namespace
 - CVE: None | Severity: low | CVSS: None `None` | CWE: 

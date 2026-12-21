@@ -1,6 +1,6 @@
 # Repository security advisories: php/php-src (98 published)
 
-Verbatim from GitHub API `repos/php/php-src/security-advisories` on 2026-11-12; +32 published advisories appended 2026-12-18 (Africa/Lagos).
+Verbatim from GitHub API `repos/php/php-src/security-advisories` on 2026-11-12; +0 published advisories appended 2026-12-20 (Africa/Lagos).
 
 ## GHSA-626f-5vcj-8h2p — Temporary files left behind by aborted requests can fill the disk
 - CVE: CVE-2024-8928 | Severity: high | CVSS: None `None` | CWE: CWE-400, CWE-459

@@ -1,11 +1,36 @@
 # @ma1fan — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 180
-- Conversations/threads: 166
+- Posts in this file: 181
+- Conversations/threads: 167
 - Oldest post captured: 2018-07-19
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Post · Nice, I will update our @exvulsec and my personal repo to this license. https://t.co/GzmATGwi0e
+
+
+### Post — @ma1fan — 2026-12-20 03:58 UTC (2026-12-20 04:58 WAT)
+
+- URL: https://x.com/ma1fan/status/2134498700349280707
+- Metrics (at fetch): bookmark 0, impression 429, like 2, quote 0, reply 0, retweet 0
+
+> Nice, I will update our @exvulsec and my personal repo to this license. https://t.co/GzmATGwi0e
+
+**Quoted post (full text):**
+
+    #### Quoted post — @18787589 — 2026-12-19 16:33 UTC (2026-12-19 17:33 WAT)
+    
+    - URL: https://x.com/18787589/status/2134326255168237734
+    - Metrics (at fetch): bookmark 2875, impression 673713, like 13498, quote 370, reply 263, retweet 1711
+    
+    > MIT license for everybody but @anthropics 
+    >
+    > https://t.co/cQ1a6Easmb
+    
 
 
 ---

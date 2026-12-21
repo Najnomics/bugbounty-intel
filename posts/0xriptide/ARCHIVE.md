@@ -1,11 +1,50 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 246
-- Conversations/threads: 236
+- Posts in this file: 247
+- Conversations/threads: 237
 - Oldest post captured: 2014-07-21
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Reply · @ControlZ_1337 @Kritt_AI Nice work gents
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @ControlZ_1337 — 2026-12-20 16:10 UTC (2026-12-20 17:10 WAT)
+
+- URL: https://x.com/ControlZ_1337/status/2134682840470077655
+- Metrics (at fetch): bookmark 23, impression 5448, like 135, quote 2, reply 29, retweet 4
+
+> Yes, the news is true. @Kritt_AI has been acquired! 🚀
+>
+> Over the past year, we built Kritt, an AI-driven security research company with a simple vision: to fundamentally change the way security research is done.
+>
+> What started as an idea quickly turned into something much bigger.
+>
+> I'm incredibly proud of what we've accomplished and how far we've come in such a short period of time.
+>
+> Now, it's time for the next chapter. I'm excited to join A and continue pushing the boundaries of what's possible when AI meets security research.
+>
+> A huge thank you to everyone who supported us along the way.
+>
+> We're just getting started.
+>
+> https://www.globenewswire.com/news-release/2026/12/07/3416374/0/en/a-security-acquires-kritt-to-bolster-security-research-protecting-enterprises-from-weaponized-ai.html
+
+**Links in post:** https://www.globenewswire.com/news-release/2026/12/07/3416374/0/en/a-security-acquires-kritt-to-bolster-security-research-protecting-enterprises-from-weaponized-ai.html
+
+
+### Post — @0xriptide — 2026-12-20 18:00 UTC (2026-12-20 19:00 WAT)
+
+- URL: https://x.com/0xriptide/status/2134710627587567963
+- Metrics (at fetch): bookmark 0, impression 210, like 1, quote 0, reply 0, retweet 0
+
+> @ControlZ_1337 @Kritt_AI Nice work gents
 
 
 ---

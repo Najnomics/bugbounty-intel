@@ -1,11 +1,49 @@
 # @deadrosesxyz — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 89
-- Conversations/threads: 76
+- Posts in this file: 91
+- Conversations/threads: 78
 - Oldest post captured: 2023-03-14
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Reply · @windhustler not necessarily abandoning it, but definitely postponing it with like 10-15 years lol
+
+
+**Context — post being replied to:**
+
+#### Parent post — @windhustler — 2026-12-19 15:12 UTC (2026-12-19 16:12 WAT)
+
+- URL: https://x.com/windhustler/status/2134305905118233077
+- Metrics (at fetch): bookmark 0, impression 993, like 5, quote 0, reply 1, retweet 0
+
+> @deadrosesxyz are you abandoning the “die with zero philosophy”?
+
+
+### Post — @deadrosesxyz — 2026-12-19 15:17 UTC (2026-12-19 16:17 WAT)
+
+- URL: https://x.com/deadrosesxyz/status/2134307124473946134
+- Metrics (at fetch): bookmark 0, impression 930, like 14, quote 0, reply 1, retweet 0
+
+> @windhustler not necessarily abandoning it, but definitely postponing it with like 10-15 years lol
+
+
+---
+
+## 2026-12-19 · Post · this year was the first one that was worse than the one before. the world changed a lot, and my assu
+
+
+### Post — @deadrosesxyz — 2026-12-19 15:04 UTC (2026-12-19 16:04 WAT)
+
+- URL: https://x.com/deadrosesxyz/status/2134303972600996043
+- Metrics (at fetch): bookmark 52, impression 9959, like 284, quote 3, reply 11, retweet 14
+
+> this year was the first one that was worse than the one before. the world changed a lot, and my assumptions of how safe and robust my job and salary are turned out to be very wrong. in a sense, the music stopped.
+>
+> on the bright side, it helped me realize how many bad financial
 
 
 ---

@@ -1,11 +1,39 @@
 # @naresh_1337 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 117
-- Conversations/threads: 72
+- Posts in this file: 118
+- Conversations/threads: 73
 - Oldest post captured: 2026-05-22
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Post · @W3B_AI_SR @immunefi 👌
+
+
+Tags (automatic): Platform: Immunefi
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @W3B_AI_SR — 2026-12-19 02:42 UTC (2026-12-19 03:42 WAT)
+
+- URL: https://x.com/W3B_AI_SR/status/2134117163598553322
+- Metrics (at fetch): bookmark 3, impression 986, like 28, quote 0, reply 1, retweet 0
+
+> I just found a confirmed bug on @immunefi #immunefitribe https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=3&programType=audit-competition&studio=1
+
+**Links in post:** https://immunefi.com/s/ss/?severity=critical&status=confirmed&gifId=3&programType=audit-competition&studio=1
+
+
+### Post — @naresh_1337 — 2026-12-19 06:26 UTC (2026-12-19 07:26 WAT)
+
+- URL: https://x.com/naresh_1337/status/2134173605235724517
+- Metrics (at fetch): bookmark 0, impression 31, like 1, quote 0, reply 0, retweet 0
+
+> @W3B_AI_SR @immunefi 👌
 
 
 ---

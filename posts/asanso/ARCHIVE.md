@@ -1,11 +1,56 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 228
-- Conversations/threads: 203
+- Posts in this file: 231
+- Conversations/threads: 206
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Reply · @kaepora This result is totally original instead . First  instantiation of https://t.co/yuLTXLRQZM
+
+
+### Post — @asanso — 2026-12-20 20:40 UTC (2026-12-20 21:40 WAT)
+
+- URL: https://x.com/asanso/status/2134750690568482989
+- Metrics (at fetch): bookmark 0, impression 97, like 1, quote 0, reply 0, retweet 0
+
+> @kaepora This result is totally original instead . First  instantiation of https://t.co/yuLTXLRQZM
+
+
+---
+
+## 2026-12-20 · Post · https://t.co/0Bcu1tojxa
+
+
+### Post — @asanso — 2026-12-20 10:12 UTC (2026-12-20 11:12 WAT)
+
+- URL: https://x.com/asanso/status/2134592872762737133
+- Metrics (at fetch): bookmark 0, impression 297, like 3, quote 0, reply 1, retweet 0
+
+> https://t.co/0Bcu1tojxa
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ-Y5o3X0AAqfan.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-20 · Post · Progress https://t.co/RP4viS6jJB
+
+
+### Post — @asanso — 2026-12-20 09:05 UTC (2026-12-20 10:05 WAT)
+
+- URL: https://x.com/asanso/status/2134575927158046737
+- Metrics (at fetch): bookmark 0, impression 895, like 18, quote 0, reply 3, retweet 0
+
+> Progress https://t.co/RP4viS6jJB
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ-JfVMW8AAYKd9.jpg — no alt text provided by author
 
 
 ---

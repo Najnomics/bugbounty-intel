@@ -1,6 +1,6 @@
 # @krishnsec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 221
 - Conversations/threads: 211
@@ -2228,9 +2228,9 @@ Tags (automatic): Platform: Bugcrowd
 
 **Quoted post (full text):**
 
-    #### Quoted post — @4592195181 — 2024-05-10 17:49 UTC (2024-05-10 18:49 WAT)
+    #### Quoted post — @h4x0r_dz — 2024-05-10 17:49 UTC (2024-05-10 18:49 WAT)
     
-    - URL: https://x.com/4592195181/status/1788989719117763043
+    - URL: https://x.com/h4x0r_dz/status/1788989719117763043
     - Metrics (at fetch): not returned
     
     > RECON IS A SCAM 

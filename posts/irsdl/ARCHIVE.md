@@ -1,11 +1,119 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 695
-- Conversations/threads: 596
+- Posts in this file: 698
+- Conversations/threads: 599
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Post · Does this mean while adversaries have access to all these other capable models including Chinese one
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @2118413905093607424 — 2026-12-19 02:49 UTC (2026-12-19 03:49 WAT)
+
+- URL: https://x.com/2118413905093607424/status/2134118897267728668
+- Metrics (at fetch): bookmark 14662, impression 16203071, like 11467, quote 7522, reply 9201, retweet 1816
+
+> We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+>
+> Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+>
+> I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+>
+> In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+>
+> If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+>
+> To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+>
+> Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+>
+> In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+>
+> I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research
+
+**Links in post:** https://www.anthropic.com/news/expanding-safeguards-ai-research
+
+
+### Post — @irsdl — 2026-12-19 12:10 UTC (2026-12-19 13:10 WAT)
+
+- URL: https://x.com/irsdl/status/2134260020392955912
+- Metrics (at fetch): bookmark 0, impression 121, like 1, quote 0, reply 0, retweet 0
+
+> Does this mean while adversaries have access to all these other capable models including Chinese ones that we are not allowed to use at work, you are limiting us further so we cannot defend ourselves? You need to make it easier for legitimate companies to also be able to have this capability.
+
+
+---
+
+## 2026-12-19 · Post · @0xTib3rius you bad
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @0xTib3rius — 2026-12-19 00:11 UTC (2026-12-19 01:11 WAT)
+
+- URL: https://x.com/0xTib3rius/status/2134079174012776686
+- Metrics (at fetch): bookmark 61, impression 45759, like 769, quote 3, reply 68, retweet 18
+
+> Wow I just triggered Opus 4.6's cybersecurity guardrails for the first time ever.
+>
+> It's over.
+
+
+### Post — @irsdl — 2026-12-19 11:44 UTC (2026-12-19 12:44 WAT)
+
+- URL: https://x.com/irsdl/status/2134253593624789496
+- Metrics (at fetch): bookmark 0, impression 353, like 1, quote 0, reply 0, retweet 0
+
+> @0xTib3rius you bad
+
+
+---
+
+## 2026-12-19 · Post · @WebSecAcademy https://x.com/irsdl/status/2133894785631191054 https://twitter.com/irsdl/status/21338
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @WebSecAcademy — 2026-12-19 11:00 UTC (2026-12-19 12:00 WAT)
+
+- URL: https://x.com/WebSecAcademy/status/2134242368136118664
+- Metrics (at fetch): bookmark 1, impression 3489, like 25, quote 0, reply 1, retweet 1
+
+> Lab 11 of 12 is open. Your goal: change the email address of frosty.
+> #Swigmas
+> https://portswigger.net/burp/swigmas [pic.x.com/cy3RlCilfT]
+
+**Media:**
+- media `16_2134242359441317888` (details not returned by the API)
+
+**Links in post:** https://portswigger.net/burp/swigmas
+
+
+### Post — @irsdl — 2026-12-19 11:40 UTC (2026-12-19 12:40 WAT)
+
+- URL: https://x.com/irsdl/status/2134252596340670794
+- Metrics (at fetch): bookmark 0, impression 284, like 1, quote 0, reply 0, retweet 0
+
+> @WebSecAcademy https://x.com/irsdl/status/2133894785631191054 https://twitter.com/irsdl/status/2133894785631191054
+
+**Links in post:** https://x.com/irsdl/status/2133894785631191054, https://twitter.com/irsdl/status/2133894785631191054
+
+**Quoted post (full text):**
+
+    #### Quoted post — @irsdl — 2026-12-18 11:58 UTC (2026-12-18 12:58 WAT)
+    
+    - URL: https://x.com/irsdl/status/2133894785631191054
+    - Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 0, retweet 0
+    
+    > @PortSwigger It has been broken for me since day 1 of this challenge (using US as the region). Burp AT cannot even connect to its server. I am not the only one so you probably know that already. I have tried with 2 different licenses I have and both were the same.
+    
 
 
 ---
@@ -1058,9 +1166,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — conversation root by another account:**
 
-#### Root post — @2915572024 — 2026-12-10 10:24 UTC (2026-12-10 11:24 WAT)
+#### Root post — @vysecurity — 2026-12-10 10:24 UTC (2026-12-10 11:24 WAT)
 
-- URL: https://x.com/2915572024/status/2130971839115767900
+- URL: https://x.com/vysecurity/status/2130971839115767900
 - Metrics (at fetch): bookmark 6, impression 5131, like 29, quote 0, reply 4, retweet 5
 
 > Sad times MDSec's research all went offline?

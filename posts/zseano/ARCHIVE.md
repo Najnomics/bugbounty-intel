@@ -1,6 +1,6 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 439
 - Conversations/threads: 381
@@ -3393,9 +3393,9 @@ Tags (automatic): Platform: HackerOne
 
 **Quoted post (full text):**
 
-    #### Quoted post — @4592195181 — 2021-12-11 01:06 UTC (2021-12-11 02:06 WAT)
+    #### Quoted post — @h4x0r_dz — 2021-12-11 01:06 UTC (2021-12-11 02:06 WAT)
     
-    - URL: https://x.com/4592195181/status/1469473617134206977
+    - URL: https://x.com/h4x0r_dz/status/1469473617134206977
     - Metrics (at fetch): bookmark 7, impression 0, like 92, quote 2, reply 2, retweet 9
     
     > The real &amp; Great bug bounty programs👇👇 https://t.co/bwja2ouOyL

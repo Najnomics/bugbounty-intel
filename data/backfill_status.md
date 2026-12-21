@@ -2,6 +2,9 @@
 
 Updated 2026-12-20 07:05 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
 
+- **2026-12-21 update:** `@mikio815` (`tl_mikio815`) timeline backfill **COMPLETED** (+366 new watched posts / 415 raw across 15 pages, reaching `2024-08-30`, `done: true`).
+
+
 | Handle | Before (d427256) | Now | Oldest captured |
 |---|---|---|---|
 | @Cyfrin | – | 0 | – |

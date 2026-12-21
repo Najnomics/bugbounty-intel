@@ -1,11 +1,38 @@
 # @kankodu — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 169
-- Conversations/threads: 82
+- Posts in this file: 170
+- Conversations/threads: 83
 - Oldest post captured: 2022-07-26
-- Newest post captured: 2026-11-18
+- Newest post captured: 2026-12-20
+
+
+---
+
+## 2026-12-20 · Post · The root cause was the same as that of the bug I found three years ago. We shouldn't be making the s
+
+
+### Post — @kankodu — 2026-12-20 08:22 UTC (2026-12-20 09:22 WAT)
+
+- URL: https://x.com/kankodu/status/2134565118860218377
+- Metrics (at fetch): bookmark 21, impression 3217, like 45, quote 1, reply 0, retweet 1
+
+> The root cause was the same as that of the bug I found three years ago. We shouldn't be making the same mistakes again.
+>
+> https://t.co/GyHNvME4wb https://t.co/BAQLTP4xE0
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1636413005331152896 — 2026-12-19 13:53 UTC (2026-12-19 14:53 WAT)
+    
+    - URL: https://x.com/1636413005331152896/status/2134286122305925238
+    - Metrics (at fetch): bookmark 44, impression 50692, like 211, quote 25, reply 93, retweet 27
+    
+    > EVAA Main Pool incident — December 19: what happened
+    >
+    > On December 19, between 04:07 and 05:30 UTC, EVAA's Main Pool was exploited. About 796,299 USDT, 494,071 TON and small amounts of other assets were borrowed out — roughly $1.21M in total. The Main Pool was paused at 06:51 UTC,
+    
 
 
 ---
@@ -2224,7 +2251,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
 ### Post — @kankodu — 2023-06-16 22:26 UTC (2023-06-16 23:26 WAT)
 
 - URL: https://x.com/kankodu/status/1669833829203476480
-- Metrics (at fetch): not returned
+- Metrics (at fetch): bookmark 241, impression 57952, like 338, quote 4, reply 8, repost 61
 
 > On April 28th, I discovered a bug in Silo Finance's codebase. It was swiftly rectified, with the project awarding me $100k. Here's a detailed thread on the thought process that led to the bug's discovery.
 >

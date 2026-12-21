@@ -1,11 +1,62 @@
 # @lavados — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-19 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 96
-- Conversations/threads: 85
+- Posts in this file: 98
+- Conversations/threads: 87
 - Oldest post captured: 2014-06-13
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-19
+
+
+---
+
+## 2026-12-19 · Reply · @angealbertini @isec_tugraz @tugraz @tugraz_csbme Nothing new for you I think ;)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @26000458 — 2026-12-19 08:22 UTC (2026-12-19 09:22 WAT)
+
+- URL: https://x.com/26000458/status/2134202600266297576
+- Metrics (at fetch): bookmark 0, impression 209, like 1, quote 0, reply 1, retweet 0
+
+> @lavados @isec_tugraz @tugraz @tugraz_csbme Any new funky files ?!
+
+
+### Post — @lavados — 2026-12-19 08:49 UTC (2026-12-19 09:49 WAT)
+
+- URL: https://x.com/lavados/status/2134209441796952243
+- Metrics (at fetch): bookmark 0, impression 64, like 0, quote 0, reply 0, retweet 0
+
+> @angealbertini @isec_tugraz @tugraz @tugraz_csbme Nothing new for you I think ;)
+>
+> I only extended the previous one by a little bit.
+>
+> It's here for now: https://t.co/mxnKdEfqzj
+>
+> Not sure all clues are sufficient to find through it. Overall it should be 31 times opening/extracting a file to go through the full story ;)
+
+
+---
+
+## 2026-12-19 · Post · Our @isec_tugraz Christmas lecture 🎄
+
+
+### Post — @lavados — 2026-12-19 08:20 UTC (2026-12-19 09:20 WAT)
+
+- URL: https://x.com/lavados/status/2134202253657379125
+- Metrics (at fetch): bookmark 0, impression 643, like 9, quote 0, reply 1, retweet 1
+
+> Our @isec_tugraz Christmas lecture 🎄
+>
+> Live demos of unpatched vulnerabilities and zero-days, magic tricks, 2026 in security and our biggest polyglot yet! :)
+>
+> Thanks to Sudheendra Raghav Neela for organizing!
+>
+> @tugraz @tugraz_csbme #ChristmasLecture #CyberSecurity #TUGraz https://t.co/T16TNO3thI
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HZ41Ts8WwAAWlpq.jpg — alt text: "Four photos from the ISEC Christmas lecture. A presenter in a foil hat wonders "will the demo work?" A Santa-hatted speaker holds a microphone beside a laptop marked "unpatched". A projected inbox has the note "135MB .jpg.exe from Horst Bischof? Let's open it 😇". Below, two presenters in foil hats demonstrate with laptops."
 
 
 ---
