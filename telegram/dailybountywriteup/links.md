@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13308**
+Total distinct URLs: **13318**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13314,3 +13314,13 @@ Total distinct URLs: **13308**
 | [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | Server-Side Includes (SSI) Injection | https://samadhanshimple.medium.com/server-side-includes-ssi-injection-a-complete-guide-to-understanding-testing-and-preventing-it-427dfee2dfff |
 | [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | From Vulnerability Discovery to Responsible Disclosure | https://medium.com/@reblinecybersec/from-vulnerability-discovery-to-responsible-disclosure-13df3aa9e97b |
 | [15055](https://t.me/dailybountywriteup/15055) | 2026-12-20 10:42:01 | OWASP Top 10 Explained With Real Attack Examples Every Tester Should Know | https://nitingavhane.medium.com/owasp-top-10-explained-with-real-attack-examples-every-tester-should-know-88571586d4e0 |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | Facebook Authorization Bug | https://masimshahzad.medium.com/facebook-authorization-bug-30k-invisible-page-posts-543dedfa8d57 |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | Facebook Privilege Escalation | https://masimshahzad.medium.com/facebook-privilege-escalation-8k-ads-manager-roles-074022953d97 |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | The Delete Button Was Gone. The API Still Deleted the Resource. | https://medium.com/@psaibtech/the-delete-button-was-gone-the-api-still-deleted-the-resource-d92433421331 |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | I Scanned 26 Bug Bounty Programs in One Day. Here’s What Actually Pays. | https://medium.com/@kaizhou_sec/i-scanned-26-bug-bounty-programs-in-one-day-heres-what-actually-pays-cf04b9620fdc |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | Part 5 – GPS Security | https://medium.com/bug-bounty-hunting-a-comprehensive-guide-in/part-5-gps-security-how-autonomous-drones-know-where-they-are-and-how-navigation-can-be-bd5747ba66fb |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | I Built an Autonomous AI Pentesting Engine — Then Saw Someone Else Had the Same Idea | https://hunter-55.medium.com/i-built-an-autonomous-ai-pentesting-engine-then-saw-someone-else-had-the-same-idea-470bbecd6be1 |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | XXE Injection Explained | https://medium.com/@majid.404.pk/xxe-injection-explained-exploiting-xxe-using-external-entities-to-retrieve-files-portswigger-lab-34539faf31cc |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | The redirect parameter ran JavaScript | https://medium.com/@devanshpatel930/the-redirect-parameter-ran-javascript-046a511b7e1a |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | One Endpoint, Two Bypasses | https://mohammedtayyarat.medium.com/one-endpoint-two-bypasses-how-a-leaked-otp-let-me-reset-passwords-and-fake-email-verification-f347f37b5716 |
+| [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | How I Discovered an Unauthenticated Router Administration Vulnerability via SSH Authentication… | https://mr4bugs.medium.com/how-i-discovered-an-unauthenticated-router-administration-vulnerability-via-ssh-authentication-3d6c666d28a7 |

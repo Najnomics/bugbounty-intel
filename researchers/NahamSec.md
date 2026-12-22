@@ -55,3 +55,7 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 
 ## 2026-12-11 run additions
 - CTBB podcast on XSS, SSRF and feeding Claude all his reports ([post](../posts/NahamSec/2026-12-10-2131153949508198556.md); YouTube transcript not fetched).
+
+## 2026-12-22 run additions
+
+- **SSRF methodology ($500k+ lifetime bounties, $100k Facebook SSRF):** Published consolidated SSRF methodology video covering real findings, recon signals, and filter bypasses. Verbatim: [`posts/NahamSec/2026-12-21-2135012415968272561.md`](../posts/NahamSec/2026-12-21-2135012415968272561.md) · https://x.com/NahamSec/status/2135012415968272561.

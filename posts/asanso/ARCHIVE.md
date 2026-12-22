@@ -1,11 +1,62 @@
 # @asanso — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 231
-- Conversations/threads: 206
+- Posts in this file: 233
+- Conversations/threads: 208
 - Oldest post captured: 2011-01-30
-- Newest post captured: 2026-12-20
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @giacomozucco Giacomo, I can understand your skepticism about quantum computing (you’re the physicis
+
+
+**Context — post being replied to:**
+
+#### Parent post — @giacomozucco — 2026-12-21 08:03 UTC (2026-12-21 09:03 WAT)
+
+- URL: https://x.com/giacomozucco/status/2134922585393840544
+- Metrics (at fetch): bookmark 15, impression 7987, like 198, quote 4, reply 11, retweet 37
+
+> (Notice how it glows) https://t.co/Ipgvp8XXOI https://t.co/fblNhbJD2J
+
+**Media:**
+- media `3_2134922541605003264` (details not returned by the API)
+
+**Quoted post** 2134597736939004315: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @asanso — 2026-12-21 10:06 UTC (2026-12-21 11:06 WAT)
+
+- URL: https://x.com/asanso/status/2134953736548254127
+- Metrics (at fetch): bookmark 0, impression 429, like 8, quote 0, reply 1, retweet 0
+
+> @giacomozucco Giacomo, I can understand your skepticism about quantum computing (you’re the physicist, after all), but I find it kind of weird that you’d deny the evidence that a classical algorithm can break elliptic-curve cryptography.
+
+
+---
+
+## 2026-12-21 · Reply · @mauro_aligned Eating beans :)
+
+
+**Context — post being replied to:**
+
+#### Parent post — @mauro_aligned — 2026-12-20 23:32 UTC (2026-12-21 00:32 WAT)
+
+- URL: https://x.com/mauro_aligned/status/2134794127178883342
+- Metrics (at fetch): bookmark 0, impression 58, like 1, quote 0, reply 1, retweet 0
+
+> @asanso Antonio what kind of ritual are you doing with wood, fire and pot
+
+
+### Post — @asanso — 2026-12-21 07:30 UTC (2026-12-21 08:30 WAT)
+
+- URL: https://x.com/asanso/status/2134914471483097323
+- Metrics (at fetch): bookmark 0, impression 38, like 1, quote 0, reply 0, retweet 0
+
+> @mauro_aligned Eating beans :)
 
 
 ---

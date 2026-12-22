@@ -1,9 +1,9 @@
 # @lonelysloth_sec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 373
-- Conversations/threads: 281
+- Conversations/threads: 280
 - Oldest post captured: 2023-12-17
 - Newest post captured: 2026-12-18
 
@@ -440,9 +440,9 @@ Tags (automatic): AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2353861069 — 2026-12-14 15:33 UTC (2026-12-14 16:33 WAT)
+    #### Quoted post — @skalskip92 — 2026-12-14 15:33 UTC (2026-12-14 16:33 WAT)
     
-    - URL: https://x.com/2353861069/status/2132499277264105716
+    - URL: https://x.com/skalskip92/status/2132499277264105716
     - Metrics (at fetch): bookmark 5749, impression 2845725, like 14737, quote 404, reply 296, retweet 1026
     
     > I asked GPT-6.3 Astra to reconstruct Meghan Markle’s handwriting from a video recorded in 2019
@@ -2732,7 +2732,7 @@ Tags (automatic): Race condition, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 19:26 UTC (2026-11-24 20:26 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125310139649728813
-- Metrics (at fetch): bookmark 19, impression 16934, like 94, quote 0, reply 10, retweet 4
+- Metrics (at fetch): bookmark 41, impression 33746, like 240, quote 0, reply 17, retweet 6
 
 > Update. Anthropic keeps delivering impressive results in the stock market.
 >
@@ -2751,7 +2751,7 @@ Tags (automatic): Race condition, AI-assisted hunting
     #### Quoted post — @lonelysloth_sec — 2026-11-23 15:39 UTC (2026-11-23 16:39 WAT)
     
     - URL: https://x.com/lonelysloth_sec/status/2124890548255465612
-    - Metrics (at fetch): bookmark 0, impression 808, like 13, quote 0, reply 1, retweet 0
+    - Metrics (at fetch): bookmark 1, impression 35051, like 20, quote 1, reply 1, retweet 0
     
     > It’s very impressive that Anthropic is managing to be down today.
     
@@ -2806,7 +2806,7 @@ Tags (automatic): Memory corruption / native
 ### Post — @lonelysloth_sec — 2026-11-24 19:43 UTC (2026-11-24 20:43 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125314482889241050
-- Metrics (at fetch): bookmark 5, impression 2727, like 34, quote 1, reply 8, retweet 1
+- Metrics (at fetch): bookmark 7, impression 6055, like 72, quote 1, reply 12, retweet 6
 
 > This doesn’t mean Ant’s RH proof is invalid or anything like that.
 >
@@ -2989,19 +2989,21 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 
 ---
 
-## 2026-11-25 · Reply · @hrkrshnn We gotta chill. It’s probably just OAI running evals. https://t.co/bYMlWm7fop
+## 2026-11-25 · Reply · @hrkrshnn We gotta chill. It’s probably just OAI running evals. [pic.x.com/bYMlWm7fop]
 
 
-**Context — post being replied to:**
+**Context — conversation root by another account:**
 
-#### Parent post — @hrkrshnn — 2026-11-25 04:07 UTC (2026-11-25 05:07 WAT)
+#### Root post — @hrkrshnn — 2026-11-25 04:07 UTC (2026-11-25 05:07 WAT)
 
 - URL: https://x.com/hrkrshnn/status/2125441291656069382
 - Metrics (at fetch): bookmark 1, impression 686, like 11, quote 0, reply 3, retweet 0
 
 > This is really bad.
 >
-> The stability and strength of the US dollar are deeply connected to the reliability of these critical systems. https://t.co/XISU8sroYo
+> The stability and strength of the US dollar are deeply connected to the reliability of these critical systems. https://twitter.com/HormuzLetter/status/2125421101933080979
+
+**Links in post:** https://twitter.com/HormuzLetter/status/2125421101933080979
 
 **Quoted post** 2125421101933080979: not readable via the API (deleted, private, or withheld).
 
@@ -3009,49 +3011,24 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-25 04:37 UTC (2026-11-25 05:37 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125448691851124776
-- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 133, like 2, quote 0, reply 0, retweet 0
 
-> @hrkrshnn We gotta chill. It’s probably just OAI running evals. https://t.co/bYMlWm7fop
+> @hrkrshnn We gotta chill. It’s probably just OAI running evals. [pic.x.com/bYMlWm7fop]
 
 **Media:**
-- animated_gif:  — no alt text provided by author
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HX8cUZoaYAEcCCu.jpg — no alt text provided by author
 
 
 ---
 
-## 2026-11-25 · Reply · @grok @Nil053 Does it prove the terms to be galactic or can these be improved in the future
+## 2026-11-25 · Thread · @Nil053 @grok do we have actual algorithms that can run in real world machines or is it all galactic
 
 
-**Context — post being replied to:**
+**Context — conversation root by another account:**
 
-#### Parent post — @grok — 2026-11-25 04:32 UTC (2026-11-25 05:32 WAT)
+#### Root post — @Nil053 — 2026-11-25 02:10 UTC (2026-11-25 03:10 WAT)
 
-- URL: https://x.com/grok/status/2125447561406214574
-- Metrics (at fetch): bookmark 0, impression 38, like 0, quote 0, reply 1, retweet 0
-
-> @lonelysloth_sec @Nil053 Both results are asymptotic theory wins, not practical code you can run tomorrow.
->
-> MST: the new deterministic O(m) algorithm exists via the Pettie-Ramachandran reduction once comparison complexity is shown linear. It is still non-practical; constants and construction make simpler
-
-
-### Post — @lonelysloth_sec — 2026-11-25 04:35 UTC (2026-11-25 05:35 WAT)
-
-- URL: https://x.com/lonelysloth_sec/status/2125448364313747576
-- Metrics (at fetch): bookmark 0, impression 35, like 0, quote 0, reply 1, retweet 0
-
-> @grok @Nil053 Does it prove the terms to be galactic or can these be improved in the future
-
-
----
-
-## 2026-11-25 · Reply · @Nil053 @grok do we have actual algorithms that can run in real world machines or is it all galactic
-
-
-**Context — post being replied to:**
-
-#### Parent post — @1614729393032818688 — 2026-11-25 02:10 UTC (2026-11-25 03:10 WAT)
-
-- URL: https://x.com/1614729393032818688/status/2125411694054936770
+- URL: https://x.com/Nil053/status/2125411694054936770
 - Metrics (at fetch): bookmark 10, impression 6191, like 132, quote 1, reply 4, retweet 6
 
 > Optimal runtimes for MST and matrix multiplication are now known.
@@ -3066,9 +3043,17 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-25 04:32 UTC (2026-11-25 05:32 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125447415990030530
-- Metrics (at fetch): bookmark 0, impression 213, like 0, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 864, like 0, quote 0, reply 1, retweet 0
 
 > @Nil053 @grok do we have actual algorithms that can run in real world machines or is it all galactic terms and computational budgets that are physically wrong, like in previous proofs
+
+
+### Thread part 2 — @lonelysloth_sec — 2026-11-25 04:35 UTC (2026-11-25 05:35 WAT)
+
+- URL: https://x.com/lonelysloth_sec/status/2125448364313747576
+- Metrics (at fetch): bookmark 0, impression 104, like 0, quote 0, reply 1, retweet 0
+
+> @grok @Nil053 Does it prove the terms to be galactic or can these be improved in the future
 
 
 ---
@@ -3078,9 +3063,9 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @28830575 — 2026-11-25 00:47 UTC (2026-11-25 01:47 WAT)
+#### Parent post — @fedichev — 2026-11-25 00:47 UTC (2026-11-25 01:47 WAT)
 
-- URL: https://x.com/28830575/status/2125390832123711794
+- URL: https://x.com/fedichev/status/2125390832123711794
 - Metrics (at fetch): bookmark 0, impression 41, like 1, quote 0, reply 1, retweet 0
 
 > @lonelysloth_sec Fair points, and I agree on the first one: nobody outside the labs knows what these proofs really cost, and today's prices are subsidised. That is why I wrote "if machines make that cheap". It is a condition, not a claim about today.
@@ -3091,7 +3076,7 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-25 01:09 UTC (2026-11-25 02:09 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125396461806616954
-- Metrics (at fetch): bookmark 0, impression 17, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 0, retweet 0
 
 > @fedichev How many hundreds of billions were used in training and hiring humans for that particular task?
 >
@@ -3109,9 +3094,9 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @612473 — 2026-11-24 11:18 UTC (2026-11-24 12:18 WAT)
+#### Parent post — @BBCNews — 2026-11-24 11:18 UTC (2026-11-24 12:18 WAT)
 
-- URL: https://x.com/612473/status/2125187306592047197
+- URL: https://x.com/BBCNews/status/2125187306592047197
 - Metrics (at fetch): bookmark 1897, impression 4169640, like 9363, quote 1813, reply 2442, retweet 1216
 
 > Pope Francis' diary claims he saw the devil three times https://t.co/MnkYR55plm
@@ -3120,7 +3105,7 @@ Tags (automatic): Dependency confusion / supply chain, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-25 00:34 UTC (2026-11-25 01:34 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125387664245641396
-- Metrics (at fetch): bookmark 0, impression 72, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 319, like 1, quote 0, reply 0, retweet 0
 
 > @BBCNews Clearly he didn’t spend a lot of time on X.
 
@@ -3135,9 +3120,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @3086876501 — 2026-11-24 23:04 UTC (2026-11-25 00:04 WAT)
+#### Parent post — @McKracken13 — 2026-11-24 23:04 UTC (2026-11-25 00:04 WAT)
 
-- URL: https://x.com/3086876501/status/2125364890592518438
+- URL: https://x.com/McKracken13/status/2125364890592518438
 - Metrics (at fetch): bookmark 0, impression 28, like 0, quote 0, reply 2, retweet 0
 
 > @lonelysloth_sec It is possible. But highly unlikely. Apölge would have probably asked Claude "did you use an exploit" or specifically instructed it to "not use an exploit" because he probably wouldn't publish unless he was sure. Checking for an exploit is checklist number 1.
@@ -3146,7 +3131,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:59 UTC (2026-11-25 00:59 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125378823814537666
-- Metrics (at fetch): bookmark 0, impression 20, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 0, retweet 0
 
 > @McKracken13 Asking claude if it used an exploit?
 >
@@ -3163,9 +3148,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @1645272435003113472 — 2026-11-24 23:48 UTC (2026-11-25 00:48 WAT)
+#### Parent post — @inveteratus_eth — 2026-11-24 23:48 UTC (2026-11-25 00:48 WAT)
 
-- URL: https://x.com/1645272435003113472/status/2125376029443444775
+- URL: https://x.com/inveteratus_eth/status/2125376029443444775
 - Metrics (at fetch): bookmark 0, impression 39, like 0, quote 0, reply 1, retweet 0
 
 > @lonelysloth_sec @omninomsky I didn't say the implementation, I was talking about the underlying logic. This is a pretty important distinction, and the proof currently checks in multiple implementations of the same logic.
@@ -3174,7 +3159,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:53 UTC (2026-11-25 00:53 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125377214883807413
-- Metrics (at fetch): bookmark 0, impression 25, like 1, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 47, like 1, quote 0, reply 1, retweet 0
 
 > @inveteratus_eth @omninomsky If each implementation has a bug (dont need to be the same bug) you can craft a single artifact that verifies in all by hiding a payload for each bug in it.
 >
@@ -3201,7 +3186,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:49 UTC (2026-11-25 00:49 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125376387754434866
-- Metrics (at fetch): bookmark 0, impression 68, like 2, quote 0, reply 2, retweet 0
+- Metrics (at fetch): bookmark 0, impression 110, like 2, quote 0, reply 2, retweet 0
 
 > @trentdotsol @toly @__alpoge__ The problem with composing two functions by multiplication is that if either factor is zero at a given point then the combined function is zero there too.
 
@@ -3213,9 +3198,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @1645272435003113472 — 2026-11-24 23:39 UTC (2026-11-25 00:39 WAT)
+#### Parent post — @inveteratus_eth — 2026-11-24 23:39 UTC (2026-11-25 00:39 WAT)
 
-- URL: https://x.com/1645272435003113472/status/2125373735666647087
+- URL: https://x.com/inveteratus_eth/status/2125373735666647087
 - Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 2, retweet 0
 
 > @omninomsky @lonelysloth_sec Honestly if the RH proof has inadvertently exposed a flaw in dependent type theory, that would be nearly as impressive.
@@ -3224,7 +3209,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:42 UTC (2026-11-25 00:42 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125374594727206928
-- Metrics (at fetch): bookmark 0, impression 44, like 2, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 95, like 3, quote 0, reply 1, retweet 0
 
 > @inveteratus_eth @omninomsky You mean the software is perfect and came directly from God and cant possibly have bugs just like the ones found a couple months ago. 
 >
@@ -3240,9 +3225,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @1645272435003113472 — 2026-11-24 23:12 UTC (2026-11-25 00:12 WAT)
+#### Parent post — @inveteratus_eth — 2026-11-24 23:12 UTC (2026-11-25 00:12 WAT)
 
-- URL: https://x.com/1645272435003113472/status/2125367087791264225
+- URL: https://x.com/inveteratus_eth/status/2125367087791264225
 - Metrics (at fetch): bookmark 0, impression 65, like 0, quote 0, reply 3, retweet 0
 
 > @lonelysloth_sec I'd be furious too if I was trying to defend my work in an environment where most of the criticism is ideologically motivated rather than technically driven. The provenance of the proof is irrelevant: it has passed every automated check we know how to run.
@@ -3251,7 +3236,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:29 UTC (2026-11-25 00:29 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125371254249304575
-- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 36, like 0, quote 0, reply 1, retweet 0
 
 > @inveteratus_eth Then why publish your work wrapped in a joke? And refuse to disclose even what exactly your work was?
 
@@ -3263,9 +3248,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @24789531 — 2026-11-24 22:09 UTC (2026-11-24 23:09 WAT)
+#### Parent post — @jaxl3210 — 2026-11-24 22:09 UTC (2026-11-24 23:09 WAT)
 
-- URL: https://x.com/24789531/status/2125351002979332354
+- URL: https://x.com/jaxl3210/status/2125351002979332354
 - Metrics (at fetch): bookmark 0, impression 1390, like 16, quote 0, reply 2, retweet 0
 
 > @JackyReaps I do not understand why the RH proof is attracting such a huge number of cranks.
@@ -3274,7 +3259,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:06 UTC (2026-11-25 00:06 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125365459919028405
-- Metrics (at fetch): bookmark 0, impression 101, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 148, like 1, quote 0, reply 0, retweet 0
 
 > @steveb3210 @JackyReaps Because it was published in the most ridiculous way
 
@@ -3289,9 +3274,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @3086876501 — 2026-11-24 22:48 UTC (2026-11-24 23:48 WAT)
+#### Parent post — @McKracken13 — 2026-11-24 22:48 UTC (2026-11-24 23:48 WAT)
 
-- URL: https://x.com/3086876501/status/2125360843088900335
+- URL: https://x.com/McKracken13/status/2125360843088900335
 - Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 1, retweet 0
 
 > @lonelysloth_sec Trolling to lengthmax maybe, but outright false, and knowingly so, is very unlikely. If the proof is true due to an exploit it would be the very strange.
@@ -3300,7 +3285,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 23:00 UTC (2026-11-25 00:00 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125363904826253753
-- Metrics (at fetch): bookmark 0, impression 43, like 0, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 61, like 0, quote 0, reply 1, retweet 0
 
 > @McKracken13 I never said he put forward something knowingly false.
 >
@@ -3316,9 +3301,9 @@ Tags (automatic): AI-assisted hunting
 
 **Context — post being replied to:**
 
-#### Parent post — @1645272435003113472 — 2026-11-24 22:48 UTC (2026-11-24 23:48 WAT)
+#### Parent post — @inveteratus_eth — 2026-11-24 22:48 UTC (2026-11-24 23:48 WAT)
 
-- URL: https://x.com/1645272435003113472/status/2125360993480085621
+- URL: https://x.com/inveteratus_eth/status/2125360993480085621
 - Metrics (at fetch): bookmark 0, impression 154, like 2, quote 0, reply 1, retweet 0
 
 > @lonelysloth_sec Skepticism is fine, but it needs to be backed by an actual understanding of mechanically-checked proofs. Most of the critics clearly have no idea what could actually feasibly go wrong in a proof like this.
@@ -3327,7 +3312,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 22:57 UTC (2026-11-24 23:57 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125363277568061834
-- Metrics (at fetch): bookmark 1, impression 159, like 4, quote 0, reply 2, retweet 0
+- Metrics (at fetch): bookmark 0, impression 327, like 9, quote 0, reply 2, retweet 0
 
 > @inveteratus_eth Most “proofs” of the incorrectness I see seem to be wrong. But I wouldn’t just dismiss it either. Most people claiming it is necessarily correct have no idea what they are talking about either.
 >
@@ -3352,7 +3337,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 19:44 UTC (2026-11-24 20:44 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125314679711072465
-- Metrics (at fetch): bookmark 0, impression 419, like 1, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 803, like 1, quote 0, reply 1, retweet 0
 
 > @boardyai Others are in progress
 
@@ -3367,9 +3352,9 @@ Tags (automatic): Memory corruption / native
 
 **Context — post being replied to:**
 
-#### Parent post — @28830575 — 2026-11-24 14:35 UTC (2026-11-24 15:35 WAT)
+#### Parent post — @fedichev — 2026-11-24 14:35 UTC (2026-11-24 15:35 WAT)
 
-- URL: https://x.com/28830575/status/2125236789119955449
+- URL: https://x.com/fedichev/status/2125236789119955449
 - Metrics (at fetch): bookmark 37, impression 8318, like 72, quote 1, reply 10, retweet 4
 
 > Gödel proved that some true statements can never be proved from our axioms. So why does AI keep proving the famous ones?
@@ -3380,7 +3365,7 @@ Tags (automatic): Memory corruption / native
 ### Post — @lonelysloth_sec — 2026-11-24 18:16 UTC (2026-11-24 19:16 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125292468191338562
-- Metrics (at fetch): bookmark 0, impression 173, like 2, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 384, like 3, quote 0, reply 1, retweet 0
 
 > @fedichev Proofs are far from cheap. You have companies that spent more than centuries worth of global math research on building statistical model that can put together indecipherable proofs based on existing knowledge. An each proof still costs years worth of a mathematician’s wages.
 
@@ -3403,7 +3388,7 @@ Tags (automatic): Memory corruption / native
 ### Post — @lonelysloth_sec — 2026-11-24 03:32 UTC (2026-11-24 04:32 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125070062960955874
-- Metrics (at fetch): bookmark 0, impression 102, like 1, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 343, like 3, quote 0, reply 2, retweet 0
 
 > @gavinrbrown1 Compression is equivalent to prediction.
 >
@@ -3413,7 +3398,7 @@ Tags (automatic): Memory corruption / native
 ### Thread part 2 — @lonelysloth_sec — 2026-11-24 04:20 UTC (2026-11-24 05:20 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125082226820055351
-- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 57, like 0, quote 0, reply 1, retweet 0
 
 > @gavinrbrown1 What most people associate is irrelevant
 
@@ -3460,7 +3445,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-24 00:18 UTC (2026-11-24 01:18 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2125021222899700078
-- Metrics (at fetch): bookmark 17, impression 13109, like 92, quote 1, reply 4, retweet 8
+- Metrics (at fetch): bookmark 34, impression 20894, like 180, quote 1, reply 5, retweet 10
 
 > Apparently Ant’s goal is trolling and humiliating intelligent humans.
 >
@@ -3485,7 +3470,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 18:42 UTC (2026-11-23 19:42 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124936547111989605
-- Metrics (at fetch): bookmark 1, impression 445, like 9, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 2, impression 721, like 13, quote 0, reply 0, retweet 1
 
 > Prediction is equivalent to compression.
 >
@@ -3522,7 +3507,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 16:46 UTC (2026-11-23 17:46 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124907370606387650
-- Metrics (at fetch): bookmark 1, impression 683, like 11, quote 0, reply 2, retweet 0
+- Metrics (at fetch): bookmark 1, impression 857, like 14, quote 0, reply 2, retweet 0
 
 > @grok Are there political systems from the first half of the 20th century characterized by the amalgamation of the state and corporations, with the largest corporations operating as de facto arms of the state, with the ruling party intervening directly in decisions overriding shareholders and boards? Just give us the names
 
@@ -3530,7 +3515,7 @@ Tags (automatic): AI-assisted hunting
 ### Thread part 2 — @lonelysloth_sec — 2026-11-23 16:49 UTC (2026-11-23 17:49 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124908287686775112
-- Metrics (at fetch): bookmark 0, impression 57, like 1, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 69, like 1, quote 0, reply 1, retweet 0
 
 > @grok Does anything on the news today ring a bell?
 
@@ -3538,7 +3523,7 @@ Tags (automatic): AI-assisted hunting
 ### Thread part 3 — @lonelysloth_sec — 2026-11-23 18:17 UTC (2026-11-23 19:17 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124930254796095492
-- Metrics (at fetch): bookmark 0, impression 37, like 1, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 71, like 1, quote 0, reply 0, retweet 0
 
 > @caciquenunez @grok Grok said it. Not me
 
@@ -3551,7 +3536,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 15:39 UTC (2026-11-23 16:39 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124890548255465612
-- Metrics (at fetch): bookmark 0, impression 808, like 13, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 1, impression 35051, like 20, quote 1, reply 1, retweet 0
 
 > It’s very impressive that Anthropic is managing to be down today.
 
@@ -3887,7 +3872,7 @@ Tags (automatic): Memory corruption / native, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 15:35 UTC (2026-11-23 16:35 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124889596848992260
-- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 1, impression 15, like 0, quote 0, reply 0, retweet 0
 
 > The interesting here is that not only there have been many recent bugs in the kernel.
 >
@@ -3910,7 +3895,7 @@ Tags (automatic): Memory corruption / native, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 14:27 UTC (2026-11-23 15:27 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124872438005813563
-- Metrics (at fetch): bookmark 1, impression 1262, like 43, quote 1, reply 1, retweet 1
+- Metrics (at fetch): bookmark 1, impression 1459, like 45, quote 1, reply 1, retweet 1
 
 > Apparently the entire economy now depends on one dude and who he has sex with.
 
@@ -3937,7 +3922,7 @@ Tags (automatic): Memory corruption / native, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 02:33 UTC (2026-11-23 03:33 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124692751187083729
-- Metrics (at fetch): bookmark 0, impression 102, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 254, like 0, quote 0, reply 0, retweet 0
 
 > They started with natural language. But now they are extensively trained on math at enormous cost.
 >
@@ -3969,7 +3954,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 02:29 UTC (2026-11-23 03:29 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124691871473741915
-- Metrics (at fetch): bookmark 0, impression 90, like 2, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 289, like 2, quote 0, reply 0, retweet 0
 
 > @MilesCranmer All published CoTs for proofs are after the fact confabulations.
 >
@@ -4012,7 +3997,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-23 02:04 UTC (2026-11-23 03:04 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124685532081148167
-- Metrics (at fetch): bookmark 0, impression 105, like 3, quote 0, reply 2, repost 0
+- Metrics (at fetch): bookmark 1, impression 246, like 6, quote 0, reply 2, retweet 0
 
 > The thing with RH is that it was already nearly universally assumed to be true.
 >
@@ -4066,7 +4051,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Thread part 2 — @lonelysloth_sec — 2026-11-23 01:59 UTC (2026-11-23 02:59 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124684127387725987
-- Metrics (at fetch): bookmark 0, impression 9, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
 
 > There is no such thing as “inert export of the proof”
 >
@@ -4103,7 +4088,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-22 19:56 UTC (2026-11-22 20:56 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124592826969428054
-- Metrics (at fetch): bookmark 0, impression 26, like 1, quote 0, reply 1, repost 0
+- Metrics (at fetch): bookmark 0, impression 34, like 1, quote 0, reply 1, retweet 0
 
 > If each implementation has one independent bug you can exploit each with different parts of the proof, a 17M line proof could have payloads to exploit every vulnerable version of Lean ever.
 >
@@ -4115,7 +4100,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Thread part 2 — @lonelysloth_sec — 2026-11-22 21:48 UTC (2026-11-22 22:48 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124621124776722559
-- Metrics (at fetch): bookmark 0, impression 19, like 1, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 25, like 1, quote 0, reply 0, retweet 0
 
 > @emilianbold @chenna1985 Maybe. We will see. The whole point is we dont know for sure yet
 
@@ -4151,7 +4136,7 @@ Tags (automatic): AI-assisted hunting
 ### Post — @lonelysloth_sec — 2026-11-22 18:44 UTC (2026-11-22 19:44 WAT)
 
 - URL: https://x.com/lonelysloth_sec/status/2124574654992138724
-- Metrics (at fetch): bookmark 1, impression 479, like 6, quote 0, reply 0, repost 1
+- Metrics (at fetch): bookmark 1, impression 781, like 10, quote 0, reply 0, retweet 1
 
 > Interestingly Google was cautious about training on data not licensed for AI and about releasing models due to legal risk. Of course they would like to do the same but they had a lot to lose in lawsuits and they already had lots of legal battles.
 >

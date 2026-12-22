@@ -1,11 +1,43 @@
 # @galnagli — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 337
-- Conversations/threads: 236
+- Posts in this file: 338
+- Conversations/threads: 237
 - Oldest post captured: 2020-07-24
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · wiz https://twitter.com/wizkhalifa/status/2135084272927322318
+
+
+### Post — @galnagli — 2026-12-21 22:15 UTC (2026-12-21 23:15 WAT)
+
+- URL: https://x.com/galnagli/status/2135137148697301300
+- Metrics (at fetch): bookmark 3, impression 5057, like 68, quote 1, reply 9, retweet 2
+
+> wiz https://twitter.com/wizkhalifa/status/2135084272927322318
+
+**Links in post:** https://twitter.com/wizkhalifa/status/2135084272927322318
+
+**Quoted post (full text):**
+
+    #### Quoted post — @20322929 — 2026-12-21 18:45 UTC (2026-12-21 19:45 WAT)
+    
+    - URL: https://x.com/20322929/status/2135084272927322318
+    - Metrics (at fetch): bookmark 458, impression 673367, like 3792, quote 38, reply 121, retweet 228
+    
+    > There’s a company called Wiz. I’m also called Wiz. They do runtime security. I do run time. Wiz for Runtime. 🏃@wiz_io [pic.x.com/4V0SnyeEO6]
+    
+    **Media:**
+    - media `13_2135081252688666624` (details not returned by the API)
+    - media `3_2135081252642590720` (details not returned by the API)
+    - media `3_2135081252650979328` (details not returned by the API)
+    - media `3_2135081252634177536` (details not returned by the API)
+    - media `3_2135081252629942272` (details not returned by the API)
+    
 
 
 ---
@@ -615,9 +647,9 @@ Tags (automatic): AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2029271146445848578 — 2026-11-23 18:05 UTC (2026-11-23 19:05 WAT)
+    #### Quoted post — @MTSlive — 2026-11-23 18:05 UTC (2026-11-23 19:05 WAT)
     
-    - URL: https://x.com/2029271146445848578/status/2124927216664338728
+    - URL: https://x.com/MTSlive/status/2124927216664338728
     - Metrics (at fetch): bookmark 11, impression 22890, like 67, quote 8, reply 4, retweet 7
     
     > THE RETURN OF THE KING https://x.com/i/broadcasts/2EmYRbrPYamAXv

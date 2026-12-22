@@ -1,11 +1,41 @@
 # @0xriptide — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 247
-- Conversations/threads: 237
+- Posts in this file: 254
+- Conversations/threads: 244
 - Oldest post captured: 2014-07-21
-- Newest post captured: 2026-12-20
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @yzilabs @proofoftalk @ellazhang516 @ellazhang516 dm'd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @yzilabs — 2026-12-18 14:32 UTC (2026-12-18 15:32 WAT)
+
+- URL: https://x.com/yzilabs/status/2133933513246412973
+- Metrics (at fetch): bookmark 3, impression 18684, like 53, quote 1, reply 13, retweet 6
+
+> At @proofoftalk Abu Dhabi, @ellazhang516 highlighted the areas of AI cybersecurity we're watching closely.
+>
+> → AI as a security tool: analyzing institutional workflows, automating smart contract audits and simulating potential attacks or security incidents.
+>
+> → Security for AI https://t.co/Phq54jBfOa
+
+**Media:**
+- media `13_2133879373036228608` (details not returned by the API)
+
+
+### Post — @0xriptide — 2026-12-21 11:58 UTC (2026-12-21 12:58 WAT)
+
+- URL: https://x.com/0xriptide/status/2134981957943779553
+- Metrics (at fetch): bookmark 0, impression 23, like 0, quote 0, reply 0, retweet 0
+
+> @yzilabs @proofoftalk @ellazhang516 @ellazhang516 dm'd
 
 
 ---
@@ -42,7 +72,7 @@ _Generated 2026-12-21 from the X API (full-archive search + timeline). Every pos
 ### Post — @0xriptide — 2026-12-20 18:00 UTC (2026-12-20 19:00 WAT)
 
 - URL: https://x.com/0xriptide/status/2134710627587567963
-- Metrics (at fetch): bookmark 0, impression 210, like 1, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 278, like 1, quote 0, reply 0, retweet 0
 
 > @ControlZ_1337 @Kritt_AI Nice work gents
 
@@ -76,7 +106,7 @@ _Generated 2026-12-21 from the X API (full-archive search + timeline). Every pos
 ### Post — @0xriptide — 2026-12-18 09:10 UTC (2026-12-18 10:10 WAT)
 
 - URL: https://x.com/0xriptide/status/2133852438822060274
-- Metrics (at fetch): bookmark 0, impression 382, like 4, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 431, like 4, quote 0, reply 0, retweet 0
 
 > @banteg based
 
@@ -92,7 +122,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-17 10:23 UTC (2026-12-17 11:23 WAT)
 
 - URL: https://x.com/0xriptide/status/2133508347961671751
-- Metrics (at fetch): bookmark 19, impression 3125, like 80, quote 0, reply 10, retweet 3
+- Metrics (at fetch): bookmark 22, impression 3760, like 95, quote 0, reply 12, retweet 3
 
 > I recall bountyhunting on multiple targets with different exploit ideas, but then often having more ideas than time to actually investigate each new lead I would create
 >
@@ -110,7 +140,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Thread part 2 — @0xriptide — 2026-12-17 13:31 UTC (2026-12-17 14:31 WAT)
 
 - URL: https://x.com/0xriptide/status/2133555587434598714
-- Metrics (at fetch): bookmark 0, impression 56, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 92, like 0, quote 0, reply 0, retweet 0
 
 > @0xmonkeyz great point
 
@@ -118,7 +148,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Thread part 3 — @0xriptide — 2026-12-17 14:50 UTC (2026-12-17 15:50 WAT)
 
 - URL: https://x.com/0xriptide/status/2133575603832209492
-- Metrics (at fetch): bookmark 0, impression 70, like 0, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 96, like 0, quote 0, reply 1, retweet 0
 
 > @TheBlockChainer that is where human expertise comes in
 
@@ -126,7 +156,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Thread part 4 — @0xriptide — 2026-12-18 07:48 UTC (2026-12-18 08:48 WAT)
 
 - URL: https://x.com/0xriptide/status/2133831846945534100
-- Metrics (at fetch): bookmark 0, impression 31, like 0, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 32, like 0, quote 0, reply 1, retweet 0
 
 > @TheBlockChainer i take notes, but time to hunt manually is limited now unfortunately
 
@@ -149,7 +179,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-16 11:37 UTC (2026-12-16 12:37 WAT)
 
 - URL: https://x.com/0xriptide/status/2133164512576475209
-- Metrics (at fetch): bookmark 0, impression 21, like 1, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 26, like 1, quote 0, reply 0, retweet 0
 
 > @caciquenunez lmao
 
@@ -175,7 +205,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-16 11:19 UTC (2026-12-16 12:19 WAT)
 
 - URL: https://x.com/0xriptide/status/2133160102240584167
-- Metrics (at fetch): bookmark 0, impression 29, like 0, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 34, like 0, quote 0, reply 1, retweet 0
 
 > @caciquenunez is your shoulder still in one piece?? 💪
 
@@ -198,7 +228,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-16 09:54 UTC (2026-12-16 10:54 WAT)
 
 - URL: https://x.com/0xriptide/status/2133138791103971735
-- Metrics (at fetch): bookmark 0, impression 103, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 121, like 0, quote 0, reply 0, retweet 0
 
 > @zigtur you can out push any of these anons ser
 
@@ -211,7 +241,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-16 09:49 UTC (2026-12-16 10:49 WAT)
 
 - URL: https://x.com/0xriptide/status/2133137490085314844
-- Metrics (at fetch): bookmark 3, impression 1884, like 33, quote 0, reply 2, retweet 0
+- Metrics (at fetch): bookmark 3, impression 2167, like 38, quote 0, reply 2, retweet 0
 
 > takes 20 seconds
 >
@@ -241,7 +271,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-09 10:42 UTC (2026-12-09 11:42 WAT)
 
 - URL: https://x.com/0xriptide/status/2130614008201806241
-- Metrics (at fetch): bookmark 1, impression 1977, like 35, quote 0, reply 1, repost 0
+- Metrics (at fetch): bookmark 1, impression 2286, like 41, quote 0, reply 2, retweet 0
 
 > At Blackhat London infiltrating the non-web3 world of security
 
@@ -254,7 +284,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-09 09:07 UTC (2026-12-09 10:07 WAT)
 
 - URL: https://x.com/0xriptide/status/2130590133954961825
-- Metrics (at fetch): bookmark 1, impression 2276, like 24, quote 1, reply 0, repost 2
+- Metrics (at fetch): bookmark 1, impression 3183, like 33, quote 1, reply 0, retweet 5
 
 > Never accept censorship
 >
@@ -295,17 +325,144 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 
 ---
 
+## 2026-12-04 · Reply · @NelsonRodMar if you insist on the vegetarian path
+
+
+**Context — post being replied to:**
+
+#### Parent post — @NelsonRodMar — 2026-12-04 11:06 UTC (2026-12-04 12:06 WAT)
+
+- URL: https://x.com/NelsonRodMar/status/2128808222261940654
+- Metrics (at fetch): bookmark 0, impression 596, like 2, quote 0, reply 4, retweet 0
+
+> Am I still the only retard here having a weight training chart looking like this, with now 6/7 days of weight sessions and the last day is running.  But who is :
+> -vegetarian
+> -not taking creatine
+> -not taking bcaa
+> -not taking peptides https://t.co/WfDTKeSYia
+
+**Media:**
+- media `3_2128806636089196544` (details not returned by the API)
+
+
+### Post — @0xriptide — 2026-12-04 12:10 UTC (2026-12-04 13:10 WAT)
+
+- URL: https://x.com/0xriptide/status/2128824144951394581
+- Metrics (at fetch): bookmark 0, impression 344, like 3, quote 0, reply 1, retweet 0
+
+> @NelsonRodMar if you insist on the vegetarian path
+>
+> pro tip is to dump this garbage and just eat eggs for a complete protein
+
+
+---
+
+## 2026-12-04 · Reply · @k_tr4n @matteocollina @k_tr4n we found another angle on the brotli find. might be good to compare n
+
+
+**Context — post being replied to:**
+
+#### Parent post — @k_tr4n — 2026-10-24 15:54 UTC (2026-10-24 16:54 WAT)
+
+- URL: https://x.com/k_tr4n/status/2114022644295360809
+- Metrics (at fetch): bookmark 0, impression 275, like 8, quote 0, reply 1, retweet 0
+
+> Huge thanks to @matteocollina and the Node.js team for the incredibly swift response and collaboration. Really appreciate the work you do to keep everyone safe! 🙏 https://t.co/UsabRB05U7
+
+**Quoted post** 2113825620903723289: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @0xriptide — 2026-12-04 09:20 UTC (2026-12-04 10:20 WAT)
+
+- URL: https://x.com/0xriptide/status/2128781353764139299
+- Metrics (at fetch): bookmark 0, impression 25, like 0, quote 0, reply 0, retweet 0
+
+> @k_tr4n @matteocollina @k_tr4n we found another angle on the brotli find. might be good to compare notes
+
+
+---
+
+## 2026-12-02 · Reply · @cmichelio same crowd sold their openclaw mac minis and moved to shenzhen
+
+
+**Context — post being replied to:**
+
+#### Parent post — @cmichelio — 2026-12-02 11:31 UTC (2026-12-02 12:31 WAT)
+
+- URL: https://x.com/cmichelio/status/2128089602280046609
+- Metrics (at fetch): bookmark 26, impression 11985, like 148, quote 2, reply 25, repost 2
+
+> what are all these "I moved to Shenzhen to create a hardware startup" bros actually building? they're so vague about it and all you see are travel vlogs. are these just the bali digital nomads that pivoted to hardware?
+>
+> genuinely curious about actual products
+
+
+### Post — @0xriptide — 2026-12-02 12:05 UTC (2026-12-02 13:05 WAT)
+
+- URL: https://x.com/0xriptide/status/2128098319952122282
+- Metrics (at fetch): bookmark 0, impression 1147, like 18, quote 0, reply 0, retweet 0
+
+> @cmichelio same crowd sold their openclaw mac minis and moved to shenzhen
+
+
+---
+
 ## 2026-12-02 · Post · ahh another beautiful day in cybersecurity
 
 
 ### Post — @0xriptide — 2026-12-02 08:49 UTC (2026-12-02 09:49 WAT)
 
 - URL: https://x.com/0xriptide/status/2128048977312661869
-- Metrics (at fetch): bookmark 3, impression 2097, like 65, quote 0, reply 8, repost 2
+- Metrics (at fetch): bookmark 3, impression 2137, like 65, quote 0, reply 8, retweet 2
 
 > ahh another beautiful day in cybersecurity
 >
 > stay optimistic
+
+
+---
+
+## 2026-12-01 · Reply · @asymmetric_re AR is always a great team to deal with
+
+
+**Context — post being replied to:**
+
+#### Parent post — @asymmetric_re — 2026-12-01 17:52 UTC (2026-12-01 18:52 WAT)
+
+- URL: https://x.com/asymmetric_re/status/2127823084925391068
+- Metrics (at fetch): bookmark 12, impression 4492, like 60, quote 0, reply 1, repost 2
+
+> Glad to support Wormhole’s new self-hosted bug bounty. It’s great to see more programs giving researchers a direct line to the team. https://twitter.com/wormhole/status/2127786244554068240
+
+**Links in post:** https://twitter.com/wormhole/status/2127786244554068240
+
+**Quoted post (full text):**
+
+    #### Quoted post — @1417845872436547587 — 2026-12-01 15:25 UTC (2026-12-01 16:25 WAT)
+    
+    - URL: https://x.com/1417845872436547587/status/2127786244554068240
+    - Metrics (at fetch): bookmark 372, impression 64230, like 447, quote 16, reply 39, repost 35
+    
+    > 1/ The Wormhole Bug Bounty is now live on our own platform.
+    >
+    > Every report goes straight to the engineers who build and fix Wormhole. No middleman.
+    >
+    > Submit: https://bounty.wormhole.com
+    >
+    > More Details: https://wormhole.com/blog/introducing-the-wormhole-bug-bounty-program
+    >
+    > Terms: https://bounty.wormhole.com/terms.html
+    
+    **Links in post:** https://bounty.wormhole.com, https://wormhole.com/blog/introducing-the-wormhole-bug-bounty-program, https://bounty.wormhole.com/terms.html
+    
+
+
+### Post — @0xriptide — 2026-12-01 18:26 UTC (2026-12-01 19:26 WAT)
+
+- URL: https://x.com/0xriptide/status/2127831756867084534
+- Metrics (at fetch): bookmark 0, impression 186, like 7, quote 0, reply 2, retweet 0
+
+> @asymmetric_re AR is always a great team to deal with
 
 
 ---
@@ -316,7 +473,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-12-01 10:55 UTC (2026-12-01 11:55 WAT)
 
 - URL: https://x.com/0xriptide/status/2127718309441200207
-- Metrics (at fetch): bookmark 8, impression 3887, like 30, quote 0, reply 3, repost 1
+- Metrics (at fetch): bookmark 8, impression 3923, like 30, quote 0, reply 3, retweet 1
 
 > if anyone tells you stims have no side effects
 >
@@ -348,7 +505,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-11-30 20:27 UTC (2026-11-30 21:27 WAT)
 
 - URL: https://x.com/0xriptide/status/2127499750358278480
-- Metrics (at fetch): bookmark 3, impression 1221, like 15, quote 0, reply 1, repost 0
+- Metrics (at fetch): bookmark 3, impression 1247, like 15, quote 0, reply 1, retweet 0
 
 > Many reasons why I would not use Arc
 >
@@ -373,6 +530,67 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 
 ---
 
+## 2026-11-30 · Reply · @MikeSilagadze You are in a challenging spot because you have this token.
+
+
+**Context — post being replied to:**
+
+#### Parent post — @MikeSilagadze — 2026-11-30 17:36 UTC (2026-11-30 18:36 WAT)
+
+- URL: https://x.com/MikeSilagadze/status/2127456839134843119
+- Metrics (at fetch): bookmark 8, impression 21548, like 159, quote 7, reply 40, retweet 3
+
+> Timeline went from "buybacks are retarded" to "buybacks are the only value accrual."
+>
+> Both extremes obviously wrong. 
+>
+> A project funneling all $ into buybacks is effectively saying they have no better investment use case.
+>
+> How many growth companies do share buybacks?
+>
+> More soon.
+
+
+### Post — @0xriptide — 2026-11-30 20:08 UTC (2026-11-30 21:08 WAT)
+
+- URL: https://x.com/0xriptide/status/2127495124989194381
+- Metrics (at fetch): bookmark 0, impression 1109, like 8, quote 0, reply 1, retweet 0
+
+> @MikeSilagadze You are in a challenging spot because you have this token.
+>
+> Normally ofc st your stage you reinvest capital into opex/capex but you have this token circulating and now you need to find a way not to nuke it.
+>
+> The most obvious to me is to tie token holder revenue capture to fee
+
+
+---
+
+## 2026-11-28 · Reply · @rauchg @_pi0_ we are finally leaving the age of bloatware and back to optimization maxxing
+
+
+**Context — post being replied to:**
+
+#### Parent post — @rauchg — 2026-11-27 20:41 UTC (2026-11-27 21:41 WAT)
+
+- URL: https://x.com/rauchg/status/2126416223592473046
+- Metrics (at fetch): bookmark 6499, impression 615742, like 7904, quote 215, reply 364, retweet 690
+
+> https://t.co/YtMHvZXTZu is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it's… fast!? https://t.co/gJLbYVyG1t
+
+**Media:**
+- media `13_2126415323046019072` (details not returned by the API)
+
+
+### Post — @0xriptide — 2026-11-28 05:49 UTC (2026-11-28 06:49 WAT)
+
+- URL: https://x.com/0xriptide/status/2126554027051942237
+- Metrics (at fetch): bookmark 0, impression 232, like 2, quote 0, reply 0, retweet 0
+
+> @rauchg @_pi0_ we are finally leaving the age of bloatware and back to optimization maxxing
+
+
+---
+
 ## 2026-11-26 · Reply · @Lighter_xyz tradeoff is 300ms delay to let premium trade against u
 
 
@@ -391,7 +609,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-11-26 06:23 UTC (2026-11-26 07:23 WAT)
 
 - URL: https://x.com/0xriptide/status/2125837825958425020
-- Metrics (at fetch): bookmark 0, impression 153, like 3, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 178, like 3, quote 0, reply 0, retweet 0
 
 > @Lighter_xyz tradeoff is 300ms delay to let premium trade against u
 
@@ -416,7 +634,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-11-25 07:26 UTC (2026-11-25 08:26 WAT)
 
 - URL: https://x.com/0xriptide/status/2125491282516607006
-- Metrics (at fetch): bookmark 0, impression 152, like 3, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 165, like 3, quote 0, reply 0, retweet 0
 
 > @CiaraNightingal Glengarry Glen Ross
 >
@@ -447,7 +665,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-11-25 07:20 UTC (2026-11-25 08:20 WAT)
 
 - URL: https://x.com/0xriptide/status/2125489818591199343
-- Metrics (at fetch): bookmark 0, impression 105, like 2, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 116, like 2, quote 0, reply 0, retweet 0
 
 > @StErMi @aave @Montyly shocked this didn't happen sooner tbh 
 >
@@ -462,7 +680,7 @@ Tags (automatic): Blockchain / L1-L2 / bridge, AI-assisted hunting
 ### Post — @0xriptide — 2026-11-24 16:00 UTC (2026-11-24 17:00 WAT)
 
 - URL: https://x.com/0xriptide/status/2125258193299222959
-- Metrics (at fetch): bookmark 2, impression 965, like 26, quote 0, reply 0, retweet 5
+- Metrics (at fetch): bookmark 4, impression 1325, like 41, quote 0, reply 1, retweet 7
 
 > let's go web3 sec community toss in a few coins and give SEAL some love https://twitter.com/i/status/2125240487720153171
 

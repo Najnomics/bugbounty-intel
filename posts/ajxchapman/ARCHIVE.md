@@ -1,6 +1,6 @@
 # @ajxchapman — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 297
 - Conversations/threads: 202
@@ -2399,9 +2399,9 @@ Tags (automatic): SSRF
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2470499646 — 2023-03-20 17:45 UTC (2023-03-20 18:45 WAT)
+    #### Quoted post — @TalBeerySec — 2023-03-20 17:45 UTC (2023-03-20 18:45 WAT)
     
-    - URL: https://x.com/2470499646/status/1637872940568944653
+    - URL: https://x.com/TalBeerySec/status/1637872940568944653
     - Metrics (at fetch): not returned
     
     > Yikes!

@@ -1,11 +1,40 @@
 # @krishnsec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 221
-- Conversations/threads: 211
+- Posts in this file: 222
+- Conversations/threads: 212
 - Oldest post captured: 2021-08-17
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @Rockpratapsingh https://t.co/Oq5VxGfoIf
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Rockpratapsingh — 2026-12-21 15:13 UTC (2026-12-21 16:13 WAT)
+
+- URL: https://x.com/Rockpratapsingh/status/2135030949452861480
+- Metrics (at fetch): bookmark 6, impression 1586, like 44, quote 0, reply 3, retweet 0
+
+> Congrats bro 🥳
+> I am Currently holding #1 with GOAT @krishnsec  😊😄 https://t.co/0PRHRxLkxU
+
+**Quoted post** 2134861916157981064: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @krishnsec — 2026-12-21 15:41 UTC (2026-12-21 16:41 WAT)
+
+- URL: https://x.com/krishnsec/status/2135037829701116119
+- Metrics (at fetch): bookmark 0, impression 171, like 4, quote 0, reply 0, retweet 0
+
+> @Rockpratapsingh https://t.co/Oq5VxGfoIf
+
+**Media:**
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HaEtlb1aUAANEvw.jpg — no alt text provided by author
 
 
 ---

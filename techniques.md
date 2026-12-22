@@ -2,9 +2,17 @@
 
 High-level methodology, recon tips, and bug patterns pulled from the public sources in this repo. Each item is linked to its source. This is a workflow aid, not an exploit guide: reproduction steps and payloads stay in the original writeups.
 
-Last updated: 21 December 2026 (Africa/Lagos).
+Last updated: 22 December 2026 (Africa/Lagos).
 
 ---
+
+## 22 December 2026 (new)
+
+- **Multi-client L1/L2 differential consensus & FFI boundary audits (Zcash Zebra, $975K):** Differential-test node implementations for lossy sighash flag casts, stale precomputed signature digests reused across FFI boundaries, missing `SIGHASH_SINGLE` output-index bounds checks, and coinbase/P2SH sigop under/overcounting. Sources: [posts/osec_io/2026-12-21-2135065241658818802.md](posts/osec_io/2026-12-21-2135065241658818802.md), [writeups/osec_io/zcash-consensus-bugs.md](writeups/osec_io/zcash-consensus-bugs.md).
+- **Parameter-concatenation MAC/signature collisions:** On payment callbacks, webhooks, and signed APIs hashing plain concatenated `k1 + v1 + k2 + v2` without length-prefixing or unambiguous delimiters, shift characters between adjacent parameter values/names to tamper amounts/fields while keeping the signed preimage identical (Smart2Pay H1 #1295844, Critical). Sources: [posts/0xacb/2026-12-21-2134993112053223895.md](posts/0xacb/2026-12-21-2134993112053223895.md), [writeups/0xacb/h1-1295844-smart2pay-signature-concatenation.md](writeups/0xacb/h1-1295844-smart2pay-signature-concatenation.md).
+- **Auth & proxy boundary bypasses (H1 2026-12-21 disclosures):** Audit (a) shared cryptographic signing keys reused across password-reset and login tokens without domain separation (H1 #2146801, Critical), (b) trailing NUL-byte (`%00`) Basic-auth usernames that pass auth but skip 2FA lookups on WebDAV/OCS (H1 #4139495), and (c) HTTP `CONNECT` tunnel pool reuse across different custom `Proxy-Authorization` headers (H1 #4336400).
+- **Cross-model review, deterministic gates & full-policy enforcement (`bbhunt`):** Pair a cheaper secondary reviewer model behind the primary hunter (~4/10 shaky claims caught) plus deterministic floors and recorded live traffic (>1/3 FP cut); pass full 30k+ char bug bounty policies verbatim with proxy-level scope enforcement rather than summaries that drop buried exclusions. Sources: [posts/mdp_sec/2026-12-21-2135106783664283936.md](posts/mdp_sec/2026-12-21-2135106783664283936.md), [posts/mdp_sec/2026-12-22-2135168189998981460.md](posts/mdp_sec/2026-12-22-2135168189998981460.md), [posts/mdp_sec/2026-12-21-2134906729003429946.md](posts/mdp_sec/2026-12-21-2134906729003429946.md).
+- **Burp Hackvertor v2.2.71 & SSRF methodology:** Use Hackvertor Smart Paste (`CMD+ALT+P`) and Multi-encoder -> Intruder payload registration (`CMD+ALT+M`) for multi-layer encoding bypasses; pair with NahamSec's SSRF recon/bypass methodology. Sources: [posts/garethheyes/2026-12-21-2135072492708302876.md](posts/garethheyes/2026-12-21-2135072492708302876.md), [posts/garethheyes/2026-12-21-2135124436831322131.md](posts/garethheyes/2026-12-21-2135124436831322131.md), [posts/NahamSec/2026-12-21-2135012415968272561.md](posts/NahamSec/2026-12-21-2135012415968272561.md).
 
 ## 21 December 2026 (new)
 

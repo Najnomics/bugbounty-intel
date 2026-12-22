@@ -1,6 +1,6 @@
 # @WhiteHatMage — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 177
 - Conversations/threads: 135
@@ -674,9 +674,9 @@ Tags (automatic): Smart contract / DeFi, Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2489440172 — 2026-11-04 21:15 UTC (2026-11-04 22:15 WAT)
+    #### Quoted post — @jarredsumner — 2026-11-04 21:15 UTC (2026-11-04 22:15 WAT)
     
-    - URL: https://x.com/2489440172/status/2118089731481477243
+    - URL: https://x.com/jarredsumner/status/2118089731481477243
     - Metrics (at fetch): bookmark 553, impression 455144, like 2368, quote 253, reply 386, repost 100
     
     > What’s going to happen to open source?

@@ -1,11 +1,43 @@
 # @osec_io — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 395
-- Conversations/threads: 349
+- Posts in this file: 397
+- Conversations/threads: 350
 - Oldest post captured: 2022-02-09
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Thread · Our @Zcash research on Zebra earned $975,000 in bug bounties.
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @osec_io — 2026-12-21 17:29 UTC (2026-12-21 18:29 WAT)
+
+- URL: https://x.com/osec_io/status/2135065241658818802
+- Metrics (at fetch): bookmark 23, impression 3553, like 88, quote 1, reply 3, retweet 8
+
+> Our @Zcash research on Zebra earned $975,000 in bug bounties.
+>
+> The six issues we responsibly disclosed were patched by June and no longer affect the network. As client adoption has moved to Zakura, we’re proud to work with the Zakura team on securing the future of the network. [pic.x.com/Xj5lP9jL4k]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaFGhRRbYAAwplJ.png — no alt text provided by author
+
+
+### Thread part 2 — @osec_io — 2026-12-21 17:29 UTC (2026-12-21 18:29 WAT)
+
+- URL: https://x.com/osec_io/status/2135065255407759595
+- Metrics (at fetch): bookmark 2, impression 365, like 8, quote 0, reply 0, retweet 1
+
+> @gosasu1 Here’s our writeup ↓
+> https://osec.io/blog/zcash-consensus-bugs/
+
+**Links in post:** https://osec.io/blog/zcash-consensus-bugs/
 
 
 ---

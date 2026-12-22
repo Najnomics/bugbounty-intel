@@ -1,11 +1,34 @@
 # @infinitelogins — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 137
-- Conversations/threads: 129
+- Posts in this file: 138
+- Conversations/threads: 130
 - Oldest post captured: 2020-01-17
-- Newest post captured: 2026-12-11
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @dreyand_ @H4cktus @monkehack @BugBountyDEFCON @defcon LMAO
+
+
+**Context — post being replied to:**
+
+#### Parent post — @dreyand_ — 2026-12-21 20:34 UTC (2026-12-21 21:34 WAT)
+
+- URL: https://x.com/dreyand_/status/2135111660209615142
+- Metrics (at fetch): bookmark 0, impression 155, like 7, quote 0, reply 2, retweet 0
+
+> @H4cktus @monkehack @BugBountyDEFCON @defcon bypassing all these AI restrictions, but when are you bypassing VISA?
+
+
+### Post — @infinitelogins — 2026-12-21 21:12 UTC (2026-12-21 22:12 WAT)
+
+- URL: https://x.com/infinitelogins/status/2135121186770284734
+- Metrics (at fetch): bookmark 0, impression 60, like 3, quote 0, reply 0, retweet 0
+
+> @dreyand_ @H4cktus @monkehack @BugBountyDEFCON @defcon LMAO
 
 
 ---

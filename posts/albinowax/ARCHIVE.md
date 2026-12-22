@@ -1,11 +1,27 @@
 # @albinowax — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 354
-- Conversations/threads: 315
+- Posts in this file: 355
+- Conversations/threads: 316
 - Oldest post captured: 2011-03-08
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · Finding a crit doesn't give the same endorphin hit now AI is involved, but when you submit your repo
+
+
+Tags (automatic): AI-assisted hunting
+
+
+### Post — @albinowax — 2026-12-21 15:00 UTC (2026-12-21 16:00 WAT)
+
+- URL: https://x.com/albinowax/status/2135027521947394560
+- Metrics (at fetch): bookmark 16, impression 9469, like 263, quote 2, reply 12, retweet 8
+
+> Finding a crit doesn't give the same endorphin hit now AI is involved, but when you submit your report and 30 minutes later, the company takes the production website down... that still feels good.
 
 
 ---

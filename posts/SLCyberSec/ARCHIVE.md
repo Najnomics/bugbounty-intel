@@ -1,11 +1,29 @@
 # @SLCyberSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1256
-- Conversations/threads: 1130
+- Posts in this file: 1257
+- Conversations/threads: 1131
 - Oldest post captured: 2021-08-04
-- Newest post captured: 2026-12-16
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · Missed our "NSPM-19: How Federal Civilian Agencies should respond" webinar? Catch up with the webina
+
+
+### Post — @SLCyberSec — 2026-12-21 14:03 UTC (2026-12-21 15:03 WAT)
+
+- URL: https://x.com/SLCyberSec/status/2135013408856482005
+- Metrics (at fetch): bookmark 0, impression 107, like 0, quote 0, reply 0, retweet 0
+
+> Missed our "NSPM-19: How Federal Civilian Agencies should respond" webinar? Catch up with the webinar on-demand. https://eu1.hubs.ly/H0BS5Cq0 #NSPM19 #ExposureManagement #Webinar [pic.x.com/8Xi7tFdiFM]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaEXYC0XYAAO5Aj.jpg — no alt text provided by author
+
+**Links in post:** https://eu1.hubs.ly/H0BS5Cq0
 
 
 ---

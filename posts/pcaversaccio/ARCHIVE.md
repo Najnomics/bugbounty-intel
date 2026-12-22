@@ -1,6 +1,6 @@
 # @pcaversaccio — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 2311
 - Conversations/threads: 2219
@@ -38634,9 +38634,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2352666902 — 2022-10-10 19:11 UTC (2022-10-10 20:11 WAT)
+    #### Quoted post — @Laughing_Mantis — 2022-10-10 19:11 UTC (2022-10-10 20:11 WAT)
     
-    - URL: https://x.com/2352666902/status/1579550302172508161
+    - URL: https://x.com/Laughing_Mantis/status/1579550302172508161
     - Metrics (at fetch): bookmark 547, impression 0, like 2070, quote 241, reply 44, retweet 742
     
     > This will be a thread discussing  a real world breach involving a drone delivered exploit system that occurred this summer
@@ -45836,9 +45836,9 @@ Tags (automatic): Blockchain / L1-L2 / bridge
 
 **Quoted post (full text):**
 
-    #### Quoted post — @856155592578158592 — 2022-07-24 17:21 UTC (2022-07-24 18:21 WAT)
+    #### Quoted post — @Prathkum — 2022-07-24 17:21 UTC (2022-07-24 18:21 WAT)
     
-    - URL: https://x.com/856155592578158592/status/1551256256509202433
+    - URL: https://x.com/Prathkum/status/1551256256509202433
     - Metrics (at fetch): bookmark 569, impression 0, like 5335, quote 225, reply 232, retweet 972
     
     > Google launched a new programming language called Carbon. It’s an experimental successor to C++

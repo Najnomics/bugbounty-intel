@@ -1,9 +1,9 @@
 # @SuyashS91823422 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 143
-- Conversations/threads: 115
+- Posts in this file: 149
+- Conversations/threads: 121
 - Oldest post captured: 2021-10-06
 - Newest post captured: 2026-12-15
 
@@ -29,7 +29,7 @@ _Generated 2026-12-21 from the X API (full-archive search + timeline). Every pos
 ### Post — @SuyashS91823422 — 2026-12-15 16:20 UTC (2026-12-15 17:20 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2132873536394109161
-- Metrics (at fetch): bookmark 0, impression 51, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 81, like 0, quote 0, reply 0, retweet 0
 
 > @rgjny_ do we get good invites after this?
 
@@ -45,7 +45,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-12-15 16:18 UTC (2026-12-15 17:18 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2132872837660893289
-- Metrics (at fetch): bookmark 5, impression 2473, like 59, quote 0, reply 8, retweet 0
+- Metrics (at fetch): bookmark 10, impression 4942, like 100, quote 0, reply 9, retweet 0
 
 > @Bugcrowd @RelentlessT7 , Can you please review my submission Its been almost 3 weeks, no response 🥲
 >
@@ -57,7 +57,7 @@ Tags (automatic): Platform: Bugcrowd
 
 ---
 
-## 2026-12-12 · Post · @tabaahi_ Congratulations 🙌
+## 2026-12-12 · Reply · @tabaahi_ Congratulations 🙌
 
 
 **Context — conversation root by another account:**
@@ -65,7 +65,7 @@ Tags (automatic): Platform: Bugcrowd
 #### Root post — @tabaahi_ — 2026-12-12 10:18 UTC (2026-12-12 11:18 WAT)
 
 - URL: https://x.com/tabaahi_/status/2131695279959351318
-- Metrics (at fetch): not returned
+- Metrics (at fetch): bookmark 7, impression 7501, like 305, quote 0, reply 71, retweet 1
 
 > [pic.x.com/d8hp8lTv0P]
 
@@ -76,9 +76,125 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-12-12 10:46 UTC (2026-12-12 11:46 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2131702298116227323
-- Metrics (at fetch): not returned
+- Metrics (at fetch): bookmark 0, impression 260, like 1, quote 0, reply 0, retweet 0
 
 > @tabaahi_ Congratulations 🙌
+
+
+---
+
+## 2026-11-30 · Reply · @Abhnv8 @Bugcrowd Congratulations 🎊
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Abhnv8 — 2026-11-30 07:44 UTC (2026-11-30 08:44 WAT)
+
+- URL: https://x.com/Abhnv8/status/2127307660504813652
+- Metrics (at fetch): bookmark 8, impression 1773, like 59, quote 0, reply 4, retweet 1
+
+> top 13 globally and top 5 in india on @Bugcrowd rn :)
+> 61 reports and 505 points this month
+>
+> the more bugs i find the more i realise how much stuff i still don't know
+>
+> #BugBounty #CyberSecurity #Bugcrowd #HackerOne #AI https://t.co/GwueXgUKgL
+
+**Media:**
+- media `3_2127307425204330497` (details not returned by the API)
+- media `3_2127307436667363328` (details not returned by the API)
+
+
+### Post — @SuyashS91823422 — 2026-11-30 15:14 UTC (2026-11-30 16:14 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2127421138791973337
+- Metrics (at fetch): bookmark 0, impression 124, like 1, quote 0, reply 1, retweet 0
+
+> @Abhnv8 @Bugcrowd Congratulations 🎊
+
+
+---
+
+## 2026-11-30 · Reply · @cyberx00t @Bugcrowd about a month
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @cyberx00t — 2026-11-30 09:45 UTC (2026-11-30 10:45 WAT)
+
+- URL: https://x.com/cyberx00t/status/2127338124841980280
+- Metrics (at fetch): bookmark 0, impression 128, like 0, quote 0, reply 1, retweet 0
+
+> @SuyashS91823422 @Bugcrowd How much time it takes to receive bounty on average?
+
+
+### Post — @SuyashS91823422 — 2026-11-30 09:49 UTC (2026-11-30 10:49 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2127339121353851224
+- Metrics (at fetch): bookmark 0, impression 117, like 0, quote 0, reply 0, retweet 0
+
+> @cyberx00t @Bugcrowd about a month
+
+
+---
+
+## 2026-11-30 · Reply · @Cyber_Ritik @Bugcrowd Thanks
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Cyber_Ritik — 2026-11-30 06:20 UTC (2026-11-30 07:20 WAT)
+
+- URL: https://x.com/Cyber_Ritik/status/2127286693745287644
+- Metrics (at fetch): bookmark 0, impression 187, like 0, quote 0, reply 1, retweet 0
+
+> @SuyashS91823422 @Bugcrowd https://t.co/YOWa9kXeKW
+
+**Media:**
+- media `16_2127286688515055616` (details not returned by the API)
+
+
+### Post — @SuyashS91823422 — 2026-11-30 06:33 UTC (2026-11-30 07:33 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2127289851208987067
+- Metrics (at fetch): bookmark 0, impression 156, like 1, quote 0, reply 0, retweet 0
+
+> @Cyber_Ritik @Bugcrowd Thanks
+
+
+---
+
+## 2026-11-30 · Reply · @Abh1s3c @Bugcrowd Thanks ☺️
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Abh1s3c — 2026-11-30 05:55 UTC (2026-11-30 06:55 WAT)
+
+- URL: https://x.com/Abh1s3c/status/2127280231853830384
+- Metrics (at fetch): bookmark 0, impression 145, like 0, quote 0, reply 1, retweet 0
+
+> @SuyashS91823422 @Bugcrowd congrats bro!
+
+
+### Post — @SuyashS91823422 — 2026-11-30 05:57 UTC (2026-11-30 06:57 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2127280764261998740
+- Metrics (at fetch): bookmark 0, impression 140, like 0, quote 0, reply 0, retweet 0
+
+> @Abh1s3c @Bugcrowd Thanks ☺️
 
 
 ---
@@ -92,7 +208,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-11-30 05:48 UTC (2026-11-30 06:48 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2127278531256234195
-- Metrics (at fetch): bookmark 12, impression 3587, like 125, quote 0, reply 10, repost 2
+- Metrics (at fetch): bookmark 12, impression 3645, like 125, quote 0, reply 10, retweet 2
 
 > Happy to announce that I’ve secured Top 4 in India this month on @Bugcrowd , along with a Global Rank of #12! 🇮🇳🌍
 >
@@ -101,6 +217,57 @@ Tags (automatic): Platform: Bugcrowd
 **Media:**
 - photo: https://pbs.twimg.com/media/HYWDReea4AAzIxo.jpg — no alt text provided by author
 - photo: https://pbs.twimg.com/media/HYWDZBrbUAA213K.jpg — no alt text provided by author
+
+
+---
+
+## 2026-11-30 · Reply · @xitsec True that 😢
+
+
+**Context — post being replied to:**
+
+#### Parent post — @xitsec — 2026-11-30 04:57 UTC (2026-11-30 05:57 WAT)
+
+- URL: https://x.com/xitsec/status/2127265657796678082
+- Metrics (at fetch): bookmark 3, impression 2977, like 46, quote 1, reply 3, retweet 1
+
+> I feel like , i am so much lazy to hunt manually again
+
+
+### Post — @SuyashS91823422 — 2026-11-30 05:40 UTC (2026-11-30 06:40 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2127276612089737285
+- Metrics (at fetch): bookmark 0, impression 265, like 1, quote 0, reply 0, retweet 0
+
+> @xitsec True that 😢
+
+
+---
+
+## 2026-11-28 · Reply · @roohaa_n @Bugcrowd True, i lost my P1 due to this
+
+
+Tags (automatic): Platform: Bugcrowd
+
+
+**Context — post being replied to:**
+
+#### Parent post — @roohaa_n — 2026-11-28 07:51 UTC (2026-11-28 08:51 WAT)
+
+- URL: https://x.com/roohaa_n/status/2126584693827178591
+- Metrics (at fetch): bookmark 4, impression 3655, like 51, quote 0, reply 8, retweet 0
+
+> @Bugcrowd, how should researchers report urgent production vulnerabilities when they’ve hit the weekly submission limit?
+>
+> Several reports I submitted as critical were marked N/A after triage said they couldn’t reproduce them. I wasn’t asked for more details before the reports
+
+
+### Post — @SuyashS91823422 — 2026-11-28 10:59 UTC (2026-11-28 11:59 WAT)
+
+- URL: https://x.com/SuyashS91823422/status/2126632006910103706
+- Metrics (at fetch): bookmark 0, impression 157, like 0, quote 0, reply 0, retweet 0
+
+> @roohaa_n @Bugcrowd True, i lost my P1 due to this
 
 
 ---
@@ -114,7 +281,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-11-26 18:08 UTC (2026-11-26 19:08 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2126015373195837791
-- Metrics (at fetch): bookmark 0, impression 349, like 3, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 1, impression 856, like 9, quote 0, reply 2, retweet 0
 
 > Is @Bugcrowd having any issue I submitted bugs but not showing in dashboard?
 
@@ -130,7 +297,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-11-24 12:42 UTC (2026-11-24 13:42 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2125208411721912806
-- Metrics (at fetch): bookmark 3, impression 833, like 51, quote 0, reply 5, retweet 0
+- Metrics (at fetch): bookmark 3, impression 1461, like 74, quote 0, reply 7, retweet 0
 
 > Finally crossed 1,000 points on @Bugcrowd! 🏆
 >
@@ -138,7 +305,7 @@ Tags (automatic): Platform: Bugcrowd
 >
 > It wasn’t an overnight achievement, but every report, every rejection, and every lesson helped me get here.
 >
-> #BugBounty #Bugcrowd https://t.co/JzoTjF7VZl
+> #BugBounty #Bugcrowd [pic.x.com/JzoTjF7VZl]
 
 **Media:**
 - photo: https://pbs.twimg.com/media/HX5ByA1aIAAdCwr.jpg — no alt text provided by author
@@ -147,7 +314,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 2 — @SuyashS91823422 — 2026-11-25 07:02 UTC (2026-11-25 08:02 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2125485306954895646
-- Metrics (at fetch): bookmark 0, impression 69, like 0, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 74, like 0, quote 0, reply 0, retweet 0
 
 > @mdp_sec @Bugcrowd Thanks🫡
 
@@ -155,7 +322,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 3 — @SuyashS91823422 — 2026-11-26 09:54 UTC (2026-11-26 10:54 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2125890808276779169
-- Metrics (at fetch): bookmark 0, impression 39, like 1, quote 0, reply 0, repost 0
+- Metrics (at fetch): bookmark 0, impression 54, like 1, quote 0, reply 0, retweet 0
 
 > @Rockpratapsingh @Bugcrowd Thanks 🤩
 
@@ -181,12 +348,12 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-11-24 13:35 UTC (2026-11-24 14:35 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2125221688241750083
-- Metrics (at fetch): bookmark 0, impression 46, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 78, like 0, quote 0, reply 0, retweet 0
 
 > @cyberx00t @Bugcrowd https://t.co/1efu7C3hys
 
 **Media:**
-- animated_gif:  — no alt text provided by author
+- animated_gif: https://pbs.twimg.com/tweet_video_thumb/HX5N2xDbEAAd9bf.jpg — no alt text provided by author
 
 
 ---
@@ -200,7 +367,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-11-24 12:05 UTC (2026-11-24 13:05 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2125199167446511977
-- Metrics (at fetch): bookmark 6, impression 1613, like 80, quote 0, reply 1, retweet 1
+- Metrics (at fetch): bookmark 6, impression 2443, like 99, quote 0, reply 1, retweet 1
 
 > Me and @0xMstar earned $750 for our submission on @bugcrowd https://t.co/26PgFeKjpJ{id: "suyash_technorat"} #ItTakesACrowd 
 > Thanks @0xMstar for your Tips and Help 🫡 https://t.co/EzYEwxF9bP
@@ -220,7 +387,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Post — @SuyashS91823422 — 2026-11-23 05:31 UTC (2026-11-23 06:31 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124737552083042799
-- Metrics (at fetch): bookmark 2, impression 4241, like 48, quote 0, reply 6, retweet 0
+- Metrics (at fetch): bookmark 2, impression 4884, like 50, quote 0, reply 6, retweet 0
 
 > Can anyone explain what is this ? is this some new changes in bugcrowd? [pic.x.com/iNa2gfsCI2]
 
@@ -231,7 +398,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 2 — @SuyashS91823422 — 2026-11-23 05:56 UTC (2026-11-23 06:56 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124743864041038137
-- Metrics (at fetch): bookmark 0, impression 468, like 3, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 527, like 3, quote 0, reply 1, retweet 0
 
 > @arth_bajpai 🥲
 
@@ -239,7 +406,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 3 — @SuyashS91823422 — 2026-11-23 06:03 UTC (2026-11-23 07:03 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124745733664600214
-- Metrics (at fetch): bookmark 0, impression 372, like 3, quote 0, reply 1, retweet 1
+- Metrics (at fetch): bookmark 0, impression 411, like 3, quote 0, reply 1, retweet 1
 
 > @MrKaLi176442 Are you sure?
 
@@ -247,29 +414,29 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 4 — @SuyashS91823422 — 2026-11-23 07:41 UTC (2026-11-23 08:41 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124770182421950527
-- Metrics (at fetch): bookmark 0, impression 97, like 1, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 116, like 1, quote 0, reply 1, retweet 0
 
 > @MrKaLi176442 Sorry brother you were wrong [pic.x.com/GVWLhlfsHU]
 
 **Media:**
-- photo: https://pbs.twimg.com/media/HXyzNc8WQAAkZd_.jpg — alt text: "Image (described by archiver; no alt text): Bugcrowd activity — "Flo_Bugcrowd sent a message (23 Nov 2026 02:31:41 GMT-5): Hi suyash_TECHNORAT, Thank you for your submission. We have successfully validated your submission and confirmed that it can be replicated. We have marked this submission as 'Triaged' so that the customer team can have a closer look at your submission. Note that the final severity, and status of this submission are subject to change … - Flo_Bugcrowd"; then "Flo_Bugcrowd changed the state to Triaged"."
+- photo: https://pbs.twimg.com/media/HXyzNc8WQAAkZd_.jpg — no alt text provided by author
 
 
 ### Thread part 5 — @SuyashS91823422 — 2026-11-23 07:41 UTC (2026-11-23 08:41 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124770364022485051
-- Metrics (at fetch): bookmark 0, impression 424, like 3, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 480, like 3, quote 0, reply 1, retweet 0
 
 > @cyberx00t nope Triaged [pic.x.com/4JaHB4CpOt]
 
 **Media:**
-- photo: https://pbs.twimg.com/media/HXyzYJvXcAAO-eH.jpg — alt text: "Image (described by archiver; no alt text): same Bugcrowd "Triaged" activity screenshot as the sibling post (Flo_Bugcrowd validated and marked the submission Triaged, 23 Nov 2026 02:31 GMT-5)."
+- photo: https://pbs.twimg.com/media/HXyzYJvXcAAO-eH.jpg — no alt text provided by author
 
 
 ### Thread part 6 — @SuyashS91823422 — 2026-11-23 08:21 UTC (2026-11-23 09:21 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124780440531972456
-- Metrics (at fetch): bookmark 0, impression 161, like 2, quote 0, reply 1, retweet 0
+- Metrics (at fetch): bookmark 0, impression 189, like 2, quote 0, reply 1, retweet 0
 
 > @cyberx00t P3
 
@@ -277,7 +444,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 7 — @SuyashS91823422 — 2026-11-23 08:22 UTC (2026-11-23 09:22 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124780503039615391
-- Metrics (at fetch): bookmark 0, impression 71, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 93, like 0, quote 0, reply 0, retweet 0
 
 > @MrKaLi176442 Ok 👍
 
@@ -285,7 +452,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 8 — @SuyashS91823422 — 2026-11-23 08:35 UTC (2026-11-23 09:35 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124783891269796102
-- Metrics (at fetch): bookmark 0, impression 26, like 1, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 36, like 1, quote 0, reply 0, retweet 0
 
 > @arcwhite @arth_bajpai Thanks for clarification 👍
 
@@ -293,7 +460,7 @@ Tags (automatic): Platform: Bugcrowd
 ### Thread part 9 — @SuyashS91823422 — 2026-11-23 11:03 UTC (2026-11-23 12:03 WAT)
 
 - URL: https://x.com/SuyashS91823422/status/2124821140921352397
-- Metrics (at fetch): bookmark 0, impression 24, like 0, quote 0, reply 0, retweet 0
+- Metrics (at fetch): bookmark 0, impression 33, like 0, quote 0, reply 0, retweet 0
 
 > @arcwhite @arth_bajpai Also i am been active and submitted many valid bugs in last few months, but not receiving any new private invites, can you please help me in that
 

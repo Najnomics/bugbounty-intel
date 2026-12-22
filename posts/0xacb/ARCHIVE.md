@@ -1,11 +1,28 @@
 # @0xacb — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 244
-- Conversations/threads: 200
+- Posts in this file: 245
+- Conversations/threads: 201
 - Oldest post captured: 2014-01-05
-- Newest post captured: 2026-12-17
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · This is a very cool report.
+
+
+### Post — @0xacb — 2026-12-21 12:43 UTC (2026-12-21 13:43 WAT)
+
+- URL: https://x.com/0xacb/status/2134993112053223895
+- Metrics (at fetch): bookmark 101, impression 4873, like 114, quote 0, reply 1, retweet 7
+
+> This is a very cool report.
+>
+> When a request signs multiple parameters, checking how the signature is built can lead to interesting results. If names and values are just concatenated, data may shift between fields and still validate.
+>
+> https://t.co/NdiJFS8MZe
 
 
 ---

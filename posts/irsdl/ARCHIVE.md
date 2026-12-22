@@ -1,11 +1,60 @@
 # @irsdl — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 698
-- Conversations/threads: 599
+- Posts in this file: 700
+- Conversations/threads: 601
 - Oldest post captured: 2010-05-25
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @Dinosn I agree. The thing is, when attackers are actively exploiting this, although sharing poc can
+
+
+Tags (automatic): AI-assisted hunting
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Dinosn — 2026-12-21 13:34 UTC (2026-12-21 14:34 WAT)
+
+- URL: https://x.com/Dinosn/status/2135005906177867894
+- Metrics (at fetch): bookmark 0, impression 218, like 1, quote 0, reply 1, retweet 0
+
+> @irsdl I use the PoCs to secure my systems and inform others.  bugbounty needs PoC to work, I want the hunters to be able to work and report fast so clients where their supplier is not taking care of patching are at least made aware.  All PoCs are delayed also on release, exploitation
+
+
+### Post — @irsdl — 2026-12-21 13:47 UTC (2026-12-21 14:47 WAT)
+
+- URL: https://x.com/irsdl/status/2135009215756566561
+- Metrics (at fetch): bookmark 0, impression 44, like 0, quote 0, reply 0, retweet 0
+
+> @Dinosn I agree. The thing is, when attackers are actively exploiting this, although sharing poc can add to it, it mostly helps hunters and defenders. With many having access to powerful AI, soon (perhaps even now) delays in release of poc won't really matter.
+
+
+---
+
+## 2026-12-21 · Reply · @Dinosn Now you are getting direct mentions 🫣
+
+
+**Context — post being replied to:**
+
+#### Parent post — @Dinosn — 2026-12-21 04:13 UTC (2026-12-21 05:13 WAT)
+
+- URL: https://x.com/Dinosn/status/2134864739616329815
+- Metrics (at fetch): bookmark 18, impression 5066, like 42, quote 0, reply 2, retweet 4
+
+> Critical Keycloak flaw reportedly exploited to hijack accounts https://t.co/MwUR7UYkZw
+
+
+### Post — @irsdl — 2026-12-21 11:03 UTC (2026-12-21 12:03 WAT)
+
+- URL: https://x.com/irsdl/status/2134967977522946540
+- Metrics (at fetch): bookmark 0, impression 339, like 0, quote 0, reply 1, retweet 0
+
+> @Dinosn Now you are getting direct mentions 🫣
 
 
 ---

@@ -1,11 +1,99 @@
 # @garethheyes — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 616
-- Conversations/threads: 540
+- Posts in this file: 623
+- Conversations/threads: 543
 - Oldest post captured: 2008-10-22
-- Newest post captured: 2026-12-19
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Thread · Multi-encoder can now register Intruder payloads
+
+
+### Post — @garethheyes — 2026-12-21 21:25 UTC (2026-12-21 22:25 WAT)
+
+- URL: https://x.com/garethheyes/status/2135124436831322131
+- Metrics (at fetch): bookmark 1, impression 853, like 6, quote 0, reply 1, retweet 2
+
+> Multi-encoder can now register Intruder payloads
+> - Select text in Repeater
+> - CMD+ALT+M
+> - Select tags + Layers if required
+> - Mode: Add tags
+> - Register Intruder payloads
+> - In Intruder: Payload type Extension-generated
+> - Select generator
+> - Make sure you unselect URL encode charaters
+
+
+### Thread part 2 — @garethheyes — 2026-12-21 21:59 UTC (2026-12-21 22:59 WAT)
+
+- URL: https://x.com/garethheyes/status/2135133145552838757
+- Metrics (at fetch): bookmark 0, impression 237, like 0, quote 0, reply 0, retweet 0
+
+> Hackvertor v2.2.71
+
+
+---
+
+## 2026-12-21 · Thread · Hackvertor pro tip: Use CMD+ALT+P to do a "Smart Paste" - It decodes your clipboard and wraps tags a
+
+
+### Post — @garethheyes — 2026-12-21 17:58 UTC (2026-12-21 18:58 WAT)
+
+- URL: https://x.com/garethheyes/status/2135072492708302876
+- Metrics (at fetch): bookmark 1, impression 1190, like 13, quote 0, reply 1, retweet 0
+
+> Hackvertor pro tip: Use CMD+ALT+P to do a "Smart Paste" - It decodes your clipboard and wraps tags around it and pastes it into Burp.
+
+
+### Thread part 2 — @garethheyes — 2026-12-21 18:23 UTC (2026-12-21 19:23 WAT)
+
+- URL: https://x.com/garethheyes/status/2135078780972773547
+- Metrics (at fetch): bookmark 0, impression 34, like 1, quote 0, reply 1, retweet 0
+
+> @Bewgsyy I'm on it, I'll add it thanks
+
+
+### Thread part 3 — @garethheyes — 2026-12-21 21:24 UTC (2026-12-21 22:24 WAT)
+
+- URL: https://x.com/garethheyes/status/2135124232082166132
+- Metrics (at fetch): bookmark 1, impression 234, like 1, quote 0, reply 2, retweet 0
+
+> @Bewgsyy You can now does this with multi-encoder
+> - Select text in Repeater
+> - CMD+ALT+M
+> - Select tags + Layers if required
+> - Mode: Add tags
+> - Register Intruder payloads
+> - In Intruder: Payload type Extension-generated
+> - Select generator
+> - Make sure you unselect URL encode charaters
+
+
+### Thread part 4 — @garethheyes — 2026-12-21 21:27 UTC (2026-12-21 22:27 WAT)
+
+- URL: https://x.com/garethheyes/status/2135125103507554405
+- Metrics (at fetch): bookmark 0, impression 209, like 1, quote 0, reply 0, retweet 0
+
+> @Bewgsyy Hackvertor version:
+> v2.2.71
+
+
+---
+
+## 2026-12-21 · Post · Added "Smart Paste" CMD+SHIFT+V to web Hackvertor
+
+
+### Post — @garethheyes — 2026-12-21 19:23 UTC (2026-12-21 20:23 WAT)
+
+- URL: https://x.com/garethheyes/status/2135093752859660483
+- Metrics (at fetch): bookmark 1, impression 831, like 6, quote 0, reply 0, retweet 0
+
+> Added "Smart Paste" CMD+SHIFT+V to web Hackvertor
 
 
 ---

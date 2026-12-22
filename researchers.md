@@ -79,6 +79,7 @@ Last updated: 17 December 2026 (Africa/Lagos).
 | [@lj1nu](https://x.com/lj1nu) | lj1nu | Immunefi | Smart-contract / DeFi | Immunefi $69k payout; 5th on the 90-day Immunefi leaderboard (Dec 2026 public posts). Multiple valid Immunefi finds. | Immunefi profile via posts |
 | [@ipwning](researchers/ipwning.md) | ipwning | Immunefi / Zcash (Zellic) | Blockchain node P2P, smart contracts | Immunefi $150k first paid report plus another large Immunefi find; two confirmed Zebra P2P GHSAs (2026-12-10, $93,750 per Zellic). | [researchers/ipwning.md](researchers/ipwning.md) |
 | [@osec_io](https://x.com/osec_io) | [profile](researchers/osec_io.md) | Audit firm (OtterSec); EF bounty submission (marked OOS) + direct client disclosure | L1 consensus/execution clients, Solana/Move/EVM | Erigon Caplin withdrawals-not-verified mint bug (~295B ETH/block on Caplin nodes), fixed v3.8.0 (2026-12-11 writeup). Profile file created 2026-12-12. | [researchers/osec_io.md](researchers/osec_io.md) |
+| [@skydev0h](https://x.com/skydev0h) | [profile](researchers/skydev0h.md) | Immunefi (#2 90-day board; $175k blockchain critical, Dec 2026) | Blockchain / AI-assisted hunting | Added 2026-12-22; Opus 5.6 guardrail routing notes. | [researchers/skydev0h.md](researchers/skydev0h.md) |
 
 ## Watch-only mentions (not given a full file)
 
@@ -89,4 +90,4 @@ These appeared in Disclosed or Immunefi shoutouts during this pass. They may be 
 - [@SLCyberSec](https://x.com/SLCyberSec) — AEM Cloud pre-auth RCE chain, cited in Disclosed
 - [@spaceraccoon](https://x.com/spaceraccoon) — patch-diff monitoring project, cited by infinitelogins
 - [@depi_](https://x.com/depi_) — OpenAI Codex prompt-injection → npm supply chain (writeup saved under writeups/Rhynorater/depi-backdooring-codex.md; quoted by Rhynorater 11 Nov 2026)
-- Immunefi shoutouts with thinner public X trails: `ily2` ($3M single payout, 3/3 paid reports), `@_blockian`, `@chatterjisubham`, `@mikio815`, `dgzlluny` ($100k critical), `@skydev0h` ($175k Immunefi blockchain critical 2026-12-11; #2 on 90-day board since starting May 2026 — candidate, needs public technical posts before a full file; re-checked 2026-12-13: X shows only the one Immunefi Critical ("epic saga" resolved with Immunefi mediation), no technical writeups — not added yet)
+- Immunefi shoutouts with thinner public X trails: `ily2` ($3M single payout, 3/3 paid reports), `@_blockian`, `@chatterjisubham`, `@mikio815`, `dgzlluny` ($100k critical)

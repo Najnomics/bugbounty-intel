@@ -1,11 +1,96 @@
 # @S1r1u5_ — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 675
-- Conversations/threads: 499
+- Posts in this file: 678
+- Conversations/threads: 502
 - Oldest post captured: 2017-02-26
-- Newest post captured: 2026-12-21
+- Newest post captured: 2026-12-22
+
+
+---
+
+## 2026-12-22 · Post · 🤦‍♂️🤦‍♂️ i promise you, your ban is doing more cyber harm, so annoying!!!!! [pic.x.com/pyWeS5tgFV]
+
+
+### Post — @S1r1u5_ — 2026-12-22 05:29 UTC (2026-12-22 06:29 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2135246301982007590
+- Metrics (at fetch): bookmark 2, impression 1481, like 42, quote 0, reply 3, retweet 2
+
+> 🤦‍♂️🤦‍♂️ i promise you, your ban is doing more cyber harm, so annoying!!!!! [pic.x.com/pyWeS5tgFV]
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaHq3e9bcAAIpsh.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-22 · Reply · @JiaweiLiu_ @gdb would love to get access :)!
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @JiaweiLiu_ — 2026-12-21 20:51 UTC (2026-12-21 21:51 WAT)
+
+- URL: https://x.com/JiaweiLiu_/status/2135115945236746552
+- Metrics (at fetch): bookmark 6, impression 4533, like 48, quote 2, reply 9, retweet 2
+
+> GPT-6.2 Cyber and GPT-6.3 Astra on Daybreak Red!
+> GPT-6.2 Cyber beats Gemini Titanium on ExploitBench Plus with 5x fewer output tokens.
+>
+> Just give it a threat model and goal, and it needs very little hand-holding from there. We gave @gdb access to GPT-6.2 Cyber, and he was able to find and disclose serious vulnerabilities in popular phones.
+
+**Links in post:** https://twitter.com/OpenAI/status/2135114759423078503
+
+**Quoted post (full text):**
+
+    #### Quoted post — @OpenAI — 2026-12-21 20:46 UTC (2026-12-21 21:46 WAT)
+    
+    - URL: https://x.com/OpenAI/status/2135114759423078503
+    - Metrics (at fetch): bookmark 1369, impression 1061050, like 8879, quote 461, reply 539, retweet 656
+    
+    > Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.
+    >
+    > Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.
+    >
+    > That’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.
+    >
+    > https://openai.com/index/introducing-gpt-6-2-cyber/
+    
+    **Media:**
+    - media `3_2135111667566710784` (details not returned by the API)
+    
+    **Links in post:** https://openai.com/index/introducing-gpt-6-2-cyber/
+    
+
+
+### Post — @S1r1u5_ — 2026-12-22 02:12 UTC (2026-12-22 03:12 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2135196681843130765
+- Metrics (at fetch): bookmark 0, impression 351, like 3, quote 0, reply 1, retweet 0
+
+> @JiaweiLiu_ @gdb would love to get access :)!
+
+
+---
+
+## 2026-12-21 · Post · the US is pretty proactive about cybersecurity, invests heavily in cyber defense, runs multiple vuln
+
+
+Tags (automatic): Platform: HackerOne, Platform: Bugcrowd
+
+
+### Post — @S1r1u5_ — 2026-12-21 17:12 UTC (2026-12-21 18:12 WAT)
+
+- URL: https://x.com/S1r1u5_/status/2135060864793534549
+- Metrics (at fetch): bookmark 18, impression 5054, like 91, quote 1, reply 7, retweet 3
+
+> the US is pretty proactive about cybersecurity, invests heavily in cyber defense, runs multiple vulnerability disclosure programs on hackerone and bugcrowd, and regularly hosts live hacking events.
+>
+> yet there seem to be a lot of breaches lately due to the human slop enterprise and open source software they rely on, with tons of unpatched software exposed to the internet and new zero-days popping up almost every day. if this is the state of the US, imagine how fucked everyone else is.
+>
+> at this point, every government should just put everything behind a vpn.
 
 
 ---
@@ -1764,9 +1849,9 @@ Tags (automatic): Memory corruption / native
 
 **Quoted post (full text):**
 
-    #### Quoted post — @340387261 — 2026-12-12 14:01 UTC (2026-12-12 15:01 WAT)
+    #### Quoted post — @GavinSBaker — 2026-12-12 14:01 UTC (2026-12-12 15:01 WAT)
     
-    - URL: https://x.com/340387261/status/2131751414070419816
+    - URL: https://x.com/GavinSBaker/status/2131751414070419816
     - Metrics (at fetch): not returned
     
     > Open-source AI is essential for cybersecurity.
@@ -4986,9 +5071,9 @@ Tags (automatic): AI-assisted hunting
     
     **Quoted post (full text):**
     
-        #### Quoted post — @2029271146445848578 — 2026-09-18 21:37 UTC (2026-09-18 22:37 WAT)
+        #### Quoted post — @MTSlive — 2026-09-18 21:37 UTC (2026-09-18 22:37 WAT)
         
-        - URL: https://x.com/2029271146445848578/status/2101063028489994749
+        - URL: https://x.com/MTSlive/status/2101063028489994749
         - Metrics (at fetch): bookmark 317, impression 167905, like 915, quote 16, reply 14, retweet 60
         
         > Hacktron founder @S1r1u5_ argues OpenAI is running a “Manhattan Project” on Slack and GitHub, giving it the same basic attack surface as any startup:
@@ -6648,9 +6733,9 @@ Tags (automatic): SSRF, AI-assisted hunting
     
     **Quoted post (full text):**
     
-        #### Quoted post — @2470499646 — 2026-09-20 06:34 UTC (2026-09-20 07:34 WAT)
+        #### Quoted post — @TalBeerySec — 2026-09-20 06:34 UTC (2026-09-20 07:34 WAT)
         
-        - URL: https://x.com/2470499646/status/2101560506242761097
+        - URL: https://x.com/TalBeerySec/status/2101560506242761097
         - Metrics (at fetch): bookmark 38, impression 160450, like 119, quote 12, reply 19, retweet 6
         
         > 1/ Unpopular opinion: When you find a 0-day in a public service, you do RD (Responsible Disclosure), not LM (Lateral Movement).
@@ -6691,9 +6776,9 @@ Tags (automatic): AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2470499646 — 2026-09-20 06:34 UTC (2026-09-20 07:34 WAT)
+    #### Quoted post — @TalBeerySec — 2026-09-20 06:34 UTC (2026-09-20 07:34 WAT)
     
-    - URL: https://x.com/2470499646/status/2101560506242761097
+    - URL: https://x.com/TalBeerySec/status/2101560506242761097
     - Metrics (at fetch): bookmark 38, impression 160450, like 119, quote 12, reply 19, retweet 6
     
     > 1/ Unpopular opinion: When you find a 0-day in a public service, you do RD (Responsible Disclosure), not LM (Lateral Movement).
@@ -6759,9 +6844,9 @@ Tags (automatic): XSS, AI-assisted hunting
 
 **Quoted post (full text):**
 
-    #### Quoted post — @2029271146445848578 — 2026-09-18 21:37 UTC (2026-09-18 22:37 WAT)
+    #### Quoted post — @MTSlive — 2026-09-18 21:37 UTC (2026-09-18 22:37 WAT)
     
-    - URL: https://x.com/2029271146445848578/status/2101063028489994749
+    - URL: https://x.com/MTSlive/status/2101063028489994749
     - Metrics (at fetch): bookmark 317, impression 167905, like 915, quote 16, reply 14, retweet 60
     
     > Hacktron founder @S1r1u5_ argues OpenAI is running a “Manhattan Project” on Slack and GitHub, giving it the same basic attack surface as any startup:

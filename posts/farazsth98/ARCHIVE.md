@@ -1,11 +1,41 @@
 # @farazsth98 — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 180
-- Conversations/threads: 144
+- Posts in this file: 181
+- Conversations/threads: 145
 - Oldest post captured: 2019-09-30
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Reply · @b1ack0wl Just gotta wait for the open weights models to get strong enough AND cheap enough to run w
+
+
+Tags (automatic): Memory corruption / native
+
+
+**Context — conversation root by another account:**
+
+#### Root post — @b1ack0wl — 2026-12-21 18:01 UTC (2026-12-21 19:01 WAT)
+
+- URL: https://x.com/b1ack0wl/status/2135073282244370496
+- Metrics (at fetch): bookmark 2, impression 1505, like 27, quote 2, reply 4, retweet 2
+
+> prediction: hacking related information (e.g new bug class) is gonna be kept on the down low again like it was in the 90s to prevent AI models from learning about it https://twitter.com/WatcherGuru/status/2135040729621610637
+
+**Links in post:** https://twitter.com/WatcherGuru/status/2135040729621610637
+
+**Quoted post** 2135040729621610637: not readable via the API (deleted, private, or withheld).
+
+
+### Post — @farazsth98 — 2026-12-21 18:36 UTC (2026-12-21 19:36 WAT)
+
+- URL: https://x.com/farazsth98/status/2135081912469524636
+- Metrics (at fetch): bookmark 0, impression 164, like 1, quote 0, reply 0, retweet 0
+
+> @b1ack0wl Just gotta wait for the open weights models to get strong enough AND cheap enough to run well locally 😄
 
 
 ---

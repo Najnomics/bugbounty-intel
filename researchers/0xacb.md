@@ -110,3 +110,7 @@ _Auto-maintained from `harness/findings.jsonl`. 4 finding(s). Full verbatim post
 ## 2026-12-18 run additions
 
 - **MacroView CCTV pre-auth RCE (SSD Secure Disclosure, shared 2026-12-17):** auth bypass (included `login_timeout.php` destroys session and prints a JS redirect but never exits → curl/Burp continue) + post-auth command injection in `dropbox/reg.php` (`system(sprintf("echo %s > /aux/access_token", $_POST["token"]))`, output reflected) + PHP source disclosure (Boa serves scripts as static files when requested without `/cgi-bin/`). Firmware 2017–2021; vendor did not respond. [post + writeup link](../posts/0xacb/2026-12-17-2133575529492074959.md) · https://x.com/0xacb/status/2133575529492074959 · [writeup](../writeups/0xacb/ssd-macroview-pre-auth-rce-2026-12-17.md).
+
+## 2026-12-22 run additions
+
+- **Smart2Pay parameter-concatenation signature collision (HackerOne #1295844, Critical, shared 2026-12-21):** Ambiguous multi-parameter signature construction (`k1 + v1 + k2 + v2` without length-prefixing or unambiguous delimiters) allows shifting characters between adjacent parameter values/names without invalidating the MAC/signature. Verbatim: [`posts/0xacb/2026-12-21-2134993112053223895.md`](../posts/0xacb/2026-12-21-2134993112053223895.md) · https://x.com/0xacb/status/2134993112053223895 · Writeup: [`writeups/0xacb/h1-1295844-smart2pay-signature-concatenation.md`](../writeups/0xacb/h1-1295844-smart2pay-signature-concatenation.md).

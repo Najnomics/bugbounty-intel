@@ -139,3 +139,7 @@ _Auto-maintained from `harness/findings.jsonl`. 6 finding(s). Full verbatim post
 ## 2026-12-19 run additions
 
 - Non-technical reply.
+
+## 2026-12-22 run additions
+
+- **Burp Hackvertor v2.2.71 workflow tips:** Smart Paste (`CMD+ALT+P` in Burp, `CMD+SHIFT+V` in web Hackvertor) auto-decodes clipboard content and wraps Hackvertor tags ([`2135072492708302876`](../posts/garethheyes/2026-12-21-2135072492708302876.md)); Multi-encoder (`CMD+ALT+M`) can now register Intruder extension-generated payloads directly ([`2135124436831322131`](../posts/garethheyes/2026-12-21-2135124436831322131.md)).

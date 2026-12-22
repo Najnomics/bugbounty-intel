@@ -1,11 +1,35 @@
 # @NahamSec — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 1228
-- Conversations/threads: 1040
+- Posts in this file: 1229
+- Conversations/threads: 1041
 - Oldest post captured: 2016-09-01
 - Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · I’ve made over $500,000 finding SSRF bugs, including a single $100,000 bounty from Facebook.
+
+
+Tags (automatic): SSRF
+
+
+### Post — @NahamSec — 2026-12-21 14:00 UTC (2026-12-21 15:00 WAT)
+
+- URL: https://x.com/NahamSec/status/2135012415968272561
+- Metrics (at fetch): bookmark 221, impression 9846, like 363, quote 0, reply 9, retweet 37
+
+> I’ve made over $500,000 finding SSRF bugs, including a single $100,000 bounty from Facebook.
+>
+> I put everything I know about finding SSRFs into one video. My methodology, real findings, and lessons learned.
+>
+> Watch here 👇
+> https://t.co/e9elYYPAEs https://t.co/BPlmGDfBIw
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaCIO6pawAA_WzZ.jpg — no alt text provided by author
 
 
 ---

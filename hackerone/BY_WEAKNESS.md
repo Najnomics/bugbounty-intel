@@ -1,7 +1,7 @@
-# HackerOne disclosed reports by weakness (12872 reports)
+# HackerOne disclosed reports by weakness (12876 reports)
 
 
-## Unspecified (1285)
+## Unspecified (1286)
 
 - [1087489](reports/2021/1087489.md) Github access token exposure — shopify — critical — $50,000 — 
 - [1618347](reports/2025/1618347.md) Disclosing  PolicyPageAssetGroup in Private Programs via /graphql `gid://hackerone/PolicyPageAssetGroupsIndex::PolicyPageAssetGroup/{id}` — security — critical — $25,000 — 
@@ -1288,6 +1288,7 @@
 - [4260460](reports/2026/4260460.md) CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting — curl — high —  — 
 - [4089063](reports/2026/4089063.md) Dot-segment request canonicalization crosses cache route identity — django — medium —  — 
 - [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
+- [4336400](reports/2026/4336400.md) CONNECT tunnel reused across different custom `Proxy-Authorization` headers — curl — medium —  — 
 
 ## Information Disclosure (1199)
 
@@ -4688,7 +4689,7 @@
 - [3829030](reports/2026/3829030.md) Debug Deep Link Abuse Allows Repeated Forced Logout and Application Disruption — yelp — low —  — Violation of Secure Design Principles
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
 
-## Improper Authentication - Generic (679)
+## Improper Authentication - Generic (681)
 
 - [1328546](reports/2022/1328546.md) Incorrect authorization to the intelbot service leading to ticket information — tiktok — critical — $15,000 — Improper Authentication - Generic
 - [976603](reports/2021/976603.md) Ability to DOS any organization's SSO and open up the door to account takeovers — superhuman — high — $10,500 — Improper Authentication - Generic
@@ -5369,6 +5370,8 @@
 - [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
 - [3896425](reports/2026/3896425.md) TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication — nodejs — high —  — Improper Authentication - Generic
 - [3803830](reports/2026/3803830.md) DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges — discourse — critical —  — Improper Authentication - Generic
+- [2146801](reports/2026/2146801.md) Improper authentication via shared cryptographic signing key between password reset and login — basecamp — critical —  — Improper Authentication - Generic
+- [4139495](reports/2026/4139495.md) Second-factor bypass: a Basic-auth login name with a trailing NUL byte skips the 2FA gate (WebDAV and OCS) — nextcloud — medium —  — Improper Authentication - Generic
 
 ## Cross-site Scripting (XSS) - Reflected (527)
 
@@ -11743,6 +11746,53 @@
 - [1561448](reports/2026/1561448.md) Postgres Admin Username and Password in Plain text — upchieve — low —  — Insecure Storage of Sensitive Information
 - [2857082](reports/2026/2857082.md) Exposed Extremely Sensitive Information in Public ZIP File — deptofdefense — critical —  — Insecure Storage of Sensitive Information
 
+## Insufficiently Protected Credentials (44)
+
+- [745324](reports/2019/745324.md) Account takeover via leaked session cookie — security — high — $20,000 — Insufficiently Protected Credentials
+- [1551586](reports/2022/1551586.md) CVE-2022-27774: Credential leak on redirect — ibb — medium — $2,400 — Insufficiently Protected Credentials
+- [1700734](reports/2023/1700734.md) Shop App - Attacker is able to intercept authorization code during authentication (OAuth) and is able to get access to Microsoft Outlook email account — shopify — low — $900 — Insufficiently Protected Credentials
+- [238260](reports/2020/238260.md) Uninstalling Slack for Windows (64-bit), then reinstalling keeps you logged in without authentication — slack — low — $500 — Insufficiently Protected Credentials
+- [1551591](reports/2022/1551591.md) CVE-2022-27776: Auth/cookie leak on redirect — ibb — low — $480 — Insufficiently Protected Credentials
+- [3400143](reports/2026/3400143.md) Credential Disclosure via Unvalidated directDownloadUrl (Missing DontAddCredentialsAttribute) — nextcloud — medium — $250 — Insufficiently Protected Credentials
+- [4000185](reports/2026/4000185.md) HackerOne Code sends live password-reset tokens to Segment in automatic page events — security — low — $200 — Insufficiently Protected Credentials
+- [4071670](reports/2026/4071670.md) HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks — security — low — $200 — Insufficiently Protected Credentials
+- [233402](reports/2017/233402.md) Possible Subdomain Takeover — mixmax — medium —  — Insufficiently Protected Credentials
+- [329798](reports/2018/329798.md) h1-202 leaderboard photo discloses local wifi password  — security — medium —  — Insufficiently Protected Credentials
+- [411620](reports/2019/411620.md) Form Replay in customer information form — chaturbate — medium —  — Insufficiently Protected Credentials
+- [235216](reports/2019/235216.md) Exposed FTP Credentials on ███████ — deptofdefense — medium —  — Insufficiently Protected Credentials
+- [241116](reports/2019/241116.md) Admin Salt Leakage on DoD site. — deptofdefense — medium —  — Insufficiently Protected Credentials
+- [766770](reports/2020/766770.md) China - Leaked credentials permitted a limited ability to create Starbucks coupons and cards — starbucks — high —  — Insufficiently Protected Credentials
+- [806213](reports/2020/806213.md) Sensitive Information Leaking Through DoD Owned Website. [██████████] — deptofdefense — critical —  — Insufficiently Protected Credentials
+- [805027](reports/2020/805027.md) Sensitive Information Leaking Through DARPA Website. [█████████] — deptofdefense — medium —  — Insufficiently Protected Credentials
+- [855618](reports/2020/855618.md) Account takeover intercepting magic link for Arrive app — shopify — low —  — Insufficiently Protected Credentials
+- [732431](reports/2020/732431.md) Improper integrity protection of server-side encryption keys — nextcloud — high —  — Insufficiently Protected Credentials
+- [743505](reports/2020/743505.md) Improper confidentiality protection of server-side encryption keys — nextcloud — medium —  — Insufficiently Protected Credentials
+- [972561](reports/2020/972561.md) kubeadm logs tokens before deleting them — kubernetes — low —  — Insufficiently Protected Credentials
+- [794407](reports/2021/794407.md) nextcloud-snap CircleCI project has vulnerable configuration which can lead to exposing secrets — nextcloud — high —  — Insufficiently Protected Credentials
+- [1051885](reports/2021/1051885.md) Insecure ███████ credentials on staging app at ████ leads to application takeover — deptofdefense — high —  — Insufficiently Protected Credentials
+- [1093908](reports/2021/1093908.md) IDOR leads to Leakage an ██████████ Login Information — deptofdefense — medium —  — Insufficiently Protected Credentials
+- [1543773](reports/2022/1543773.md) CVE-2022-27774: Credential leak on redirect — curl — high —  — Insufficiently Protected Credentials
+- [1547048](reports/2022/1547048.md) CVE-2022-27776: Auth/cookie leak on redirect  — curl — medium —  — Insufficiently Protected Credentials
+- [1568175](reports/2022/1568175.md) Credential leak on redirect — curl — medium —  — Insufficiently Protected Credentials
+- [1569926](reports/2022/1569926.md) Credential leak when use two url — curl — medium —  — Insufficiently Protected Credentials
+- [817331](reports/2022/817331.md) Weak/Auto Fill Password — mtn_group — critical —  — Insufficiently Protected Credentials
+- [1720621](reports/2022/1720621.md) Autofill/Autosave password on login — yelp — medium —  — Insufficiently Protected Credentials
+- [963384](reports/2022/963384.md) mysql credentials exposed on - https://cz.acronis.com/docker-compose.yml — acronis — low —  — Insufficiently Protected Credentials
+- [1639600](reports/2023/1639600.md) Hashed data exposure via WebSockets to Workspace Members — slack — critical —  — Insufficiently Protected Credentials
+- [2352676](reports/2024/2352676.md) cookie is sent on redirect — curl — medium —  — Insufficiently Protected Credentials
+- [2408074](reports/2024/2408074.md) Proxy-Authorization header not cleared on cross-origin redirect in undici.request — nodejs — low —  — Insufficiently Protected Credentials
+- [3419636](reports/2025/3419636.md)  Authentication Token Theft via Open Redirect in Callback URL Parameter — lemlist — critical —  — Insufficiently Protected Credentials
+- [3459417](reports/2026/3459417.md) CVE-2025-14524: bearer token leak on cross-protocol redirect — curl — low —  — Insufficiently Protected Credentials
+- [3514263](reports/2026/3514263.md) libcurl: Improper Authentication State Management on Cross-Protocol Redirects — curl — low —  — Insufficiently Protected Credentials
+- [3516878](reports/2026/3516878.md) Cross‑origin cookies leak and injection risk when using a custom Host header — curl — - —  — Insufficiently Protected Credentials
+- [3680038](reports/2026/3680038.md) Digest Auth State Leak on Cross-Origin Redirect via Netrc - Username and Password Hash Sent to Wrong Host — curl — medium —  — Insufficiently Protected Credentials
+- [3756699](reports/2026/3756699.md) lib/ldap.c follows attacker-controlled LDAP referrals and binds to a second server; WinLDAP builds leak current logon credentials (confirmed on Window — curl — medium —  — Insufficiently Protected Credentials
+- [3761647](reports/2026/3761647.md) TLS conn reuse and session cache ignore fsslctx callback and ssl_config_data flags ( incomplete fix variant of 7541ae569 ) — curl — high —  — Insufficiently Protected Credentials
+- [3749428](reports/2026/3749428.md) curl cross-origin HTTPS redirect reuses TLS client certificate for unintended second-origin mTLS authentication — curl — low —  — Insufficiently Protected Credentials
+- [4105790](reports/2026/4105790.md) FTP authentication options leak to a cross-origin FTP redirect with unrestricted auth disabled — curl — low —  — Insufficiently Protected Credentials
+- [4125043](reports/2026/4125043.md) netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections) — curl — medium —  — Insufficiently Protected Credentials
+- [3909875](reports/2026/3909875.md) API Key Masking — wordpress — medium —  — Insufficiently Protected Credentials
+
 ## Cleartext Transmission of Sensitive Information (43)
 
 - [340431](reports/2020/340431.md) Reflected XSS and sensitive data exposure, including payment details, on lioncityrentals.com.sg — uber — high — $4,000 — Cleartext Transmission of Sensitive Information
@@ -11788,52 +11838,6 @@
 - [3972357](reports/2026/3972357.md) CVE-2026-87862: HSTS cache import drops longer-lived child — curl — - —  — Cleartext Transmission of Sensitive Information
 - [4007917](reports/2026/4007917.md)  One Strict-Transport-Security response header empties the victim's entire HSTS store, silently, — curl — medium —  — Cleartext Transmission of Sensitive Information
 - [3973124](reports/2026/3973124.md) 14: HSTS cache import silently drops a longer-lived child beneath an includeSubDomains parent — curl — - —  — Cleartext Transmission of Sensitive Information
-
-## Insufficiently Protected Credentials (43)
-
-- [745324](reports/2019/745324.md) Account takeover via leaked session cookie — security — high — $20,000 — Insufficiently Protected Credentials
-- [1551586](reports/2022/1551586.md) CVE-2022-27774: Credential leak on redirect — ibb — medium — $2,400 — Insufficiently Protected Credentials
-- [1700734](reports/2023/1700734.md) Shop App - Attacker is able to intercept authorization code during authentication (OAuth) and is able to get access to Microsoft Outlook email account — shopify — low — $900 — Insufficiently Protected Credentials
-- [238260](reports/2020/238260.md) Uninstalling Slack for Windows (64-bit), then reinstalling keeps you logged in without authentication — slack — low — $500 — Insufficiently Protected Credentials
-- [1551591](reports/2022/1551591.md) CVE-2022-27776: Auth/cookie leak on redirect — ibb — low — $480 — Insufficiently Protected Credentials
-- [3400143](reports/2026/3400143.md) Credential Disclosure via Unvalidated directDownloadUrl (Missing DontAddCredentialsAttribute) — nextcloud — medium — $250 — Insufficiently Protected Credentials
-- [4000185](reports/2026/4000185.md) HackerOne Code sends live password-reset tokens to Segment in automatic page events — security — low — $200 — Insufficiently Protected Credentials
-- [4071670](reports/2026/4071670.md) HackerOne Code: a live password reset token reaches Datadog RUM, and the same session records the account it unlocks — security — low — $200 — Insufficiently Protected Credentials
-- [233402](reports/2017/233402.md) Possible Subdomain Takeover — mixmax — medium —  — Insufficiently Protected Credentials
-- [329798](reports/2018/329798.md) h1-202 leaderboard photo discloses local wifi password  — security — medium —  — Insufficiently Protected Credentials
-- [411620](reports/2019/411620.md) Form Replay in customer information form — chaturbate — medium —  — Insufficiently Protected Credentials
-- [235216](reports/2019/235216.md) Exposed FTP Credentials on ███████ — deptofdefense — medium —  — Insufficiently Protected Credentials
-- [241116](reports/2019/241116.md) Admin Salt Leakage on DoD site. — deptofdefense — medium —  — Insufficiently Protected Credentials
-- [766770](reports/2020/766770.md) China - Leaked credentials permitted a limited ability to create Starbucks coupons and cards — starbucks — high —  — Insufficiently Protected Credentials
-- [806213](reports/2020/806213.md) Sensitive Information Leaking Through DoD Owned Website. [██████████] — deptofdefense — critical —  — Insufficiently Protected Credentials
-- [805027](reports/2020/805027.md) Sensitive Information Leaking Through DARPA Website. [█████████] — deptofdefense — medium —  — Insufficiently Protected Credentials
-- [855618](reports/2020/855618.md) Account takeover intercepting magic link for Arrive app — shopify — low —  — Insufficiently Protected Credentials
-- [732431](reports/2020/732431.md) Improper integrity protection of server-side encryption keys — nextcloud — high —  — Insufficiently Protected Credentials
-- [743505](reports/2020/743505.md) Improper confidentiality protection of server-side encryption keys — nextcloud — medium —  — Insufficiently Protected Credentials
-- [972561](reports/2020/972561.md) kubeadm logs tokens before deleting them — kubernetes — low —  — Insufficiently Protected Credentials
-- [794407](reports/2021/794407.md) nextcloud-snap CircleCI project has vulnerable configuration which can lead to exposing secrets — nextcloud — high —  — Insufficiently Protected Credentials
-- [1051885](reports/2021/1051885.md) Insecure ███████ credentials on staging app at ████ leads to application takeover — deptofdefense — high —  — Insufficiently Protected Credentials
-- [1093908](reports/2021/1093908.md) IDOR leads to Leakage an ██████████ Login Information — deptofdefense — medium —  — Insufficiently Protected Credentials
-- [1543773](reports/2022/1543773.md) CVE-2022-27774: Credential leak on redirect — curl — high —  — Insufficiently Protected Credentials
-- [1547048](reports/2022/1547048.md) CVE-2022-27776: Auth/cookie leak on redirect  — curl — medium —  — Insufficiently Protected Credentials
-- [1568175](reports/2022/1568175.md) Credential leak on redirect — curl — medium —  — Insufficiently Protected Credentials
-- [1569926](reports/2022/1569926.md) Credential leak when use two url — curl — medium —  — Insufficiently Protected Credentials
-- [817331](reports/2022/817331.md) Weak/Auto Fill Password — mtn_group — critical —  — Insufficiently Protected Credentials
-- [1720621](reports/2022/1720621.md) Autofill/Autosave password on login — yelp — medium —  — Insufficiently Protected Credentials
-- [963384](reports/2022/963384.md) mysql credentials exposed on - https://cz.acronis.com/docker-compose.yml — acronis — low —  — Insufficiently Protected Credentials
-- [1639600](reports/2023/1639600.md) Hashed data exposure via WebSockets to Workspace Members — slack — critical —  — Insufficiently Protected Credentials
-- [2352676](reports/2024/2352676.md) cookie is sent on redirect — curl — medium —  — Insufficiently Protected Credentials
-- [2408074](reports/2024/2408074.md) Proxy-Authorization header not cleared on cross-origin redirect in undici.request — nodejs — low —  — Insufficiently Protected Credentials
-- [3419636](reports/2025/3419636.md)  Authentication Token Theft via Open Redirect in Callback URL Parameter — lemlist — critical —  — Insufficiently Protected Credentials
-- [3459417](reports/2026/3459417.md) CVE-2025-14524: bearer token leak on cross-protocol redirect — curl — low —  — Insufficiently Protected Credentials
-- [3514263](reports/2026/3514263.md) libcurl: Improper Authentication State Management on Cross-Protocol Redirects — curl — low —  — Insufficiently Protected Credentials
-- [3516878](reports/2026/3516878.md) Cross‑origin cookies leak and injection risk when using a custom Host header — curl — - —  — Insufficiently Protected Credentials
-- [3680038](reports/2026/3680038.md) Digest Auth State Leak on Cross-Origin Redirect via Netrc - Username and Password Hash Sent to Wrong Host — curl — medium —  — Insufficiently Protected Credentials
-- [3756699](reports/2026/3756699.md) lib/ldap.c follows attacker-controlled LDAP referrals and binds to a second server; WinLDAP builds leak current logon credentials (confirmed on Window — curl — medium —  — Insufficiently Protected Credentials
-- [3761647](reports/2026/3761647.md) TLS conn reuse and session cache ignore fsslctx callback and ssl_config_data flags ( incomplete fix variant of 7541ae569 ) — curl — high —  — Insufficiently Protected Credentials
-- [3749428](reports/2026/3749428.md) curl cross-origin HTTPS redirect reuses TLS client certificate for unintended second-origin mTLS authentication — curl — low —  — Insufficiently Protected Credentials
-- [4105790](reports/2026/4105790.md) FTP authentication options leak to a cross-origin FTP redirect with unrestricted auth disabled — curl — low —  — Insufficiently Protected Credentials
-- [4125043](reports/2026/4125043.md) netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections) — curl — medium —  — Insufficiently Protected Credentials
 
 ## NULL Pointer Dereference (37)
 

@@ -1,6 +1,6 @@
 # @zseano — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
 - Posts in this file: 439
 - Conversations/threads: 381
@@ -213,9 +213,9 @@ Tags (automatic): XSS, Platform: HackerOne
 
 **Quoted post (full text):**
 
-    #### Quoted post — @1424127333632512004 — 2026-12-15 17:35 UTC (2026-12-15 18:35 WAT)
+    #### Quoted post — @Nightmaresrea — 2026-12-15 17:35 UTC (2026-12-15 18:35 WAT)
     
-    - URL: https://x.com/1424127333632512004/status/2132892332760658101
+    - URL: https://x.com/Nightmaresrea/status/2132892332760658101
     - Metrics (at fetch): bookmark 186, impression 15801, like 330, quote 2, reply 16, retweet 31
     
     > Hackerone - Stored XSS 

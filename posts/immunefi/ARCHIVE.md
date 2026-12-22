@@ -1,11 +1,120 @@
 # @immunefi — full verbatim X archive (security-relevant posts)
 
-_Generated 2026-12-21 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
+_Generated 2026-12-22 from the X API (full-archive search + timeline). Every post below is copied word-for-word; t.co links are expanded; quoted posts are inlined in full; media are listed with alt text when the author provided it. Posts are grouped by conversation (a thread = the author's root post followed by their own replies, oldest first). Groups are newest first. An agent without X access can rely on this file._
 
-- Posts in this file: 180
-- Conversations/threads: 132
+- Posts in this file: 186
+- Conversations/threads: 138
 - Oldest post captured: 2021-09-16
-- Newest post captured: 2026-12-18
+- Newest post captured: 2026-12-21
+
+
+---
+
+## 2026-12-21 · Post · The Cosmos program: https://t.co/f9LOTnfkIA
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge
+
+
+### Post — @immunefi — 2026-12-21 20:17 UTC (2026-12-21 21:17 WAT)
+
+- URL: https://x.com/immunefi/status/2135107465004109946
+- Metrics (at fetch): bookmark 0, impression 308, like 1, quote 0, reply 0, retweet 0
+
+> The Cosmos program: https://t.co/f9LOTnfkIA
+
+
+---
+
+## 2026-12-21 · Post · IBC connects 200+ networks and has moved $50B+ since 2021, per Cosmos.
+
+
+Tags (automatic): Blockchain / L1-L2 / bridge, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-21 20:17 UTC (2026-12-21 21:17 WAT)
+
+- URL: https://x.com/immunefi/status/2135107453000003869
+- Metrics (at fetch): bookmark 0, impression 1696, like 15, quote 0, reply 4, retweet 1
+
+> IBC connects 200+ networks and has moved $50B+ since 2021, per Cosmos.
+>
+> The @cosmos bug bounty program on Immunefi, live since June, has had 119 researchers engaged with 325 reports sent, while the team pushed 1,057 commits to the 18 repos in scope. https://t.co/izlaOlkbti
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaFs6eyacAA5Iuo.jpg — no alt text provided by author
+
+
+---
+
+## 2026-12-21 · Post · Start here: https://t.co/qQdIb5HU9x
+
+
+### Post — @immunefi — 2026-12-21 13:42 UTC (2026-12-21 14:42 WAT)
+
+- URL: https://x.com/immunefi/status/2135008048473313314
+- Metrics (at fetch): bookmark 2, impression 652, like 2, quote 0, reply 0, retweet 0
+
+> Start here: https://t.co/qQdIb5HU9x
+
+
+---
+
+## 2026-12-21 · Post · A new bug bounty is live on Immunefi.
+
+
+Tags (automatic): AI-assisted hunting, Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-21 13:42 UTC (2026-12-21 14:42 WAT)
+
+- URL: https://x.com/immunefi/status/2135008036167266484
+- Metrics (at fetch): bookmark 19, impression 5195, like 48, quote 0, reply 5, retweet 4
+
+> A new bug bounty is live on Immunefi.
+>
+> @PlyraLabs has opened its program, with rewards of up to $1,000.
+>
+> PLYRA builds AI software for lenders. It checks every loan in a portfolio overnight and drafts the next step, and nothing goes out until a person on the lender's team approves https://t.co/3k5BpCIH4y
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaESfqwawAAd9Vr.jpg — alt text: "Immunefi card: new PLYRA bug bounty, up to $1,000. A masked researcher in cyberpunk gear on the left and a glowing circuit-line version of the same figure on the right, separated by a gap holding three stacked isometric platforms."
+
+
+---
+
+## 2026-12-21 · Post · Alchemix's program: https://t.co/rWvfoOjkhl
+
+
+### Post — @immunefi — 2026-12-21 11:18 UTC (2026-12-21 12:18 WAT)
+
+- URL: https://x.com/immunefi/status/2134971824996077678
+- Metrics (at fetch): bookmark 0, impression 456, like 1, quote 0, reply 0, retweet 0
+
+> Alchemix's program: https://t.co/rWvfoOjkhl
+
+
+---
+
+## 2026-12-21 · Post · Alchemix V3 reached $43.1M in TVL on October 7.
+
+
+Tags (automatic): Platform: Immunefi
+
+
+### Post — @immunefi — 2026-12-21 11:18 UTC (2026-12-21 12:18 WAT)
+
+- URL: https://x.com/immunefi/status/2134971812752880078
+- Metrics (at fetch): bookmark 4, impression 3107, like 26, quote 0, reply 7, retweet 3
+
+> Alchemix V3 reached $43.1M in TVL on October 7.
+>
+> V3 is secured by a bug bounty program on Immunefi, live since February.
+>
+> 143 researchers engaged with it in 2026 and sent 238 reports, and they will continue to scan their code as long as it holds funds, update after update. https://t.co/jVQ5JLEKoK
+
+**Media:**
+- photo: https://pbs.twimg.com/media/HaDxjL1bgAA1aIM.jpg — no alt text provided by author
 
 
 ---
@@ -3309,9 +3418,9 @@ Tags (automatic): Smart contract / DeFi, Memory corruption / native, AI-assisted
 
 **Quoted post (full text):**
 
-    #### Quoted post — @152288496 — 2026-11-16 01:55 UTC (2026-11-16 02:55 WAT)
+    #### Quoted post — @skydev0h — 2026-11-16 01:55 UTC (2026-11-16 02:55 WAT)
     
-    - URL: https://x.com/152288496/status/2122146503644913683
+    - URL: https://x.com/skydev0h/status/2122146503644913683
     - Metrics (at fetch): bookmark 6, impression 4730, like 115, quote 3, reply 3, retweet 2
     
     > Congratulations to @immunefi on reaching 100,000 reports! 🎉 [pic.x.com/WObm4U2z2Y]
