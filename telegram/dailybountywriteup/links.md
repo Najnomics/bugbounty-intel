@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13318**
+Total distinct URLs: **13328**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13324,3 +13324,13 @@ Total distinct URLs: **13318**
 | [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | The redirect parameter ran JavaScript | https://medium.com/@devanshpatel930/the-redirect-parameter-ran-javascript-046a511b7e1a |
 | [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | One Endpoint, Two Bypasses | https://mohammedtayyarat.medium.com/one-endpoint-two-bypasses-how-a-leaked-otp-let-me-reset-passwords-and-fake-email-verification-f347f37b5716 |
 | [15056](https://t.me/dailybountywriteup/15056) | 2026-12-21 12:06:28 | How I Discovered an Unauthenticated Router Administration Vulnerability via SSH Authentication… | https://mr4bugs.medium.com/how-i-discovered-an-unauthenticated-router-administration-vulnerability-via-ssh-authentication-3d6c666d28a7 |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | The Easiest OPEN REDIRECT you can find. | https://osintteam.blog/the-easiest-open-redirect-you-can-find-1cacb6b2f158 |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | From test/test to Account Takeover | https://medium.com/@silentcipher420/from-test-test-to-account-takeover-chaining-three-bugs-in-a-telecom-login-server-ba4757df6851 |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | Authentication vs Authorization Bugs | https://nitingavhane.medium.com/authentication-vs-authorization-bugs-the-flaws-that-lead-to-account-takeover-ed36983c450c |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | HubSpot RCE | https://masimshahzad.medium.com/hubspot-rce-hubl-expression-language-injection-1b85ce928421 |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | Shopify Store Takeover | https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | Uber Account Takeover | https://masimshahzad.medium.com/uber-account-takeover-10k-reset-token-leak-7f071b6e1162 |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | How I Connected Burp Suite Pro to OpenCode (AI) on Kali Linux — And Solved a PortSwigger Lab With… | https://medium.com/@rahultandale024/how-i-connected-burp-suite-pro-to-opencode-ai-on-kali-linux-and-solved-a-portswigger-lab-with-bd528d5a480a |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | How an Image Proxy Endpoint Turned Into an Internal Port Scanner | https://medium.com/@jhack4356/how-an-image-proxy-endpoint-turned-into-an-internal-port-scanner-dadc96ddd6e0 |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection | https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a |
+| [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | How Bug Bounty Hunters Exploit SSO — Stories from Real Paid Bugs worth $$$$ | https://rschauhan-infosec.medium.com/how-bug-bounty-hunters-exploit-sso-stories-from-real-paid-bugs-worth-9db135e2dbc7 |

@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12876 reports)
+# HackerOne disclosed reports by weakness (12877 reports)
 
 
 ## Unspecified (1286)
@@ -3239,7 +3239,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (727)
+## Improper Access Control - Generic (728)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3968,6 +3968,7 @@
 - [4322580](reports/2026/4322580.md) Managers without the delete items permission can delete trackers — revive_adserver — none —  — Improper Access Control - Generic
 - [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
 - [3909099](reports/2026/3909099.md) MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums — phpbb — high —  — Improper Access Control - Generic
+- [4157556](reports/2026/4157556.md) Blocked user can still create components in the project they were blocked from (POST /create/component/) — weblate — low —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 

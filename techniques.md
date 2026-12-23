@@ -2,9 +2,17 @@
 
 High-level methodology, recon tips, and bug patterns pulled from the public sources in this repo. Each item is linked to its source. This is a workflow aid, not an exploit guide: reproduction steps and payloads stay in the original writeups.
 
-Last updated: 22 December 2026 (Africa/Lagos).
+Last updated: 23 December 2026 (Africa/Lagos).
 
 ---
+
+## 23 December 2026 (new)
+
+- **Bubblewrap (`bwrap`) missing `--unshare-ipc` cross-session escape (Lean 4 web editor):** Audit multi-tenant code playgrounds and sandboxed runners for missing Linux namespace flags (`--unshare-ipc`, `--unshare-pid`, `--unshare-net`) and probe SysV IPC / `/dev/shm` / abstract Unix sockets across concurrent sessions. Sources: [posts/trailofbits/2026-12-22-2135348456361197726.md](posts/trailofbits/2026-12-22-2135348456361197726.md), [writeups/trailofbits/2026-12-22-escaping-the-lean-web-editors-sandbox.md](writeups/trailofbits/2026-12-22-escaping-the-lean-web-editors-sandbox.md).
+- **Parenthesis-less XSS via ES2025 `using` + `Symbol.dispose` (66 chars):** Execute `alert(1)` without spaces, quotes, parentheses, square brackets, backticks, or arrow functions using explicit resource management (`using`) and `new class extends Array{0=1}`. Sources: [posts/garethheyes/2026-12-22-2135373736463257842.md](posts/garethheyes/2026-12-22-2135373736463257842.md), [writeups/garethheyes/2026-12-22-xss-golfing-with-ai.md](writeups/garethheyes/2026-12-22-xss-golfing-with-ai.md).
+- **EIP-8141 `set-delegate` / `SETSELFDELEGATE` wallet lock-in:** Check delegated smart-wallet specs and implementations for an unconditional, non-bricking escape hatch to revoke delegation. Source: [posts/pcaversaccio/2026-12-22-2135397353213530426.md](posts/pcaversaccio/2026-12-22-2135397353213530426.md).
+- **Out-of-model `mitmproxy` scope & recorded-traffic verification (@mdp_sec):** Enforce scope allowlists in `mitmproxy` outside the LLM, reject any finding without recorded HTTP response proof, and run a cold hostile escalator live retest with model-refusal fallback chains. Sources: [posts/mdp_sec/2026-12-22-2135277141302386891.md](posts/mdp_sec/2026-12-22-2135277141302386891.md), [harness/2026-12-23-lean-bwrap-ipc-escape-xss-using-dispose-eip8141-lockin-mitmproxy-harness.md](harness/2026-12-23-lean-bwrap-ipc-escape-xss-using-dispose-eip8141-lockin-mitmproxy-harness.md).
+- **Project-block fail-open on creation wizards (Weblate H1 #4157556):** Test create/write wizard endpoints when a user is blocked at the project/org level; querysets built from raw team memberships often forget blocklist filters. Source: [hackerone/reports/2026/4157556.md](hackerone/reports/2026/4157556.md).
 
 ## 22 December 2026 (new)
 

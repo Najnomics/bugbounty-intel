@@ -143,3 +143,8 @@ _Auto-maintained from `harness/findings.jsonl`. 6 finding(s). Full verbatim post
 ## 2026-12-22 run additions
 
 - **Burp Hackvertor v2.2.71 workflow tips:** Smart Paste (`CMD+ALT+P` in Burp, `CMD+SHIFT+V` in web Hackvertor) auto-decodes clipboard content and wraps Hackvertor tags ([`2135072492708302876`](../posts/garethheyes/2026-12-21-2135072492708302876.md)); Multi-encoder (`CMD+ALT+M`) can now register Intruder extension-generated payloads directly ([`2135124436831322131`](../posts/garethheyes/2026-12-21-2135124436831322131.md)).
+
+## 2026-12-23 run additions
+
+- **XSS golfing with AI (PortSwigger Research, 66-char parenthesis-less `alert(1)`):** Uses ES2025 `using` / `Symbol.dispose` and `new class extends Array{0=1}` to execute `alert(1)` with no spaces, quotes, parentheses, square brackets, backticks, or arrow functions. [post](../posts/garethheyes/2026-12-22-2135373736463257842.md) · [writeup](../writeups/garethheyes/2026-12-22-xss-golfing-with-ai.md).
+- **Hackvertor Smart Paste & Intruder payload demos:** [Smart Paste](../posts/garethheyes/2026-12-22-2135316501037035978.md), [Intruder payloads](../posts/garethheyes/2026-12-22-2135316960066023720.md).

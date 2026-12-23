@@ -21,3 +21,7 @@ Compiled 23 Nov 2026 (WAT). Watched for the ZK / cryptography layer; full verbat
 ## 2026-12-19 run additions
 
 - Non-technical / commentary (Leap quote, Paradigm swarm scaling laws reply). Linked arXiv 2610.07447 saved: [arxiv](../writeups/kobigurk/arxiv-2610.07447.md).
+
+## 2026-12-23 run additions
+
+- Linked Anthropic `crypto-notes` note 000019 ("Walking Out of Minicrypt" — linear code equivalence / LESS signature scheme). [post](../posts/kobigurk/2026-12-22-2135487046181597385.md) · [writeup](../writeups/kobigurk/2026-12-22-anthropics-crypto-notes-000019-walking-out-of-minicrypt.md).

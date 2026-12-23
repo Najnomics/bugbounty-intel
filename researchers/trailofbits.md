@@ -28,3 +28,10 @@ Org account, in the watch list for OSS-vulnerability and Web3/crypto research. N
 - **How found:** Trail of Bits + OpenAI independently, using GPT-5.6 / GPT-6 / GPT-6 Cyber.
 - **Takeaways:** audit native extensions for debug-only asserts; treat cross-request parser caches as poisoning surfaces.
 - **Files:** [post](../posts/trailofbits/2026-12-10-2130999790867488824.md), [ToB writeup](../writeups/trailofbits/unpatched-critical-vulnerabilities-in-orjson.md), [CERT VU#691395](../writeups/trailofbits/cert-vu-691395-orjson-heap-oob-write.md), [CVE-2026-111182 page](../writeups/trailofbits/infrastack-cve-2026-111182-orjson-key-cache-collision.md), [python.org thread](../writeups/trailofbits/python-discuss-critical-unpatched-orjson.md).
+
+## 2026-12-23 run additions
+
+### Lean 4 web editor Bubblewrap sandbox escape (`--unshare-ipc` missing)
+- **Bug class:** Container/sandbox isolation bypass (shared IPC namespace).
+- **Root cause:** `live.lean-lang.org` launched per-session `bwrap` sandboxes without `--unshare-ipc`, letting one user's Lean session read IPC messages from another user's session. Fixed by adding `--unshare-ipc`. Found during Patch the Planet using GPT-5.6 Sol/Cyber.
+- **Files:** [post](../posts/trailofbits/2026-12-22-2135348456361197726.md) · [writeup](../writeups/trailofbits/2026-12-22-escaping-the-lean-web-editors-sandbox.md).

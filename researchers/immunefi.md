@@ -57,3 +57,7 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 ## 2026-12-19 run additions
 
 - Avalanche bug bounty reopened (up to $30k, 28 assets incl. ICM contracts): [post](../posts/immunefi/2026-12-18-2133918546128437538.md). Parallel program (max $250K, 69 reports this year): [post](../posts/immunefi/2026-12-18-2133941405353701733.md).
+
+## 2026-12-23 run additions
+
+- **$49,988 Critical web app bounty (undisclosed target, researcher `nishimura`):** Attacker could alter transactions sent from users' connected wallets ([post](../posts/immunefi/2026-12-22-2135404754495021273.md)). Also highlighted 0x Project's live scope ($64.2B routed YTD, 1,456 commits) ([post](../posts/immunefi/2026-12-22-2135359205687296051.md)).

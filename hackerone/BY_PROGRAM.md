@@ -5579,7 +5579,7 @@
 - [1454359](reports/2022/1454359.md) Reflected Xss On https://vk.com/search — vkcom — medium — $500 — Cross-site Scripting (XSS) - Reflected
 - [1343528](reports/2022/1343528.md) Уязвимость в приложении для Android — vkcom — high — $3,000 — Improper Authentication - Generic
 
-## weblate (170)
+## weblate (171)
 
 - [223350](reports/2017/223350.md) Web server is vulnerable to Beast Attack — weblate — low —  — Cryptographic Issues - Generic
 - [225100](reports/2017/225100.md) CSRF to Connect third party Account — weblate — medium —  — Cross-Site Request Forgery (CSRF)
@@ -5751,6 +5751,7 @@
 - [4162522](reports/2026/4162522.md) Restricted Component Repository Configuration Disclosed Through Linked Component API — weblate — medium —  — Improper Access Control - Generic
 - [4213266](reports/2026/4213266.md) Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config` — weblate — medium —  — Uncontrolled Resource Consumption
 - [4145567](reports/2026/4145567.md) Project backup revision option injection enables remote code execution as the Weblate service user — weblate — critical —  — OS Command Injection
+- [4157556](reports/2026/4157556.md) Blocked user can still create components in the project they were blocked from (POST /create/component/) — weblate — low —  — Improper Access Control - Generic
 
 ## automattic (166)
 

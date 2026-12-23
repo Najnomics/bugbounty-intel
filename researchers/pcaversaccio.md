@@ -37,3 +37,7 @@ Index of captured posts and analysis (already-watched handle; index file created
 ## 2026-12-20 update
 
 - **Ethereum PQ migration complexity:** 5-post thread warning that post-quantum migration complexity is becoming a fundamental security risk for ordinary users, not merely an implementation detail. ([2134255990963138963](../posts/pcaversaccio/2026-12-19-2134255990963138963.md))
+
+## 2026-12-23 run additions
+
+- **EIP-8141 `set-delegate` / `SETSELFDELEGATE` lock-in risk:** Under current EIP-8141 specs, delegating an account to an arbitrary wallet transfers execution control without a protocol-guaranteed independent path to invoke `SETSELFDELEGATE` to return to `DEFAULT_ACCOUNT`. Also critiques bending account architecture around leanSPHINCS/leanPCS ID-based key binding. [post](../posts/pcaversaccio/2026-12-22-2135397353213530426.md).
