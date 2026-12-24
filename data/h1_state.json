@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-23 (Africa/Lagos)",
+ "generated": "2026-12-24 (Africa/Lagos)",
  "status": "complete",
- "enumerated": 12877,
- "captured": 12877,
+ "enumerated": 12882,
+ "captured": 12882,
  "content": {
-  "body": 10076,
-  "summary": 2801
+  "body": 10078,
+  "summary": 2804
  },
  "also_in_telegram_writeups": 747,
  "failed_ids": [],
- "last_disclosed_at": "2026-12-22T13:34:36.228Z",
- "last_disclosed_id": "4157556",
+ "last_disclosed_at": "2026-12-23T20:01:13.806Z",
+ "last_disclosed_id": "4195623",
  "max_report_id": 4336400,
  "enumeration": "POST https://hackerone.com/graphql search(index: CompleteHacktivityReportIndex, query_string: \"disclosed:true AND disclosed_at:[A TO B]\", sort disclosed_at ASC, size 100) \u2014 one window per month (<10k results/window)",
  "fetch": "GET https://hackerone.com/reports/<id>.json (6 threads, 0.25s gap, 60s pause on 429)",

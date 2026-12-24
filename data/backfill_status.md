@@ -1,7 +1,8 @@
 # Backfill status (X full-archive search)
 
-Updated 2026-12-20 07:05 WAT (Africa/Lagos). Counts = verbatim posts per account in the archive (retweets excluded). 'Before' = commit d427256 (start of this pass).
+Updated 2026-12-24 07:10 WAT (Africa/Lagos).
 
+- **2026-12-24 update:** Backfill cursor `t25` (`(from:lonelysloth_sec OR from:mdp_sec) -is:retweet`) **COMPLETED** (+48 raw posts across 4 pages reaching `2026-11-22T04:53:55Z`, all already on disk from earlier passes; `done: true`).
 - **2026-12-23 update:** Backfill +491 raw posts (+226 new root files: `@mdp_sec` +209, `@lonelysloth_sec` +17) on open cursor `t25` (`(from:lonelysloth_sec OR from:mdp_sec) -is:retweet`, +20 pages, 886 total in cursor, oldest `2026-11-19`, cursor **OPEN**).
 - **2026-12-22 update:** Backfill +150 new watched posts — `@saxenism` (`saxenism`, 3 pages, 38 total, oldest `2026-10-31`) **DONE**; `t25b` (`@0xriptide` +6 / `@SuyashS91823422` +6, 4 pages, 51 total, oldest `2026-11-23`) **DONE**; `t25` (`@lonelysloth_sec` / `@mdp_sec` +118, 16 pages, 395 total, oldest `2026-11-22`, cursor **OPEN**).
 - **2026-12-21 update:** `@mikio815` (`tl_mikio815`) timeline backfill **COMPLETED** (+366 new watched posts / 415 raw across 15 pages, reaching `2024-08-30`, `done: true`).

@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12877 reports)
+# HackerOne disclosed reports by weakness (12882 reports)
 
 
 ## Unspecified (1286)
@@ -3239,7 +3239,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (728)
+## Improper Access Control - Generic (729)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3969,6 +3969,7 @@
 - [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
 - [3909099](reports/2026/3909099.md) MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums — phpbb — high —  — Improper Access Control - Generic
 - [4157556](reports/2026/4157556.md) Blocked user can still create components in the project they were blocked from (POST /create/component/) — weblate — low —  — Improper Access Control - Generic
+- [4029778](reports/2026/4029778.md) Mail delegation: a delegate can send mail from aliases of the owner's non-delegated accounts (aliasId is never validated) — nextcloud — medium —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -7712,7 +7713,7 @@
 - [4081135](reports/2026/4081135.md) Privilege escalation via unfiltered role restoration in project backup import — weblate — critical —  — Privilege Escalation
 - [4004074](reports/2026/4004074.md) Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAccessible() classifies the admin target via IP-gated isAdmin() — nextcloud — medium —  — Privilege Escalation
 
-## Business Logic Errors (360)
+## Business Logic Errors (361)
 
 - [894569](reports/2020/894569.md) An attacker can run pipeline jobs as arbitrary user — gitlab — critical — $12,000 — Business Logic Errors
 - [307239](reports/2018/307239.md) Double Payout via PayPal — coinbase — critical — $10,000 — Business Logic Errors
@@ -8074,6 +8075,7 @@
 - [4179257](reports/2026/4179257.md)  Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart — solidus — medium —  — Business Logic Errors
 - [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
 - [4324512](reports/2026/4324512.md) Unsigned click logging allows click forgery in delivery — revive_adserver — none —  — Business Logic Errors
+- [4124927](reports/2026/4124927.md) Nextcloud DAV pagination token replays cached resource properties across authenticated users — nextcloud — medium —  — Business Logic Errors
 
 ## Memory Corruption - Generic (308)
 
@@ -8992,7 +8994,7 @@
 - [4172573](reports/2026/4172573.md) In-Game Overlay UI Displays Spoofed Names in Received Game Invites — rockstargames — medium —  — Insecure Direct Object Reference (IDOR)
 - [4247648](reports/2026/4247648.md) Cross-agency tracker access and takeover through tracker-edit.php — revive_adserver — medium —  — Insecure Direct Object Reference (IDOR)
 
-## Open Redirect (273)
+## Open Redirect (274)
 
 - [26962](reports/2015/26962.md) open redirect in rfc6749 — ibb — - — $3,000 — Open Redirect
 - [1865991](reports/2023/1865991.md) Open Redirect Vulnerability in Action Pack — ibb — medium — $2,400 — Open Redirect
@@ -9267,6 +9269,7 @@
 - [3588801](reports/2026/3588801.md) OAuth redirect uri validation bypass for :proxima_first_party_sync apps — github — high —  — Open Redirect
 - [3972760](reports/2026/3972760.md) Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads attacker content inside a HEY BrowserWindow — basecamp — medium —  — Open Redirect
 - [3933198](reports/2026/3933198.md) wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list — wordpress — medium —  — Open Redirect
+- [3604109](reports/2026/3604109.md) Improper Authorization in Handler for Custom URL Scheme — nextcloud — medium —  — Open Redirect
 
 ## Server-Side Request Forgery (SSRF) (237)
 
@@ -9508,7 +9511,7 @@
 - [3943272](reports/2026/3943272.md) SSRF via Service Configuration — ibm — - —  — Server-Side Request Forgery (SSRF)
 - [3757841](reports/2026/3757841.md) POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding allows outbound requests to cloud IMDS (GCP/AWS) — vercel — critical —  — Server-Side Request Forgery (SSRF)
 
-## SQL Injection (234)
+## SQL Injection (235)
 
 - [383127](reports/2018/383127.md) SQL Injection in report_xml.php through countryFilter[] parameter — valve — critical — $25,000 — SQL Injection
 - [273946](reports/2017/273946.md) www.drivegrab.com SQL injection — grab — high — $4,500 — SQL Injection
@@ -9744,6 +9747,7 @@
 - [3896779](reports/2026/3896779.md) Blind SQL injection due to request precedence issue in global input registration — revive_adserver — high —  — SQL Injection
 - [4228805](reports/2026/4228805.md) SQL injection via includebanner array keys in zone-include.php — revive_adserver — medium —  — SQL Injection
 - [4216475](reports/2026/4216475.md) error based SQL injection on ████████ — essity — critical —  — SQL Injection
+- [4084798](reports/2026/4084798.md) Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLASH_ESCAPES  — mariadb — medium —  — SQL Injection
 
 ## Path Traversal (233)
 
@@ -12985,6 +12989,14 @@
 - [1278050](reports/2021/1278050.md) [CVE-2021-29156 on ForgeRock OpenAm] LDAP Injection in Webfinger Protocol! — deptofdefense — medium —  — LDAP Injection
 - [1278891](reports/2021/1278891.md) [CVE-2021-29156] LDAP Injection at https://██████ — deptofdefense — medium —  — LDAP Injection
 
+## Use of Hard-coded Cryptographic Key (5)
+
+- [531032](reports/2020/531032.md) Slack DTLS uses a private key that is in the public domain, which may lead to SRTP stream hijack — slack — high — $2,000 — Use of Hard-coded Cryptographic Key
+- [2353237](reports/2024/2353237.md) Infromation Disclosure To Use of Hard-coded Cryptographic Key — reddit — medium —  — Use of Hard-coded Cryptographic Key
+- [1302395](reports/2024/1302395.md) Sauce Labs API key unencrypted in an old commit — rails — medium —  — Use of Hard-coded Cryptographic Key
+- [3295650](reports/2025/3295650.md) Exposure of Hard-coded Private Keys and Credentials in curl Source Repository (CWE-321) — curl — critical —  — Use of Hard-coded Cryptographic Key
+- [4195623](reports/2026/4195623.md) Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 installs (incomplete fix of PR #15148 after commit `9d9043c — wordpress — critical —  — Use of Hard-coded Cryptographic Key
+
 ## XML Injection (5)
 
 - [845832](reports/2020/845832.md) SVG file upload leads to XML injection — lab45 — low —  — XML Injection
@@ -13051,13 +13063,6 @@
 - [1434179](reports/2022/1434179.md) Broken Domain Link Takeover from kubernetes.io docs — kubernetes — low — $100 — Insecure Temporary File
 - [692360](reports/2020/692360.md) UNRESTRICTED FILE UPLOAD AT chat.makerdao.com — makerdao_bbp — high —  — Insecure Temporary File
 - [4125257](reports/2026/4125257.md) Symlink-following truncation of arbitrary files in `Curl_fopen()` when saving cookie jars, HSTS, or alt-svc caches — curl — low —  — Insecure Temporary File
-
-## Use of Hard-coded Cryptographic Key (4)
-
-- [531032](reports/2020/531032.md) Slack DTLS uses a private key that is in the public domain, which may lead to SRTP stream hijack — slack — high — $2,000 — Use of Hard-coded Cryptographic Key
-- [2353237](reports/2024/2353237.md) Infromation Disclosure To Use of Hard-coded Cryptographic Key — reddit — medium —  — Use of Hard-coded Cryptographic Key
-- [1302395](reports/2024/1302395.md) Sauce Labs API key unencrypted in an old commit — rails — medium —  — Use of Hard-coded Cryptographic Key
-- [3295650](reports/2025/3295650.md) Exposure of Hard-coded Private Keys and Credentials in curl Source Repository (CWE-321) — curl — critical —  — Use of Hard-coded Cryptographic Key
 
 ## Improper Handling of URL Encoding (Hex Encoding) (4)
 

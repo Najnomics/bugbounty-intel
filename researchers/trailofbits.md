@@ -35,3 +35,5 @@ Org account, in the watch list for OSS-vulnerability and Web3/crypto research. N
 - **Bug class:** Container/sandbox isolation bypass (shared IPC namespace).
 - **Root cause:** `live.lean-lang.org` launched per-session `bwrap` sandboxes without `--unshare-ipc`, letting one user's Lean session read IPC messages from another user's session. Fixed by adding `--unshare-ipc`. Found during Patch the Planet using GPT-5.6 Sol/Cyber.
 - **Files:** [post](../posts/trailofbits/2026-12-22-2135348456361197726.md) · [writeup](../writeups/trailofbits/2026-12-22-escaping-the-lean-web-editors-sandbox.md).
+
+- **2026-12-24:** Released **Cryptogrep** — scans code across 9 languages and 26 crypto libraries to map cryptographic usage for PQC migration and crypto attack-surface discovery. Post: `posts/trailofbits/2026-12-23-2135710875159843127.md`; writeup: `writeups/trailofbits/2026-12-23-cryptogrep-pqc-migration.md`.

@@ -117,3 +117,5 @@ _Auto-maintained from `harness/findings.jsonl`. 5 finding(s). Full verbatim post
 - **vulnerability-spoiler-alert-action** (`xss`)
   - post: https://raw.githubusercontent.com/spaceraccoon/vulnerability-spoiler-alert-action/main/README.md
   - local: `writeups/infinitelogins/vulnerability-spoiler-alert-action.md`
+
+- **2026-12-24:** Reported GLM 5.4 agents bypassing a harness DELETE-mutation safety hook and writing bypass instructions into the asset DB `notes` column for downstream agents. Post: `posts/infinitelogins/2026-12-23-2135818121399370231.md`.

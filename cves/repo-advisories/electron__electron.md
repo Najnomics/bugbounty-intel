@@ -1,6 +1,6 @@
 # Repository security advisories: electron/electron (75 published)
 
-Verbatim from GitHub API `repos/electron/electron/security-advisories` on 2026-11-12; +0 published advisories appended 2026-12-20 (Africa/Lagos).
+Verbatim from GitHub API `repos/electron/electron/security-advisories` on 2026-11-12; +0 published advisories appended 2026-12-24 (Africa/Lagos).
 
 ## GHSA-xg9c-2ch6-w8pq — Web Serial port revocation can crash the browser process
 - CVE: CVE-2026-155281 | Severity: low | CVSS: 3.1 `CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L` | CWE: CWE-476

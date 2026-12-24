@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13328**
+Total distinct URLs: **13338**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13334,3 +13334,13 @@ Total distinct URLs: **13328**
 | [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | How an Image Proxy Endpoint Turned Into an Internal Port Scanner | https://medium.com/@jhack4356/how-an-image-proxy-endpoint-turned-into-an-internal-port-scanner-dadc96ddd6e0 |
 | [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection | https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a |
 | [15057](https://t.me/dailybountywriteup/15057) | 2026-12-22 11:41:47 | How Bug Bounty Hunters Exploit SSO — Stories from Real Paid Bugs worth $$$$ | https://rschauhan-infosec.medium.com/how-bug-bounty-hunters-exploit-sso-stories-from-real-paid-bugs-worth-9db135e2dbc7 |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | From Scanner Alerts to Confirmed Vulnerabilities | https://samadhanshimple.medium.com/from-scanner-alerts-to-confirmed-vulnerabilities-a-complete-guide-to-professional-vulnerability-1cc96b2698bd |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | GitHub Desktop RCE | https://masimshahzad.medium.com/github-desktop-rce-custom-uri-scheme-on-macos-6ba475c5b6d2 |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | Facebook OAuth CSRF | https://masimshahzad.medium.com/facebook-oauth-csrf-device-login-token-theft-ba0693eb6fed |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | Yahoo Root SQL Injection | https://masimshahzad.medium.com/yahoo-root-sql-injection-double-url-decoding-flaw-726fc581cdb2 |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | File Upload Vulnerabilities | https://hackersatty.medium.com/file-upload-vulnerabilities-how-i-find-and-report-them-for-bug-bounties-d3477b820a98 |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | Your GitHub OIDC Token Looks Secure. But Is Your Cloud IAM Policy Trusting the Right Identity? | https://medium.com/@psaibtech/your-github-oidc-token-looks-secure-but-is-your-cloud-iam-policy-trusting-the-right-identity-a2efc02070e0 |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | Meta’s $300,000 AI Bounty Won’t Pay for Prompt Injection Alone | https://infosecwriteups.com/metas-300-000-ai-bounty-won-t-pay-for-prompt-injection-alone-56bb63c5e9ee |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | Stop Collecting Payloads | https://medium.com/@shankarnayakvadthyavath/stop-collecting-payloads-how-to-actually-learn-web-pentesting-from-scratch-74f81ee39ce3 |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | JavaScript Secrets | https://meetcyber.net/javascript-secrets-what-bug-hunters-should-look-for-217dcb95fa4f |
+| [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | From Password Reset to Account Takeover | https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54 |

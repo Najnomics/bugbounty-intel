@@ -2421,7 +2421,7 @@
 - [4265852](reports/2026/4265852.md) heap-use-after-free in HSTS cache save via reentrant HSTS write callback — curl — low —  — Use After Free
 - [4336400](reports/2026/4336400.md) CONNECT tunnel reused across different custom `Proxy-Authorization` headers — curl — medium —  — 
 
-## nextcloud (631)
+## nextcloud (634)
 
 - [145344](reports/2016/145344.md) nextcloud.com: Content Injection  Custom 404 Error — nextcloud — - —  — Violation of Secure Design Principles
 - [145495](reports/2016/145495.md) nextcloud.com: Directory listening for 'wp-includes' forders — nextcloud — - —  — Information Disclosure
@@ -3054,6 +3054,9 @@
 - [4084889](reports/2026/4084889.md) end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks — nextcloud — low —  — Insecure Direct Object Reference (IDOR)
 - [4166876](reports/2026/4166876.md) CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1.7.5 — nextcloud — medium —  — Cross-Site Request Forgery (CSRF)
 - [4139495](reports/2026/4139495.md) Second-factor bypass: a Basic-auth login name with a trailing NUL byte skips the 2FA gate (WebDAV and OCS) — nextcloud — medium —  — Improper Authentication - Generic
+- [4124927](reports/2026/4124927.md) Nextcloud DAV pagination token replays cached resource properties across authenticated users — nextcloud — medium —  — Business Logic Errors
+- [4029778](reports/2026/4029778.md) Mail delegation: a delegate can send mail from aliases of the owner's non-delegated accounts (aliasId is never validated) — nextcloud — medium —  — Improper Access Control - Generic
+- [3604109](reports/2026/3604109.md) Improper Authorization in Handler for Custom URL Scheme — nextcloud — medium —  — Open Redirect
 
 ## security (617)
 
@@ -7285,6 +7288,119 @@
 - [3665151](reports/2026/3665151.md) Brave Shields Domain Reordering Leads to Origin Confusion — brave — low —  — Violation of Secure Design Principles
 - [3693295](reports/2026/3693295.md) iOS Brave Playlist "Open in Private Tab" bypasses FaceID requirement for Private Tabs — brave — medium —  — Improper Authentication - Generic
 
+## wordpress (110)
+
+- [221734](reports/2017/221734.md) Administrator(s) Information disclosure via JSON on wordpress.org — wordpress — medium —  — Information Disclosure
+- [224214](reports/2017/224214.md) Lack of Password Confirmation when Changing Password and Email — wordpress — - —  — 
+- [221893](reports/2017/221893.md) XSS in the search bar of mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [222224](reports/2017/222224.md) Stored but [SELF] XSS in mercantile.wordpress.org — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [230435](reports/2017/230435.md) DOM Based XSS In mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
+- [230234](reports/2017/230234.md) [mercantile.wordpress.org] Reflected XSS via AngularJS Template Injection — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [230581](reports/2017/230581.md) Clickjacking wordcamp.org — wordpress — low —  — UI Redressing (Clickjacking)
+- [149589](reports/2017/149589.md) CSRF to add admin [wordpress] — wordpress — - —  — Cross-Site Request Forgery (CSRF)
+- [230232](reports/2017/230232.md) Stored self-XSS in mercantile.wordpress.org checkout — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [204513](reports/2017/204513.md) Infrastructure - Photon - SSRF — wordpress — medium —  — Server-Side Request Forgery (SSRF)
+- [203515](reports/2017/203515.md) Wordpress 4.7.2 - Two XSS in Media Upload when file too large. — wordpress — high —  — Cross-site Scripting (XSS) - Generic
+- [222040](reports/2017/222040.md) Reflected XSS at https://da.wordpress.org/themes/?s= via "s=" parameter  — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [183568](reports/2017/183568.md) [Buddypress] Arbitrary File Deletion through bp_avatar_set — wordpress — high —  — 
+- [258283](reports/2017/258283.md) Clickjacking - https://mercantile.wordpress.org/ — wordpress — low —  — UI Redressing (Clickjacking)
+- [264125](reports/2017/264125.md) Clickjacking mercantile.wordpress.org — wordpress — low —  — UI Redressing (Clickjacking)
+- [263718](reports/2017/263718.md) Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks of same origin frame scripting in general — wordpress — high —  — 
+- [267075](reports/2017/267075.md) Clickjacking irclogs.wordpress.org — wordpress — - —  — UI Redressing (Clickjacking)
+- [222036](reports/2017/222036.md) Missing SSL can leak job token  — wordpress — low —  — Cleartext Transmission of Sensitive Information
+- [277502](reports/2017/277502.md) [BuddyPress 2.9.1] Open Redirect via "wp_http_referer" parameter on "bp-profile-edit" endpoint — wordpress — low —  — Open Redirect
+- [263109](reports/2017/263109.md) Buddypress 2.9.1 - Exceeding the maximum upload size  - XSS leading to potential RCE.  — wordpress — medium —  — 
+- [282176](reports/2017/282176.md) Unauthenticated hidden groups disclosure via Ajax groups search — wordpress — medium —  — Improper Access Control - Generic
+- [224556](reports/2017/224556.md) Self-XSS in WordPress Editor Link Modal — wordpress — low —  — Cross-site Scripting (XSS) - Generic
+- [179920](reports/2017/179920.md) WordPress DB Class, bad implementation of prepare method guides to sqli and information disclosure — wordpress — critical —  — SQL Injection
+- [153093](reports/2017/153093.md) WordPress core  - Denial of Service via Cross Site Request Forgery — wordpress — - —  — Uncontrolled Resource Consumption
+- [220903](reports/2017/220903.md) Authenticated Cross-site Scripting in Template Name — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [187520](reports/2017/187520.md) Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and basic-auth — wordpress — high —  — Cross-Site Request Forgery (CSRF)
+- [278151](reports/2017/278151.md) Content Spoofing @ https://irclogs.wordpress.org/ — wordpress — low —  — Improper Access Control - Generic
+- [250837](reports/2017/250837.md) Stored xss via template injection — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [249759](reports/2017/249759.md) Lack of Sanitization and Insufficient Authentication — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [309714](reports/2018/309714.md) [support.wordcamp.org] - publicly accessible .svn repository — wordpress — none —  — Improper Access Control - Generic
+- [276105](reports/2018/276105.md) Stored XSS in WordPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [282843](reports/2018/282843.md) UnResolved ChangeSet are Visible to Public That also Causes Information Disclosure — wordpress — none —  — Information Disclosure
+- [299112](reports/2018/299112.md) MediaElements XSS — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
+- [309058](reports/2018/309058.md) Open Redirect on the nl.wordpress.net — wordpress — low —  — Open Redirect
+- [295330](reports/2018/295330.md) code.wordpress.net subdomain Takeover — wordpress — medium —  — 
+- [385322](reports/2018/385322.md) Open API For Username enumeration — wordpress — low —  — 
+- [355773](reports/2018/355773.md) XSS on support.wordcamp.org in ajax-quote.php — wordpress — - —  — Cross-site Scripting (XSS) - Reflected
+- [384112](reports/2018/384112.md) xss - reflected — wordpress — low —  — Cross-site Scripting (XSS) - Reflected
+- [273726](reports/2018/273726.md) Information / sensitive data disclosure on some endpoints — wordpress — medium —  — Information Disclosure
+- [223024](reports/2018/223024.md) Clickjacking In jobs.wordpress.net — wordpress — low —  — UI Redressing (Clickjacking)
+- [291878](reports/2018/291878.md) Arbitrary file deletion in wp-core - guides towards RCE and information disclosure — wordpress — critical —  — Path Traversal
+- [240256](reports/2018/240256.md) [mercantile.wordpress.org] Reflected XSS — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [388254](reports/2018/388254.md) Account takeover vulnerability by editor role privileged users/attackers via clickjacking — wordpress — high —  — UI Redressing (Clickjacking)
+- [270060](reports/2018/270060.md) Reflected Swf XSS In ( plugins.svn.wordpress.org ) — wordpress — medium —  — 
+- [221507](reports/2018/221507.md) Multiple stored XSS in WordPress — wordpress — - —  — Cross-site Scripting (XSS) - Stored
+- [404323](reports/2019/404323.md) Logic flaw in the Post creation process allows creating posts with arbitrary types without needing the corresponding nonce — wordpress — high —  — Business Logic Errors
+- [490782](reports/2019/490782.md) Mssing Authorization on Private Message replies (BuddyPress) — wordpress — low —  — Improper Access Control - Generic
+- [487081](reports/2019/487081.md) Stored XSS in Private Message component (BuddyPress) — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
+- [428019](reports/2019/428019.md) CSRF to HTML Injection in Comments — wordpress — high —  — Cross-Site Request Forgery (CSRF)
+- [643908](reports/2019/643908.md) Stored XSS Vulnerability — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [228854](reports/2019/228854.md) WordPress Automatic Update Protocol Does Not Authenticate Updates Provided by the Server — wordpress — high —  — Cryptographic Issues - Generic
+- [592316](reports/2019/592316.md) Stored XSS on byddypress Plug-in via groups name — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [538008](reports/2019/538008.md) Add users to groups who have restricted group invites — wordpress — high —  — Improper Access Control - Generic
+- [659419](reports/2019/659419.md) Reflected XSS on https://make.wordpress.org via 'channel' parameter — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
+- [495515](reports/2019/495515.md) Reflected XSS: Taxonomy Converter via tax parameter — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
+- [682344](reports/2019/682344.md) Parameter tampering : Price Manipulation of Products — wordpress — - —  — Business Logic Errors
+- [298218](reports/2019/298218.md) antispambot does not always escape <, >, &, " and ' — wordpress — low —  — Cross-site Scripting (XSS) - Generic
+- [460911](reports/2019/460911.md) [FG-VD-18-165] Wordpress Cross-Site Scripting Vulnerability Notification II — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [222692](reports/2019/222692.md) plugins.trac.wordpress.org likely vulnerable to Cross Site Tracing (xst), TRACE HTTP method should be disabled — wordpress — - —  — Violation of Secure Design Principles
+- [339483](reports/2019/339483.md) "Bad Protocols Validation" Bypass in "wp_kses_bad_protocol_once" using HTML-encoding without trailing semicolons — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
+- [754352](reports/2019/754352.md) Stored XSS on Wordpress 5.3 via Title Post — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [509930](reports/2020/509930.md) Potential unprivileged Stored XSS through wp_targeted_link_rel — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [205481](reports/2020/205481.md) Wordpress unzip_file path traversal — wordpress — medium —  — Violation of Secure Design Principles
+- [837018](reports/2020/837018.md) Privilege Escalation in BuddyPress core allows Moderate to Administrator  — wordpress — medium —  — 
+- [836187](reports/2020/836187.md) CSRF in Profile Fields allows deleting any field in BuddyPress — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
+- [833782](reports/2020/833782.md) Allow authenticated users can edit, trash,and add new in BuddyPress Emails function — wordpress — medium —  — Privilege Escalation
+- [837256](reports/2020/837256.md) Improper Access Control in Buddypress core allows reply,delete any user's activity — wordpress — medium —  — Improper Access Control - Generic
+- [436928](reports/2020/436928.md) RCE as Admin defeats WordPress hardening and file permissions — wordpress — critical —  — Path Traversal
+- [881918](reports/2020/881918.md) Authenticated Stored Cross-site Scripting in bbPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [914232](reports/2020/914232.md) CSRF on comment post — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
+- [921709](reports/2020/921709.md) Clickjacking on donation page — wordpress — low —  — UI Redressing (Clickjacking)
+- [633231](reports/2020/633231.md) pre-auth Stored XSS in comments via javascript: url when administrator edits user supplied comment — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [497724](reports/2020/497724.md) Stored XSS in Post Preview as Contributor — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
+- [406289](reports/2020/406289.md) Stored XSS on Broken Themes via filename — wordpress — low —  — Cross-site Scripting (XSS) - Stored
+- [179695](reports/2020/179695.md) XSS via unicode characters in upload filename — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
+- [881855](reports/2020/881855.md) Arbitrary change of blog's background image via CSRF — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
+- [1107282](reports/2021/1107282.md) Privilege Escalation via REST API to Administrator leads to RCE — wordpress — high —  — Privilege Escalation
+- [1095645](reports/2021/1095645.md) Authenticated XXE — wordpress — medium —  — XML External Entities (XXE)
+- [1172852](reports/2023/1172852.md) PII of users can be downloaded from export pages — wordpress — medium —  — Information Disclosure
+- [1238528](reports/2023/1238528.md) wp-embed XSS on Safari — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
+- [1927360](reports/2023/1927360.md) Previously created sessions continue being valid after 2FA activation — wordpress — low —  — Improper Access Control - Generic
+- [2786591](reports/2024/2786591.md) Unauthenticated WordPress Database Repair DoS — wordpress — high —  — Uncontrolled Resource Consumption
+- [2999394](reports/2025/2999394.md) Pivilege escalation of any new user to Keymaster caused by CSRF — wordpress — medium —  — Privilege Escalation
+- [3931771](reports/2026/3931771.md) Author → stored XSS in wp-admin: unescaped sub-size filename from attachment metadata breaks out of the `src` attribute in `get_media_item()` — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
+- [3931777](reports/2026/3931777.md) Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/<id>/finalize` poisoning `_wp_attachment_metadata` — wordpress — critical —  — Path Traversal
+- [3893632](reports/2026/3893632.md) Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations — wordpress — medium —  — Improper Access Control - Generic
+- [4053546](reports/2026/4053546.md) Information Disclosure - Unauthen Leak Private Content — wordpress — medium —  — Information Disclosure
+- [3801107](reports/2026/3801107.md) Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint — wordpress — critical —  — Improper Access Control - Generic
+- [3878399](reports/2026/3878399.md) Large-site Quick Edit reparses a Contributor display name into active HTML — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
+- [3923967](reports/2026/3923967.md) WordPress 7.1 Media Processing Race Enables Persistent PHP File Write and Author-to-RCE — wordpress — high —  — Code Injection
+- [3933198](reports/2026/3933198.md) wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list — wordpress — medium —  — Open Redirect
+- [4043537](reports/2026/4043537.md) CampTix [camptix_private]: the view token is derived from the requester's own IP, so naming any attendee's e-mail unlocks the gated content — wordpress — medium —  — Improper Authentication - Generic
+- [3871816](reports/2026/3871816.md) Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordCamp Reports — wordpress — high —  — Improper Access Control - Generic
+- [3941626](reports/2026/3941626.md) Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order — wordpress — high —  — Improper Access Control - Generic
+- [3942522](reports/2026/3942522.md) wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles — wordpress — high —  — Improper Access Control - Generic
+- [4029867](reports/2026/4029867.md) WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses — wordpress — medium —  — Improper Access Control - Generic
+- [4152553](reports/2026/4152553.md) Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields — wordpress — high —  — Information Disclosure
+- [3460138](reports/2026/3460138.md) Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns — wordpress — - —  — 
+- [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
+- [3863343](reports/2026/3863343.md) DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attacker run JavaScript on the origin via a single crafted link — wordpress — low —  — Cross-site Scripting (XSS) - DOM
+- [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
+- [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
+- [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
+- [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
+- [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
+- [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
+- [4203838](reports/2026/4203838.md) Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org — wordpress — high —  — Cross-site Scripting (XSS) - Stored
+- [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
+- [3909875](reports/2026/3909875.md) API Key Masking — wordpress — medium —  — Insufficiently Protected Credentials
+- [4195623](reports/2026/4195623.md) Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 installs (incomplete fix of PR #15148 after commit `9d9043c — wordpress — critical —  — Use of Hard-coded Cryptographic Key
+
 ## h1-ctf (110)
 
 - [780036](reports/2020/780036.md) [h1-415 2020] Multiple vulnerabilities leading to leaking of secret user files — h1-ctf — critical —  — Server-Side Request Forgery (SSRF)
@@ -7397,118 +7513,6 @@
 - [1216085](reports/2021/1216085.md) ccc ctf  — h1-ctf — critical — $100 — SQL Injection
 - [1434017](reports/2022/1434017.md) Saving Christmas from Grinchy Gods — h1-ctf — critical —  — SQL Injection
 - [1433581](reports/2022/1433581.md) The Return of the Grinch — h1-ctf — critical —  — Information Disclosure
-
-## wordpress (109)
-
-- [221734](reports/2017/221734.md) Administrator(s) Information disclosure via JSON on wordpress.org — wordpress — medium —  — Information Disclosure
-- [224214](reports/2017/224214.md) Lack of Password Confirmation when Changing Password and Email — wordpress — - —  — 
-- [221893](reports/2017/221893.md) XSS in the search bar of mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [222224](reports/2017/222224.md) Stored but [SELF] XSS in mercantile.wordpress.org — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [230435](reports/2017/230435.md) DOM Based XSS In mercantile.wordpress.org — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
-- [230234](reports/2017/230234.md) [mercantile.wordpress.org] Reflected XSS via AngularJS Template Injection — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [230581](reports/2017/230581.md) Clickjacking wordcamp.org — wordpress — low —  — UI Redressing (Clickjacking)
-- [149589](reports/2017/149589.md) CSRF to add admin [wordpress] — wordpress — - —  — Cross-Site Request Forgery (CSRF)
-- [230232](reports/2017/230232.md) Stored self-XSS in mercantile.wordpress.org checkout — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [204513](reports/2017/204513.md) Infrastructure - Photon - SSRF — wordpress — medium —  — Server-Side Request Forgery (SSRF)
-- [203515](reports/2017/203515.md) Wordpress 4.7.2 - Two XSS in Media Upload when file too large. — wordpress — high —  — Cross-site Scripting (XSS) - Generic
-- [222040](reports/2017/222040.md) Reflected XSS at https://da.wordpress.org/themes/?s= via "s=" parameter  — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [183568](reports/2017/183568.md) [Buddypress] Arbitrary File Deletion through bp_avatar_set — wordpress — high —  — 
-- [258283](reports/2017/258283.md) Clickjacking - https://mercantile.wordpress.org/ — wordpress — low —  — UI Redressing (Clickjacking)
-- [264125](reports/2017/264125.md) Clickjacking mercantile.wordpress.org — wordpress — low —  — UI Redressing (Clickjacking)
-- [263718](reports/2017/263718.md) Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks of same origin frame scripting in general — wordpress — high —  — 
-- [267075](reports/2017/267075.md) Clickjacking irclogs.wordpress.org — wordpress — - —  — UI Redressing (Clickjacking)
-- [222036](reports/2017/222036.md) Missing SSL can leak job token  — wordpress — low —  — Cleartext Transmission of Sensitive Information
-- [277502](reports/2017/277502.md) [BuddyPress 2.9.1] Open Redirect via "wp_http_referer" parameter on "bp-profile-edit" endpoint — wordpress — low —  — Open Redirect
-- [263109](reports/2017/263109.md) Buddypress 2.9.1 - Exceeding the maximum upload size  - XSS leading to potential RCE.  — wordpress — medium —  — 
-- [282176](reports/2017/282176.md) Unauthenticated hidden groups disclosure via Ajax groups search — wordpress — medium —  — Improper Access Control - Generic
-- [224556](reports/2017/224556.md) Self-XSS in WordPress Editor Link Modal — wordpress — low —  — Cross-site Scripting (XSS) - Generic
-- [179920](reports/2017/179920.md) WordPress DB Class, bad implementation of prepare method guides to sqli and information disclosure — wordpress — critical —  — SQL Injection
-- [153093](reports/2017/153093.md) WordPress core  - Denial of Service via Cross Site Request Forgery — wordpress — - —  — Uncontrolled Resource Consumption
-- [220903](reports/2017/220903.md) Authenticated Cross-site Scripting in Template Name — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [187520](reports/2017/187520.md) Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and basic-auth — wordpress — high —  — Cross-Site Request Forgery (CSRF)
-- [278151](reports/2017/278151.md) Content Spoofing @ https://irclogs.wordpress.org/ — wordpress — low —  — Improper Access Control - Generic
-- [250837](reports/2017/250837.md) Stored xss via template injection — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [249759](reports/2017/249759.md) Lack of Sanitization and Insufficient Authentication — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [309714](reports/2018/309714.md) [support.wordcamp.org] - publicly accessible .svn repository — wordpress — none —  — Improper Access Control - Generic
-- [276105](reports/2018/276105.md) Stored XSS in WordPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [282843](reports/2018/282843.md) UnResolved ChangeSet are Visible to Public That also Causes Information Disclosure — wordpress — none —  — Information Disclosure
-- [299112](reports/2018/299112.md) MediaElements XSS — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
-- [309058](reports/2018/309058.md) Open Redirect on the nl.wordpress.net — wordpress — low —  — Open Redirect
-- [295330](reports/2018/295330.md) code.wordpress.net subdomain Takeover — wordpress — medium —  — 
-- [385322](reports/2018/385322.md) Open API For Username enumeration — wordpress — low —  — 
-- [355773](reports/2018/355773.md) XSS on support.wordcamp.org in ajax-quote.php — wordpress — - —  — Cross-site Scripting (XSS) - Reflected
-- [384112](reports/2018/384112.md) xss - reflected — wordpress — low —  — Cross-site Scripting (XSS) - Reflected
-- [273726](reports/2018/273726.md) Information / sensitive data disclosure on some endpoints — wordpress — medium —  — Information Disclosure
-- [223024](reports/2018/223024.md) Clickjacking In jobs.wordpress.net — wordpress — low —  — UI Redressing (Clickjacking)
-- [291878](reports/2018/291878.md) Arbitrary file deletion in wp-core - guides towards RCE and information disclosure — wordpress — critical —  — Path Traversal
-- [240256](reports/2018/240256.md) [mercantile.wordpress.org] Reflected XSS — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [388254](reports/2018/388254.md) Account takeover vulnerability by editor role privileged users/attackers via clickjacking — wordpress — high —  — UI Redressing (Clickjacking)
-- [270060](reports/2018/270060.md) Reflected Swf XSS In ( plugins.svn.wordpress.org ) — wordpress — medium —  — 
-- [221507](reports/2018/221507.md) Multiple stored XSS in WordPress — wordpress — - —  — Cross-site Scripting (XSS) - Stored
-- [404323](reports/2019/404323.md) Logic flaw in the Post creation process allows creating posts with arbitrary types without needing the corresponding nonce — wordpress — high —  — Business Logic Errors
-- [490782](reports/2019/490782.md) Mssing Authorization on Private Message replies (BuddyPress) — wordpress — low —  — Improper Access Control - Generic
-- [487081](reports/2019/487081.md) Stored XSS in Private Message component (BuddyPress) — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
-- [428019](reports/2019/428019.md) CSRF to HTML Injection in Comments — wordpress — high —  — Cross-Site Request Forgery (CSRF)
-- [643908](reports/2019/643908.md) Stored XSS Vulnerability — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [228854](reports/2019/228854.md) WordPress Automatic Update Protocol Does Not Authenticate Updates Provided by the Server — wordpress — high —  — Cryptographic Issues - Generic
-- [592316](reports/2019/592316.md) Stored XSS on byddypress Plug-in via groups name — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [538008](reports/2019/538008.md) Add users to groups who have restricted group invites — wordpress — high —  — Improper Access Control - Generic
-- [659419](reports/2019/659419.md) Reflected XSS on https://make.wordpress.org via 'channel' parameter — wordpress — high —  — Cross-site Scripting (XSS) - Reflected
-- [495515](reports/2019/495515.md) Reflected XSS: Taxonomy Converter via tax parameter — wordpress — medium —  — Cross-site Scripting (XSS) - Reflected
-- [682344](reports/2019/682344.md) Parameter tampering : Price Manipulation of Products — wordpress — - —  — Business Logic Errors
-- [298218](reports/2019/298218.md) antispambot does not always escape <, >, &, " and ' — wordpress — low —  — Cross-site Scripting (XSS) - Generic
-- [460911](reports/2019/460911.md) [FG-VD-18-165] Wordpress Cross-Site Scripting Vulnerability Notification II — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [222692](reports/2019/222692.md) plugins.trac.wordpress.org likely vulnerable to Cross Site Tracing (xst), TRACE HTTP method should be disabled — wordpress — - —  — Violation of Secure Design Principles
-- [339483](reports/2019/339483.md) "Bad Protocols Validation" Bypass in "wp_kses_bad_protocol_once" using HTML-encoding without trailing semicolons — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
-- [754352](reports/2019/754352.md) Stored XSS on Wordpress 5.3 via Title Post — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [509930](reports/2020/509930.md) Potential unprivileged Stored XSS through wp_targeted_link_rel — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [205481](reports/2020/205481.md) Wordpress unzip_file path traversal — wordpress — medium —  — Violation of Secure Design Principles
-- [837018](reports/2020/837018.md) Privilege Escalation in BuddyPress core allows Moderate to Administrator  — wordpress — medium —  — 
-- [836187](reports/2020/836187.md) CSRF in Profile Fields allows deleting any field in BuddyPress — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
-- [833782](reports/2020/833782.md) Allow authenticated users can edit, trash,and add new in BuddyPress Emails function — wordpress — medium —  — Privilege Escalation
-- [837256](reports/2020/837256.md) Improper Access Control in Buddypress core allows reply,delete any user's activity — wordpress — medium —  — Improper Access Control - Generic
-- [436928](reports/2020/436928.md) RCE as Admin defeats WordPress hardening and file permissions — wordpress — critical —  — Path Traversal
-- [881918](reports/2020/881918.md) Authenticated Stored Cross-site Scripting in bbPress — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [914232](reports/2020/914232.md) CSRF on comment post — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
-- [921709](reports/2020/921709.md) Clickjacking on donation page — wordpress — low —  — UI Redressing (Clickjacking)
-- [633231](reports/2020/633231.md) pre-auth Stored XSS in comments via javascript: url when administrator edits user supplied comment — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [497724](reports/2020/497724.md) Stored XSS in Post Preview as Contributor — wordpress — medium —  — Cross-site Scripting (XSS) - Stored
-- [406289](reports/2020/406289.md) Stored XSS on Broken Themes via filename — wordpress — low —  — Cross-site Scripting (XSS) - Stored
-- [179695](reports/2020/179695.md) XSS via unicode characters in upload filename — wordpress — medium —  — Cross-site Scripting (XSS) - Generic
-- [881855](reports/2020/881855.md) Arbitrary change of blog's background image via CSRF — wordpress — medium —  — Cross-Site Request Forgery (CSRF)
-- [1107282](reports/2021/1107282.md) Privilege Escalation via REST API to Administrator leads to RCE — wordpress — high —  — Privilege Escalation
-- [1095645](reports/2021/1095645.md) Authenticated XXE — wordpress — medium —  — XML External Entities (XXE)
-- [1172852](reports/2023/1172852.md) PII of users can be downloaded from export pages — wordpress — medium —  — Information Disclosure
-- [1238528](reports/2023/1238528.md) wp-embed XSS on Safari — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
-- [1927360](reports/2023/1927360.md) Previously created sessions continue being valid after 2FA activation — wordpress — low —  — Improper Access Control - Generic
-- [2786591](reports/2024/2786591.md) Unauthenticated WordPress Database Repair DoS — wordpress — high —  — Uncontrolled Resource Consumption
-- [2999394](reports/2025/2999394.md) Pivilege escalation of any new user to Keymaster caused by CSRF — wordpress — medium —  — Privilege Escalation
-- [3931771](reports/2026/3931771.md) Author → stored XSS in wp-admin: unescaped sub-size filename from attachment metadata breaks out of the `src` attribute in `get_media_item()` — wordpress — critical —  — Cross-site Scripting (XSS) - Stored
-- [3931777](reports/2026/3931777.md) Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/<id>/finalize` poisoning `_wp_attachment_metadata` — wordpress — critical —  — Path Traversal
-- [3893632](reports/2026/3893632.md) Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations — wordpress — medium —  — Improper Access Control - Generic
-- [4053546](reports/2026/4053546.md) Information Disclosure - Unauthen Leak Private Content — wordpress — medium —  — Information Disclosure
-- [3801107](reports/2026/3801107.md) Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint — wordpress — critical —  — Improper Access Control - Generic
-- [3878399](reports/2026/3878399.md) Large-site Quick Edit reparses a Contributor display name into active HTML — wordpress — medium —  — Cross-site Scripting (XSS) - DOM
-- [3923967](reports/2026/3923967.md) WordPress 7.1 Media Processing Race Enables Persistent PHP File Write and Author-to-RCE — wordpress — high —  — Code Injection
-- [3933198](reports/2026/3933198.md) wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a count, not a limit; bypasses WordPress.org SSO allow-list — wordpress — medium —  — Open Redirect
-- [4043537](reports/2026/4043537.md) CampTix [camptix_private]: the view token is derived from the requester's own IP, so naming any attendee's e-mail unlocks the gated content — wordpress — medium —  — Improper Authentication - Generic
-- [3871816](reports/2026/3871816.md) Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordCamp Reports — wordpress — high —  — Improper Access Control - Generic
-- [3941626](reports/2026/3941626.md) Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order — wordpress — high —  — Improper Access Control - Generic
-- [3942522](reports/2026/3942522.md) wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles — wordpress — high —  — Improper Access Control - Generic
-- [4029867](reports/2026/4029867.md) WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses — wordpress — medium —  — Improper Access Control - Generic
-- [4152553](reports/2026/4152553.md) Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields — wordpress — high —  — Information Disclosure
-- [3460138](reports/2026/3460138.md) Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns — wordpress — - —  — 
-- [4100259](reports/2026/4100259.md) Stored XSS in the Classic block element path — wordpress — none —  — Cross-site Scripting (XSS) - Stored
-- [3863343](reports/2026/3863343.md) DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attacker run JavaScript on the origin via a single crafted link — wordpress — low —  — Cross-site Scripting (XSS) - DOM
-- [3892948](reports/2026/3892948.md) Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate  — wordpress — medium —  — Improper Access Control - Generic
-- [3913508](reports/2026/3913508.md) WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC — wordpress — low —  — Improper Access Control - Generic
-- [4145445](reports/2026/4145445.md) Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org — wordpress — high —  — 
-- [4032763](reports/2026/4032763.md) Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link) — wordpress — high —  — Improper Access Control - Generic
-- [4118800](reports/2026/4118800.md) CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body — wordpress — medium —  — Improper Authentication - Generic
-- [4127368](reports/2026/4127368.md) CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid — wordpress — low —  — Business Logic Errors
-- [4203838](reports/2026/4203838.md) Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org — wordpress — high —  — Cross-site Scripting (XSS) - Stored
-- [3934220](reports/2026/3934220.md) Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader — wordpress — low —  — Improper Access Control - Generic
-- [3909875](reports/2026/3909875.md) API Key Masking — wordpress — medium —  — Insufficiently Protected Credentials
 
 ## rockstargames (107)
 
@@ -9594,6 +9598,74 @@
 - [232320](reports/2022/232320.md) [doc.rt.informaticacloud.com] Reflected XSS via Stack Strace — informatica — high —  — Cross-site Scripting (XSS) - Reflected
 - [994612](reports/2022/994612.md) jira discloser information  — informatica — low —  — Information Disclosure
 
+## mariadb (65)
+
+- [392761](reports/2018/392761.md) vulnerable to Cross-site Request Forgery | Jira — mariadb — low —  — Cross-Site Request Forgery (CSRF)
+- [386160](reports/2018/386160.md) xmlrpc.php on mariadb.org can lead to DDOS and brute force attacks — mariadb — low —  — Uncontrolled Resource Consumption
+- [397402](reports/2018/397402.md) SSRF on jira.mariadb.org — mariadb — medium —  — Server-Side Request Forgery (SSRF)
+- [392701](reports/2018/392701.md) Vulnerability Report - Missing Certificate Authority Authorization rule — mariadb — low —  — Cryptographic Issues - Generic
+- [394861](reports/2018/394861.md) Incorrect Permission Assignment for Critical Resource — mariadb — medium —  — Privilege Escalation
+- [457009](reports/2018/457009.md) Github wiki is editable by anyone — mariadb — medium —  — Improper Access Control - Generic
+- [481512](reports/2019/481512.md) CRLF injection on https://buildbot.mariadb.org — mariadb — medium —  — CRLF Injection
+- [490997](reports/2019/490997.md) [downloads.mariadb.org] CRLF injection in case of encoded query mark — mariadb — medium —  — CRLF Injection
+- [476257](reports/2019/476257.md) CRLF injection at https://mariadb.org/. — mariadb — medium —  — CRLF Injection
+- [514421](reports/2019/514421.md) smtp service vulnerable to POODLE SSLv3 — mariadb — low —  — Cryptographic Issues - Generic
+- [775504](reports/2020/775504.md) Exposed debug.log file leads to information disclosure — mariadb — medium —  — Information Disclosure
+- [639473](reports/2020/639473.md) Ubuntu/Debian installation method allows key poisoning and code execution for network attacker — mariadb — medium —  — Cryptographic Issues - Generic
+- [690330](reports/2020/690330.md) scripts loader (denial of service) vulnerability — mariadb — low —  — Uncontrolled Resource Consumption
+- [637840](reports/2020/637840.md) Path traversal in command line client — mariadb — medium —  — Path Traversal
+- [1019891](reports/2020/1019891.md) Named pipe connection inteception — mariadb — high —  — Business Logic Errors
+- [1176174](reports/2021/1176174.md) Git Config — mariadb — medium —  — 
+- [1369288](reports/2021/1369288.md) Path Traversal CVE-2021-26086 CVE-2021-26085 — mariadb — medium —  — Path Traversal
+- [1419213](reports/2022/1419213.md) Grafana LFI on https://grafana.mariadb.org — mariadb — medium —  — Remote File Inclusion
+- [3769676](reports/2026/3769676.md) Stack Overflow DoS in ST_GeomFromGeoJSON Allows Any Authenticated User to Crash the Entire Server — mariadb — medium —  — Stack Overflow
+- [3889667](reports/2026/3889667.md) ACL cache collision lets a role inherit privileges from a same-named socket user — mariadb — medium —  — Improper Authentication - Generic
+- [3897588](reports/2026/3897588.md) KILL authorization trusts the presented login name instead of the authenticated anonymous account — mariadb — - —  — Incorrect Calculation of Buffer Size
+- [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
+- [3876430](reports/2026/3876430.md) MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover — mariadb — high —  — Improper Access Control - Generic
+- [3897914](reports/2026/3897914.md) Out-of-bounds read in MariaDB .frm parsing enables RCE via vtable hijacking — mariadb — high —  — Out-of-bounds Read
+- [3788482](reports/2026/3788482.md) Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbitrary Code on Client — mariadb — critical —  — Stack Overflow
+- [3771144](reports/2026/3771144.md) Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB Server — mariadb — - —  — Use After Free
+- [3771147](reports/2026/3771147.md) Stack Buffer Overflow via Crafted keyseg->start/ keyseg->length in .MYI File (MariaDB MyISAM) — mariadb — - —  — Classic Buffer Overflow
+- [3771139](reports/2026/3771139.md) Heap Memory Disclosure via Integer Underflow in Item_func_json_arrayagg::cut_max_length in MariaDB Server — mariadb — - —  — Buffer Over-read
+- [3782405](reports/2026/3782405.md) Stack Buffer-Overflow in MariaDB Charset_collation_map_st::insert_or_replace() — mariadb — - —  — Stack Overflow
+- [3872239](reports/2026/3872239.md) Connector/J: malicious server crashes client JVM via unbounded result-set field-count allocation in ClientMessage.readPacket — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3896671](reports/2026/3896671.md) Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field — mariadb — - —  — Out-of-bounds Read
+- [3678395](reports/2026/3678395.md) Path Traversal in mbstream Extract — mariadb — high —  — Path Traversal
+- [3766217](reports/2026/3766217.md) libmariadb ( mariadb-connector-c ): stack overflow via server-controlled field->length in prepared-statement codec — mariadb — medium —  — Stack Overflow
+- [3915935](reports/2026/3915935.md) Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation — mariadb — high —  — Use After Free
+- [3856148](reports/2026/3856148.md) Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read — mariadb — critical —  — Use After Free
+- [3849040](reports/2026/3849040.md) #mysql50# legacy alias / stale table cache identity mismatch — mariadb — - —  — 
+- [3849051](reports/2026/3849051.md) #mysql50# legacy alias / internal table collisions — mariadb — - —  — 
+- [3880451](reports/2026/3880451.md) Privilege escalation via user controlled usernames / roles and views — mariadb — - —  — 
+- [3848978](reports/2026/3848978.md) `SHOW [CREATE|GRANTS] ...` / `mariadb-dump` Unescaped SQL Generation — mariadb — - —  — SQL Injection
+- [3849025](reports/2026/3849025.md) DATA / INDEX DIRECTORY Abuse — mariadb — - —  — 
+- [3836021](reports/2026/3836021.md) Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write — mariadb — high —  — Improper Access Control - Generic
+- [3781201](reports/2026/3781201.md) Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP — mariadb — medium —  — Integer Underflow
+- [3908943](reports/2026/3908943.md) DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation — mariadb — high —  — Improper Access Control - Generic
+- [3867358](reports/2026/3867358.md) MariaDB Low-Privilege User Can Exhaust Memory Through a Formatting Function and Crash the Service — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3867363](reports/2026/3867363.md) MariaDB HandlerSocket Improper Request Field-Count Validation Causes Server Crash — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3896507](reports/2026/3896507.md) Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser — mariadb — medium —  — 
+- [3871740](reports/2026/3871740.md) r2dbc-mariadb Parsec auth: server-controlled PBKDF2 iteration count causes CPU-exhaustion DoS ( regression from b7766de ) — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3872248](reports/2026/3872248.md) Connector/C++: heap out-of-bounds read when malicious server field length exceeds declared column length in binary result path — mariadb — medium —  — Out-of-bounds Read
+- [3871977](reports/2026/3871977.md) Connector/ODBC: malicious server's long version string wraps size_t PrefixLen via negative _snprintf return, causing heap out-of-bounds write — mariadb — medium —  — Memory Corruption - Generic
+- [3910393](reports/2026/3910393.md) Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables — mariadb — - —  — Stack Overflow
+- [3890289](reports/2026/3890289.md) Connector/C++ string escaper re-escapes its own output, enabling SQL injection — mariadb — medium —  — SQL Injection
+- [3890352](reports/2026/3890352.md) Connector/C++ aborts client process on server session-tracking packet via std::stoi — mariadb — medium —  — Uncontrolled Resource Consumption
+- [3890329](reports/2026/3890329.md) Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL — mariadb — medium —  — SQL Injection
+- [3891319](reports/2026/3891319.md) Stack buffer overflow in 9 of 10 Connector/ODBC catalog functions via unbounded name — mariadb — medium —  — Stack Overflow
+- [3891337](reports/2026/3891337.md) Connector/ODBC SQLGetDescRec treats descriptor handle as statement handle, heap OOB write on every call — mariadb — medium —  — Type Confusion
+- [3891779](reports/2026/3891779.md) Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_DynStrGetWhere — mariadb — medium —  — SQL Injection
+- [3920629](reports/2026/3920629.md) r2dbc-mariadb: server message accepted with no command in flight desynchronises the connection and serves one user's rows to another — mariadb — medium —  — Information Disclosure
+- [3920633](reports/2026/3920633.md) Connector/ODBC: SqlwcsOctetLen sizes UTF-16 with a byte-oriented helper, reading past the caller's buffer and sending client memory to the server — mariadb — medium —  — Out-of-bounds Read
+- [3920647](reports/2026/3920647.md) Connector/ODBC: MADB_Stmt::ArrayOffset is not reset when an exception unwinds out of MADB_StmtExecute, so the next paramset reads out of bounds — mariadb — medium —  — Out-of-bounds Read
+- [3896684](reports/2026/3896684.md) Connector/C Out-of-bounds read from unterminated GSSAPI SPN in `parse_server_packet()` — mariadb — - —  — Out-of-bounds Read
+- [3896617](reports/2026/3896617.md) Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure — mariadb — - —  — Improper Certificate Validation
+- [3849007](reports/2026/3849007.md) MariaDB CLI Utility Issues — mariadb — - —  — SQL Injection
+- [3643157](reports/2026/3643157.md) Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs — mariadb — medium —  — Buffer Over-read
+- [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
+- [4084798](reports/2026/4084798.md) Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLASH_ESCAPES  — mariadb — medium —  — SQL Injection
+
 ## wakatime (64)
 
 - [244875](reports/2017/244875.md) Session Not Expired On Logout — wakatime — - —  — Improper Authentication - Generic
@@ -9660,73 +9732,6 @@
 - [3279508](reports/2025/3279508.md) Unauthorized Disclosure of Private Emails via WakaTime Private Leaderboards — wakatime — medium —  — Information Disclosure
 - [3287060](reports/2025/3287060.md) Double Clickjacking Attack on WakaTime OAuth Authorization Flow at https://wakatime.com/oauth/authorize — wakatime — medium —  — Violation of Secure Design Principles
 - [3304704](reports/2025/3304704.md) Invalid — wakatime — low —  — Improper Access Control - Generic
-
-## mariadb (64)
-
-- [392761](reports/2018/392761.md) vulnerable to Cross-site Request Forgery | Jira — mariadb — low —  — Cross-Site Request Forgery (CSRF)
-- [386160](reports/2018/386160.md) xmlrpc.php on mariadb.org can lead to DDOS and brute force attacks — mariadb — low —  — Uncontrolled Resource Consumption
-- [397402](reports/2018/397402.md) SSRF on jira.mariadb.org — mariadb — medium —  — Server-Side Request Forgery (SSRF)
-- [392701](reports/2018/392701.md) Vulnerability Report - Missing Certificate Authority Authorization rule — mariadb — low —  — Cryptographic Issues - Generic
-- [394861](reports/2018/394861.md) Incorrect Permission Assignment for Critical Resource — mariadb — medium —  — Privilege Escalation
-- [457009](reports/2018/457009.md) Github wiki is editable by anyone — mariadb — medium —  — Improper Access Control - Generic
-- [481512](reports/2019/481512.md) CRLF injection on https://buildbot.mariadb.org — mariadb — medium —  — CRLF Injection
-- [490997](reports/2019/490997.md) [downloads.mariadb.org] CRLF injection in case of encoded query mark — mariadb — medium —  — CRLF Injection
-- [476257](reports/2019/476257.md) CRLF injection at https://mariadb.org/. — mariadb — medium —  — CRLF Injection
-- [514421](reports/2019/514421.md) smtp service vulnerable to POODLE SSLv3 — mariadb — low —  — Cryptographic Issues - Generic
-- [775504](reports/2020/775504.md) Exposed debug.log file leads to information disclosure — mariadb — medium —  — Information Disclosure
-- [639473](reports/2020/639473.md) Ubuntu/Debian installation method allows key poisoning and code execution for network attacker — mariadb — medium —  — Cryptographic Issues - Generic
-- [690330](reports/2020/690330.md) scripts loader (denial of service) vulnerability — mariadb — low —  — Uncontrolled Resource Consumption
-- [637840](reports/2020/637840.md) Path traversal in command line client — mariadb — medium —  — Path Traversal
-- [1019891](reports/2020/1019891.md) Named pipe connection inteception — mariadb — high —  — Business Logic Errors
-- [1176174](reports/2021/1176174.md) Git Config — mariadb — medium —  — 
-- [1369288](reports/2021/1369288.md) Path Traversal CVE-2021-26086 CVE-2021-26085 — mariadb — medium —  — Path Traversal
-- [1419213](reports/2022/1419213.md) Grafana LFI on https://grafana.mariadb.org — mariadb — medium —  — Remote File Inclusion
-- [3769676](reports/2026/3769676.md) Stack Overflow DoS in ST_GeomFromGeoJSON Allows Any Authenticated User to Crash the Entire Server — mariadb — medium —  — Stack Overflow
-- [3889667](reports/2026/3889667.md) ACL cache collision lets a role inherit privileges from a same-named socket user — mariadb — medium —  — Improper Authentication - Generic
-- [3897588](reports/2026/3897588.md) KILL authorization trusts the presented login name instead of the authenticated anonymous account — mariadb — - —  — Incorrect Calculation of Buffer Size
-- [3909248](reports/2026/3909248.md) MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion — mariadb — medium —  — Heap Overflow
-- [3876430](reports/2026/3876430.md) MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account takeover — mariadb — high —  — Improper Access Control - Generic
-- [3897914](reports/2026/3897914.md) Out-of-bounds read in MariaDB .frm parsing enables RCE via vtable hijacking — mariadb — high —  — Out-of-bounds Read
-- [3788482](reports/2026/3788482.md) Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbitrary Code on Client — mariadb — critical —  — Stack Overflow
-- [3771144](reports/2026/3771144.md) Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB Server — mariadb — - —  — Use After Free
-- [3771147](reports/2026/3771147.md) Stack Buffer Overflow via Crafted keyseg->start/ keyseg->length in .MYI File (MariaDB MyISAM) — mariadb — - —  — Classic Buffer Overflow
-- [3771139](reports/2026/3771139.md) Heap Memory Disclosure via Integer Underflow in Item_func_json_arrayagg::cut_max_length in MariaDB Server — mariadb — - —  — Buffer Over-read
-- [3782405](reports/2026/3782405.md) Stack Buffer-Overflow in MariaDB Charset_collation_map_st::insert_or_replace() — mariadb — - —  — Stack Overflow
-- [3872239](reports/2026/3872239.md) Connector/J: malicious server crashes client JVM via unbounded result-set field-count allocation in ClientMessage.readPacket — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3896671](reports/2026/3896671.md) Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field — mariadb — - —  — Out-of-bounds Read
-- [3678395](reports/2026/3678395.md) Path Traversal in mbstream Extract — mariadb — high —  — Path Traversal
-- [3766217](reports/2026/3766217.md) libmariadb ( mariadb-connector-c ): stack overflow via server-controlled field->length in prepared-statement codec — mariadb — medium —  — Stack Overflow
-- [3915935](reports/2026/3915935.md) Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation — mariadb — high —  — Use After Free
-- [3856148](reports/2026/3856148.md) Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST_Area heap over-read — mariadb — critical —  — Use After Free
-- [3849040](reports/2026/3849040.md) #mysql50# legacy alias / stale table cache identity mismatch — mariadb — - —  — 
-- [3849051](reports/2026/3849051.md) #mysql50# legacy alias / internal table collisions — mariadb — - —  — 
-- [3880451](reports/2026/3880451.md) Privilege escalation via user controlled usernames / roles and views — mariadb — - —  — 
-- [3848978](reports/2026/3848978.md) `SHOW [CREATE|GRANTS] ...` / `mariadb-dump` Unescaped SQL Generation — mariadb — - —  — SQL Injection
-- [3849025](reports/2026/3849025.md) DATA / INDEX DIRECTORY Abuse — mariadb — - —  — 
-- [3836021](reports/2026/3836021.md) Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write — mariadb — high —  — Improper Access Control - Generic
-- [3781201](reports/2026/3781201.md) Pre-authentication `size_t` integer underflow → out-of-bounds read / server crash in MariaDB `caching_sha2_password` (auth_mysql_sha2) via an RSA-OAEP — mariadb — medium —  — Integer Underflow
-- [3908943](reports/2026/3908943.md) DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation — mariadb — high —  — Improper Access Control - Generic
-- [3867358](reports/2026/3867358.md) MariaDB Low-Privilege User Can Exhaust Memory Through a Formatting Function and Crash the Service — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3867363](reports/2026/3867363.md) MariaDB HandlerSocket Improper Request Field-Count Validation Causes Server Crash — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3896507](reports/2026/3896507.md) Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser — mariadb — medium —  — 
-- [3871740](reports/2026/3871740.md) r2dbc-mariadb Parsec auth: server-controlled PBKDF2 iteration count causes CPU-exhaustion DoS ( regression from b7766de ) — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3872248](reports/2026/3872248.md) Connector/C++: heap out-of-bounds read when malicious server field length exceeds declared column length in binary result path — mariadb — medium —  — Out-of-bounds Read
-- [3871977](reports/2026/3871977.md) Connector/ODBC: malicious server's long version string wraps size_t PrefixLen via negative _snprintf return, causing heap out-of-bounds write — mariadb — medium —  — Memory Corruption - Generic
-- [3910393](reports/2026/3910393.md) Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables — mariadb — - —  — Stack Overflow
-- [3890289](reports/2026/3890289.md) Connector/C++ string escaper re-escapes its own output, enabling SQL injection — mariadb — medium —  — SQL Injection
-- [3890352](reports/2026/3890352.md) Connector/C++ aborts client process on server session-tracking packet via std::stoi — mariadb — medium —  — Uncontrolled Resource Consumption
-- [3890329](reports/2026/3890329.md) Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL — mariadb — medium —  — SQL Injection
-- [3891319](reports/2026/3891319.md) Stack buffer overflow in 9 of 10 Connector/ODBC catalog functions via unbounded name — mariadb — medium —  — Stack Overflow
-- [3891337](reports/2026/3891337.md) Connector/ODBC SQLGetDescRec treats descriptor handle as statement handle, heap OOB write on every call — mariadb — medium —  — Type Confusion
-- [3891779](reports/2026/3891779.md) Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_DynStrGetWhere — mariadb — medium —  — SQL Injection
-- [3920629](reports/2026/3920629.md) r2dbc-mariadb: server message accepted with no command in flight desynchronises the connection and serves one user's rows to another — mariadb — medium —  — Information Disclosure
-- [3920633](reports/2026/3920633.md) Connector/ODBC: SqlwcsOctetLen sizes UTF-16 with a byte-oriented helper, reading past the caller's buffer and sending client memory to the server — mariadb — medium —  — Out-of-bounds Read
-- [3920647](reports/2026/3920647.md) Connector/ODBC: MADB_Stmt::ArrayOffset is not reset when an exception unwinds out of MADB_StmtExecute, so the next paramset reads out of bounds — mariadb — medium —  — Out-of-bounds Read
-- [3896684](reports/2026/3896684.md) Connector/C Out-of-bounds read from unterminated GSSAPI SPN in `parse_server_packet()` — mariadb — - —  — Out-of-bounds Read
-- [3896617](reports/2026/3896617.md) Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure — mariadb — - —  — Improper Certificate Validation
-- [3849007](reports/2026/3849007.md) MariaDB CLI Utility Issues — mariadb — - —  — SQL Injection
-- [3643157](reports/2026/3643157.md) Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs — mariadb — medium —  — Buffer Over-read
-- [3908287](reports/2026/3908287.md) GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951 — mariadb — low —  — Information Disclosure
 
 ## aws_vdp (64)
 

@@ -76,3 +76,5 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 ## 2026-12-19 run additions
 
 - Non-security post (politics fact-check request).
+
+- **2026-12-24:** Shared model refusal auto-downgrade chain (`gpt-6.3-astra` -> `gpt-6.1-sol` -> `gpt-6-sol`) and multi-model driver routing (`neon` calling `astra`) to eliminate false-positive safety refusals in bug-hunting loops. Posts: `posts/DevDacian/2026-12-23-2135883849976729641.md`, `posts/DevDacian/2026-12-24-2135906818471948391.md`.
