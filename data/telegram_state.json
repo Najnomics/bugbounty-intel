@@ -1,73 +1,73 @@
 {
   "defendor_eng": {
-    "newest_id": 2499,
+    "newest_id": 2503,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 2260,
+    "count": 2264,
     "url": "https://t.me/defendor_eng",
     "preview_url": "https://t.me/s/defendor_eng",
     "title": "Defendor — DeFi Security",
     "first_date_wat": "2025-04-22T08:42:27+01:00",
-    "last_date_wat": "2026-12-23T16:59:33+01:00",
+    "last_date_wat": "2026-12-24T20:21:41+01:00",
     "years": {
       "2025": 833,
-      "2026": 1427
+      "2026": 1431
     },
-    "distinct_writeup_urls": 535,
+    "distinct_writeup_urls": 536,
     "writeup_queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-    "updated": "2026-12-24T06:50:10+01:00",
+    "updated": "2026-12-25T06:50:36+01:00",
     "writeups_fetched": 385,
-    "writeups_failed": 221,
+    "writeups_failed": 180,
     "writeups_pending": 0,
     "writeups": {
       "fetched": 385,
-      "failed": 221,
+      "failed": 180,
       "pending": 0,
       "target_this_run": null,
       "fetched_file": "data/telegram_defendor_eng_writeups_fetched.jsonl",
       "failed_file": "data/telegram_defendor_eng_writeups_failed.jsonl",
       "pending_file": "data/telegram_defendor_eng_writeups_pending.jsonl",
       "queue_file": "data/telegram_defendor_eng_writeup_queue.jsonl",
-      "updated": "2026-12-24T06:53:15+01:00",
-      "note": "385 writeups stored under writeups/telegram-defendor_eng/; 221 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-25T06:53:40+01:00",
+      "note": "385 writeups stored under writeups/telegram-defendor_eng/; 180 fetch failures recorded; 0 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   },
   "dailybountywriteup": {
-    "newest_id": 15058,
+    "newest_id": 15059,
     "oldest_id": 1,
     "backfill_complete": true,
     "cursor_before": 1,
-    "count": 15046,
+    "count": 15047,
     "url": "https://t.me/dailybountywriteup",
     "preview_url": "https://t.me/s/dailybountywriteup",
     "title": "Daily Bounty Writeups",
     "first_date_wat": "2022-08-22T20:46:34+01:00",
-    "last_date_wat": "2026-12-23T11:46:40+01:00",
+    "last_date_wat": "2026-12-24T11:51:48+01:00",
     "years": {
       "2022": 1225,
       "2023": 3627,
       "2024": 3476,
       "2025": 4011,
-      "2026": 2707
+      "2026": 2708
     },
-    "distinct_writeup_urls": 13338,
+    "distinct_writeup_urls": 13348,
     "writeup_queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-    "updated": "2026-12-24T06:50:10+01:00",
-    "writeups_fetched": 5809,
-    "writeups_failed": 2939,
-    "writeups_pending": 4320,
+    "updated": "2026-12-25T06:50:36+01:00",
+    "writeups_fetched": 5848,
+    "writeups_failed": 3016,
+    "writeups_pending": 4100,
     "writeups": {
-      "fetched": 5809,
-      "failed": 2939,
-      "pending": 4320,
-      "target_this_run": 200,
+      "fetched": 5848,
+      "failed": 3016,
+      "pending": 4100,
+      "target_this_run": 220,
       "fetched_file": "data/telegram_dailybountywriteup_writeups_fetched.jsonl",
       "failed_file": "data/telegram_dailybountywriteup_writeups_failed.jsonl",
       "pending_file": "data/telegram_dailybountywriteup_writeups_pending.jsonl",
       "queue_file": "data/telegram_dailybountywriteup_writeup_queue.jsonl",
-      "updated": "2026-12-24T07:21:53+01:00",
-      "note": "5809 writeups stored under writeups/telegram-dailybountywriteup/; 2939 fetch failures recorded; 4320 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
+      "updated": "2026-12-25T07:17:24+01:00",
+      "note": "5848 writeups stored under writeups/telegram-dailybountywriteup/; 3016 fetch failures recorded; 4100 scored URLs remain for a later run. Daily updates should continue from pending_file / queue, skipping URLs already in the fetched or failed files."
     }
   }
 }

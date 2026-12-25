@@ -64,3 +64,10 @@ for up in upload_endpoints:
 
 Before chasing 169.254.169.254, point the fetch at an attacker-controlled sink and log Authorization / X-Amz-Security-Token / cloud identity headers. The worker may already sign the outbound request with its own keys.
 Source: posts/mdp_sec/2026-11-11-2120519414491566209.md
+
+
+## Added 2026-12-25 — URL-parser confusion SSRF (Dropbox $27K) & capture-proxy SSRF (LacusCore CVE-2026-159263)
+
+- Diff validator vs fetcher URL parsers on backslash / special-char handling so logo/image fetches can resolve to internal endpoints after validation passes. Source: writeups/telegram-dailybountywriteup/dropbox-ssrf-27k-url-parser-confusion-flaw-02fa84ac68e4-64beb324.md.
+- User-provided proxies in browser-capture stacks (LacusCore/Lacus) that bypass private-IP restrictions (CVE-2026-159263); also Lookyloo Playwright popup route-scope LFI (CVE-2026-159278).
+Details: [2026-12-25 daily](../2026-12-25-anacron-backdoor-webview-bridge-otp-api-bypass-argo-lookyloo-ssrf.md).

@@ -1,7 +1,8 @@
 # Backfill status (X full-archive search)
 
-Updated 2026-12-24 07:10 WAT (Africa/Lagos).
+Updated 2026-12-25 07:30 WAT (Africa/Lagos).
 
+- **2026-12-25 update:** Backfill `tl_skydev0h` **DONE** (+169 new root files / 188 raw across 11 pages, oldest `2021-06-23`, `done: true`); `tl_depi` **DONE** (+5 new / 8 raw across 4 pages, oldest `2026-10-07`, `done: true`); `bf_low_261225` (`GuplerSaxanoid`/`trust__90`/`al_f4lc0n`/`chatterjisubham`) **OPEN** (+237 new / 264 raw across 12 pages reaching `2022-04-25`; `done: false`, `next` saved). Total **+411** new root files today.
 - **2026-12-24 update:** Backfill cursor `t25` (`(from:lonelysloth_sec OR from:mdp_sec) -is:retweet`) **COMPLETED** (+48 raw posts across 4 pages reaching `2026-11-22T04:53:55Z`, all already on disk from earlier passes; `done: true`).
 - **2026-12-23 update:** Backfill +491 raw posts (+226 new root files: `@mdp_sec` +209, `@lonelysloth_sec` +17) on open cursor `t25` (`(from:lonelysloth_sec OR from:mdp_sec) -is:retweet`, +20 pages, 886 total in cursor, oldest `2026-11-19`, cursor **OPEN**).
 - **2026-12-22 update:** Backfill +150 new watched posts — `@saxenism` (`saxenism`, 3 pages, 38 total, oldest `2026-10-31`) **DONE**; `t25b` (`@0xriptide` +6 / `@SuyashS91823422` +6, 4 pages, 51 total, oldest `2026-11-23`) **DONE**; `t25` (`@lonelysloth_sec` / `@mdp_sec` +118, 16 pages, 395 total, oldest `2026-11-22`, cursor **OPEN**).
@@ -14,13 +15,14 @@ Updated 2026-12-24 07:10 WAT (Africa/Lagos).
 | @iguardz | – | 0 | – |
 | @spaceraccoon | – | 0 | – |
 | @cyfrin | – | 4 | 2025-12-23 |
-| @GuplerSaxanoid | 8 | 9 | 2026-11-01 |
+| @skydev0h | – | 173 | 2021-06-23 |
+| @GuplerSaxanoid | 8 | 226 | 2022-04-25 |
 | @nullity00 | 1 | 10 | 2023-05-23 |
 | @trust__90 | 10 | 10 | 2026-04-05 |
 | @chatterjisubham | – | 12 | 2026-06-10 |
 | @al_f4lc0n | 13 | 13 | 2026-03-15 |
 | @hash_kitten | – | 15 | 2022-09-17 |
-| @depi_ | – | 24 | 2026-11-11 |
+| @depi_ | – | 20 | 2026-10-07 |
 | @Shanon40439853 | 24 | 24 | 2023-07-24 |
 | @KeiZo_Zo | 24 | 31 | 2022-09-26 |
 | @bbarwik | 32 | 32 | 2018-09-22 |

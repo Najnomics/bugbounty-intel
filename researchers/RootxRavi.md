@@ -43,3 +43,8 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
   - post: https://x.com/RootxRavi/status/1592807918428037122
   - local: `posts/RootxRavi/ARCHIVE.md`, `data/x_posts.jsonl`
   - bounty: 3-digit
+
+
+## 2026-12-25 run additions
+
+- **CVP-approved account still blocked by Anthropic Cyber Safeguard** on Opus 5.6 / Sonnet 5.6; @mdp_sec notes even vetted defense accounts hit blocks on ~40% of blind web runs. Takeaway: treat Cyber Safeguard false-positives as expected and keep refusal-resilient fallback routing. [posts](../posts/RootxRavi/2026-12-24-2136166858869113078.md), [2136167336306688397](../posts/RootxRavi/2026-12-24-2136167336306688397.md), [2136306986014920887](../posts/RootxRavi/2026-12-25-2136306986014920887.md).

@@ -26,3 +26,9 @@ _Findings in corpus for this class: **4** (see `harness/findings.jsonl`)._
 # note: —
 # note: —
 ```
+
+
+## Added 2026-12-25 — Pending-navigation WebView bridge confusion ATO (DuckDuckGo H1 #4130845)
+
+Bridge domain checks that read live WebView.url (or an async snapshot of it) during top-level navigation can authorize privileged JS bridge calls (getAuthAccessToken) from a previously loaded attacker document once the URL flips to an allowlisted origin. Freeze the document origin at message-enqueue time (or bind to the true message origin) and regression-test navigation races.
+Source: hackerone/reports/2026/4130845.md. Details: [2026-12-25 daily](../2026-12-25-anacron-backdoor-webview-bridge-otp-api-bypass-argo-lookyloo-ssrf.md).

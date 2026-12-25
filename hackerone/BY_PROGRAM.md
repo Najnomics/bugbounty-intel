@@ -11745,6 +11745,28 @@
 - [1185028](reports/2021/1185028.md) Several domains on kaspersky.com are vulnerable to Web Cache Deception attack — kaspersky — medium —  — Insecure Storage of Sensitive Information
 - [1195618](reports/2021/1195618.md) No Rate Limit On Forgot Password Page — kaspersky — low —  — Improper Access Control - Generic
 
+## duckduckgo (19)
+
+- [358119](reports/2018/358119.md) SSRF in proxy.duckduckgo.com via the image_host parameter — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
+- [398641](reports/2018/398641.md) SSRF on duckduckgo.com/iu/ — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
+- [405191](reports/2018/405191.md) DOM XSS on 50x.html page — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
+- [395521](reports/2018/395521.md) SSRF vulnerability on proxy.duckduckgo.com (access to metadata server on AWS) — duckduckgo — critical —  — 
+- [426275](reports/2018/426275.md) DOM XSS on 50x.html page on proxy.duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
+- [483774](reports/2019/483774.md) XXE on https://duckduckgo.com — duckduckgo — critical —  — XML External Entities (XXE)
+- [486732](reports/2019/486732.md) Partial bypass of #483774 with Blind XXE on https://duckduckgo.com — duckduckgo — high —  — XML External Entities (XXE)
+- [868934](reports/2020/868934.md) DOM XSS on duckduckgo.com search — duckduckgo — high —  — 
+- [876148](reports/2020/876148.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
+- [910427](reports/2020/910427.md) XSS on Videos IA — duckduckgo — medium —  — Cross-site Scripting (XSS) - Stored
+- [921635](reports/2020/921635.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - DOM
+- [1110229](reports/2021/1110229.md) Reflected/Stored XSS on duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - Reflected
+- [1074613](reports/2021/1074613.md) com.duckduckgo.mobile.android - Cache corruption — duckduckgo — medium —  — Business Logic Errors
+- [395734](reports/2024/395734.md) XSS in Subdomain of DuckDuckGo — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
+- [3619287](reports/2026/3619287.md) RCE + Supply Chain Attack via pull_request_target in content-scope-scripts/semver-label.yml — Affects All DuckDuckGo Browsers — duckduckgo — critical —  — 
+- [3619288](reports/2026/3619288.md) RCE + PAT Exfiltration via pull_request_target in privacy-configuration/auto-respond-pr.yml — Direct Supply Chain to All DDG Browsers — duckduckgo — critical —  — 
+- [3522157](reports/2026/3522157.md) SSRF with bypass leads to client side hosting / vulnerabilities ( XSS and others ) — duckduckgo — medium — $500 — Server-Side Request Forgery (SSRF)
+- [3949474](reports/2026/3949474.md) Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (build-branch.yml) — duckduckgo — low —  — ASI04: Agentic Supply Chain Vulnerabilities
+- [4130845](reports/2026/4130845.md) One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuckGo Android — duckduckgo — high —  — Improper Access Control - Generic
+
 ## kartpay (19)
 
 - [653214](reports/2019/653214.md) Error Page Content Spoofing or Text Injection [https://vpn.kartpay.com/] — kartpay — - —  — Violation of Secure Design Principles
@@ -11830,27 +11852,6 @@
 - [120622](reports/2017/120622.md) Reflected Cross Site Script in imtportal.gm.com — gm — - —  — Cross-site Scripting (XSS) - Generic
 - [116135](reports/2017/116135.md) Reflected Cross Site Script in www.gmcar.gm.com — gm — - —  — Cross-site Scripting (XSS) - Generic
 - [172809](reports/2017/172809.md) Flash XSS on global nav — gm — - —  — Cross-site Scripting (XSS) - Generic
-
-## duckduckgo (18)
-
-- [358119](reports/2018/358119.md) SSRF in proxy.duckduckgo.com via the image_host parameter — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
-- [398641](reports/2018/398641.md) SSRF on duckduckgo.com/iu/ — duckduckgo — high —  — Server-Side Request Forgery (SSRF)
-- [405191](reports/2018/405191.md) DOM XSS on 50x.html page — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
-- [395521](reports/2018/395521.md) SSRF vulnerability on proxy.duckduckgo.com (access to metadata server on AWS) — duckduckgo — critical —  — 
-- [426275](reports/2018/426275.md) DOM XSS on 50x.html page on proxy.duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - DOM
-- [483774](reports/2019/483774.md) XXE on https://duckduckgo.com — duckduckgo — critical —  — XML External Entities (XXE)
-- [486732](reports/2019/486732.md) Partial bypass of #483774 with Blind XXE on https://duckduckgo.com — duckduckgo — high —  — XML External Entities (XXE)
-- [868934](reports/2020/868934.md) DOM XSS on duckduckgo.com search — duckduckgo — high —  — 
-- [876148](reports/2020/876148.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
-- [910427](reports/2020/910427.md) XSS on Videos IA — duckduckgo — medium —  — Cross-site Scripting (XSS) - Stored
-- [921635](reports/2020/921635.md) DOM XSS on duckduckgo.com search — duckduckgo — medium —  — Cross-site Scripting (XSS) - DOM
-- [1110229](reports/2021/1110229.md) Reflected/Stored XSS on duckduckgo.com — duckduckgo — high —  — Cross-site Scripting (XSS) - Reflected
-- [1074613](reports/2021/1074613.md) com.duckduckgo.mobile.android - Cache corruption — duckduckgo — medium —  — Business Logic Errors
-- [395734](reports/2024/395734.md) XSS in Subdomain of DuckDuckGo — duckduckgo — medium —  — Cross-site Scripting (XSS) - Reflected
-- [3619287](reports/2026/3619287.md) RCE + Supply Chain Attack via pull_request_target in content-scope-scripts/semver-label.yml — Affects All DuckDuckGo Browsers — duckduckgo — critical —  — 
-- [3619288](reports/2026/3619288.md) RCE + PAT Exfiltration via pull_request_target in privacy-configuration/auto-respond-pr.yml — Direct Supply Chain to All DDG Browsers — duckduckgo — critical —  — 
-- [3522157](reports/2026/3522157.md) SSRF with bypass leads to client side hosting / vulnerabilities ( XSS and others ) — duckduckgo — medium — $500 — Server-Side Request Forgery (SSRF)
-- [3949474](reports/2026/3949474.md) Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (build-branch.yml) — duckduckgo — low —  — ASI04: Agentic Supply Chain Vulnerabilities
 
 ## judgeme (18)
 
@@ -13441,6 +13442,13 @@
 - [3020733](reports/2025/3020733.md) Email Verification Bypass via Race Condition — malwarebytes — none —  — Improper Authentication - Generic
 - [1030042](reports/2025/1030042.md) No SPF/DMARC records on  mb-cosmos.com — malwarebytes — medium —  — Violation of Secure Design Principles
 
+## coinmate (4)
+
+- [3670955](reports/2026/3670955.md) HMAC signature verification omits endpoint and payload allowing request forgery on CoinMate API — coinmate — low —  — Missing Required Cryptographic Step
+- [3676308](reports/2026/3676308.md) POST /api/bitcoinWithdrawalFees returns financial data without authentication despite being documented as a USER OPERATION (private endpoint) — coinmate — medium —  — Improper Authentication - Generic
+- [3265780](reports/2026/3265780.md) Adding phone number to profile By OTP brute forcing — coinmate — medium — $100 — Insecure Storage of Sensitive Information
+- [3682095](reports/2026/3682095.md) OTP and Identity Verification Bypass via Direct API Request in Registration Flow — coinmate — medium — $50 — Improper Authentication - Generic
+
 ## kadira (3)
 
 - [12425](reports/2014/12425.md) API keys being cached  — kadira — - —  — Violation of Secure Design Principles
@@ -13602,12 +13610,6 @@
 - [2264982](reports/2024/2264982.md) Port 587 SMPT Open: Can send any mail remotely from the internal mail users to company mail id's. — sidefx — none — $300 — 
 - [2234736](reports/2024/2234736.md) Session Doesn't expire after 2fa and also other session can change passsword  — sidefx — low — $300 — Improper Access Control - Generic
 - [1669764](reports/2024/1669764.md) Stored XSS in messages — sidefx — medium — $500 — Cross-site Scripting (XSS) - Stored
-
-## coinmate (3)
-
-- [3670955](reports/2026/3670955.md) HMAC signature verification omits endpoint and payload allowing request forgery on CoinMate API — coinmate — low —  — Missing Required Cryptographic Step
-- [3676308](reports/2026/3676308.md) POST /api/bitcoinWithdrawalFees returns financial data without authentication despite being documented as a USER OPERATION (private endpoint) — coinmate — medium —  — Improper Authentication - Generic
-- [3265780](reports/2026/3265780.md) Adding phone number to profile By OTP brute forcing — coinmate — medium — $100 — Insecure Storage of Sensitive Information
 
 ## openfolio (2)
 

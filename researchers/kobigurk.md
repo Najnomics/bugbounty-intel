@@ -25,3 +25,9 @@ Compiled 23 Nov 2026 (WAT). Watched for the ZK / cryptography layer; full verbat
 ## 2026-12-23 run additions
 
 - Linked Anthropic `crypto-notes` note 000019 ("Walking Out of Minicrypt" — linear code equivalence / LESS signature scheme). [post](../posts/kobigurk/2026-12-22-2135487046181597385.md) · [writeup](../writeups/kobigurk/2026-12-22-anthropics-crypto-notes-000019-walking-out-of-minicrypt.md).
+
+
+## 2026-12-25 run additions
+
+- **Lean checker soundness vs completeness caching divergence (con-leche, leap):** Notes soundness proofs can diverge on completeness due to caching implementation choices. [posts](../posts/kobigurk/2026-12-25-2136298713408581945.md), [2136283829673558338](../posts/kobigurk/2026-12-25-2136283829673558338.md), [2136257473082167620](../posts/kobigurk/2026-12-25-2136257473082167620.md).
+- **Linked writeups fetched:** [Matthew Green — A Requiem for Cryptography Research](../writeups/kobigurk/2026-12-24-matthew-green-requiem-for-cryptography-research.md); [ZK Podcast Ep. 423 — 2026 recap (quantum / AI cryptanalysis)](../writeups/kobigurk/2026-12-24-zk-podcast-423-2026-recap.md).

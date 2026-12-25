@@ -2,7 +2,7 @@
 
 Every distinct http(s) URL found in channel messages, excluding Telegram/social/gig-marketplace links. Titles are taken from the Telegram link preview or the surrounding message text. Nothing is invented.
 
-Total distinct URLs: **13338**
+Total distinct URLs: **13348**
 
 | Message | Date (WAT) | Title | URL |
 | --- | --- | --- | --- |
@@ -13344,3 +13344,13 @@ Total distinct URLs: **13338**
 | [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | Stop Collecting Payloads | https://medium.com/@shankarnayakvadthyavath/stop-collecting-payloads-how-to-actually-learn-web-pentesting-from-scratch-74f81ee39ce3 |
 | [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | JavaScript Secrets | https://meetcyber.net/javascript-secrets-what-bug-hunters-should-look-for-217dcb95fa4f |
 | [15058](https://t.me/dailybountywriteup/15058) | 2026-12-23 11:46:40 | From Password Reset to Account Takeover | https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54 |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | The Security Researcher’s Playbook | https://samadhanshimple.medium.com/the-security-researchers-playbook-practical-notes-you-can-t-afford-to-miss-by-samadhan-shimple-ab2017993da8 |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | XSS in 2027 | https://nitingavhane.medium.com/xss-in-2027-reflected-stored-and-dom-based-attacks-with-a-testing-methodology-643c956c9d19 |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | Dropbox SSRF | https://masimshahzad.medium.com/dropbox-ssrf-27k-url-parser-confusion-flaw-02fa84ac68e4 |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | PlayStation Now RCE | https://masimshahzad.medium.com/playstation-now-rce-local-websocket-origin-flaw-f5939a12db7e |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | GitLab Privilege Escalation | https://masimshahzad.medium.com/gitlab-privilege-escalation-12k-project-template-flaw-4213970e100b |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | P3 Sensitive Information Exposed Through Android Application Logs (Logcat) | https://medium.com/@akashmotkar001/p3-sensitive-information-exposed-through-android-application-logs-logcat-d835c7a8eb3a |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | 12 Dependency Security Tools Every Developer Should Know | https://medium.com/@verylazytech/12-dependency-security-tools-every-developer-should-know-master-your-supply-chain-defense-f8544f61295b |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | I Gave Kali Linux an AI Agent — Then Built a Fence Around It | https://medium.com/@enendugodwin/i-gave-kali-linux-an-ai-agent-then-built-a-fence-around-it-065a8d9f2d3d |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | How I found vulnerability on Apple. | https://medium.com/@diwantaha8/how-i-found-vulnerability-on-apple-4ca5bed0e3d6 |
+| [15059](https://t.me/dailybountywriteup/15059) | 2026-12-24 11:51:48 | The Login Page Was Locked. The Server Actions Weren’t. | https://medium.com/@ramshath1999/the-login-page-was-locked-the-server-actions-werent-fc9094e3eae5 |

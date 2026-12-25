@@ -1,4 +1,4 @@
-# HackerOne disclosed reports by weakness (12882 reports)
+# HackerOne disclosed reports by weakness (12884 reports)
 
 
 ## Unspecified (1286)
@@ -3239,7 +3239,7 @@
 - [3889473](reports/2026/3889473.md) @jitsi/docker-jitsi-meet: `/colibri-relay-ws/` unsafe nginx regex (OCTO relay configuration) — 8x8-bounty — low —  — Cross-site Scripting (XSS) - Generic
 - [3981292](reports/2026/3981292.md) Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce — basecamp — high —  — Cross-site Scripting (XSS) - Generic
 
-## Improper Access Control - Generic (729)
+## Improper Access Control - Generic (730)
 
 - [2293343](reports/2025/2293343.md) Account Takeover via Password Reset without user interactions — gitlab — critical — $35,000 — Improper Access Control - Generic
 - [1685822](reports/2022/1685822.md) RepositoryPipeline allows importing of local git repos — gitlab — medium — $22,300 — Improper Access Control - Generic
@@ -3970,6 +3970,7 @@
 - [3909099](reports/2026/3909099.md) MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums — phpbb — high —  — Improper Access Control - Generic
 - [4157556](reports/2026/4157556.md) Blocked user can still create components in the project they were blocked from (POST /create/component/) — weblate — low —  — Improper Access Control - Generic
 - [4029778](reports/2026/4029778.md) Mail delegation: a delegate can send mail from aliases of the owner's non-delegated accounts (aliasId is never validated) — nextcloud — medium —  — Improper Access Control - Generic
+- [4130845](reports/2026/4130845.md) One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuckGo Android — duckduckgo — high —  — Improper Access Control - Generic
 
 ## Violation of Secure Design Principles (717)
 
@@ -4691,7 +4692,7 @@
 - [3829030](reports/2026/3829030.md) Debug Deep Link Abuse Allows Repeated Forced Logout and Application Disruption — yelp — low —  — Violation of Secure Design Principles
 - [3490059](reports/2026/3490059.md) Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes — nextcloud — medium —  — Violation of Secure Design Principles
 
-## Improper Authentication - Generic (681)
+## Improper Authentication - Generic (682)
 
 - [1328546](reports/2022/1328546.md) Incorrect authorization to the intelbot service leading to ticket information — tiktok — critical — $15,000 — Improper Authentication - Generic
 - [976603](reports/2021/976603.md) Ability to DOS any organization's SSO and open up the door to account takeovers — superhuman — high — $10,500 — Improper Authentication - Generic
@@ -4812,6 +4813,7 @@
 - [2245437](reports/2023/2245437.md) App PIN code can be bypassed in Files iOS — nextcloud — low — $100 — Improper Authentication - Generic
 - [146133](reports/2018/146133.md) Authentication Issue — nextcloud — - — $50 — Improper Authentication - Generic
 - [490946](reports/2019/490946.md) Bypassing lock protection — nextcloud — low — $50 — Improper Authentication - Generic
+- [3682095](reports/2026/3682095.md) OTP and Identity Verification Bypass via Direct API Request in Registration Flow — coinmate — medium — $50 — Improper Authentication - Generic
 - [116973](reports/2016/116973.md) No Valid SPF Records. — gratipay — medium — $10 — Improper Authentication - Generic
 - [117097](reports/2016/117097.md) Email Forgery through Mandrillapp SPF — gratipay — medium — $10 — Improper Authentication - Generic
 - [284](reports/2014/284.md) Broken Authentication and session management OWASP A2 — security — - —  — Improper Authentication - Generic

@@ -48,3 +48,8 @@ _Auto-maintained from `harness/findings.jsonl`. 2 finding(s). Full verbatim post
 ## 2026-12-19 run additions
 
 - Commentary on HackerOne report-signal barrier (quoting LiveOverflow): [post](../posts/zseano/2026-12-18-2133836617085575582.md); UK tax agency breach news link: [post](../posts/zseano/2026-12-18-2134056075163013226.md) ([article](../writeups/zseano/therecord-british-tax-agency-hacked.md)).
+
+
+## 2026-12-25 run additions
+
+- **2026 totals while rebuilding BBHunter v2:** **43 Crits, 51 High, 24 Medium, 14 Low** across 5 programs (majority on Amazon) — reinforces deep single-target mastery over shallow spraying. [post](../posts/zseano/2026-12-24-2136039441294864666.md).

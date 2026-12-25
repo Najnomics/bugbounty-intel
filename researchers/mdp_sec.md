@@ -527,3 +527,9 @@ _Auto-maintained from `harness/findings.jsonl`. 8 finding(s). Full verbatim post
 - **Black Box Arena new pages captured:** [DeepSeek V4.1 Flash provider comparison](../writeups/mdp_sec/2026-12-22-blackboxarena-deepseek-v4-1-flash-providers.md), [Prove It](../writeups/mdp_sec/2026-12-22-blackboxarena-prove-it.md), [Why Not Benched](../writeups/mdp_sec/2026-12-22-blackboxarena-why-not-benched.md). `mdpsec.com` unchanged (static marketing site).
 
 - **2026-12-24:** Shared harness engineering patterns: out-of-container exploit verifiers with rotating proof values & secure twins (`posts/mdp_sec/2026-12-24-2135906273208221778.md`), strict append-only history with frozen system prefix for prompt cache preservation (`posts/mdp_sec/2026-12-23-2135862456287367317.md`), lean single-loop early-stop architecture + open-weight volume with frontier escalation (`posts/mdp_sec/2026-12-23-2135632590753378481.md`), and BlackBox Arena provider/environment benchmarks (`writeups/mdp_sec/2026-12-24-blackboxarena-deepseek-v4-1-flash-providers.md`, `writeups/mdp_sec/2026-12-24-blackboxarena-environments.md`).
+
+
+## 2026-12-25 run additions
+
+- **December public bounty payouts at 6-month high:** 600+ fresh public assets in 24h on HuntDeck (2,100+ in December); $2,500 unauth write IDOR evidence post. [post](../posts/mdp_sec/2026-12-24-2136031635451830440.md), [post](../posts/mdp_sec/2026-12-24-2135993883733451059.md).
+- **BB Arena model benchmarks captured:** [Claude Mythos 5.2 High](../writeups/mdp_sec/2026-12-25-bb-arena-claude-mythos-5-2-high.md), [DeepSeek V4.1 Flash providers](../writeups/mdp_sec/2026-12-25-bb-arena-deepseek-v4-1-flash-providers.md). No new public disclosures on mdpsec.com / blackboxarena.ai today.

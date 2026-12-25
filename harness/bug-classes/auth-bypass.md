@@ -109,3 +109,10 @@ for shape in api_shapes:
 
 - Auth guard that redirects but never exits: an included `login_timeout.php` destroys the session and prints a JS redirect, yet the script keeps running; non-browser clients (curl/Burp, redirects not followed) get the protected page. Compare bodies of redirecting responses; grep guards for redirect without `exit`/`die`. Source: MacroView pre-auth RCE, [SSD writeup](../../writeups/0xacb/ssd-macroview-pre-auth-rce-2026-12-17.md).
 - Gateway↔backend trust gap: backend reachable directly trusts identity headers the gateway injects (`X-User-Id`, `X-Forwarded-User`, …); new agent/MCP wrappers added without the auth boundary. Source: [@mdp_sec](../../posts/mdp_sec/2026-12-17-2133457167004905740.md). Details: [2026-12-18 daily](2026-12-18-cloudflare-workers-v8-nday-macroview-auth-bypass-response-header-injection-gateway-trust-gap.md).
+
+
+## Added 2026-12-25 — OTP/IDV direct-API registration bypass (Coinmate H1 #3682095) & Next.js Server Actions gap
+
+- Registration step machines that honor empty POSTs to completion endpoints (/frontend/user/verification/after-congratulations) without validating OTP/ID payloads → mark phone/IDV complete. Source: hackerone/reports/2026/3682095.md.
+- Page middleware / login redirects that lock UI routes but leave Next.js Server Actions / RSC endpoints unauthenticated. Source: writeups/telegram-dailybountywriteup/ramshath1999-the-login-page-was-locked-the-server-actions-werent-fc9094e3eae5-9dff1e21.md.
+Details: [2026-12-25 daily](../2026-12-25-anacron-backdoor-webview-bridge-otp-api-bypass-argo-lookyloo-ssrf.md).

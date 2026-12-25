@@ -61,3 +61,9 @@ Compiled 24 Nov 2026 (WAT). Platform account (program launches, payouts, competi
 ## 2026-12-23 run additions
 
 - **$49,988 Critical web app bounty (undisclosed target, researcher `nishimura`):** Attacker could alter transactions sent from users' connected wallets ([post](../posts/immunefi/2026-12-22-2135404754495021273.md)). Also highlighted 0x Project's live scope ($64.2B routed YTD, 1,456 commits) ([post](../posts/immunefi/2026-12-22-2135359205687296051.md)).
+
+
+## 2026-12-25 run additions
+
+- **$49,988 critical blockchain mint/burn (MajorExcitement):** 11th critical on Immunefi since 2023 (18 bugs / 7 programs; 9th all-time). [post](../posts/immunefi/2026-12-24-2136130292725559598.md).
+- **Paxos Labs program (up to $500K):** 15 PAXGy and Amplify Transit contracts; 24 researchers / 31 reports by Dec 10. [post](../posts/immunefi/2026-12-24-2136083728414003316.md) · [program page](../writeups/immunefi/2026-12-24-paxos-labs-immunefi-program.md).

@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-24 (Africa/Lagos)",
+ "generated": "2026-12-25 (Africa/Lagos)",
  "note": "Markers for the daily incremental CVE run. See cves/README.md \"Daily incremental procedure\".",
  "sources": {
   "cvelistV5": {
    "status": "complete",
-   "records": 453553,
+   "records": 453854,
    "years": "1999-2026",
-   "max_dateUpdated": "2026-12-24T04:59:16.874Z",
+   "max_dateUpdated": "2026-12-25T05:00:14.427Z",
    "source": "https://github.com/CVEProject/cvelistV5 (release zip)",
    "incremental": "download https://github.com/CVEProject/cvelistV5/releases latest *_delta_CVEs_at_*.zip or the daily cumulative delta since max_dateUpdated; re-run tools/intel-pipeline/cve_build.py"
   },
   "nvd": {
    "status": "complete",
-   "records": 453553,
-   "max_lastModified": "2026-12-24T05:19:02.733",
-   "api_timestamp": "2026-12-24T05:53:13.176",
+   "records": 453857,
+   "max_lastModified": "2026-12-25T05:19:35.880",
+   "api_timestamp": "2026-12-25T05:53:37.496",
    "incremental": "GET https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=<max_lastModified>&lastModEndDate=<now> (max 120-day window, 2000/page, sleep 6s), then tools/intel-pipeline/nvd_build.py"
   },
   "cisa_kev": {
@@ -34,23 +34,23 @@
   "osv_non_ghsa": {
    "status": "complete",
    "records": 24544,
-   "max_modified": "2026-12-24T03:00:02.979660200Z",
+   "max_modified": "2026-12-25T01:45:02.495217125Z",
    "source": "https://osv-vulnerabilities.storage.googleapis.com/<eco>/all.zip; skipped: GHSA dups, MAL- malicious-package records, GIT and Linux ecosystems (covered by cvelist/kernel CNA)",
    "incremental": "per ecosystem modified_id.csv at https://osv-vulnerabilities.storage.googleapis.com/<eco>/modified_id.csv, entries newer than max_modified"
   },
   "exploitdb": {
    "status": "complete",
    "records": 47182,
-   "git_head": "ff7fa042d9c93fecd6d8f11a85da61615d97bd2e",
-   "git_date": "2026-12-23T21:51:44Z",
+   "git_head": "a4f10f5f00bd0bea9c0c150e7b99d90b3b378d4c",
+   "git_date": "2026-12-24T23:06:23Z",
    "source": "https://gitlab.com/exploit-database/exploitdb",
    "incremental": "git -C /workspace/raw/edb pull; diff files_exploits.csv for new ids"
   },
   "linux_kernel_cna": {
    "status": "complete",
    "records": 22257,
-   "vulns_git_head": "78dc2a5b540e1f9bc8bb1b84ef66721c7c8e04d5",
-   "vulns_git_date": "2026-12-23T11:47:41-05:00",
+   "vulns_git_head": "e4c0ecd483e8866ed1f82e9bd7e5e3dc6aeec649",
+   "vulns_git_date": "2026-12-24T14:49:13Z",
    "source": "https://git.kernel.org/pub/scm/linux/security/vulns.git",
    "incremental": "git -C /workspace/raw/kvulns pull; re-run tools/intel-pipeline/kernel_cna_build.py"
   },

@@ -59,3 +59,8 @@ On 25 Sep 2026 he alleged that a "well known dex" used his critical fund report 
 ## 2026-12-19 run additions
 
 - Reply: longest triage time 6 months.
+
+
+## 2026-12-25 run additions
+
+- **2 more bugs triaged** on an under-hunted HackenProof program (<100 submissions) — continue prioritizing low-submission HackenProof scopes. [post](../posts/Piki_eth/2026-12-24-2135989930467979544.md).

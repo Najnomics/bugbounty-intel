@@ -2,7 +2,7 @@
 
 A personal knowledge base of **publicly claimed, valid (or triaged) bug-bounty findings** by consistent security researchers, compiled for Dorothy's hunting workflow.
 
-Last updated: 23 December 2026 (Africa/Lagos).
+Last updated: 25 December 2026 (Africa/Lagos).
 
 > **For the harness agent:** start at [harness/README.md](harness/README.md); for real-world CVE / HackerOne examples per bug class start at [harness/cve-index.md](harness/cve-index.md). It has a merged recon workflow, one check-spec file per bug class under [harness/bug-classes/](harness/bug-classes/), and [harness/findings.jsonl](harness/findings.jsonl). The single richest methodology source is Marius du Preez's full verbatim prompt pack at [writeups/mdp_sec/prompts/](writeups/mdp_sec/prompts/).
 
@@ -12,6 +12,13 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 
 **How to use this.** Prefer `techniques.md` when you are mid-hunt and want patterns to try. Use `researchers/<handle>.md` when you want the story and sources behind one person. Revisit researcher feeds regularly; many of the best notes here came from long X posts or blogs, not from a one-line bounty screenshot.
 
+
+## 25 December 2026 highlights
+
+- **X:** +211 new daily verbatim posts (+10 updated threads) + **411** backfill posts (`tl_skydev0h` DONE → 173 / 2021-06-23; `tl_depi` DONE → 20 / 2026-10-07; `bf_low_261225` OPEN +237 → 2022-04-25; 6 linked writeups): [Debian anacron hash-gated supply-chain LPE backdoor (@S1r1u5_)](posts/S1r1u5_/2026-12-25-2136305975980347792.md), [Immunefi $49,988 mint/burn + Paxos Labs $500K](posts/immunefi/2026-12-24-2136130292725559598.md), [zseano 43 Crits / 51 Highs](posts/zseano/2026-12-24-2136039441294864666.md), [DevDacian Opus 5.6 / Neon routing](posts/DevDacian/2026-12-25-2136288611880603881.md).
+- **Telegram:** +5 messages (`defendor_eng` 2500–2503 → 2,264; `dailybountywriteup` 15059 → 15,047) + 154 writeups fetched (pending `dailybountywriteup` **4,100**): Dropbox $27K URL-parser SSRF, Next.js Server Actions auth bypass, PlayStation Now RCE, GitLab $12K template priv-esc, Lean 4 formal verification.
+- **HackerOne:** +2 disclosed → **12,884** ([DuckDuckGo Android pending-navigation bridge confusion Privacy Pro ATO #4130845 High 8.8](hackerone/reports/2026/4130845.md), [Coinmate OTP/IDV direct-API bypass #3682095 Medium 5.3](hackerone/reports/2026/3682095.md)).
+- **CVEs & advisories:** cvelistV5 +301 → 453,854; NVD +304 → 453,857; CISA KEV 1,867; GHSA 38,877; OSV 24,544; ZDI 17,693/17,693; Project Zero 261; ExploitDB 47,182; Linux kernel CNA 22,257; repo advisories 98/75/73. Notable: Argo CD RCE CVE-2026-159564/159562, Lookyloo LFI CVE-2026-159278, LacusCore SSRF CVE-2026-159263, facileManager SQLi CVE-2026-159443 (10.0).
 
 ## 19 December 2026 highlights
 
@@ -114,7 +121,7 @@ This is not a complete map of X, and it is not a hall-of-fame ranking. It starts
 | [writeups/](writeups/) | `writeups/<researcher>/<slug>.md` — full text of linked blogs/reports, header with source URL and fetch date |
 | [telegram/](telegram/) | Verbatim public Telegram channel archives: [@defendor_eng](telegram/defendor_eng/) (DeFi / Web3 security feed) and [@dailybountywriteup](telegram/dailybountywriteup/) (daily bug-bounty writeup links). Machine-readable jsonl and daily-run cursors live under [`data/telegram_state.json`](data/telegram_state.json). |
 | [cves/](cves/) + `data/cve`, `data/nvd`, `data/ghsa`, `data/osv`, `data/exploitdb`, `data/zdi` | **CVE / advisory / exploit layer** (see [cves/README.md](cves/README.md)): every CVE 1999–2026 from cvelistV5 (445,061), NVD enrichment (445,065), CISA KEV (1,821), GHSA (38,511), OSV non-GHSA (24,268), Exploit-DB with PoC code (47,182), Linux kernel CNA (21,385), 37 vendor layers (Google/Chrome/Android, Linux, PHP, Apple, Microsoft, Mozilla, OpenSSL, Node.js, Apache, GitLab, …), Google Project Zero (259 posts + 0day ITW sheet + RCAs), ZDI (17,447 advisories, all with full text), php-src/electron/WordPress repo advisories |
-| [hackerone/](hackerone/) + `data/h1` | **All 12,834 publicly disclosed HackerOne reports** in full (original report text + summaries + weakness/severity/bounty/CVE), indexed by weakness, program and bounty (see [hackerone/README.md](hackerone/README.md)) |
+| [hackerone/](hackerone/) + `data/h1` | **All 12,884 publicly disclosed HackerOne reports** in full (original report text + summaries + weakness/severity/bounty/CVE), indexed by weakness, program and bounty (see [hackerone/README.md](hackerone/README.md)) |
 
 Post timestamps in these files are converted from UTC to **Africa/Lagos (WAT, UTC+1)**.
 

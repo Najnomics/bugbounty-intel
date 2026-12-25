@@ -30,3 +30,7 @@ See also [`../payloads/business-logic.md`](../payloads/business-logic.md) when p
 ```
 
 - 2026-11-16: see [2026-11-16 check-specs](2026-11-16-mcp-open-data-rpc-tracer-logs.md)
+
+## Added 2026-12-25 — Registration state-machine skip via direct API
+
+Out-of-order / empty completion requests that advance multi-step KYC/OTP registration without proving each step. Pair with auth-bypass checks on the same endpoints. Source: hackerone/reports/2026/3682095.md.

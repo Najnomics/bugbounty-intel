@@ -38,3 +38,8 @@ No public PoC or root-cause writeup for a specific bug was found in this pass.
 
 ## 2026-12-11 run additions
 - Immunefi #106062 "Duplicate of invalid report" dispute ([post](../posts/KeiZo_Zo/2026-12-10-2131070900921413978.md)).
+
+
+## 2026-12-25 run additions
+
+- **Immunefi mediation / fee-recovery playbook:** When mediation only upholds a duplicate verdict without correcting "duplicate of invalid" → "duplicate of valid", open a separate Immunefi support ticket to fix the classification and recover staking fees. [post](../posts/KeiZo_Zo/2026-12-24-2136057053638742497.md).

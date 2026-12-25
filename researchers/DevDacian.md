@@ -78,3 +78,8 @@ _Auto-maintained from `harness/findings.jsonl`. 1 finding(s). Full verbatim post
 - Non-security post (politics fact-check request).
 
 - **2026-12-24:** Shared model refusal auto-downgrade chain (`gpt-6.3-astra` -> `gpt-6.1-sol` -> `gpt-6-sol`) and multi-model driver routing (`neon` calling `astra`) to eliminate false-positive safety refusals in bug-hunting loops. Posts: `posts/DevDacian/2026-12-23-2135883849976729641.md`, `posts/DevDacian/2026-12-24-2135906818471948391.md`.
+
+
+## 2026-12-25 run additions
+
+- **Smart-contract auditing model selection (Daybreak Red/Blue vs Opus 5.6 vs Google Neon):** Daybreak Red unavailable/prohibitive for most SRs; Daybreak Blue stuck on gpt-6-sol with guardrails. Opus 5.6 (even without CVP; Defensive CVP accessible) and Google Neon have very low refusals for smart-contract security auditing. Cross-ref: CVP-approved accounts still hitting Anthropic Cyber Safeguard restrictions (@RootxRavi, @SuyashS91823422). [post](../posts/DevDacian/2026-12-25-2136288611880603881.md). Takeaway: keep Opus 5.6 / Neon in the low-refusal audit routing chain and treat Cyber Safeguard blocks as expected noise even on vetted accounts.
